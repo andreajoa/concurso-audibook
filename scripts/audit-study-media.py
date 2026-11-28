@@ -174,6 +174,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1738,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],
     },
+    'seduc-ma-professor-aee-2026': {
+        'pages': 1497,
+        'topics': ['atendimento educacional especializado', 'seduc-ma', 'tecnologia assistiva', 'gabarito', 'simulado'],
+    },
     'seduc-ma-especialista-supervisao-escolar-2026': {
         'pages': 1151,
         'topics': ['supervisão escolar', 'seduc-ma', 'socioeducativo', 'gabarito', 'simulado'],
