@@ -42,6 +42,7 @@ jobs:
           AUDIT_BASE: ${{ inputs.base }}
           AUDIT_ONLY: ${{ inputs.only }}
           AUDIT_STRICT: '1'
+          AUDIT_SHOTS: '/@1440@#cargos-e-salarios;/@1024@#cargos-e-salarios;/@390@#cargos-e-salarios;/concurso-professor-see-sp-2027@375@.tabela-wrap;/cookies@360@.table-wrap;/ferramentas/calculadora-de-acertos@360@.tool;/simulados/simulados-aparecida-de-goiania-pe1-pedagogia-2026@360@.sim-table;/@768@#apostilas'
       - uses: actions/upload-artifact@v4
         if: always()
         with:

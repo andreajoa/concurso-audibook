@@ -183,6 +183,26 @@ async function worker() {
   await ctx.close();
 }
 await Promise.all(Array.from({ length: CONC }, worker));
+// prints de conferência: AUDIT_SHOTS="url@largura@seletor;..."
+if (process.env.AUDIT_SHOTS) {
+  const ctx = await browser.newContext({ deviceScaleFactor: 1, reducedMotion: 'reduce' });
+  if (isLocal) await ctx.route(/^https?:\/\/(?!127\.0\.0\.1)/, (r) => r.abort());
+  const page = await ctx.newPage();
+  for (const item of process.env.AUDIT_SHOTS.split(';').filter(Boolean)) {
+    const [url, w, selector] = item.split('@');
+    await page.setViewportSize({ width: +w, height: +w < 700 ? 800 : 900 });
+    await page.goto(base + url, { waitUntil: 'load' }).catch(() => {});
+    await page.waitForTimeout(500);
+    const name = 'shot_' + (url.replace(/[^a-z0-9]+/gi, '_') || 'home') + '_' + w + '.png';
+    const loc = selector ? page.locator(selector).first() : null;
+    if (loc && await loc.count()) {
+      await loc.scrollIntoViewIfNeeded();
+      const box = await loc.boundingBox();
+      await page.screenshot({ path: path.join(OUT, name), fullPage: true, clip: { x: 0, y: box.y + (await page.evaluate(() => scrollY)), width: +w, height: Math.min(box.height, 1600) } }).catch((e) => console.log('shot fail', name, String(e).slice(0, 120)));
+    } else await page.screenshot({ path: path.join(OUT, name) });
+  }
+  await ctx.close();
+}
 await browser.close();
 server?.close();
 
