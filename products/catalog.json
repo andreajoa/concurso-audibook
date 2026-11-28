@@ -9085,6 +9085,170 @@
       }
     ]
   },
+  "sme-sao-joao-de-meriti-professor-ii-2026": {
+    "slug": "sme-sao-joao-de-meriti-professor-ii-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público da Prefeitura Municipal de São João de Meriti (RJ) — Edital nº 01/2026 (IBAM): Professor II, Educação Infantil e anos iniciais do Ensino Fundamental",
+    "examBoard": "IBAM (Instituto Brasileiro de Administração Municipal)",
+    "category": "Concursos públicos",
+    "name": "Apostila Prefeitura de São João de Meriti 2026 Professor II (IBAM) em PDF + audiobook",
+    "shortName": "São João de Meriti — Professor II",
+    "edition": "Pós-edital · edição de 28/11/2026 · Edital nº 01/2026 (IBAM), publicado em 16/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos a Professor II da Prefeitura de São João de Meriti (RJ): 400 vagas na Educação Infantil e nos anos iniciais do Ensino Fundamental, com formação Normal de nível médio, Pedagogia ou Normal Superior",
+    "currency": "brl",
+    "priceCents": 2790,
+    "stripePriceEnv": "STRIPE_PRICE_SME_SAO_JOAO_DE_MERITI_PROFESSOR_II_2026",
+    "description": "Apostila digital para Professor II da Prefeitura de São João de Meriti (RJ), feita pelo Edital nº 01/2026 do IBAM (400 vagas, R$ 3.078,38, prova prevista para 24/01/2027). PDF de 1.738 páginas com 2.289 questões comentadas de quatro alternativas, no formato do IBAM, 2 simulados de 40 questões na proporção da prova (20 Específicos, 10 Português e 10 Legislação e Município), guia da redação de 25 a 30 linhas e lei seca. Conhecimentos Específicos completos: teorias da aprendizagem, desenvolvimento cognitivo, afetivo, motor e perceptivo, currículo, história e fundamentos da educação, planejamento, avaliação, PPP, gestão democrática, metodologias ativas, BNCC, Temas Contemporâneos Transversais, Ideb e Saeb, educação digital e IA, competências socioemocionais, educação inclusiva e AEE, transtornos de aprendizagem e bullying. Legislação Educacional atualizada: ECA, LDB, LBI, PNE 2026–2036 (Lei nº 15.388/2026), Sistema Nacional de Educação (LC nº 220/2025), Decretos nº 12.686 e nº 12.773/2025, DCN, Diretrizes da EJA de 2025, Computação na Educação Básica e Lei nº 14.811/2024. Conhecimentos Gerais do Município: história, geografia, indicadores do IBGE, estrutura da Prefeitura e Lei Orgânica. Audiobook incluso, em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.738 páginas, feito pelo Edital nº 01/2026 da Prefeitura de São João de Meriti (IBAM)",
+      "2.289 questões comentadas com quatro alternativas (A a D), no formato do IBAM",
+      "2 simulados de 40 questões na proporção da prova: 20 Específicos, 10 Português e 10 Legislação e Município",
+      "Conhecimentos Específicos completos, com 60 dos 90 pontos da objetiva",
+      "Legislação atualizada: PNE 2026–2036, LC 220/2025, Decretos 12.686 e 12.773/2025, DCN e EJA 2025",
+      "Município: história, geografia, Ideb, estrutura da Prefeitura e Lei Orgânica",
+      "Redação IBAM: critérios do edital, estrutura em 25 a 30 linhas e redações-modelo",
+      "Audiobook incluso em 8 capítulos + resumo narrado",
+      "Pagamento único, sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "sme-sao-joao-de-meriti-professor-ii-2026/images/capa.png",
+      "pdfKey": "sme-sao-joao-de-meriti-professor-ii-2026/docs/apostila-sme-sao-joao-de-meriti-professor-ii-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Sao_Joao_de_Meriti_Professor_II.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - São João de Meriti Professor II",
+        "key": "sme-sao-joao-de-meriti-professor-ii-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_Sao_Joao_de_Meriti_Professor_II.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso de São João de Meriti e a legislação educacional atualizada",
+          "key": "sme-sao-joao-de-meriti-professor-ii-2026/audio/pt-br-v1/01-o-concurso-e-a-legislacao-educacional.mp3",
+          "downloadName": "01-o-concurso-e-a-legislacao-educacional.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "O Município de São João de Meriti e a Lei Orgânica",
+          "key": "sme-sao-joao-de-meriti-professor-ii-2026/audio/pt-br-v1/02-o-municipio-de-sao-joao-de-meriti.mp3",
+          "downloadName": "02-o-municipio-de-sao-joao-de-meriti.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Desenvolvimento infantil, aprendizagem, fundamentos e currículo",
+          "key": "sme-sao-joao-de-meriti-professor-ii-2026/audio/pt-br-v1/03-desenvolvimento-aprendizagem-e-fundamentos.mp3",
+          "downloadName": "03-desenvolvimento-aprendizagem-e-fundamentos.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Planejamento, avaliação, BNCC, gestão e metodologias",
+          "key": "sme-sao-joao-de-meriti-professor-ii-2026/audio/pt-br-v1/04-planejamento-avaliacao-e-praticas.mp3",
+          "downloadName": "04-planejamento-avaliacao-e-praticas.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Educação inclusiva, AEE, transtornos de aprendizagem e bullying",
+          "key": "sme-sao-joao-de-meriti-professor-ii-2026/audio/pt-br-v1/05-inclusao-aee-e-convivencia.mp3",
+          "downloadName": "05-inclusao-aee-e-convivencia.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Português: leitura, discurso, coesão e sentido",
+          "key": "sme-sao-joao-de-meriti-professor-ii-2026/audio/pt-br-v1/06-portugues-leitura-e-sentido.mp3",
+          "downloadName": "06-portugues-leitura-e-sentido.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Português: gramática aplicada ao texto",
+          "key": "sme-sao-joao-de-meriti-professor-ii-2026/audio/pt-br-v1/07-portugues-gramatica.mp3",
+          "downloadName": "07-portugues-gramatica.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "A redação no padrão IBAM",
+          "key": "sme-sao-joao-de-meriti-professor-ii-2026/audio/pt-br-v1/08-redacao-ibam.mp3",
+          "downloadName": "08-redacao-ibam.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-01-24",
+      "confirmed": false,
+      "source": "IBAM, Edital nº 01/2026 da Prefeitura de São João de Meriti (16/11/2026), item 7.3.1 — provas previstas para 24/01/2027; inscrições de 18/11 a 20/12/2026",
+      "sourceUrl": "https://www.ibam-concursos.org.br/documento/ed-sjm0126.pdf"
+    },
+    "seoTitle": "Apostila São João de Meriti 2026 Professor II IBAM PDF | Trilha Aprova",
+    "seoDescription": "Comprar apostila São João de Meriti 2026 Professor II (IBAM) em PDF: Específicos, PNE 2026, Lei Orgânica, redação, 2.289 questões e audiobook incluso.",
+    "storefront": {
+      "badge": "SÃO JOÃO DE MERITI 2026 • PROFESSOR II • IBAM",
+      "cover3d": "/assets/capa-sme-sao-joao-de-meriti-professor-ii-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "São João de Meriti: 400 vagas de Professor II (R$ 3.078,38). Específicos completos, legislação atualizada, Lei Orgânica, redação IBAM e 2.289 questões",
+      "shortTag": "São João de Meriti · Professor II",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.738 páginas: Específicos, Português, Legislação e Município"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 40 + 2.209 questões comentadas"
+        },
+        {
+          "titulo": "Redação IBAM e Lei Seca",
+          "detalhe": "Critérios do edital, redações-modelo e as leis do edital"
+        }
+      ],
+      "subheadline": "Professor II · Banca IBAM · Prova prevista para 24/01/2027",
+      "comboCovers": [
+        "/assets/capa-sme-sao-joao-de-meriti-professor-ii-2026-simulados-3d.webp",
+        "/assets/capa-sme-sao-joao-de-meriti-professor-ii-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura Municipal de São João de Meriti (RJ) — Secretaria Municipal de Educação",
+        "cargo": "Professor II (Educação Infantil e anos iniciais do Ensino Fundamental)",
+        "salario": "R$ 3.078,38 (24h)",
+        "vagas": 400,
+        "taxa": "R$ 98,00",
+        "inscricoes": "18/11/2026 a 20/12/2026",
+        "requisito": "Normal de nível médio (magistério), licenciatura em Pedagogia ou Normal Superior",
+        "url": "https://www.ibam-concursos.org.br/",
+        "paginas": 1738,
+        "questoes": 2289
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Professor II da Prefeitura de São João de Meriti?",
+        "a": "R$ 27,90 em pagamento único, com PDF de 1.738 páginas, 2.289 questões comentadas de quatro alternativas, 2 simulados de 40 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "q": "Como é a prova de Professor II de São João de Meriti?",
+        "a": "São 40 questões de quatro alternativas (A a D): 20 de Conhecimentos Específicos (3 pontos cada), 10 de Português (2 pontos cada) e 10 de Legislação Educacional e Conhecimentos Gerais do Município (1 ponto cada), num total de 90 pontos. É preciso fazer 30 pontos em Específicos, 8 em Português, 4 em Legislação e Município e 45 no total. Há ainda redação dissertativo-argumentativa de 25 a 30 linhas, valendo 30 pontos (mínimo de 15), e avaliação de títulos."
+      },
+      {
+        "q": "Quando é a prova do concurso de São João de Meriti 2026?",
+        "a": "A prova objetiva e a redação estão previstas para 24/01/2027, no turno da tarde para Professor II, com 4 horas de duração. As inscrições vão de 18/11 a 20/12/2026, pelo site do IBAM, com taxa de R$ 98,00 para Professor II."
+      },
+      {
+        "q": "Qual o salário e o requisito de Professor II em São João de Meriti?",
+        "a": "O vencimento inicial é de R$ 3.078,38 para 24 horas semanais. O requisito é o curso Normal de nível médio com habilitação para o magistério na educação infantil e nos anos iniciais, ou licenciatura plena em Pedagogia ou curso Normal Superior. São 400 vagas, com reserva para pessoas com deficiência e para negros e indígenas."
+      },
+      {
+        "q": "Onde comprar a apostila em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ]
+  },
   "ministerio-saude-tecnico-analista-2026": {
     "slug": "ministerio-saude-tecnico-analista-2026",
     "active": true,

@@ -54,6 +54,8 @@ def gerar(t1, t2, cobre, caixa, linhas, lombada, lombada3, destino):
     src = Image.open(MOLDE).convert('RGBA')
     front = src.transform((FW, FH), Image.PERSPECTIVE, coeffs(FQ, [(0, 0), (FW, 0), (FW, FH), (0, FH)]), Image.BICUBIC)
     spine = src.transform((SW, SH), Image.PERSPECTIVE, coeffs(SQ, [(0, 0), (SW, 0), (SW, SH), (0, SH)]), Image.BICUBIC)
+    # o molde traz "CURSO PREPARATÓRIO NO PAPEL"; o produto é digital, então a faixa vira um selo verdadeiro (revisão de deturpação do Merchant, 28/11/2026)
+    front = paint_rows(front, 120, 720, 400, 440, 110, 730, fx=12, fy=3)
     front = paint_rows(front, 30, 875, 446, 668, 22, 882)
     front = paint_rows(front, 30, 848, 664, 718, 22, 850, fx=14, fy=3)
     front = paint_rows(front, 60, 788, 738, 864, 57, 791, fx=6, fy=3)
@@ -72,6 +74,7 @@ def gerar(t1, t2, cobre, caixa, linhas, lombada, lombada3, destino):
     fill = Image.fromarray(arr.astype('uint8'), 'RGBA').filter(ImageFilter.GaussianBlur(1.5))
     patch.paste(fill, (0, 0), m.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(3))); front.paste(patch, reg[:2])
     d = ImageDraw.Draw(front)
+    selo = 'APOSTILA DIGITAL EM PDF + AUDIOBOOK'; center(d, 418, 405, selo, fit(d, selo, AV, 560, 30, index=2), COPPER)
     f1 = fit(d, t1, TF, 720, 130); center(d, 450, 438, t1, f1, NAVY)
     if t2:
         f2 = fit(d, t2, TF, 720, f1.size + 6); center(d, 450, 548 + max(0, (f1.size - f2.size) // 2), t2, f2, NAVY)
@@ -341,6 +344,10 @@ SPEC = {
    completa=('ESPECIALISTA', 'GESTÃO AMBIENTAL', ['59 vagas • 2.741 questões comentadas', 'Política ambiental • APP e mananciais • CONAMA 357', 'Crimes ambientais • Resíduos • Hidrologia e clima']),
    simulados=['2 simulados de 70 questões • 5 alternativas', '20 Gerais + 50 Específicos', 'gabarito comentado questão a questão'],
    terceiro=('DISCURSIVA E LEI SECA', ['2 questões de 40 linhas • 7 modelos', 'Leis 6.938, 9.605, 12.305 e 12.651', 'LC 140/2011 • Lei 9.433 • leis paulistas'])),
+ 'sme-sao-joao-de-meriti-professor-ii-2026': dict(sim_t1='SIMULADOS', sigla='SÃO JOÃO DE MERITI', cobre='PREFEITURA DE SÃO JOÃO DE MERITI • RJ', ed='EDITAL Nº 01/2026 • IBAM', lomb=['SÃO JOÃO', 'DE MERITI', 'PROFESSOR II'],
+   completa=('PROFESSOR II', 'EDUCAÇÃO INFANTIL E ANOS INICIAIS', ['400 vagas • 2.289 questões comentadas', 'Específicos completos • PNE 2026 • LDB e ECA', 'Lei Orgânica e Município • Redação IBAM']),
+   simulados=['2 simulados de 40 questões • 4 alternativas', '20 Específicos + 10 Português + 10 Legislação', 'gabarito comentado questão a questão'],
+   terceiro=('REDAÇÃO IBAM E LEI SECA', ['25 a 30 linhas • critérios do edital', 'redações-modelo comentadas', 'LDB, ECA, LBI, PNE 2026 e Lei Orgânica'])),
 }
 
 # Produtos avulsos de simulados: UMA capa no mesmo molde (capa-<slug>-3d.png), com os números do próprio produto.
