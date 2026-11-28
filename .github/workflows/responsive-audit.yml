@@ -1,0 +1,48 @@
+name: Responsive audit
+
+on:
+  pull_request:
+    paths:
+      - 'public/**'
+      - 'scripts/build-seo.cjs'
+      - 'scripts/responsive-audit.mjs'
+      - '.github/workflows/responsive-audit.yml'
+  workflow_dispatch:
+    inputs:
+      base:
+        description: 'URL base (vazio = arquivos do commit)'
+        required: false
+        default: ''
+      only:
+        description: 'Regex de páginas (opcional)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save playwright@1.55.0
+          npx playwright install --with-deps chromium
+      - name: Audit every page at 12 widths
+        run: node scripts/responsive-audit.mjs
+        env:
+          AUDIT_BASE: ${{ inputs.base }}
+          AUDIT_ONLY: ${{ inputs.only }}
+          AUDIT_STRICT: '1'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: responsive-audit
+          path: responsive-artifacts/
+          retention-days: 14
