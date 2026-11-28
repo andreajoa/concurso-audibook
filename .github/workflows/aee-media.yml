@@ -21,8 +21,8 @@ jobs:
       - run: python -m pip install -q pymupdf boto3
       - name: Baixar pacote
         run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/806110210 > b.zip
-          test "$(stat -c%s b.zip)" -eq 1900451 && mkdir v1 && unzip -q b.zip -d v1
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/806169900 > b.zip
+          test "$(stat -c%s b.zip)" -eq 1896573 && mkdir v1 && unzip -q b.zip -d v1
       - name: Montar PDF (Chrome headless) e conferir páginas vazias
         run: cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py
       - name: Guardar PDF no rascunho
@@ -47,15 +47,7 @@ jobs:
       max-parallel: 9
       matrix:
         include:
-          - { prefix: seduc-ma-professor-aee-2026, asset: 806110203, nome: resumo }
-          - { prefix: seduc-ma-professor-aee-2026, asset: 806110203, nome: 01-a-prova-e-o-maranhao }
-          - { prefix: seduc-ma-professor-aee-2026, asset: 806110203, nome: 02-portugues-matematica-e-informatica }
-          - { prefix: seduc-ma-professor-aee-2026, asset: 806110203, nome: 03-educacao-especial-inclusiva }
-          - { prefix: seduc-ma-professor-aee-2026, asset: 806110203, nome: 04-publico-alvo }
-          - { prefix: seduc-ma-professor-aee-2026, asset: 806110203, nome: 05-aee-e-praticas }
-          - { prefix: seduc-ma-professor-aee-2026, asset: 806110203, nome: 06-acessibilidade-curriculo-e-avaliacao }
-          - { prefix: seduc-ma-professor-aee-2026, asset: 806110203, nome: 07-legislacao-e-diversidade }
-          - { prefix: seduc-ma-professor-aee-2026, asset: 806110203, nome: 08-redacao-fcc }
+          - { prefix: seduc-ma-professor-aee-2026, asset: 806169901, nome: 07-legislacao-e-diversidade }
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
@@ -69,7 +61,7 @@ jobs:
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
           sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > tts.zip
-          test "$(stat -c%s tts.zip)" -eq 142217 && unzip -q tts.zip -d tts && test -s "tts/${{ matrix.nome }}.txt"
+          test "$(stat -c%s tts.zip)" -eq 142274 && unzip -q tts.zip -d tts && test -s "tts/${{ matrix.nome }}.txt"
       - name: Sintetizar, validar ritmo e enviar ao R2
         run: |
           python - <<'PY'
