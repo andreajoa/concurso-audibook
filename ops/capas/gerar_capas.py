@@ -348,6 +348,10 @@ SPEC = {
    completa=('PROFESSOR II', 'EDUCAÇÃO INFANTIL E ANOS INICIAIS', ['400 vagas • 2.289 questões comentadas', 'Específicos completos • PNE 2026 • LDB e ECA', 'Lei Orgânica e Município • Redação IBAM']),
    simulados=['2 simulados de 40 questões • 4 alternativas', '20 Específicos + 10 Português + 10 Legislação', 'gabarito comentado questão a questão'],
    terceiro=('REDAÇÃO IBAM E LEI SECA', ['25 a 30 linhas • critérios do edital', 'redações-modelo comentadas', 'LDB, ECA, LBI, PNE 2026 e Lei Orgânica'])),
+ 'sme-sao-joao-de-meriti-professor-ii-mediador-2026': dict(sim_t1='SIMULADOS', sigla='SÃO JOÃO DE MERITI', cobre='PREFEITURA DE SÃO JOÃO DE MERITI • RJ', ed='EDITAL Nº 01/2026 • IBAM', lomb=['SÃO JOÃO', 'DE MERITI', 'MEDIADOR'],
+   completa=('PROFESSOR II', 'MEDIADOR', ['100 vagas • 2.322 questões comentadas', 'Educação Especial • AEE • adaptações e DUA', 'Tecnologia assistiva • CAA, Libras e Braille']),
+   simulados=['2 simulados de 40 questões • 4 alternativas', '20 Específicos + 10 Português + 10 Legislação', 'gabarito comentado questão a questão'],
+   terceiro=('REDAÇÃO IBAM E LEI SECA', ['25 a 30 linhas • critérios do edital', 'Lei 12.764 • Lei 14.254 • Libras', 'Convenção da ONU • LBI • Decreto 12.686'])),
 }
 
 # Produtos avulsos de simulados: UMA capa no mesmo molde (capa-<slug>-3d.png), com os números do próprio produto.

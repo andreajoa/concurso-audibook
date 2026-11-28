@@ -9249,6 +9249,170 @@
       }
     ]
   },
+  "sme-sao-joao-de-meriti-professor-ii-mediador-2026": {
+    "slug": "sme-sao-joao-de-meriti-professor-ii-mediador-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público da Prefeitura Municipal de São João de Meriti (RJ) — Edital nº 01/2026 (IBAM): Professor II – Mediador (educação especial inclusiva)",
+    "examBoard": "IBAM (Instituto Brasileiro de Administração Municipal)",
+    "category": "Concursos públicos",
+    "name": "Apostila Prefeitura de São João de Meriti 2026 Professor II – Mediador (IBAM) em PDF + audiobook",
+    "shortName": "São João de Meriti — Professor II Mediador",
+    "edition": "Pós-edital · edição de 28/11/2026 · Edital nº 01/2026 (IBAM), publicado em 16/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos a Professor II – Mediador da Prefeitura de São João de Meriti (RJ): 100 vagas para apoiar a participação, a comunicação e a autonomia dos estudantes público da educação especial",
+    "currency": "brl",
+    "priceCents": 2790,
+    "stripePriceEnv": "STRIPE_PRICE_SME_SAO_JOAO_DE_MERITI_PROFESSOR_II_MEDIADOR_2026",
+    "description": "Apostila digital para Professor II – Mediador da Prefeitura de São João de Meriti (RJ), feita pelo Edital nº 01/2026 do IBAM (100 vagas, R$ 3.078,38, prova prevista para 24/01/2027). PDF de 1.777 páginas com 2.322 questões comentadas de quatro alternativas, no formato do IBAM, 2 simulados de 40 questões na proporção da prova (20 Específicos, 10 Português e 10 Legislação e Município), guia da redação de 25 a 30 linhas e lei seca. Conhecimentos Específicos de Educação Especial completos: conceito, evolução e tendências; inclusão da pessoa com deficiência; fundamentos e legislação (LBI, Convenção da ONU, Lei nº 12.764/2012, Lei nº 14.254/2021, Lei nº 10.436/2002, Decretos nº 12.686 e nº 12.773/2025); AEE e mediação escolar; estudo de caso, PAEE e PEI; adaptações curriculares e DUA; tecnologia assistiva, comunicação alternativa, Libras e Braille; transtornos, dificuldades de aprendizagem e altas habilidades; família e formação docente. Legislação Educacional atualizada (ECA, LDB, PNE 2026–2036, LC nº 220/2025, DCN e EJA 2025) e Conhecimentos Gerais do Município, com a Lei Orgânica. Audiobook incluso, em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.777 páginas, feito pelo Edital nº 01/2026 da Prefeitura de São João de Meriti (IBAM)",
+      "2.322 questões comentadas com quatro alternativas (A a D), no formato do IBAM",
+      "2 simulados de 40 questões na proporção da prova: 20 Específicos, 10 Português e 10 Legislação e Município",
+      "Educação Especial completa: história, fundamentos, AEE, mediação e adaptações",
+      "Tecnologia assistiva, comunicação alternativa, Libras e Braille",
+      "Legislação atualizada: Decretos 12.686 e 12.773/2025, Lei 12.764, Lei 14.254, Lei 10.436 e PNE 2026",
+      "Município: história, geografia, Ideb, estrutura da Prefeitura e Lei Orgânica",
+      "Audiobook incluso em 8 capítulos + resumo narrado",
+      "Pagamento único, sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/images/capa.png",
+      "pdfKey": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/docs/apostila-sme-sao-joao-de-meriti-professor-ii-mediador-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Sao_Joao_de_Meriti_Professor_II_Mediador.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - São João de Meriti Professor II Mediador",
+        "key": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_Sao_Joao_de_Meriti_Professor_II_Mediador.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso de São João de Meriti e a legislação educacional atualizada",
+          "key": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/audio/pt-br-v1/01-o-concurso-e-a-legislacao-educacional.mp3",
+          "downloadName": "01-o-concurso-e-a-legislacao-educacional.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "O Município de São João de Meriti e a Lei Orgânica",
+          "key": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/audio/pt-br-v1/02-o-municipio-de-sao-joao-de-meriti.mp3",
+          "downloadName": "02-o-municipio-de-sao-joao-de-meriti.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Educação especial: conceito, história, fundamentos e legislação",
+          "key": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/audio/pt-br-v1/03-educacao-especial-fundamentos-e-legislacao.mp3",
+          "downloadName": "03-educacao-especial-fundamentos-e-legislacao.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "AEE, mediação escolar, adaptações, tecnologia assistiva e comunicação alternativa",
+          "key": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/audio/pt-br-v1/04-aee-mediacao-e-tecnologia-assistiva.mp3",
+          "downloadName": "04-aee-mediacao-e-tecnologia-assistiva.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Transtornos, altas habilidades, família e formação docente",
+          "key": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/audio/pt-br-v1/05-transtornos-altas-habilidades-e-familia.mp3",
+          "downloadName": "05-transtornos-altas-habilidades-e-familia.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Português: leitura, discurso, coesão e sentido",
+          "key": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/audio/pt-br-v1/06-portugues-leitura-e-sentido.mp3",
+          "downloadName": "06-portugues-leitura-e-sentido.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Português: gramática aplicada ao texto",
+          "key": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/audio/pt-br-v1/07-portugues-gramatica.mp3",
+          "downloadName": "07-portugues-gramatica.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "A redação no padrão IBAM",
+          "key": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/audio/pt-br-v1/08-redacao-ibam.mp3",
+          "downloadName": "08-redacao-ibam.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-01-24",
+      "confirmed": false,
+      "source": "IBAM, Edital nº 01/2026 da Prefeitura de São João de Meriti (16/11/2026), item 7.3.1 — provas previstas para 24/01/2027; inscrições de 18/11 a 20/12/2026",
+      "sourceUrl": "https://www.ibam-concursos.org.br/documento/ed-sjm0126.pdf"
+    },
+    "seoTitle": "Apostila São João de Meriti 2026 Professor II Mediador PDF | Trilha",
+    "seoDescription": "Comprar apostila São João de Meriti 2026 Professor II Mediador (IBAM) em PDF: educação especial, AEE, Lei 12.764, redação, 2.322 questões e audiobook incluso.",
+    "storefront": {
+      "badge": "SÃO JOÃO DE MERITI 2026 • PROFESSOR II – MEDIADOR • IBAM",
+      "cover3d": "/assets/capa-sme-sao-joao-de-meriti-professor-ii-mediador-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "São João de Meriti: 100 vagas de Professor II – Mediador (R$ 3.078,38). Educação especial completa, AEE, tecnologia assistiva, legislação atualizada e 2.322 questões",
+      "shortTag": "São João de Meriti · Mediador",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.777 páginas: Educação Especial, Português, Legislação e Município"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 40 + 2.242 questões comentadas"
+        },
+        {
+          "titulo": "Redação IBAM e Lei Seca",
+          "detalhe": "Critérios do edital, redações-modelo e as leis do edital"
+        }
+      ],
+      "subheadline": "Professor II – Mediador · Banca IBAM · Prova prevista para 24/01/2027 (manhã)",
+      "comboCovers": [
+        "/assets/capa-sme-sao-joao-de-meriti-professor-ii-mediador-2026-simulados-3d.webp",
+        "/assets/capa-sme-sao-joao-de-meriti-professor-ii-mediador-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura Municipal de São João de Meriti (RJ) — Secretaria Municipal de Educação",
+        "cargo": "Professor II – Mediador (educação especial inclusiva)",
+        "salario": "R$ 3.078,38 (24h)",
+        "vagas": 100,
+        "taxa": "R$ 98,00",
+        "inscricoes": "18/11/2026 a 20/12/2026",
+        "requisito": "Formação do Professor II + especialização em Educação Inclusiva ou Especial ou formação continuada de 180 horas",
+        "url": "https://www.ibam-concursos.org.br/",
+        "paginas": 1777,
+        "questoes": 2322
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Professor II – Mediador de São João de Meriti?",
+        "a": "R$ 27,90 em pagamento único, com PDF de 1.777 páginas, 2.322 questões comentadas de quatro alternativas, 2 simulados de 40 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "q": "O que faz o Professor II – Mediador em São João de Meriti?",
+        "a": "Atua no apoio à participação, à comunicação, à interação, à autonomia e ao acesso às atividades pedagógicas dos estudantes que precisam de suporte, em articulação com o professor regente, a equipe pedagógica e o Atendimento Educacional Especializado (AEE), conforme o Anexo I do Edital nº 01/2026."
+      },
+      {
+        "q": "Qual a formação exigida para Professor II – Mediador?",
+        "a": "A mesma do Professor II (curso Normal de nível médio com habilitação para o magistério, licenciatura em Pedagogia ou Normal Superior) mais especialização em Educação Inclusiva ou Especial, de nível médio ou superior, ou formação continuada na área com no mínimo 180 horas. O vencimento é de R$ 3.078,38 para 24 horas semanais."
+      },
+      {
+        "q": "Como é a prova de Professor II – Mediador?",
+        "a": "São 40 questões de quatro alternativas (A a D): 20 de Conhecimentos Específicos de Educação Especial (3 pontos cada), 10 de Português (2 pontos cada) e 10 de Legislação Educacional e Conhecimentos Gerais do Município (1 ponto cada), mais redação de 25 a 30 linhas valendo 30 pontos. A prova está prevista para 24/01/2027, no turno da manhã."
+      },
+      {
+        "q": "Onde comprar a apostila em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ]
+  },
   "ministerio-saude-tecnico-analista-2026": {
     "slug": "ministerio-saude-tecnico-analista-2026",
     "active": true,
