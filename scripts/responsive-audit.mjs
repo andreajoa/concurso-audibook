@@ -121,6 +121,24 @@ function measure() {
       if (fs < 11 && r.width > 0) { tiny++; if (tinySamples.length < 3) tinySamples.push(sel(el) + ' ' + fs + 'px'); }
     }
   }
+  // rastreio: o elemento mais profundo cujo conteúdo (inclusive ::before/::after) passa da tela sem nada recortando
+  if (docOverflow > 1) {
+    const cands = [];
+    for (const el of all) {
+      const cs = getComputedStyle(el);
+      if (!visible(el, cs) || cs.position === 'fixed') continue;
+      const r = el.getBoundingClientRect();
+      if (r.width === 0) continue;
+      const ext = cs.overflowX === 'visible' ? r.left + el.scrollWidth : r.right;
+      if ((ext > vw + 1 || r.right > vw + 1) && !clippedBy(el) && !inFixed(el)) cands.push(el);
+    }
+    const cs2 = new Set(cands);
+    const deep = cands.filter((el) => ![...el.querySelectorAll('*')].some((d) => cs2.has(d)));
+    for (const el of deep.slice(0, 4)) {
+      const b = getComputedStyle(el, '::before'), a = getComputedStyle(el, '::after');
+      diag.unshift('DEEP ' + sel(el) + ` sw=${el.scrollWidth} cw=${el.clientWidth} r=${Math.round(el.getBoundingClientRect().right)}` + (b.content !== 'none' ? ` ::before(${b.position},w=${b.width},l=${b.left},r=${b.right})` : '') + (a.content !== 'none' ? ` ::after(${a.position},w=${a.width},l=${a.left},r=${a.right})` : ''));
+    }
+  }
   return { docOverflow, bodyOX, diag: docOverflow > 1 ? diag : [], offenders: outer.slice(0, 8), offenderCount: outer.length, scrollers: scrollers.slice(0, 8), tiny, tinySamples };
 }
 

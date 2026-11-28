@@ -3015,6 +3015,38 @@ for (const file of fs.readdirSync('public')) {
   headersSynced++;
 }
 
+// Tabelas responsivas (28/11/2026): tabelas com 3+ colunas recebem a classe "rt" e cada célula leva o nome
+// da coluna em data-label; no celular (portal-news.css) cada linha vira um bloco empilhado, sem rolagem lateral.
+// Vale para todas as páginas HTML publicadas, inclusive as escritas à mão (idempotente).
+let tabelasRotuladas = 0;
+(function rotularTabelas(dir) {
+  for (const nome of fs.readdirSync(dir, { withFileTypes: true })) {
+    const f = require('node:path').join(dir, nome.name);
+    if (nome.isDirectory()) { if (!['amostras', 'assets', 'node_modules'].includes(nome.name)) rotularTabelas(f); continue; }
+    if (!nome.name.endsWith('.html')) continue;
+    const antes = fs.readFileSync(f, 'utf8');
+    const depois = antes.replace(/<table\b([^>]*)>([\s\S]*?)<\/table>/g, (inteira, attrs, dentro) => {
+      if (/ac-cargos-table|tool-table/.test(attrs)) return inteira;
+      const head = dentro.match(/<thead>([\s\S]*?)<\/thead>/);
+      if (!head) return inteira;
+      const nomes = [...head[1].matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/g)].map(x => x[1].replace(/<[^>]+>/g, '').replace(/"/g, '&quot;').trim());
+      if (nomes.length < 3) return inteira;
+      const corpo = dentro.replace(/<(tbody|tfoot)>([\s\S]*?)<\/\1>/g, (bloco, tag, linhas) =>
+        `<${tag}>` + linhas.replace(/<tr\b([^>]*)>([\s\S]*?)<\/tr>/g, (_, trAttrs, celulas) => {
+          let i = 0;
+          return `<tr${trAttrs}>` + celulas.replace(/<(td|th)\b([^>]*)>/g, (cel, t, a) => {
+            const n = nomes[i++];
+            return n && !/data-label=/.test(a) ? `<${t}${a} data-label="${n}">` : cel;
+          }) + '</tr>';
+        }) + `</${tag}>`);
+      let novosAttrs = attrs;
+      if (!/\brt\b/.test(attrs)) novosAttrs = /\bclass="/.test(attrs) ? attrs.replace(/\bclass="/, 'class="rt ') : attrs + ' class="rt"';
+      return `<table${novosAttrs}>${corpo}</table>`;
+    });
+    if (depois !== antes) { fs.writeFileSync(f, depois); tabelasRotuladas++; }
+  }
+})('public');
+
 // Capas versionadas pelo conteúdo (?v=hash): a CDN guarda /assets por horas; sem isso uma capa nova só aparecia
 // depois que o cache expirava. Vale para todas as páginas HTML publicadas (idempotente: troca o ?v= antigo).
 let capasVersionadas = 0;

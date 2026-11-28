@@ -103,3 +103,17 @@ body.portal-news-ui{margin:0;background:var(--portal-bg);color:var(--portal-ink)
 }
 /* celular: nenhum texto abaixo de 11px */
 @media(max-width:480px){.portal-deadlines time small,.portal-news-image span,.portal-news-copy small,.portal-newsletter-card small,.portal-service-card header small,.portal-service-card header>a,.portal-mini-grid b,.portal-material-list b,.portal-material-list small,.portal-inner-copy>span,.portal-content-surface .key-facts dt,.portal-breaking-track,.portal-breaking strong{font-size:11px}}
+
+/* tabelas de 3+ colunas no celular: cada linha vira um bloco com o nome da coluna (data-label, gerado no build) */
+@media(max-width:520px){
+.portal-news-ui :is(.tabela-wrap,.table-wrap):has(table.rt){overflow:visible}
+.portal-news-ui table.rt,.portal-news-ui table.rt tbody,.portal-news-ui table.rt tfoot{display:block;width:100%;min-width:0}
+.portal-news-ui table.rt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.portal-news-ui table.rt tr{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;padding:12px 14px;border-bottom:1px solid #e6e9ee}
+.portal-news-ui table.rt tr>*{display:block;padding:0!important;border:0!important;white-space:normal!important;text-align:left;min-width:0;overflow-wrap:break-word}
+.portal-news-ui table.rt [data-label]::before{content:attr(data-label);display:block;font:700 11px/1.3 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#6b7d90;margin-bottom:2px}
+.portal-news-ui table.rt tr>:first-child{grid-column:1/-1;font-weight:700}
+.portal-news-ui table.rt tr>:first-child::before{display:none}
+.portal-news-ui table.rt tr>:empty{display:none}
+.portal-news-ui table.rt tr>:last-child:nth-child(even){grid-column:1/-1}
+}
