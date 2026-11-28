@@ -10217,5 +10217,173 @@
       "source": "IBAM - Concurso Público 01/2026 Prefeitura de Matão",
       "sourceUrl": "https://www.ibamsp-concursos.org.br/informacoes/204/"
     }
+  },
+  "guarda-civil-municipal-angra-dos-reis-2026": {
+    "slug": "guarda-civil-municipal-angra-dos-reis-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público da Prefeitura Municipal de Angra dos Reis (RJ) — Edital nº 01/2026 (IDIB): Guarda Civil Municipal",
+    "examBoard": "IDIB (Instituto de Desenvolvimento Institucional Brasileiro)",
+    "category": "Concursos públicos",
+    "name": "Apostila Guarda Civil Municipal de Angra dos Reis 2026 (GCM, IDIB) em PDF + audiobook",
+    "shortName": "Angra dos Reis — Guarda Civil Municipal",
+    "edition": "Pós-edital · edição de 28/11/2026 · Edital nº 01/2026 (IDIB), publicado em 18/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos a Guarda Civil Municipal da Prefeitura de Angra dos Reis (RJ): 200 vagas e 250 de cadastro de reserva, nível médio com CNH categoria AB",
+    "currency": "brl",
+    "priceCents": 3490,
+    "stripePriceEnv": "STRIPE_PRICE_GUARDA_CIVIL_MUNICIPAL_ANGRA_DOS_REIS_2026",
+    "description": "Apostila digital para Guarda Civil Municipal de Angra dos Reis (RJ), feita pelo Edital nº 01/2026 do IDIB (200 vagas + 250 de cadastro de reserva, R$ 3.872,27 + 30% de periculosidade, prova prevista para 24/01/2027). PDF de 1.693 páginas com 2.172 questões comentadas de cinco alternativas (A a E), no formato do IDIB, 2 simulados de 60 questões na proporção da prova (40 de Conhecimentos Gerais e 20 de Conhecimentos Específicos), guia da redação de 20 a 30 linhas com os critérios do edital e lei seca de todas as normas do Anexo II. Conhecimentos Específicos completos: Direitos Humanos (DUDH, Pacto de São José, Regras de Bangkok, Código de Conduta e Princípios Básicos da ONU, Portaria MJSP nº 855/2025), Direito Penal e Processual Penal (com feminicídio, vicaricídio e os crimes de 2026) e Legislação Extravagante: Estatuto Geral das Guardas, lei da GCMAR (Lei nº 2.872/2012, já com a Lei nº 4.049/2022), Estatuto do Desarmamento, Abuso de Autoridade, uso da força, Lei nº 9.099/1995, CTB e Resolução CONTRAN nº 996/2023, ECA e crimes ambientais. Direito Administrativo com o Regime Jurídico de Angra (Lei nº 412/1995) e Direito Constitucional com o setor nuclear (CNEN, ANSN, SIPRON, INB), o Livro Azul das Guardas e o Susp. Português, Raciocínio Lógico e Informática. Audiobook incluso, em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.693 páginas, feito pelo Edital nº 01/2026 da Prefeitura de Angra dos Reis (IDIB)",
+      "2.172 questões comentadas com cinco alternativas (A a E), no formato do IDIB",
+      "2 simulados de 60 questões na proporção da prova: 40 de Conhecimentos Gerais e 20 de Conhecimentos Específicos",
+      "Lei da GCMAR (Lei nº 2.872/2012) consolidada com a Lei nº 4.049/2022 e o Estatuto Geral das Guardas",
+      "Setor nuclear de Angra: CF, CNEN, ANSN, SIPRON, rejeitos radioativos e INB",
+      "Direitos Humanos, uso da força (Portaria MJSP nº 855/2025) e abordagem com fundada suspeita",
+      "Guia da redação IDIB (20 a 30 linhas) com redações-modelo",
+      "Audiobook incluso em 8 capítulos + resumo narrado",
+      "Pagamento único, sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "guarda-civil-municipal-angra-dos-reis-2026/images/capa.png",
+      "pdfKey": "guarda-civil-municipal-angra-dos-reis-2026/docs/apostila-guarda-civil-municipal-angra-dos-reis-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_GCM_Angra_dos_Reis_Guarda_Civil_Municipal.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - GCM Angra dos Reis",
+        "key": "guarda-civil-municipal-angra-dos-reis-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_GCM_Angra_dos_Reis.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso, o Estatuto das Guardas, a lei da GCMAR, armas, abuso de autoridade e Juizados",
+          "key": "guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/01-o-concurso-a-lei-da-gcmar-e-o-estatuto-das-guardas.mp3",
+          "downloadName": "01-o-concurso-a-lei-da-gcmar-e-o-estatuto-das-guardas.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Noções de Direitos Humanos",
+          "key": "guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/02-direitos-humanos.mp3",
+          "downloadName": "02-direitos-humanos.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Noções de Direito Penal e de Processo Penal",
+          "key": "guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/03-direito-penal-e-processual-penal.mp3",
+          "downloadName": "03-direito-penal-e-processual-penal.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Trânsito, ECA e crimes ambientais",
+          "key": "guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/04-transito-eca-e-crimes-ambientais.mp3",
+          "downloadName": "04-transito-eca-e-crimes-ambientais.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Direito Constitucional, setor nuclear e Livro Azul das Guardas",
+          "key": "guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/05-direito-constitucional.mp3",
+          "downloadName": "05-direito-constitucional.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Direito Administrativo e Informática",
+          "key": "guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/06-direito-administrativo-e-informatica.mp3",
+          "downloadName": "06-direito-administrativo-e-informatica.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Português: leitura, gêneros do serviço e redação IDIB",
+          "key": "guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/07-lingua-portuguesa-e-redacao.mp3",
+          "downloadName": "07-lingua-portuguesa-e-redacao.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Gramática, redação oficial e Raciocínio Lógico-Matemático",
+          "key": "guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/08-gramatica-e-raciocinio-logico.mp3",
+          "downloadName": "08-gramatica-e-raciocinio-logico.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-01-24",
+      "confirmed": false,
+      "source": "IDIB, Edital nº 01/2026 da Prefeitura de Angra dos Reis (18/11/2026), Anexo V — provas objetiva e de redação previstas para 24/01/2027 (tarde); inscrições de 18/11 a 21/12/2026",
+      "sourceUrl": "https://www.idib.org.br/"
+    },
+    "seoTitle": "Apostila Guarda Municipal Angra dos Reis 2026 GCM IDIB PDF | Trilha",
+    "seoDescription": "Comprar apostila Guarda Civil Municipal de Angra dos Reis 2026 (IDIB) em PDF: lei da GCMAR, setor nuclear, direitos humanos, 2.172 questões e audiobook incluso.",
+    "storefront": {
+      "badge": "ANGRA DOS REIS 2026 • GUARDA CIVIL MUNICIPAL • IDIB",
+      "cover3d": "/assets/capa-guarda-civil-municipal-angra-dos-reis-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Angra dos Reis: 200 vagas de Guarda Civil Municipal (R$ 3.872,27 + 30%). Lei da GCMAR, Estatuto das Guardas, setor nuclear, direitos humanos e 2.172 questões",
+      "shortTag": "Angra dos Reis · GCM",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.693 páginas: Específicos, Direito, Português, RLM e Informática"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 60 + 2.052 questões comentadas"
+        },
+        {
+          "titulo": "Redação IDIB e Lei Seca",
+          "detalhe": "Critérios do edital, redações-modelo e as leis do edital"
+        }
+      ],
+      "subheadline": "Guarda Civil Municipal · Banca IDIB · Prova prevista para 24/01/2027 (tarde)",
+      "comboCovers": [
+        "/assets/capa-guarda-civil-municipal-angra-dos-reis-2026-simulados-3d.webp",
+        "/assets/capa-guarda-civil-municipal-angra-dos-reis-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura Municipal de Angra dos Reis (RJ) — Secretaria de Segurança Pública",
+        "cargo": "Guarda Civil Municipal (GCMAR)",
+        "salario": "R$ 3.872,27 + 30% de periculosidade",
+        "vagas": 200,
+        "taxa": "R$ 133,00",
+        "inscricoes": "18/11/2026 a 21/12/2026",
+        "requisito": "Ensino médio completo e CNH categoria AB; altura mínima de 1,60 m (homens) e 1,55 m (mulheres)",
+        "url": "https://www.idib.org.br/",
+        "paginas": 1693,
+        "questoes": 2172
+      },
+      "area": "seguranca"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila da Guarda Civil Municipal de Angra dos Reis?",
+        "a": "R$ 34,90 em pagamento único, com PDF de 1.693 páginas, 2.172 questões comentadas de cinco alternativas, 2 simulados de 60 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "q": "Como é a prova do IDIB para Guarda Civil Municipal de Angra dos Reis?",
+        "a": "São 60 questões de cinco alternativas (A a E), em 5 horas junto com a redação: 10 de Língua Portuguesa, 5 de Raciocínio Lógico-Matemático, 20 de Noções de Direito Administrativo e Constitucional e 5 de Noções de Informática (peso 1), e 20 de Conhecimentos Específicos (peso 2), num total de 80 pontos. É preciso fazer 50% do total, ao menos 1 ponto em cada disciplina dos Conhecimentos Gerais e 2 pontos nos Específicos."
+      },
+      {
+        "q": "Quando é a prova e quais são as inscrições da GCM Angra dos Reis?",
+        "a": "As inscrições vão de 18/11 a 21/12/2026, pelo site do IDIB, com taxa de R$ 133,00. A prova objetiva e a redação estão previstas para 24/01/2027, no turno da tarde, em Angra dos Reis."
+      },
+      {
+        "q": "Quais são os requisitos e o salário do Guarda Civil Municipal de Angra dos Reis?",
+        "a": "Ensino médio completo, CNH categoria AB, idade mínima de 18 anos e altura mínima de 1,60 m para homens e 1,55 m para mulheres. O vencimento é de R$ 3.872,27, com adicional de periculosidade de 30%. São 200 vagas e 250 de cadastro de reserva."
+      },
+      {
+        "q": "A apostila traz a lei da Guarda Civil Municipal de Angra dos Reis?",
+        "a": "Sim. A Lei Municipal nº 2.872/2012 vem consolidada com as alterações da Lei nº 2.961/2012 e da Lei nº 4.049/2022 (subordinação à Secretaria de Segurança Pública, funções de trânsito, armamento, carga horária de 35 horas), com teoria, questões e o texto integral no caderno de lei seca."
+      },
+      {
+        "q": "A apostila cobre o setor nuclear e o Livro Azul das Guardas Municipais?",
+        "a": "Sim. O Módulo de Direito Constitucional explica as regras nucleares da Constituição e as Leis nº 4.118/1962, 7.781/1989, 10.308/2001, 12.731/2012 (SIPRON), 14.222/2021 (ANSN) e 14.514/2022, além das diretrizes do Livro Azul das Guardas Municipais e da Lei do Susp."
+      }
+    ]
   }
 }

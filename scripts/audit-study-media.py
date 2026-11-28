@@ -162,6 +162,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1777,
         'topics': ['são joão de meriti', 'mediador', 'tecnologia assistiva', 'gabarito', 'simulado'],
     },
+    'guarda-civil-municipal-angra-dos-reis-2026': {
+        'pages': 1693,
+        'topics': ['angra dos reis', 'guarda civil municipal', 'gcmar', 'gabarito', 'simulado'],
+    },
     'sme-sao-joao-de-meriti-professor-ii-2026': {
         'pages': 1738,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],

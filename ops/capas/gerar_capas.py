@@ -352,6 +352,10 @@ SPEC = {
    completa=('PROFESSOR II', 'MEDIADOR', ['100 vagas • 2.322 questões comentadas', 'Educação Especial • AEE • adaptações e DUA', 'Tecnologia assistiva • CAA, Libras e Braille']),
    simulados=['2 simulados de 40 questões • 4 alternativas', '20 Específicos + 10 Português + 10 Legislação', 'gabarito comentado questão a questão'],
    terceiro=('REDAÇÃO IBAM E LEI SECA', ['25 a 30 linhas • critérios do edital', 'Lei 12.764 • Lei 14.254 • Libras', 'Convenção da ONU • LBI • Decreto 12.686'])),
+ 'guarda-civil-municipal-angra-dos-reis-2026': dict(sim_t1='SIMULADOS', sigla='GCM ANGRA DOS REIS', cobre='PREFEITURA DE ANGRA DOS REIS • RJ', ed='EDITAL Nº 01/2026 • IDIB', lomb=['GCM', 'ANGRA DOS REIS', 'GUARDA CIVIL'],
+   completa=('GUARDA CIVIL', 'MUNICIPAL', ['200 vagas • 2.172 questões comentadas • 5 alternativas', 'Lei da GCMAR • Estatuto das Guardas • Setor nuclear', 'Direitos Humanos • Penal • CTB • ECA • Português • RLM']),
+   simulados=['2 simulados de 60 questões • 5 alternativas', '40 Conhecimentos Gerais + 20 Específicos', 'gabarito comentado questão a questão'],
+   terceiro=('REDAÇÃO IDIB E LEI SECA', ['20 a 30 linhas • critérios do edital', 'Lei 2.872/2012 • Lei 13.022 • Portaria 855', 'CF • CP • CPP • CTB • CONTRAN 996 • ECA'])),
 }
 
 # Produtos avulsos de simulados: UMA capa no mesmo molde (capa-<slug>-3d.png), com os números do próprio produto.
