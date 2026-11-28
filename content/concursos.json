@@ -994,5 +994,35 @@
   ],
   "resumo": "Concurso da Guarda Civil Municipal de Angra dos Reis (GCMAR) com 200 vagas imediatas (120 de ampla concorrência, 20 para pessoas com deficiência, 50 para pessoas negras, 6 para indígenas e 4 para quilombolas) e 250 de cadastro de reserva. Vencimento de R$ 3.872,27 mais 30% de periculosidade, nível médio com CNH categoria AB e taxa de R$ 133,00. Prova objetiva de 60 questões (A a E) e redação previstas para 24/01/2027, à tarde, seguidas de inspeção de saúde, TAF com natação, avaliação psicológica, investigação social e Curso de Formação de 524 horas.",
   "capturedAt": "2026-11-28"
+ },
+ {
+  "id": "rj-sao-goncalo-prefeitura-guarda-municipal-001-2026",
+  "orgao": "Prefeitura Municipal de São Gonçalo",
+  "municipio": "São Gonçalo",
+  "uf": "RJ",
+  "banca": "Instituto Selecon",
+  "edital": "Concurso Público – Edital nº 001/PMSG/2026 (Guarda Municipal Nível II)",
+  "status": "inscricoes_abertas",
+  "inscricaoInicio": "2026-09-28",
+  "inscricaoFim": "2026-12-15",
+  "dataProva": null,
+  "dataProvaConfirmada": false,
+  "vagas": 100,
+  "salarioMin": 3172.96,
+  "salarioMax": 3172.96,
+  "escolaridade": [
+   "medio"
+  ],
+  "cargos": [
+   "Guarda Municipal Nível II"
+  ],
+  "taxaInscricao": 95.18,
+  "sourceUrl": "https://selecon.selecao.net.br/informacoes/73/",
+  "editalUrl": "https://selecon.selecao.net.br/informacoes/73/",
+  "produtos": [
+   "guarda-municipal-sao-goncalo-2026"
+  ],
+  "resumo": "Concurso da Guarda Municipal de São Gonçalo com 100 vagas imediatas (95 de ampla concorrência e 5 para pessoas com deficiência) e cadastro de reserva de até 500. Vencimento inicial de R$ 3.172,96, nível médio com CNH categoria AB ou superior, idade de 18 a 35 anos e taxa de R$ 95,18. Prova objetiva de 80 questões (A a D), seguida de teste físico, avaliações médica e psicológica, pesquisa social e Curso de Formação. Em 23/11/2026, o cronograma foi suspenso por decisão judicial em ação civil pública da Defensoria Pública do RJ; as inscrições seguem até 15/12/2026 e as novas datas das etapas serão divulgadas.",
+  "capturedAt": "2026-11-28"
  }
 ]

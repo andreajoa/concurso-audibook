@@ -162,6 +162,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1777,
         'topics': ['são joão de meriti', 'mediador', 'tecnologia assistiva', 'gabarito', 'simulado'],
     },
+    'guarda-municipal-sao-goncalo-2026': {
+        'pages': 1755,
+        'topics': ['são gonçalo', 'guarda municipal', 'lei nº 1.625', 'gabarito', 'simulado'],
+    },
     'guarda-civil-municipal-angra-dos-reis-2026': {
         'pages': 1693,
         'topics': ['angra dos reis', 'guarda civil municipal', 'gcmar', 'gabarito', 'simulado'],
