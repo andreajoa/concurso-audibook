@@ -110,7 +110,7 @@ const organization = {
   alternateName: 'Trilha Aprova — Apostilas para Concursos Públicos',
   url: ORIGIN + '/',
   email: SUPPORT_EMAIL,
-  description: 'Editora digital independente de apostilas em PDF com audiobook grátis e questões comentadas para concursos públicos em todo o Brasil.',
+  description: 'Editora digital independente de apostilas em PDF com audiobook incluso e questões comentadas para concursos públicos em todo o Brasil.',
   logo: { '@type': 'ImageObject', '@id': ORIGIN + '/#logo', url: ORIGIN + '/assets/trilha-aprova-logo.webp', width: 180, height: 84, caption: 'Trilha Aprova' },
   image: { '@id': ORIGIN + '/#logo' },
   sameAs: [INSTAGRAM_URL],
@@ -401,7 +401,7 @@ const apostilaCard = (p, opts = {}) => {
     (k.salario || k.vagas ? `<div class="ac-row">${k.salario ? tile('💰', k.salario, 'salário', ' ac-money') : ''}${k.vagas ? tile('👥', k.vagas, 'vagas') : ''}</div>` : '') +
     '<p class="ac-divider"><span>📘 Apostila</span></p>' +
     `<div class="ac-row">${tile('📄', fmtInt(k.paginas || 0), 'páginas')}${tile('❓', fmtInt(k.questoes || 0), 'questões')}</div>` +
-    `<div class="ac-buy"><ul><li>${p.kind === 'curso' ? 'Curso + correção de redação' : '3 apostilas pelo preço de 1'}</li><li>+ Audiobook grátis</li><li>Acesso imediato</li></ul><span class="ac-price">${brl(p.priceCents)}</span></div>` +
+    `<div class="ac-buy"><ul><li>${p.kind === 'curso' ? 'Curso + correção de redação' : '3 cadernos em 1 PDF'}</li><li>+ Audiobook incluso</li><li>Acesso imediato</li></ul><span class="ac-price">${brl(p.priceCents)}</span></div>` +
     '<div class="ac-actions">' +
     (sample ? `<button type="button" class="ac-espiar" data-espiar="${sample}" data-titulo="${esc(p.shortName)}">👁 Espiar</button>` : `<a class="ac-espiar" href="${page}">👁 Espiar</a>`) +
     `<a class="ac-comprar" href="/comprar?produto=${p.slug}">⚡ Comprar</a></div>` +
@@ -733,7 +733,7 @@ for (const p of products) {
   const sf = p.storefront || {};
   const nCap = p.assets.chapters.length;
   const buyUrl = `/comprar?produto=${p.slug}`;
-  const PERK = p.kind === 'curso' ? 'Curso + Correção Trilha Aprova' : '3 apostilas pelo preço de 1';
+  const PERK = p.kind === 'curso' ? 'Curso + Correção Trilha Aprova' : '3 cadernos em 1 PDF';
   const sampleBase = `/amostras/${p.slug}`;
   const hasSample = fs.existsSync(`public${sampleBase}.pdf`);
   const hasAudioSample = fs.existsSync(`public${sampleBase}.mp3`);
@@ -782,12 +782,12 @@ for (const p of products) {
     : '';
   const hero = crumbs => '<section class="combo-hero"><div class="combo-hero-inner"><div class="combo-hero-copy">' + crumbs +
     `<span class="combo-kicker">${esc(sf.badge || p.shortName)}</span>` +
-    `<p class="combo-perks"><span>${PERK}</span><span>+ Audiobook GRÁTIS</span></p>` +
+    `<p class="combo-perks"><span>${PERK}</span><span>+ Audiobook incluso</span></p>` +
     `<h1>${esc(h1Text)}</h1>` +
     (hookText ? `<p class="combo-lead-hook">${esc(hookText)}</p>` : '') +
     `<p class="combo-sub">${esc(sf.subheadline || p.audience)}</p>` +
     `<ul class="combo-checks">${checks.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
-    `<div class="combo-price-row"><div><span class="combo-price-label">${p.kind === 'curso' ? 'Curso + correção + audiobook por' : '3 apostilas + audiobook por'}</span><span class="combo-price">${brl(p.priceCents)}</span><span class="combo-price-note">pagamento único · acesso imediato</span></div>` +
+    `<div class="combo-price-row"><div><span class="combo-price-label">${p.kind === 'curso' ? 'Curso + correção + audiobook por' : '3 cadernos + audiobook por'}</span><span class="combo-price">${brl(p.priceCents)}</span><span class="combo-price-note">pagamento único · acesso imediato</span></div>` +
     `<a class="combo-buy" href="${buyUrl}">Quero o combo completo</a></div>` +
     (hasSample ? `<a class="combo-sample-link" href="#amostra">Ver amostra grátis antes de comprar</a>` : '') +
     '<a class="combo-member-link" href="/membros">Membros do Clube Trilha Aprova têm 15% de desconto na 1ª compra →</a>' +
@@ -795,8 +795,8 @@ for (const p of products) {
     (examIso ? `<div class="combo-countdown" data-exam="${esc(examIso)}"><strong>Prova prevista para ${esc(examBr)}</strong> <span class="combo-days"></span> · comece hoje e chegue revisado.</div>` : '');
 
   const body =
-    `<section class="combo-section"><h2>${p.kind === 'curso' ? 'Curso, modelos e correção Trilha Aprova + audiobook grátis' : '3 apostilas pelo preço de 1 + audiobook grátis'}</h2>` +
-    (p.kind === 'curso' ? '<p class="combo-lead">O curso e os modelos vêm no PDF completo; a Correção Trilha Aprova abre na sua área de acesso. De bônus, o audiobook e o resumo em áudio.</p>' : '<p class="combo-lead">São 3 materiais de estudo, mais o audiobook e o resumo em áudio de bônus. Os 3 materiais vêm organizados dentro do PDF completo.</p>') +
+    `<section class="combo-section"><h2>${p.kind === 'curso' ? 'Curso, modelos e correção Trilha Aprova + audiobook incluso' : '3 cadernos em 1 PDF + audiobook incluso'}</h2>` +
+    (p.kind === 'curso' ? '<p class="combo-lead">O curso e os modelos vêm no PDF completo; a Correção Trilha Aprova abre na sua área de acesso. O audiobook e o resumo em áudio já estão incluídos no preço.</p>' : '<p class="combo-lead">Os 3 cadernos vêm organizados dentro de um único PDF. O audiobook e o resumo em áudio já estão incluídos no preço, sem cobrança extra.</p>') +
     '<div class="combo-grid">' +
     ordered.map((c, i) => `<article class="combo-card${i === 1 ? ' combo-card-main' : ''}"><span class="combo-num">${i + 1}</span><h3>${esc(c.titulo)}</h3><p>${esc(c.detalhe)}</p></article>`).join('') +
     `<article class="combo-card combo-card-bonus"><span class="combo-num">+</span><h3>Audiobook em ${nCap} capítulos</h3><p>Ouça no ônibus, na cozinha ou caminhando. Português brasileiro, com download.</p></article>` +
@@ -812,7 +812,7 @@ for (const p of products) {
     `<p class="combo-desc">${esc(p.description)}</p></section>` +
     `<section class="combo-section"><h2>Audiobook: os ${nCap} capítulos</h2><ol class="chapter-list">${p.assets.chapters.map(c => `<li><strong>${esc(c.title)}</strong>${c.subtitle ? `<p>${esc(c.subtitle)}</p>` : ''}</li>`).join('')}</ol></section>` +
     `<section class="combo-section"><h2>Este material serve para o meu concurso?</h2><p>${esc(fit)} Confira o conteúdo programático e as retificações no site oficial antes de comprar.</p></section>` +
-    `<section class="combo-pack"><p class="combo-perks combo-perks-dark"><span>${PERK}</span><span>+ Audiobook GRÁTIS</span></p><h2>O pacote completo</h2><ul class="combo-list">` +
+    `<section class="combo-pack"><p class="combo-perks combo-perks-dark"><span>${PERK}</span><span>+ Audiobook incluso</span></p><h2>O pacote completo</h2><ul class="combo-list">` +
     ordered.map((c, i) => `<li><strong>${i + 1}. ${esc(c.titulo)}</strong> — ${esc(c.detalhe)}</li>`).join('') +
     `<li>Audiobook em ${nCap} capítulos</li><li>Resumo em áudio</li><li>Acesso imediato após o pagamento, com download</li><li>7 dias para arrependimento, conforme o Código de Defesa do Consumidor</li></ul>` +
     `<p class="combo-pack-price">${brl(p.priceCents)}<small>pagamento único, sem assinatura</small></p>` +
@@ -985,7 +985,7 @@ renderPage({
   path: '/apostilas-para-concurso',
   title: 'Apostilas para Concursos Públicos em PDF e Audiobook',
   metaTitle: 'Comprar apostila para concurso em PDF com audiobook | Trilha Aprova',
-  description: `Comprar apostila para concurso público em PDF com audiobook grátis e questões comentadas. Pelo edital, a partir de ${brl(MIN_PRICE)} com acesso imediato.`,
+  description: `Comprar apostila para concurso público em PDF com audiobook incluso e questões comentadas. Pelo edital, a partir de ${brl(MIN_PRICE)} com acesso imediato.`,
   kicker: 'CATÁLOGO COMPLETO',
   lead: `A Trilha Aprova publica apostilas digitais para concursos públicos em todo o Brasil. Cada material reúne 3 cadernos no PDF completo, questões comentadas, resumo em áudio e audiobook em capítulos, a partir de ${brl(MIN_PRICE)} em pagamento único, sem assinatura.`,
   keyFacts: [
@@ -1044,7 +1044,7 @@ renderPage({
   keyFacts: [
     ['Bancas com hub dedicado', String(taxonomy.boardHubs.length)],
     ['Principais organizadoras', boardNamesSummary],
-    ['Formatos', 'PDF completo + questões comentadas + audiobook grátis'],
+    ['Formatos', 'PDF completo + questões comentadas + audiobook incluso'],
     ['Preço', `a partir de ${brl(MIN_PRICE)} — pagamento único`]
   ],
   body:
@@ -1130,7 +1130,7 @@ for (const hub of taxonomy.allHubs) {
     keyFacts: [
       ['Apostilas nesta seção', String(hub.items.length)],
       ['Preço', `a partir de ${brl(hubMinPrice)} — pagamento único`],
-      ['Formatos', 'PDF completo + questões comentadas + audiobook grátis'],
+      ['Formatos', 'PDF completo + questões comentadas + audiobook incluso'],
       ['Entrega', 'Digital e imediata em todo o Brasil']
     ],
     body: hubBody,
@@ -2046,7 +2046,7 @@ const homeFaq = [
 ];
 
 const homeTitle = 'Apostilas para Concursos Públicos em PDF e Audiobook | Trilha Aprova';
-const homeDescription = 'Compre apostilas digitais para concursos públicos em PDF com audiobook grátis e questões comentadas. Acesso imediato para todo o Brasil na Trilha Aprova.';
+const homeDescription = 'Compre apostilas digitais para concursos públicos em PDF com audiobook incluso e questões comentadas. Acesso imediato para todo o Brasil na Trilha Aprova.';
 const HOME_FEATURE_IMAGE = ORIGIN + '/assets/social/trilha-aprova.jpg';
 
 const homeNodes = [
@@ -2560,7 +2560,7 @@ const simHomeHtml = simulados.length ? (() => {
 home = home.replace(/<!-- simulados:start -->[\s\S]*?<!-- simulados:end -->/, '');
 /* Vitrine de capas no topo: carrega o H1 principal da página inicial acima da dobra. */
 const vitrineHtml = '<!-- vitrine-capas:start --><section class="ac-vitrine" aria-label="Apostilas disponíveis"><div class="ac-vitrine-in">' +
-  '<div class="ac-vitrine-t"><h1>Apostilas para Concursos Públicos em PDF e Audiobook</h1><span>3 apostilas pelo preço de 1 + audiobook grátis</span></div>' + carousel + '</div></section><!-- vitrine-capas:end -->';
+  '<div class="ac-vitrine-t"><h1>Apostilas para Concursos Públicos em PDF e Audiobook</h1><span>3 cadernos em 1 PDF + audiobook incluso</span></div>' + carousel + '</div></section><!-- vitrine-capas:end -->';
 home = home.replace(/<!-- vitrine-capas:start -->[\s\S]*?<!-- vitrine-capas:end -->/, '');
 home = home.replace('<!-- banners:start -->', vitrineHtml + '<!-- banners:start -->');
 home = home.replace('<!-- banners:end -->', '<!-- banners:end -->' + cargosHtml + simHomeHtml);
