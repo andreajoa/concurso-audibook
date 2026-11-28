@@ -158,6 +158,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1723,
         'topics': ['ministério da saúde', 'sus', 'lei nº 8.080', 'gabarito', 'simulado'],
     },
+    'sme-sao-joao-de-meriti-professor-ii-mediador-2026': {
+        'pages': 1777,
+        'topics': ['são joão de meriti', 'mediador', 'tecnologia assistiva', 'gabarito', 'simulado'],
+    },
     'sme-sao-joao-de-meriti-professor-ii-2026': {
         'pages': 1738,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],
