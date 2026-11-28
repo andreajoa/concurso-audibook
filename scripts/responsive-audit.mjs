@@ -118,7 +118,7 @@ function measure() {
       if (!visible(el, cs)) continue;
       const fs = parseFloat(cs.fontSize);
       const r = el.getBoundingClientRect();
-      if (fs < 11 && r.width > 0) { tiny++; if (tinySamples.length < 3) tinySamples.push(sel(el) + ' ' + fs + 'px'); }
+      if (fs > 0 && fs < 11 && r.width > 0) { tiny++; if (tinySamples.length < 3) tinySamples.push(sel(el) + ' ' + fs + 'px'); }
     }
   }
   // rastreio: o elemento mais profundo cujo conteúdo (inclusive ::before/::after) passa da tela sem nada recortando
