@@ -135,3 +135,18 @@
    duas linhas, a tabela cabe sozinha e a barra de rolagem nunca aparece. */
 @media(max-width:650px){.tool{padding:18px}.tool-table{font-size:14px}.tool-table th{white-space:normal;padding:6px 4px}.tool-table td{padding:6px 4px}.tool-table input[type=number]{max-width:56px}.tool-table input[type=text]{padding:10px 8px}.tool-table select{max-width:104px}.tool-verdict{font-size:16px}.caderno-barras li{grid-template-columns:1fr;gap:4px}.caderno-card-acoes .tool-button{flex:1 1 auto}.tool-assinatura form{gap:12px}.tool-assinatura input{flex:1 1 100%}.tool-assinatura .tool-button{width:100%}}
 @media print{.guide-header,.site-footer,.tool-actions,.tool-step,.tool-remove,.newsletter-invite{display:none!important}.tool{border:0;padding:0}.tool-output{border-top:0}}
+
+/* celular: linhas das tabelas empilhadas, sem rolagem lateral */
+@media(max-width:560px){
+.tool-scroll{overflow:visible}
+.tool-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tool-table,.tool-table tbody{display:block;width:100%}
+.tool-table tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(78px,1fr));gap:8px 10px;align-items:end;padding:12px 0;border-bottom:1px solid #e1e7ee}
+.tool-table td{display:block;padding:0;border:0;min-width:0}
+.tool-table td[data-label]::before{content:attr(data-label);display:block;font:600 12px/1.3 system-ui,sans-serif;color:#5b6e82;margin-bottom:4px}
+.tool-table:not(.tool-result) td:first-child{grid-column:1/-1}
+.tool-table input[type=number],.tool-table input[type=text],.tool-table select{width:100%;max-width:none;box-sizing:border-box}
+.tool-table td:last-child:not([data-label]){justify-self:end}
+.tool-result tr{grid-template-columns:1fr 1fr;align-items:start}
+.tool-result tr.is-risk{background:#fdf3f0}.tool-result tr.is-risk td{background:none}
+}

@@ -81,3 +81,5 @@ a.apostila-matao-cta:hover{background:#125180;color:#fff}
 .apostila-matao-cta:disabled{opacity:.65;cursor:not-allowed}
 .apostila-matao-info .apostila-matao-nota{font-size:13px;margin:12px 0 0}
 @media(max-width:700px){.apostila-matao{grid-template-columns:1fr;padding:20px;gap:12px}.apostila-matao-capa{max-width:175px;justify-self:center;max-height:228px}.apostila-matao-cta{width:100%}}
+/* celular: nenhum texto abaixo de 11px */
+@media(max-width:480px){.concurso-status{font-size:11px}}

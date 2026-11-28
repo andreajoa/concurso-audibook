@@ -13,3 +13,5 @@
 .format-benefit p{font-size:14px;line-height:1.65;color:#586678;margin:0;max-width:54ch}
 @media(max-width:900px){.format-stage.xp-format{grid-template-columns:1fr;gap:30px;padding:28px}.format-stage.xp-format .format-copy h2{max-width:none}}
 @media(max-width:480px){.format-stage.xp-format{padding:24px 20px;gap:28px}.format-benefit h3{font-size:24px}}
+/* celular: nenhum texto abaixo de 11px */
+@media(max-width:480px){.expand-panel .panel-kicker,.format-benefit .panel-kicker{font-size:11px}}

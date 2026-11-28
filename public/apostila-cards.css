@@ -53,18 +53,40 @@
 .ac-cargos{margin:34px auto;font-family:system-ui,-apple-system,sans-serif}
 .ac-cargos h2{font:400 clamp(26px,3.4vw,38px)/1.15 Georgia,serif;color:#08284f;margin:0 0 6px;padding-bottom:10px;border-bottom:3px solid #caa65a;display:inline-block}
 .ac-cargos-lead{color:#4a5b6e;margin:10px 0 16px}
-.ac-table-wrap{overflow-x:auto;border:1px solid #e3e8ee;border-radius:14px;background:#fff}
-.ac-table{width:100%;border-collapse:collapse;font-size:14px;min-width:860px}
-.ac-table th{background:#f5f7fa;text-align:left;padding:14px 16px;font:800 12px/1.2 system-ui;letter-spacing:.06em;text-transform:uppercase;color:#0b2342}
-.ac-table td{padding:14px 16px;border-top:1px solid #eef1f5;color:#334861;vertical-align:middle}
+.ac-table-wrap{overflow-x:auto;border:1px solid #e3e8ee;border-radius:14px;background:#fff;max-width:100%}
+.ac-table{width:100%;border-collapse:collapse;font-size:14px}
+.ac-table th{background:#f5f7fa;text-align:left;padding:14px 14px;font:800 12px/1.2 system-ui;letter-spacing:.06em;text-transform:uppercase;color:#0b2342}
+.ac-table td{padding:14px 14px;border-top:1px solid #eef1f5;color:#334861;vertical-align:middle;overflow-wrap:break-word}
 .ac-table tr:hover td{background:#fbf8f1}
 .ac-table td a{color:#0b2342;text-decoration:none}
 .ac-table td small{display:block;color:#7a8696;font-size:12px;margin-top:2px}
-.ac-sal{font-weight:800;color:#9a7428!important;white-space:nowrap}
-.ac-btns{white-space:nowrap}
-.ac-btns a{display:inline-block;margin:2px 4px 2px 0;padding:8px 12px;border-radius:999px;font:800 12px/1 system-ui;text-decoration:none!important}
+.ac-sal{font-weight:800;color:#9a7428!important}
+.ac-cargos-table .ac-cargo{min-width:170px;overflow-wrap:normal}
+.ac-cargos-table .ac-sal{min-width:120px}
+.ac-cargos-table .ac-insc-data{min-width:100px}
+.ac-cargos-table .ac-taxa{white-space:nowrap}
+.ac-cargos-table .ac-vagas{min-width:70px;max-width:150px}
+.ac-btns{width:1%}
+.ac-btns a{display:block;margin:3px 0;padding:9px 14px;border-radius:999px;font:800 12px/1 system-ui;text-align:center;white-space:nowrap;text-decoration:none!important}
 .ac-ler{background:#08284f;color:#fff!important}
 .ac-insc{background:#fff;color:#08284f!important;border:1.5px solid #caa65a}
+/* notebook pequeno, tablet e celular: cada cargo vira um cartão (nada escondido em rolagem lateral) */
+@media(max-width:1100px){
+.ac-cargos .ac-table-wrap{overflow:visible;border:0;background:none;border-radius:0}
+.ac-cargos-table,.ac-cargos-table tbody{display:block;width:100%}
+.ac-cargos-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ac-cargos-table tbody{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.ac-cargos-table tr{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1.3fr);gap:12px 14px;align-content:start;background:#fff;border:1px solid #e3e8ee;border-radius:14px;padding:16px;min-width:0}
+.ac-cargos-table tr:hover td{background:none}
+.ac-cargos-table td{display:block;padding:0;border:0;min-width:0!important;width:auto}
+.ac-cargos-table td[data-label]::before{content:attr(data-label);display:block;font:800 11px/1.2 system-ui;letter-spacing:.06em;text-transform:uppercase;color:#7a8696;margin-bottom:3px}
+.ac-cargos-table .ac-cargo,.ac-cargos-table .ac-sal,.ac-cargos-table .ac-req,.ac-cargos-table .ac-btns{grid-column:1/-1}
+.ac-cargos-table .ac-cargo strong{font-size:16px}
+.ac-cargos-table .ac-cargo{order:0}.ac-cargos-table .ac-vagas{order:1}.ac-cargos-table .ac-taxa{order:2}.ac-cargos-table .ac-insc-data{order:3}.ac-cargos-table .ac-sal{order:4}.ac-cargos-table .ac-req{order:5}.ac-cargos-table .ac-btns{order:6}
+.ac-cargos-table .ac-taxa,.ac-cargos-table .ac-vagas{white-space:normal}
+.ac-cargos-table .ac-btns{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
+.ac-cargos-table .ac-btns a{flex:1 1 140px;margin:0;padding:12px 14px;font-size:13px}
+}
 .ac-cargos-note{font-size:12px;color:#7a8696;margin-top:10px}
 /* paleta Trilha Aprova: azul-marinho + dourado */
 .ac-card{border-color:#e6dece}
@@ -181,3 +203,5 @@
 .hub-chips a:hover{background:#08284f;color:#fff!important;border-color:#08284f}
 .hub-chips a small,.hub-chip-active small{font:700 12px/1 system-ui,sans-serif;opacity:.75}
 .hub-chip-active{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:1px solid #08284f;background:#08284f;color:#fff;font:700 14px/1.2 system-ui,sans-serif}
+/* celular: nenhum texto abaixo de 11px */
+@media(max-width:480px){.ac-tile small,.ac-divider span,.ac-buy ul,.sim-tiles small{font-size:11px}}

@@ -343,3 +343,5 @@
   .catalog-product-card .catalog-card-cover{height:318px;padding:24px 18px;margin:18px 0 16px}
   .catalog-product-card .catalog-card-cover img{height:268px;max-height:268px}
 }
+/* celular: nenhum texto abaixo de 11px */
+@media(max-width:480px){.promo-eyebrow{font-size:11px}}

@@ -2539,10 +2539,10 @@ const comDados = products.filter(p => p.storefront.concurso && p.storefront.conc
 const cargosHtml = '<!-- cargos:start --><section class="ac-cargos shell" id="cargos-e-salarios" aria-labelledby="cargos-titulo">' +
   '<h2 id="cargos-titulo">Cargos, Vagas e Remunerações</h2>' +
   '<p class="ac-cargos-lead">Os concursos que têm apostila na Trilha Aprova. Confira salário, vagas, taxa e prazo, e confirme sempre no edital oficial.</p>' +
-  '<div class="ac-table-wrap"><table class="ac-table"><thead><tr><th>Cargo</th><th>Vagas</th><th>Remuneração</th><th>Inscrições</th><th>Taxa</th><th>Requisito</th><th></th></tr></thead><tbody>' +
+  '<div class="ac-table-wrap"><table class="ac-table ac-cargos-table"><thead><tr><th>Cargo</th><th>Vagas</th><th>Remuneração</th><th>Inscrições</th><th>Taxa</th><th>Requisito</th><th></th></tr></thead><tbody>' +
   comDados.map(p => { const k = p.storefront.concurso; return '<tr>' +
-    `<td><a href="/apostilas/${p.slug}"><strong>${esc(k.cargo)}</strong></a><small>${esc(k.local)}${p.examBoard ? ' · ' + esc(p.examBoard) : ''}</small></td>` +
-    `<td>${esc(k.vagas || '—')}</td><td class="ac-sal">${esc(k.salario)}</td><td>${esc(k.inscricoes || '—')}</td><td>${esc(k.taxa || 'ver edital')}</td><td>${esc(k.requisito || '—')}</td>` +
+    `<td class="ac-cargo"><a href="/apostilas/${p.slug}"><strong>${esc(k.cargo)}</strong></a><small>${esc(k.local)}${p.examBoard ? ' · ' + esc(p.examBoard) : ''}</small></td>` +
+    `<td class="ac-vagas" data-label="Vagas">${esc(k.vagas || '—')}</td><td class="ac-sal" data-label="Remuneração">${esc(k.salario)}</td><td class="ac-insc-data" data-label="Inscrições">${esc(k.inscricoes || '—')}</td><td class="ac-taxa" data-label="Taxa">${esc(k.taxa || 'ver edital')}</td><td class="ac-req" data-label="Requisito">${esc(k.requisito || '—')}</td>` +
     `<td class="ac-btns"><a class="ac-ler" href="/apostilas/${p.slug}">Ler mais</a>${k.url && !/encerrad/i.test(k.inscricoes || '') ? `<a class="ac-insc" href="${esc(k.url)}" target="_blank" rel="noopener nofollow">Fazer inscrição ↗</a>` : ''}</td></tr>`; }).join('') +
   '</tbody></table></div><p class="ac-cargos-note">Dados conferidos em sites de notícias e editais em ' + esc(BUILD_DATE) + '. Valores e datas podem mudar com retificações: o edital oficial é sempre a referência.</p></section><!-- cargos:end -->';
 home = home.replace(/<!-- cargos:start -->[\s\S]*?<!-- cargos:end -->/, '');
@@ -3014,6 +3014,38 @@ for (const file of fs.readdirSync('public')) {
   fs.writeFileSync(full, novo);
   headersSynced++;
 }
+
+// Tabelas responsivas (28/11/2026): tabelas com 3+ colunas recebem a classe "rt" e cada célula leva o nome
+// da coluna em data-label; no celular (portal-news.css) cada linha vira um bloco empilhado, sem rolagem lateral.
+// Vale para todas as páginas HTML publicadas, inclusive as escritas à mão (idempotente).
+let tabelasRotuladas = 0;
+(function rotularTabelas(dir) {
+  for (const nome of fs.readdirSync(dir, { withFileTypes: true })) {
+    const f = require('node:path').join(dir, nome.name);
+    if (nome.isDirectory()) { if (!['amostras', 'assets', 'node_modules'].includes(nome.name)) rotularTabelas(f); continue; }
+    if (!nome.name.endsWith('.html')) continue;
+    const antes = fs.readFileSync(f, 'utf8');
+    const depois = antes.replace(/<table\b([^>]*)>([\s\S]*?)<\/table>/g, (inteira, attrs, dentro) => {
+      if (/ac-cargos-table|tool-table/.test(attrs)) return inteira;
+      const head = dentro.match(/<thead>([\s\S]*?)<\/thead>/);
+      if (!head) return inteira;
+      const nomes = [...head[1].matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/g)].map(x => x[1].replace(/<[^>]+>/g, '').replace(/"/g, '&quot;').trim());
+      if (nomes.length < 3) return inteira;
+      const corpo = dentro.replace(/<(tbody|tfoot)>([\s\S]*?)<\/\1>/g, (bloco, tag, linhas) =>
+        `<${tag}>` + linhas.replace(/<tr\b([^>]*)>([\s\S]*?)<\/tr>/g, (_, trAttrs, celulas) => {
+          let i = 0;
+          return `<tr${trAttrs}>` + celulas.replace(/<(td|th)\b([^>]*)>/g, (cel, t, a) => {
+            const n = nomes[i++];
+            return n && !/data-label=/.test(a) ? `<${t}${a} data-label="${n}">` : cel;
+          }) + '</tr>';
+        }) + `</${tag}>`);
+      let novosAttrs = attrs;
+      if (!/\brt\b/.test(attrs)) novosAttrs = /\bclass="/.test(attrs) ? attrs.replace(/\bclass="/, 'class="rt ') : attrs + ' class="rt"';
+      return `<table${novosAttrs}>${corpo}</table>`;
+    });
+    if (depois !== antes) { fs.writeFileSync(f, depois); tabelasRotuladas++; }
+  }
+})('public');
 
 // Capas versionadas pelo conteúdo (?v=hash): a CDN guarda /assets por horas; sem isso uma capa nova só aparecia
 // depois que o cache expirava. Vale para todas as páginas HTML publicadas (idempotente: troca o ?v= antigo).
