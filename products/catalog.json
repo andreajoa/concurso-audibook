@@ -10385,5 +10385,163 @@
         "a": "Sim. O Módulo de Direito Constitucional explica as regras nucleares da Constituição e as Leis nº 4.118/1962, 7.781/1989, 10.308/2001, 12.731/2012 (SIPRON), 14.222/2021 (ANSN) e 14.514/2022, além das diretrizes do Livro Azul das Guardas Municipais e da Lei do Susp."
       }
     ]
+  },
+  "guarda-municipal-sao-goncalo-2026": {
+    "slug": "guarda-municipal-sao-goncalo-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público da Prefeitura Municipal de São Gonçalo (RJ) — Edital nº 001/PMSG/2026 (Instituto Selecon): Guarda Municipal Nível II",
+    "examBoard": "Instituto Selecon (Instituto Nacional de Seleções e Concursos)",
+    "category": "Concursos públicos",
+    "name": "Apostila Guarda Municipal de São Gonçalo 2026 (GCM, Selecon) em PDF + audiobook",
+    "shortName": "São Gonçalo — Guarda Municipal",
+    "edition": "Pós-edital · edição de 28/11/2026 · Edital nº 001/PMSG/2026 (Instituto Selecon), consolidado em 18/11/2026, com o comunicado de 23/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos a Guarda Municipal Nível II da Prefeitura de São Gonçalo (RJ): 100 vagas e cadastro de reserva de até 500, nível médio com CNH categoria AB ou superior",
+    "currency": "brl",
+    "priceCents": 4890,
+    "stripePriceEnv": "STRIPE_PRICE_GUARDA_MUNICIPAL_SAO_GONCALO_2026",
+    "description": "Apostila digital para Guarda Municipal Nível II da Prefeitura de São Gonçalo (RJ), feita pelo Edital nº 001/PMSG/2026 do Instituto Selecon (100 vagas + cadastro de reserva de até 500, vencimento inicial de R$ 3.172,96). PDF de 1.755 páginas com 2.359 questões comentadas de quatro alternativas (A a D), no formato do Selecon, 2 simulados de 80 questões na proporção da prova e caderno de lei seca. Conhecimentos Específicos completos (peso 2, 40 dos 100 pontos): Estatuto da Guarda Municipal de São Gonçalo (Lei nº 1.625/2026), Estatuto dos Servidores de São Gonçalo (Lei nº 1.416/2022), Estatuto Geral das Guardas (Lei nº 13.022/2014) e Susp (Lei nº 13.675/2018), com as duas leis municipais na íntegra. Noções de Direito Constitucional (com a Constituição do Estado do RJ, art. 77), Administrativo, Penal e Processual Penal; Legislação Extravagante (hediondos, abuso de autoridade, tortura, ECA, desarmamento, crimes ambientais, Maria da Penha, drogas, organizações criminosas, lavagem e CTB); Língua Portuguesa e Informática (Windows, Linux, Word e Writer, Excel e Calc, PowerPoint e Impress, redes e segurança). Situação do concurso atualizada: cronograma suspenso por decisão judicial em 23/11/2026, com novas datas a divulgar. Audiobook incluso, em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.755 páginas, feito pelo Edital nº 001/PMSG/2026 da Prefeitura de São Gonçalo (Instituto Selecon)",
+      "2.359 questões comentadas com quatro alternativas (A a D), no formato do Selecon",
+      "2 simulados de 80 questões na proporção da prova: Português, Direito, Legislação Extravagante, Específicos e Informática",
+      "Leis Municipais nº 1.625/2026 (Estatuto da Guarda) e nº 1.416/2022 (Estatuto dos Servidores) explicadas e na íntegra",
+      "Estatuto Geral das Guardas, Susp e as decisões do STF sobre as guardas municipais",
+      "Constituição do RJ (art. 77), Direito Penal, Processo Penal e Legislação Extravagante",
+      "Audiobook incluso em 8 capítulos + resumo narrado",
+      "Pagamento único, sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "guarda-municipal-sao-goncalo-2026/images/capa.png",
+      "pdfKey": "guarda-municipal-sao-goncalo-2026/docs/apostila-guarda-municipal-sao-goncalo-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_GCM_Sao_Goncalo_Guarda_Municipal.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - GCM São Gonçalo",
+        "key": "guarda-municipal-sao-goncalo-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_GCM_Sao_Goncalo.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso, o Estatuto Geral das Guardas, o Susp e os estatutos de São Gonçalo",
+          "key": "guarda-municipal-sao-goncalo-2026/audio/pt-br-v1/01-o-concurso-e-os-estatutos-de-sao-goncalo.mp3",
+          "downloadName": "01-o-concurso-e-os-estatutos-de-sao-goncalo.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Legislação Extravagante e leis penais especiais",
+          "key": "guarda-municipal-sao-goncalo-2026/audio/pt-br-v1/02-legislacao-extravagante.mp3",
+          "downloadName": "02-legislacao-extravagante.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Noções de Direito Penal",
+          "key": "guarda-municipal-sao-goncalo-2026/audio/pt-br-v1/03-direito-penal.mp3",
+          "downloadName": "03-direito-penal.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Noções de Direito Processual Penal e Juizados Especiais Criminais",
+          "key": "guarda-municipal-sao-goncalo-2026/audio/pt-br-v1/04-processo-penal-e-juizados.mp3",
+          "downloadName": "04-processo-penal-e-juizados.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Noções de Direito Constitucional",
+          "key": "guarda-municipal-sao-goncalo-2026/audio/pt-br-v1/05-direito-constitucional.mp3",
+          "downloadName": "05-direito-constitucional.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Noções de Direito Administrativo",
+          "key": "guarda-municipal-sao-goncalo-2026/audio/pt-br-v1/06-direito-administrativo.mp3",
+          "downloadName": "06-direito-administrativo.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Língua Portuguesa: leitura, gêneros, gramática e correspondência oficial",
+          "key": "guarda-municipal-sao-goncalo-2026/audio/pt-br-v1/07-lingua-portuguesa.mp3",
+          "downloadName": "07-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Informática",
+          "key": "guarda-municipal-sao-goncalo-2026/audio/pt-br-v1/08-informatica.mp3",
+          "downloadName": "08-informatica.mp3"
+        }
+      ]
+    },
+    "exam": null,
+    "seoTitle": "Apostila Guarda Municipal São Gonçalo 2026 GCM Selecon PDF | Trilha",
+    "seoDescription": "Comprar apostila Guarda Municipal de São Gonçalo 2026 (Selecon) em PDF: Leis 1.625/2026 e 1.416/2022, 2.359 questões A a D e audiobook incluso.",
+    "storefront": {
+      "badge": "SÃO GONÇALO 2026 • GUARDA MUNICIPAL • SELECON",
+      "cover3d": "/assets/capa-guarda-municipal-sao-goncalo-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "São Gonçalo: 100 vagas de Guarda Municipal (R$ 3.172,96). Estatuto da Guarda (Lei 1.625/2026), Estatuto dos Servidores, Estatuto das Guardas e 2.359 questões",
+      "shortTag": "São Gonçalo · GCM",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.755 páginas: Específicos, Direito, Legislação Extravagante, Português e Informática"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 + 2.199 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "Leis 1.625/2026 e 1.416/2022 na íntegra e as leis do edital"
+        }
+      ],
+      "subheadline": "Guarda Municipal Nível II · Banca Instituto Selecon · Cronograma suspenso pela Justiça; nova data da prova a divulgar",
+      "comboCovers": [
+        "/assets/capa-guarda-municipal-sao-goncalo-2026-simulados-3d.webp",
+        "/assets/capa-guarda-municipal-sao-goncalo-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura Municipal de São Gonçalo (RJ) — Secretaria Municipal de Ordem Pública",
+        "cargo": "Guarda Municipal Nível II",
+        "salario": "R$ 3.172,96",
+        "vagas": 100,
+        "taxa": "R$ 95,18",
+        "inscricoes": "28/09/2026 a 15/12/2026",
+        "requisito": "Ensino médio completo e CNH categoria AB ou superior; 18 a 35 anos; altura mínima de 1,60 m (homens) e 1,55 m (mulheres)",
+        "url": "https://selecon.selecao.net.br/informacoes/73/",
+        "paginas": 1755,
+        "questoes": 2359
+      },
+      "area": "seguranca"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila da Guarda Municipal de São Gonçalo?",
+        "a": "R$ 48,90 em pagamento único, com PDF de 1.755 páginas, 2.359 questões comentadas de quatro alternativas, 2 simulados de 80 questões, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "q": "Como é a prova do Selecon para Guarda Municipal de São Gonçalo?",
+        "a": "São 80 questões de quatro alternativas (A a D), em 4 horas: 15 de Língua Portuguesa, 20 de Noções de Direito, 15 de Legislação Extravagante, 20 de Conhecimentos Específicos (peso 2) e 10 de Informática, num total de 100 pontos. É preciso fazer pelo menos 50 pontos e não zerar nenhuma disciplina. Não há redação."
+      },
+      {
+        "q": "O concurso da Guarda Municipal de São Gonçalo foi suspenso?",
+        "a": "Em 23/11/2026, a Prefeitura e o Instituto Selecon comunicaram a suspensão do cronograma, por decisão judicial em ação civil pública da Defensoria Pública do RJ, e a prorrogação das inscrições. O concurso não foi cancelado, as inscrições feitas continuam válidas e as novas datas serão divulgadas. A apostila traz a situação atualizada no Módulo 0."
+      },
+      {
+        "q": "Quais são os requisitos e o salário do Guarda Municipal de São Gonçalo?",
+        "a": "Ensino médio completo, CNH categoria AB ou superior, idade de 18 a 35 anos, 11 meses e 29 dias (aferida em 28/09/2026) e altura mínima de 1,60 m para homens e 1,55 m para mulheres. O vencimento inicial é de R$ 3.172,96. São 100 vagas imediatas e cadastro de reserva de até 500."
+      },
+      {
+        "q": "A apostila traz o Estatuto da Guarda Municipal de São Gonçalo?",
+        "a": "Sim. A Lei Municipal nº 1.625/2026 e a Lei Municipal nº 1.416/2022 têm teoria artigo por artigo, mais de 500 questões de Conhecimentos Específicos e o texto integral no caderno de lei seca, já com as alterações que a Lei nº 1.625 fez no Estatuto dos Servidores."
+      }
+    ]
   }
 }
