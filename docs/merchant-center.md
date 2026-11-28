@@ -32,3 +32,18 @@ O feed é montado para as **listagens gratuitas**. PDF conta como e-book, e o Go
 - Frete "Entrega digital": grátis, 0–0 dias, todos os produtos.
 - Devolução "Standard for Brazil": `/cancelamentos`, 7 dias (CDC art. 49), sem troca.
 - Suporte: `/contato` e `suporte@concursotrilhaaprova.online`.
+
+## Deturpação (misrepresentation) — situação em 28/11/2026
+
+A conta segue com o problema de nível de conta "Misrepresentation" (todos os produtos fora do Brasil). O botão **"I disagree with the issue"** fica desativado com a mensagem *"Verify your info before you request a review"*: o Google exige **verificação de identidade do titular do login** (selfie em vídeo pelo celular ou foto de documento oficial), em `accounts.google.com/uplevelingstep`. Só o titular pode fazer; nenhuma mudança no site libera esse botão.
+
+O que o site corrigiu para a revisão (o Google compara a página de destino com o feed):
+
+- "3 apostilas pelo preço de 1" virou **"3 cadernos em 1 PDF"**: não existe apostila avulsa, então "preço de 1" era um preço de referência inexistente, e a própria página dizia que os 3 vêm no mesmo PDF.
+- "Audiobook GRÁTIS" virou **"Audiobook incluso"**: o áudio faz parte do preço.
+- "Curso Preparatório Completo **no Papel**" (SME-SP PEIF e DETRAN-SP) virou **"em PDF"**.
+- Descrições com contagens de páginas contraditórias (Matão: "49 páginas… edição ampliada com 595"; PEIF: "220… 770") ficaram com o número real do PDF vendido.
+
+`tests/merchant-feed.test.cjs` agora também lê a página de destino de cada item do feed e barra o deploy se voltar "pelo preço de 1", "audiobook grátis" ou "completo no papel".
+
+Ordem depois do deploy: titular faz a verificação de identidade → Merchant Center → Products → "Setup and policy issues" → Misrepresentation → **I disagree with the issue** (é a única contestação; só usar depois do deploy deste PR estar no ar).

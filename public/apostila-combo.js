@@ -29,7 +29,7 @@
       var buy = document.querySelector('.combo-buy'); if (buy) pop.querySelector('a').href = buy.getAttribute('href');
     }
     pop.querySelector('h3').textContent = el.getAttribute('data-capa-titulo');
-    pop.querySelector('p').textContent = el.getAttribute('data-capa-detalhe') + ' — incluído no combo, junto com o audiobook grátis.';
+    pop.querySelector('p').textContent = el.getAttribute('data-capa-detalhe') + ' — incluído no combo, junto com o audiobook incluso no preço.';
     if (pop.showModal) pop.showModal();
   }
   document.addEventListener('click', function (e) { var el = e.target.closest && e.target.closest('[data-capa-titulo]'); if (el) show(el); });

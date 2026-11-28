@@ -148,3 +148,22 @@ test('o Google consegue ler produtos, imagens, checkout e políticas', () => {
   for (const pagina of ['cancelamentos', 'entrega-e-acesso', 'termos', 'privacidade', 'contato', 'sobre'])
     assert.ok(fs.existsSync(path.join(ROOT, 'public', pagina + '.html')), `política obrigatória ausente: /${pagina}`);
 });
+
+// Deturpação (28/11/2026): o Google compara a página de destino com o feed. A
+// página não pode prometer "3 apostilas pelo preço de 1" (preço de referência
+// que não existe: os 3 cadernos vêm no mesmo PDF), chamar de "grátis" o
+// audiobook que já está no preço, nem dizer "no papel" num produto em PDF.
+const LANDING_MISLEADING = /pelo\s+pre[çc]o\s+de\s+(1|um|uma)\b|audiobook\s+gr[áa]tis|gr[áa]tis\s*(\+|e)?\s*audiobook|completo\s+no\s+papel/i;
+
+test('a página de destino de cada produto não traz oferta enganosa', () => {
+  for (const item of readItems()) {
+    const id = field(item, 'id');
+    const rel = new URL(field(item, 'link')).pathname.replace(/^\//, '');
+    const file = path.join(ROOT, 'public', `${rel}.html`);
+    assert.ok(fs.existsSync(file), `${id}: página de destino ${rel}.html não existe`);
+    const text = decode(fs.readFileSync(file, 'utf8')
+      .replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
+    const hit = LANDING_MISLEADING.exec(text);
+    assert.equal(hit, null, `${id}: a página diz "${hit && hit[0]}", que o Google trata como deturpação`);
+  }
+});

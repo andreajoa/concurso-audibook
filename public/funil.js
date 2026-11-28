@@ -17,7 +17,7 @@
     host.innerHTML = '<div class="funil-in"><img alt="Capa da apostila ' + o.shortName + '" src="' + o.cover + '"><div>' +
       '<span class="funil-tag">' + (down ? 'ÚLTIMA CHANCE · ' + o.percent + '% DE DESCONTO' : 'OFERTA SÓ NESTA PÁGINA · ' + o.percent + '% DE DESCONTO') + '</span>' +
       '<h2>' + (down ? 'Tudo bem — que tal por um preço ainda menor?' : 'Já que você vai sair de casa para a prova, aproveite e leve também:') + '</h2>' +
-      '<p><b>' + o.shortName + '</b> — combo com 3 apostilas + audiobook grátis, liberado na mesma área de acesso.</p>' +
+      '<p><b>' + o.shortName + '</b> — combo com 3 cadernos em PDF + audiobook incluso, liberado na mesma área de acesso.</p>' +
       '<div class="funil-price">' + brl(o.priceCents) + '</div>' +
       '<div class="funil-actions"><button type="button" class="funil-yes">' + (d.oneClick ? 'Sim, quero! Cobrar no cartão final ' + d.card.last4 : 'Sim, quero esta oferta') + '</button>' +
       '<button type="button" class="funil-no">' + (down ? 'Não, obrigado' : 'Não, obrigado') + '</button></div><div class="funil-msg" role="status"></div></div></div>';
