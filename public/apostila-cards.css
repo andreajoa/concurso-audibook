@@ -64,7 +64,8 @@
 .ac-cargos-table .ac-cargo{min-width:170px;overflow-wrap:normal}
 .ac-cargos-table .ac-sal{min-width:120px}
 .ac-cargos-table .ac-insc-data{min-width:100px}
-.ac-cargos-table .ac-taxa,.ac-cargos-table .ac-vagas{white-space:nowrap}
+.ac-cargos-table .ac-taxa{white-space:nowrap}
+.ac-cargos-table .ac-vagas{min-width:70px;max-width:150px}
 .ac-btns{width:1%}
 .ac-btns a{display:block;margin:3px 0;padding:9px 14px;border-radius:999px;font:800 12px/1 system-ui;text-align:center;white-space:nowrap;text-decoration:none!important}
 .ac-ler{background:#08284f;color:#fff!important}
