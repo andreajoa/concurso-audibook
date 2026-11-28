@@ -101,3 +101,5 @@ body.portal-news-ui{margin:0;background:var(--portal-bg);color:var(--portal-ink)
   .portal-login>span{grid-row:auto;font-size:20px}
   .portal-login small{display:none}
 }
+/* celular: nenhum texto abaixo de 11px */
+@media(max-width:480px){.portal-deadlines time small,.portal-news-image span,.portal-news-copy small,.portal-newsletter-card small,.portal-service-card header small,.portal-service-card header>a,.portal-mini-grid b,.portal-material-list b,.portal-material-list small,.portal-inner-copy>span,.portal-content-surface .key-facts dt,.portal-breaking-track,.portal-breaking strong{font-size:11px}}

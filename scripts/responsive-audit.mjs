@@ -82,6 +82,7 @@ function measure() {
   const docOverflow = Math.max(doc.scrollWidth, document.body.scrollWidth) - vw;
   const bodyOX = getComputedStyle(document.body).overflowX + '/' + getComputedStyle(doc).overflowX;
   const offenders = [];
+  const diag = [];
   const scrollers = [];
   const all = document.body.querySelectorAll('*');
   for (const el of all) {
@@ -96,6 +97,8 @@ function measure() {
     }
     if (r.right > vw + 1 || r.left < -1) {
       if (el.closest('svg') && el.tagName.toLowerCase() !== 'svg') continue;
+      if (r.right < -500 || r.left > vw + 500 || el.closest('[aria-hidden="true"],.form-trap,.visually-hidden,.sr-only')) continue; // armadilha anti-robô / leitor de tela
+      if (diag.length < 6 && r.right > vw + 1) diag.push(sel(el) + ` [${Math.round(r.left)}..${Math.round(r.right)}]` + (inFixed(el) ? ' fixed' : '') + (clippedBy(el) ? ' clip:' + sel(clippedBy(el)).split(' > ').pop() : ''));
       const clip = clippedBy(el);
       if (clip) continue; // o pai já recorta/rola: reportado como scroller se for o caso
       if (inFixed(el)) continue;
@@ -118,7 +121,7 @@ function measure() {
       if (fs < 11 && r.width > 0) { tiny++; if (tinySamples.length < 3) tinySamples.push(sel(el) + ' ' + fs + 'px'); }
     }
   }
-  return { docOverflow, bodyOX, offenders: outer.slice(0, 8), offenderCount: outer.length, scrollers: scrollers.slice(0, 8), tiny, tinySamples };
+  return { docOverflow, bodyOX, diag: docOverflow > 1 ? diag : [], offenders: outer.slice(0, 8), offenderCount: outer.length, scrollers: scrollers.slice(0, 8), tiny, tinySamples };
 }
 
 const pages = listPages();
@@ -171,7 +174,7 @@ const fails = [];
 const warns = [];
 for (const r of results) {
   if (r.error) { fails.push(`${r.url} ERRO ${r.error}`); continue; }
-  if (r.docOverflow > 1) fails.push(`${r.url} @${r.w}px página rola na horizontal (+${r.docOverflow}px) ← ${r.offenders.map((o) => `${o.sel} [${o.left}..${o.right}]`).join(' | ') || '?'}`);
+  if (r.docOverflow > 1) fails.push(`${r.url} @${r.w}px página rola na horizontal (+${r.docOverflow}px) ← ${r.offenders.map((o) => `${o.sel} [${o.left}..${o.right}]`).join(' | ') || 'diag: ' + (r.diag || []).join(' | ')}`);
   else if (r.offenderCount) fails.push(`${r.url} @${r.w}px conteúdo cortado fora da tela (overflow-x ${r.bodyOX}) ← ${r.offenders.map((o) => `${o.sel} [${o.left}..${o.right}]`).join(' | ')}`);
   for (const s of r.scrollers) {
     if (s.hasTable) fails.push(`${r.url} @${r.w}px tabela com ${s.hidden}px escondidos na rolagem ← ${s.sel}`);

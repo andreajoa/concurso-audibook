@@ -1629,4 +1629,28 @@
     var fn = INIT[root.dataset.tool];
     if (fn) fn(root);
   });
+
+  /* No celular cada linha das tabelas vira um bloco empilhado: o nome da coluna
+     vai para data-label e o CSS mostra acima de cada campo. */
+  function rotularTabelas() {
+    document.querySelectorAll('table.tool-table').forEach(function (t) {
+      var nomes = Array.prototype.map.call(t.querySelectorAll('thead th'), function (th) {
+        return th.querySelector('.sr-only') && th.textContent.trim() === th.querySelector('.sr-only').textContent.trim() ? '' : th.textContent.trim();
+      });
+      t.querySelectorAll('tbody tr').forEach(function (tr) {
+        Array.prototype.forEach.call(tr.children, function (td, i) {
+          if (nomes[i] && td.getAttribute('data-label') !== nomes[i]) td.setAttribute('data-label', nomes[i]);
+        });
+      });
+    });
+  }
+  rotularTabelas();
+  if (window.MutationObserver) {
+    var agendado = false;
+    new MutationObserver(function () {
+      if (agendado) return;
+      agendado = true;
+      (window.requestAnimationFrame || setTimeout)(function () { agendado = false; rotularTabelas(); });
+    }).observe(document.body, { childList: true, subtree: true });
+  }
 })();

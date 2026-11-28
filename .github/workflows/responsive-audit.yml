@@ -30,6 +30,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Regenerate pages like the deploy build
+        run: node scripts/build-seo.cjs
       - name: Install Playwright Chromium
         run: |
           npm install --no-save playwright@1.55.0

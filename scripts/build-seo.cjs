@@ -2539,10 +2539,10 @@ const comDados = products.filter(p => p.storefront.concurso && p.storefront.conc
 const cargosHtml = '<!-- cargos:start --><section class="ac-cargos shell" id="cargos-e-salarios" aria-labelledby="cargos-titulo">' +
   '<h2 id="cargos-titulo">Cargos, Vagas e Remunerações</h2>' +
   '<p class="ac-cargos-lead">Os concursos que têm apostila na Trilha Aprova. Confira salário, vagas, taxa e prazo, e confirme sempre no edital oficial.</p>' +
-  '<div class="ac-table-wrap"><table class="ac-table"><thead><tr><th>Cargo</th><th>Vagas</th><th>Remuneração</th><th>Inscrições</th><th>Taxa</th><th>Requisito</th><th></th></tr></thead><tbody>' +
+  '<div class="ac-table-wrap"><table class="ac-table ac-cargos-table"><thead><tr><th>Cargo</th><th>Vagas</th><th>Remuneração</th><th>Inscrições</th><th>Taxa</th><th>Requisito</th><th></th></tr></thead><tbody>' +
   comDados.map(p => { const k = p.storefront.concurso; return '<tr>' +
-    `<td><a href="/apostilas/${p.slug}"><strong>${esc(k.cargo)}</strong></a><small>${esc(k.local)}${p.examBoard ? ' · ' + esc(p.examBoard) : ''}</small></td>` +
-    `<td>${esc(k.vagas || '—')}</td><td class="ac-sal">${esc(k.salario)}</td><td>${esc(k.inscricoes || '—')}</td><td>${esc(k.taxa || 'ver edital')}</td><td>${esc(k.requisito || '—')}</td>` +
+    `<td class="ac-cargo"><a href="/apostilas/${p.slug}"><strong>${esc(k.cargo)}</strong></a><small>${esc(k.local)}${p.examBoard ? ' · ' + esc(p.examBoard) : ''}</small></td>` +
+    `<td class="ac-vagas" data-label="Vagas">${esc(k.vagas || '—')}</td><td class="ac-sal" data-label="Remuneração">${esc(k.salario)}</td><td class="ac-insc-data" data-label="Inscrições">${esc(k.inscricoes || '—')}</td><td class="ac-taxa" data-label="Taxa">${esc(k.taxa || 'ver edital')}</td><td class="ac-req" data-label="Requisito">${esc(k.requisito || '—')}</td>` +
     `<td class="ac-btns"><a class="ac-ler" href="/apostilas/${p.slug}">Ler mais</a>${k.url && !/encerrad/i.test(k.inscricoes || '') ? `<a class="ac-insc" href="${esc(k.url)}" target="_blank" rel="noopener nofollow">Fazer inscrição ↗</a>` : ''}</td></tr>`; }).join('') +
   '</tbody></table></div><p class="ac-cargos-note">Dados conferidos em sites de notícias e editais em ' + esc(BUILD_DATE) + '. Valores e datas podem mudar com retificações: o edital oficial é sempre a referência.</p></section><!-- cargos:end -->';
 home = home.replace(/<!-- cargos:start -->[\s\S]*?<!-- cargos:end -->/, '');
