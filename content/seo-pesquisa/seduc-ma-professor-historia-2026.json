@@ -1,0 +1,125 @@
+{
+  "slug": "seduc-ma-professor-historia-2026",
+  "data": "2026-11-30",
+  "consultaPrincipal": "apostila concurso unificado ma professor história",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/concurso-unificado-ma-professor-historia-pdf",
+      "titulo": "Apostila Concurso Unificado MA 2026 em PDF - SEDUC-MA - Professor - História",
+      "cobre": [
+        "362 páginas",
+        "edital nº 01/2026",
+        "PDF R$ 44,10 (de R$ 73,50)"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/concurso-unificado-ma-professor-historia",
+      "titulo": "Apostila Concurso Unificado MA 2026 - SEDUC-MA - Professor - História",
+      "cobre": [
+        "390 páginas",
+        "versão digital R$ 45,36",
+        "impressa R$ 89,77"
+      ]
+    },
+    {
+      "url": "https://www.novaconcursos.com.br/apostila/concurso-unificado-ma-professor-historia",
+      "titulo": "Apostila Concurso Unificado MA 2026 - Professor - História",
+      "cobre": [
+        "420 páginas",
+        "pré-venda: digital liberado em 04/12/2026",
+        "digital R$ 70,00",
+        "impressa R$ 99,00"
+      ]
+    }
+  ],
+  "precoRegra": "menor PDF dos concorrentes (Apostilas Opção, R$ 44,10) menos R$ 2,00, arredondado para baixo até ,90: R$ 41,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila professor de história",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila concurso professor de história",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila de história para concurso",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso professor de história 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila seduc ma 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso seduc ma 2026 professor",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso unificado maranhão 2026 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso unificado maranhão fcc",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quantas vagas há para Professor de História no Concurso Unificado MA?",
+      "resposta": "163 vagas (114 de ampla concorrência, 16 para pessoas com deficiência e 33 para candidatos negros)",
+      "fonte": "Edital nº 01/2026, quadro de vagas da SEDUC-MA"
+    },
+    {
+      "pergunta": "O edital de História cita cultura capixaba?",
+      "resposta": "Sim: o item sobre o Maranhão nos séculos XX e XXI cita manifestações do Espírito Santo, aparentemente por erro de transcrição, ainda sem retificação",
+      "fonte": "Edital nº 01/2026, Anexo V, cargo 18"
+    },
+    {
+      "pergunta": "Quantas redações de História serão corrigidas?",
+      "resposta": "As dos classificados até a 456ª posição na ampla concorrência e a 91ª entre os negros, além de todos os candidatos com deficiência habilitados",
+      "fonte": "Edital nº 01/2026, quadro de correção da prova discursiva"
+    }
+  ],
+  "forunsNoTopo": [],
+  "geo": [
+    {
+      "cidade": "São Luís",
+      "uf": "MA",
+      "motivo": "cidade de prova e sede da SEDUC-MA"
+    },
+    {
+      "cidade": "Imperatriz",
+      "uf": "MA",
+      "motivo": "cidade de prova"
+    },
+    {
+      "cidade": "Caxias",
+      "uf": "MA",
+      "motivo": "cidade de prova"
+    },
+    {
+      "cidade": "Balsas",
+      "uf": "MA",
+      "motivo": "cidade de prova"
+    },
+    {
+      "cidade": "Barra do Corda",
+      "uf": "MA",
+      "motivo": "cidade de prova"
+    },
+    {
+      "cidade": "Colinas",
+      "uf": "MA",
+      "motivo": "cidade de prova"
+    },
+    {
+      "cidade": "Pinheiro",
+      "uf": "MA",
+      "motivo": "cidade de prova"
+    }
+  ]
+}
