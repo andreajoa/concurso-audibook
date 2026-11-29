@@ -2,7 +2,7 @@ name: SEDUC-MA Professor Filosofia - PDF e audiobook na nuvem
 on:
   push:
     branches: [claude/seduc-fil-media]
-    paths: ['.github/workflows/seduc-fil-media.yml']
+    paths: ['__nunca__']
 permissions:
   contents: write
 concurrency:
