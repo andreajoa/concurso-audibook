@@ -12927,5 +12927,144 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "aparecida-de-goiania-pe1-artes-2026": {
+    "slug": "aparecida-de-goiania-pe1-artes-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026",
+    "examBoard": "Instituto Verbena/UFG",
+    "category": "Concursos públicos",
+    "name": "PE-I Artes - Aparecida de Goiânia 2026 + audiobook",
+    "shortName": "PE-I Artes Aparecida 2026",
+    "edition": "Pós-edital 01/2026 (consolidado pelo Complementar 01/2026), edição de 29/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Profissional da Educação I – Artes, Secretaria Municipal de Educação de Aparecida de Goiânia/GO",
+    "currency": "brl",
+    "priceCents": 2990,
+    "stripePriceEnv": "STRIPE_PRICE_APARECIDA_PE1_ARTES_2026",
+    "description": "Apostila digital para Profissional da Educação I (PE-I) – Artes da Prefeitura de Aparecida de Goiânia/GO, edital 01/2026, banca Instituto Verbena/UFG, prova objetiva e redação em 31/01/2027. PDF único de 841 páginas com 1.838 questões comentadas de 4 alternativas, no formato da prova: Língua Portuguesa (peso 3), Redação (critérios do edital), Raciocínio Lógico-Matemático, Goiás e Aparecida de Goiânia e todos os Conhecimentos Específicos de Arte: Constituição e LDB (implicações para o ensino da Arte), PNE (Lei nº 15.388/2026), BNCC de Arte (unidades temáticas, seis dimensões do conhecimento e competências), DCN de formação de professores (CNE/CP nº 4/2024), Ideb, Lei Orgânica, fundamentos da história da arte, artes visuais, cinema, música, teatro e dança, elementos constitutivos das linguagens, arte moderna e contemporânea no Brasil e em Goiás, matrizes estéticas brasileiras, diversidade e interculturalidade, patrimônio cultural e Leis nº 10.639/2003 e 11.645/2008, arte e tecnologia (arte digital e cinética), fundamentos da arte-educação e Abordagem Triangular, projetos e manifestações artísticas escolares e educação inclusiva em Arte. 2 simulados de 50 questões e audiobook em 8 capítulos.",
+    "proofPoints": [
+      "PDF único com 841 páginas",
+      "1.838 questões comentadas, 4 alternativas como na prova",
+      "2 simulados de 50 questões com os pesos do edital",
+      "História da arte, linguagens, BNCC de Arte e arte em Goiás",
+      "Redação dissertativa com os critérios do Instituto Verbena",
+      "Audiobook em 8 capítulos + resumo narrado"
+    ],
+    "assets": {
+      "coverKey": "aparecida-de-goiania-pe1-artes-2026/images/capa.png",
+      "pdfKey": "aparecida-de-goiania-pe1-artes-2026/docs/apostila-aparecida-de-goiania-pe1-artes-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Aparecida_PE-I_Artes_2026.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PE-I Artes Aparecida 2026",
+        "key": "aparecida-de-goiania-pe1-artes-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_PE-I_Artes_Aparecida_2026.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e Língua Portuguesa",
+          "key": "aparecida-de-goiania-pe1-artes-2026/audio/pt-br-v1/01-a-prova-e-portugues.mp3",
+          "downloadName": "01-a-prova-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Redação, raciocínio lógico e Goiás e Aparecida de Goiânia",
+          "key": "aparecida-de-goiania-pe1-artes-2026/audio/pt-br-v1/02-redacao-raciocinio-goias.mp3",
+          "downloadName": "02-redacao-raciocinio-goias.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Constituição, LDB, PNE, BNCC de Arte e Lei Orgânica",
+          "key": "aparecida-de-goiania-pe1-artes-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3",
+          "downloadName": "03-legislacao-bncc-lei-organica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Projetos artísticos, leitura de imagem, metodologias e inclusão em Arte",
+          "key": "aparecida-de-goiania-pe1-artes-2026/audio/pt-br-v1/04-projetos-didatica-inclusao.mp3",
+          "downloadName": "04-projetos-didatica-inclusao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "História da arte e linguagens: artes visuais, cinema, música, teatro e dança",
+          "key": "aparecida-de-goiania-pe1-artes-2026/audio/pt-br-v1/05-historia-da-arte-linguagens.mp3",
+          "downloadName": "05-historia-da-arte-linguagens.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Arte moderna e contemporânea no Brasil e em Goiás",
+          "key": "aparecida-de-goiania-pe1-artes-2026/audio/pt-br-v1/06-arte-moderna-contemporanea.mp3",
+          "downloadName": "06-arte-moderna-contemporanea.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Matrizes estéticas, diversidade cultural e patrimônio",
+          "key": "aparecida-de-goiania-pe1-artes-2026/audio/pt-br-v1/07-matrizes-diversidade-patrimonio.mp3",
+          "downloadName": "07-matrizes-diversidade-patrimonio.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Fundamentos da arte-educação e arte e tecnologia",
+          "key": "aparecida-de-goiania-pe1-artes-2026/audio/pt-br-v1/08-arte-educacao-tecnologia.mp3",
+          "downloadName": "08-arte-educacao-tecnologia.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-01-31",
+      "confirmed": false,
+      "source": "Instituto Verbena/UFG, Edital 01/2026 Aparecida de Goiânia (Educação) — inscrições até 09/12/2026, provas objetiva e de redação previstas para 31/01/2027",
+      "sourceUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/"
+    },
+    "seoTitle": "Apostila PE-I Artes Aparecida 2026 | Trilha Aprova",
+    "seoDescription": "Apostila PE-I Artes Aparecida de Goiânia 2026 (Verbena/UFG): 841 páginas, 1.838 questões, BNCC de Arte, história da arte, redação e audiobook.",
+    "storefront": {
+      "badge": "APARECIDA DE GOIÂNIA 2026 • PE-I ARTES • VERBENA/UFG",
+      "cover3d": "/assets/capa-aparecida-de-goiania-pe1-artes-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PE-I Artes em Aparecida: 6 vagas + 30 de reserva, R$ 4.508. Todo o edital, redação e audiobook",
+      "shortTag": "Aparecida de Goiânia · PE-I Artes",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "841 páginas: todo o edital"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 1.738 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Artes",
+          "detalhe": "história da arte, linguagens, arte-educação, patrimônio e arte e tecnologia"
+        }
+      ],
+      "subheadline": "Nível superior · Banca Instituto Verbena/UFG · Provas objetiva e de redação em 31/01/2027",
+      "comboCovers": [
+        "/assets/capa-aparecida-de-goiania-pe1-artes-2026-simulados-3d.webp",
+        "/assets/capa-aparecida-de-goiania-pe1-artes-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura de Aparecida de Goiânia (GO)",
+        "cargo": "PE-I Artes",
+        "salario": "R$ 4.508,28 (30h)",
+        "vagas": "6 + 30 CR",
+        "taxa": "R$ 150,00",
+        "inscricoes": "09/11/2026 a 09/12/2026",
+        "requisito": "Licenciatura plena em Artes, Artes Cênicas ou Artes Visuais",
+        "url": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+        "paginas": 841,
+        "questoes": 1838
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }
