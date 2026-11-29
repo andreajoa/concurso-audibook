@@ -1,0 +1,33 @@
+name: SEDUC-MA Professor Arte - capa no R2
+on:
+  push:
+    branches: [claude/seduc-arte-media]
+    paths: ['.github/workflows/seduc-arte-capa.yml']
+permissions:
+  contents: read
+jobs:
+  capa:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    env:
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/seduc-arte-site }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pillow numpy boto3
+      - name: Gerar capa completa e enviar ao R2
+        run: |
+          python ops/capas/gerar_capas.py seduc-ma-professor-arte-2026
+          python - <<'PY'
+          import boto3, os
+          slug = 'seduc-ma-professor-arte-2026'
+          f = f'public/assets/capa-{slug}-completa-3d.png'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = f'{slug}/images/capa.png'
+          s3.upload_file(f, 'apostila', key, ExtraArgs={'ContentType': 'image/png'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f); print('R2_OK', key, h['ContentLength'])
+          PY
