@@ -178,6 +178,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1052,
         'topics': ['educação física', 'seduc-ma', 'capoeira', 'gabarito', 'simulado'],
     },
+    'seduc-ma-professor-arte-2026': {
+        'pages': 1225,
+        'topics': ['arte', 'seduc-ma', 'abordagem triangular', 'gabarito', 'simulado'],
+    },
     'seduc-ma-professor-filosofia-2026': {
         'pages': 1403,
         'topics': ['filosofia', 'seduc-ma', 'maquiavel', 'gabarito', 'simulado'],
