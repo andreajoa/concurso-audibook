@@ -70,6 +70,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1088,
         'topics': ['matemática', 'aparecida', 'verbena', 'gabarito', 'simulado'],
     },
+    'aparecida-de-goiania-pe1-geografia-2026': {
+        'pages': 1130,
+        'topics': ['geografia', 'aparecida', 'verbena', 'gabarito', 'simulado'],
+    },
     'aparecida-de-goiania-pe1-educacao-fisica-2026': {
         'pages': 307,
         'topics': ['educação física', 'aparecida', 'verbena', 'gabarito', 'simulado'],

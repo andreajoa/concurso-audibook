@@ -12649,5 +12649,144 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "aparecida-de-goiania-pe1-geografia-2026": {
+    "slug": "aparecida-de-goiania-pe1-geografia-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026",
+    "examBoard": "Instituto Verbena/UFG",
+    "category": "Concursos públicos",
+    "name": "PE-I Geografia - Aparecida de Goiânia 2026 + audiobook",
+    "shortName": "PE-I Geografia Aparecida 2026",
+    "edition": "Pós-edital 01/2026 (consolidado pelo Complementar 01/2026), edição de 29/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Profissional da Educação I – Geografia, Secretaria Municipal de Educação de Aparecida de Goiânia/GO",
+    "currency": "brl",
+    "priceCents": 2990,
+    "stripePriceEnv": "STRIPE_PRICE_APARECIDA_PE1_GEOGRAFIA_2026",
+    "description": "Apostila digital para Profissional da Educação I (PE-I) – Geografia da Prefeitura de Aparecida de Goiânia/GO, edital 01/2026, banca Instituto Verbena/UFG, prova objetiva e redação em 31/01/2027. PDF único de 1.130 páginas com 2.550 questões comentadas de 4 alternativas, no formato da prova: Língua Portuguesa (peso 3), Redação (critérios do edital), Raciocínio Lógico-Matemático, Goiás e Aparecida de Goiânia e todos os Conhecimentos Específicos de Geografia: Constituição e LDB (implicações para o ensino de Geografia), PNE (Lei nº 15.388/2026), BNCC de Geografia (raciocínio geográfico, unidades temáticas e competências), DCN de formação de professores (CNE/CP nº 4/2024), Ideb, Lei Orgânica, sistemas naturais (clima, hidrografia, relevo, solos, vegetação e fauna), cartografia escolar, geotecnologias e geografia da saúde, geopolítica e regionalizações, urbanização e rede urbana, campo e cidade, redes de transporte, energia e comunicação, população, concepções teórico-metodológicas da Geografia, categorias (espaço, território, lugar, paisagem e região), escalas, alfabetização cartográfica e geográfica, planejamento, avaliação e metodologias ativas. 2 simulados de 50 questões e audiobook em 8 capítulos.",
+    "proofPoints": [
+      "PDF único com 1.130 páginas",
+      "2.550 questões comentadas, 4 alternativas como na prova",
+      "2 simulados de 50 questões com os pesos do edital",
+      "Cartografia, sistemas naturais, geopolítica e BNCC de Geografia",
+      "Redação dissertativa com os critérios do Instituto Verbena",
+      "Audiobook em 8 capítulos + resumo narrado"
+    ],
+    "assets": {
+      "coverKey": "aparecida-de-goiania-pe1-geografia-2026/images/capa.png",
+      "pdfKey": "aparecida-de-goiania-pe1-geografia-2026/docs/apostila-aparecida-de-goiania-pe1-geografia-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Aparecida_PE-I_Geografia_2026.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PE-I Geografia Aparecida 2026",
+        "key": "aparecida-de-goiania-pe1-geografia-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_PE-I_Geografia_Aparecida_2026.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e Língua Portuguesa",
+          "key": "aparecida-de-goiania-pe1-geografia-2026/audio/pt-br-v1/01-a-prova-e-portugues.mp3",
+          "downloadName": "01-a-prova-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Redação, raciocínio lógico e Goiás e Aparecida de Goiânia",
+          "key": "aparecida-de-goiania-pe1-geografia-2026/audio/pt-br-v1/02-redacao-raciocinio-goias.mp3",
+          "downloadName": "02-redacao-raciocinio-goias.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Constituição, LDB, PNE, BNCC de Geografia e Lei Orgânica",
+          "key": "aparecida-de-goiania-pe1-geografia-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3",
+          "downloadName": "03-legislacao-bncc-lei-organica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Planejamento, avaliação, metodologias ativas e inclusão em Geografia",
+          "key": "aparecida-de-goiania-pe1-geografia-2026/audio/pt-br-v1/04-planejamento-avaliacao.mp3",
+          "downloadName": "04-planejamento-avaliacao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Sistemas naturais: clima, hidrografia, relevo, solos e vegetação",
+          "key": "aparecida-de-goiania-pe1-geografia-2026/audio/pt-br-v1/05-sistemas-naturais.mp3",
+          "downloadName": "05-sistemas-naturais.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Cartografia escolar, geotecnologias e geografia da saúde",
+          "key": "aparecida-de-goiania-pe1-geografia-2026/audio/pt-br-v1/06-cartografia-geotecnologias-saude.mp3",
+          "downloadName": "06-cartografia-geotecnologias-saude.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Geopolítica, regionalizações, cidade, campo, redes e população",
+          "key": "aparecida-de-goiania-pe1-geografia-2026/audio/pt-br-v1/07-espaco-mundial-brasil.mp3",
+          "downloadName": "07-espaco-mundial-brasil.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Pensamento geográfico, categorias, escalas e ensino de Geografia",
+          "key": "aparecida-de-goiania-pe1-geografia-2026/audio/pt-br-v1/08-pensamento-ensino.mp3",
+          "downloadName": "08-pensamento-ensino.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-01-31",
+      "confirmed": false,
+      "source": "Instituto Verbena/UFG, Edital 01/2026 Aparecida de Goiânia (Educação) — inscrições até 09/12/2026, provas objetiva e de redação previstas para 31/01/2027",
+      "sourceUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/"
+    },
+    "seoTitle": "Apostila PE-I Geografia Aparecida 2026 | Trilha Aprova",
+    "seoDescription": "Apostila PE-I Geografia Aparecida de Goiânia 2026 (Verbena/UFG): 1.130 páginas, 2.550 questões, BNCC, cartografia, redação e audiobook.",
+    "storefront": {
+      "badge": "APARECIDA DE GOIÂNIA 2026 • PE-I GEOGRAFIA • VERBENA/UFG",
+      "cover3d": "/assets/capa-aparecida-de-goiania-pe1-geografia-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PE-I Geografia em Aparecida: 9 vagas + 45 de reserva, R$ 4.508. Todo o edital, redação e audiobook",
+      "shortTag": "Aparecida de Goiânia · PE-I Geografia",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.130 páginas: todo o edital"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 2.450 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Geografia",
+          "detalhe": "cartografia, sistemas naturais, geopolítica, população e ensino de Geografia"
+        }
+      ],
+      "subheadline": "Nível superior · Banca Instituto Verbena/UFG · Provas objetiva e de redação em 31/01/2027",
+      "comboCovers": [
+        "/assets/capa-aparecida-de-goiania-pe1-geografia-2026-simulados-3d.webp",
+        "/assets/capa-aparecida-de-goiania-pe1-geografia-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura de Aparecida de Goiânia (GO)",
+        "cargo": "PE-I Geografia",
+        "salario": "R$ 4.508,28 (30h)",
+        "vagas": "9 + 45 CR",
+        "taxa": "R$ 150,00",
+        "inscricoes": "09/11/2026 a 09/12/2026",
+        "requisito": "Licenciatura plena em Geografia",
+        "url": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+        "paginas": 1130,
+        "questoes": 2550
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }
