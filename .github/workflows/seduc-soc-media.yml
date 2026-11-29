@@ -20,7 +20,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { slug: seduc-ma-professor-sociologia-2026, asset: 809431317, size: 1832824, suf: "" }
+          - { slug: seduc-ma-professor-sociologia-2026, asset: 809442959, size: 1832795, suf: "" }
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
@@ -53,15 +53,15 @@ jobs:
       max-parallel: 10
       matrix:
         include:
-          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809431315, nome: resumo }
-          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809431315, nome: 01-a-prova-e-o-maranhao }
-          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809431315, nome: 02-portugues-matematica-e-informatica }
-          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809431315, nome: 03-classicos-e-correntes-sociologicas }
-          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809431315, nome: 04-metodo-pesquisa-e-pensamento-brasileiro }
-          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809431315, nome: 05-estrutura-social-e-antropologia }
-          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809431315, nome: 06-desigualdades-trabalho-e-globalizacao }
-          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809431315, nome: 07-ensino-de-sociologia }
-          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809431315, nome: 08-redacao-fcc }
+          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809442960, nome: resumo }
+          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809442960, nome: 01-a-prova-e-o-maranhao }
+          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809442960, nome: 02-portugues-matematica-e-informatica }
+          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809442960, nome: 03-classicos-e-correntes-sociologicas }
+          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809442960, nome: 04-metodo-pesquisa-e-pensamento-brasileiro }
+          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809442960, nome: 05-estrutura-social-e-antropologia }
+          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809442960, nome: 06-desigualdades-trabalho-e-globalizacao }
+          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809442960, nome: 07-ensino-de-sociologia }
+          - { prefix: seduc-ma-professor-sociologia-2026, asset: 809442960, nome: 08-redacao-fcc }
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
@@ -75,7 +75,7 @@ jobs:
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
           sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > tts.zip
-          test "$(stat -c%s tts.zip)" -eq 141962 && unzip -q tts.zip -d tts && test -s "tts/${{ matrix.nome }}.txt"
+          test "$(stat -c%s tts.zip)" -eq 141729 && unzip -q tts.zip -d tts && test -s "tts/${{ matrix.nome }}.txt"
       - name: Sintetizar, validar ritmo e enviar ao R2
         run: |
           python - <<'PY'
