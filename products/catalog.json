@@ -12788,5 +12788,144 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "aparecida-de-goiania-pe1-historia-2026": {
+    "slug": "aparecida-de-goiania-pe1-historia-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026",
+    "examBoard": "Instituto Verbena/UFG",
+    "category": "Concursos públicos",
+    "name": "PE-I História - Aparecida de Goiânia 2026 + audiobook",
+    "shortName": "PE-I História Aparecida 2026",
+    "edition": "Pós-edital 01/2026 (consolidado pelo Complementar 01/2026), edição de 29/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Profissional da Educação I – História, Secretaria Municipal de Educação de Aparecida de Goiânia/GO",
+    "currency": "brl",
+    "priceCents": 2990,
+    "stripePriceEnv": "STRIPE_PRICE_APARECIDA_PE1_HISTORIA_2026",
+    "description": "Apostila digital para Profissional da Educação I (PE-I) – História da Prefeitura de Aparecida de Goiânia/GO, edital 01/2026, banca Instituto Verbena/UFG, prova objetiva e redação em 31/01/2027. PDF único de 916 páginas com 1.805 questões comentadas de 4 alternativas, no formato da prova: Língua Portuguesa (peso 3), Redação (critérios do edital), Raciocínio Lógico-Matemático, Goiás e Aparecida de Goiânia e todos os Conhecimentos Específicos de História: Constituição e LDB (implicações para o ensino de História), PNE (Lei nº 15.388/2026), BNCC de História (processos do pensamento histórico e competências), Leis nº 10.639/2003 e 11.645/2008 e educação para as relações étnico-raciais, DCN de formação de professores (CNE/CP nº 4/2024), Ideb, Lei Orgânica, fundamentos teórico-metodológicos (correntes historiográficas, fontes, tempo histórico, consciência histórica), didática da História (linguagens, fontes orais, filmes e imagens, planejamento, avaliação e metodologias ativas), povos e comunidades tradicionais, patrimônio cultural, história regional e local de Goiás, pré-história, Antiguidade, Idade Média, Idade Moderna, África e Ásia (pré-colonial, colonialismo, resistências e independências), América, mundo contemporâneo e história do Brasil da Colônia aos dias atuais. 2 simulados de 50 questões e audiobook em 8 capítulos.",
+    "proofPoints": [
+      "PDF único com 916 páginas",
+      "1.805 questões comentadas, 4 alternativas como na prova",
+      "2 simulados de 50 questões com os pesos do edital",
+      "BNCC de História, Leis 10.639 e 11.645 e didática da História",
+      "Redação dissertativa com os critérios do Instituto Verbena",
+      "Audiobook em 8 capítulos + resumo narrado"
+    ],
+    "assets": {
+      "coverKey": "aparecida-de-goiania-pe1-historia-2026/images/capa.png",
+      "pdfKey": "aparecida-de-goiania-pe1-historia-2026/docs/apostila-aparecida-de-goiania-pe1-historia-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Aparecida_PE-I_Historia_2026.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PE-I História Aparecida 2026",
+        "key": "aparecida-de-goiania-pe1-historia-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_PE-I_Historia_Aparecida_2026.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e Língua Portuguesa",
+          "key": "aparecida-de-goiania-pe1-historia-2026/audio/pt-br-v1/01-a-prova-e-portugues.mp3",
+          "downloadName": "01-a-prova-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Redação, raciocínio lógico e Goiás e Aparecida de Goiânia",
+          "key": "aparecida-de-goiania-pe1-historia-2026/audio/pt-br-v1/02-redacao-raciocinio-goias.mp3",
+          "downloadName": "02-redacao-raciocinio-goias.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Constituição, LDB, PNE, BNCC de História, Leis 10.639 e 11.645 e Lei Orgânica",
+          "key": "aparecida-de-goiania-pe1-historia-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3",
+          "downloadName": "03-legislacao-bncc-lei-organica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Didática da História: linguagens, fontes, planejamento, avaliação e inclusão",
+          "key": "aparecida-de-goiania-pe1-historia-2026/audio/pt-br-v1/04-didatica-historia.mp3",
+          "downloadName": "04-didatica-historia.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Pré-história, Antiguidade, Idade Média e Idade Moderna",
+          "key": "aparecida-de-goiania-pe1-historia-2026/audio/pt-br-v1/05-prehistoria-antiguidade-medieval-moderna.mp3",
+          "downloadName": "05-prehistoria-antiguidade-medieval-moderna.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Revoluções, América, África, Ásia e mundo contemporâneo",
+          "key": "aparecida-de-goiania-pe1-historia-2026/audio/pt-br-v1/06-revolucoes-africa-america-contemporaneo.mp3",
+          "downloadName": "06-revolucoes-africa-america-contemporaneo.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "História do Brasil, da Colônia aos dias atuais",
+          "key": "aparecida-de-goiania-pe1-historia-2026/audio/pt-br-v1/07-historia-do-brasil.mp3",
+          "downloadName": "07-historia-do-brasil.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Teoria da História, patrimônio, comunidades tradicionais e Goiás",
+          "key": "aparecida-de-goiania-pe1-historia-2026/audio/pt-br-v1/08-teoria-patrimonio-goias.mp3",
+          "downloadName": "08-teoria-patrimonio-goias.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-01-31",
+      "confirmed": false,
+      "source": "Instituto Verbena/UFG, Edital 01/2026 Aparecida de Goiânia (Educação) — inscrições até 09/12/2026, provas objetiva e de redação previstas para 31/01/2027",
+      "sourceUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/"
+    },
+    "seoTitle": "Apostila PE-I História Aparecida 2026 | Trilha Aprova",
+    "seoDescription": "Apostila PE-I História Aparecida de Goiânia 2026 (Verbena/UFG): 916 páginas, 1.805 questões, BNCC, Leis 10.639/11.645, redação e audiobook.",
+    "storefront": {
+      "badge": "APARECIDA DE GOIÂNIA 2026 • PE-I HISTÓRIA • VERBENA/UFG",
+      "cover3d": "/assets/capa-aparecida-de-goiania-pe1-historia-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PE-I História em Aparecida: 9 vagas + 45 de reserva, R$ 4.508. Todo o edital, redação e audiobook",
+      "shortTag": "Aparecida de Goiânia · PE-I História",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "916 páginas: todo o edital"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 1.705 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de História",
+          "detalhe": "teoria da História, didática, patrimônio, história geral, do Brasil e de Goiás"
+        }
+      ],
+      "subheadline": "Nível superior · Banca Instituto Verbena/UFG · Provas objetiva e de redação em 31/01/2027",
+      "comboCovers": [
+        "/assets/capa-aparecida-de-goiania-pe1-historia-2026-simulados-3d.webp",
+        "/assets/capa-aparecida-de-goiania-pe1-historia-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura de Aparecida de Goiânia (GO)",
+        "cargo": "PE-I História",
+        "salario": "R$ 4.508,28 (30h)",
+        "vagas": "9 + 45 CR",
+        "taxa": "R$ 150,00",
+        "inscricoes": "09/11/2026 a 09/12/2026",
+        "requisito": "Licenciatura plena em História",
+        "url": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+        "paginas": 916,
+        "questoes": 1805
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }
