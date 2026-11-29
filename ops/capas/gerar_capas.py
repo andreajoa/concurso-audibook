@@ -218,6 +218,11 @@ SPEC = {
    simulados=['2 simulados de 50 questões • 4 alternativas', 'pesos da prova: Português 3 • Específicos 2', 'gabarito comentado questão a questão'],
    terceiro=('ENSINO DA LÍNGUA', ['Concepções de linguagem e variação', 'Gêneros, leitura e produção de textos', 'Letramento literário e alfabetização']))
 ,
+ 'aparecida-de-goiania-pe1-matematica-2026': dict(sim_t1='SIMULADOS', sigla='MATEMÁTICA', cobre='PREFEITURA DE APARECIDA DE GOIÂNIA • 2026', ed='EDITAL Nº 01/2026 • VERBENA/UFG', lomb=['APARECIDA', 'DE GOIÂNIA', 'PE-I MATEMÁTICA • 2026'],
+   completa=('PE-I', 'MATEMÁTICA', ['Verbena/UFG • 1.088 páginas • 2.706 questões comentadas', 'Português • Redação • Raciocínio Lógico • Goiás', 'BNCC • Números • Geometria • Estatística • Educação Matemática']),
+   simulados=['2 simulados de 50 questões • 4 alternativas', 'pesos da prova: Português 3 • Específicos 2', 'gabarito comentado questão a questão'],
+   terceiro=('ENSINO DA MATEMÁTICA', ['Pólya, Brousseau, Vergnaud e Duval', 'Modelagem e Etnomatemática', 'Planejamento, avaliação e tecnologias']))
+,
  'aparecida-de-goiania-pe1-educacao-fisica-2026': dict(sim_t1='SIMULADOS', sigla='EDUCAÇÃO FÍSICA', cobre='PREFEITURA DE APARECIDA DE GOIÂNIA • 2026', ed='EDITAL Nº 01/2026 • VERBENA/UFG', lomb=['APARECIDA', 'DE GOIÂNIA', 'PE-I ED. FÍSICA • 2026'],
    completa=('PE-I', 'EDUCAÇÃO FÍSICA', ['Verbena/UFG • 307 páginas • 868 questões comentadas', 'Português • Redação • Raciocínio Lógico • Goiás', 'BNCC • Abordagens • Esporte educacional • Saúde • Inclusão']),
    simulados=['2 simulados de 50 questões • 4 alternativas', 'pesos da prova: Português 3 • Específicos 2', 'gabarito comentado questão a questão'],
