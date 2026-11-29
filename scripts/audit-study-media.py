@@ -82,6 +82,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 841,
         'topics': ['arte', 'aparecida', 'verbena', 'gabarito', 'simulado'],
     },
+    'aparecida-de-goiania-pe1-ciencias-2026': {
+        'pages': 1095,
+        'topics': ['ciências', 'aparecida', 'verbena', 'gabarito', 'simulado'],
+    },
     'aparecida-de-goiania-pe1-educacao-fisica-2026': {
         'pages': 307,
         'topics': ['educação física', 'aparecida', 'verbena', 'gabarito', 'simulado'],
