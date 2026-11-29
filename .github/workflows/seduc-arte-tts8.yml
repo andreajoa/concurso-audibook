@@ -1,0 +1,80 @@
+name: SEDUC-MA Professor Arte - audiobook em 8 capítulos
+on:
+  push:
+    branches: [claude/seduc-arte-media]
+    paths: ['.github/workflows/seduc-arte-tts8.yml']
+permissions:
+  contents: write
+concurrency:
+  group: seduc-arte-tts8
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        include:
+          - { prefix: seduc-ma-professor-arte-2026, asset: 809216484, nome: 04-linguagens-artisticas }
+          - { prefix: seduc-ma-professor-arte-2026, asset: 809216484, nome: 05-leis-e-cultura-popular }
+          - { prefix: seduc-ma-professor-arte-2026, asset: 809216484, nome: 06-cotidiano-leitura-e-seculo-xx }
+          - { prefix: seduc-ma-professor-arte-2026, asset: 809216484, nome: 07-epistemologia-tecnologias-e-metodologias }
+          - { prefix: seduc-ma-professor-arte-2026, asset: 809216484, nome: 08-redacao-fcc }
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3
+      - name: Voz aprovada e roteiro
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671778 > v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
+          sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > tts.zip
+          test "$(stat -c%s tts.zip)" -eq 155486 && unzip -q tts.zip -d tts && test -s "tts/${{ matrix.nome }}.txt"
+      - name: Sintetizar, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import wave, subprocess, os, boto3
+          from piper import PiperVoice
+          n = '${{ matrix.nome }}'
+          text = open(f'tts/{n}.txt', encoding='utf-8').read()
+          v = PiperVoice.load('v.onnx')
+          with wave.open(f'{n}.wav', 'wb') as w: v.synthesize_wav(text, w)
+          subprocess.run(['ffmpeg','-hide_banner','-y','-v','error','-i',f'{n}.wav','-c:a','libmp3lame','-b:a','128k','-ac','1','-ar','44100',f'{n}.mp3'], check=True)
+          secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(text.split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          subprocess.run(['ffmpeg','-v','error','-xerror','-i',f'{n}.mp3','-f','null','-'], check=True)
+          P = '${{ matrix.prefix }}'
+          key = f'{P}/audio/resumo.mp3' if n == 'resumo' else f'{P}/audio/pt-br-v1/{n}.mp3'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3')
+          print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
+  limpar:
+    needs: tts
+    runs-on: ubuntu-latest
+    steps:
+      - run: python -m pip install -q boto3
+      - name: Apagar do R2 os capítulos com a numeração antiga
+        run: |
+          python - <<'PY'
+          import boto3, os
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          P = 'seduc-ma-professor-arte-2026/audio/pt-br-v1/'
+          for n in ['04-artes-visuais-e-cinema','05-musica-teatro-e-danca','06-leis-e-cultura-popular','07-cotidiano-leitura-e-seculo-xx','08-epistemologia-tecnologias-e-metodologias','09-redacao-fcc']:
+              s3.delete_object(Bucket='apostila', Key=P + n + '.mp3'); print('apagado', n)
+          print(sorted(o['Key'] for o in s3.list_objects_v2(Bucket='apostila', Prefix=P).get('Contents', [])))
+          PY
