@@ -1080,5 +1080,45 @@
   ],
   "resumo": "Concurso Público Unificado do Estado do Maranhão, organizado pela FCC (Edital nº 01/2026, publicado em 17/11/2026). Na SEDUC-MA, os cargos com apostila da Trilha Aprova são Professor de Língua Portuguesa, Professor de Matemática, Professor – Atendimento Educacional Especializado (188 vagas, vencimento de R$ 3.836,25 para 40 horas), Professor – Biologia (167 vagas), Professor – História (163 vagas), Professor – Química (142 vagas), Professor – Geografia (141 vagas), Professor – Física (123 vagas), Professor – Língua Estrangeira Inglês (121 vagas), Professor – Educação Física (118 vagas), Professor – Filosofia (102 vagas), Professor – Arte (79 vagas), Professor – Sociologia (76 vagas) e Especialista em Educação – Supervisão Escolar (170 vagas, R$ 1.918,12). Inscrições de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 04/04/2027, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís (cronograma sujeito a alterações).",
   "capturedAt": "2026-11-28"
+ },
+ {
+  "id": "go-aparecida-de-goiania-educacao-01-2026",
+  "orgao": "Prefeitura de Aparecida de Goiânia — Secretaria Municipal de Educação",
+  "municipio": "Aparecida de Goiânia",
+  "uf": "GO",
+  "banca": "Instituto Verbena/UFG",
+  "edital": "Concurso Público – Edital nº 01/2026 (Educação), consolidado pelo Edital Complementar nº 01/2026",
+  "status": "inscricoes_abertas",
+  "inscricaoInicio": "2026-11-09",
+  "inscricaoFim": "2026-12-09",
+  "dataProva": "2027-01-31",
+  "dataProvaConfirmada": false,
+  "vagas": null,
+  "salarioMin": 2825.11,
+  "salarioMax": 4508.28,
+  "escolaridade": [
+   "medio",
+   "superior"
+  ],
+  "cargos": [
+   "Profissional da Educação I – Pedagogia",
+   "Profissional da Educação I – Língua Portuguesa",
+   "Profissional da Educação I – Educação Física",
+   "Agente Educativo",
+   "Auxiliar de Secretaria"
+  ],
+  "taxaInscricao": 150.0,
+  "sourceUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+  "editalUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+  "produtos": [
+   "aparecida-de-goiania-pe1-pedagogia-2026",
+   "simulados-aparecida-de-goiania-pe1-pedagogia-2026",
+   "aparecida-de-goiania-pe1-lingua-portuguesa-2026",
+   "aparecida-de-goiania-pe1-educacao-fisica-2026",
+   "aparecida-de-goiania-agente-educativo-2026",
+   "aparecida-de-goiania-auxiliar-de-secretaria-2026"
+  ],
+  "resumo": "Concurso da Secretaria Municipal de Educação de Aparecida de Goiânia (GO), organizado pelo Instituto Verbena/UFG (Edital nº 01/2026, consolidado pelo Complementar nº 01/2026). Os cargos com apostila da Trilha Aprova são Profissional da Educação I – Pedagogia, PE-I – Língua Portuguesa (16 vagas + 80 de cadastro reserva), PE-I – Educação Física (55 + 275), Agente Educativo e Auxiliar de Secretaria (121 + 605). O PE-I tem vencimento de R$ 4.508,28 para 30 horas semanais. Inscrições de 09/11/2026 a 09/12/2026 no site do Instituto Verbena, com taxa de R$ 150,00 para o PE-I. As provas objetiva e de redação estão previstas para 31/01/2027 (cronograma sujeito a alterações).",
+  "capturedAt": "2026-11-29"
  }
 ]

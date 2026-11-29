@@ -12371,5 +12371,144 @@
         "a": "Sim. A Lei Municipal nº 1.625/2026 e a Lei Municipal nº 1.416/2022 têm teoria artigo por artigo, mais de 500 questões de Conhecimentos Específicos e o texto integral no caderno de lei seca, já com as alterações que a Lei nº 1.625 fez no Estatuto dos Servidores."
       }
     ]
+  },
+  "aparecida-de-goiania-pe1-lingua-portuguesa-2026": {
+    "slug": "aparecida-de-goiania-pe1-lingua-portuguesa-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026",
+    "examBoard": "Instituto Verbena/UFG",
+    "category": "Concursos públicos",
+    "name": "PE-I Língua Portuguesa - Aparecida de Goiânia 2026 + audiobook",
+    "shortName": "PE-I Língua Portuguesa Aparecida 2026",
+    "edition": "Pós-edital 01/2026 (consolidado pelo Complementar 01/2026), edição de 29/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Profissional da Educação I – Língua Portuguesa, Secretaria Municipal de Educação de Aparecida de Goiânia/GO",
+    "currency": "brl",
+    "priceCents": 3190,
+    "stripePriceEnv": "STRIPE_PRICE_APARECIDA_PE1_LINGUA_PORTUGUESA_2026",
+    "description": "Apostila digital para Profissional da Educação I (PE-I) – Língua Portuguesa da Prefeitura de Aparecida de Goiânia/GO, edital 01/2026, banca Instituto Verbena/UFG, prova objetiva e redação em 31/01/2027. PDF único de 815 páginas com 1.712 questões comentadas de 4 alternativas, no formato da prova: Língua Portuguesa (peso 3), Redação (critérios do edital), Raciocínio Lógico-Matemático, Goiás e Aparecida de Goiânia e todos os Conhecimentos Específicos de Língua Portuguesa: Constituição e LDB (implicações para o ensino de Língua Portuguesa), DCN de formação de professores (Resolução CNE/CP nº 4/2024), Ideb, PNE (Lei nº 15.388/2026), BNCC de Língua Portuguesa, Lei Orgânica, planejamento, sequências didáticas e projetos de leitura e escrita, avaliação, metodologias ativas, tecnologias digitais e inclusão, concepções de linguagem, aquisição da linguagem, variação e preconceito linguístico, concepções de gramática, gêneros, estratégias de leitura, intertextualidade, coesão e coerência, produção textual e oralidade, análise linguística, letramentos e multiletramentos, letramento literário, literatura brasileira e alfabetização. 2 simulados de 50 questões e audiobook em 8 capítulos.",
+    "proofPoints": [
+      "PDF único com 815 páginas",
+      "1.712 questões comentadas, 4 alternativas como na prova",
+      "2 simulados de 50 questões com os pesos do edital",
+      "BNCC de Língua Portuguesa, gêneros, leitura, análise linguística e letramentos",
+      "Redação dissertativa com os critérios do Instituto Verbena",
+      "Audiobook em 8 capítulos + resumo narrado"
+    ],
+    "assets": {
+      "coverKey": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/images/capa.png",
+      "pdfKey": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/docs/apostila-aparecida-de-goiania-pe1-lingua-portuguesa-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Aparecida_PE-I_Lingua_Portuguesa_2026.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PE-I Língua Portuguesa Aparecida 2026",
+        "key": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_PE-I_Lingua_Portuguesa_Aparecida_2026.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e Língua Portuguesa",
+          "key": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/audio/pt-br-v1/01-a-prova-e-portugues.mp3",
+          "downloadName": "01-a-prova-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Redação, raciocínio lógico e Goiás e Aparecida de Goiânia",
+          "key": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/audio/pt-br-v1/02-redacao-raciocinio-goias.mp3",
+          "downloadName": "02-redacao-raciocinio-goias.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Constituição, LDB, formação de professores, Ideb, PNE, BNCC e Lei Orgânica",
+          "key": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3",
+          "downloadName": "03-legislacao-bncc-lei-organica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Planejamento, avaliação, metodologias ativas, tecnologias e inclusão",
+          "key": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/audio/pt-br-v1/04-planejamento-avaliacao-inclusao.mp3",
+          "downloadName": "04-planejamento-avaliacao-inclusao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Concepções de linguagem, aquisição, variação linguística e gramática",
+          "key": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/audio/pt-br-v1/05-concepcoes-de-linguagem.mp3",
+          "downloadName": "05-concepcoes-de-linguagem.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Gêneros, leitura, intertextualidade, coesão e produção de textos",
+          "key": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/audio/pt-br-v1/06-generos-leitura-producao.mp3",
+          "downloadName": "06-generos-leitura-producao.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Análise linguística: a gramática a serviço do texto",
+          "key": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/audio/pt-br-v1/07-analise-linguistica.mp3",
+          "downloadName": "07-analise-linguistica.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Letramentos, letramento literário, literatura e alfabetização",
+          "key": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/audio/pt-br-v1/08-letramentos-literatura.mp3",
+          "downloadName": "08-letramentos-literatura.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-01-31",
+      "confirmed": false,
+      "source": "Instituto Verbena/UFG, Edital 01/2026 Aparecida de Goiânia (Educação) — inscrições até 09/12/2026, provas objetiva e de redação previstas para 31/01/2027",
+      "sourceUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/"
+    },
+    "seoTitle": "Apostila PE-I Língua Portuguesa Aparecida 2026 | Trilha Aprova",
+    "seoDescription": "Apostila PE-I Língua Portuguesa Aparecida de Goiânia 2026 (Verbena/UFG): 815 páginas, 1.712 questões, BNCC, gêneros, redação e audiobook.",
+    "storefront": {
+      "badge": "APARECIDA DE GOIÂNIA 2026 • PE-I LÍNGUA PORTUGUESA • VERBENA/UFG",
+      "cover3d": "/assets/capa-aparecida-de-goiania-pe1-lingua-portuguesa-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PE-I Língua Portuguesa em Aparecida: 16 vagas + 80 de reserva, R$ 4.508. Todo o edital, redação e audiobook",
+      "shortTag": "Aparecida de Goiânia · PE-I Língua Portuguesa",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "815 páginas: todo o edital"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 1.612 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Língua Portuguesa",
+          "detalhe": "BNCC, concepções de linguagem, gêneros, análise linguística, letramentos"
+        }
+      ],
+      "subheadline": "Nível superior · Banca Instituto Verbena/UFG · Provas objetiva e de redação em 31/01/2027",
+      "comboCovers": [
+        "/assets/capa-aparecida-de-goiania-pe1-lingua-portuguesa-2026-simulados-3d.webp",
+        "/assets/capa-aparecida-de-goiania-pe1-lingua-portuguesa-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura de Aparecida de Goiânia (GO)",
+        "cargo": "PE-I Língua Portuguesa",
+        "salario": "R$ 4.508,28 (30h)",
+        "vagas": "16 + 80 CR",
+        "taxa": "R$ 150,00",
+        "inscricoes": "09/11/2026 a 09/12/2026",
+        "requisito": "Licenciatura plena em Letras – Língua Portuguesa, Português/Inglês ou Português/Espanhol",
+        "url": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+        "paginas": 815,
+        "questoes": 1712
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }
