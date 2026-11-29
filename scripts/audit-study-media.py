@@ -62,6 +62,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 658,
         'topics': ['auxiliar de secretaria', 'aparecida', 'verbena', 'gabarito', 'simulado'],
     },
+    'aparecida-de-goiania-pe1-lingua-portuguesa-2026': {
+        'pages': 815,
+        'topics': ['língua portuguesa', 'aparecida', 'verbena', 'gabarito', 'simulado'],
+    },
     'aparecida-de-goiania-pe1-educacao-fisica-2026': {
         'pages': 307,
         'topics': ['educação física', 'aparecida', 'verbena', 'gabarito', 'simulado'],
