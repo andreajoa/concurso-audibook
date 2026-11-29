@@ -216,7 +216,7 @@ SPEC = {
  'aparecida-de-goiania-pe1-lingua-portuguesa-2026': dict(sim_t1='SIMULADOS', sigla='LÍNGUA PORTUGUESA', cobre='PREFEITURA DE APARECIDA DE GOIÂNIA • 2026', ed='EDITAL Nº 01/2026 • VERBENA/UFG', lomb=['APARECIDA', 'DE GOIÂNIA', 'PE-I PORTUGUÊS • 2026'],
    completa=('PE-I', 'LÍNGUA PORTUGUESA', ['Verbena/UFG • 815 páginas • 1.712 questões comentadas', 'Português • Redação • Raciocínio Lógico • Goiás', 'BNCC • Gêneros • Análise linguística • Letramentos']),
    simulados=['2 simulados de 50 questões • 4 alternativas', 'pesos da prova: Português 3 • Específicos 2', 'gabarito comentado questão a questão'],
-   terceiro=('LÍNGUA PORTUGUESA', ['Concepções de linguagem e variação', 'Gêneros, leitura e produção de textos', 'Letramento literário e alfabetização']))
+   terceiro=('ENSINO DA LÍNGUA', ['Concepções de linguagem e variação', 'Gêneros, leitura e produção de textos', 'Letramento literário e alfabetização']))
 ,
  'aparecida-de-goiania-pe1-educacao-fisica-2026': dict(sim_t1='SIMULADOS', sigla='EDUCAÇÃO FÍSICA', cobre='PREFEITURA DE APARECIDA DE GOIÂNIA • 2026', ed='EDITAL Nº 01/2026 • VERBENA/UFG', lomb=['APARECIDA', 'DE GOIÂNIA', 'PE-I ED. FÍSICA • 2026'],
    completa=('PE-I', 'EDUCAÇÃO FÍSICA', ['Verbena/UFG • 307 páginas • 868 questões comentadas', 'Português • Redação • Raciocínio Lógico • Goiás', 'BNCC • Abordagens • Esporte educacional • Saúde • Inclusão']),
