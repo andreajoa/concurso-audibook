@@ -1,4 +1,4 @@
-name: SEDUC-MA Professor Educação Física - PDF e audiobook na nuvem
+name: SEDUC-MA Professor Educação Física - PDF na nuvem (v2, capa interna)
 on:
   push:
     branches: [claude/seduc-ef-media]
@@ -19,7 +19,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { slug: seduc-ma-professor-educacao-fisica-2026, asset: 808257702, size: 1884002, suf: "" }
+          - { slug: seduc-ma-professor-educacao-fisica-2026, asset: 808275109, size: 1883754, suf: "" }
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
@@ -43,57 +43,4 @@ jobs:
           key = f'{slug}/docs/apostila-{slug}.pdf'
           s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
           h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
-          PY
-  tts:
-    runs-on: ubuntu-latest
-    timeout-minutes: 240
-    strategy:
-      fail-fast: false
-      max-parallel: 9
-      matrix:
-        include:
-          - { prefix: seduc-ma-professor-educacao-fisica-2026, asset: 808257697, nome: resumo }
-          - { prefix: seduc-ma-professor-educacao-fisica-2026, asset: 808257697, nome: 01-a-prova-e-o-maranhao }
-          - { prefix: seduc-ma-professor-educacao-fisica-2026, asset: 808257697, nome: 02-portugues-matematica-e-informatica }
-          - { prefix: seduc-ma-professor-educacao-fisica-2026, asset: 808257697, nome: 03-escola-abordagens-e-metodologias }
-          - { prefix: seduc-ma-professor-educacao-fisica-2026, asset: 808257697, nome: 04-jogos-dancas-ginasticas-e-circo }
-          - { prefix: seduc-ma-professor-educacao-fisica-2026, asset: 808257697, nome: 05-lutas-capoeira-e-aventura }
-          - { prefix: seduc-ma-professor-educacao-fisica-2026, asset: 808257697, nome: 06-esportes-e-paralimpicos }
-          - { prefix: seduc-ma-professor-educacao-fisica-2026, asset: 808257697, nome: 07-corpo-saude-e-sociedade }
-          - { prefix: seduc-ma-professor-educacao-fisica-2026, asset: 808257697, nome: 08-redacao-fcc }
-    steps:
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
-      - run: |
-          for t in 1 2 3 4 5; do sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
-          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
-          python -m pip install -q piper-tts==1.4.2 boto3
-      - name: Voz aprovada e roteiro
-        run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671778 > v.onnx
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
-          sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > tts.zip
-          test "$(stat -c%s tts.zip)" -eq 161380 && unzip -q tts.zip -d tts && test -s "tts/${{ matrix.nome }}.txt"
-      - name: Sintetizar, validar ritmo e enviar ao R2
-        run: |
-          python - <<'PY'
-          import wave, subprocess, os, boto3
-          from piper import PiperVoice
-          n = '${{ matrix.nome }}'
-          text = open(f'tts/{n}.txt', encoding='utf-8').read()
-          v = PiperVoice.load('v.onnx')
-          with wave.open(f'{n}.wav', 'wb') as w: v.synthesize_wav(text, w)
-          subprocess.run(['ffmpeg','-hide_banner','-y','-v','error','-i',f'{n}.wav','-c:a','libmp3lame','-b:a','128k','-ac','1','-ar','44100',f'{n}.mp3'], check=True)
-          secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
-          words = len(text.split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
-          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
-          subprocess.run(['ffmpeg','-v','error','-xerror','-i',f'{n}.mp3','-f','null','-'], check=True)
-          P = '${{ matrix.prefix }}'
-          key = f'{P}/audio/resumo.mp3' if n == 'resumo' else f'{P}/audio/pt-br-v1/{n}.mp3'
-          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
-                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
-          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3')
-          print('R2_OK', key, h['ContentLength'], round(secs))
           PY
