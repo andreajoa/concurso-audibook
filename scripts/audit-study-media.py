@@ -174,6 +174,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1738,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],
     },
+    'seduc-ma-professor-geografia-2026': {
+        'pages': 1257,
+        'topics': ['geografia', 'seduc-ma', 'cartografia', 'gabarito', 'simulado'],
+    },
     'seduc-ma-professor-quimica-2026': {
         'pages': 1117,
         'topics': ['química', 'seduc-ma', 'orgânica', 'gabarito', 'simulado'],
