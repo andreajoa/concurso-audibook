@@ -9100,9 +9100,9 @@
     "currency": "brl",
     "priceCents": 4190,
     "stripePriceEnv": "STRIPE_PRICE_SEDUC_MA_PROFESSOR_AEE_2026",
-    "description": "Apostila digital para Professor – Atendimento Educacional Especializado (AEE) da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 12, 188 vagas). PDF único de 1.497 páginas com 2.175 questões comentadas de cinco alternativas no estilo FCC, 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos) com o cálculo da nota pelos pesos do edital, e caderno de lei seca. Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos completos, conferidos no texto vigente da Resolução CNE/CEB nº 4/2009, do Decreto nº 12.686/2025 (Política Nacional de Educação Especial Inclusiva, com as alterações do Decreto nº 12.773/2025), da LDB, da Lei Brasileira de Inclusão, da Lei nº 12.764/2012 (TEA), da Lei nº 10.436/2002 e do Decreto nº 5.626/2005 (Libras), da Lei nº 14.254/2021 e da Convenção da ONU: fundamentos e conceitos da educação especial na perspectiva inclusiva, público-alvo (deficiência, transtorno do espectro autista e altas habilidades ou superdotação), objetivos, organização e atribuições do professor do AEE, estudo de caso, PAEE e PEI, sala de recursos multifuncionais, recursos pedagógicos e de acessibilidade, autonomia e avaliação, acessibilidade arquitetônica, comunicacional, pedagógica e atitudinal, tecnologia assistiva, comunicação aumentativa e alternativa, Braille, soroban e Libras, adaptações curriculares, Desenho Universal para a Aprendizagem (DUA), avaliação na perspectiva inclusiva, barreiras, legislação e políticas públicas, capacitismo, família e trabalho colaborativo. Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Professor – Atendimento Educacional Especializado (AEE) da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 12, 188 vagas). PDF único de 1.498 páginas com 2.175 questões comentadas de cinco alternativas no estilo FCC, 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos) com o cálculo da nota pelos pesos do edital, e caderno de lei seca. Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos completos, conferidos no texto vigente da Resolução CNE/CEB nº 4/2009, do Decreto nº 12.686/2025 (Política Nacional de Educação Especial Inclusiva, com as alterações do Decreto nº 12.773/2025), da LDB, da Lei Brasileira de Inclusão, da Lei nº 12.764/2012 (TEA), da Lei nº 10.436/2002 e do Decreto nº 5.626/2005 (Libras), da Lei nº 14.254/2021 e da Convenção da ONU: fundamentos e conceitos da educação especial na perspectiva inclusiva, público-alvo (deficiência, transtorno do espectro autista e altas habilidades ou superdotação), objetivos, organização e atribuições do professor do AEE, estudo de caso, PAEE e PEI, sala de recursos multifuncionais, recursos pedagógicos e de acessibilidade, autonomia e avaliação, acessibilidade arquitetônica, comunicacional, pedagógica e atitudinal, tecnologia assistiva, comunicação aumentativa e alternativa, Braille, soroban e Libras, adaptações curriculares, Desenho Universal para a Aprendizagem (DUA), avaliação na perspectiva inclusiva, barreiras, legislação e políticas públicas, capacitismo, família e trabalho colaborativo. Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.497 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 12",
+      "PDF único com 1.498 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 12",
       "2.175 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "AEE: estudo de caso, PAEE e PEI, sala de recursos multifuncionais e atribuições do professor",
@@ -9192,7 +9192,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.497 páginas: Gerais + todos os Específicos"
+          "detalhe": "1.498 páginas: Gerais + todos os Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -9217,7 +9217,7 @@
         "inscricoes": "14/12/2026 a 29/01/2027",
         "requisito": "Licenciatura Plena + curso de 120 horas na área de deficiência intelectual",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 1497,
+        "paginas": 1498,
         "questoes": 2175
       },
       "area": "educacao"
@@ -9231,7 +9231,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Professor de AEE da SEDUC-MA?",
-        "a": "R$ 41,90 em pagamento único, com PDF de 1.497 páginas, 2.175 questões comentadas, 2 simulados de 50 questões, lei seca, curso de redação FCC e audiobook em 8 capítulos."
+        "a": "R$ 41,90 em pagamento único, com PDF de 1.498 páginas, 2.175 questões comentadas, 2 simulados de 50 questões, lei seca, curso de redação FCC e audiobook em 8 capítulos."
       },
       {
         "q": "O que cai na prova de Professor – Atendimento Educacional Especializado do Concurso Unificado MA?",
@@ -9260,15 +9260,15 @@
     "category": "Concursos públicos",
     "name": "Apostila SEDUC-MA 2026 Professor de Biologia · Concurso Unificado MA (FCC) + audiobook",
     "shortName": "SEDUC-MA Professor de Biologia — Concurso Unificado MA",
-    "edition": "Pós-edital · edição de 29/11/2026 · Edital nº 01/2026 (FCC), publicado em 17/11/2026",
+    "edition": "Pós-edital · edição de 28/11/2026 · Edital nº 01/2026 (FCC), publicado em 17/11/2026",
     "author": "Trilha Aprova",
     "audience": "Professor – Biologia da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 13 do Concurso Unificado MA",
     "currency": "brl",
     "priceCents": 4190,
     "stripePriceEnv": "STRIPE_PRICE_SEDUC_MA_PROFESSOR_BIOLOGIA_2026",
-    "description": "Apostila digital para Professor – Biologia da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 13, 167 vagas). PDF único de 1.149 páginas com 2.236 questões comentadas de cinco alternativas no estilo FCC — entre elas questões de cálculo de genética (probabilidade, Leis de Mendel, sistema ABO, fator Rh, herança ligada ao X e Hardy-Weinberg) — e 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos) com o cálculo da nota pelos pesos do edital. Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos completos: citologia e bioquímica celular (água, sais minerais, carboidratos, lipídios, proteínas, enzimas, vitaminas e ácidos nucleicos, membrana, organelas, núcleo, síntese de proteínas, respiração, fermentação, fotossíntese, mitose e meiose); origem da vida, teorias evolutivas, evolução humana, sistemas de classificação, nomenclatura e grandes grupos de organismos; reprodução, gametogênese, embriologia e anexos embrionários; genética, mutações, paternidade por DNA, engenharia genética, clonagem e transgênicos; doenças causadas por vírus, bactérias, protozoários e vermes, com os ciclos dos parasitas; anatomia e fisiologia comparada, vegetal e humana, reprodução humana e ciclo menstrual; ecologia, ciclos biogeoquímicos, relações ecológicas, biomas do Brasil e do Maranhão, bioacumulação, espécies ameaçadas e questões socioambientais. Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Professor – Biologia da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 13, 167 vagas). PDF único de 1.150 páginas com 2.236 questões comentadas de cinco alternativas no estilo FCC — entre elas questões de cálculo de genética (probabilidade, Leis de Mendel, sistema ABO, fator Rh, herança ligada ao X e Hardy-Weinberg) — e 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos) com o cálculo da nota pelos pesos do edital. Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos completos: citologia e bioquímica celular (água, sais minerais, carboidratos, lipídios, proteínas, enzimas, vitaminas e ácidos nucleicos, membrana, organelas, núcleo, síntese de proteínas, respiração, fermentação, fotossíntese, mitose e meiose); origem da vida, teorias evolutivas, evolução humana, sistemas de classificação, nomenclatura e grandes grupos de organismos; reprodução, gametogênese, embriologia e anexos embrionários; genética, mutações, paternidade por DNA, engenharia genética, clonagem e transgênicos; doenças causadas por vírus, bactérias, protozoários e vermes, com os ciclos dos parasitas; anatomia e fisiologia comparada, vegetal e humana, reprodução humana e ciclo menstrual; ecologia, ciclos biogeoquímicos, relações ecológicas, biomas do Brasil e do Maranhão, bioacumulação, espécies ameaçadas e questões socioambientais. Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.149 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 13",
+      "PDF único com 1.150 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 13",
       "2.236 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "Genética com contas resolvidas: Mendel, probabilidade, ABO, Rh, herança ligada ao X e Hardy-Weinberg",
@@ -9357,7 +9357,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.149 páginas: Gerais + todos os Específicos"
+          "detalhe": "1.150 páginas: Gerais + todos os Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -9382,7 +9382,7 @@
         "inscricoes": "14/12/2026 a 29/01/2027",
         "requisito": "Licenciatura Plena em Biologia ou em Ciências Naturais",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 1149,
+        "paginas": 1150,
         "questoes": 2236
       },
       "area": "educacao"
@@ -9396,7 +9396,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Professor de Biologia da SEDUC-MA?",
-        "a": "R$ 41,90 em pagamento único, com PDF de 1.149 páginas, 2.236 questões comentadas, 2 simulados de 50 questões, curso de redação FCC e audiobook em 8 capítulos."
+        "a": "R$ 41,90 em pagamento único, com PDF de 1.150 páginas, 2.236 questões comentadas, 2 simulados de 50 questões, curso de redação FCC e audiobook em 8 capítulos."
       },
       {
         "q": "O que cai na prova de Professor de Biologia do Concurso Unificado MA?",
@@ -9425,15 +9425,15 @@
     "category": "Concursos públicos",
     "name": "Apostila SEDUC-MA 2026 Professor de História · Concurso Unificado MA (FCC) + audiobook",
     "shortName": "SEDUC-MA Professor de História — Concurso Unificado MA",
-    "edition": "Pós-edital · edição de 30/11/2026 · Edital nº 01/2026 (FCC), publicado em 17/11/2026",
+    "edition": "Pós-edital · edição de 28/11/2026 · Edital nº 01/2026 (FCC), publicado em 17/11/2026",
     "author": "Trilha Aprova",
     "audience": "Professor – História da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 18 do Concurso Unificado MA",
     "currency": "brl",
     "priceCents": 4190,
     "stripePriceEnv": "STRIPE_PRICE_SEDUC_MA_PROFESSOR_HISTORIA_2026",
-    "description": "Apostila digital para Professor – História da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 18, 163 vagas). PDF único de 1.019 páginas com 1.648 questões comentadas de cinco alternativas no estilo FCC e 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos) com o cálculo da nota pelos pesos do edital. Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos completos: ensino de História (Annales, fontes, linguagens e as Leis nº 10.639/2003 e nº 11.645/2008); Antiguidade oriental, Grécia e Roma; Idade Média, feudalismo e transição para o capitalismo; Renascimento, absolutismo, Reforma e Contrarreforma e grandes navegações; sociedades africanas (Gana, Mali, iorubás, Daomé, Congo e Monomotapa), tráfico atlântico e diáspora; a América antes dos europeus; Brasil Colônia, rebeliões e emancipação; Iluminismo, Revolução Francesa, Revolução Industrial e ideologias do século XIX; Brasil Imperial e a Balaiada; Brasil Republicano, Canudos, Era Vargas, populismo, ditadura e redemocratização; questões indígenas, étnico-raciais, de gênero e direitos humanos; mundo contemporâneo, neoliberalismo, BRICS e conflitos do século XXI; e o Maranhão nos séculos XX e XXI. Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Professor – História da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 18, 163 vagas). PDF único de 1.020 páginas com 1.648 questões comentadas de cinco alternativas no estilo FCC e 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos) com o cálculo da nota pelos pesos do edital. Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos completos: ensino de História (Annales, fontes, linguagens e as Leis nº 10.639/2003 e nº 11.645/2008); Antiguidade oriental, Grécia e Roma; Idade Média, feudalismo e transição para o capitalismo; Renascimento, absolutismo, Reforma e Contrarreforma e grandes navegações; sociedades africanas (Gana, Mali, iorubás, Daomé, Congo e Monomotapa), tráfico atlântico e diáspora; a América antes dos europeus; Brasil Colônia, rebeliões e emancipação; Iluminismo, Revolução Francesa, Revolução Industrial e ideologias do século XIX; Brasil Imperial e a Balaiada; Brasil Republicano, Canudos, Era Vargas, populismo, ditadura e redemocratização; questões indígenas, étnico-raciais, de gênero e direitos humanos; mundo contemporâneo, neoliberalismo, BRICS e conflitos do século XXI; e o Maranhão nos séculos XX e XXI. Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.019 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 18",
+      "PDF único com 1.020 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 18",
       "1.648 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "Ensino de História: Annales, fontes, linguagens e as Leis nº 10.639 e nº 11.645",
@@ -9522,7 +9522,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.019 páginas: Gerais + todos os Específicos"
+          "detalhe": "1.020 páginas: Gerais + todos os Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -9547,7 +9547,7 @@
         "inscricoes": "14/12/2026 a 29/01/2027",
         "requisito": "Licenciatura Plena em História (ou Estudos Sociais/Ciências Humanas com habilitação em História)",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 1019,
+        "paginas": 1020,
         "questoes": 1648
       },
       "area": "educacao"
@@ -9561,7 +9561,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Professor de História da SEDUC-MA?",
-        "a": "R$ 41,90 em pagamento único, com PDF de 1.019 páginas, 1.648 questões comentadas, 2 simulados de 50 questões, curso de redação FCC e audiobook em 8 capítulos."
+        "a": "R$ 41,90 em pagamento único, com PDF de 1.020 páginas, 1.648 questões comentadas, 2 simulados de 50 questões, curso de redação FCC e audiobook em 8 capítulos."
       },
       {
         "q": "O que cai na prova de Professor de História do Concurso Unificado MA?",
@@ -9574,6 +9574,172 @@
       {
         "q": "O edital de História fala em cultura capixaba. A apostila trata disso?",
         "a": "Sim. O item sobre o Maranhão nos séculos XX e XXI cita, por aparente erro de transcrição, manifestações do Espírito Santo (Congo, Ticumbi, Alardo, Jongo). A apostila estuda o Maranhão em profundidade e traz também um resumo dessas manifestações."
+      },
+      {
+        "q": "Onde comprar a apostila em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ]
+  },
+  "seduc-ma-professor-quimica-2026": {
+    "slug": "seduc-ma-professor-quimica-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público Unificado do Estado do Maranhão — SEDUC-MA, Edital nº 01/2026 (FCC), cargo 24: Professor – Química",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-MA 2026 Professor de Química · Concurso Unificado MA (FCC) + audiobook",
+    "shortName": "SEDUC-MA Professor de Química — Concurso Unificado MA",
+    "edition": "Pós-edital · edição de 28/11/2026 · Edital nº 01/2026 (FCC), publicado em 17/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Professor – Química da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 24 do Concurso Unificado MA",
+    "currency": "brl",
+    "priceCents": 4190,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_MA_PROFESSOR_QUIMICA_2026",
+    "description": "Apostila digital para Professor – Química da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 24, 142 vagas). PDF único de 1.117 páginas com 2.251 questões comentadas de cinco alternativas no estilo FCC e 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos) com o cálculo da nota pelos pesos do edital. Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos completos: História da Química, evolução dos modelos atômicos e tabela periódica; ligações iônica, covalente e metálica, eletronegatividade, geometria molecular, teoria da ligação de valência, orbitais híbridos e moleculares e forças intermoleculares; sólidos, líquidos e gases, com as leis dos gases e a equação de Clapeyron; funções inorgânicas, reações e estequiometria; soluções, concentração, solubilidade, propriedades coligativas, eletrólitos e íons em solução aquosa; cinética, equilíbrio químico e pH, com termoquímica e eletroquímica; Química Orgânica, funções, reações e mecanismos; e ensino de Química (níveis do conhecimento químico, experimentação investigativa, abordagem CTS e três momentos pedagógicos), Química Verde e sustentabilidade. Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.117 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 24",
+      "2.251 questões comentadas com cinco alternativas, no estilo FCC",
+      "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
+      "História da Química, modelos atômicos, tabela periódica e ligações químicas",
+      "Teoria da ligação de valência, orbitais híbridos e orbitais moleculares",
+      "Gases, soluções, propriedades coligativas e eletrólitos, com contas resolvidas",
+      "Cinética, equilíbrio, pH e Química Orgânica com mecanismos de reação",
+      "Ensino de Química: abordagem CTS, experimentação investigativa e Química Verde",
+      "Redação dissertativo-argumentativa no padrão FCC (20 a 30 linhas, nota mínima 6)",
+      "Audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-ma-professor-quimica-2026/images/capa.png",
+      "pdfKey": "seduc-ma-professor-quimica-2026/docs/apostila-seduc-ma-professor-quimica-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_MA_Professor_Quimica.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-MA Professor de Química",
+        "key": "seduc-ma-professor-quimica-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_MA_Professor_Quimica.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da FCC e a Geografia e a História do Maranhão",
+          "key": "seduc-ma-professor-quimica-2026/audio/pt-br-v1/01-a-prova-e-o-maranhao.mp3",
+          "downloadName": "01-a-prova-e-o-maranhao.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Língua Portuguesa, matemática, raciocínio lógico e noções de informática",
+          "key": "seduc-ma-professor-quimica-2026/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3",
+          "downloadName": "02-portugues-matematica-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "História da Química, modelo atômico, tabela periódica e ligações químicas",
+          "key": "seduc-ma-professor-quimica-2026/audio/pt-br-v1/03-historia-atomo-e-ligacoes.mp3",
+          "downloadName": "03-historia-atomo-e-ligacoes.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Sólidos, líquidos e gases, funções químicas e reações",
+          "key": "seduc-ma-professor-quimica-2026/audio/pt-br-v1/04-estados-funcoes-e-reacoes.mp3",
+          "downloadName": "04-estados-funcoes-e-reacoes.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Soluções, propriedades coligativas e eletrólitos",
+          "key": "seduc-ma-professor-quimica-2026/audio/pt-br-v1/05-solucoes-e-eletrolitos.mp3",
+          "downloadName": "05-solucoes-e-eletrolitos.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Cinética e equilíbrio químico, termoquímica e eletroquímica",
+          "key": "seduc-ma-professor-quimica-2026/audio/pt-br-v1/06-cinetica-e-equilibrio.mp3",
+          "downloadName": "06-cinetica-e-equilibrio.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Química Orgânica, ensino de Química e sustentabilidade",
+          "key": "seduc-ma-professor-quimica-2026/audio/pt-br-v1/07-organica-ensino-e-sustentabilidade.mp3",
+          "downloadName": "07-organica-ensino-e-sustentabilidade.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "A redação dissertativo-argumentativa no padrão FCC",
+          "key": "seduc-ma-professor-quimica-2026/audio/pt-br-v1/08-redacao-fcc.mp3",
+          "downloadName": "08-redacao-fcc.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-04",
+      "confirmed": false,
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "seoTitle": "Apostila Unificado MA 2026 Professor Química em PDF | Trilha Aprova",
+    "seoDescription": "Comprar apostila Concurso Unificado MA 2026 SEDUC-MA Professor de Química em PDF (FCC): ligações, soluções, Orgânica, 2.251 questões e audiobook.",
+    "storefront": {
+      "badge": "CONCURSO UNIFICADO MA • SEDUC • PROFESSOR DE QUÍMICA • FCC",
+      "cover3d": "/assets/capa-seduc-ma-professor-quimica-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-MA: 142 vagas para Professor de Química. Átomo, ligações, soluções, Orgânica, ensino de Química e 2.251 questões",
+      "shortTag": "SEDUC-MA · Professor de Química",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.117 páginas: Gerais + todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 2.151 questões comentadas"
+        },
+        {
+          "titulo": "Curso de Redação FCC",
+          "detalhe": "Grade do edital, modelos e temas para treinar"
+        }
+      ],
+      "subheadline": "Professor – Química · Banca FCC · Prova prevista para 04/04/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-ma-professor-quimica-2026-simulados-3d.webp",
+        "/assets/capa-seduc-ma-professor-quimica-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado da Educação do Maranhão (SEDUC-MA)",
+        "cargo": "Professor – Química",
+        "salario": "R$ 3.836,25 (40h)",
+        "vagas": "142",
+        "taxa": "R$ 120,00",
+        "inscricoes": "14/12/2026 a 29/01/2027",
+        "requisito": "Licenciatura Plena em Química (ou em Ciências/Ciências Naturais com habilitação em Química, ou formação pedagógica com habilitação em Química)",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 1117,
+        "questoes": 2251
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Professor de Química da SEDUC-MA?",
+        "a": "R$ 41,90 em pagamento único, com PDF de 1.117 páginas, 2.251 questões comentadas, 2 simulados de 50 questões, curso de redação FCC e audiobook em 8 capítulos."
+      },
+      {
+        "q": "O que cai na prova de Professor de Química do Concurso Unificado MA?",
+        "a": "Pelo Edital nº 01/2026 (FCC), cargo 24: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2, sobre História da Química, modelo atômico e tabela periódica, ligações químicas e orbitais, sólidos, líquidos e gases, funções e reações, soluções e eletrólitos, cinética e equilíbrio químico, Química Orgânica e ensino de Química com sustentabilidade, além de redação."
+      },
+      {
+        "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de Química?",
+        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Química são 142 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
+      },
+      {
+        "q": "A apostila tem contas de Química resolvidas?",
+        "a": "Sim. Gases (Boyle, Charles e Gay-Lussac e Clapeyron), concentração, diluição, íons em solução, pH, estequiometria e equilíbrio têm exemplos resolvidos na teoria e questões de cálculo com o passo a passo no gabarito comentado."
       },
       {
         "q": "Onde comprar a apostila em PDF?",

@@ -174,16 +174,20 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1738,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],
     },
+    'seduc-ma-professor-quimica-2026': {
+        'pages': 1117,
+        'topics': ['química', 'seduc-ma', 'orgânica', 'gabarito', 'simulado'],
+    },
     'seduc-ma-professor-historia-2026': {
-        'pages': 1019,
+        'pages': 1020,
         'topics': ['história', 'seduc-ma', 'maranhão', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-biologia-2026': {
-        'pages': 1149,
+        'pages': 1150,
         'topics': ['biologia', 'seduc-ma', 'genética', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-aee-2026': {
-        'pages': 1497,
+        'pages': 1498,
         'topics': ['atendimento educacional especializado', 'seduc-ma', 'tecnologia assistiva', 'gabarito', 'simulado'],
     },
     'seduc-ma-especialista-supervisao-escolar-2026': {
