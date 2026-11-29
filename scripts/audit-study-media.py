@@ -174,6 +174,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1738,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],
     },
+    'seduc-ma-professor-ingles-2026': {
+        'pages': 1187,
+        'topics': ['inglês', 'seduc-ma', 'present perfect', 'gabarito', 'simulado'],
+    },
     'seduc-ma-professor-fisica-2026': {
         'pages': 1335,
         'topics': ['física', 'seduc-ma', 'mecânica', 'gabarito', 'simulado'],
