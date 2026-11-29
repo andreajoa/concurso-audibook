@@ -348,6 +348,10 @@ SPEC = {
    completa=('PROFESSOR DE', 'FÍSICA', ['Cargo 16 • 123 vagas • 2.317 questões comentadas', 'Mecânica • Ondas • Fluidos • Termologia', 'Eletromagnetismo • Óptica • Física Moderna']),
    simulados=['2 simulados de 50 questões • 5 alternativas', '20 Conhecimentos Gerais + 30 Específicos', 'gabarito comentado questão a questão'],
    terceiro=('REDAÇÃO E CÁLCULOS', ['Redação FCC • 20 a 30 linhas', 'MHS, circuitos e lentes resolvidos', 'Astronomia • HFC • ensino de Física'])),
+ 'seduc-ma-professor-educacao-fisica-2026': dict(sim_t1='SIMULADOS', sigla='SEDUC-MA', cobre='CONCURSO UNIFICADO DO MARANHÃO • 2026', ed='EDITAL Nº 01/2026 • FCC', lomb=['SEDUC-MA', 'PROFESSOR', 'EDUCAÇÃO FÍSICA'], lomb_completa='PROFESSOR DE EDUCAÇÃO FÍSICA',
+   completa=('PROFESSOR DE', 'EDUCAÇÃO FÍSICA', ['Cargo 14 • 118 vagas • 2.645 questões comentadas', 'BNCC • Abordagens • Metodologias', 'Esportes • Lutas • Danças • Saúde']),
+   simulados=['2 simulados de 50 questões • 5 alternativas', '20 Conhecimentos Gerais + 30 Específicos', 'gabarito comentado questão a questão'],
+   terceiro=('REDAÇÃO E CULTURA CORPORAL', ['Redação FCC • 20 a 30 linhas', 'Cultura corporal do Maranhão', 'Bumba meu boi • Capoeira • Tambor de crioula'])),
  'seduc-ma-professor-ingles-2026': dict(sim_t1='SIMULADOS', sigla='SEDUC-MA', cobre='CONCURSO UNIFICADO DO MARANHÃO • 2026', ed='EDITAL Nº 01/2026 • FCC', lomb=['SEDUC-MA', 'PROFESSOR', 'INGLÊS'],
    completa=('PROFESSOR DE', 'INGLÊS', ['Cargo 21 • 121 vagas • 2.937 questões comentadas', 'Leitura • Vocabulário • Tempos verbais', 'Modais • Voz passiva • Ensino de Inglês']),
    simulados=['2 simulados de 50 questões • 5 alternativas', '20 Conhecimentos Gerais + 30 Específicos', 'gabarito comentado questão a questão'],
@@ -408,7 +412,7 @@ def main(slugs):
         s = SPEC[slug]
         if s['completa']:
             t1, t2, ln = s['completa']
-            gerar(t1, t2, s['cobre'], 'EDIÇÃO COMPLETA — ' + s['ed'], ln, f"{t1} • {t2}" if len(f"{t1} • {t2}") < 26 else t1, s['lomb'], out / f'capa-{slug}-completa-3d.png')
+            gerar(t1, t2, s['cobre'], 'EDIÇÃO COMPLETA — ' + s['ed'], ln, s.get('lomb_completa') or (f"{t1} • {t2}" if len(f"{t1} • {t2}") < 26 else t1), s['lomb'], out / f'capa-{slug}-completa-3d.png')
         st = s.get('sim_t1', 'SIMULADOS')
         gerar(st, s['sigla'], s['cobre'], f'CADERNO DE {st} — ' + s['ed'], s['simulados'], f'{st} • ' + s['sigla'], s['lomb'], out / f'capa-{slug}-simulados-3d.png')
         t3, ln3 = s['terceiro']
