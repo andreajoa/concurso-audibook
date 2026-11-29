@@ -174,6 +174,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1738,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],
     },
+    'seduc-ma-professor-biologia-2026': {
+        'pages': 1149,
+        'topics': ['biologia', 'seduc-ma', 'genética', 'gabarito', 'simulado'],
+    },
     'seduc-ma-professor-aee-2026': {
         'pages': 1497,
         'topics': ['atendimento educacional especializado', 'seduc-ma', 'tecnologia assistiva', 'gabarito', 'simulado'],
