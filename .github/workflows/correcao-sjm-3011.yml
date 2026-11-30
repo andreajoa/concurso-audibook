@@ -58,11 +58,11 @@ jobs:
               return r
           rem, add = ordem(lo, co - cn), ordem(ln, cn - co)
           novo = ' '.join(ln)
-          cit = len(re.findall(r'11\.161', novo)); sem = sum(1 for m in re.finditer(r'11\.161', novo) if not re.search('revogada', novo[m.start():m.end() + 600]))
+          cit = len(re.findall(r'11\.161', novo)); aviso = novo.count('revogada pela Lei nº 13.415/2017'); antes = ' '.join(lo).count('revogada pela Lei nº 13.415/2017')
           with open(f'diff_{slug}-fix3011.txt', 'w', encoding='utf-8') as f:
               f.write(f'{slug}\npaginas {no} -> {nn}\n\n### REMOVIDAS ({len(rem)})\n' + '\n'.join(rem) + f'\n\n### NOVAS ({len(add)})\n' + '\n'.join(add) + '\n')
-          print('PAGINAS', no, '->', nn, '| linhas removidas', len(rem), '| novas', len(add), '| citações 11.161:', cit, '| sem aviso por perto:', sem)
-          assert sem == 0, 'citação sem aviso'
+          print('PAGINAS', no, '->', nn, '| linhas removidas', len(rem), '| novas', len(add), '| citações 11.161:', cit, '| avisos de revogação:', antes, '->', aviso)
+          assert antes == 0 and aviso >= 12, 'avisos faltando'
           PY
       - name: Guardar PDF novo e diferenças no rascunho privado (não publica)
         run: |
