@@ -17,7 +17,7 @@ jobs:
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       REL: untagged-178c210d37c1b32d5982
-      MODO: trocar
+      MODO: conferir
     steps:
       - uses: actions/checkout@v4
         with: { ref: claude/publicar-correcao-aee-2911 }
@@ -87,7 +87,7 @@ jobs:
               resto = [m_.group(0) for m_ in RUIM.finditer(ttot)]
               print('PDF', s, '| páginas', n0, '->', len(d2), '| páginas mexidas', sorted(mud), '| demais páginas idênticas', iguais, '| palavras trocadas', len(dif), '| sobrou "curso no papel":', len(resto), '| título:', d2.metadata.get('title'), flush=True)
               ok_all = globals().get('ok_all', True) and (len(d2) == n0 and iguais and not resto and not sobra and len(mud) > 0)
-              relat.append(f'## {s}\n' + '\n'.join(f'p{p}: {a!r}\n   -> {b!r}' for p, l in sorted(mud.items()) for a, b in l) + '\n\nDIFERENÇAS DE PALAVRAS:\n' + ' '.join(dif))
+              relat.append(f'## {s}\n' + '\n'.join(f'p{p}: {a!r}\n   -> {b!r}' for p, l in sorted(mud.items()) for a, b in l) + '\n\nFORA DO ESPERADO: ' + repr(sobra) + '\n\nDIFERENÇAS DE PALAVRAS:\n' + ' '.join(dif))
               for p in sorted(mud):
                   for nome, arq in (('antes', 'v.pdf'), ('depois', novo)):
                       dd = fitz.open(arq); dd[p - 1].get_pixmap(dpi=70).save(f'papel-{s[:12]}-p{p}-{nome}.png'); dd.close()
