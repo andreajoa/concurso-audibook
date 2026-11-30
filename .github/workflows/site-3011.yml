@@ -1,0 +1,38 @@
+name: Site (30/11) - páginas geradas na nuvem (build-seo) com as capas novas e 704 páginas de Conhecimentos Pedagógicos
+on:
+  push:
+    branches: [claude/publicar-correcao-aee-2911]
+    paths: ['.github/workflows/site-3011.yml']
+permissions:
+  contents: write
+concurrency:
+  group: site-3011
+  cancel-in-progress: false
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref_name }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Gerar HTML, sitemap, llms e feed
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: npm run verify && npm run verify:seo
+      - name: Nenhum número antigo de páginas e nenhum "no papel" de produto no site
+        run: |
+          if grep -rlE '706 páginas' public | grep -v '^public/assets/'; then echo 'número antigo ainda no site'; exit 1; fi
+          if grep -rliE '(curso|apostila) (preparatório )?(completo )?no papel' public | grep -v '^public/assets/'; then echo 'no papel no site'; exit 1; fi
+          echo ok
+      - name: Gravar no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/site-3011.yml
+          git add -A public content products
+          git status --short | grep -v 'public/apostilas/' | head -40
+          git commit -q -m "Site: páginas geradas na nuvem (build-seo) com as capas novas e 704 páginas de Conhecimentos Pedagógicos"
+          git push -q origin HEAD:${{ github.ref_name }}
