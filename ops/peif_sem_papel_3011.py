@@ -133,6 +133,47 @@ def resumo():
     (OUT / 'peif3011_resumo.json').write_text(json.dumps({'key': product['assets']['summary']['key'], 'reckey': f'{SLUG}/audio/summary-record.json', 'durationSeconds': secs, 'sha256': sha(mp3), 'sourceSha256': fp}))
 
 
+def meta_capitulo(n, mp3):
+    spec, product = P.configuration()
+    pdf = SRC / spec['pdfFile']; assert sha(pdf) == spec['pdfSha256']
+    tr = P.prepare_texts(pdf)[n - 1]
+    text, trocas, resto = corrigir(tr['text']); assert trocas > 0 and resto == 0
+    fp = hashlib.sha256((base.VOICE_NAME + '\n' + spec['pdfSha256'] + '\n' + text).encode()).hexdigest()
+    return {'key': tr['key'], 'reckey': f'{SLUG}/audio/chapter-{n}-record.json', 'durationSeconds': P.audio_details(mp3), 'sha256': sha(mp3), 'sourceSha256': fp, 'words': len(text.split())}
+
+
+def publicar():
+    """Publica os candidatos aprovados (pasta cand/), com backup do áudio, do registro e do manifesto."""
+    store = P.Store(); s3, B = store.client, store.bucket
+    cand = Path('cand').resolve(); feitos = {}
+    for item in ('cap1', 'cap8', 'resumo'):
+        mp3 = cand / f'peif3011_{item}.mp3'; jp = cand / f'peif3011_{item}.json'
+        meta = json.loads(jp.read_text()) if jp.exists() else meta_capitulo(int(item[3:]), mp3)
+        assert sha(mp3) == meta['sha256'], item
+        assert abs(P.audio_details(mp3) - meta['durationSeconds']) < 0.1, item
+        key, rk = meta['key'], meta['reckey']
+        for k in (key, rk):
+            bk = f'{SLUG}/audio/backup-3011/' + k.rsplit('/', 1)[1]
+            if store.head(bk) is None: s3.copy_object(Bucket=B, Key=bk, CopySource={'Bucket': B, 'Key': k}); print('BACKUP_OK', bk, flush=True)
+        s3.delete_object(Bucket=B, Key=key)
+        nsha = store.upload(mp3, key, 'audio/mpeg', meta['sourceSha256'])
+        rec = store.read_record(rk)
+        rec.update({'durationSeconds': meta['durationSeconds'], 'sha256': nsha, 'sourceSha256': meta['sourceSha256'], 'edicao': '30/11/2026: sem "curso no papel" (produto digital)'})
+        if 'words' in meta: rec['words'] = meta['words']
+        store.record(rk, rec); feitos[item] = rec
+        print('PUBLICADO', item, round(meta['durationSeconds']), 's', flush=True)
+    mk = f'{SLUG}/audio/manifest.json'
+    if store.head(f'{SLUG}/audio/backup-3011/manifest.json') is None:
+        s3.copy_object(Bucket=B, Key=f'{SLUG}/audio/backup-3011/manifest.json', CopySource={'Bucket': B, 'Key': mk})
+    man = store.read_record(mk)
+    man['summary'] = feitos['resumo']
+    for i, c in enumerate(man['chapters']):
+        if c['key'] == feitos['cap1']['key']: man['chapters'][i] = feitos['cap1']
+        if c['key'] == feitos['cap8']['key']: man['chapters'][i] = feitos['cap8']
+    assert sum(1 for c in man['chapters'] if c.get('edicao')) == 2
+    store.record(mk, man); print('MANIFESTO_OK', flush=True)
+
+
 if __name__ == '__main__':
     acao = sys.argv[1]
-    capitulo(int(acao[3:])) if acao.startswith('cap') else resumo()
+    publicar() if acao == 'publicar' else capitulo(int(acao[3:])) if acao.startswith('cap') else resumo()

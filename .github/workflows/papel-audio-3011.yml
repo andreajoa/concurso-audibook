@@ -1,50 +1,54 @@
-name: SME-SP PEIF áudio - comparar capítulo antigo x novo (silêncio, fala, palavras)
+name: SME-SP PEIF áudio sem 'curso no papel' - publicar capítulos 1 e 8 e resumo (com backup)
 on:
   push:
     branches: [claude/papel-audio-3011]
     paths: ['.github/workflows/papel-audio-3011.yml']
 permissions:
-  contents: write
+  contents: read
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
-  comparar:
+  publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - { n: 1, asset: 813348136, key: sme-sp-peif-pre-edital-2026/audio/pt-br-v1/01-panorama-portugues-tecnologia.mp3 }
-          - { n: 8, asset: 813306943, key: sme-sp-peif-pre-edital-2026/audio/pt-br-v1/08-simulado-gabarito-fontes.mp3 }
+    timeout-minutes: 60
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: |
           for t in 1 2 3 4 5; do sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
-          python -m pip install -q boto3 requests faster-whisper==1.1.1 "av==13.1.0"
-      - run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > novo.mp3
-      - name: Comparar (só números no log)
+          python -m pip install -q boto3 pypdf requests pymupdf cryptography piper-tts==1.4.2
+      - name: Candidatos aprovados do rascunho privado
+        run: |
+          mkdir cand
+          for a in "813348136 peif3011_cap1.mp3 72155995" "813306943 peif3011_cap8.mp3 17279103" "813300113 peif3011_resumo.mp3 19101706" "813300107 peif3011_resumo.json 313"; do
+            set -- $a; gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$1 > cand/$2; test "$(stat -c%s cand/$2)" -eq $3
+          done
+      - name: Fontes privadas (cifradas no repositório)
+        env:
+          SANTOS_MEDIA_SOURCE_KEY: ${{ secrets.SANTOS_MEDIA_SOURCE_KEY }}
         run: |
           python - <<'PY'
-          import os, re, subprocess, boto3
-          from faster_whisper import WhisperModel
-          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
-                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          s3.download_file('apostila', '${{ matrix.key }}', 'antigo.mp3')
-          m = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=4)
-          res = {}
-          for f in ('antigo.mp3', 'novo.mp3'):
-              dur = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f], text=True))
-              log = subprocess.run(['ffmpeg','-hide_banner','-i',f,'-af','silencedetect=n=-40dB:d=0.25','-f','null','-'], capture_output=True, text=True).stderr
-              sil = sum(float(x) for x in re.findall(r'silence_duration: ([\d.]+)', log)); nsil = len(re.findall(r'silence_duration', log))
-              segs, _ = m.transcribe(f, language='pt', beam_size=1, condition_on_previous_text=False)
-              words = sum(len(s.text.split()) for s in segs)
-              res[f] = (dur, sil, words)
-              print('CAP ${{ matrix.n }}', f, '| duração', round(dur), 's | silêncio', round(sil), 's em', nsil, 'pausas | fala', round(dur - sil), 's | palavras transcritas', words, flush=True)
-          (da, sa, wa), (dn, sn, wn) = res['antigo.mp3'], res['novo.mp3']
-          print('CAP ${{ matrix.n }} RAZÃO novo/antigo | fala', round((dn - sn) / (da - sa), 3), '| palavras', round(wn / wa, 3), '| silêncio', round(sn / sa, 3) if sa else None, flush=True)
+          import io, json, os, zipfile
+          from pathlib import Path
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+          encrypted = Path('ops/sme-sp-peif-2026.sources.enc').read_bytes()
+          clear = AESGCM(bytes.fromhex(os.environ['SANTOS_MEDIA_SOURCE_KEY'])).decrypt(encrypted[:12], encrypted[12:], b'trilha-aprova:sme-sp-peif-2026:v1')
+          spec = json.loads(Path('products/sme-sp-peif-source.json').read_text())
+          expected = {spec[key] for key in ['pdfFile', 'coverFile', 'summaryFile']}
+          destination = Path(os.environ['RUNNER_TEMP']) / 'peif-private-sources'
+          destination.mkdir(mode=0o700, exist_ok=True)
+          with zipfile.ZipFile(io.BytesIO(clear)) as bundle:
+              assert set(bundle.namelist()) == expected
+              for name in expected:
+                  assert Path(name).name == name
+                  (destination / name).write_bytes(bundle.read(name))
+          print('fontes prontas')
           PY
+      - name: Publicar com backup
+        run: python -u ops/peif_sem_papel_3011.py publicar
+      - name: Apagar fontes
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/peif-private-sources" cand
