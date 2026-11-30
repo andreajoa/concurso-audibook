@@ -90,11 +90,29 @@ def resumo():
     alvo = [i for i in range(len(words) - 1) if norm(words[i]) == 'no' and norm(words[i + 1]) == 'papel' and 30 < words[i].start < 80]
     assert len(alvo) == 1, ('alvos', len(alvo))
     a, b = words[alvo[0]].start, words[alvo[0] + 1].end
-    print('RESUMO corte', round(a, 2), '->', round(b, 2), 's (', round(b - a, 2), 's)', flush=True)
-    assert 0.2 < b - a < 1.6
-    mp3 = OUT / 'peif3011_resumo.mp3'
-    fc = f'[0:a]atrim=0:{a + 0.02:.3f},asetpts=N/SR/TB[x];[0:a]atrim={b - 0.02:.3f},asetpts=N/SR/TB[y];[x][y]acrossfade=d=0.04:c1=tri:c2=tri[o]'
-    subprocess.run(['ffmpeg', '-hide_banner', '-v', 'error', '-y', '-i', str(src), '-filter_complex', fc, '-map', '[o]', '-c:a', 'libmp3lame', '-b:a', '128k', '-ar', '44100', '-ac', '2', str(mp3)], check=True)
+    print('RESUMO palavras "no papel" segundo o Whisper:', round(a, 2), '->', round(b, 2), flush=True)
+    import numpy as np
+    with wave.open('head.wav') as w: x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(float)
+    def emin(t0, t1):
+        f = 160; s0, s1 = int(t0 * 16000), int(t1 * 16000)
+        rms = [np.sqrt(np.mean(x[k:k + f] ** 2)) for k in range(s0, s1 - f, f // 2)]
+        return (s0 + int(np.argmin(rms)) * (f // 2) + f // 2) / 16000
+    cands = []
+    for ca in [emin(a - 0.06, a + 0.16), a + 0.06, a + 0.10, a + 0.14]:
+        for cb in [emin(b - 0.14, b + 0.08), b, b - 0.04]:
+            if cb - ca > 0.25: cands.append((round(ca, 3), round(cb, 3)))
+    mp3 = OUT / 'peif3011_resumo.mp3'; m = modelo(); ok = None
+    for ca, cb in cands:
+        fc = f'[0:a]atrim=0:{ca:.3f},asetpts=N/SR/TB[x];[0:a]atrim={cb:.3f},asetpts=N/SR/TB[y];[x][y]acrossfade=d=0.015:c1=tri:c2=tri[o]'
+        subprocess.run(['ffmpeg', '-hide_banner', '-v', 'error', '-y', '-i', str(src), '-filter_complex', fc, '-map', '[o]', '-c:a', 'libmp3lame', '-b:a', '128k', '-ar', '44100', '-ac', '2', str(mp3)], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '44', '-t', '16', '-i', str(mp3), '-ac', '1', '-ar', '16000', 'trecho.wav'], check=True)
+        txt = ' '.join(s.text for s in m.transcribe('trecho.wav', language='pt', beam_size=5, condition_on_previous_text=False)[0])
+        bom = bool(re.search(r'\bcompleto\b', txt, re.I)) and not re.search(r'papel|complel', txt, re.I)
+        print('RESUMO tentativa corte', ca, '->', cb, '| completo inteiro e sem papel:', bom, flush=True)
+        if bom: ok = (ca, cb); break
+    assert ok, 'nenhum corte limpo'
+    a, b = ok
+    print('RESUMO corte escolhido', a, '->', b, 's (', round(b - a, 3), 's)', flush=True)
     secs = P.audio_details(mp3)
     print('RESUMO duração', round(spec['summaryDurationSeconds'], 2), '->', round(secs, 2), flush=True)
     assert abs((spec['summaryDurationSeconds'] - secs) - (b - a)) < 0.3
