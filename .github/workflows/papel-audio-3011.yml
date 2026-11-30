@@ -1,8 +1,8 @@
-name: Varredura 'no papel' nos áudios (SME-SP PEIF e Matão Assistente) - só contagens no log
+name: SME-SP PEIF sem 'curso no papel' no áudio - gerar candidatos (sem publicar)
 on:
   push:
     branches: [claude/papel-audio-3011]
-    paths: ['.github/workflows/papel-audio-3011.yml']
+    paths: ['.github/workflows/papel-audio-3011.yml', 'ops/peif_sem_papel_3011.py']
 permissions:
   contents: write
 env:
@@ -11,56 +11,46 @@ env:
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
   REL: untagged-178c210d37c1b32d5982
 jobs:
-  stt:
+  gerar:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      max-parallel: 18
       matrix:
-        key:
-          - sme-sp-peif-pre-edital-2026/audio/pt-br-v1/01-panorama-portugues-tecnologia.mp3
-          - sme-sp-peif-pre-edital-2026/audio/pt-br-v1/02-legislacao-curriculo-cidade.mp3
-          - sme-sp-peif-pre-edital-2026/audio/pt-br-v1/03-fundamentos-autores.mp3
-          - sme-sp-peif-pre-edital-2026/audio/pt-br-v1/04-educacao-infantil-alfabetizacao.mp3
-          - sme-sp-peif-pre-edital-2026/audio/pt-br-v1/05-matematica-ciencias-humanas-naturais.mp3
-          - sme-sp-peif-pre-edital-2026/audio/pt-br-v1/06-inclusao-discursiva-prova-pratica.mp3
-          - sme-sp-peif-pre-edital-2026/audio/pt-br-v1/07-casos-pontos-prova-pratica.mp3
-          - sme-sp-peif-pre-edital-2026/audio/pt-br-v1/08-simulado-gabarito-fontes.mp3
-          - sme-sp-peif-pre-edital-2026/audio/resumo.mp3
-          - matao-sp-assistente-administrativo-2026/audio/pt-br-v1/01-antes-de-comecar-raio-x.mp3
-          - matao-sp-assistente-administrativo-2026/audio/pt-br-v1/02-portugues.mp3
-          - matao-sp-assistente-administrativo-2026/audio/pt-br-v1/03-matematica.mp3
-          - matao-sp-assistente-administrativo-2026/audio/pt-br-v1/04-informatica.mp3
-          - matao-sp-assistente-administrativo-2026/audio/pt-br-v1/05-legislacao.mp3
-          - matao-sp-assistente-administrativo-2026/audio/pt-br-v1/06-conhecimentos-especificos.mp3
-          - matao-sp-assistente-administrativo-2026/audio/pt-br-v1/07-questoes-simulados.mp3
-          - matao-sp-assistente-administrativo-2026/audio/pt-br-v1/08-gabarito-revisao.mp3
-          - matao-sp-assistente-administrativo-2026/audio/resumo.mp3
+        item: [cap1, cap8, resumo]
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: python -m pip install -q faster-whisper==1.1.1 boto3 requests "av==13.1.0"
-      - name: Transcrever e procurar 'papel' / 'impresso'
+      - run: |
+          for t in 1 2 3 4 5; do sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          python -m pip install -q boto3 pypdf requests pymupdf cryptography piper-tts==1.4.2 faster-whisper==1.1.1 "av==13.1.0"
+      - name: Fontes privadas (cifradas no repositório)
+        env:
+          SANTOS_MEDIA_SOURCE_KEY: ${{ secrets.SANTOS_MEDIA_SOURCE_KEY }}
         run: |
           python - <<'PY'
-          import os, re, boto3
-          from faster_whisper import WhisperModel
-          key = '${{ matrix.key }}'
-          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
-                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          s3.download_file('apostila', key, 'a.mp3')
-          m = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=4)
-          segs, info = m.transcribe('a.mp3', language='pt', beam_size=1, vad_filter=False, condition_on_previous_text=False)
-          achados = []; n = 0
-          for s in segs:
-              n += 1
-              if re.search(r'papel|impress', s.text, re.I): achados.append((s.start, s.end, s.text.strip()))
-          nome = key.replace('/', '__')
-          with open(f'stt_{nome}.txt', 'w', encoding='utf-8') as f:
-              f.write(f'{key}\nduração {info.duration:.0f}s, segmentos {n}\n')
-              for a, b, t in achados: f.write(f'[{a:.1f}-{b:.1f}] {t}\n')
-          print('AUDIO', key, '| duração', round(info.duration), 's | segmentos', n, '| trechos com papel/impress:', len(achados), '| tempos:', [round(a) for a, _, _ in achados])
+          import io, json, os, zipfile
+          from pathlib import Path
+          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+          encrypted = Path('ops/sme-sp-peif-2026.sources.enc').read_bytes()
+          clear = AESGCM(bytes.fromhex(os.environ['SANTOS_MEDIA_SOURCE_KEY'])).decrypt(encrypted[:12], encrypted[12:], b'trilha-aprova:sme-sp-peif-2026:v1')
+          spec = json.loads(Path('products/sme-sp-peif-source.json').read_text())
+          expected = {spec[key] for key in ['pdfFile', 'coverFile', 'summaryFile']}
+          destination = Path(os.environ['RUNNER_TEMP']) / 'peif-private-sources'
+          destination.mkdir(mode=0o700, exist_ok=True)
+          with zipfile.ZipFile(io.BytesIO(clear)) as bundle:
+              assert set(bundle.namelist()) == expected
+              for name in expected:
+                  assert Path(name).name == name
+                  (destination / name).write_bytes(bundle.read(name))
+          print('fontes prontas')
           PY
-      - name: Trechos só no rascunho privado
-        run: gh release upload $REL stt_*.txt --clobber -R ${{ github.repository }}
+      - name: Gerar e conferir
+        run: python -u ops/peif_sem_papel_3011.py ${{ matrix.item }}
+      - name: Candidatos e trechos só no rascunho privado
+        if: always()
+        run: ls saida && gh release upload $REL saida/* --clobber -R ${{ github.repository }}
+      - name: Apagar fontes
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/peif-private-sources"
