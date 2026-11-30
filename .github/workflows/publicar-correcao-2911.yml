@@ -1,0 +1,248 @@
+name: Publicar correção AEE e LDB (29/11) - PDFs, áudios, capas e site
+on:
+  push:
+    branches: [claude/publicar-correcao-aee-2911]
+    paths: ['.github/workflows/publicar-correcao-2911.yml']
+permissions:
+  contents: write
+concurrency:
+  group: publicar-correcao-2911
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  SLUGS_CAPA: aparecida-de-goiania-pe1-matematica-2026 aparecida-de-goiania-pe1-ciencias-2026 sao-francisco-de-goias-professor-2027 uirapuru-professor-pedagogo-2027
+jobs:
+  capas:
+    runs-on: macos-14
+    timeout-minutes: 30
+    outputs:
+      ok: ${{ steps.novas.outputs.ok }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pillow numpy
+      - name: O gerador reproduz as capas atuais? (molde de main, sem mudar nada)
+        id: repro
+        run: |
+          git worktree add -q /tmp/main origin/main
+          cd /tmp/main && python ops/capas/gerar_capas.py $SLUGS_CAPA
+          python - <<'PY'
+          import io, os, subprocess
+          import numpy as np
+          from PIL import Image
+          pior = 0
+          for s in os.environ['SLUGS_CAPA'].split():
+              for parte in ('completa', 'simulados', 'terceiro'):
+                  f = f'public/assets/capa-{s}-{parte}-3d.png'
+                  orig = Image.open(io.BytesIO(subprocess.run(['git', 'show', f'origin/main:{f}'], capture_output=True, check=True).stdout)).convert('RGBA')
+                  novo = Image.open(f).convert('RGBA')
+                  a = np.asarray(orig).astype(int); b = np.asarray(novo).astype(int)
+                  if a.shape != b.shape: print('TAMANHO DIFERENTE', f); pior = 10**9; continue
+                  dif = np.abs(a - b).max(axis=2); n = int((dif > 24).sum())
+                  pior = max(pior, n); print('REPRO', f, 'pixels com diferença visível', n, 'máx', int(dif.max()))
+          open(os.environ['GITHUB_OUTPUT'], 'a').write(f'pior={pior}\n')
+          PY
+      - name: Gerar as 4 capas completas com o número novo de páginas
+        id: novas
+        run: |
+          if [ "${{ steps.repro.outputs.pior }}" -gt 200 ]; then echo "ok=false" >> $GITHUB_OUTPUT; echo "::warning::gerador não reproduz as capas atuais; capas mantidas"; exit 0; fi
+          python ops/capas/gerar_capas.py $SLUGS_CAPA
+          for s in $SLUGS_CAPA; do git checkout -- public/assets/capa-$s-simulados-3d.png public/assets/capa-$s-terceiro-3d.png; done
+          python - <<'PY'
+          import io, os, subprocess
+          import numpy as np
+          from PIL import Image
+          for s in os.environ['SLUGS_CAPA'].split():
+              f = f'public/assets/capa-{s}-completa-3d.png'
+              orig = Image.open(io.BytesIO(subprocess.run(['git', 'show', f'origin/main:{f}'], capture_output=True, check=True).stdout)).convert('RGBA')
+              novo = Image.open(f).convert('RGBA')
+              dif = np.abs(np.asarray(orig).astype(int) - np.asarray(novo).astype(int)).max(axis=2) > 24
+              ys, xs = np.nonzero(dif)
+              print('CAPA_NOVA', s, 'pixels alterados', int(dif.sum()), 'região', (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())) if len(xs) else None)
+              assert 0 < dif.sum() < 0.05 * dif.size, 'mudança fora do esperado'
+          PY
+          echo "ok=true" >> $GITHUB_OUTPUT
+      - name: Gravar as capas no branch
+        if: steps.novas.outputs.ok == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git add public/assets/capa-*-completa-3d.png && git status --short
+          git commit -q -m "Capas: número de páginas atualizado (Matemática, Ciências, São Francisco de Goiás e Uirapuru)"
+          git push -q origin HEAD:${{ github.ref_name }}
+      - uses: actions/upload-artifact@v4
+        if: steps.novas.outputs.ok == 'true'
+        with:
+          name: capas
+          retention-days: 3
+          path: |
+            public/assets/capa-aparecida-de-goiania-pe1-matematica-2026-completa-3d.png
+            public/assets/capa-aparecida-de-goiania-pe1-ciencias-2026-completa-3d.png
+            public/assets/capa-sao-francisco-de-goias-professor-2027-completa-3d.png
+            public/assets/capa-uirapuru-professor-pedagogo-2027-completa-3d.png
+
+  midia:
+    needs: capas
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      CAPAS_OK: ${{ needs.capas.outputs.ok }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          python -m pip install -q pymupdf boto3
+      - uses: actions/download-artifact@v4
+        if: needs.capas.outputs.ok == 'true'
+        with: { name: capas, path: capas }
+      - name: Backup no R2 e troca dos PDFs, áudios e capas (cada arquivo conferido)
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, re, subprocess
+          import boto3, fitz
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          B = 'apostila'; REPO = os.environ['GITHUB_REPOSITORY']
+          cat = json.load(open('products/catalog.json', encoding='utf-8'))
+          sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
+          PDFS = {
+            'aparecida-de-goiania-pe1-artes-2026': (810716784, 11147436, 841),
+            'aparecida-de-goiania-pe1-ciencias-2026': (810692112, 15298281, 1096),
+            'aparecida-de-goiania-pe1-educacao-fisica-2026': (810691239, 5410082, 307),
+            'aparecida-de-goiania-pe1-geografia-2026': (810692778, 13869675, 1130),
+            'aparecida-de-goiania-pe1-historia-2026': (810691374, 11079152, 916),
+            'aparecida-de-goiania-pe1-lingua-portuguesa-2026': (810692276, 12213513, 815),
+            'aparecida-de-goiania-pe1-matematica-2026': (810692842, 13260743, 1092),
+            'campo-limpo-de-goias-professor-2027': (810691292, 9400205, 748),
+            'faina-professor-pedagogo-2027': (810694471, 10519479, 826),
+            'petrolina-de-goias-professor-pedagogo-2027': (810693790, 7999691, 660),
+            'sao-francisco-de-goias-professor-2027': (810695197, 11233469, 874),
+            'sao-luis-montes-belos-professor-pedagogia-2027': (810693252, 9710202, 782),
+            'seduc-ma-especialista-supervisao-escolar-2026': (810694935, 15550131, 1152),
+            'see-sp-professor-educacao-especial-di-2027': (810694630, 9917379, 868),
+            'see-sp-professor-educacao-especial-tea-2027': (810694874, 9826245, 860),
+            'uirapuru-professor-pedagogo-2027': (810693825, 7915322, 658),
+          }
+          AUD = [
+            ('aparecida-de-goiania-pe1-artes-2026', '04-projetos-didatica-inclusao'),
+            ('aparecida-de-goiania-pe1-ciencias-2026', '04-ensino-de-ciencias'),
+            ('aparecida-de-goiania-pe1-geografia-2026', '04-planejamento-avaliacao'),
+            ('aparecida-de-goiania-pe1-historia-2026', '04-didatica-historia'),
+            ('aparecida-de-goiania-pe1-lingua-portuguesa-2026', '03-legislacao-bncc-lei-organica'),
+            ('aparecida-de-goiania-pe1-lingua-portuguesa-2026', '04-planejamento-avaliacao-inclusao'),
+            ('aparecida-de-goiania-pe1-lingua-portuguesa-2026', 'resumo'),
+            ('aparecida-de-goiania-pe1-matematica-2026', '03-legislacao-bncc-lei-organica'),
+            ('aparecida-de-goiania-pe1-matematica-2026', '04-planejamento-avaliacao'),
+            ('aparecida-de-goiania-pe1-matematica-2026', 'resumo'),
+            ('aparecida-de-goiania-pe1-educacao-fisica-2026', '03-legislacao-lei-organica'),
+            ('aparecida-de-goiania-pe1-educacao-fisica-2026', '08-metodologia-avaliacao-inclusao'),
+            ('campo-limpo-de-goias-professor-2027', '06-alfabetizacao-inclusao'),
+            ('faina-professor-pedagogo-2027', '06-alfabetizacao-inclusao'),
+            ('petrolina-de-goias-professor-pedagogo-2027', '05-infantil-alfabetizacao-inclusao'),
+            ('sao-luis-montes-belos-professor-pedagogia-2027', '06-inclusao-alfabetizacao'),
+            ('uirapuru-professor-pedagogo-2027', '05-infantil-alfabetizacao-inclusao'),
+            ('sao-francisco-de-goias-professor-2027', '06-educacao-infantil-prova-didatica'),
+            ('see-sp-professor-educacao-especial-di-2027', '03-marcos-legais'),
+            ('see-sp-professor-educacao-especial-di-2027', 'resumo'),
+            ('see-sp-professor-educacao-especial-tea-2027', '03-marcos-legais'),
+            ('see-sp-professor-educacao-especial-tea-2027', 'resumo'),
+            ('seduc-ma-especialista-supervisao-escolar-2026', '07-eja-inclusao-formacao'),
+          ]
+          def backup(key, destino):
+              h = s3.head_object(Bucket=B, Key=key)
+              try:
+                  hb = s3.head_object(Bucket=B, Key=destino)
+                  print('BACKUP_JA_EXISTE', destino, hb['ContentLength']); return h
+              except s3.exceptions.ClientError:
+                  pass
+              s3.copy_object(Bucket=B, Key=destino, CopySource={'Bucket': B, 'Key': key}, MetadataDirective='COPY')
+              assert s3.head_object(Bucket=B, Key=destino)['ContentLength'] == h['ContentLength'], 'backup incompleto'
+              return h
+          # 1) PDFs
+          for slug, (aid, tam, pags) in PDFS.items():
+              key = cat[slug]['assets']['pdfKey']
+              assert key == f'{slug}/docs/apostila-{slug}.pdf', key
+              assert int(str(cat[slug]['storefront']['concurso']['paginas']).replace('.', '')) == pags, 'catálogo sem o número novo de páginas'
+              with open('n.pdf', 'wb') as f:
+                  subprocess.run(['gh', 'api', '-H', 'Accept: application/octet-stream', f'repos/{REPO}/releases/assets/{aid}'], stdout=f, check=True)
+              assert os.path.getsize('n.pdf') == tam, 'tamanho do PDF novo'
+              d = fitz.open('n.pdf'); assert len(d) == pags, ('páginas', len(d), pags)
+              assert all(len(p.get_text().split()) >= 40 for p in d), 'página quase vazia'
+              txt = ' '.join(p.get_text().replace('-\n', '').replace('\n', ' ') for p in d); txt = re.sub(r'\s+', ' ', txt)
+              ruim = [m.start() for p in (r'7\.611', r'35-A\b') for m in re.finditer(p, txt) if not re.search('revog', txt[max(0, m.start() - 220):m.end() + 220])]
+              assert '12.686' in txt and not ruim, 'conteúdo desatualizado'
+              h = backup(key, f'{slug}/docs/backup-2911/apostila-{slug}.pdf')
+              extra = {'ContentType': h.get('ContentType') or 'application/pdf'}
+              for campo in ('ContentDisposition', 'CacheControl'):
+                  if h.get(campo): extra[campo] = h[campo]
+              if h.get('Metadata'): print('  metadados antigos (só nomes):', sorted(h['Metadata']))
+              s3.upload_file('n.pdf', B, key, ExtraArgs=extra)
+              s3.download_file(B, key, 'v.pdf'); assert sha('v.pdf') == sha('n.pdf'), 'PDF no R2 difere do enviado'
+              print('PDF_OK', slug, h['ContentLength'], '->', tam, 'bytes |', pags, 'páginas', flush=True)
+          # 2) Áudios: área de espera -> chave final
+          for P, n in AUD:
+              a = cat[P]['assets']
+              final = a['summary']['key'] if n == 'resumo' else [c['key'] for c in a['chapters'] if c['key'].endswith(f'/{n}.mp3')][0]
+              st = f'{P}/audio/staging-2911/{n}.mp3'
+              s3.download_file(B, st, 's.mp3'); hs = sha('s.mp3')
+              secs = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', 's.mp3'], text=True))
+              subprocess.run(['ffmpeg', '-v', 'error', '-xerror', '-i', 's.mp3', '-f', 'null', '-'], check=True)
+              assert secs > 60
+              h = backup(final, f'{P}/audio/backup-2911/{n}.mp3')
+              s3.copy_object(Bucket=B, Key=final, CopySource={'Bucket': B, 'Key': st}, MetadataDirective='REPLACE', ContentType=h.get('ContentType') or 'audio/mpeg')
+              s3.download_file(B, final, 'f.mp3'); assert sha('f.mp3') == hs, 'áudio final difere do conferido'
+              s3.delete_object(Bucket=B, Key=st)
+              print('AUDIO_OK', final, h['ContentLength'], '->', os.path.getsize('f.mp3'), 'bytes |', round(secs), 's', flush=True)
+          # 3) Capas do R2 (área do comprador): só troca se a atual for a mesma capa 3D completa de main
+          if os.environ.get('CAPAS_OK') == 'true':
+              for s in os.environ['SLUGS_CAPA'].split():
+                  key = cat[s]['assets']['coverKey']; s3.download_file(B, key, 'c.png')
+                  velha = subprocess.run(['git', 'show', f'origin/main:public/assets/capa-{s}-completa-3d.png'], capture_output=True, check=True).stdout
+                  nova = f'capas/capa-{s}-completa-3d.png'
+                  if sha('c.png') != hashlib.sha256(velha).hexdigest():
+                      print('CAPA_R2_DIFERENTE (não alterada)', key); continue
+                  h = backup(key, f'{s}/images/backup-2911/capa.png')
+                  s3.upload_file(nova, B, key, ExtraArgs={'ContentType': h.get('ContentType') or 'image/png'})
+                  s3.download_file(B, key, 'c2.png'); assert sha('c2.png') == sha(nova)
+                  print('CAPA_OK', key, flush=True)
+          else:
+              print('CAPAS_NAO_GERADAS: capas do R2 mantidas')
+          print('MIDIA_CONCLUIDA')
+          PY
+
+  site:
+    needs: [capas, midia]
+    if: ${{ !cancelled() && needs.midia.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ github.ref_name }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Gerar HTML, sitemap, llms e feed
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: npm run verify && npm run verify:seo
+      - name: Nenhum número antigo de páginas no site
+        run: |
+          if grep -rlE '1\.088 páginas|1\.095 páginas|873 páginas|1\.151 páginas|657 páginas' public | grep -v '^public/assets/'; then echo 'número antigo ainda no site'; exit 1; fi
+          echo ok
+      - name: Gravar no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/publicar-correcao-2911.yml
+          git add -A public content products
+          git status --short | grep -v 'public/apostilas/' | head -40
+          git commit -q -m "Correção AEE e LDB: páginas do site geradas na nuvem (build-seo)"
+          git push -q origin HEAD:${{ github.ref_name }}

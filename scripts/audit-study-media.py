@@ -67,7 +67,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['língua portuguesa', 'aparecida', 'verbena', 'gabarito', 'simulado'],
     },
     'aparecida-de-goiania-pe1-matematica-2026': {
-        'pages': 1088,
+        'pages': 1092,
         'topics': ['matemática', 'aparecida', 'verbena', 'gabarito', 'simulado'],
     },
     'aparecida-de-goiania-pe1-geografia-2026': {
@@ -83,7 +83,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['arte', 'aparecida', 'verbena', 'gabarito', 'simulado'],
     },
     'aparecida-de-goiania-pe1-ciencias-2026': {
-        'pages': 1095,
+        'pages': 1096,
         'topics': ['ciências', 'aparecida', 'verbena', 'gabarito', 'simulado'],
     },
     'aparecida-de-goiania-pe1-educacao-fisica-2026': {
@@ -243,7 +243,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['atendimento educacional especializado', 'seduc-ma', 'tecnologia assistiva', 'gabarito', 'simulado'],
     },
     'seduc-ma-especialista-supervisao-escolar-2026': {
-        'pages': 1151,
+        'pages': 1152,
         'topics': ['supervisão escolar', 'seduc-ma', 'socioeducativo', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-matematica-2026': {
@@ -324,11 +324,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['faina', 'pedagogo', 'itame', 'gabarito', 'simulado'],
     },
     'uirapuru-professor-pedagogo-2027': {
-        'pages': 657,
+        'pages': 658,
         'topics': ['uirapuru', 'pedagogo', 'ganzaroli', 'gabarito', 'simulado'],
     },
     'sao-francisco-de-goias-professor-2027': {
-        'pages': 873,
+        'pages': 874,
         'topics': ['são francisco', 'professor', 'versátil', 'gabarito', 'simulado'],
     },
     'campo-limpo-de-goias-professor-2027': {
