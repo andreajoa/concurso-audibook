@@ -1603,9 +1603,6 @@
         }
       ]
     },
-    "preEdital": true,
-    "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pela estrutura do último edital (Edital nº 1/2022, FGV) e pela legislação vigente em novembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo.",
-    "preEditalLead": "Comece antes do edital da Receita Federal: 3.316 páginas, 3.818 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 103,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2022 e na legislação de novembro de 2026, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "Quanto custa a apostila da PC-AC 2026 para Oficial Investigador?",
@@ -1674,6 +1671,12 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
+    },
+    "exam": {
+      "date": "2027-01-24",
+      "confirmed": false,
+      "source": "IDECAN, Edital nº 001/2026 SEAD/PCAC (Anexo II, cronograma previsto) — inscrições de 11/11 a 14/12/2026; provas objetivas e discursivas em 24/01/2027 (Oficial Investigador de Polícia: manhã, das 7h às 12h, horário do Acre)",
+      "sourceUrl": "https://www.idecan.org.br/"
     }
   },
   "sp-aguas-especialista-gestao-recursos-hidricos-2026": {
@@ -1764,9 +1767,6 @@
         }
       ]
     },
-    "preEdital": true,
-    "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pela estrutura do último edital (Edital nº 1/2022, FGV) e pela legislação vigente em novembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo.",
-    "preEditalLead": "Comece antes do edital da Receita Federal: 3.316 páginas, 3.818 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 103,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2022 e na legislação de novembro de 2026, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "Quanto custa a apostila da SP Águas 2026 para Especialista em Gestão de Recursos Hídricos?",
@@ -1835,6 +1835,12 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
+    },
+    "exam": {
+      "date": "2027-01-31",
+      "confirmed": false,
+      "source": "FGV, Edital nº 01/2026 da Agência de Águas do Estado de São Paulo (cronograma) — inscrições de 17/11 a 17/12/2026; Provas Objetiva e Discursiva em 31/01/2027",
+      "sourceUrl": "https://conhecimento.fgv.br/concursos/spaguas26"
     }
   },
   "sp-aguas-especialista-gestao-ambiental-2026": {
@@ -1925,9 +1931,6 @@
         }
       ]
     },
-    "preEdital": true,
-    "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pela estrutura do último edital (Edital nº 1/2022, FGV) e pela legislação vigente em novembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo.",
-    "preEditalLead": "Comece antes do edital da Receita Federal: 3.316 páginas, 3.818 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 103,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2022 e na legislação de novembro de 2026, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "Quanto custa a apostila da SP Águas 2026 para Especialista em Gestão Ambiental e Recursos Hídricos?",
@@ -1996,6 +1999,12 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
+    },
+    "exam": {
+      "date": "2027-01-31",
+      "confirmed": false,
+      "source": "FGV, Edital nº 01/2026 da Agência de Águas do Estado de São Paulo (cronograma) — inscrições de 17/11 a 17/12/2026; Provas Objetiva e Discursiva em 31/01/2027",
+      "sourceUrl": "https://conhecimento.fgv.br/concursos/spaguas26"
     }
   },
   "policia-penal-pe-2026": {
@@ -5549,7 +5558,7 @@
     "exam": {
       "date": "2027-01-31",
       "confirmed": false,
-      "source": "Fundação Cesgranrio, Edital 03/2026 IBGE Recenseador — inscrições até 25/11/2026, prova objetiva prevista para 31/01/2027",
+      "source": "Fundação Cesgranrio, Edital 03/2026 IBGE Recenseador — inscrições até 30/11/2026, prova objetiva prevista para 31/01/2027",
       "sourceUrl": "https://www.cesgranrio.org.br/concurso/ibge-2026/"
     },
     "seoTitle": "Apostila Recenseador IBGE 2026 Censo Agro | Trilha Aprova",
@@ -5585,7 +5594,7 @@
         "salario": "R$ 4.370,00",
         "vagas": "27.279",
         "taxa": "R$ 70,00",
-        "inscricoes": "06 a 25/11/2026",
+        "inscricoes": "06/11 a 30/11/2026",
         "requisito": "Ensino fundamental",
         "url": "https://www.cesgranrio.org.br",
         "paginas": 600,
@@ -11330,9 +11339,6 @@
         }
       ]
     },
-    "preEdital": true,
-    "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pela estrutura do último edital (Edital nº 1/2022, FGV) e pela legislação vigente em novembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo.",
-    "preEditalLead": "Comece antes do edital da Receita Federal: 3.316 páginas, 3.818 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 103,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2022 e na legislação de novembro de 2026, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "Quanto custa a apostila do Ministério da Saúde 2026 para Técnico e Analista?",
@@ -11401,6 +11407,12 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
+    },
+    "exam": {
+      "date": "2027-01-17",
+      "confirmed": false,
+      "source": "Instituto Avalia, Edital nº 1/2026 do Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — inscrições de 12/11 a 14/12/2026; prova objetiva em 17/01/2027, à tarde",
+      "sourceUrl": "https://www.avalia.org.br/concursos/644"
     }
   },
   "ministerio-saude-gestor-2026": {
@@ -11492,9 +11504,6 @@
         }
       ]
     },
-    "preEdital": true,
-    "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pela estrutura do último edital (Edital nº 1/2022, FGV) e pela legislação vigente em novembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo.",
-    "preEditalLead": "Comece antes do edital da Receita Federal: 3.316 páginas, 3.818 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 103,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2022 e na legislação de novembro de 2026, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "Quanto custa a apostila do Ministério da Saúde 2026 para Gestor?",
@@ -11563,6 +11572,12 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
+    },
+    "exam": {
+      "date": "2027-01-17",
+      "confirmed": false,
+      "source": "Instituto Avalia, Edital nº 1/2026 do Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — inscrições de 12/11 a 14/12/2026; prova objetiva em 17/01/2027, à tarde",
+      "sourceUrl": "https://www.avalia.org.br/concursos/644"
     }
   },
   "cetesb-tecnico-administrativo-2026": {
@@ -12041,8 +12056,8 @@
     },
     "exam": {
       "date": "2026-12-06",
-      "confirmed": false,
-      "source": "IBAM - Concurso Público 01/2026 Prefeitura de Matão",
+      "confirmed": true,
+      "source": "IBAM, Edital de Convocação para as Provas Objetivas do Concurso Público 01/2026 da Prefeitura de Matão — provas em 06/12/2026 (domingo)",
       "sourceUrl": "https://www.ibamsp-concursos.org.br/informacoes/204/"
     }
   },
