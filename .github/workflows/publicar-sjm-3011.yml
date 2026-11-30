@@ -1,0 +1,73 @@
+name: Publicar correção SJM (Lei 11.161 revogada) - PDFs com backup, amostras e site
+on:
+  push:
+    branches: [claude/publicar-sjm-3011]
+    paths: ['.github/workflows/publicar-sjm-3011.yml']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3 pypdf
+      - name: Baixar PDFs corrigidos do rascunho privado
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/813136325 > sme-sao-joao-de-meriti-professor-ii-2026.pdf
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/813134398 > sme-sao-joao-de-meriti-professor-ii-mediador-2026.pdf
+          test "$(stat -c%s sme-sao-joao-de-meriti-professor-ii-2026.pdf)" -eq 19074583
+          test "$(stat -c%s sme-sao-joao-de-meriti-professor-ii-mediador-2026.pdf)" -eq 19420216
+      - name: Conferir, guardar backup e publicar no R2; amostras de 11 páginas
+        run: |
+          python - <<'PY'
+          import boto3, os, json, fitz
+          from pypdf import PdfReader, PdfWriter
+          cat = json.load(open('products/catalog.json', encoding='utf-8'))
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          B = 'apostila'
+          for s in ('sme-sao-joao-de-meriti-professor-ii-2026', 'sme-sao-joao-de-meriti-professor-ii-mediador-2026'):
+              f = f'{s}.pdf'; d = fitz.open(f); n = len(d)
+              t = ' '.join(' '.join(p.get_text().split()) for p in d)
+              assert n == cat[s]['storefront']['concurso']['paginas'], (s, n)
+              assert t.count('revogada pela Lei nº 13.415/2017') >= 12
+              key = cat[s]['assets']['pdfKey']; assert key == f'{s}/docs/apostila-{s}.pdf'
+              bk = f'{s}/docs/backup-3011/apostila-{s}-antes-11161.pdf'
+              try:
+                  s3.head_object(Bucket=B, Key=bk); print('backup já existia', s)
+              except Exception:
+                  s3.copy_object(Bucket=B, Key=bk, CopySource={'Bucket': B, 'Key': key})
+                  print('BACKUP_OK', s, s3.head_object(Bucket=B, Key=bk)['ContentLength'])
+              s3.upload_file(f, B, key, ExtraArgs={'ContentType': 'application/pdf'})
+              h = s3.head_object(Bucket=B, Key=key); assert h['ContentLength'] == os.path.getsize(f)
+              print('R2_OK', s, n, 'páginas', h['ContentLength'])
+              r = PdfReader(f); w = PdfWriter()
+              for i in range(11): w.add_page(r.pages[i])
+              w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+              with open(f'public/amostras/{s}.pdf', 'wb') as fh: w.write(fh)
+              os.remove(f)
+          PY
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Gerar HTML, sitemap, llms e feed
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: npm run verify && npm run verify:seo
+      - name: Gravar no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/publicar-sjm-3011.yml
+          git add -A public content products
+          git status --short | head -30
+          git commit -q -m "Correção SJM: PDFs com aviso de revogação da Lei 11.161 publicados (backup-3011), amostras e páginas refeitas"
+          git pull -q --rebase origin claude/publicar-sjm-3011
+          git push -q origin HEAD:claude/publicar-sjm-3011

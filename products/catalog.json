@@ -10937,9 +10937,9 @@
     "currency": "brl",
     "priceCents": 2790,
     "stripePriceEnv": "STRIPE_PRICE_SME_SAO_JOAO_DE_MERITI_PROFESSOR_II_2026",
-    "description": "Apostila digital para Professor II da Prefeitura de São João de Meriti (RJ), feita pelo Edital nº 01/2026 do IBAM (400 vagas, R$ 3.078,38, prova prevista para 24/01/2027). PDF de 1.738 páginas com 2.289 questões comentadas de quatro alternativas, no formato do IBAM, 2 simulados de 40 questões na proporção da prova (20 Específicos, 10 Português e 10 Legislação e Município), guia da redação de 25 a 30 linhas e lei seca. Conhecimentos Específicos completos: teorias da aprendizagem, desenvolvimento cognitivo, afetivo, motor e perceptivo, currículo, história e fundamentos da educação, planejamento, avaliação, PPP, gestão democrática, metodologias ativas, BNCC, Temas Contemporâneos Transversais, Ideb e Saeb, educação digital e IA, competências socioemocionais, educação inclusiva e AEE, transtornos de aprendizagem e bullying. Legislação Educacional atualizada: ECA, LDB, LBI, PNE 2026–2036 (Lei nº 15.388/2026), Sistema Nacional de Educação (LC nº 220/2025), Decretos nº 12.686 e nº 12.773/2025, DCN, Diretrizes da EJA de 2025, Computação na Educação Básica e Lei nº 14.811/2024. Conhecimentos Gerais do Município: história, geografia, indicadores do IBGE, estrutura da Prefeitura e Lei Orgânica. Audiobook incluso, em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Professor II da Prefeitura de São João de Meriti (RJ), feita pelo Edital nº 01/2026 do IBAM (400 vagas, R$ 3.078,38, prova prevista para 24/01/2027). PDF de 1.742 páginas com 2.289 questões comentadas de quatro alternativas, no formato do IBAM, 2 simulados de 40 questões na proporção da prova (20 Específicos, 10 Português e 10 Legislação e Município), guia da redação de 25 a 30 linhas e lei seca. Conhecimentos Específicos completos: teorias da aprendizagem, desenvolvimento cognitivo, afetivo, motor e perceptivo, currículo, história e fundamentos da educação, planejamento, avaliação, PPP, gestão democrática, metodologias ativas, BNCC, Temas Contemporâneos Transversais, Ideb e Saeb, educação digital e IA, competências socioemocionais, educação inclusiva e AEE, transtornos de aprendizagem e bullying. Legislação Educacional atualizada: ECA, LDB, LBI, PNE 2026–2036 (Lei nº 15.388/2026), Sistema Nacional de Educação (LC nº 220/2025), Decretos nº 12.686 e nº 12.773/2025, DCN, Diretrizes da EJA de 2025, Computação na Educação Básica e Lei nº 14.811/2024. Conhecimentos Gerais do Município: história, geografia, indicadores do IBGE, estrutura da Prefeitura e Lei Orgânica. Audiobook incluso, em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.738 páginas, feito pelo Edital nº 01/2026 da Prefeitura de São João de Meriti (IBAM)",
+      "PDF único com 1.742 páginas, feito pelo Edital nº 01/2026 da Prefeitura de São João de Meriti (IBAM)",
       "2.289 questões comentadas com quatro alternativas (A a D), no formato do IBAM",
       "2 simulados de 40 questões na proporção da prova: 20 Específicos, 10 Português e 10 Legislação e Município",
       "Conhecimentos Específicos completos, com 60 dos 90 pontos da objetiva",
@@ -11027,7 +11027,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.738 páginas: Específicos, Português, Legislação e Município"
+          "detalhe": "1.742 páginas: Específicos, Português, Legislação e Município"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -11052,7 +11052,7 @@
         "inscricoes": "18/11/2026 a 20/12/2026",
         "requisito": "Normal de nível médio (magistério), licenciatura em Pedagogia ou Normal Superior",
         "url": "https://www.ibam-concursos.org.br/",
-        "paginas": 1738,
+        "paginas": 1742,
         "questoes": 2289
       },
       "area": "educacao"
@@ -11066,7 +11066,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Professor II da Prefeitura de São João de Meriti?",
-        "a": "R$ 27,90 em pagamento único, com PDF de 1.738 páginas, 2.289 questões comentadas de quatro alternativas, 2 simulados de 40 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 27,90 em pagamento único, com PDF de 1.742 páginas, 2.289 questões comentadas de quatro alternativas, 2 simulados de 40 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "q": "Como é a prova de Professor II de São João de Meriti?",
@@ -11101,9 +11101,9 @@
     "currency": "brl",
     "priceCents": 2790,
     "stripePriceEnv": "STRIPE_PRICE_SME_SAO_JOAO_DE_MERITI_PROFESSOR_II_MEDIADOR_2026",
-    "description": "Apostila digital para Professor II – Mediador da Prefeitura de São João de Meriti (RJ), feita pelo Edital nº 01/2026 do IBAM (100 vagas, R$ 3.078,38, prova prevista para 24/01/2027). PDF de 1.777 páginas com 2.322 questões comentadas de quatro alternativas, no formato do IBAM, 2 simulados de 40 questões na proporção da prova (20 Específicos, 10 Português e 10 Legislação e Município), guia da redação de 25 a 30 linhas e lei seca. Conhecimentos Específicos de Educação Especial completos: conceito, evolução e tendências; inclusão da pessoa com deficiência; fundamentos e legislação (LBI, Convenção da ONU, Lei nº 12.764/2012, Lei nº 14.254/2021, Lei nº 10.436/2002, Decretos nº 12.686 e nº 12.773/2025); AEE e mediação escolar; estudo de caso, PAEE e PEI; adaptações curriculares e DUA; tecnologia assistiva, comunicação alternativa, Libras e Braille; transtornos, dificuldades de aprendizagem e altas habilidades; família e formação docente. Legislação Educacional atualizada (ECA, LDB, PNE 2026–2036, LC nº 220/2025, DCN e EJA 2025) e Conhecimentos Gerais do Município, com a Lei Orgânica. Audiobook incluso, em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Professor II – Mediador da Prefeitura de São João de Meriti (RJ), feita pelo Edital nº 01/2026 do IBAM (100 vagas, R$ 3.078,38, prova prevista para 24/01/2027). PDF de 1.781 páginas com 2.322 questões comentadas de quatro alternativas, no formato do IBAM, 2 simulados de 40 questões na proporção da prova (20 Específicos, 10 Português e 10 Legislação e Município), guia da redação de 25 a 30 linhas e lei seca. Conhecimentos Específicos de Educação Especial completos: conceito, evolução e tendências; inclusão da pessoa com deficiência; fundamentos e legislação (LBI, Convenção da ONU, Lei nº 12.764/2012, Lei nº 14.254/2021, Lei nº 10.436/2002, Decretos nº 12.686 e nº 12.773/2025); AEE e mediação escolar; estudo de caso, PAEE e PEI; adaptações curriculares e DUA; tecnologia assistiva, comunicação alternativa, Libras e Braille; transtornos, dificuldades de aprendizagem e altas habilidades; família e formação docente. Legislação Educacional atualizada (ECA, LDB, PNE 2026–2036, LC nº 220/2025, DCN e EJA 2025) e Conhecimentos Gerais do Município, com a Lei Orgânica. Audiobook incluso, em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.777 páginas, feito pelo Edital nº 01/2026 da Prefeitura de São João de Meriti (IBAM)",
+      "PDF único com 1.781 páginas, feito pelo Edital nº 01/2026 da Prefeitura de São João de Meriti (IBAM)",
       "2.322 questões comentadas com quatro alternativas (A a D), no formato do IBAM",
       "2 simulados de 40 questões na proporção da prova: 20 Específicos, 10 Português e 10 Legislação e Município",
       "Educação Especial completa: história, fundamentos, AEE, mediação e adaptações",
@@ -11191,7 +11191,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.777 páginas: Educação Especial, Português, Legislação e Município"
+          "detalhe": "1.781 páginas: Educação Especial, Português, Legislação e Município"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -11216,7 +11216,7 @@
         "inscricoes": "18/11/2026 a 20/12/2026",
         "requisito": "Formação do Professor II + especialização em Educação Inclusiva ou Especial ou formação continuada de 180 horas",
         "url": "https://www.ibam-concursos.org.br/",
-        "paginas": 1777,
+        "paginas": 1781,
         "questoes": 2322
       },
       "area": "educacao"
@@ -11230,7 +11230,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Professor II – Mediador de São João de Meriti?",
-        "a": "R$ 27,90 em pagamento único, com PDF de 1.777 páginas, 2.322 questões comentadas de quatro alternativas, 2 simulados de 40 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 27,90 em pagamento único, com PDF de 1.781 páginas, 2.322 questões comentadas de quatro alternativas, 2 simulados de 40 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "q": "O que faz o Professor II – Mediador em São João de Meriti?",
