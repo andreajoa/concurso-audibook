@@ -291,7 +291,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['português', 'gabarito', 'simulado', 'crase'],
     },
     'conhecimentos-pedagogicos-professor': {
-        'pages': 706,
+        'pages': 704,
         'topics': ['pedagógicos', 'ldb', 'simulado'],
     },
     'matematica-raciocinio-logico-concursos': {

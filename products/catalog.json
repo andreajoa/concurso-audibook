@@ -5910,9 +5910,9 @@
     "currency": "brl",
     "priceCents": 1990,
     "stripePriceEnv": "STRIPE_PRICE_CONHECIMENTOS_PEDAGOGICOS_PROFESSOR",
-    "description": "Apostila de Conhecimentos Pedagógicos para qualquer concurso de professor: 16 módulos em 706 páginas, com a legislação na redação vigente. LDB, ECA e Constituição (arts. 205 a 214), novo PNE (Lei nº 15.388/2026), Fundeb e Sistema Nacional de Educação, BNCC, Piaget, Vygotsky, Wallon, Ausubel e Freire, didática, avaliação, alfabetização e letramento, educação inclusiva (LBI e AEE), gestão democrática, tendências pedagógicas, educação infantil (DCNEI), bullying e cultura de paz e estudos de caso. 1.519 questões comentadas, incluindo itens de Certo ou Errado, 2 simulados de 40 questões, leis na íntegra no anexo, audiobook em 8 capítulos e resumo narrado.",
+    "description": "Apostila de Conhecimentos Pedagógicos para qualquer concurso de professor: 16 módulos em 704 páginas, com a legislação na redação vigente. LDB, ECA e Constituição (arts. 205 a 214), novo PNE (Lei nº 15.388/2026), Fundeb e Sistema Nacional de Educação, BNCC, Piaget, Vygotsky, Wallon, Ausubel e Freire, didática, avaliação, alfabetização e letramento, educação inclusiva (LBI e AEE), gestão democrática, tendências pedagógicas, educação infantil (DCNEI), bullying e cultura de paz e estudos de caso. 1.519 questões comentadas, incluindo itens de Certo ou Errado, 2 simulados de 40 questões, leis na íntegra no anexo, audiobook em 8 capítulos e resumo narrado.",
     "seoTitle": "Conhecimentos Pedagógicos para Professor | Trilha Aprova",
-    "seoDescription": "Apostila de conhecimentos pedagógicos para concurso de professor: 706 páginas, 1.519 questões comentadas, LDB, ECA, BNCC, novo PNE e audiobook.",
+    "seoDescription": "Apostila de conhecimentos pedagógicos para concurso de professor: 704 páginas, 1.519 questões comentadas, LDB, ECA, BNCC, novo PNE e audiobook.",
     "storefront": {
       "badge": "CONCURSO DE PROFESSOR • PEDAGOGO • TODAS AS REDES",
       "cover3d": "/assets/capa-conhecimentos-pedagogicos-professor-completa-3d.webp",
@@ -5922,7 +5922,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "16 módulos · 706 páginas: da LDB aos estudos de caso"
+          "detalhe": "16 módulos · 704 páginas: da LDB aos estudos de caso"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -5947,7 +5947,7 @@
         "inscricoes": null,
         "requisito": null,
         "url": null,
-        "paginas": 706,
+        "paginas": 704,
         "questoes": 1519
       },
       "bullets": [
@@ -5965,7 +5965,7 @@
       "downsell": []
     },
     "proofPoints": [
-      "706 páginas em 16 módulos, com leitura confortável",
+      "704 páginas em 16 módulos, com leitura confortável",
       "1.519 questões comentadas no estilo das bancas de concursos de professor",
       "Itens de Certo ou Errado no estilo Cebraspe",
       "2 simulados de 40 questões com gabarito comentado",

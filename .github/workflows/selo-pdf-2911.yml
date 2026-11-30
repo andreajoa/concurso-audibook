@@ -15,7 +15,7 @@ jobs:
     env:
       MODO: conferir
       REL: untagged-178c210d37c1b32d5982
-      PAGINAS: aparecida-de-goiania-pe1-matematica-2026 aparecida-de-goiania-pe1-ciencias-2026 sao-francisco-de-goias-professor-2027 uirapuru-professor-pedagogo-2027
+      PAGINAS: conhecimentos-pedagogicos-professor aparecida-de-goiania-pe1-matematica-2026 aparecida-de-goiania-pe1-ciencias-2026 sao-francisco-de-goias-professor-2027 uirapuru-professor-pedagogo-2027
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}

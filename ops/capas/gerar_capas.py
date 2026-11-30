@@ -335,7 +335,7 @@ SPEC = {
    terceiro=('LEGISLAÇÃO', ['Lei Orgânica e Regimento Interno', 'Estatuto (Lei 1.664/1992)', 'Leis 3.207 e 3.208/2023 da Câmara']))
 ,
  'conhecimentos-pedagogicos-professor': dict(sim_t1='SIMULADOS', sigla='PEDAGOGIA', cobre='CONCURSOS DE PROFESSOR • PEDAGOGO • COORDENADOR • DIRETOR', ed='LEGISLAÇÃO VIGENTE • NOVO PNE', lomb=['CONHECIMENTOS', 'PEDAGÓGICOS', 'PROFESSOR'],
-   completa=('CONHECIMENTOS', 'PEDAGÓGICOS', ['706 páginas • 1.519 questões comentadas • lei vigente', 'LDB • ECA • Constituição • novo PNE • BNCC • Fundeb', 'teóricos • didática • avaliação • alfabetização • inclusão • casos']),
+   completa=('CONHECIMENTOS', 'PEDAGÓGICOS', ['704 páginas • 1.519 questões comentadas • lei vigente', 'LDB • ECA • Constituição • novo PNE • BNCC • Fundeb', 'teóricos • didática • avaliação • alfabetização • inclusão • casos']),
    simulados=['2 simulados de 40 questões com gabarito comentado', 'múltipla escolha e itens de Certo ou Errado', '1.519 questões em 13 módulos de treino'],
    terceiro=('LEGISLAÇÃO', ['LDB (Lei nº 9.394/1996) na íntegra, redação vigente', 'Constituição, arts. 205 a 214 • ECA: educação e Conselho Tutelar', 'Lei Brasileira de Inclusão • Lei do Bullying (13.185/2015)'])),
  'receita-federal-analista-tributario-2027': dict(sim_t1='SIMULADOS', sigla='RECEITA FEDERAL', cobre='SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL • PRÉ-EDITAL', ed='BASE: EDITAL Nº 1/2022 • FGV', lomb=['RECEITA FEDERAL', 'ANALISTA-TRIBUTÁRIO', 'PRÉ-EDITAL'],
