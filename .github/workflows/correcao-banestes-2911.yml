@@ -1,0 +1,78 @@
+name: Correção Banestes (29/11) - Resolução CMN 4.966 vigente e sem redação riscada, PDF no macOS, sem publicar
+on:
+  push:
+    branches: [claude/correcao-aee-2911]
+    paths: ['.github/workflows/correcao-banestes-2911.yml']
+permissions:
+  contents: write
+concurrency:
+  group: correcao-banestes-2911
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  REL: untagged-178c210d37c1b32d5982
+  SLUG: banestes-tecnico-bancario-2026
+jobs:
+  pdf:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q reportlab==5.1.0 pymupdf==1.28.2 boto3
+      - name: Pacote do rascunho privado
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/810948957 > p.zip
+          test "$(stat -f%z p.zip)" -eq 9204112 && unzip -q p.zip -d ban && test -f ban/src/montar_nuvem.py
+      - name: Montar o pacote ORIGINAL (prova de reprodução) e o CORRIGIDO
+        run: |
+          cd ban/src
+          python -u montar_nuvem.py && cp out/TRILHA_APROVA_BANESTES_TECNICO_BANCARIO_PACOTE_COMPLETO.pdf ../../orig_pac.pdf
+          NOVO=1 python -u montar_nuvem.py && cp out/TRILHA_APROVA_BANESTES_TECNICO_BANCARIO_PACOTE_COMPLETO.pdf ../../novo_pac.pdf
+      - name: Comparar, juntar com o volume do banco do PDF à venda e guardar no rascunho privado
+        run: |
+          python - <<'PY'
+          import hashlib, os, re, subprocess
+          import boto3, pymupdf as fitz
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          slug = os.environ['SLUG']; s3.download_file('apostila', f'{slug}/docs/apostila-{slug}.pdf', 'live.pdf')
+          live, op, np_ = fitz.open('live.pdf'), fitz.open('orig_pac.pdf'), fitz.open('novo_pac.pdf')
+          def palavras(d, a, b):
+              out = []
+              for i in range(a, b):
+                  for l in d[i].get_text().replace('-\n', '').split('\n'):
+                      l = re.sub(r'\s+', ' ', l).strip()
+                      if l and not re.fullmatch(r'\d{1,4}', l): out.append(l)
+              return ' '.join(out).split()
+          def ndif(a, b, nome):
+              open('a.txt', 'w').write('\n'.join(a) + '\n'); open('b.txt', 'w').write('\n'.join(b) + '\n')
+              r = subprocess.run(['diff', '-a', 'a.txt', 'b.txt'], capture_output=True, text=True, encoding='utf-8', errors='replace'); assert r.returncode in (0, 1)
+              return sum(1 for x in r.stdout.split('\n') if x[:2] in ('< ', '> ')), r.stdout
+          n0 = len(op); print('PAGINAS à venda', len(live), '| pacote original', n0, '| pacote corrigido', len(np_))
+          d1, t1 = ndif(palavras(live, 0, n0), palavras(op, 0, n0), 'repro')
+          print('REPRODUCAO pp. 1 a', n0, '(à venda x original remontado): palavras diferentes', d1)
+          ini = [t for t in op.get_toc() if 'Resolução CMN 4.966' in t[1]][0][2] - 1
+          d2, t2 = ndif(palavras(op, 0, ini), palavras(np_, 0, ini), 'antes')
+          print('ANTES da 4.966 (pp. 1 a', ini, '): palavras diferentes', d2)
+          d3, t3 = ndif(palavras(op, ini, n0), palavras(np_, ini, len(np_)), 'res')
+          print('RESOLUCAO 4.966: páginas', n0 - ini, '->', len(np_) - ini, '| palavras diferentes', d3)
+          assert d1 == 0 and d2 == 0 and 0 < d3, 'reprodução ou escopo fora do esperado'
+          # junta o pacote corrigido com o volume do banco à venda (páginas depois do pacote), sem mexer nele
+          delta = len(np_) - n0
+          final = fitz.open(); final.insert_pdf(np_); final.insert_pdf(live, from_page=n0, to_page=len(live) - 1)
+          toc = np_.get_toc() + [[l, t, p + delta] for l, t, p in live.get_toc() if p > n0]
+          final.set_toc(toc); final.set_metadata(live.metadata); final.save('final.pdf', garbage=4, deflate=True)
+          f = fitz.open('final.pdf'); print('FINAL', len(f), 'páginas')
+          d4, _ = ndif(palavras(live, n0, len(live)), palavras(f, len(np_), len(f)), 'banco')
+          print('VOLUME DO BANCO igual ao à venda: palavras diferentes', d4); assert d4 == 0
+          t = ' '.join(palavras(f, ini, len(np_)))
+          print('5.346 citada:', t.count('5.346'), '| 31 de dezembro de 2027:', t.count('31 de dezembro de 2027'), '| 1º de janeiro de 2028:', t.count('1º de janeiro de 2028'))
+          with open(f'diff_{slug}-fix2911.txt', 'w', encoding='utf-8') as fh:
+              fh.write(f'{slug}\npaginas venda {len(live)} | final {len(f)}\n\n### RESOLUCAO 4.966 (original x corrigido)\n{t3[:150000]}\n')
+          os.rename('final.pdf', f'pdf_{slug}-fix2911.pdf')
+          subprocess.run(['gh', 'release', 'upload', os.environ['REL'], f'pdf_{slug}-fix2911.pdf', f'diff_{slug}-fix2911.txt', '--clobber', '-R', os.environ['GITHUB_REPOSITORY']], check=True)
+          print('GUARDADO no rascunho privado')
+          PY
