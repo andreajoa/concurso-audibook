@@ -103,12 +103,13 @@ jobs:
               capa = Image.open(png).convert('RGBA'); h = 627; w = round(capa.width * h / capa.height); capa = capa.resize((w, h), Image.LANCZOS)
               soc = Image.new('RGB', (1200, 630), (13, 33, 58)); soc.paste(capa, ((1200 - w) // 2, (630 - h) // 2), capa)
               soc.save(f'public/assets/social/{s}.jpg', 'JPEG', quality=86, optimize=True)
-              key = cat[s]['assets']['coverKey']; assert key == f'{s}/images/capa.png', key
-              hd = s3.head_object(Bucket=B, Key=key); bk = f'{s}/images/backup-2911/capa.png'
+              key = cat[s]['assets']['coverKey']; assert key.startswith(f'{s}/images/') and key.endswith(('.png', '.webp')), key
+              if key.endswith('.webp'): Image.open(png).save('r2.webp', 'WEBP', quality=90, method=6); png = 'r2.webp'
+              hd = s3.head_object(Bucket=B, Key=key); bk = f'{s}/images/backup-2911/' + key.rsplit('/', 1)[1]
               try: s3.head_object(Bucket=B, Key=bk)
               except s3.exceptions.ClientError: s3.copy_object(Bucket=B, Key=bk, CopySource={'Bucket': B, 'Key': key}, MetadataDirective='COPY')
               assert s3.head_object(Bucket=B, Key=bk)['ContentLength'] > 0
-              s3.upload_file(png, B, key, ExtraArgs={'ContentType': hd.get('ContentType') or 'image/png'})
+              s3.upload_file(png, B, key, ExtraArgs={'ContentType': hd.get('ContentType') or ('image/webp' if key.endswith('.webp') else 'image/png')})
               s3.download_file(B, key, 'conf.png'); assert sha('conf.png') == sha(png)
               print('CAPA_OK', s, flush=True)
           PY
