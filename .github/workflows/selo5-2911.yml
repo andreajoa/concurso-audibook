@@ -16,7 +16,7 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-      MODO: conferir
+      MODO: trocar
       REL: untagged-178c210d37c1b32d5982
     steps:
       - uses: actions/checkout@v4
@@ -95,3 +95,63 @@ jobs:
           subprocess.run(['gh', 'release', 'upload', os.environ['REL'], *prev, '--clobber', '-R', os.environ['GITHUB_REPOSITORY']], check=True)
           print('PREVIAS', len(prev), '| não conferem:', ruins, flush=True)
           PY
+      - name: Trocar (só com MODO=trocar e tudo conferido) - PNG/WebP do site, imagem social e capa do R2 com backup
+        if: env.MODO == 'trocar'
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, shutil
+          import boto3, numpy as np
+          from PIL import Image, ImageDraw, ImageFont
+          assert not json.load(open('conf5.json'))['ruins']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          B = 'apostila'; sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
+          cat = json.load(open('products/catalog.json', encoding='utf-8'))
+          def webp(png, dest, size=(600, 750)):
+              im = Image.open(png).convert('RGBA').copy(); im.thumbnail(size, Image.LANCZOS)
+              can = Image.new('RGBA', size, (0, 0, 0, 0)); can.paste(im, ((size[0] - im.width) // 2, (size[1] - im.height) // 2), im)
+              can.save(dest, 'WEBP', quality=86, method=6)
+          def social(png, s):
+              capa = Image.open(png).convert('RGBA'); h = 627; w = round(capa.width * h / capa.height); capa = capa.resize((w, h), Image.LANCZOS)
+              soc = Image.new('RGB', (1200, 630), (13, 33, 58)); soc.paste(capa, ((1200 - w) // 2, (630 - h) // 2), capa)
+              soc.save(f'public/assets/social/{s}.jpg', 'JPEG', quality=86, optimize=True)
+          def r2(s, arq):
+              key = cat[s]['assets']['coverKey']; hd = s3.head_object(Bucket=B, Key=key); bk = f'{s}/images/backup-2911/' + key.rsplit('/', 1)[1]
+              try: s3.head_object(Bucket=B, Key=bk)
+              except s3.exceptions.ClientError: s3.copy_object(Bucket=B, Key=bk, CopySource={'Bucket': B, 'Key': key}, MetadataDirective='COPY')
+              assert s3.head_object(Bucket=B, Key=bk)['ContentLength'] > 0
+              s3.upload_file(arq, B, key, ExtraArgs={'ContentType': hd['ContentType']})
+              s3.download_file(B, key, 'conf.bin'); assert sha('conf.bin') == sha(arq); print('CAPA_OK', s, key.split('/')[-1], flush=True)
+          COMPLETA = {'sme-sp-peif-pre-edital-2026': 'apostila-sme-sp-peif-3d', 'aparecida-de-goiania-pe1-pedagogia-2026': 'apostila-aparecida-pe1-pedagogia-3d',
+                      'banestes-tecnico-bancario-2026': 'apostila-banestes-tecnico-bancario-3d', 'ibge-recenseador-censo-agro-2026': 'apostila-ibge-recenseador-3d'}
+          for s, nome in COMPLETA.items():
+              shutil.copy(f'novo-{nome}.png', f'public/assets/{nome}.png')
+              for p in ('simulados', 'terceiro'): webp(f'public/assets/capa-{s}-{p}-3d.png', f'public/assets/capa-{s}-{p}-3d.webp')
+              social(f'public/assets/{nome}.png', s)
+              if s != 'sme-sp-peif-pre-edital-2026': r2(s, f'public/assets/{nome}.png')
+          # SME-SP PEIF: a capa do R2 é plana (953x1348); troca só a linha do selo, no mesmo lugar e na mesma cor
+          s = 'sme-sp-peif-pre-edital-2026'; key = cat[s]['assets']['coverKey']; s3.download_file(B, key, 'plana.png')
+          im = Image.open('plana.png').convert('RGB'); a = np.asarray(im).astype(int)
+          cobre = (a[:, :, 0] > 150) & (a[:, :, 0] - a[:, :, 2] > 60)            # texto cor de cobre
+          linhas = np.where(cobre[: im.height // 5].any(axis=1))[0]; y0, y1 = int(linhas.min()), int(linhas.max())
+          assert y1 - y0 < 40, (y0, y1)
+          cor = tuple(int(v) for v in np.median(a[:im.height // 5][cobre[:im.height // 5]], axis=0))
+          d = ImageDraw.Draw(im); d.rectangle((0, y0 - 3, im.width, y1 + 3), fill=tuple(int(v) for v in a[y0 - 6, 5]))
+          f = ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Bold.ttf', round((y1 - y0 + 1) / 0.72)); t = 'APOSTILA DIGITAL EM PDF + AUDIOBOOK'
+          w = d.textlength(t, font=f); bb = f.getbbox(t); d.text(((im.width - w) / 2, y0 - bb[1]), t, font=f, fill=cor)
+          im.save('plana-nova.png', optimize=True); r2(s, 'plana-nova.png')
+          t2 = im.copy(); t2.thumbnail((500, 700)); t2.save('selo5-r2-sme-depois.jpg', quality=88)
+          # Simulados PE-I avulso: WebP do site e do R2 (640x800 como estava)
+          av = 'simulados-aparecida-de-goiania-pe1-pedagogia-2026'
+          webp(f'public/assets/capa-{av}-3d.png', f'public/assets/capa-{av}-3d.webp')
+          webp(f'public/assets/capa-{av}-3d.png', 'av-r2.webp', (640, 800)); r2(av, 'av-r2.webp')
+          os.system(f"gh release upload {os.environ['REL']} selo5-r2-sme-depois.jpg --clobber -R {os.environ['GITHUB_REPOSITORY']}")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase origin ${{ github.ref_name }}
+          git rm -q .github/workflows/selo5-2911.yml
+          git add public/assets/apostila-sme-sp-peif-3d.png public/assets/apostila-aparecida-pe1-pedagogia-3d.png public/assets/apostila-banestes-tecnico-bancario-3d.png public/assets/apostila-ibge-recenseador-3d.png public/assets/*-3d.webp public/assets/social/*.jpg
+          git status --short | wc -l
+          git commit -q -m "Capas: selo verdadeiro (apostila digital em PDF + audiobook) nas 5 apostilas de molde antigo"
+          git push -q origin HEAD:${{ github.ref_name }}
