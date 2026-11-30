@@ -1,0 +1,42 @@
+name: Prévia visual das páginas corrigidas (29/11) - só imagens no rascunho privado
+on:
+  push:
+    branches: [claude/correcao-aee-2911]
+    paths: ['.github/workflows/previa-2911.yml']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  REL: untagged-178c210d37c1b32d5982
+jobs:
+  previa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf
+      - name: Baixar os 16 PDFs corrigidos do rascunho privado
+        run: |
+          mkdir -p pdfs
+          gh api --paginate "repos/${{ github.repository }}/releases/451336523/assets?per_page=100" --jq '.[]|select(.name|test("^pdf_.*-fix2911\\.pdf$"))|"\(.id) \(.name)"' > lista.txt
+          test "$(wc -l < lista.txt)" -eq 16
+          while read id n; do gh api -H 'Accept: application/octet-stream' "repos/${{ github.repository }}/releases/assets/$id" > "pdfs/$n"; done < lista.txt
+      - name: Renderizar as páginas com o texto novo
+        run: |
+          python - <<'PY'
+          import fitz, glob, os, re
+          os.makedirs('png', exist_ok=True)
+          chaves = ['12.686/2025, que instituiu', 'art. 35-D, II', '35-D, § 3º', 'incluído pela Lei nº 14.945/2024), a', 'art. 35-D, I e', 'Decreto nº 12.686/2025 (institui', 'Decreto 12.686/2025', 'caracteriza o AEE para o estudante']
+          total = 0
+          for p in sorted(glob.glob('pdfs/*.pdf')):
+              slug = os.path.basename(p)[4:-12]; d = fitz.open(p); feitas = set()
+              for i, pg in enumerate(d):
+                  t = pg.get_text().replace('\n', ' ')
+                  if any(k in t for k in chaves) and len(feitas) < 4 and i not in feitas:
+                      feitas.add(i); pg.get_pixmap(dpi=60).save(f'png/{slug}-p{i+1}.png'); total += 1
+              print(slug, 'páginas', len(d), 'renderizadas', sorted(x + 1 for x in feitas))
+          print('TOTAL', total)
+          PY
+          cd png && zip -q ../previa2911.zip *.png && cd .. && ls -la previa2911.zip
+          gh release upload $REL previa2911.zip --clobber -R ${{ github.repository }}
