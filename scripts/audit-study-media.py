@@ -107,7 +107,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lgpd'],
     },
     'cofen-enfermeiro-fiscal-2027': {
-        'pages': 935,
+        'pages': 1428,
         'topics': ['enfermeiro fiscal', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
     'coren-sp-enfermeiro-fiscal-2027': {

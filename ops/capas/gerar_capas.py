@@ -282,7 +282,7 @@ SPEC = {
    simulados=['2 simulados de 120 itens Certo ou Errado', '40 Básicos + 30 Complementares + 50 Específicos', 'gabarito comentado item a item'],
    terceiro=('LEI SECA E DISCURSIVA', ['Lei 7.498, Decreto 94.406 e Resoluções Cofen', 'Códigos de Ética e de Processo Ético na íntegra', 'Estudo de caso de fiscalização com resposta-modelo'])),
  'cofen-enfermeiro-fiscal-2027': dict(sim_t1='SIMULADOS', sigla='COFEN', cobre='CONSELHO FEDERAL DE ENFERMAGEM', ed='CONCURSO Nº 1/2026 • INSTITUTO QUADRIX', lomb=['COFEN', 'ENFERMEIRO', 'FISCAL'],
-   completa=('ENFERMEIRO', 'FISCAL', ['935 páginas • 3.127 itens Certo ou Errado comentados', 'Lei 7.498 • Código de Ética • Res. 725 e 565 • Força Nacional', 'Direito • SUS • Segurança do paciente • Português e RLM']),
+   completa=('ENFERMEIRO', 'FISCAL', ['1.428 páginas • 3.103 itens Certo ou Errado comentados', 'Lei 7.498 • Código de Ética • Res. 725 e 565 • Força Nacional', 'Direito • SUS • Segurança do paciente • Português e RLM']),
    simulados=['2 simulados de 120 itens Certo ou Errado', '40 Básicos + 30 Complementares + 50 Específicos', 'gabarito comentado item a item'],
    terceiro=('LEI SECA E DISCURSIVA', ['Lei 7.498, Decreto 94.406 e Resoluções Cofen', 'Códigos de Ética e de Processo Ético na íntegra', 'Discursiva com resposta-modelo'])),
  'see-sp-professor-matematica-2027': dict(sim_t1='SIMULADOS', sigla='SEE-SP', cobre='SECRETARIA DA EDUCAÇÃO DO ESTADO DE SÃO PAULO', ed='CONCURSO PEFM • EDITAL DE 19/11/2026 • FGV', lomb=['SEE-SP', 'PROFESSOR', 'MATEMÁTICA'],

@@ -43,7 +43,7 @@ jobs:
           # amostra = 11 primeiras páginas do PDF que está no R2
           from pypdf import PdfReader, PdfWriter
           s3.download_file('apostila', f'{slug}/docs/apostila-{slug}.pdf', 'full.pdf')
-          r = PdfReader('full.pdf'); print('paginas do PDF', len(r.pages)); assert len(r.pages) == 935
+          r = PdfReader('full.pdf'); print('paginas do PDF', len(r.pages)); assert len(r.pages) == 1428
           wr = PdfWriter()
           for i in range(11): wr.add_page(r.pages[i])
           wr.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
