@@ -79,7 +79,7 @@ jobs:
               dif = [x for i in sorted(mud) for x in difflib.ndiff(antes_txt[i - 1], depois_txt[i - 1]) if x[:2] in ('- ', '+ ')]
               resto = [m_.group(0) for m_ in RUIM.finditer(ttot)]
               print('PDF', s, '| páginas', n0, '->', len(d2), '| páginas mexidas', sorted(mud), '| demais páginas idênticas', iguais, '| palavras trocadas', len(dif), '| sobrou "curso no papel":', len(resto), '| título:', d2.metadata.get('title'), flush=True)
-              assert len(d2) == n0 and iguais and not resto and 0 < len(dif) < 60, 'conferência falhou'
+              ok_all = globals().get('ok_all', True) and (len(d2) == n0 and iguais and not resto and 0 < len(dif) < 60)
               relat.append(f'## {s}\n' + '\n'.join(f'p{p}: {a!r}\n   -> {b!r}' for p, l in sorted(mud.items()) for a, b in l) + '\n\nDIFERENÇAS DE PALAVRAS:\n' + ' '.join(dif))
               for p in sorted(mud):
                   for nome, arq in (('antes', 'v.pdf'), ('depois', novo)):
@@ -89,6 +89,7 @@ jobs:
           prev = [f for f in os.listdir('.') if f.startswith('papel-') and f.endswith(('.png', '.txt'))]
           subprocess.run(['gh', 'release', 'upload', os.environ['REL'], *prev, *[p[2] for p in prontos], '--clobber', '-R', os.environ['GITHUB_REPOSITORY']], check=True)
           print('PREVIAS', len(prev))
+          assert globals().get('ok_all'), 'conferência falhou (relatório no rascunho privado)'
           if os.environ['MODO'] == 'trocar':
               for s, key, novo, n0 in prontos:
                   h = s3.head_object(Bucket=B, Key=key); bk = f'{s}/docs/backup-3011/' + key.rsplit('/', 1)[1]
