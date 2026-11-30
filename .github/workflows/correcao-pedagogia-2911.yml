@@ -1,0 +1,110 @@
+name: Correção Pedagogia AEE (29/11) - PDF (macOS) e áudio na nuvem, sem publicar
+on:
+  push:
+    branches: [claude/correcao-aee-2911]
+    paths: ['.github/workflows/correcao-pedagogia-2911.yml']
+permissions:
+  contents: write
+concurrency:
+  group: correcao-pedagogia-2911
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  REL: untagged-178c210d37c1b32d5982
+  SLUG: aparecida-de-goiania-pe1-pedagogia-2026
+jobs:
+  pdf:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q reportlab==5.1.0 pymupdf==1.28.2 boto3
+      - name: Baixar pacote de fontes do rascunho privado
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/810769263 > p.zip
+          test "$(stat -f%z p.zip)" -eq 2750585 && unzip -q p.zip -d ped && test -f ped/src/montar_nuvem.py
+      - name: Montar com o texto ORIGINAL (prova de que a montagem reproduz o PDF à venda)
+        run: cd ped/src && python -u montar_nuvem.py && cp out/pacote.pdf ../../orig.pdf
+      - name: Montar com o AEE corrigido
+        run: cd ped/src && cp ap2_novo.md ap2.md && python -u montar_nuvem.py && cp out/pacote.pdf ../../novo.pdf
+      - name: Comparar com o PDF à venda (no log, só contagens)
+        run: |
+          python - <<'PY'
+          import os, re, subprocess, collections
+          import boto3, pymupdf as fitz
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          slug = os.environ['SLUG']
+          s3.download_file('apostila', f'{slug}/docs/apostila-aparecida-pe1-pedagogia-2026.pdf', 'live.pdf')
+          def linhas(p):
+              d = fitz.open(p); out = []
+              for pg in d:
+                  for l in pg.get_text().replace('-\n', '').split('\n'):
+                      l = re.sub(r'\s+', ' ', l).strip()
+                      if l and not re.fullmatch(r'\d{1,4}', l): out.append(l)
+              return len(d), out
+          def palavras(ls, nome):
+              open(nome, 'w', encoding='utf-8').write('\n'.join(' '.join(ls).split()) + '\n')
+          nl, ll = linhas('live.pdf'); no, lo = linhas('orig.pdf'); nn, ln = linhas('novo.pdf')
+          palavras(ll, 'w_live.txt'); palavras(lo, 'w_orig.txt'); palavras(ln, 'w_novo.txt')
+          def ndif(a, b):
+              r = subprocess.run(['diff', a, b], capture_output=True, text=True)
+              return sum(1 for x in r.stdout.split('\n') if x[:2] in ('< ', '> ')), r.stdout
+          d1, t1 = ndif('w_live.txt', 'w_orig.txt'); d2, t2 = ndif('w_live.txt', 'w_novo.txt')
+          print('PAGINAS à venda', nl, '| original remontado', no, '| corrigido', nn)
+          print('REPRODUCAO palavras diferentes (à venda x original remontado):', d1)
+          print('CORRECAO palavras diferentes (à venda x corrigido):', d2)
+          novo = ' '.join(ln)
+          ruim = [m.start() for p in (r'7\.611', r'35-A\b') for m in re.finditer(p, novo) if not re.search('revog', novo[max(0, m.start() - 220):m.end() + 220])]
+          print('12.686:', novo.count('12.686'), '| desatualizado sem revogação:', len(ruim))
+          with open(f'diff_{slug}-fix2911.txt', 'w', encoding='utf-8') as f:
+              f.write(f'{slug}\npaginas venda {nl} | original remontado {no} | corrigido {nn}\n\n### REPRODUCAO (venda x original)\n{t1[:20000]}\n\n### CORRECAO (venda x corrigido)\n{t2[:20000]}\n')
+          assert not ruim and novo.count('12.686') > 0
+          PY
+      - name: Guardar no rascunho privado (não publica)
+        run: |
+          cp novo.pdf "pdf_${SLUG}-fix2911.pdf"
+          gh release upload $REL "pdf_${SLUG}-fix2911.pdf" "diff_${SLUG}-fix2911.txt" --clobber -R ${{ github.repository }}
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3
+      - name: Voz aprovada e roteiro corrigido
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671778 > v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
+          sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/810769263 > p.zip
+          test "$(stat -c%s p.zip)" -eq 2750585 && unzip -q p.zip 'tts/*' -d x && test -s "x/tts/$SLUG/06-aprendizagem-curriculo-e-inclusao.txt"
+      - name: Sintetizar, validar ritmo e guardar na área de espera do R2 (não substitui o áudio à venda)
+        run: |
+          python - <<'PY'
+          import wave, subprocess, os, boto3
+          from piper import PiperVoice
+          P = os.environ['SLUG']; n = '06-aprendizagem-curriculo-e-inclusao'
+          text = open(f'x/tts/{P}/{n}.txt', encoding='utf-8').read()
+          v = PiperVoice.load('v.onnx')
+          with wave.open(f'{n}.wav', 'wb') as w: v.synthesize_wav(text, w)
+          subprocess.run(['ffmpeg','-hide_banner','-y','-v','error','-i',f'{n}.wav','-c:a','libmp3lame','-b:a','128k','-ac','1','-ar','44100',f'{n}.mp3'], check=True)
+          secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(text.split()); print(P, n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          subprocess.run(['ffmpeg','-v','error','-xerror','-i',f'{n}.mp3','-f','null','-'], check=True)
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          final = f'{P}/audio/pt-br-v1/{n}.mp3'
+          old = s3.head_object(Bucket='apostila', Key=final)['ContentLength']
+          key = f'{P}/audio/staging-2911/{n}.mp3'
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3')
+          print('R2_ESPERA_OK', key, 'atual', old, 'novo', h['ContentLength'], round(secs))
+          PY
