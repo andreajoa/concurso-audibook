@@ -40,7 +40,7 @@ jobs:
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: python -m pip install -q faster-whisper==1.1.1 boto3
+      - run: python -m pip install -q faster-whisper==1.1.1 boto3 requests
       - name: Transcrever e procurar 'papel' / 'impresso'
         run: |
           python - <<'PY'
