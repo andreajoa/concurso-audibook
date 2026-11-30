@@ -1,4 +1,4 @@
-name: Capas (30/11) - selo verdadeiro nas 5 apostilas de molde antigo (Pedagogia PE-I, Banestes, IBGE, SME-SP PEIF, Simulados PE-I)
+name: Capas (30/11, 2ª vez) - selo verdadeiro nas 5 apostilas de molde antigo (Pedagogia PE-I, Banestes, IBGE, SME-SP PEIF, Simulados PE-I)
 on:
   push:
     branches: [claude/publicar-correcao-aee-2911]
@@ -149,9 +149,9 @@ jobs:
           PY
           git config user.name "github-actions[bot]"
           git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
-          git pull -q --rebase origin ${{ github.ref_name }}
           git rm -q .github/workflows/selo5-2911.yml
           git add public/assets/apostila-sme-sp-peif-3d.png public/assets/apostila-aparecida-pe1-pedagogia-3d.png public/assets/apostila-banestes-tecnico-bancario-3d.png public/assets/apostila-ibge-recenseador-3d.png public/assets/*-3d.webp public/assets/social/*.jpg
           git status --short | wc -l
           git commit -q -m "Capas: selo verdadeiro (apostila digital em PDF + audiobook) nas 5 apostilas de molde antigo"
+          git pull -q --rebase origin ${{ github.ref_name }}
           git push -q origin HEAD:${{ github.ref_name }}
