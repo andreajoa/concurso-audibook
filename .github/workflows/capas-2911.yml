@@ -13,6 +13,7 @@ jobs:
     runs-on: macos-latest
     timeout-minutes: 30
     env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       SLUGS: aparecida-de-goiania-pe1-matematica-2026 aparecida-de-goiania-pe1-ciencias-2026 sao-francisco-de-goias-professor-2027 uirapuru-professor-pedagogo-2027
@@ -31,38 +32,33 @@ jobs:
       - name: Conferir, trocar no R2 (com backup) e gerar WebP e imagem social
         run: |
           python - <<'PY'
-          import hashlib, os
+          import hashlib, os, subprocess
           import boto3
           import numpy as np
           from PIL import Image
           s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
                             aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
           B = 'apostila'; sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
-          px = lambda p: np.asarray(Image.open(p).convert('RGBA')).astype(int)
-          # 1) conferir as 4 antes de trocar qualquer uma
+          px = lambda im: np.asarray(im.convert('RGBA')).astype(int)
+          r2_igual = {}
+          # 1) conferir as 4 antes de trocar qualquer coisa
           for s in os.environ['SLUGS'].split():
-              key = f'{s}/images/capa.png'; s3.download_file(B, key, f'r2-{s}.png')
-              velha_r2, velha_gerada = px(f'r2-{s}.png'), px(f'/tmp/main/public/assets/capa-{s}-completa-3d.png')
-              nova = px(f'public/assets/capa-{s}-completa-3d.png')
-              assert velha_r2.shape == velha_gerada.shape == nova.shape, (s, velha_r2.shape, velha_gerada.shape, nova.shape)
-              repro = int((np.abs(velha_r2 - velha_gerada).max(axis=2) > 24).sum())
-              dif = np.abs(velha_r2 - nova).max(axis=2) > 24; ys, xs = np.nonzero(dif)
-              print('CAPA', s, '| reprodução da capa à venda: pixels diferentes', repro, '| mudança da capa nova:', int(dif.sum()), 'pixels na região', (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())) if len(xs) else None, flush=True)
-              assert repro <= 200, 'o gerador não reproduz a capa atual; nada foi trocado'
+              velha = Image.open(f'/tmp/main/public/assets/capa-{s}-completa-3d.png'); nova = Image.open(f'public/assets/capa-{s}-completa-3d.png')
+              site = Image.open(f'public/assets/capa-{s}-completa-3d.webp'); assert site.size == (600, 750), site.size
+              d_site = np.abs(px(site) - px(velha.resize((600, 750), Image.LANCZOS))).max(axis=2)
+              frac = float((d_site > 40).mean())
+              dif = np.abs(px(velha) - px(nova)).max(axis=2) > 24; ys, xs = np.nonzero(dif)
+              key = f'{s}/images/capa.png'; s3.download_file(B, key, f'r2-{s}.png'); r2 = Image.open(f'r2-{s}.png')
+              igual = r2.size == velha.size and int((np.abs(px(r2) - px(velha)).max(axis=2) > 24).sum()) <= 200
+              r2_igual[s] = igual
+              print('CAPA', s, '| site (WebP) x gerador antigo: fração com diferença visível', round(frac, 4), '| R2 é a mesma capa 3D:', igual, r2.size,
+                    '| mudança da capa nova:', int(dif.sum()), 'pixels na região', (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())) if len(xs) else None, flush=True)
+              assert frac < 0.01, 'o gerador não reproduz a capa do site; nada foi trocado'
               assert 0 < dif.sum() < 0.03 * dif.size, 'mudança fora do esperado'
           # 2) trocar
+          outras = []
           for s in os.environ['SLUGS'].split():
-              key = f'{s}/images/capa.png'; nova_png = f'public/assets/capa-{s}-completa-3d.png'
-              # R2 (área do comprador), com backup da capa atual
-              bk = f'{s}/images/backup-2911/capa.png'
-              try: s3.head_object(Bucket=B, Key=bk)
-              except s3.exceptions.ClientError: s3.copy_object(Bucket=B, Key=bk, CopySource={'Bucket': B, 'Key': key}, MetadataDirective='COPY')
-              assert s3.head_object(Bucket=B, Key=bk)['ContentLength'] == os.path.getsize(f'r2-{s}.png')
-              s3.upload_file(nova_png, B, key, ExtraArgs={'ContentType': 'image/png'})
-              s3.download_file(B, key, 'conf.png'); assert sha('conf.png') == sha(nova_png)
-              # site: WebP 600x750 e imagem social 1200x630 no mesmo enquadramento da atual
-              im = Image.open(nova_png).convert('RGBA')
-              w0 = Image.open(f'public/assets/capa-{s}-completa-3d.webp'); assert w0.size == (600, 750), w0.size
+              nova_png = f'public/assets/capa-{s}-completa-3d.png'; im = Image.open(nova_png).convert('RGBA')
               im.resize((600, 750), Image.LANCZOS).save(f'public/assets/capa-{s}-completa-3d.webp', 'WEBP', quality=86, method=6)
               soc = f'public/assets/social/{s}.jpg'; a = np.asarray(Image.open(soc).convert('RGB')).astype(int)
               bg = tuple(int(x) for x in a[5, 5]); m = np.abs(a - np.array(bg)).sum(2) > 40; yy, xx = np.nonzero(m)
@@ -71,7 +67,20 @@ jobs:
               can.save(soc, 'JPEG', quality=88, optimize=True)
               for f in (f'public/assets/capa-{s}-completa-3d.webp', soc):
                   with Image.open(f) as t: t.load(); print('  ', f, t.size, os.path.getsize(f), 'bytes')
-              print('CAPA_OK', s, flush=True)
+              key = f'{s}/images/capa.png'
+              if r2_igual[s]:
+                  bk = f'{s}/images/backup-2911/capa.png'
+                  try: s3.head_object(Bucket=B, Key=bk)
+                  except s3.exceptions.ClientError: s3.copy_object(Bucket=B, Key=bk, CopySource={'Bucket': B, 'Key': key}, MetadataDirective='COPY')
+                  assert s3.head_object(Bucket=B, Key=bk)['ContentLength'] == os.path.getsize(f'r2-{s}.png')
+                  s3.upload_file(nova_png, B, key, ExtraArgs={'ContentType': 'image/png'})
+                  s3.download_file(B, key, 'conf.png'); assert sha('conf.png') == sha(nova_png)
+                  print('CAPA_OK R2 e site', s, flush=True)
+              else:
+                  Image.open(f'r2-{s}.png').convert('RGB').save(f'r2-capa-{s}.jpg', 'JPEG', quality=85); outras.append(f'r2-capa-{s}.jpg')
+                  print('CAPA_OK site; capa do R2 é outra imagem (não alterada)', s, flush=True)
+          if outras:
+              subprocess.run(['gh', 'release', 'upload', 'untagged-178c210d37c1b32d5982', *outras, '--clobber', '-R', os.environ['GITHUB_REPOSITORY']], check=True)
           PY
       - name: Gravar WebP e imagem social no branch e retirar este workflow
         run: |
