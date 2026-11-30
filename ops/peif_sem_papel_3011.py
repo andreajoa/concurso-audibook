@@ -8,7 +8,7 @@ import publish_peif_media as P
 import generate_audiobook as base
 
 SRC = Path(os.environ.get('RUNNER_TEMP', '.')) / 'peif-private-sources'
-OUT = Path('saida'); OUT.mkdir(exist_ok=True)
+OUT = Path('saida').resolve(); OUT.mkdir(exist_ok=True)
 SLUG = P.SLUG
 W = lambda s: s.replace(' ', r'\s+')
 REGRAS = [
@@ -59,7 +59,7 @@ def capitulo(n):
     text, trocas, resto = corrigir(tr['text'])
     print('CAPITULO', n, '| trocas', trocas, '| papel fora de "papel da escola":', resto, '| palavras', len(tr['text'].split()), '->', len(text.split()), flush=True)
     assert trocas > 0 and resto == 0
-    work = Path('w'); work.mkdir(exist_ok=True)
+    work = Path('w').resolve(); work.mkdir(exist_ok=True)
     voice = PiperVoice.load(str(base.ensure_voice(work)))
     parts = []
     for i, c in enumerate(P.speech_chunks(text, base.chunk_text)):
