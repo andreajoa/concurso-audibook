@@ -25,7 +25,8 @@ jobs:
       - run: |
           for t in 1 2 3 4 5; do sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
           python -m pip install -q boto3 requests faster-whisper==1.1.1 "av==13.1.0"
-      - run: gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > novo.mp3
+      - run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > novo.mp3
       - name: Comparar (só números no log)
         run: |
           python - <<'PY'
