@@ -17,7 +17,7 @@ jobs:
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       REL: untagged-178c210d37c1b32d5982
-      MODO: conferir
+      MODO: trocar
     steps:
       - uses: actions/checkout@v4
         with: { ref: claude/publicar-correcao-aee-2911 }
@@ -77,9 +77,16 @@ jobs:
               import difflib
               iguais = all(antes_txt[i] == depois_txt[i] for i in range(n0) if i + 1 not in mud)
               dif = [x for i in sorted(mud) for x in difflib.ndiff(antes_txt[i - 1], depois_txt[i - 1]) if x[:2] in ('- ', '+ ')]
+              from collections import Counter
+              esperado = Counter(w for i in sorted(mud) for w in antes_txt[i - 1])
+              for i in sorted(mud):
+                  for velho_l, novo_l in mud[i]: esperado.subtract(Counter(velho_l.split())); esperado.update(Counter(novo_l.split()))
+              obtido = Counter(w for i in sorted(mud) for w in depois_txt[i - 1])
+              sobra = {k: v for k, v in (esperado - obtido).items()} | {k: -v for k, v in (obtido - esperado).items()}
+              print('  palavras fora do esperado nas páginas mexidas:', len(sobra), flush=True)
               resto = [m_.group(0) for m_ in RUIM.finditer(ttot)]
               print('PDF', s, '| páginas', n0, '->', len(d2), '| páginas mexidas', sorted(mud), '| demais páginas idênticas', iguais, '| palavras trocadas', len(dif), '| sobrou "curso no papel":', len(resto), '| título:', d2.metadata.get('title'), flush=True)
-              ok_all = globals().get('ok_all', True) and (len(d2) == n0 and iguais and not resto and 0 < len(dif) < 60)
+              ok_all = globals().get('ok_all', True) and (len(d2) == n0 and iguais and not resto and not sobra and len(mud) > 0)
               relat.append(f'## {s}\n' + '\n'.join(f'p{p}: {a!r}\n   -> {b!r}' for p, l in sorted(mud.items()) for a, b in l) + '\n\nDIFERENÇAS DE PALAVRAS:\n' + ' '.join(dif))
               for p in sorted(mud):
                   for nome, arq in (('antes', 'v.pdf'), ('depois', novo)):
