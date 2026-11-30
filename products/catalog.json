@@ -13220,5 +13220,144 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "aparecida-de-goiania-pe1-ingles-2026": {
+    "slug": "aparecida-de-goiania-pe1-ingles-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026",
+    "examBoard": "Instituto Verbena/UFG",
+    "category": "Concursos públicos",
+    "name": "PE-I Inglês - Aparecida de Goiânia 2026 + audiobook",
+    "shortName": "PE-I Inglês Aparecida 2026",
+    "edition": "Pós-edital 01/2026 (consolidado pelo Complementar 01/2026), edição de 30/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Profissional da Educação I – Inglês, Secretaria Municipal de Educação de Aparecida de Goiânia/GO",
+    "currency": "brl",
+    "priceCents": 2990,
+    "stripePriceEnv": "STRIPE_PRICE_APARECIDA_PE1_INGLES_2026",
+    "description": "Apostila digital para Profissional da Educação I (PE-I) – Inglês da Prefeitura de Aparecida de Goiânia/GO, edital 01/2026, banca Instituto Verbena/UFG, prova objetiva e redação em 31/01/2027. PDF único de 810 páginas com 2.176 questões comentadas de 4 alternativas, no formato da prova: Língua Portuguesa (peso 3), Redação (critérios do edital), Raciocínio Lógico-Matemático, Goiás e Aparecida de Goiânia e todos os Conhecimentos Específicos de Inglês: Constituição e LDB (implicações para o ensino de Língua Inglesa), PNE (Lei nº 15.388/2026), BNCC de Língua Inglesa (eixos, competências e habilidades), DCN de formação de professores (CNE/CP nº 4/2024), Ideb, Lei Orgânica, abordagem comunicativa e lexical, task-based learning e ensino por competências, as quatro habilidades, vocabulário e gramática em contexto, metodologias ativas, planejamento, sequências didáticas e projetos, recursos e tecnologias digitais, avaliação diagnóstica, formativa e somativa, feedback e correção, inclusão (AEE pelo Decreto nº 12.686/2025), materiais para diferentes níveis de proficiência, Linguística Aplicada, aquisição de primeira e segunda língua, fonologia, morfologia, sintaxe, semântica e pragmática, gêneros textuais, multiletramentos, letramento crítico, leitura, produção textual e oralidade, interculturalidade e cidadania global. 2 simulados de 50 questões e audiobook em 8 capítulos.",
+    "proofPoints": [
+      "PDF único com 810 páginas",
+      "2.176 questões comentadas, 4 alternativas como na prova",
+      "2 simulados de 50 questões com os pesos do edital",
+      "BNCC de Língua Inglesa, abordagens, gramática em contexto e Linguística Aplicada",
+      "Redação dissertativa com os critérios do Instituto Verbena",
+      "Audiobook em 8 capítulos + resumo narrado"
+    ],
+    "assets": {
+      "coverKey": "aparecida-de-goiania-pe1-ingles-2026/images/capa.png",
+      "pdfKey": "aparecida-de-goiania-pe1-ingles-2026/docs/apostila-aparecida-de-goiania-pe1-ingles-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Aparecida_PE-I_Ingles_2026.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PE-I Inglês Aparecida 2026",
+        "key": "aparecida-de-goiania-pe1-ingles-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_PE-I_Ingles_Aparecida_2026.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e Língua Portuguesa",
+          "key": "aparecida-de-goiania-pe1-ingles-2026/audio/pt-br-v1/01-a-prova-e-portugues.mp3",
+          "downloadName": "01-a-prova-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Redação, raciocínio lógico e Goiás e Aparecida de Goiânia",
+          "key": "aparecida-de-goiania-pe1-ingles-2026/audio/pt-br-v1/02-redacao-raciocinio-goias.mp3",
+          "downloadName": "02-redacao-raciocinio-goias.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Constituição, LDB, PNE, BNCC de Língua Inglesa e Lei Orgânica",
+          "key": "aparecida-de-goiania-pe1-ingles-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3",
+          "downloadName": "03-legislacao-bncc-lei-organica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Abordagens e métodos: comunicativa, lexical, tarefas, competências e as quatro habilidades",
+          "key": "aparecida-de-goiania-pe1-ingles-2026/audio/pt-br-v1/04-abordagens-e-metodos.mp3",
+          "downloadName": "04-abordagens-e-metodos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Planejamento, recursos digitais, avaliação, feedback e inclusão",
+          "key": "aparecida-de-goiania-pe1-ingles-2026/audio/pt-br-v1/05-planejamento-avaliacao-inclusao.mp3",
+          "downloadName": "05-planejamento-avaliacao-inclusao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Linguística Aplicada e aquisição de primeira e segunda língua",
+          "key": "aparecida-de-goiania-pe1-ingles-2026/audio/pt-br-v1/06-linguistica-aplicada-aquisicao.mp3",
+          "downloadName": "06-linguistica-aplicada-aquisicao.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Fonologia, morfologia, sintaxe, semântica e pragmática do inglês",
+          "key": "aparecida-de-goiania-pe1-ingles-2026/audio/pt-br-v1/07-gramatica-em-contexto.mp3",
+          "downloadName": "07-gramatica-em-contexto.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Gêneros, multiletramentos, leitura, oralidade e interculturalidade",
+          "key": "aparecida-de-goiania-pe1-ingles-2026/audio/pt-br-v1/08-generos-multiletramentos-interculturalidade.mp3",
+          "downloadName": "08-generos-multiletramentos-interculturalidade.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-01-31",
+      "confirmed": false,
+      "source": "Instituto Verbena/UFG, Edital 01/2026 Aparecida de Goiânia (Educação) — inscrições até 09/12/2026, provas objetiva e de redação previstas para 31/01/2027",
+      "sourceUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/"
+    },
+    "seoTitle": "Apostila PE-I Inglês Aparecida 2026 | Trilha Aprova",
+    "seoDescription": "Apostila PE-I Inglês Aparecida de Goiânia 2026 (Verbena/UFG): 810 páginas, 2.176 questões, BNCC de Inglês, redação e audiobook.",
+    "storefront": {
+      "badge": "APARECIDA DE GOIÂNIA 2026 • PE-I INGLÊS • VERBENA/UFG",
+      "cover3d": "/assets/capa-aparecida-de-goiania-pe1-ingles-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PE-I Inglês em Aparecida: 3 vagas + 14 de reserva, R$ 4.508. Todo o edital, redação e audiobook",
+      "shortTag": "Aparecida de Goiânia · PE-I Inglês",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "810 páginas: todo o edital"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 2.076 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Inglês",
+          "detalhe": "abordagens e métodos, gramática em contexto, Linguística Aplicada, multiletramentos e interculturalidade"
+        }
+      ],
+      "subheadline": "Nível superior · Banca Instituto Verbena/UFG · Provas objetiva e de redação em 31/01/2027",
+      "comboCovers": [
+        "/assets/capa-aparecida-de-goiania-pe1-ingles-2026-simulados-3d.webp",
+        "/assets/capa-aparecida-de-goiania-pe1-ingles-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura de Aparecida de Goiânia (GO)",
+        "cargo": "PE-I Inglês",
+        "salario": "R$ 4.508,28 (30h)",
+        "vagas": "3 + 14 CR",
+        "taxa": "R$ 150,00",
+        "inscricoes": "09/11/2026 a 09/12/2026",
+        "requisito": "Licenciatura plena em Letras-Inglês ou Letras-Português/Inglês",
+        "url": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+        "paginas": 810,
+        "questoes": 2176
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }
