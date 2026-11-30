@@ -1,0 +1,103 @@
+name: Correção (30/11) - PDFs que se chamam "no papel" (SME-SP PEIF e Matão Assistente) - conferir e publicar com backup
+on:
+  push:
+    branches: [claude/correcao-aee-2911]
+    paths: ['.github/workflows/papel-corrigir-2911.yml']
+permissions:
+  contents: write
+concurrency:
+  group: papel-corrigir-2911
+  cancel-in-progress: false
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      REL: untagged-178c210d37c1b32d5982
+      MODO: conferir
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/publicar-correcao-aee-2911 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf==1.28.2 boto3
+      - name: Corrigir só as frases, conferir o texto inteiro e (MODO=trocar) publicar com backup
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, re, subprocess
+          import boto3, pymupdf as fitz
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          B = 'apostila'; sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
+          cat = json.load(open('products/catalog.json', encoding='utf-8'))
+          SELO = ('CURSO PREPARATÓRIO NO PAPEL', 'APOSTILA DIGITAL EM PDF + AUDIOBOOK')
+          REGRAS = [('Curso Preparatório Completo no Papel', 'Curso Preparatório Completo em PDF'), ('Curso no Papel', 'Curso em PDF'),
+                    ('curso no papel', 'curso em PDF'), ('curso completo em papel', 'curso completo em PDF')]
+          RUIM = re.compile(r'(curso|apostila|preparat[óo]rio)[^.\n]{0,30}(no|em) papel', re.I)
+          def rgb(c): return ((c >> 16) & 255) / 255, ((c >> 8) & 255) / 255, (c & 255) / 255
+          def fonte(fl): return {0: 'helv', 2: 'heit', 16: 'hebo', 18: 'hebi'}[fl & 18]
+          def corrigir(pg):
+              feitos = []
+              for bl in pg.get_text('rawdict')['blocks']:
+                  for ln in bl.get('lines', []):
+                      for sp in ln['spans']:
+                          cs = sp['chars']; t = ''.join(c['c'] for c in cs)
+                          if SELO[0] in t:
+                              i = t.index(SELO[0]); j = i + len(SELO[0]); r = fitz.Rect(cs[i]['bbox']) | fitz.Rect(cs[j - 1]['bbox'])
+                              alvo = (t[:i] + SELO[1] + t[j:]).strip(); fs = sp['size']
+                              while fitz.get_text_length(alvo, fonte(sp['flags']), fs) > pg.rect.width - 80: fs -= 0.25
+                              w = fitz.get_text_length(alvo, fonte(sp['flags']), fs); cx = (fitz.Rect(sp['bbox']).x0 + fitz.Rect(sp['bbox']).x1) / 2
+                              feitos.append((fitz.Rect(sp['bbox']), (cx - w / 2, sp['origin'][1]), alvo, fs, sp, t, alvo)); continue
+                          for velho, novo in REGRAS:
+                              if velho in t:
+                                  i = t.index(velho); r = fitz.Rect(cs[i]['bbox']) | fitz.Rect(cs[-1]['bbox'])
+                                  cauda = novo + t[i + len(velho):]
+                                  feitos.append((r, cs[i]['origin'], cauda, sp['size'], sp, t, t[:i] + cauda)); break
+              for r, o, txt, fs, sp, antes, depois in feitos:
+                  rr = fitz.Rect(r.x0, r.y0 + 1, r.x1 + 0.5, r.y1 - 1); pg.add_redact_annot(rr, fill=False)
+              if feitos: pg.apply_redactions(images=0, graphics=0)
+              for r, o, txt, fs, sp, antes, depois in feitos:
+                  pg.insert_text(o, txt, fontname=fonte(sp['flags']), fontsize=fs, color=rgb(sp['color']))
+              return [(antes, depois) for *_, antes, depois in feitos]
+          def palavras(d): return [pg.get_text().replace('-\n', '').split() for pg in d]
+          ALVOS = ['sme-sp-peif-pre-edital-2026', 'matao-sp-assistente-administrativo-2026']
+          relat = []; prontos = []
+          for s in ALVOS:
+              key = cat[s]['assets']['pdfKey']; s3.download_file(B, key, 'v.pdf')
+              d = fitz.open('v.pdf'); antes_txt = palavras(d); n0 = len(d); mud = {}
+              for pg in d:
+                  r = corrigir(pg)
+                  if r: mud[pg.number + 1] = r
+              m = d.metadata; m['title'] = (m.get('title') or '').replace('Curso Preparatório no Papel', 'Curso Preparatório em PDF'); d.set_metadata(m)
+              novo = f'pdf_{s}-papel3011.pdf'; d.save(novo, garbage=3, deflate=True); d.close()
+              d2 = fitz.open(novo); depois_txt = palavras(d2); ttot = '\n'.join(pg.get_text() for pg in d2)
+              import difflib
+              iguais = all(antes_txt[i] == depois_txt[i] for i in range(n0) if i + 1 not in mud)
+              dif = [x for i in sorted(mud) for x in difflib.ndiff(antes_txt[i - 1], depois_txt[i - 1]) if x[:2] in ('- ', '+ ')]
+              resto = [m_.group(0) for m_ in RUIM.finditer(ttot)]
+              print('PDF', s, '| páginas', n0, '->', len(d2), '| páginas mexidas', sorted(mud), '| demais páginas idênticas', iguais, '| palavras trocadas', len(dif), '| sobrou "curso no papel":', len(resto), '| título:', d2.metadata.get('title'), flush=True)
+              assert len(d2) == n0 and iguais and not resto and 0 < len(dif) < 60, 'conferência falhou'
+              relat.append(f'## {s}\n' + '\n'.join(f'p{p}: {a!r}\n   -> {b!r}' for p, l in sorted(mud.items()) for a, b in l) + '\n\nDIFERENÇAS DE PALAVRAS:\n' + ' '.join(dif))
+              for p in sorted(mud):
+                  for nome, arq in (('antes', 'v.pdf'), ('depois', novo)):
+                      dd = fitz.open(arq); dd[p - 1].get_pixmap(dpi=70).save(f'papel-{s[:12]}-p{p}-{nome}.png'); dd.close()
+              prontos.append((s, key, novo, n0)); os.rename('v.pdf', f'velho-{s}.pdf')
+          open('papel-correcao-3011.txt', 'w', encoding='utf-8').write('\n\n'.join(relat))
+          prev = [f for f in os.listdir('.') if f.startswith('papel-') and f.endswith(('.png', '.txt'))]
+          subprocess.run(['gh', 'release', 'upload', os.environ['REL'], *prev, *[p[2] for p in prontos], '--clobber', '-R', os.environ['GITHUB_REPOSITORY']], check=True)
+          print('PREVIAS', len(prev))
+          if os.environ['MODO'] == 'trocar':
+              for s, key, novo, n0 in prontos:
+                  h = s3.head_object(Bucket=B, Key=key); bk = f'{s}/docs/backup-3011/' + key.rsplit('/', 1)[1]
+                  try: s3.head_object(Bucket=B, Key=bk); print('BACKUP_JA_EXISTE', bk)
+                  except s3.exceptions.ClientError: s3.copy_object(Bucket=B, Key=bk, CopySource={'Bucket': B, 'Key': key}, MetadataDirective='COPY')
+                  assert s3.head_object(Bucket=B, Key=bk)['ContentLength'] > 0
+                  extra = {'ContentType': h.get('ContentType') or 'application/pdf'}
+                  for campo in ('ContentDisposition', 'CacheControl'):
+                      if h.get(campo): extra[campo] = h[campo]
+                  s3.upload_file(novo, B, key, ExtraArgs=extra); s3.download_file(B, key, 'conf.pdf'); assert sha('conf.pdf') == sha(novo)
+                  print('PDF_OK', s, h['ContentLength'], '->', os.path.getsize(novo), 'bytes', flush=True)
+          PY
