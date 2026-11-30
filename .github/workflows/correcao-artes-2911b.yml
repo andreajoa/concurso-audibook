@@ -1,0 +1,74 @@
+name: Correção Artes 35-D (29/11) - PDF na nuvem, sem publicar
+on:
+  push:
+    branches: [claude/correcao-aee-2911]
+    paths: ['.github/workflows/correcao-artes-2911b.yml']
+permissions:
+  contents: write
+concurrency:
+  group: correcao-artes-2911b
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  REL: untagged-178c210d37c1b32d5982
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        slug:
+          - aparecida-de-goiania-pe1-artes-2026
+    env:
+      SLUG: ${{ matrix.slug }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote corrigido
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/810714144 > b.zip
+          test "$(stat -c%s b.zip)" -eq 1742227
+          unzip -q b.zip "$SLUG/*" -d x && mv "x/$SLUG" v1 && test -f v1/build_cloud.py
+      - name: Montar PDF (Chrome headless) e conferir páginas vazias
+        run: cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py
+      - name: Comparar com o PDF à venda (no log, só contagens)
+        run: |
+          python - <<'PY'
+          import fitz, boto3, os, re, collections
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', f'{slug}/docs/apostila-{slug}.pdf', 'old.pdf')
+          def linhas(p):
+              d = fitz.open(p); out = []
+              for pg in d:
+                  for l in pg.get_text().replace('-\n', '').split('\n'):
+                      l = re.sub(r'\s+', ' ', l).strip()
+                      if l and not re.fullmatch(r'\d{1,4}', l): out.append(l)
+              return len(d), out
+          no, lo = linhas('old.pdf'); nn, ln = linhas('v1/apostila.pdf')
+          co, cn = collections.Counter(lo), collections.Counter(ln)
+          def ordem(src, c):
+              c = c.copy(); r = []
+              for l in src:
+                  if c[l] > 0: r.append(l); c[l] -= 1
+              return r
+          rem, add = ordem(lo, co - cn), ordem(ln, cn - co)
+          novo = ' '.join(ln)
+          def sem_revog(p):
+              return sum(1 for m in re.finditer(p, novo) if not re.search(r'revog', novo[max(0, m.start() - 220):m.end() + 220]))
+          b7611, b35a, n12686 = sem_revog(r'7\.611'), sem_revog(r'35-A\b'), novo.count('12.686')
+          with open(f'diff_{slug}-fix2911.txt', 'w', encoding='utf-8') as f:
+              f.write(f'{slug}\npaginas {no} -> {nn}\n\n### REMOVIDAS ({len(rem)})\n' + '\n'.join(rem) + f'\n\n### NOVAS ({len(add)})\n' + '\n'.join(add) + '\n')
+          print('PAGINAS', no, '->', nn, '| linhas removidas', len(rem), '| novas', len(add), '| 12.686:', n12686, '| 7.611 sem revogação:', b7611, '| 35-A sem revogação:', b35a)
+          assert n12686 > 0 and b7611 == 0 and b35a == 0, 'conteúdo ainda desatualizado'
+          PY
+      - name: Guardar PDF novo e diferenças no rascunho privado (não publica)
+        run: |
+          cp v1/apostila.pdf "pdf_${SLUG}-fix2911.pdf"
+          gh release upload $REL "pdf_${SLUG}-fix2911.pdf" "diff_${SLUG}-fix2911.txt" --clobber -R ${{ github.repository }}
