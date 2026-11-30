@@ -1,0 +1,74 @@
+name: Publicar correção Pedagogia AEE (29/11) - PDF e capítulo 6 do áudio, com backup
+on:
+  push:
+    branches: [claude/correcao-aee-2911]
+    paths: ['.github/workflows/publicar-pedagogia-2911.yml']
+permissions:
+  contents: read
+concurrency:
+  group: publicar-pedagogia-2911
+  cancel-in-progress: false
+jobs:
+  midia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q pymupdf boto3
+      - name: Backup no R2 e troca do PDF e do áudio (cada arquivo conferido)
+        run: |
+          python - <<'PY'
+          import hashlib, os, re, subprocess
+          import boto3, fitz
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          B = 'apostila'; REPO = os.environ['GITHUB_REPOSITORY']; sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
+          P = 'aparecida-de-goiania-pe1-pedagogia-2026'; ARQ = 'apostila-aparecida-pe1-pedagogia-2026.pdf'
+          def backup(key, destino):
+              h = s3.head_object(Bucket=B, Key=key)
+              try:
+                  hb = s3.head_object(Bucket=B, Key=destino); print('BACKUP_JA_EXISTE', destino, hb['ContentLength']); return h
+              except s3.exceptions.ClientError:
+                  pass
+              s3.copy_object(Bucket=B, Key=destino, CopySource={'Bucket': B, 'Key': key}, MetadataDirective='COPY')
+              assert s3.head_object(Bucket=B, Key=destino)['ContentLength'] == h['ContentLength'], 'backup incompleto'
+              return h
+          def texto(p):
+              d = fitz.open(p); t = re.sub(r'\s+', ' ', ' '.join(pg.get_text().replace('-\n', '').replace('\n', ' ') for pg in d)); return len(d), t
+          def ruins(t): return [m.start() for p in (r'7\.611', r'35-A\b') for m in re.finditer(p, t) if not re.search('revog', t[max(0, m.start() - 220):m.end() + 220], re.I)]
+          # 1) PDF
+          key = f'{P}/docs/{ARQ}'
+          with open('n.pdf', 'wb') as f:
+              subprocess.run(['gh', 'api', '-H', 'Accept: application/octet-stream', f'repos/{REPO}/releases/assets/810799854'], stdout=f, check=True)
+          assert os.path.getsize('n.pdf') == 2691616, 'tamanho do PDF novo'
+          s3.download_file(B, key, 'atual.pdf'); na, ta = texto('atual.pdf'); nn, tn = texto('n.pdf')
+          assert nn == na == 673, ('páginas', na, nn)
+          assert '12.686' in tn and not ruins(tn), 'conteúdo desatualizado'
+          h = backup(key, f'{P}/docs/backup-2911/{ARQ}')
+          extra = {'ContentType': h.get('ContentType') or 'application/pdf'}
+          for campo in ('ContentDisposition', 'CacheControl'):
+              if h.get(campo): extra[campo] = h[campo]
+          s3.upload_file('n.pdf', B, key, ExtraArgs=extra)
+          s3.download_file(B, key, 'v.pdf'); assert sha('v.pdf') == sha('n.pdf'), 'PDF no R2 difere do enviado'
+          print('PDF_OK', P, h['ContentLength'], '->', os.path.getsize('n.pdf'), 'bytes |', nn, 'páginas', flush=True)
+          # 2) Áudio do capítulo 6: área de espera -> chave final
+          n = '06-aprendizagem-curriculo-e-inclusao'; final = f'{P}/audio/pt-br-v1/{n}.mp3'; st = f'{P}/audio/staging-2911/{n}.mp3'
+          s3.download_file(B, st, 's.mp3'); hs = sha('s.mp3')
+          secs = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', 's.mp3'], text=True))
+          subprocess.run(['ffmpeg', '-v', 'error', '-xerror', '-i', 's.mp3', '-f', 'null', '-'], check=True)
+          assert secs > 60
+          h = backup(final, f'{P}/audio/backup-2911/{n}.mp3')
+          s3.copy_object(Bucket=B, Key=final, CopySource={'Bucket': B, 'Key': st}, MetadataDirective='REPLACE', ContentType=h.get('ContentType') or 'audio/mpeg')
+          s3.download_file(B, final, 'f.mp3'); assert sha('f.mp3') == hs, 'áudio final difere do conferido'
+          s3.delete_object(Bucket=B, Key=st)
+          print('AUDIO_OK', final, h['ContentLength'], '->', os.path.getsize('f.mp3'), 'bytes |', round(secs), 's', flush=True)
+          print('MIDIA_CONCLUIDA')
+          PY
