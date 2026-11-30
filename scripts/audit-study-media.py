@@ -187,7 +187,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['ministério da saúde', 'sus', 'lei nº 8.080', 'gabarito', 'simulado'],
     },
     'sme-sao-joao-de-meriti-professor-ii-mediador-2026': {
-        'pages': 1777,
+        'pages': 1781,
         'topics': ['são joão de meriti', 'mediador', 'tecnologia assistiva', 'gabarito', 'simulado'],
     },
     'guarda-municipal-sao-goncalo-2026': {
@@ -199,7 +199,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['angra dos reis', 'guarda civil municipal', 'gcmar', 'gabarito', 'simulado'],
     },
     'sme-sao-joao-de-meriti-professor-ii-2026': {
-        'pages': 1738,
+        'pages': 1742,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-educacao-fisica-2026': {
