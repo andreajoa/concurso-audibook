@@ -17,7 +17,7 @@ jobs:
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       REL: untagged-178c210d37c1b32d5982
-      MODO: conferir
+      MODO: trocar
     steps:
       - uses: actions/checkout@v4
         with: { ref: claude/publicar-correcao-aee-2911 }
