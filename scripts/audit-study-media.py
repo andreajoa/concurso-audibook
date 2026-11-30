@@ -247,7 +247,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['atendimento educacional especializado', 'seduc-ma', 'tecnologia assistiva', 'gabarito', 'simulado'],
     },
     'seduc-ma-especialista-supervisao-escolar-2026': {
-        'pages': 1152,
+        'pages': 1151,
         'topics': ['supervisão escolar', 'seduc-ma', 'socioeducativo', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-matematica-2026': {
@@ -263,7 +263,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['analista-tributário', 'receita federal', 'código tributário nacional', 'gabarito', 'simulado'],
     },
     'inss-tecnico-do-seguro-social-2026': {
-        'pages': 1252,
+        'pages': 1253,
         'topics': ['técnico do seguro social', 'inss', 'seguridade social', 'gabarito', 'simulado'],
     },
     'camara-santa-helena-de-goias-analista-legislativo-2027': {
@@ -303,11 +303,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['matemática', 'raciocínio lógico', 'gabarito', 'simulado'],
     },
     'direito-constitucional-administrativo-concursos': {
-        'pages': 806,
+        'pages': 807,
         'topics': ['direito constitucional', 'administrativo', 'gabarito', 'simulado'],
     },
     'cadernos-questoes-por-banca': {
-        'pages': 885,
+        'pages': 886,
         'topics': ['vunesp', 'fgv', 'cebraspe', 'gabarito', 'simulado'],
     },
     'kit-base-plano-de-estudos': {
@@ -332,7 +332,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['uirapuru', 'pedagogo', 'ganzaroli', 'gabarito', 'simulado'],
     },
     'sao-francisco-de-goias-professor-2027': {
-        'pages': 874,
+        'pages': 873,
         'topics': ['são francisco', 'professor', 'versátil', 'gabarito', 'simulado'],
     },
     'campo-limpo-de-goias-professor-2027': {

@@ -1,0 +1,92 @@
+name: Capas e site com o número novo de páginas (30/11) - macOS, R2 e build-seo
+on:
+  push:
+    branches: [claude/paginas-ec-3011]
+    paths: ['.github/workflows/capas-3011.yml']
+permissions:
+  contents: write
+concurrency:
+  group: capas-3011
+  cancel-in-progress: false
+jobs:
+  capas:
+    runs-on: macos-latest
+    timeout-minutes: 30
+    env:
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      SLUGS: cadernos-questoes-por-banca sao-francisco-de-goias-professor-2027 direito-constitucional-administrativo-concursos
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pillow numpy boto3
+      - name: Capas antigas (molde de main) para provar que o gerador reproduz a capa à venda
+        run: |
+          git worktree add -q /tmp/main origin/main
+          cd /tmp/main && python ops/capas/gerar_capas.py $SLUGS
+      - name: Capas novas
+        run: python ops/capas/gerar_capas.py $SLUGS
+      - name: Conferir, trocar no R2 (com backup) e gerar WebP e imagem social
+        run: |
+          python - <<'PY'
+          import hashlib, os
+          import boto3
+          import numpy as np
+          from PIL import Image
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          B = 'apostila'; sha = lambda p: hashlib.sha256(open(p, 'rb').read()).hexdigest()
+          px = lambda p: np.asarray(Image.open(p).convert('RGBA')).astype(int)
+          # 1) conferir as 3 antes de trocar qualquer uma
+          for s in os.environ['SLUGS'].split():
+              key = f'{s}/images/capa.png'; s3.download_file(B, key, f'r2-{s}.png')
+              velha_r2, velha_gerada = px(f'r2-{s}.png'), px(f'/tmp/main/public/assets/capa-{s}-completa-3d.png')
+              nova = px(f'public/assets/capa-{s}-completa-3d.png')
+              assert velha_r2.shape == velha_gerada.shape == nova.shape, (s, velha_r2.shape, velha_gerada.shape, nova.shape)
+              repro = int((np.abs(velha_r2 - velha_gerada).max(axis=2) > 24).sum())
+              dif = np.abs(velha_r2 - nova).max(axis=2) > 24; ys, xs = np.nonzero(dif)
+              print('CAPA', s, '| reprodução da capa à venda: pixels diferentes', repro, '| mudança da capa nova:', int(dif.sum()), 'pixels na região', (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())) if len(xs) else None, flush=True)
+              assert repro <= 200, 'o gerador não reproduz a capa atual; nada foi trocado'
+              assert 0 < dif.sum() < 0.03 * dif.size, 'mudança fora do esperado'
+          # 2) trocar
+          for s in os.environ['SLUGS'].split():
+              key = f'{s}/images/capa.png'; nova_png = f'public/assets/capa-{s}-completa-3d.png'
+              # R2 (área do comprador), com backup da capa atual
+              bk = f'{s}/images/backup-3011/capa.png'
+              try: s3.head_object(Bucket=B, Key=bk)
+              except s3.exceptions.ClientError: s3.copy_object(Bucket=B, Key=bk, CopySource={'Bucket': B, 'Key': key}, MetadataDirective='COPY')
+              assert s3.head_object(Bucket=B, Key=bk)['ContentLength'] == os.path.getsize(f'r2-{s}.png')
+              s3.upload_file(nova_png, B, key, ExtraArgs={'ContentType': 'image/png'})
+              s3.download_file(B, key, 'conf.png'); assert sha('conf.png') == sha(nova_png)
+              # site: WebP 600x750 e imagem social 1200x630 no mesmo enquadramento da atual
+              im = Image.open(nova_png).convert('RGBA')
+              w0 = Image.open(f'public/assets/capa-{s}-completa-3d.webp'); assert w0.size == (600, 750), w0.size
+              im.resize((600, 750), Image.LANCZOS).save(f'public/assets/capa-{s}-completa-3d.webp', 'WEBP', quality=86, method=6)
+              soc = f'public/assets/social/{s}.jpg'; a = np.asarray(Image.open(soc).convert('RGB')).astype(int)
+              bg = tuple(int(x) for x in a[5, 5]); m = np.abs(a - np.array(bg)).sum(2) > 40; yy, xx = np.nonzero(m)
+              h = int(yy.max() - yy.min() + 1); c = im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
+              can = Image.new('RGB', (1200, 630), bg); can.paste(c, ((1200 - c.width) // 2, int(yy.min())), c)
+              can.save(soc, 'JPEG', quality=88, optimize=True)
+              for f in (f'public/assets/capa-{s}-completa-3d.webp', soc):
+                  with Image.open(f) as t: t.load(); print('  ', f, t.size, os.path.getsize(f), 'bytes')
+              print('CAPA_OK', s, flush=True)
+          PY
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Gerar HTML, sitemap, llms e feed com as páginas novas
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: npm run verify && npm run verify:seo
+      - name: Gravar WebP, imagem social e site no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/capas-3011.yml
+          for s in $SLUGS; do git add public/assets/capa-$s-completa-3d.webp public/assets/social/$s.jpg; done
+          git add -A public content products
+          git status --short | head -40
+          git commit -q -m "Capas e site: número de páginas depois das EC 138/2025 e 141/2026 (Cadernos, São Francisco, DCA, INSS e Supervisão SEDUC-MA)"
+          git push -q origin HEAD:${{ github.ref_name }}
