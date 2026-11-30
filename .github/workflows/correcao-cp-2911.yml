@@ -1,0 +1,113 @@
+name: Correção Conhecimentos Pedagógicos (29/11) - AEE e anexo da LDB pela Câmara, PDF e capítulo 7, sem publicar
+on:
+  push:
+    branches: [claude/correcao-aee-2911]
+    paths: ['.github/workflows/correcao-cp-2911.yml']
+permissions:
+  contents: write
+concurrency:
+  group: correcao-cp-2911
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  REL: untagged-178c210d37c1b32d5982
+  SLUG: conhecimentos-pedagogicos-professor
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Pacote do rascunho privado
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/810938771 > p.zip
+          test "$(stat -c%s p.zip)" -eq 1791759 && unzip -q p.zip -d cp && test -f cp/v1/build_cloud.py
+          echo "CHROME=$(command -v google-chrome || command -v google-chrome-stable)" >> $GITHUB_ENV
+      - name: Montar com o texto ORIGINAL
+        run: cd cp/v1 && python -u build_cloud.py && cp apostila.pdf ../../orig.pdf
+      - name: Montar com a correção (módulo 9 e anexo)
+        run: cd cp/v1 && cp ../modulos_novo/*.md modulos/ && python -u build_cloud.py && cp apostila.pdf ../../novo.pdf
+      - name: Comparar com o PDF à venda (no log, só contagens)
+        run: |
+          python - <<'PY'
+          import hashlib, os, re, subprocess
+          import boto3, pymupdf as fitz
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          slug = os.environ['SLUG']; s3.download_file('apostila', f'{slug}/docs/apostila-{slug}.pdf', 'live.pdf')
+          CAB = {'TRILHA APROVA', 'Conhecimentos Pedagógicos para Professor'}
+          def linhas(p):
+              d = fitz.open(p); out = []
+              for pg in d:
+                  for l in pg.get_text().replace('-\n', '').split('\n'):
+                      l = re.sub(r'\s+', ' ', l).strip()
+                      if l and not re.fullmatch(r'\d{1,4}', l) and l not in CAB: out.append(l)
+              return len(d), out
+          def palavras(ls, nome): open(nome, 'w', encoding='utf-8').write('\n'.join(' '.join(ls).split()) + '\n')
+          def ndif(a, b):
+              r = subprocess.run(['diff', '-a', a, b], capture_output=True, text=True, encoding='utf-8', errors='replace'); assert r.returncode in (0, 1)
+              return sum(1 for x in r.stdout.split('\n') if x[:2] in ('< ', '> ')), r.stdout
+          hw = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest()
+          nl, ll = linhas('live.pdf'); no, lo = linhas('orig.pdf'); nn, ln = linhas('novo.pdf')
+          palavras(ll, 'w_live.txt'); palavras(lo, 'w_orig.txt'); palavras(ln, 'w_novo.txt')
+          d1, t1 = ndif('w_live.txt', 'w_orig.txt'); d2, t2 = ndif('w_orig.txt', 'w_novo.txt')
+          print('PAGINAS à venda', nl, '| original remontado', no, '| corrigido', nn)
+          print('REPRODUCAO texto idêntico (hash):', hw('w_live.txt') == hw('w_orig.txt'), '| palavras diferentes:', d1)
+          print('CORRECAO palavras diferentes (original remontado x corrigido):', d2)
+          def ruins(t): return [m.start() for p in (r'7\.611', r'35-A\b') for m in re.finditer(p, t) if not re.search('revog', t[max(0, m.start() - 220):m.end() + 220], re.I)]
+          venda, novo = ' '.join(ll), ' '.join(ln)
+          print('12.686 à venda', venda.count('12.686'), '| corrigido', novo.count('12.686'), '| desatualizado: à venda', len(ruins(venda)), '| corrigido', len(ruins(novo)),
+                '| notas de revogação repetidas: à venda', len(re.findall(r'(\(Revogad[^)]*\)\s*){2,}', venda)), '| corrigido', len(re.findall(r'(\(Revogad[^)]*\)\s*){2,}', novo)))
+          with open(f'diff_{slug}-fix2911.txt', 'w', encoding='utf-8') as f:
+              f.write(f'{slug}\npaginas venda {nl} | original remontado {no} | corrigido {nn}\n\n### REPRODUCAO (venda x original)\n{t1[:60000]}\n\n### CORRECAO (original x corrigido)\n{t2[:200000]}\n')
+          assert not ruins(novo) and novo.count('12.686') > 0
+          PY
+      - name: Guardar no rascunho privado (não publica)
+        if: always()
+        run: |
+          ls diff_*.txt novo.pdf 2>/dev/null
+          cp novo.pdf "pdf_${SLUG}-fix2911.pdf" || true
+          gh release upload $REL diff_${SLUG}-fix2911.txt "pdf_${SLUG}-fix2911.pdf" --clobber -R ${{ github.repository }} || true
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3
+      - name: Voz aprovada e roteiro corrigido
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671778 > v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
+          sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/810938771 > p.zip
+          test "$(stat -c%s p.zip)" -eq 1791759 && unzip -q p.zip 'tts/*' -d x && test -s x/tts/07-alfabetizacao-e-inclusao.txt
+      - name: Sintetizar e guardar na área de espera do R2 (não substitui o áudio à venda)
+        run: |
+          python - <<'PY'
+          import wave, subprocess, os, boto3
+          from piper import PiperVoice
+          P = os.environ['SLUG']; n = '07-alfabetizacao-e-inclusao'
+          text = open(f'x/tts/{n}.txt', encoding='utf-8').read()
+          v = PiperVoice.load('v.onnx')
+          with wave.open(f'{n}.wav', 'wb') as w: v.synthesize_wav(text, w)
+          subprocess.run(['ffmpeg','-hide_banner','-y','-v','error','-i',f'{n}.wav','-c:a','libmp3lame','-b:a','128k','-ac','1','-ar','44100',f'{n}.mp3'], check=True)
+          secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(text.split()); print(P, n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          subprocess.run(['ffmpeg','-v','error','-xerror','-i',f'{n}.mp3','-f','null','-'], check=True)
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          old = s3.head_object(Bucket='apostila', Key=f'{P}/audio/pt-br-v1/{n}.mp3')
+          key = f'{P}/audio/staging-2911/{n}.mp3'
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3')
+          print('R2_ESPERA_OK', key, 'atual', old['ContentLength'], 'novo', h['ContentLength'], round(secs))
+          PY
