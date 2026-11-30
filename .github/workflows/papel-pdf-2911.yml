@@ -1,10 +1,10 @@
-name: Varredura (30/11) - "no papel" nos PDFs à venda (só contagens no log)
+name: Varredura (30/11, contextos no rascunho privado) - "no papel" nos PDFs à venda (só contagens no log)
 on:
   push:
     branches: [claude/correcao-aee-2911]
     paths: ['.github/workflows/papel-pdf-2911.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
   varrer:
     runs-on: ubuntu-latest
@@ -12,6 +12,7 @@ jobs:
     env:
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with: { ref: claude/publicar-correcao-aee-2911 }
@@ -27,9 +28,10 @@ jobs:
                             aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
           cat = json.load(open('products/catalog.json', encoding='utf-8'))
           pads = {'curso no papel': r'(curso|apostila|preparat[óo]rio)[^.\n]{0,30}no papel', 'material impresso': r'(material|apostila|livro|vers[ãa]o) impress[oa]', 'meta no papel': None}
-          tot = 0
+          tot = 0; ctx = []
+          SO = {'sme-sp-peif-pre-edital-2026','seduc-ma-professor-aee-2026','matao-sp-assistente-administrativo-2026','aparecida-de-goiania-pe1-lingua-portuguesa-2026','aparecida-de-goiania-pe1-matematica-2026','aparecida-de-goiania-pe1-geografia-2026','aparecida-de-goiania-pe1-historia-2026','aparecida-de-goiania-pe1-artes-2026','aparecida-de-goiania-pe1-ciencias-2026'}
           for s, p in cat.items():
-              if not p.get('active'): continue
+              if not p.get('active') or s not in SO: continue
               k = (p.get('assets') or {}).get('pdfKey')
               if not k: print('SEM_PDF', s); continue
               s3.download_file('apostila', k, 'a.pdf'); d = fitz.open('a.pdf')
@@ -38,6 +40,13 @@ jobs:
               c1 = len(re.findall(pads['curso no papel'], txt, re.I)); c2 = len(re.findall(pads['material impresso'], txt, re.I))
               c3 = len(re.findall(r'no papel', meta, re.I)); pags = [i + 1 for i, pg in enumerate(d) if re.search(pads['curso no papel'], pg.get_text(), re.I)]
               if c1 or c2 or c3: print('ACHOU', s, '| curso no papel:', c1, '| impresso:', c2, '| metadados:', c3, '| páginas:', pags[:8], len(pags), flush=True); tot += 1
+              for i, pg in enumerate(d):
+                  tp = re.sub(r'\s+', ' ', pg.get_text())
+                  for m in re.finditer(pads['curso no papel'] + '|' + pads['material impresso'] + '|no papel', tp, re.I):
+                      ctx.append(f'{s} p{i + 1}: ...{tp[max(0, m.start() - 140):m.end() + 100]}...')
+              ctx.append(f'{s} METADADOS: {d.metadata}')
               os.remove('a.pdf')
           print('TOTAL_COM_ACHADO', tot)
+          open('papel-contextos-3011.txt', 'w', encoding='utf-8').write('\n\n'.join(ctx))
+          import subprocess; subprocess.run(['gh', 'release', 'upload', 'untagged-178c210d37c1b32d5982', 'papel-contextos-3011.txt', '--clobber', '-R', os.environ['GITHUB_REPOSITORY']], check=True)
           PY
