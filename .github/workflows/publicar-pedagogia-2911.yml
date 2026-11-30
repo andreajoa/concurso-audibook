@@ -4,7 +4,7 @@ on:
     branches: [claude/correcao-aee-2911]
     paths: ['.github/workflows/publicar-pedagogia-2911.yml']
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: publicar-pedagogia-2911
   cancel-in-progress: false
