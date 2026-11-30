@@ -162,11 +162,11 @@ SPEC = {
    simulados=['2 simulados de 40 questões com gabarito comentado', 'múltipla escolha e itens de Certo ou Errado', '1.949 questões em 11 módulos de treino'],
    terceiro=('SEGURANÇA DIGITAL', ['vírus, worm, trojan, ransomware e golpes de phishing', 'backup completo, incremental e diferencial', 'criptografia, assinatura e certificado digital'])),
  'direito-constitucional-administrativo-concursos': dict(sim_t1='SIMULADOS', sigla='DIREITO', cobre='PARA TODOS OS CONCURSOS • NÍVEIS MÉDIO E SUPERIOR', ed='LEI VIGENTE • LEI 14.133 • LEI 14.230', lomb=['DIREITO', 'CONSTITUCIONAL', 'E ADMINISTRATIVO'],
-   completa=('DIREITO CONST.', 'E ADMINISTRATIVO', ['806 páginas • 1.759 questões comentadas • todas as bancas', 'princípios • art. 5º • organização do Estado • art. 37 • Poderes', 'atos administrativos • 9.784 • 14.133 • 8.112 • improbidade • LAI']),
+   completa=('DIREITO CONST.', 'E ADMINISTRATIVO', ['807 páginas • 1.759 questões comentadas • todas as bancas', 'princípios • art. 5º • organização do Estado • art. 37 • Poderes', 'atos administrativos • 9.784 • 14.133 • 8.112 • improbidade • LAI']),
    simulados=['2 simulados de 40 questões com gabarito comentado', 'múltipla escolha e itens de Certo ou Errado', '1.759 questões em 11 módulos de treino'],
    terceiro=('LETRA DA LEI', ['texto oficial e vigente: Constituição e leis federais', 'complete a lacuna • redação correta do artigo', 'gabarito com o dispositivo literal'])),
  'cadernos-questoes-por-banca': dict(sim_t1='SIMULADOS', sigla='CADERNOS', cobre='VUNESP • FGV • FCC • CEBRASPE', ed='4 BANCAS • QUESTÕES COMENTADAS', lomb=['CADERNOS', 'POR BANCA', 'VUNESP • FGV'],
-   completa=('CADERNOS', 'POR BANCA', ['885 páginas • 2.010 questões comentadas • 4 bancas', 'raio-X de cada banca • técnicas de prova • estratégia', 'Português • Matemática e RLM • Informática • Direito']),
+   completa=('CADERNOS', 'POR BANCA', ['886 páginas • 2.010 questões comentadas • 4 bancas', 'raio-X de cada banca • técnicas de prova • estratégia', 'Português • Matemática e RLM • Informática • Direito']),
    simulados=['4 simulados de 40 questões, um por banca', 'VUNESP, FGV e FCC: 5 alternativas', 'Cebraspe: Certo ou Errado • nota líquida'],
    terceiro=('CEBRASPE', ['500 itens de Certo ou Errado comentados', 'Português, RLM, Informática e Direito', 'estratégia: quando deixar em branco'])),
  'kit-base-plano-de-estudos': dict(sim_t1='SIMULADOS', sigla='KIT BASE', cobre='PORTUGUÊS • MATEMÁTICA • INFORMÁTICA • REDAÇÃO', ed='4 APOSTILAS + PLANO DE ESTUDOS', lomb=['KIT BASE', 'PLANO DE', 'ESTUDOS'],
@@ -204,7 +204,7 @@ SPEC = {
    terceiro=('LEGISLAÇÃO', ['Lei Orgânica de Campo Limpo (2014)', 'Estatuto dos Servidores (LC 006/2008)', 'CF arts. 1º a 6º • LDB • ECA • Fundeb']))
 ,
  'sao-francisco-de-goias-professor-2027': dict(sim_t1='SIMULADOS', sigla='SÃO FRANCISCO', cobre='SÃO FRANCISCO DE GOIÁS • 2026/2027', ed='CONCURSO Nº 001/2026 • VERSÁTIL', lomb=['SÃO FRANCISCO', 'PROFESSOR', 'VERSÁTIL • 2027'],
-   completa=('SÃO FRANCISCO', 'PROFESSOR', ['Versátil • 874 páginas • 1.885 questões comentadas', 'Português • Matemática e Desenho • Atualidades • Informática', 'Educação Infantil • Prova didática • Lei Orgânica e Estatuto']),
+   completa=('SÃO FRANCISCO', 'PROFESSOR', ['Versátil • 873 páginas • 1.885 questões comentadas', 'Português • Matemática e Desenho • Atualidades • Informática', 'Educação Infantil • Prova didática • Lei Orgânica e Estatuto']),
    simulados=['2 simulados de 45 questões • 4 alternativas', 'Específicos e Legislação: 15 questões, peso 3', 'gabarito comentado questão a questão'],
    terceiro=('LEGISLAÇÃO', ['Lei Orgânica de São Francisco (com emendas de 2024)', 'Estatuto do Magistério (LC 300/2020)', 'LDB • ECA • BNCC • DCNEI']))
 ,
