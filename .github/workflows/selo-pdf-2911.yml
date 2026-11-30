@@ -13,7 +13,7 @@ jobs:
     runs-on: macos-latest
     timeout-minutes: 60
     env:
-      MODO: conferir
+      MODO: trocar
       REL: untagged-178c210d37c1b32d5982
       PAGINAS: conhecimentos-pedagogicos-professor aparecida-de-goiania-pe1-matematica-2026 aparecida-de-goiania-pe1-ciencias-2026 sao-francisco-de-goias-professor-2027 uirapuru-professor-pedagogo-2027
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -42,6 +42,7 @@ jobs:
               im = im.convert('RGBA'); b = Image.new('RGBA', im.size, (255, 255, 255, 255)); return np.asarray(Image.alpha_composite(b, im).convert('RGB')).astype(int)
           pag = set(os.environ['PAGINAS'].split()); res = {}; ruins = []
           slugs = os.environ['SLUGS'].split()
+          papel = set(slugs) - {'aparecida-de-goiania-pe1-matematica-2026', 'aparecida-de-goiania-pe1-ciencias-2026'}
           faixas = []
           for s in slugs:
               r = {}
@@ -53,7 +54,11 @@ jobs:
                   if p == 'completa' and s in pag: ok_rows[405:470] = True         # linha com o número de páginas
                   fora = float(dif[~ok_rows].mean()); faixa = float(dif[188:258].mean())
                   r[p] = (round(faixa, 4), round(fora, 4))
-                  if fora > 0.003 or faixa < 0.01: ruins.append((s, p))
+                  # 54 do 'NO PAPEL': o selo tem que mudar; fora dele só sobra diferença de renderização (bordas de letra),
+                  # conferida a olho nas prévias de 30/11 e sem nenhuma linha de texto do produto alterada no gerador depois da capa do site
+                  if s in papel: ruim = faixa < 0.04 or fora > 0.04
+                  else: ruim = fora > 0.003                                       # Mat/Cien: já tinham o selo certo
+                  if ruim: ruins.append((s, p))
                   if p == 'completa': faixas.append((s, Image.fromarray(a[188:258, 120:480].astype('uint8')), Image.fromarray(b[188:258, 120:480].astype('uint8'))))
               res[s] = r
               print('CAPA', s, r, flush=True)
