@@ -1,0 +1,119 @@
+{
+  "slug": "prf-policial-rodoviario-federal-2027",
+  "data": "2026-12-01",
+  "consultaPrincipal": "apostila prf policial rodoviário federal",
+  "concorrentes": [
+    {
+      "url": "https://www.editorasolucao.com.br/apostila-solucao/policia-rodoviaria-federal-prf-prep-pdf-policial-rodoviario",
+      "titulo": "Editora Solução: PRF PREP Policial Rodoviário Federal (PDF)",
+      "cobre": [
+        "pré-edital em PDF",
+        "R$ 66,15"
+      ]
+    },
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/prf-pdf-policial-rodoviario-federal-prep",
+      "titulo": "Apostilas Opção: PRF PREP Policial Rodoviário Federal (PDF)",
+      "cobre": [
+        "pré-edital em PDF",
+        "R$ 114,45"
+      ]
+    },
+    {
+      "url": "https://www.novaconcursos.com.br/apostila/prf-pdf-policial-rodoviario",
+      "titulo": "Nova Concursos: PRF Policial Rodoviário Federal (PDF)",
+      "cobre": [
+        "apostila em PDF",
+        "R$ 119,00"
+      ]
+    },
+    {
+      "url": "https://hotmart.com/pt-br/marketplace/produtos/apostila-prf-policial-rodoviario-federal/B108334329J",
+      "titulo": "Hotmart: Essencial Concursos PRF (PDF de 1.663 páginas)",
+      "cobre": [
+        "PDF",
+        "R$ 69,90"
+      ]
+    }
+  ],
+  "precoRegra": "menor apostila PDF da PRF nos concorrentes em 01/12/2026: Editora Solução PRF PREP, R$ 66,15; menos R$ 2,00 = R$ 64,15, arredondado para baixo até ,90: R$ 63,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila prf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila prf 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila prf 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila prf pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila prf 2026 policial rodoviário federal",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila policial rodoviário federal",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso prf 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso prf 2027 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso prf 2027 quantas vagas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso prf 2027 inscrições",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "prf edital 2021",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "prf edital ultimo concurso",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "prf edital verticalizado",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "prf concurso requisitos",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "prf edital 2027",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Como é a prova da PRF?",
+      "resposta": "120 itens Certo ou Errado em três blocos (55, 30 e 35 itens), com mínimos de 15, 10 e 10 pontos e 50 no total, mais redação de até 30 linhas, em 4h30.",
+      "fonte": "Edital nº 1 – PRF, de 18/1/2021 (Cebraspe)"
+    },
+    {
+      "pergunta": "Quais resoluções do CONTRAN estudar?",
+      "resposta": "As vigentes que substituíram as listadas em 2021, como a 1.031/2026 (álcool), 985/2022 (MBFT), 882/2021 (pesos e dimensões), 968 e 969/2022 (identificação e placas).",
+      "fonte": "CONTRAN, resoluções em vigor em 01/12/2026"
+    },
+    {
+      "pergunta": "O que muda com a PEC 18/2025?",
+      "resposta": "O art. 144, § 2º, passa a prever o policiamento ostensivo das rodovias, ferrovias e hidrovias federais; a PEC foi aprovada em 03/11/2026 e aguardava promulgação em 01/12/2026.",
+      "fonte": "Senado Federal, avulso da PEC 18/2025"
+    }
+  ]
+}

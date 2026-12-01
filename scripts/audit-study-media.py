@@ -106,6 +106,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 638,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lgpd'],
     },
+    'prf-policial-rodoviario-federal-2027': {
+        'pages': 1857,
+        'topics': ['policial rodoviário federal', 'cebraspe', 'contran', 'gabarito', 'simulado'],
+    },
     'cofen-enfermeiro-2027': {
         'pages': 1370,
         'topics': ['enfermeiro', 'cofen', 'quadrix', 'gabarito', 'simulado'],

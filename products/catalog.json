@@ -8778,6 +8778,172 @@
       "downsell": []
     }
   },
+  "prf-policial-rodoviario-federal-2027": {
+    "slug": "prf-policial-rodoviario-federal-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "PRF — Policial Rodoviário Federal (pré-edital; base: Edital nº 1 – PRF, de 18/1/2021, Cebraspe)",
+    "examBoard": "a definir no novo edital (último concurso: Cebraspe)",
+    "category": "Concursos públicos",
+    "name": "Apostila PRF 2027 Policial Rodoviário Federal · pré-edital + audiobook",
+    "shortName": "PRF Policial Rodoviário Federal — Pré-edital 2027",
+    "edition": "Pré-edital · edição de 01/12/2026 · legislação atualizada até 1º/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Policial Rodoviário Federal (nível superior em qualquer área, CNH categoria B ou superior)",
+    "currency": "brl",
+    "priceCents": 6390,
+    "stripePriceEnv": "STRIPE_PRICE_PRF_POLICIAL_RODOVIARIO_FEDERAL_2027",
+    "description": "Apostila digital pré-edital para Policial Rodoviário Federal (PRF), organizada pelo último edital (Edital nº 1 – PRF, de 18/1/2021, banca Cebraspe) e pela legislação vigente em 1º/12/2026. PDF único de 1.857 páginas com 3.926 questões comentadas no formato Certo ou Errado do Cebraspe e 2 simulados de 120 itens na divisão da prova de 2021: 55 do Bloco I, 30 do Bloco II (Legislação de Trânsito) e 35 do Bloco III. Bloco I: Língua Portuguesa, Raciocínio Lógico-Matemático, Informática, Física, Ética e Cidadania, Geopolítica e Língua Estrangeira (Inglês e Espanhol). Bloco II: Código de Trânsito Brasileiro completo, Lei 5.970/1973 e as Resoluções do CONTRAN vigentes que substituíram as listadas em 2021 (entre elas a 1.031/2026 sobre álcool, a 985/2022 do Manual de Fiscalização, a 882/2021 de pesos e dimensões e as 968 e 969/2022), crimes de trânsito e súmulas. Bloco III: Direito Administrativo com a carreira de PRF (Leis 9.654/1998, 12.855/2013 e 13.712/2018 e Decreto 8.282/2014), Direito Constitucional com o art. 144 e a PEC 18/2025, Direito Penal com as penas da Lei 15.397/2026, Processo Penal, Legislação Especial e Direitos Humanos. Inclui 3 redações-modelo, caderno de lei seca (CTB com o Anexo I, Lei 5.970, CF arts. 5º e 144, leis da carreira, Decreto 1.655/1995 e art. 58 do Anexo I do Decreto 11.348/2023) e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.857 páginas",
+      "3.926 questões comentadas no formato Certo ou Errado (modelo Cebraspe)",
+      "2 simulados de 120 itens: 55 do Bloco I + 30 de Trânsito + 35 do Bloco III, como na prova de 2021",
+      "CTB completo com o Anexo I e as Resoluções do CONTRAN vigentes em 2026",
+      "Física do trânsito, Geopolítica, Inglês e Espanhol",
+      "Carreira de PRF (Leis 9.654, 12.855 e 13.712) e PEC 18/2025",
+      "Penas atualizadas pela Lei 15.397/2026",
+      "3 redações-modelo e caderno de lei seca",
+      "Audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "prf-policial-rodoviario-federal-2027/images/capa.png",
+      "pdfKey": "prf-policial-rodoviario-federal-2027/docs/apostila-prf-policial-rodoviario-federal-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_PRF_Policial_Rodoviario_Federal_Pre_Edital.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PRF Policial Rodoviário Federal (revisão rápida de trânsito, direito e Bloco I)",
+        "key": "prf-policial-rodoviario-federal-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_PRF_Policial_Rodoviario_Federal.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da PRF, os blocos do Cebraspe e a Língua Portuguesa",
+          "key": "prf-policial-rodoviario-federal-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico-matemático e informática",
+          "key": "prf-policial-rodoviario-federal-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3",
+          "downloadName": "02-raciocinio-logico-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Física do trânsito, ética e cidadania",
+          "key": "prf-policial-rodoviario-federal-2027/audio/pt-br-v1/03-fisica-e-etica.mp3",
+          "downloadName": "03-fisica-e-etica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Geopolítica brasileira e transportes",
+          "key": "prf-policial-rodoviario-federal-2027/audio/pt-br-v1/04-geopolitica.mp3",
+          "downloadName": "04-geopolitica.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Legislação de trânsito: CTB, Lei 5.970 e Resoluções do CONTRAN vigentes",
+          "key": "prf-policial-rodoviario-federal-2027/audio/pt-br-v1/05-legislacao-de-transito.mp3",
+          "downloadName": "05-legislacao-de-transito.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Direito Administrativo, carreira de PRF e Direito Constitucional",
+          "key": "prf-policial-rodoviario-federal-2027/audio/pt-br-v1/06-direito-administrativo-e-constitucional.mp3",
+          "downloadName": "06-direito-administrativo-e-constitucional.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Direito Penal e Direito Processual Penal",
+          "key": "prf-policial-rodoviario-federal-2027/audio/pt-br-v1/07-direito-penal-e-processo-penal.mp3",
+          "downloadName": "07-direito-penal-e-processo-penal.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Legislação especial, Direitos Humanos e a redação",
+          "key": "prf-policial-rodoviario-federal-2027/audio/pt-br-v1/08-legislacao-especial-direitos-humanos-e-discursiva.mp3",
+          "downloadName": "08-legislacao-especial-direitos-humanos-e-discursiva.mp3"
+        }
+      ]
+    },
+    "preEdital": true,
+    "preEditalFit": "Esta é uma edição pré-edital para Policial Rodoviário Federal, organizada pelo conteúdo do último edital (Edital nº 1 – PRF, de 18/1/2021, Cebraspe) e pela legislação vigente em 1º/12/2026. Até a data desta edição, o novo concurso ainda aguardava autorização e edital. Quando o edital sair, confira o conteúdo programático e a banca.",
+    "preEditalLead": "Comece antes do edital da PRF: 1.857 páginas, 3.926 questões comentadas no formato Certo ou Errado do Cebraspe, 2 simulados de 120 itens, CTB completo com as Resoluções do CONTRAN vigentes e audiobook em 8 capítulos, por R$ 63,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2021 e na legislação de 1º/12/2026: confirme a banca e o programa quando o novo edital for publicado.",
+    "faqExtra": [
+      {
+        "q": "O concurso da PRF já tem edital publicado?",
+        "a": "Até 1º/12/2026, não. A PRF pediu ao Ministério da Gestão 269 vagas de Policial Rodoviário Federal, e a autorização ainda não havia saído. Por isso esta apostila é pré-edital e segue o último edital, de 2021."
+      },
+      {
+        "q": "Como foi a prova da PRF em 2021?",
+        "a": "O Cebraspe aplicou 120 itens Certo ou Errado em 4h30, divididos em Bloco I (55 itens), Bloco II, de Legislação de Trânsito (30 itens), e Bloco III (35 itens), com mínimos de 15, 10 e 10 pontos e de 50 pontos no total. Cada item errado anulava um certo. Houve também redação de até 30 linhas."
+      },
+      {
+        "q": "Quais são os requisitos para Policial Rodoviário Federal?",
+        "a": "No edital de 2021: diploma de graduação em qualquer área e Carteira Nacional de Habilitação ou Permissão para Dirigir na categoria B ou superior, válida, sem impedimentos e sem restrição de locais ou horários. Os requisitos do novo edital podem mudar."
+      },
+      {
+        "q": "As Resoluções do CONTRAN do edital de 2021 ainda valem?",
+        "a": "A maior parte foi revogada na consolidação de 2020 a 2022. A apostila estuda as que estão em vigor em 2026, como a Resolução 1.031/2026 (álcool), a 985/2022 (Manual Brasileiro de Fiscalização de Trânsito), a 882/2021 (pesos e dimensões) e as 968 e 969/2022 (identificação e placas)."
+      },
+      {
+        "q": "O que muda para a PRF com a PEC 18/2025?",
+        "a": "A PEC da Segurança Pública, aprovada pelo Senado em 03/11/2026 e ainda não promulgada em 1º/12/2026, muda o art. 144, § 2º, da Constituição: a PRF passa a fazer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais. A apostila traz o texto vigente e explica a mudança."
+      },
+      {
+        "q": "Qual é o salário de Policial Rodoviário Federal?",
+        "a": "O subsídio inicial é de R$ 12.253,84 desde maio de 2026, para jornada de 40 horas semanais. No edital de 2021 era de R$ 9.899,88."
+      }
+    ],
+    "seoTitle": "Apostila PRF 2027 Policial Rodoviário Federal | Trilha Aprova",
+    "seoDescription": "Apostila PRF policial rodoviário federal pré-edital: 1.857 páginas, 3.926 questões Certo ou Errado (Cebraspe), CTB, CONTRAN e audiobook.",
+    "storefront": {
+      "badge": "PRF • POLICIAL RODOVIÁRIO FEDERAL • EDIÇÃO PRÉ-EDITAL",
+      "cover3d": "/assets/capa-prf-policial-rodoviario-federal-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Comece antes do edital: Policial Rodoviário Federal com o CTB e o CONTRAN de 2026 e 3.926 questões Certo ou Errado",
+      "shortTag": "PRF · Policial Rodoviário Federal",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.857 páginas: Blocos I, II e III"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 itens com gabarito comentado"
+        },
+        {
+          "titulo": "Lei Seca e Redação",
+          "detalhe": "CTB com Anexo I, Lei 5.970, carreira e 3 redações-modelo"
+        }
+      ],
+      "subheadline": "Policial Rodoviário Federal · Nível superior + CNH B · Último edital: Cebraspe (2021) · Edição pré-edital",
+      "comboCovers": [
+        "/assets/capa-prf-policial-rodoviario-federal-2027-simulados-3d.webp",
+        "/assets/capa-prf-policial-rodoviario-federal-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Nacional (Polícia Rodoviária Federal)",
+        "cargo": "Policial Rodoviário Federal",
+        "salario": "R$ 12.253,84 (subsídio inicial desde maio de 2026)",
+        "vagas": "Pré-edital",
+        "taxa": null,
+        "inscricoes": "edital ainda não publicado",
+        "requisito": "Nível superior em qualquer área e CNH categoria B",
+        "url": "https://www.gov.br/prf/pt-br",
+        "paginas": 1857,
+        "questoes": 3926
+      },
+      "area": "seguranca"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "receita-federal-analista-tributario-2027": {
     "slug": "receita-federal-analista-tributario-2027",
     "active": true,
