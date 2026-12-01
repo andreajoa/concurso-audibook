@@ -5939,9 +5939,9 @@
     "currency": "brl",
     "priceCents": 2790,
     "stripePriceEnv": "STRIPE_PRICE_PORTUGUES_COMPLETO_CONCURSOS",
-    "description": "Apostila completa de Língua Portuguesa para qualquer concurso: 16 módulos em 751 páginas, do jeito que as bancas cobram. Interpretação, tipologia e gêneros, coesão e reescrita, semântica, ortografia, acentuação e hífen, morfologia, sintaxe do período simples e composto, pontuação, concordância, regência, crase, colocação pronominal e redação oficial (Manual da Presidência, 3ª ed.). 1.526 questões comentadas no estilo de VUNESP, FGV, FCC, Cebraspe e Cesgranrio, incluindo itens de Certo ou Errado, 3 simulados de 40 questões por banca, audiobook em 8 capítulos e resumo narrado.",
+    "description": "Apostila completa de Língua Portuguesa para qualquer concurso: 16 módulos em 752 páginas, do jeito que as bancas cobram. Interpretação, tipologia e gêneros, coesão e reescrita, semântica, ortografia, acentuação e hífen, morfologia, sintaxe do período simples e composto, pontuação, concordância, regência, crase, colocação pronominal e redação oficial (Manual da Presidência, 3ª ed.). 1.526 questões comentadas no estilo de VUNESP, FGV, FCC, Cebraspe e Cesgranrio, incluindo itens de Certo ou Errado, 3 simulados de 40 questões por banca, audiobook em 8 capítulos e resumo narrado.",
     "seoTitle": "Apostila de Português para Concursos | Trilha Aprova",
-    "seoDescription": "Português completo para concursos: 751 páginas, 1.526 questões comentadas no estilo das bancas, 3 simulados (VUNESP, FGV, Cebraspe) e audiobook.",
+    "seoDescription": "Português completo para concursos: 752 páginas, 1.526 questões comentadas no estilo das bancas, 3 simulados (VUNESP, FGV, Cebraspe) e audiobook.",
     "storefront": {
       "badge": "PORTUGUÊS PARA CONCURSOS • TODOS OS NÍVEIS • TODAS AS BANCAS",
       "cover3d": "/assets/capa-portugues-completo-concursos-completa-3d.webp",
@@ -5951,7 +5951,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "16 módulos · 751 páginas: da interpretação à crase"
+          "detalhe": "16 módulos · 752 páginas: da interpretação à crase"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -5976,7 +5976,7 @@
         "inscricoes": null,
         "requisito": null,
         "url": null,
-        "paginas": 751,
+        "paginas": 752,
         "questoes": 1526
       },
       "bullets": [
@@ -5994,7 +5994,7 @@
       "downsell": []
     },
     "proofPoints": [
-      "751 páginas em 16 módulos, com leitura confortável",
+      "752 páginas em 16 módulos, com leitura confortável",
       "1.526 questões comentadas no estilo das principais bancas",
       "Itens de Certo ou Errado no estilo Cebraspe",
       "3 simulados de 40 questões: VUNESP, FGV e Cebraspe",
@@ -6644,9 +6644,9 @@
     "currency": "brl",
     "priceCents": 1990,
     "stripePriceEnv": "STRIPE_PRICE_CADERNOS_QUESTOES_POR_BANCA",
-    "description": "Quatro cadernos de questões em um só material, cada um no estilo de uma banca: VUNESP, FGV, FCC e Cebraspe. 886 páginas com raio-X de cada banca (como cobra, pegadinhas e estratégia de prova), técnicas de resolução e 2.010 questões inéditas com gabarito comentado em Língua Portuguesa, Matemática e Raciocínio Lógico, Informática e Noções de Direito: 450 por banca de múltipla escolha e 500 itens de Certo ou Errado no estilo Cebraspe, mais um simulado de 40 questões por banca. Audiobook em 8 capítulos com questões resolvidas em voz alta e resumo narrado.",
+    "description": "Quatro cadernos de questões em um só material, cada um no estilo de uma banca: VUNESP, FGV, FCC e Cebraspe. 887 páginas com raio-X de cada banca (como cobra, pegadinhas e estratégia de prova), técnicas de resolução e 2.010 questões inéditas com gabarito comentado em Língua Portuguesa, Matemática e Raciocínio Lógico, Informática e Noções de Direito: 450 por banca de múltipla escolha e 500 itens de Certo ou Errado no estilo Cebraspe, mais um simulado de 40 questões por banca. Audiobook em 8 capítulos com questões resolvidas em voz alta e resumo narrado.",
     "seoTitle": "Cadernos de Questões por Banca | Trilha Aprova",
-    "seoDescription": "Cadernos de questões VUNESP, FGV, FCC e Cebraspe: 886 páginas, 2.010 questões comentadas, 4 simulados e audiobook.",
+    "seoDescription": "Cadernos de questões VUNESP, FGV, FCC e Cebraspe: 887 páginas, 2.010 questões comentadas, 4 simulados e audiobook.",
     "storefront": {
       "badge": "VUNESP • FGV • FCC • CEBRASPE • QUESTÕES COMENTADAS",
       "cover3d": "/assets/capa-cadernos-questoes-por-banca-completa-3d.webp",
@@ -6656,7 +6656,7 @@
       "combo": [
         {
           "titulo": "Cadernos por Banca",
-          "detalhe": "4 cadernos · 886 páginas · raio-X de cada banca"
+          "detalhe": "4 cadernos · 887 páginas · raio-X de cada banca"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -6681,7 +6681,7 @@
         "inscricoes": null,
         "requisito": null,
         "url": null,
-        "paginas": "886",
+        "paginas": "887",
         "questoes": 2010
       },
       "bullets": [
@@ -6699,7 +6699,7 @@
       "downsell": []
     },
     "proofPoints": [
-      "886 páginas em 4 cadernos, com leitura confortável",
+      "887 páginas em 4 cadernos, com leitura confortável",
       "2.010 questões com gabarito comentado",
       "Raio-X e estratégia de prova de cada banca",
       "500 itens de Certo ou Errado no estilo Cebraspe",
@@ -6826,7 +6826,7 @@
         "questoes": 5627
       },
       "bullets": [
-        "Português Completo (751 págs), Matemática e RLM (643 págs), Informática (616 págs) e Redação (325 págs)",
+        "Português Completo (752 págs), Matemática e RLM (643 págs), Informática (616 págs) e Redação (325 págs)",
         "Plano de Estudos exclusivo com planos de 30, 60 e 90 dias e simulado diagnóstico",
         "5.627 questões comentadas no total",
         "Audiobook de cada apostila e do Plano de Estudos"
