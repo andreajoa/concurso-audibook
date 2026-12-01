@@ -106,6 +106,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 638,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lgpd'],
     },
+    'banco-do-brasil-escriturario-agente-comercial-2027': {
+        'pages': 1299,
+        'topics': ['escriturário', 'cesgranrio', 'banco do brasil', 'gabarito', 'simulado'],
+    },
     'caixa-tecnico-bancario-novo-2027': {
         'pages': 1417,
         'topics': ['técnico bancário', 'cesgranrio', 'caixa', 'gabarito', 'simulado'],
