@@ -8944,6 +8944,168 @@
       "downsell": []
     }
   },
+    "banco-do-brasil-escriturario-agente-comercial-2027": {
+      "slug": "banco-do-brasil-escriturario-agente-comercial-2027",
+      "active": true,
+      "brand": "Trilha Aprova",
+      "contest": "Banco do Brasil — Escriturário, Agente Comercial (pré-edital; base: Edital nº 01 – 2022/001 BB, de 22/12/2022, Cesgranrio)",
+      "examBoard": "a definir no novo edital (último concurso: Fundação Cesgranrio)",
+      "category": "Concursos públicos",
+      "name": "Apostila Banco do Brasil 2027 Escriturário Agente Comercial · pré-edital + audiobook",
+      "shortName": "Banco do Brasil Escriturário — Pré-edital 2027",
+      "edition": "Pré-edital · edição de 01/12/2026 · legislação e normas atualizadas até 1º/12/2026",
+      "author": "Trilha Aprova",
+      "audience": "Candidatos ao cargo de Escriturário – Agente Comercial do Banco do Brasil (nível médio)",
+      "currency": "brl",
+      "priceCents": 4090,
+      "stripePriceEnv": "STRIPE_PRICE_BANCO_DO_BRASIL_ESCRITURARIO_2027",
+      "description": "Apostila digital pré-edital para Escriturário – Agente Comercial do Banco do Brasil, organizada pelo último edital (Edital nº 01 – 2022/001 BB, de 22/12/2022, banca Cesgranrio) e pela legislação e normas vigentes em 1º/12/2026. PDF único de 1.299 páginas com 1.817 questões de múltipla escolha comentadas (5 alternativas, modelo Cesgranrio) e 2 simulados de 70 questões na divisão da prova de 2023: 25 de Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Matemática e Atualidades do Mercado Financeiro) e 45 de Conhecimentos Específicos (Matemática Financeira, Conhecimentos Bancários, Conhecimentos de Informática e Vendas e Negociação). Inclui o BB no Sistema Financeiro Nacional, Pix, Open Finance, Drex, arranjos de pagamento, produtos, câmbio, garantias, PLD/FT, LGPD, Lei Anticorrupção, Código de Ética e PRSAC do Banco do Brasil, ASG, Linux SUSE e proteção de estações, Microsoft 365, Resoluções CMN 4.949 e 4.860, CDC, LBI, Normativo SARB 27/2023, redações-modelo no padrão Cesgranrio, caderno de lei seca e audiobook em 8 capítulos + resumo narrado.",
+      "proofPoints": [
+        "PDF único com 1.299 páginas",
+        "1.817 questões de múltipla escolha comentadas (5 alternativas, modelo Cesgranrio)",
+        "2 simulados de 70 questões: 25 Básicos + 45 Específicos, como na prova de 2023",
+        "Vendas e Negociação e Informática, as matérias de maior peso, em profundidade",
+        "Conhecimentos Bancários: o BB no SFN, Pix, Open Finance, Drex, produtos, câmbio e garantias",
+        "Código de Ética do BB, PRSAC, ASG, PLD/FT, LGPD e Lei Anticorrupção",
+        "Matemática e Matemática Financeira com exemplos resolvidos",
+        "Redações-modelo e caderno de lei seca",
+        "Audiobook em 8 capítulos + resumo narrado",
+        "Pagamento único — sem assinatura"
+      ],
+      "assets": {
+        "coverKey": "banco-do-brasil-escriturario-agente-comercial-2027/images/capa.png",
+        "pdfKey": "banco-do-brasil-escriturario-agente-comercial-2027/docs/apostila-banco-do-brasil-escriturario-agente-comercial-2027.pdf",
+        "pdfDownloadName": "Trilha_Aprova_Banco_do_Brasil_Escriturario_Pre_Edital.pdf",
+        "summary": {
+          "id": "summary",
+          "title": "Resumo em áudio - Banco do Brasil Escriturário (revisão rápida de bancários, vendas, informática e matemática)",
+          "key": "banco-do-brasil-escriturario-agente-comercial-2027/audio/resumo.mp3",
+          "downloadName": "Resumo_Banco_do_Brasil_Escriturario.mp3"
+        },
+        "chapters": [
+          {
+            "id": "c1",
+            "title": "A prova do Banco do Brasil, a situação do concurso e a Língua Portuguesa",
+            "key": "banco-do-brasil-escriturario-agente-comercial-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+            "downloadName": "01-a-prova-e-o-portugues.mp3"
+          },
+          {
+            "id": "c2",
+            "title": "Matemática: números, contagem, lógica, funções, matrizes, sistemas e progressões",
+            "key": "banco-do-brasil-escriturario-agente-comercial-2027/audio/pt-br-v1/02-matematica.mp3",
+            "downloadName": "02-matematica.mp3"
+          },
+          {
+            "id": "c3",
+            "title": "Atualidades do Mercado Financeiro: bancos digitais, Pix, Open Finance e arranjos de pagamento",
+            "key": "banco-do-brasil-escriturario-agente-comercial-2027/audio/pt-br-v1/03-atualidades-do-mercado-financeiro.mp3",
+            "downloadName": "03-atualidades-do-mercado-financeiro.mp3"
+          },
+          {
+            "id": "c4",
+            "title": "Matemática Financeira",
+            "key": "banco-do-brasil-escriturario-agente-comercial-2027/audio/pt-br-v1/04-matematica-financeira.mp3",
+            "downloadName": "04-matematica-financeira.mp3"
+          },
+          {
+            "id": "c5",
+            "title": "O BB no Sistema Financeiro Nacional, mercados, produtos, câmbio e garantias",
+            "key": "banco-do-brasil-escriturario-agente-comercial-2027/audio/pt-br-v1/05-sistema-financeiro-e-produtos.mp3",
+            "downloadName": "05-sistema-financeiro-e-produtos.mp3"
+          },
+          {
+            "id": "c6",
+            "title": "PLD/FT, sigilo bancário, LGPD, anticorrupção, Código de Ética do BB e PRSAC",
+            "key": "banco-do-brasil-escriturario-agente-comercial-2027/audio/pt-br-v1/06-etica-e-compliance.mp3",
+            "downloadName": "06-etica-e-compliance.mp3"
+          },
+          {
+            "id": "c7",
+            "title": "Conhecimentos de Informática",
+            "key": "banco-do-brasil-escriturario-agente-comercial-2027/audio/pt-br-v1/07-informatica.mp3",
+            "downloadName": "07-informatica.mp3"
+          },
+          {
+            "id": "c8",
+            "title": "Vendas e Negociação e a redação da Cesgranrio",
+            "key": "banco-do-brasil-escriturario-agente-comercial-2027/audio/pt-br-v1/08-vendas-negociacao-e-redacao.mp3",
+            "downloadName": "08-vendas-negociacao-e-redacao.mp3"
+          }
+        ]
+      },
+      "preEdital": true,
+      "preEditalFit": "Esta é uma edição pré-edital para Escriturário – Agente Comercial do Banco do Brasil, organizada pelo conteúdo do último edital (Edital nº 01 – 2022/001 BB, de 22/12/2022, Cesgranrio) e pela legislação e normas vigentes em 1º/12/2026. Até a data desta edição, o novo concurso ainda não tinha edital. Quando o edital sair, confira o conteúdo programático e a banca.",
+      "preEditalLead": "Comece antes do edital do Banco do Brasil: 1.299 páginas, 1.817 questões comentadas no modelo Cesgranrio, 2 simulados de 70 questões, Vendas e Negociação, Informática e Conhecimentos Bancários em profundidade e audiobook em 8 capítulos, por R$ 40,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 01 – 2022/001 BB e nas normas de 1º/12/2026: confirme a banca e o programa quando o novo edital for publicado.",
+      "faqExtra": [
+        {
+          "q": "O concurso do Banco do Brasil já tem edital publicado?",
+          "a": "Até 1º/12/2026, não. Em agosto de 2026, o banco informou aos sindicatos que não publicaria edital em 2026, por causa do período eleitoral, e a expectativa passou para 2027. Por isso esta apostila é pré-edital e segue o último edital, de 2022."
+        },
+        {
+          "q": "Como foi a prova de Escriturário – Agente Comercial em 2023?",
+          "a": "A Cesgranrio aplicou 70 questões de múltipla escolha com 5 alternativas: 25 de Conhecimentos Básicos e 45 de Conhecimentos Específicos, valendo 100 pontos. Era eliminado quem fizesse menos de 50 pontos no total, menos de 50% em cada bloco ou zero em qualquer disciplina. A redação valia 100 pontos e eliminava quem tirasse menos de 70."
+        },
+        {
+          "q": "Qual é o salário de Escriturário do Banco do Brasil?",
+          "a": "No edital de 2022, a remuneração inicial era de R$ 3.622,23 por mês, para jornada de 30 horas semanais, depois reajustada pelos acordos coletivos dos bancários. O valor do novo edital pode mudar."
+        },
+        {
+          "q": "Qual é o requisito para Escriturário do Banco do Brasil?",
+          "a": "Ensino médio completo, segundo o edital de 2022. Os requisitos do novo edital podem mudar."
+        },
+        {
+          "q": "A apostila serve para Escriturário – Agente de Tecnologia?",
+          "a": "Ela segue o Agente Comercial. Os Conhecimentos Básicos são comuns, mas os Conhecimentos Específicos do Agente de Tecnologia em 2022 tinham Tecnologia da Informação e não estão completos aqui."
+        }
+      ],
+      "seoTitle": "Apostila Banco do Brasil 2027 Escriturário | Trilha Aprova",
+      "seoDescription": "Apostila Banco do Brasil escriturário agente comercial pré-edital: 1.299 páginas, 1.817 questões Cesgranrio, 2 simulados de 70 e audiobook.",
+      "storefront": {
+        "badge": "BANCO DO BRASIL • ESCRITURÁRIO • EDIÇÃO PRÉ-EDITAL",
+        "cover3d": "/assets/capa-banco-do-brasil-escriturario-agente-comercial-2027-completa-3d.webp",
+        "cta": "Comprar apostila com audiobook",
+        "headline": "Comece antes do edital: Escriturário do Banco do Brasil com Vendas, Informática e Bancários em profundidade e 1.817 questões no modelo Cesgranrio",
+        "shortTag": "Banco do Brasil · Escriturário",
+        "combo": [
+          {
+            "titulo": "Apostila Completa",
+            "detalhe": "1.299 páginas: Básicos e Específicos"
+          },
+          {
+            "titulo": "Caderno de Simulados",
+            "detalhe": "2 simulados de 70 questões com gabarito comentado"
+          },
+          {
+            "titulo": "Lei Seca e Redação",
+            "detalhe": "Leis do edital, normas bancárias e redações-modelo"
+          }
+        ],
+        "subheadline": "Banco do Brasil · Agente Comercial · Nível médio · Último edital: Cesgranrio (2022) · Edição pré-edital",
+        "comboCovers": [
+          "/assets/capa-banco-do-brasil-escriturario-agente-comercial-2027-simulados-3d.webp",
+          "/assets/capa-banco-do-brasil-escriturario-agente-comercial-2027-terceiro-3d.webp"
+        ],
+        "concurso": {
+          "local": "Nacional (Banco do Brasil)",
+          "cargo": "Escriturário – Agente Comercial",
+          "salario": "R$ 3.622,23 (remuneração inicial no edital de 2022)",
+          "vagas": "Pré-edital",
+          "taxa": null,
+          "inscricoes": "edital ainda não publicado",
+          "requisito": "Ensino médio completo",
+          "url": "https://www.bb.com.br",
+          "paginas": 1299,
+          "questoes": 1817
+        },
+        "area": "administrativo"
+      },
+      "funnel": {
+        "orderBump": [],
+        "upsell": [],
+        "crossSell": [],
+        "downsell": []
+      }
+    },
   "caixa-tecnico-bancario-novo-2027": {
     "slug": "caixa-tecnico-bancario-novo-2027",
     "active": true,

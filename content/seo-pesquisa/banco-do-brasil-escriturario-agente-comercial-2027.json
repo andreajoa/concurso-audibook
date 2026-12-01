@@ -1,0 +1,103 @@
+{
+  "slug": "banco-do-brasil-escriturario-agente-comercial-2027",
+  "data": "2026-12-01",
+  "consultaPrincipal": "apostila banco do brasil escriturário",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/banco-brasil-escriturario-ag-comercial",
+      "titulo": "Apostilas Opção: Banco do Brasil 2026 Escriturário – Agente Comercial (versão digital)",
+      "cobre": [
+        "apostila digital em PDF, 380 páginas",
+        "R$ 42,97"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/banco-brasil-pdf-escriturario-ag-comercial",
+      "titulo": "Editora Solução: Banco do Brasil Escriturário – Agente Comercial (PDF)",
+      "cobre": [
+        "apostila em PDF",
+        "preço acima do da Opção em 01/12/2026"
+      ]
+    },
+    {
+      "url": "https://www.novaconcursos.com.br/apostila/banco-do-brasil-escriturario-agente-comercial",
+      "titulo": "Nova Concursos: Banco do Brasil Escriturário – Agente Comercial",
+      "cobre": [
+        "apostila",
+        "preço acima do da Opção em 01/12/2026"
+      ]
+    }
+  ],
+  "precoRegra": "menor apostila PDF de Escriturário – Agente Comercial nos concorrentes em 01/12/2026: Apostilas Opção, versão digital, R$ 42,97; menos R$ 2,00 = R$ 40,97, arredondado para baixo até ,90: R$ 40,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila banco do brasil",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila banco do brasil pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila banco do brasil 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila banco do brasil escriturário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila banco do brasil agente comercial",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila bb escriturário pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco do brasil 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital banco do brasil 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco do brasil 2027 nível médio",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco do brasil salário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "banco do brasil escriturário agente comercial",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "o que cai no concurso do banco do brasil",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso bb 2027",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Como é a prova de Escriturário do Banco do Brasil?",
+      "resposta": "70 questões de múltipla escolha com 5 alternativas (25 Básicos e 45 Específicos), 100 pontos, mínimos de 50% no total e em cada bloco e nenhuma disciplina zerada, mais redação eliminatória de 100 pontos (mínimo 70).",
+      "fonte": "Edital nº 01 – 2022/001 BB, de 22/12/2022 (Cesgranrio)"
+    },
+    {
+      "pergunta": "Quando sai o edital do Banco do Brasil 2027?",
+      "resposta": "Em 1º/12/2026 não havia edital; em agosto de 2026 o banco disse aos sindicatos que não publicaria edital em 2026, por causa do período eleitoral.",
+      "fonte": "Negociação do BB com os sindicatos (14/08/2026)"
+    },
+    {
+      "pergunta": "Quanto ganha um Escriturário do Banco do Brasil?",
+      "resposta": "R$ 3.622,23 de remuneração inicial no edital de 2022, para 30 horas semanais, depois reajustada pelos acordos coletivos.",
+      "fonte": "Edital nº 01 – 2022/001 BB"
+    }
+  ]
+}
