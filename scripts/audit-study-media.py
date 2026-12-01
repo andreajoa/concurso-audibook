@@ -106,6 +106,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 638,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lgpd'],
     },
+    'caixa-tecnico-bancario-novo-2027': {
+        'pages': 1417,
+        'topics': ['técnico bancário', 'cesgranrio', 'caixa', 'gabarito', 'simulado'],
+    },
     'prf-policial-rodoviario-federal-2027': {
         'pages': 1857,
         'topics': ['policial rodoviário federal', 'cebraspe', 'contran', 'gabarito', 'simulado'],
