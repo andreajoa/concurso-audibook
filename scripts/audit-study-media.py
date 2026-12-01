@@ -295,7 +295,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['soldado', 'vunesp', 'gabarito', 'simulado'],
     },
     'portugues-completo-concursos': {
-        'pages': 751,
+        'pages': 752,
         'topics': ['português', 'gabarito', 'simulado', 'crase'],
     },
     'conhecimentos-pedagogicos-professor': {
@@ -311,7 +311,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['direito constitucional', 'administrativo', 'gabarito', 'simulado'],
     },
     'cadernos-questoes-por-banca': {
-        'pages': 886,
+        'pages': 887,
         'topics': ['vunesp', 'fgv', 'cebraspe', 'gabarito', 'simulado'],
     },
     'kit-base-plano-de-estudos': {
