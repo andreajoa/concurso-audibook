@@ -8944,6 +8944,168 @@
       "downsell": []
     }
   },
+  "caixa-tecnico-bancario-novo-2027": {
+    "slug": "caixa-tecnico-bancario-novo-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "CAIXA — Técnico Bancário Novo (pré-edital; base: Edital nº 1/2024/NM, de 22/2/2024, Cesgranrio)",
+    "examBoard": "a definir no novo edital (último concurso: Fundação Cesgranrio)",
+    "category": "Concursos públicos",
+    "name": "Apostila CAIXA 2027 Técnico Bancário Novo · pré-edital + audiobook",
+    "shortName": "CAIXA Técnico Bancário Novo — Pré-edital 2027",
+    "edition": "Pré-edital · edição de 01/12/2026 · legislação atualizada até 1º/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Técnico Bancário Novo da Caixa Econômica Federal, carreira administrativa (nível médio)",
+    "currency": "brl",
+    "priceCents": 4590,
+    "stripePriceEnv": "STRIPE_PRICE_CAIXA_TECNICO_BANCARIO_NOVO_2027",
+    "description": "Apostila digital pré-edital para Técnico Bancário Novo da Caixa Econômica Federal (carreira administrativa), organizada pelo último edital (Edital nº 1/2024/NM, de 22/2/2024, banca Cesgranrio) e pela legislação vigente em 1º/12/2026. PDF único de 1.417 páginas com 1.716 questões de múltipla escolha comentadas (5 alternativas, modelo Cesgranrio) e 2 simulados de 60 questões na divisão da prova de 2024: 25 de Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Matemática Financeira, Probabilidade e Estatística, Comportamentos Éticos e Compliance) e 35 de Conhecimentos Específicos (15 de Conhecimentos Bancários, 5 de Tecnologia da Informação e Comunicação, 5 de Comportamentos Digitais e 10 de Atendimento Bancário). Inclui Estatuto da CAIXA, Sistema Financeiro Nacional, Pix, Open Finance, Drex, FGTS, PIS, seguro-desemprego, Bolsa Família, PLD/FT, LGPD, Lei Anticorrupção, Resoluções CMN 4.949 e 4.860, Normativo SARB 27/2023, ISO/IEC 27001 e 27002:2022, Lei 15.263/2025 (linguagem simples), redações-modelo no padrão Cesgranrio, caderno de lei seca e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.417 páginas",
+      "1.716 questões de múltipla escolha comentadas (5 alternativas, modelo Cesgranrio)",
+      "2 simulados de 60 questões: 25 Básicos + 35 Específicos, como na prova de 2024",
+      "Conhecimentos Bancários: Estatuto da CAIXA, SFN, Pix, Open Finance, Drex, FGTS e Bolsa Família",
+      "Matemática Financeira e Estatística com exemplos resolvidos",
+      "Atendimento: CMN 4.949 e 4.860, CDC, SARB 27/2023 e acessibilidade",
+      "Ética, compliance, PLD/FT, LGPD e Lei Anticorrupção",
+      "Redações-modelo e caderno de lei seca",
+      "Audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "caixa-tecnico-bancario-novo-2027/images/capa.png",
+      "pdfKey": "caixa-tecnico-bancario-novo-2027/docs/apostila-caixa-tecnico-bancario-novo-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_CAIXA_Tecnico_Bancario_Novo_Pre_Edital.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - CAIXA Técnico Bancário Novo (revisão rápida de bancários, ética, atendimento e matemática)",
+        "key": "caixa-tecnico-bancario-novo-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_CAIXA_Tecnico_Bancario_Novo.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da CAIXA, a situação do concurso e a Língua Portuguesa",
+          "key": "caixa-tecnico-bancario-novo-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática Financeira, Probabilidade e Estatística",
+          "key": "caixa-tecnico-bancario-novo-2027/audio/pt-br-v1/02-matematica-financeira-e-estatistica.mp3",
+          "downloadName": "02-matematica-financeira-e-estatistica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Comportamentos éticos e compliance: PLD/FT, sigilo bancário, LGPD e anticorrupção",
+          "key": "caixa-tecnico-bancario-novo-2027/audio/pt-br-v1/03-etica-e-compliance.mp3",
+          "downloadName": "03-etica-e-compliance.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Estatuto da CAIXA, Sistema Financeiro Nacional, Pix, Open Finance e Drex",
+          "key": "caixa-tecnico-bancario-novo-2027/audio/pt-br-v1/04-sistema-financeiro-e-bancos-digitais.mp3",
+          "downloadName": "04-sistema-financeiro-e-bancos-digitais.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Produtos, programas sociais, FGTS, Bolsa Família, câmbio e garantias",
+          "key": "caixa-tecnico-bancario-novo-2027/audio/pt-br-v1/05-produtos-e-programas-sociais.mp3",
+          "downloadName": "05-produtos-e-programas-sociais.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Tecnologia da Informação e Comunicação",
+          "key": "caixa-tecnico-bancario-novo-2027/audio/pt-br-v1/06-tecnologia-da-informacao.mp3",
+          "downloadName": "06-tecnologia-da-informacao.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Conhecimentos e Comportamentos Digitais",
+          "key": "caixa-tecnico-bancario-novo-2027/audio/pt-br-v1/07-comportamentos-digitais.mp3",
+          "downloadName": "07-comportamentos-digitais.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Atendimento Bancário e a redação da Cesgranrio",
+          "key": "caixa-tecnico-bancario-novo-2027/audio/pt-br-v1/08-atendimento-bancario-e-redacao.mp3",
+          "downloadName": "08-atendimento-bancario-e-redacao.mp3"
+        }
+      ]
+    },
+    "preEdital": true,
+    "preEditalFit": "Esta é uma edição pré-edital para Técnico Bancário Novo da CAIXA, organizada pelo conteúdo do último edital (Edital nº 1/2024/NM, de 22/2/2024, Cesgranrio) e pela legislação vigente em 1º/12/2026. Até a data desta edição, o novo concurso ainda não tinha autorização nem edital. Quando o edital sair, confira o conteúdo programático e a banca.",
+    "preEditalLead": "Comece antes do edital da CAIXA: 1.417 páginas, 1.716 questões comentadas no modelo Cesgranrio, 2 simulados de 60 questões, Conhecimentos Bancários com Pix, Open Finance e Drex e audiobook em 8 capítulos, por R$ 45,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2024/NM e na legislação de 1º/12/2026: confirme a banca e o programa quando o novo edital for publicado.",
+    "faqExtra": [
+      {
+        "q": "O concurso da CAIXA já tem edital publicado?",
+        "a": "Até 1º/12/2026, não. A CAIXA informou que um novo concurso está em estudo, e o contrato com a Fundação Cesgranrio vai até janeiro de 2028. O concurso de 2024 perdeu a validade em 6/8/2026. Por isso esta apostila é pré-edital e segue o último edital, de 2024."
+      },
+      {
+        "q": "Como foi a prova de Técnico Bancário Novo em 2024?",
+        "a": "A Cesgranrio aplicou 60 questões de múltipla escolha com 5 alternativas: 25 de Conhecimentos Básicos e 35 de Conhecimentos Específicos. Era eliminado quem fizesse menos de 13 pontos nos Básicos, menos de 18 nos Específicos ou menos de 30 no total. A redação valia 100 pontos e eliminava quem tirasse menos de 70."
+      },
+      {
+        "q": "Qual é o salário de Técnico Bancário Novo da CAIXA?",
+        "a": "No edital de 2024, a remuneração inicial era de R$ 3.762,00 por mês, para jornada de 6 horas diárias (30 horas semanais). O valor do novo edital pode mudar."
+      },
+      {
+        "q": "Qual é o requisito para Técnico Bancário Novo?",
+        "a": "Ensino médio completo, segundo o edital de 2024. Os requisitos do novo edital podem mudar."
+      },
+      {
+        "q": "A apostila serve para Técnico Bancário Novo de Tecnologia da Informação?",
+        "a": "Ela segue a carreira administrativa. Os Conhecimentos Básicos são comuns às duas carreiras, mas os Conhecimentos Específicos de TI do edital de 2024 eram diferentes e não estão completos aqui."
+      }
+    ],
+    "seoTitle": "Apostila CAIXA 2027 Técnico Bancário Novo | Trilha Aprova",
+    "seoDescription": "Apostila CAIXA técnico bancário novo pré-edital: 1.417 páginas, 1.716 questões no modelo Cesgranrio, 2 simulados de 60 e audiobook.",
+    "storefront": {
+      "badge": "CAIXA • TÉCNICO BANCÁRIO NOVO • EDIÇÃO PRÉ-EDITAL",
+      "cover3d": "/assets/capa-caixa-tecnico-bancario-novo-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Comece antes do edital: Técnico Bancário Novo da CAIXA com Pix, Open Finance e Drex e 1.716 questões no modelo Cesgranrio",
+      "shortTag": "CAIXA · Técnico Bancário Novo",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.417 páginas: Básicos e Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 60 questões com gabarito comentado"
+        },
+        {
+          "titulo": "Lei Seca e Redação",
+          "detalhe": "Leis do edital, normas bancárias e redações-modelo"
+        }
+      ],
+      "subheadline": "Caixa Econômica Federal · Nível médio · Último edital: Cesgranrio (2024) · Edição pré-edital",
+      "comboCovers": [
+        "/assets/capa-caixa-tecnico-bancario-novo-2027-simulados-3d.webp",
+        "/assets/capa-caixa-tecnico-bancario-novo-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Nacional (Caixa Econômica Federal)",
+        "cargo": "Técnico Bancário Novo (carreira administrativa)",
+        "salario": "R$ 3.762,00 (remuneração inicial no edital de 2024)",
+        "vagas": "Pré-edital",
+        "taxa": null,
+        "inscricoes": "edital ainda não publicado",
+        "requisito": "Ensino médio completo",
+        "url": "https://www.caixa.gov.br",
+        "paginas": 1417,
+        "questoes": 1716
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "receita-federal-analista-tributario-2027": {
     "slug": "receita-federal-analista-tributario-2027",
     "active": true,

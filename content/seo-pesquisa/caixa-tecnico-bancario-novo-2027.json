@@ -1,0 +1,106 @@
+{
+  "slug": "caixa-tecnico-bancario-novo-2027",
+  "data": "2026-12-01",
+  "consultaPrincipal": "apostila caixa técnico bancário novo",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/caixa-prep-pdf-tecnico-bancario",
+      "titulo": "Apostilas Opção: CAIXA PREP Técnico Bancário Novo (PDF)",
+      "cobre": [
+        "pré-edital em PDF",
+        "R$ 48,17"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/concurso/caixa-economica-federal",
+      "titulo": "Editora Solução: CAIXA Técnico Bancário Novo (PDF)",
+      "cobre": [
+        "apostila em PDF",
+        "R$ 50,40"
+      ]
+    },
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/caixa-prep-pdf-tec-bancario-novo",
+      "titulo": "Apostilas Opção: CAIXA Técnico Bancário Novo TI (PDF) e caderno de questões",
+      "cobre": [
+        "outra carreira (TI) e caderno só de questões: fora da comparação de preço"
+      ]
+    }
+  ],
+  "precoRegra": "menor apostila PDF de Técnico Bancário Novo (carreira administrativa) nos concorrentes em 01/12/2026: Apostilas Opção PREP, R$ 48,17; menos R$ 2,00 = R$ 46,17, arredondado para baixo até ,90: R$ 45,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila caixa",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila caixa econômica federal",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila caixa pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila caixa 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila caixa tecnico bancario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila tecnico bancario caixa pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "caixa tecnico bancario novo",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "caixa tecnico bancario edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "caixa tecnico bancario salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso caixa 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital concurso caixa 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso caixa 2027 nível médio",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso caixa 2027 salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso caixa tecnico bancario 2026",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Como é a prova de Técnico Bancário Novo da CAIXA?",
+      "resposta": "60 questões de múltipla escolha com 5 alternativas (25 Básicos e 35 Específicos), com mínimos de 13, 18 e 30 pontos, mais redação eliminatória de 100 pontos (mínimo 70).",
+      "fonte": "Edital nº 1/2024/NM, de 22/2/2024 (Cesgranrio)"
+    },
+    {
+      "pergunta": "Quando sai o edital da CAIXA 2027?",
+      "resposta": "Em 1º/12/2026 não havia autorização nem edital; a CAIXA disse que o concurso está em estudo, e o contrato com a Cesgranrio vale até janeiro de 2028.",
+      "fonte": "Declarações da CAIXA (maio de 2026) e contrato com a Cesgranrio"
+    },
+    {
+      "pergunta": "Quanto ganha um Técnico Bancário Novo?",
+      "resposta": "R$ 3.762,00 de remuneração inicial no edital de 2024, para 6 horas diárias.",
+      "fonte": "Edital nº 1/2024/NM, item 2.1.4"
+    }
+  ]
+}
