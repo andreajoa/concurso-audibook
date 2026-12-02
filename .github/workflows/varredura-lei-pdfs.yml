@@ -1,4 +1,4 @@
-name: Varredura de lei revogada nos PDFs à venda (02/12)
+name: Varredura de lei revogada nos PDFs a venda (02-12)
 on:
   push:
     branches: [claude/lei-0212-varredura]
