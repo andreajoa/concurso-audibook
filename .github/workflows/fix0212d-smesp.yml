@@ -1,4 +1,4 @@
-name: Correção 02/12 - SME-SP PEIF com ECA (Lei 15.555/2026) no banco e no caderno normativo - PDF na nuvem
+name: Correção 02/12 (v2) - SME-SP PEIF com ECA (Lei 15.555/2026) no banco e no caderno normativo - PDF na nuvem
 on:
   push:
     branches: [claude/lei-0212-media]
@@ -44,7 +44,9 @@ jobs:
                     'em relacao ao ensino fundamental, recensear', 'docaput']:
               assert s not in t, ('sobrou', s)
           assert '15.555' in t and 'estabelecimentos de educacao basica comunicarao' in t, 'ECA novo ausente'
-          assert 'em relacao a educacao basica obrigatoria e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, recensear os educandos, fazer-lhes a chamada e zelar, juntamente com os pais ou o responsavel' in t, 'questão do banco não atualizada'
+          assert 'compete ao poder publico, em relacao a educacao basica obrigatoria e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade' in t, 'enunciado do banco não atualizado'
+          assert 'recensear os educandos, fazer-lhes a chamada e zelar, juntamente com os pais ou o responsavel' in t, 'alternativa do banco não atualizada'
+          assert 'em relacao ao ensino fundamental' not in t, 'sobrou enunciado antigo'
           vol = fitz.open('volume_banco.pdf'); print('VOLUME', vol.page_count)
           s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
           s3.download_file('apostila', os.environ['KEY'], 'live.pdf'); v = fitz.open('live.pdf')
