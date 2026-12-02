@@ -47,7 +47,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['fiscal de obras', 'matão', 'ibam', 'gabarito', 'simulado'],
     },
     'tjsp-oficial-de-justica-2027': {
-        'pages': 1946,
+        'pages': 1947,
         'topics': ['oficial de justiça', 'tj-sp', 'corregedoria', 'gabarito', 'simulado'],
     },
     'tjsp-escrevente-tecnico-judiciario-2026': {
@@ -59,7 +59,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['aparecida de goiânia', 'pedagogia', 'verbena', 'gabarito', 'simulado'],
     },
     'aparecida-de-goiania-auxiliar-de-secretaria-2026': {
-        'pages': 658,
+        'pages': 656,
         'topics': ['auxiliar de secretaria', 'aparecida', 'verbena', 'gabarito', 'simulado'],
     },
     'aparecida-de-goiania-pe1-lingua-portuguesa-2026': {
@@ -99,7 +99,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['técnico legislativo', 'santa helena', 'regimento', 'gabarito', 'simulado'],
     },
     'pc-pe-agente-de-policia-2026': {
-        'pages': 1679,
+        'pages': 1680,
         'topics': ['agente de polícia', 'pernambuco', 'cebraspe', 'gabarito', 'simulado'],
     },
     'coren-sp-assistente-administrativo-2027': {
@@ -107,31 +107,31 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lgpd'],
     },
     'banco-do-brasil-escriturario-agente-comercial-2027': {
-        'pages': 1299,
+        'pages': 1300,
         'topics': ['escriturário', 'cesgranrio', 'banco do brasil', 'gabarito', 'simulado'],
     },
     'receita-federal-auditor-fiscal-2027': {
-        'pages': 3955,
+        'pages': 3958,
         'topics': ['auditor-fiscal', 'fgv', 'receita federal', 'gabarito', 'simulado'],
     },
     'caixa-tecnico-bancario-novo-2027': {
-        'pages': 1417,
+        'pages': 1419,
         'topics': ['técnico bancário', 'cesgranrio', 'caixa', 'gabarito', 'simulado'],
     },
     'prf-policial-rodoviario-federal-2027': {
-        'pages': 1857,
+        'pages': 1858,
         'topics': ['policial rodoviário federal', 'cebraspe', 'contran', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-2027': {
-        'pages': 1373,
+        'pages': 1374,
         'topics': ['enfermeiro', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-fiscal-2027': {
-        'pages': 1431,
+        'pages': 1432,
         'topics': ['enfermeiro fiscal', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
     'coren-sp-enfermeiro-fiscal-2027': {
-        'pages': 832,
+        'pages': 833,
         'topics': ['coren-sp', 'interdição ética', 'dimensionamento', 'gabarito', 'simulado'],
     },
     'see-sp-professor-educacao-especial-tea-2027': {
@@ -179,11 +179,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['gestão de sala de aula', 'lemov', 'currículo paulista', 'gabarito', 'simulado'],
     },
     'policia-penal-pe-2026': {
-        'pages': 1796,
+        'pages': 1800,
         'topics': ['policial penal', 'pernambuco', 'execução penal', 'cebraspe', 'gabarito', 'simulado'],
     },
     'guarda-municipal-campinas-2026': {
-        'pages': 1417,
+        'pages': 1423,
         'topics': ['guarda municipal', 'campinas', '13.022', 'gabarito', 'simulado'],
     },
     'cetesb-tecnico-administrativo-2026': {
@@ -191,39 +191,39 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['técnico administrativo', 'cetesb', '13.303', 'gabarito', 'simulado'],
     },
     'ministerio-saude-gestor-2026': {
-        'pages': 2130,
+        'pages': 2134,
         'topics': ['ministério da saúde', 'gestor', 'lei nº 8.080', 'gabarito', 'simulado'],
     },
     'sp-aguas-especialista-gestao-ambiental-2026': {
-        'pages': 1813,
+        'pages': 1814,
         'topics': ['sp águas', 'gestão ambiental', 'mananciais', 'gabarito', 'simulado'],
     },
     'sp-aguas-especialista-gestao-recursos-hidricos-2026': {
-        'pages': 1416,
+        'pages': 1418,
         'topics': ['sp águas', 'recursos hídricos', 'outorga', 'gabarito', 'simulado'],
     },
     'pc-ac-oficial-investigador-2026': {
-        'pages': 1963,
+        'pages': 1967,
         'topics': ['pc-ac', 'oficial investigador', 'acre', 'gabarito', 'simulado'],
     },
     'ministerio-saude-tecnico-analista-2026': {
-        'pages': 1723,
+        'pages': 1727,
         'topics': ['ministério da saúde', 'sus', 'lei nº 8.080', 'gabarito', 'simulado'],
     },
     'sme-sao-joao-de-meriti-professor-ii-mediador-2026': {
-        'pages': 1781,
+        'pages': 1782,
         'topics': ['são joão de meriti', 'mediador', 'tecnologia assistiva', 'gabarito', 'simulado'],
     },
     'guarda-municipal-sao-goncalo-2026': {
-        'pages': 1755,
+        'pages': 1756,
         'topics': ['são gonçalo', 'guarda municipal', 'lei nº 1.625', 'gabarito', 'simulado'],
     },
     'guarda-civil-municipal-angra-dos-reis-2026': {
-        'pages': 1693,
+        'pages': 1695,
         'topics': ['angra dos reis', 'guarda civil municipal', 'gcmar', 'gabarito', 'simulado'],
     },
     'sme-sao-joao-de-meriti-professor-ii-2026': {
-        'pages': 1742,
+        'pages': 1743,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-educacao-fisica-2026': {
@@ -267,11 +267,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['biologia', 'seduc-ma', 'genética', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-aee-2026': {
-        'pages': 1498,
+        'pages': 1499,
         'topics': ['atendimento educacional especializado', 'seduc-ma', 'tecnologia assistiva', 'gabarito', 'simulado'],
     },
     'seduc-ma-especialista-supervisao-escolar-2026': {
-        'pages': 1151,
+        'pages': 1152,
         'topics': ['supervisão escolar', 'seduc-ma', 'socioeducativo', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-matematica-2026': {
@@ -283,11 +283,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['língua portuguesa', 'literatura', 'maranhão', 'gabarito', 'simulado'],
     },
     'receita-federal-analista-tributario-2027': {
-        'pages': 3645,
+        'pages': 3648,
         'topics': ['analista-tributário', 'receita federal', 'código tributário nacional', 'gabarito', 'simulado'],
     },
     'inss-tecnico-do-seguro-social-2026': {
-        'pages': 1253,
+        'pages': 1257,
         'topics': ['técnico do seguro social', 'inss', 'seguridade social', 'gabarito', 'simulado'],
     },
     'camara-santa-helena-de-goias-analista-legislativo-2027': {
@@ -295,7 +295,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['analista legislativo', 'santa helena', 'técnica legislativa', 'gabarito', 'simulado'],
     },
     'aparecida-de-goiania-agente-educativo-2026': {
-        'pages': 651,
+        'pages': 654,
         'topics': ['agente educativo', 'aparecida', 'gabarito', 'simulado'],
     },
     'simulados-aparecida-de-goiania-pe1-pedagogia-2026': {
@@ -319,7 +319,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['português', 'gabarito', 'simulado', 'crase'],
     },
     'conhecimentos-pedagogicos-professor': {
-        'pages': 704,
+        'pages': 702,
         'topics': ['pedagógicos', 'ldb', 'simulado'],
     },
     'matematica-raciocinio-logico-concursos': {
@@ -352,7 +352,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['faina', 'pedagogo', 'itame', 'gabarito', 'simulado'],
     },
     'uirapuru-professor-pedagogo-2027': {
-        'pages': 658,
+        'pages': 657,
         'topics': ['uirapuru', 'pedagogo', 'ganzaroli', 'gabarito', 'simulado'],
     },
     'sao-francisco-de-goias-professor-2027': {
