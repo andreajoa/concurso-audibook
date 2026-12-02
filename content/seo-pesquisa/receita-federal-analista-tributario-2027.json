@@ -1,0 +1,100 @@
+{
+  "slug": "receita-federal-analista-tributario-2027",
+  "data": "2026-12-02",
+  "consultaPrincipal": "apostila analista tributário receita federal",
+  "concorrentes": [
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/receita-federal-brasil-pdf-analista-tributario",
+      "titulo": "Editora Solução: Receita Federal 2026 Analista-Tributário (PDF)",
+      "cobre": [
+        "apostila em PDF, 490 páginas",
+        "R$ 113,57"
+      ]
+    },
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/receita-federal-pdf-analista-tributario-prep",
+      "titulo": "Apostilas Opção: Receita Federal 2026 Analista-Tributário (PDF)",
+      "cobre": [
+        "apostila digital em PDF, 1.002 páginas",
+        "R$ 121,09"
+      ]
+    },
+    {
+      "url": "https://www.novaconcursos.com.br/apostila/receita-federal-pdf-analista-tributario",
+      "titulo": "Nova Concursos: Receita Federal 2026 Analista-Tributário (PDF)",
+      "cobre": [
+        "apostila em PDF, 698 páginas, baseada no Edital nº 1/2022",
+        "R$ 128,00"
+      ]
+    }
+  ],
+  "precoRegra": "menor apostila PDF de Analista-Tributário da Receita Federal nos concorrentes em 02/12/2026: Editora Solução, versão digital, R$ 113,57; menos R$ 2,00 = R$ 111,57, arredondado para baixo até ,90: R$ 110,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila analista tributário receita federal",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila analista tributário receita federal pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila analista receita federal",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila receita federal 2026 analista tributário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso receita federal analista tributário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso receita federal analista tributario edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso receita federal analista tributario materias",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso receita federal analista tributário salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso receita federal analista tributário prova",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso receita federal analista tributário o que estudar",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso receita federal analista tributário 2026",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Como é a prova de Analista-Tributário da Receita Federal?",
+      "resposta": "No último edital (FGV, 2022), 140 questões de múltipla escolha com 5 alternativas, 70 de conhecimentos básicos e 70 de específicos, com mínimo de 50% em cada módulo e nenhuma disciplina zerada, e uma discursiva de 1 questão de 30 pontos (mínimo de 15).",
+      "fonte": "Edital nº 1/2022 (FGV), itens 9 e 9.7"
+    },
+    {
+      "pergunta": "O que cai no concurso de Analista-Tributário 2027?",
+      "resposta": "Pelo programa provisório de 27/11/2026: nos básicos, Português, Inglês, Raciocínio Lógico e Estatística, Direito Constitucional, Direito Administrativo, Administração Geral e Pública e Finanças Públicas e Fluência em Dados; nos específicos, Contabilidade Geral, Direito Tributário e Previdenciário (com a LC nº 225/2026), Legislação Tributária (com CBS, Imposto Seletivo e Simples Nacional) e Legislação Aduaneira.",
+      "fonte": "Programa provisório da Receita Federal (27/11/2026)"
+    },
+    {
+      "pergunta": "Quanto ganha um Analista-Tributário da Receita Federal?",
+      "resposta": "R$ 11.684,39 de remuneração inicial no edital de 2022; o novo edital pode trazer valores atualizados.",
+      "fonte": "Edital nº 1/2022 (FGV)"
+    },
+    {
+      "pergunta": "Quando sai o edital da Receita Federal?",
+      "resposta": "Em 2/12/2026 o edital ainda não havia sido publicado. A Portaria MGI nº 5.505/2026 autorizou 146 vagas (116 de Analista-Tributário) e deu prazo até 3/1/2027 para a publicação; a FGV foi contratada em novembro de 2026.",
+      "fonte": "Portaria MGI nº 5.505, de 3/7/2026"
+    }
+  ]
+}

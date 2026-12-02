@@ -1,0 +1,69 @@
+name: Receita Federal Analista-Tributário (correção para o programa de 27/11) - capas, amostra e páginas do site na nuvem
+on:
+  push:
+    branches: [claude/rfbat-fix]
+    paths: ['.github/workflows/rfbat-site.yml']
+permissions:
+  contents: write
+jobs:
+  site:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    env:
+      SLUG: receita-federal-analista-tributario-2027
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pillow numpy boto3 pypdf
+      - name: Capas 3D (Georgia e Avenir do macOS), webp, imagem social e capa no R2
+        run: |
+          python ops/capas/gerar_capas.py "$SLUG"
+          python - <<'PY'
+          import os, boto3
+          from PIL import Image
+          slug = os.environ['SLUG']
+          for parte in ('completa', 'simulados', 'terceiro'):
+              src = f'public/assets/capa-{slug}-{parte}-3d.png'
+              im = Image.open(src).convert('RGBA'); print(parte, im.size)
+              im.thumbnail((600, 750), Image.LANCZOS)
+              canvas = Image.new('RGBA', (600, 750), (0, 0, 0, 0)); canvas.paste(im, ((600 - im.width) // 2, (750 - im.height) // 2), im)
+              canvas.save(f'public/assets/capa-{slug}-{parte}-3d.webp', 'WEBP', quality=86, method=6)
+          capa = Image.open(f'public/assets/capa-{slug}-completa-3d.png').convert('RGBA')
+          h = 627; w = round(capa.width * h / capa.height); capa = capa.resize((w, h), Image.LANCZOS)
+          soc = Image.new('RGB', (1200, 630), (13, 33, 58)); soc.paste(capa, ((1200 - w) // 2, (630 - h) // 2), capa)
+          os.makedirs('public/assets/social', exist_ok=True); soc.save(f'public/assets/social/{slug}.jpg', 'JPEG', quality=86, optimize=True)
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          f = f'public/assets/capa-{slug}-completa-3d.png'; key = f'{slug}/images/capa.png'
+          s3.upload_file(f, 'apostila', key, ExtraArgs={'ContentType': 'image/png'})
+          hd = s3.head_object(Bucket='apostila', Key=key); assert hd['ContentLength'] == os.path.getsize(f); print('R2_OK', key, hd['ContentLength'])
+          # amostra = 11 primeiras páginas do PDF que está no R2
+          from pypdf import PdfReader, PdfWriter
+          s3.download_file('apostila', f'{slug}/docs/apostila-{slug}.pdf', 'full.pdf')
+          r = PdfReader('full.pdf'); print('paginas do PDF', len(r.pages)); assert len(r.pages) == 3645
+          wr = PdfWriter()
+          for i in range(11): wr.add_page(r.pages[i])
+          wr.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+          with open(f'public/amostras/{slug}.pdf', 'wb') as fh: wr.write(fh)
+          os.remove('full.pdf'); print('amostra', os.path.getsize(f'public/amostras/{slug}.pdf'))
+          PY
+          ls -l public/assets/capa-$SLUG-*.webp public/assets/social/$SLUG.jpg public/amostras/$SLUG.pdf
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Gerar HTML, sitemap, llms e feed
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: npm run verify && npm run verify:seo
+      - name: Gravar no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/rfbat-site.yml .github/workflows/rfbat-media.yml
+          git add -A public content products
+          git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
+          git commit -q -m "Receita Federal Analista-Tributário: capas, amostra e páginas do site no programa de 27/11/2026 (build-seo)"
+          git push -q origin HEAD:claude/rfbat-fix
