@@ -1,4 +1,4 @@
-name: Varredura de lei revogada nos PDFs à venda (02-12)
+name: Varredura de lei revogada nos PDFs à venda (02-12, 2ª passada)
 on:
   push:
     branches: [claude/lei-0212-varredura]
@@ -35,6 +35,9 @@ jobs:
             'CF208-p3-trocado': 'recensear os educandos da educacao basica obrigatoria e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade, fazer-lhes a chamada e zelar, junto aos pais ou responsaveis',
             'docaput': 'docaput',
             'rotulo-vazio': ' i -; ii -',
+            'ECA54-parafrase': 'dever do estado), entre outros: ensino fundamental obrigatorio',
+            'CF208-parafrase': 'ensino fundamental obrigatorio e gratuito dos 4',
+            'ECA54-parafrase2': 'dever do estado: ensino fundamental obrigatorio e gratuito',
           }
           def norm(t):
               t = unicodedata.normalize('NFKD', t); t = ''.join(c for c in t if not unicodedata.combining(c))
