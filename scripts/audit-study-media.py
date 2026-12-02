@@ -110,6 +110,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1299,
         'topics': ['escriturário', 'cesgranrio', 'banco do brasil', 'gabarito', 'simulado'],
     },
+    'receita-federal-auditor-fiscal-2027': {
+        'pages': 3967,
+        'topics': ['auditor-fiscal', 'fgv', 'receita federal', 'gabarito', 'simulado'],
+    },
     'caixa-tecnico-bancario-novo-2027': {
         'pages': 1417,
         'topics': ['técnico bancário', 'cesgranrio', 'caixa', 'gabarito', 'simulado'],
@@ -405,7 +409,11 @@ def main():
     report = []
     with tempfile.TemporaryDirectory(prefix='study-media-audit-') as directory:
         work = Path(directory)
+        only = {x.strip() for x in os.environ.get('AUDIT_ONLY', '').split(',') if x.strip()}  # auditoria só da apostila em preparo
+        if only: require(only <= set(catalog), f'AUDIT_ONLY fora do catálogo: {sorted(only - set(catalog))}')
         for slug, product in catalog.items():
+            if only and slug not in only:
+                continue
             if not product.get('active'):
                 continue
             assets = product['assets']

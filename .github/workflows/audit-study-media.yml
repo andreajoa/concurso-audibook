@@ -2,6 +2,11 @@ name: Audit PDF and audiobook integrity
 
 on:
   workflow_dispatch:
+    inputs:
+      slug:
+        description: 'Auditar só esta apostila (slug; vazio = catálogo todo)'
+        required: false
+        default: ''
   push:
     branches: [main]
     paths:
@@ -31,5 +36,6 @@ jobs:
         env:
           R2_ACCOUNT_ID: dbad4dc0550693a69d5956df7344e001
           R2_BUCKET: apostila
+          AUDIT_ONLY: ${{ inputs.slug }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
