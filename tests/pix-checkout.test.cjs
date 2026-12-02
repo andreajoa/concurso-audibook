@@ -25,7 +25,9 @@ test('Pix joins the checkout by default, expiring with the session', async () =>
   const params = sent.at(-1);
   assert.equal(params['payment_method_types[0]'], 'card');
   assert.equal(params['payment_method_types[1]'], 'pix');
-  assert.equal(params['payment_method_options[pix][expires_after_seconds]'], '3600');
+  assert.equal(params['payment_method_options[pix][expires_after_seconds]'], String(24 * 60 * 60 - 60));
+  const ttl = Number(params.expires_at) - Math.floor(Date.now() / 1000);
+  assert.ok(ttl > 23 * 3600 && ttl <= 24 * 3600, 'checkout e QR do Pix valem 24 h (limite da Stripe)');
   assert.equal(params['adaptive_pricing[enabled]'], 'false', 'Pix needs the checkout to stay in BRL');
   delete process.env.STRIPE_PIX_ENABLED;
 });
