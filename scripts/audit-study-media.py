@@ -102,6 +102,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1680,
         'topics': ['agente de polícia', 'pernambuco', 'cebraspe', 'gabarito', 'simulado'],
     },
+    'coren-sp-analista-suporte-gestao-2027': {
+        'pages': 730,
+        'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
+    },
     'coren-sp-assistente-administrativo-2027': {
         'pages': 641,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lgpd'],
