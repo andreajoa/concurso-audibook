@@ -9447,27 +9447,28 @@
     "slug": "receita-federal-analista-tributario-2027",
     "active": true,
     "brand": "Trilha Aprova",
-    "contest": "Receita Federal — Analista-Tributário (pré-edital; base: Edital nº 1/2022, FGV)",
+    "contest": "Receita Federal — Analista-Tributário (pré-edital; programa provisório de 27/11/2026)",
     "examBoard": "FGV (contratada para o novo concurso; também banca do edital de 2022)",
     "category": "Concursos públicos",
     "name": "Apostila Receita Federal 2027 Analista-Tributário · pré-edital + audiobook",
     "shortName": "Receita Federal Analista-Tributário — Pré-edital 2027",
-    "edition": "Pré-edital · edição de 27/11/2026 · legislação vigente em novembro de 2026",
+    "edition": "Pré-edital · edição de 2/12/2026 · programa provisório de 27/11/2026 · legislação vigente em dezembro de 2026",
     "author": "Trilha Aprova",
     "audience": "Analista-Tributário da Receita Federal do Brasil (nível superior)",
     "currency": "brl",
-    "priceCents": 10390,
+    "priceCents": 11090,
     "stripePriceEnv": "STRIPE_PRICE_RECEITA_FEDERAL_ANALISTA_TRIBUTARIO_2027",
-    "description": "Apostila digital pré-edital para Analista-Tributário da Receita Federal do Brasil, organizada pela estrutura do último edital (Edital nº 1/2022, FGV) e com todo o conteúdo pela legislação vigente em novembro de 2026, conferida no texto oficial do Planalto. PDF único de 3.316 páginas com 3.818 questões comentadas de múltipla escolha (A a E, modelo FGV), 2 simulados de 140 questões na distribuição da prova, módulo de discursiva com questões-modelo e caderno de lei seca. Conhecimentos básicos: Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Contabilidade Geral, Administração Geral e Pública e Fluência em Dados. Conhecimentos específicos: Direito Constitucional, Direito Administrativo, Direito Tributário (CTN, Constituição com a reforma tributária da EC 132/2023, IBS, CBS e Imposto Seletivo, processo administrativo fiscal do Decreto 70.235/1972), Direito Previdenciário, Legislação Tributária (II, IE, ITR, IR com a Lei 15.270/2025, IPI, IOF, PIS/Cofins, CSLL, Cides e LC 214/2025) e Legislação Aduaneira (Regulamento Aduaneiro). Audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital pré-edital para Analista-Tributário da Receita Federal do Brasil. organizada pelo programa provisório divulgado em 27/11/2026. com a estrutura de prova do último edital (Edital nº 1/2022. FGV) e todo o conteúdo pela legislação vigente em dezembro de 2026. conferida no texto oficial. PDF único de 3.645 páginas com 4.028 questões comentadas de múltipla escolha (A a E. modelo FGV). 2 simulados de 140 questões na distribuição da prova. módulo de discursiva com questões-modelo e caderno de lei seca. Conhecimentos básicos: Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Administração Geral e Pública e Finanças Públicas e Fluência em Dados (com a Portaria RFB 647/2026). Conhecimentos específicos: Contabilidade Geral (Estrutura Conceitual, NBC TG 25, 27, 16 e 04, folha e demonstrações), Direito Tributário (CTN, Constituição com a reforma tributária da EC 132/2023, processo administrativo fiscal e Código de Defesa do Contribuinte, LC 225/2026), Direito Previdenciário, Legislação Tributária (IR com a Lei 15.270/2025, CSLL, PIS/Cofins, IPI, IOF, ITR, Cide-Combustíveis, CBS, Imposto Seletivo e Simples Nacional) e Legislação Aduaneira (Regulamento Aduaneiro, regimes especiais, OEA e Remessa Conforme). Audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 3.316 páginas",
-      "3.818 questões comentadas de múltipla escolha (A a E, modelo FGV)",
-      "2 simulados de 140 questões: 75 básicas + 65 específicas, como na prova de 2022",
-      "CTN e processo administrativo fiscal na redação vigente (impugnação em 20 dias úteis)",
-      "Reforma tributária: IBS, CBS, Imposto Seletivo e a transição de 2026 a 2033",
+      "PDF único com 3.645 páginas",
+      "4.028 questões comentadas de múltipla escolha (A a E, modelo FGV)",
+      "Segue o programa provisório de Analista-Tributário de 27/11/2026",
+      "2 simulados de 140 questões: a distribuição de 2022 (70 + 70) aplicada à divisão de 2026",
+      "CTN, processo administrativo fiscal e Código de Defesa do Contribuinte (LC 225/2026)",
+      "Reforma tributária: IBS, CBS, Regulamento da CBS, Imposto Seletivo e Simples Nacional",
       "IR com a Lei 15.270/2025 e Legislação Aduaneira pelo Regulamento Aduaneiro",
       "Discursiva de 30 pontos com questões-modelo comentadas",
-      "Caderno de lei seca: CF tributária, CTN, PAF, Lei 8.137 e Regulamento Aduaneiro",
+      "Caderno de lei seca: CF tributária, CTN, PAF, LC 225, Lei 9.430, Lei 8.137 e Regulamento Aduaneiro",
       "Audiobook em 8 capítulos + resumo narrado",
       "Pagamento único — sem assinatura"
     ],
@@ -9490,37 +9491,37 @@
         },
         {
           "id": "c2",
-          "title": "Raciocínio lógico, estatística e Contabilidade Geral",
-          "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/02-logica-estatistica-e-contabilidade.mp3",
-          "downloadName": "02-logica-estatistica-e-contabilidade.mp3"
+          "title": "Raciocínio lógico, estatística e Fluência em Dados",
+          "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/02-logica-estatistica-e-fluencia-em-dados.mp3",
+          "downloadName": "02-logica-estatistica-e-fluencia-em-dados.mp3"
         },
         {
           "id": "c3",
-          "title": "Administração Geral e Pública e Fluência em Dados",
-          "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/03-administracao-e-fluencia-em-dados.mp3",
-          "downloadName": "03-administracao-e-fluencia-em-dados.mp3"
+          "title": "Direito Constitucional e Direito Administrativo",
+          "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/03-direito-constitucional-e-administrativo.mp3",
+          "downloadName": "03-direito-constitucional-e-administrativo.mp3"
         },
         {
           "id": "c4",
-          "title": "Direito Constitucional e Direito Administrativo",
-          "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/04-direito-constitucional-e-administrativo.mp3",
-          "downloadName": "04-direito-constitucional-e-administrativo.mp3"
+          "title": "Administração Geral e Pública e Finanças Públicas",
+          "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/04-administracao-e-financas-publicas.mp3",
+          "downloadName": "04-administracao-e-financas-publicas.mp3"
         },
         {
           "id": "c5",
-          "title": "Direito Tributário: CTN, sistema tributário com a reforma e processo administrativo fiscal",
-          "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/05-direito-tributario.mp3",
-          "downloadName": "05-direito-tributario.mp3"
+          "title": "Contabilidade Geral",
+          "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/05-contabilidade-geral.mp3",
+          "downloadName": "05-contabilidade-geral.mp3"
         },
         {
           "id": "c6",
-          "title": "Direito Previdenciário: seguridade, segurados, custeio, arrecadação e crimes",
-          "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/06-direito-previdenciario.mp3",
-          "downloadName": "06-direito-previdenciario.mp3"
+          "title": "Direito Tributário e Direito Previdenciário",
+          "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/06-direito-tributario-e-previdenciario.mp3",
+          "downloadName": "06-direito-tributario-e-previdenciario.mp3"
         },
         {
           "id": "c7",
-          "title": "Legislação Tributária: impostos e contribuições federais e a reforma do consumo",
+          "title": "Legislação Tributária: impostos e contribuições federais, CBS, Imposto Seletivo e Simples Nacional",
           "key": "receita-federal-analista-tributario-2027/audio/pt-br-v1/07-legislacao-tributaria.mp3",
           "downloadName": "07-legislacao-tributaria.mp3"
         },
@@ -9533,20 +9534,20 @@
       ]
     },
     "preEdital": true,
-    "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pela estrutura do último edital (Edital nº 1/2022, FGV) e pela legislação vigente em novembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo.",
-    "preEditalLead": "Comece antes do edital da Receita Federal: 3.316 páginas, 3.818 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 103,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2022 e na legislação de novembro de 2026, com atualização gratuita quando o novo edital for publicado.",
+    "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo.",
+    "preEditalLead": "Comece antes do edital da Receita Federal: 3.645 páginas no programa provisório de 27/11/2026, 4.028 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 110,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "O concurso da Receita Federal já tem edital publicado?",
-        "a": "Até 27/11/2026, não. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (116 para Analista-Tributário e 30 para Auditor-Fiscal), e a FGV foi contratada como banca. O edital deve sair até o início de janeiro de 2027. Por isso esta apostila é pré-edital e segue o último edital, de 2022."
+        "a": "Até 2/12/2026, não. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (116 para Analista-Tributário e 30 para Auditor-Fiscal), e a FGV foi contratada como banca. Em 27/11/2026 a Receita Federal divulgou o programa provisório, que esta apostila segue. O edital deve sair até o início de janeiro de 2027."
       },
       {
         "q": "Como foi a prova de Analista-Tributário no último concurso?",
-        "a": "No Edital nº 1/2022, da FGV, a prova objetiva teve 140 questões de múltipla escolha com cinco alternativas: 75 de conhecimentos básicos e 65 de específicos. Era preciso acertar pelo menos 50% em cada módulo, sem zerar disciplina. Houve ainda 1 questão discursiva de 30 pontos."
+        "a": "No Edital nº 1/2022, da FGV, a prova objetiva teve 140 questões de múltipla escolha com cinco alternativas: 70 de conhecimentos básicos e 70 de específicos. Era preciso acertar pelo menos 50% em cada módulo, sem zerar disciplina. Houve ainda 1 questão discursiva de 30 pontos. No programa provisório de 2026, Direito Constitucional e Administrativo passaram para os básicos e Contabilidade Geral para os específicos."
       },
       {
         "q": "A apostila está atualizada com a reforma tributária?",
-        "a": "Sim. Traz a Constituição com a EC nº 132/2023 (IBS, CBS, Imposto Seletivo e Comitê Gestor), a transição do ADCT de 2026 a 2033, a LC nº 214/2025, a reforma do IR da Lei nº 15.270/2025 e o CTN e o Decreto 70.235/1972 na redação vigente, como as 10 hipóteses de suspensão do art. 151 e a impugnação em 20 dias úteis."
+        "a": "Sim. Traz a Constituição com a EC nº 132/2023 (IBS, CBS, Imposto Seletivo e Comitê Gestor), a transição de 2026 a 2033, a LC nº 214/2025, o Regulamento da CBS, o Código de Defesa do Contribuinte (LC nº 225/2026), a reforma do IR da Lei nº 15.270/2025 e o CTN e o Decreto 70.235/1972 na redação vigente."
       },
       {
         "q": "Qual é o requisito e a remuneração do cargo?",
@@ -9558,7 +9559,7 @@
       },
       {
         "q": "Quanto custa a apostila da Receita Federal Analista-Tributário?",
-        "a": "R$ 103,90 em pagamento único, com PDF de 3.316 páginas, 3.818 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital."
+        "a": "R$ 110,90 em pagamento único, com PDF de 3.645 páginas, 4.028 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital."
       },
       {
         "q": "Onde comprar a apostila em PDF?",
@@ -9566,25 +9567,25 @@
       }
     ],
     "seoTitle": "Apostila Receita Federal Analista-Tributário em PDF | Trilha Aprova",
-    "seoDescription": "Comprar apostila Receita Federal Analista-Tributário em PDF (pré-edital FGV): 3.316 páginas, 3.818 questões, reforma tributária e audiobook.",
+    "seoDescription": "Comprar apostila Receita Federal Analista-Tributário em PDF (pré-edital FGV, programa de 27/11/2026): 3.645 páginas, 4.028 questões e audiobook.",
     "storefront": {
       "badge": "RECEITA FEDERAL • ANALISTA-TRIBUTÁRIO • EDIÇÃO PRÉ-EDITAL",
       "cover3d": "/assets/capa-receita-federal-analista-tributario-2027-completa-3d.webp",
       "cta": "Comprar apostila com audiobook",
-      "headline": "Comece antes do edital: Analista-Tributário da Receita Federal com a reforma tributária e 3.818 questões no modelo FGV",
+      "headline": "Comece antes do edital: Analista-Tributário da Receita Federal no programa provisório de 2026, com 4.028 questões no modelo FGV",
       "shortTag": "Receita Federal · Analista-Tributário",
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "3.316 páginas: básicos + todos os específicos"
+          "detalhe": "3.645 páginas: básicos + todos os específicos do programa de 2026"
         },
         {
           "titulo": "Caderno de Simulados",
-          "detalhe": "2 simulados de 140 questões + 3.538 questões comentadas"
+          "detalhe": "2 simulados de 140 questões + 3.748 questões comentadas"
         },
         {
           "titulo": "Discursiva e Lei Seca",
-          "detalhe": "discursiva de 30 pontos, CF tributária, CTN, PAF e Regulamento Aduaneiro"
+          "detalhe": "discursiva de 30 pontos, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro"
         }
       ],
       "subheadline": "Analista-Tributário · Nível superior · Banca FGV · Edição pré-edital",
@@ -9601,8 +9602,8 @@
         "inscricoes": "edital ainda não publicado",
         "requisito": "Curso superior completo em qualquer área",
         "url": "https://www.gov.br/receitafederal/pt-br",
-        "paginas": 3316,
-        "questoes": 3818
+        "paginas": 3645,
+        "questoes": 4028
       },
       "area": "administrativo"
     },
