@@ -1,0 +1,63 @@
+name: Correção 02/12 - Pedagogia Aparecida (ECA da Lei 15.555/2026) em Linux - sem fila de macOS
+on:
+  push:
+    branches: [claude/lei-0212-media]
+    paths: ['.github/workflows/fix0212d-pedagogia.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fix0212d-pedagogia
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  REL: untagged-178c210d37c1b32d5982
+  VELHO: 'ensino fundamental, obrigatório e gratuito, inclusive|estabelecimentos de ensino fundamental comunicarão|estabelecimentos de ensino fundamental comuniquem|excluídos do ensino fundamental obrigatório|atendimento no ensino fundamental, através de programas|progressiva extensão da obrigatoriedade e gratuidade ao ensino médio'
+jobs:
+  apostila:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Arial (msttcorefonts) e dependências
+        run: |
+          echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections
+          sudo apt-get update -qq && sudo apt-get install -y -qq ttf-mscorefonts-installer > /dev/null && ls /usr/share/fonts/truetype/msttcorefonts/Arial*.ttf
+          python -m pip install -q reportlab==5.1.0 pymupdf==1.28.2 boto3
+      - name: Baixar pacote (texto corrigido + leis atualizadas da Câmara em 02/12)
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/823699027 > p.zip
+          test "$(stat -c%s p.zip)" -eq 2777126 && unzip -q p.zip -d ped && test -f ped/src/montar_nuvem.py
+          sed -i "s#('TA','Arial.ttf'),('TAB','Arial Bold.ttf'),('TAI','Arial Italic.ttf')#('TA','Arial.ttf'),('TAB','Arial_Bold.ttf'),('TAI','Arial_Italic.ttf')#; s#/System/Library/Fonts/Supplemental/#/usr/share/fonts/truetype/msttcorefonts/#" ped/src/montar_nuvem.py && grep -n msttcorefonts ped/src/montar_nuvem.py
+      - name: Montar
+        run: cd ped/src && python -u montar_nuvem.py && cp out/pacote.pdf ../../novo.pdf
+      - name: Conferir e comparar com o PDF à venda (só contagens no log)
+        run: |
+          python - <<'PY'
+          import os, re, boto3, pymupdf as fitz
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', 'aparecida-de-goiania-pe1-pedagogia-2026/docs/apostila-aparecida-pe1-pedagogia-2026.pdf', 'live.pdf')
+          def txt(p):
+              d = fitz.open(p); return len(d), re.sub(r'\s+', ' ', ' '.join(pg.get_text().replace('-\n', '') for pg in d))
+          nl, tl = txt('live.pdf'); nn, tn = txt('novo.pdf')
+          print('PAGINAS à venda', nl, '| novo', nn, '| PALAVRAS', len(tl.split()), '->', len(tn.split()))
+          for s in os.environ['VELHO'].split('|'): print('velho à venda', tl.count(s), '| novo', tn.count(s), '|', s[:40])
+          for s in os.environ['VELHO'].split('|'): assert s not in tn, ('sobrou', s)
+          assert 'educação básica obrigatória e gratuita dos 4 (quatro) aos 17 (dezessete) anos de idade' in tn
+          assert '15.555' in tn, 'caderno normativo sem o ECA atualizado'
+          assert abs(nn - nl) <= 12, 'número de páginas mudou demais'
+          PY
+      - name: Guardar no rascunho e enviar ao R2
+        run: |
+          cp novo.pdf pdf_aparecida-de-goiania-pe1-pedagogia-2026-0212d.pdf && gh release upload $REL pdf_aparecida-de-goiania-pe1-pedagogia-2026-0212d.pdf --clobber -R ${{ github.repository }}
+          python - <<'PY'
+          import boto3, os
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = 'aparecida-de-goiania-pe1-pedagogia-2026/docs/apostila-aparecida-pe1-pedagogia-2026.pdf'
+          s3.upload_file('novo.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('novo.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
