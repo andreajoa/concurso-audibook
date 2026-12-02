@@ -1,0 +1,98 @@
+name: Correção 02/12 (2ª rodada) - rótulos vazios da Lei 8.429/9.613/CPC e ECA art. 56 - PDFs na nuvem
+on:
+  push:
+    branches: [claude/lei-0212-media]
+    paths: ['.github/workflows/fix0212d-media.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fix0212d-media
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  REL: untagged-178c210d37c1b32d5982
+  NAO_GERAL: 'docaput|entre as direitos|ensino fundamental, obrigatório e gratuito, inclusive para os que a ele não tiveram|estabelecimentos de ensino fundamental comunicarão|estabelecimentos de ensino fundamental devem comunicar|escolas de ensino fundamental comunicarão|excluídos do ensino fundamental obrigatório|atendimento no ensino fundamental, através de programas|progressiva extensão da obrigatoriedade e gratuidade ao ensino médio|Art. 298. .'
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        include:
+          - { slug: aparecida-de-goiania-agente-educativo-2026, asset: 823747848, size: 1697375, key: 'aparecida-de-goiania-agente-educativo-2026/docs/apostila-aparecida-agente-educativo-2026.pdf' }
+          - { slug: aparecida-de-goiania-auxiliar-de-secretaria-2026, asset: 823747846, size: 1705812, key: 'aparecida-de-goiania-auxiliar-de-secretaria-2026/docs/apostila-aparecida-de-goiania-auxiliar-de-secretaria-2026.pdf' }
+          - { slug: aparecida-de-goiania-pe1-educacao-fisica-2026, asset: 823747851, size: 1640715, key: 'aparecida-de-goiania-pe1-educacao-fisica-2026/docs/apostila-aparecida-de-goiania-pe1-educacao-fisica-2026.pdf' }
+          - { slug: cadernos-questoes-por-banca, asset: 823747850, size: 1706883, key: 'cadernos-questoes-por-banca/docs/apostila-cadernos-questoes-por-banca.pdf' }
+          - { slug: camara-santa-helena-de-goias-analista-legislativo-2027, asset: 823747842, size: 1780353, key: 'camara-santa-helena-de-goias-analista-legislativo-2027/docs/apostila-camara-santa-helena-de-goias-analista-legislativo-2027.pdf' }
+          - { slug: cofen-enfermeiro-2027, asset: 823747981, size: 2178390, key: 'cofen-enfermeiro-2027/docs/apostila-cofen-enfermeiro-2027.pdf' }
+          - { slug: cofen-enfermeiro-fiscal-2027, asset: 823747994, size: 2205753, key: 'cofen-enfermeiro-fiscal-2027/docs/apostila-cofen-enfermeiro-fiscal-2027.pdf' }
+          - { slug: conhecimentos-pedagogicos-professor, asset: 823748011, size: 1724954, key: 'conhecimentos-pedagogicos-professor/docs/apostila-conhecimentos-pedagogicos-professor.pdf' }
+          - { slug: direito-constitucional-administrativo-concursos, asset: 823748027, size: 1672141, key: 'direito-constitucional-administrativo-concursos/docs/apostila-direito-constitucional-administrativo-concursos.pdf' }
+          - { slug: guarda-municipal-campinas-2026, asset: 823748043, size: 1990005, key: 'guarda-municipal-campinas-2026/docs/apostila-guarda-municipal-campinas-2026.pdf' }
+          - { slug: guarda-municipal-sao-goncalo-2026, asset: 823748062, size: 2165304, key: 'guarda-municipal-sao-goncalo-2026/docs/apostila-guarda-municipal-sao-goncalo-2026.pdf' }
+          - { slug: ifg-assistente-administracao-2027, asset: 823748078, size: 1746372, key: 'ifg-assistente-administracao-2027/docs/apostila-ifg-assistente-administracao-2027.pdf' }
+          - { slug: inss-tecnico-do-seguro-social-2026, asset: 823748092, size: 1936838, key: 'inss-tecnico-do-seguro-social-2026/docs/apostila-inss-tecnico-do-seguro-social-2026.pdf' }
+          - { slug: pc-ac-oficial-investigador-2026, asset: 823748114, size: 2174848, key: 'pc-ac-oficial-investigador-2026/docs/apostila-pc-ac-oficial-investigador-2026.pdf' }
+          - { slug: pc-pe-agente-de-policia-2026, asset: 823748120, size: 2089752, key: 'pc-pe-agente-de-policia-2026/docs/apostila-pc-pe-agente-de-policia-2026.pdf' }
+          - { slug: policia-penal-pe-2026, asset: 823748151, size: 2190712, key: 'policia-penal-pe-2026/docs/apostila-policia-penal-pe-2026.pdf' }
+          - { slug: receita-federal-analista-tributario-2027, asset: 823748158, size: 2527793, key: 'receita-federal-analista-tributario-2027/docs/apostila-receita-federal-analista-tributario-2027.pdf' }
+          - { slug: receita-federal-auditor-fiscal-2027, asset: 823748165, size: 2633366, key: 'receita-federal-auditor-fiscal-2027/docs/apostila-receita-federal-auditor-fiscal-2027.pdf' }
+          - { slug: sao-luis-montes-belos-professor-pedagogia-2027, asset: 823748185, size: 1752449, key: 'sao-luis-montes-belos-professor-pedagogia-2027/docs/apostila-sao-luis-montes-belos-professor-pedagogia-2027.pdf' }
+          - { slug: tjsp-oficial-de-justica-2027, asset: 823748209, size: 2144672, key: 'tjsp-oficial-de-justica-2027/docs/apostila-tjsp-oficial-de-justica-2027.pdf' }
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF (Chrome headless) e conferir páginas vazias
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || python - <<'PY'
+          import fitz
+          d = fitz.open('apostila.pdf'); v = [i + 1 for i, p in enumerate(d) if len(p.get_text().split()) < 40]
+          print('só a última página curta é aceita:', v, len(d)); assert v == [len(d)]
+          PY
+      - name: Conferir o PDF novo e comparar com o PDF à venda (só contagens no log)
+        env: { KEY: '${{ matrix.key }}' }
+        run: |
+          python - <<'PY'
+          import os, re, fitz, collections, boto3
+          d = fitz.open('v1/apostila.pdf'); n = len(d)
+          t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
+          for s in os.environ['NAO_GERAL'].split('|'): assert s not in t, ('sobrou', s)
+          assert not re.search(r'(?<![\d.,])(\d{1,3}) \(\1\) (?:horas|meses|dias|anos)', t), 'sobrou número repetido sem extenso'
+          assert not re.search(r'(?:^|[\s;:])I -; ?II -', t), 'rótulo vazio'
+          c = collections.Counter()
+          for p in d:
+              for b in p.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for s in l['spans']: c[round(s['size'], 1)] += len(s['text'])
+          corpo = c.most_common(1)[0][0]; assert corpo >= 10.5, 'letra pequena demais'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', os.environ['KEY'], 'live.pdf'); v = fitz.open('live.pdf')
+          assert n >= 400 or n >= len(v) - 3, 'menos de 400 páginas e menor que o PDF à venda'
+          tv = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in v))
+          pv, pn = len(tv.split()), len(t.split())
+          print(f'PAGINAS {n} (à venda {len(v)}) | PALAVRAS {pn} (à venda {pv}, {100 * (pn - pv) / pv:+.2f}%) | LETRA_CORPO {corpo}', flush=True)
+          assert abs(pn - pv) / pv < 0.03, 'mudança de tamanho grande demais: conferir antes de publicar'
+          PY
+      - name: Guardar PDF no rascunho
+        run: cp v1/apostila.pdf pdf_${{ matrix.slug }}-0212d.pdf && gh release upload $REL pdf_${{ matrix.slug }}-0212d.pdf --clobber -R ${{ github.repository }}
+      - name: Enviar PDF ao R2 (privado)
+        env: { KEY: '${{ matrix.key }}' }
+        run: |
+          python - <<'PY'
+          import boto3, os
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = os.environ['KEY']
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
