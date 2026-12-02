@@ -1,0 +1,85 @@
+name: Correção 02/12 - audiobook dos capítulos com ECA (Lei 15.555/2026) e CF art. 208 - regravar 20 faixas (com backup)
+on:
+  push:
+    branches: [claude/lei-0212-media]
+    paths: ['.github/workflows/tts0212-audio.yml']
+permissions:
+  contents: write
+concurrency:
+  group: tts0212-audio
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        include:
+          - { slug: aparecida-de-goiania-agente-educativo-2026, nome: 05-eca-na-escola, key: 'aparecida-de-goiania-agente-educativo-2026/audio/pt-br-v1/05-eca-na-escola.mp3' }
+          - { slug: aparecida-de-goiania-auxiliar-de-secretaria-2026, nome: 05-eca-e-atendimento, key: 'aparecida-de-goiania-auxiliar-de-secretaria-2026/audio/pt-br-v1/05-eca-e-atendimento.mp3' }
+          - { slug: aparecida-de-goiania-pe1-ingles-2026, nome: 03-legislacao-bncc-lei-organica, key: 'aparecida-de-goiania-pe1-ingles-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3' }
+          - { slug: aparecida-de-goiania-pe1-pedagogia-2026, nome: 05-eca-pne-e-bncc, key: 'aparecida-de-goiania-pe1-pedagogia-2026/audio/pt-br-v1/05-eca-pne-e-bncc.mp3' }
+          - { slug: aparecida-de-goiania-pe1-pedagogia-2026, nome: 08-simulados-comentados, key: 'aparecida-de-goiania-pe1-pedagogia-2026/audio/pt-br-v1/08-simulados-comentados.mp3' }
+          - { slug: campo-limpo-de-goias-professor-2027, nome: 07-legislacao-educacional, key: 'campo-limpo-de-goias-professor-2027/audio/pt-br-v1/07-legislacao-educacional.mp3' }
+          - { slug: faina-professor-pedagogo-2027, nome: 07-legislacao-educacional, key: 'faina-professor-pedagogo-2027/audio/pt-br-v1/07-legislacao-educacional.mp3' }
+          - { slug: petrolina-de-goias-professor-pedagogo-2027, nome: 06-legislacao-educacional, key: 'petrolina-de-goias-professor-pedagogo-2027/audio/pt-br-v1/06-legislacao-educacional.mp3' }
+          - { slug: sao-francisco-de-goias-professor-2027, nome: 07-legislacao-educacional, key: 'sao-francisco-de-goias-professor-2027/audio/pt-br-v1/07-legislacao-educacional.mp3' }
+          - { slug: sao-luis-montes-belos-professor-pedagogia-2027, nome: 04-politicas-legislacao, key: 'sao-luis-montes-belos-professor-pedagogia-2027/audio/pt-br-v1/04-politicas-legislacao.mp3' }
+          - { slug: uirapuru-professor-pedagogo-2027, nome: 06-legislacao-educacional, key: 'uirapuru-professor-pedagogo-2027/audio/pt-br-v1/06-legislacao-educacional.mp3' }
+          - { slug: guarda-municipal-campinas-2026, nome: 05-direitos-humanos-e-vulneraveis, key: 'guarda-municipal-campinas-2026/audio/pt-br-v1/05-direitos-humanos-e-vulneraveis.mp3' }
+          - { slug: conhecimentos-pedagogicos-professor, nome: 02-eca-e-convivencia, key: 'conhecimentos-pedagogicos-professor/audio/pt-br-v1/02-eca-e-convivencia.mp3' }
+          - { slug: prf-policial-rodoviario-federal-2027, nome: 06-direito-administrativo-e-constitucional, key: 'prf-policial-rodoviario-federal-2027/audio/pt-br-v1/06-direito-administrativo-e-constitucional.mp3' }
+          - { slug: policia-penal-pe-2026, nome: 05-direito-constitucional, key: 'policia-penal-pe-2026/audio/pt-br-v1/05-direito-constitucional.mp3' }
+          - { slug: aparecida-de-goiania-pe1-artes-2026, nome: 03-legislacao-bncc-lei-organica, key: 'aparecida-de-goiania-pe1-artes-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3' }
+          - { slug: aparecida-de-goiania-pe1-ciencias-2026, nome: 03-legislacao-bncc-lei-organica, key: 'aparecida-de-goiania-pe1-ciencias-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3' }
+          - { slug: aparecida-de-goiania-pe1-geografia-2026, nome: 03-legislacao-bncc-lei-organica, key: 'aparecida-de-goiania-pe1-geografia-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3' }
+          - { slug: aparecida-de-goiania-pe1-historia-2026, nome: 03-legislacao-bncc-lei-organica, key: 'aparecida-de-goiania-pe1-historia-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3' }
+          - { slug: aparecida-de-goiania-pe1-matematica-2026, nome: 03-legislacao-bncc-lei-organica, key: 'aparecida-de-goiania-pe1-matematica-2026/audio/pt-br-v1/03-legislacao-bncc-lei-organica.mp3' }
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3
+      - name: Voz aprovada e roteiro corrigido
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671778 > v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
+          sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/823802649 > t.zip
+          test "$(stat -c%s t.zip)" -eq 338997 && unzip -q t.zip -d t && test -s "t/${{ matrix.slug }}/${{ matrix.nome }}.txt"
+      - name: Sintetizar, conferir, guardar backup do áudio à venda e substituir
+        env: { SLUG: '${{ matrix.slug }}', NOME: '${{ matrix.nome }}', KEY: '${{ matrix.key }}' }
+        run: |
+          python - <<'PY'
+          import wave, subprocess, os, re, boto3
+          from piper import PiperVoice
+          P, n, key = os.environ['SLUG'], os.environ['NOME'], os.environ['KEY']
+          text = open(f't/{P}/{n}.txt', encoding='utf-8').read()
+          for s in ['estabelecimentos de ensino fundamental comunic', 'excluídos do ensino fundamental obrigatório', 'atendimento no ensino fundamental, através']:
+              assert s not in text, ('sobrou', s)
+          v = PiperVoice.load('v.onnx')
+          with wave.open(f'{n}.wav', 'wb') as w: v.synthesize_wav(text, w)
+          subprocess.run(['ffmpeg','-hide_banner','-y','-v','error','-i',f'{n}.wav','-c:a','libmp3lame','-b:a','128k','-ac','1','-ar','44100',f'{n}.mp3'], check=True)
+          dur = lambda f: float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f], text=True))
+          secs = dur(f'{n}.mp3'); words = len(text.split())
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          subprocess.run(['ffmpeg','-v','error','-xerror','-i',f'{n}.mp3','-f','null','-'], check=True)
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'old.mp3'); old = dur('old.mp3')
+          print(P, n, 'NOVO', round(secs), 's | À VENDA', round(old), 's |', words, 'palavras', round(words / secs, 2), 'pal/s', flush=True)
+          assert abs(secs - old) / old < 0.08, 'duração muito diferente da faixa à venda'
+          bk = key.replace('/audio/pt-br-v1/', '/audio/backup-20261202/')
+          s3.copy_object(Bucket='apostila', Key=bk, CopySource={'Bucket': 'apostila', 'Key': key})
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3')
+          print('R2_OK', key, h['ContentLength'], '| backup', bk, flush=True)
+          PY
