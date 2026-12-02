@@ -110,6 +110,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1299,
         'topics': ['escriturário', 'cesgranrio', 'banco do brasil', 'gabarito', 'simulado'],
     },
+    'receita-federal-auditor-fiscal-2027': {
+        'pages': 3967,
+        'topics': ['auditor-fiscal', 'fgv', 'receita federal', 'gabarito', 'simulado'],
+    },
     'caixa-tecnico-bancario-novo-2027': {
         'pages': 1417,
         'topics': ['técnico bancário', 'cesgranrio', 'caixa', 'gabarito', 'simulado'],
