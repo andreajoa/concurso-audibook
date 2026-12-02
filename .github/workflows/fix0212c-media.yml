@@ -1,0 +1,116 @@
+name: Correção 02/12 (tarde) - lei seca do Planalto e ECA (Lei 15.555/2026) - PDFs na nuvem
+on:
+  push:
+    branches: [claude/lei-0212-media]
+    paths: ['.github/workflows/fix0212c-media.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fix0212c-media
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+  REL: untagged-178c210d37c1b32d5982
+  NAO_GERAL: 'docaput|(72) horas|(48) horas|(18) meses|(24) meses|entre as direitos|ensino fundamental, obrigatório e gratuito, inclusive|estabelecimentos de ensino fundamental comunicarão|estabelecimentos de ensino fundamental devem comunicar|excluídos do ensino fundamental obrigatório|atendimento no ensino fundamental, através de programas|progressiva extensão da obrigatoriedade e gratuidade ao ensino médio|Art. 298. .'
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        include:
+          - { slug: aparecida-de-goiania-agente-educativo-2026, asset: 823658422, size: 1697377, key: 'aparecida-de-goiania-agente-educativo-2026/docs/apostila-aparecida-agente-educativo-2026.pdf' }
+          - { slug: aparecida-de-goiania-auxiliar-de-secretaria-2026, asset: 823658421, size: 1705820, key: 'aparecida-de-goiania-auxiliar-de-secretaria-2026/docs/apostila-aparecida-de-goiania-auxiliar-de-secretaria-2026.pdf' }
+          - { slug: aparecida-de-goiania-pe1-artes-2026, asset: 823658423, size: 1741661, key: 'aparecida-de-goiania-pe1-artes-2026/docs/apostila-aparecida-de-goiania-pe1-artes-2026.pdf' }
+          - { slug: aparecida-de-goiania-pe1-ciencias-2026, asset: 823658431, size: 1834612, key: 'aparecida-de-goiania-pe1-ciencias-2026/docs/apostila-aparecida-de-goiania-pe1-ciencias-2026.pdf' }
+          - { slug: aparecida-de-goiania-pe1-educacao-fisica-2026, asset: 823658418, size: 1640715, key: 'aparecida-de-goiania-pe1-educacao-fisica-2026/docs/apostila-aparecida-de-goiania-pe1-educacao-fisica-2026.pdf' }
+          - { slug: aparecida-de-goiania-pe1-geografia-2026, asset: 823658547, size: 1766331, key: 'aparecida-de-goiania-pe1-geografia-2026/docs/apostila-aparecida-de-goiania-pe1-geografia-2026.pdf' }
+          - { slug: aparecida-de-goiania-pe1-historia-2026, asset: 823658569, size: 1738091, key: 'aparecida-de-goiania-pe1-historia-2026/docs/apostila-aparecida-de-goiania-pe1-historia-2026.pdf' }
+          - { slug: aparecida-de-goiania-pe1-ingles-2026, asset: 823658556, size: 1804507, key: 'aparecida-de-goiania-pe1-ingles-2026/docs/apostila-aparecida-de-goiania-pe1-ingles-2026.pdf' }
+          - { slug: aparecida-de-goiania-pe1-matematica-2026, asset: 823658581, size: 1756638, key: 'aparecida-de-goiania-pe1-matematica-2026/docs/apostila-aparecida-de-goiania-pe1-matematica-2026.pdf' }
+          - { slug: banco-do-brasil-escriturario-agente-comercial-2027, asset: 823658585, size: 1925452, key: 'banco-do-brasil-escriturario-agente-comercial-2027/docs/apostila-banco-do-brasil-escriturario-agente-comercial-2027.pdf' }
+          - { slug: caixa-tecnico-bancario-novo-2027, asset: 823658603, size: 1970802, key: 'caixa-tecnico-bancario-novo-2027/docs/apostila-caixa-tecnico-bancario-novo-2027.pdf' }
+          - { slug: campo-limpo-de-goias-professor-2027, asset: 823658623, size: 1742300, key: 'campo-limpo-de-goias-professor-2027/docs/apostila-campo-limpo-de-goias-professor-2027.pdf' }
+          - { slug: cetesb-tecnico-administrativo-2026, asset: 823658624, size: 1791353, key: 'cetesb-tecnico-administrativo-2026/docs/apostila-cetesb-tecnico-administrativo-2026.pdf' }
+          - { slug: cofen-enfermeiro-2027, asset: 823658647, size: 2178399, key: 'cofen-enfermeiro-2027/docs/apostila-cofen-enfermeiro-2027.pdf' }
+          - { slug: cofen-enfermeiro-fiscal-2027, asset: 823658650, size: 2205761, key: 'cofen-enfermeiro-fiscal-2027/docs/apostila-cofen-enfermeiro-fiscal-2027.pdf' }
+          - { slug: conhecimentos-pedagogicos-professor, asset: 823658671, size: 1724958, key: 'conhecimentos-pedagogicos-professor/docs/apostila-conhecimentos-pedagogicos-professor.pdf' }
+          - { slug: coren-sp-assistente-administrativo-2027, asset: 823658678, size: 1786113, key: 'coren-sp-assistente-administrativo-2027/docs/apostila-coren-sp-assistente-administrativo-2027.pdf' }
+          - { slug: coren-sp-enfermeiro-fiscal-2027, asset: 823658694, size: 1874394, key: 'coren-sp-enfermeiro-fiscal-2027/docs/apostila-coren-sp-enfermeiro-fiscal-2027.pdf' }
+          - { slug: faina-professor-pedagogo-2027, asset: 823658704, size: 1757728, key: 'faina-professor-pedagogo-2027/docs/apostila-faina-professor-pedagogo-2027.pdf' }
+          - { slug: guarda-civil-municipal-angra-dos-reis-2026, asset: 823658744, size: 2050960, key: 'guarda-civil-municipal-angra-dos-reis-2026/docs/apostila-guarda-civil-municipal-angra-dos-reis-2026.pdf' }
+          - { slug: guarda-municipal-campinas-2026, asset: 823658782, size: 1990004, key: 'guarda-municipal-campinas-2026/docs/apostila-guarda-municipal-campinas-2026.pdf' }
+          - { slug: guarda-municipal-sao-goncalo-2026, asset: 823658821, size: 2165422, key: 'guarda-municipal-sao-goncalo-2026/docs/apostila-guarda-municipal-sao-goncalo-2026.pdf' }
+          - { slug: inss-tecnico-do-seguro-social-2026, asset: 823658811, size: 1936844, key: 'inss-tecnico-do-seguro-social-2026/docs/apostila-inss-tecnico-do-seguro-social-2026.pdf' }
+          - { slug: ministerio-saude-gestor-2026, asset: 823658871, size: 2094331, key: 'ministerio-saude-gestor-2026/docs/apostila-ministerio-saude-gestor-2026.pdf' }
+          - { slug: ministerio-saude-tecnico-analista-2026, asset: 823658883, size: 1984097, key: 'ministerio-saude-tecnico-analista-2026/docs/apostila-ministerio-saude-tecnico-analista-2026.pdf' }
+          - { slug: pc-ac-oficial-investigador-2026, asset: 823658914, size: 2174861, key: 'pc-ac-oficial-investigador-2026/docs/apostila-pc-ac-oficial-investigador-2026.pdf' }
+          - { slug: pc-pe-agente-de-policia-2026, asset: 823658958, size: 2089752, key: 'pc-pe-agente-de-policia-2026/docs/apostila-pc-pe-agente-de-policia-2026.pdf' }
+          - { slug: petrolina-de-goias-professor-pedagogo-2027, asset: 823658982, size: 1716347, key: 'petrolina-de-goias-professor-pedagogo-2027/docs/apostila-petrolina-de-goias-professor-pedagogo-2027.pdf' }
+          - { slug: pm-sp-aluno-soldado-2027, asset: 823658995, size: 1752689, key: 'pm-sp-aluno-soldado-2027/docs/apostila-pm-sp-aluno-soldado-2027.pdf' }
+          - { slug: policia-penal-pe-2026, asset: 823659019, size: 2190712, key: 'policia-penal-pe-2026/docs/apostila-policia-penal-pe-2026.pdf' }
+          - { slug: prf-policial-rodoviario-federal-2027, asset: 823659191, size: 2288442, key: 'prf-policial-rodoviario-federal-2027/docs/apostila-prf-policial-rodoviario-federal-2027.pdf' }
+          - { slug: receita-federal-analista-tributario-2027, asset: 823659198, size: 2527849, key: 'receita-federal-analista-tributario-2027/docs/apostila-receita-federal-analista-tributario-2027.pdf' }
+          - { slug: receita-federal-auditor-fiscal-2027, asset: 823659213, size: 2633449, key: 'receita-federal-auditor-fiscal-2027/docs/apostila-receita-federal-auditor-fiscal-2027.pdf' }
+          - { slug: sao-francisco-de-goias-professor-2027, asset: 823659219, size: 1781670, key: 'sao-francisco-de-goias-professor-2027/docs/apostila-sao-francisco-de-goias-professor-2027.pdf' }
+          - { slug: sao-luis-montes-belos-professor-pedagogia-2027, asset: 823659218, size: 1752449, key: 'sao-luis-montes-belos-professor-pedagogia-2027/docs/apostila-sao-luis-montes-belos-professor-pedagogia-2027.pdf' }
+          - { slug: seduc-ma-especialista-supervisao-escolar-2026, asset: 823659265, size: 1852659, key: 'seduc-ma-especialista-supervisao-escolar-2026/docs/apostila-seduc-ma-especialista-supervisao-escolar-2026.pdf' }
+          - { slug: seduc-ma-professor-aee-2026, asset: 823659274, size: 1896517, key: 'seduc-ma-professor-aee-2026/docs/apostila-seduc-ma-professor-aee-2026.pdf' }
+          - { slug: sme-sao-joao-de-meriti-professor-ii-2026, asset: 823659327, size: 2077932, key: 'sme-sao-joao-de-meriti-professor-ii-2026/docs/apostila-sme-sao-joao-de-meriti-professor-ii-2026.pdf' }
+          - { slug: sme-sao-joao-de-meriti-professor-ii-mediador-2026, asset: 823659347, size: 2071183, key: 'sme-sao-joao-de-meriti-professor-ii-mediador-2026/docs/apostila-sme-sao-joao-de-meriti-professor-ii-mediador-2026.pdf' }
+          - { slug: sp-aguas-especialista-gestao-ambiental-2026, asset: 823659338, size: 2095411, key: 'sp-aguas-especialista-gestao-ambiental-2026/docs/apostila-sp-aguas-especialista-gestao-ambiental-2026.pdf' }
+          - { slug: sp-aguas-especialista-gestao-recursos-hidricos-2026, asset: 823659382, size: 1930887, key: 'sp-aguas-especialista-gestao-recursos-hidricos-2026/docs/apostila-sp-aguas-especialista-gestao-recursos-hidricos-2026.pdf' }
+          - { slug: tjsp-oficial-de-justica-2027, asset: 823659424, size: 2144860, key: 'tjsp-oficial-de-justica-2027/docs/apostila-tjsp-oficial-de-justica-2027.pdf' }
+          - { slug: uirapuru-professor-pedagogo-2027, asset: 823659474, size: 1715220, key: 'uirapuru-professor-pedagogo-2027/docs/apostila-uirapuru-professor-pedagogo-2027.pdf' }
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF (Chrome headless) e conferir páginas vazias
+        run: cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py
+      - name: Conferir o PDF novo e comparar com o PDF à venda (só contagens no log)
+        env: { KEY: '${{ matrix.key }}' }
+        run: |
+          python - <<'PY'
+          import os, re, fitz, collections, boto3
+          d = fitz.open('v1/apostila.pdf'); n = len(d)
+          t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
+          assert n >= 400, 'menos de 400 páginas'
+          for s in os.environ['NAO_GERAL'].split('|'): assert s not in t, ('sobrou', s)
+          assert not re.search(r'(?<![\d.,])(\d{1,3}) \(\1\) (?:horas|meses|dias|anos)', t), 'sobrou número repetido sem extenso'
+          assert not re.search(r'(?:^|[\s;:])I -; ?II -', t), 'rótulo vazio'
+          c = collections.Counter()
+          for p in d:
+              for b in p.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for s in l['spans']: c[round(s['size'], 1)] += len(s['text'])
+          corpo = c.most_common(1)[0][0]; assert corpo >= 10.5, 'letra pequena demais'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', os.environ['KEY'], 'live.pdf'); v = fitz.open('live.pdf')
+          tv = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in v))
+          pv, pn = len(tv.split()), len(t.split())
+          print(f'PAGINAS {n} (à venda {len(v)}) | PALAVRAS {pn} (à venda {pv}, {100 * (pn - pv) / pv:+.2f}%) | LETRA_CORPO {corpo}', flush=True)
+          assert abs(pn - pv) / pv < 0.03, 'mudança de tamanho grande demais: conferir antes de publicar'
+          PY
+      - name: Guardar PDF no rascunho
+        run: cp v1/apostila.pdf pdf_${{ matrix.slug }}-0212c.pdf && gh release upload $REL pdf_${{ matrix.slug }}-0212c.pdf --clobber -R ${{ github.repository }}
+      - name: Enviar PDF ao R2 (privado)
+        env: { KEY: '${{ matrix.key }}' }
+        run: |
+          python - <<'PY'
+          import boto3, os
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = os.environ['KEY']
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
