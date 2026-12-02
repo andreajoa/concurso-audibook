@@ -409,7 +409,11 @@ def main():
     report = []
     with tempfile.TemporaryDirectory(prefix='study-media-audit-') as directory:
         work = Path(directory)
+        only = {x.strip() for x in os.environ.get('AUDIT_ONLY', '').split(',') if x.strip()}  # auditoria só da apostila em preparo
+        if only: require(only <= set(catalog), f'AUDIT_ONLY fora do catálogo: {sorted(only - set(catalog))}')
         for slug, product in catalog.items():
+            if only and slug not in only:
+                continue
             if not product.get('active'):
                 continue
             assets = product['assets']
