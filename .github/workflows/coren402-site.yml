@@ -7,7 +7,7 @@ permissions:
   contents: write
 jobs:
   site:
-    runs-on: macos-latest
+    runs-on: macos-15-intel
     timeout-minutes: 40
     env:
       SLUG: coren-sp-analista-suporte-gestao-2027
