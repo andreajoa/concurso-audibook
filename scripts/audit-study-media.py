@@ -103,7 +103,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['agente de polícia', 'pernambuco', 'cebraspe', 'gabarito', 'simulado'],
     },
     'coren-sp-assistente-administrativo-2027': {
-        'pages': 638,
+        'pages': 641,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lgpd'],
     },
     'banco-do-brasil-escriturario-agente-comercial-2027': {
@@ -123,15 +123,15 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['policial rodoviário federal', 'cebraspe', 'contran', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-2027': {
-        'pages': 1370,
+        'pages': 1373,
         'topics': ['enfermeiro', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-fiscal-2027': {
-        'pages': 1428,
+        'pages': 1431,
         'topics': ['enfermeiro fiscal', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
     'coren-sp-enfermeiro-fiscal-2027': {
-        'pages': 831,
+        'pages': 832,
         'topics': ['coren-sp', 'interdição ética', 'dimensionamento', 'gabarito', 'simulado'],
     },
     'see-sp-professor-educacao-especial-tea-2027': {
