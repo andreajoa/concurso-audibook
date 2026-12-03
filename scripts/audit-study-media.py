@@ -126,6 +126,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1532,
         'topics': ['cofen', 'contador', 'gabarito', 'simulado', 'lei nº 4.320/1964'],
     },
+    'cofen-arquivista-2027': {
+        'pages': 1208,
+        'topics': ['cofen', 'arquivista', 'gabarito', 'simulado', 'lei nº 8.159/1991'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 828,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
