@@ -4246,6 +4246,171 @@
       "downsell": []
     }
   },
+  "coren-sp-enfermeiro-apoio-2027": {
+    "slug": "coren-sp-enfermeiro-apoio-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 406: Enfermeiro Apoio às Atividades Finalísticas",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila Coren-SP 2027 Enfermeiro Apoio às Atividades Finalísticas (Quadrix) + audiobook",
+    "shortName": "Coren-SP Enfermeiro Apoio",
+    "edition": "Pós-edital · edição de 03/12/2026 · Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Enfermeiros candidatos ao cargo de Enfermeiro Apoio às Atividades Finalísticas do Conselho Regional de Enfermagem de São Paulo, nível superior",
+    "currency": "brl",
+    "priceCents": 3990,
+    "stripePriceEnv": "STRIPE_PRICE_COREN_SP_ENFERMEIRO_APOIO_2027",
+    "description": "Apostila digital para Enfermeiro Apoio às Atividades Finalísticas (código 406) do Conselho Regional de Enfermagem de São Paulo (Coren-SP), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.143 páginas com 2.699 itens Certo ou Errado comentados (a prova do Coren-SP é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Pacote Office e Inteligência Artificial. Específicos: Administração Pública, Lei 5.905/1973, ética dos empregados (Res. Cofen 507/2016) e assédio (Res. 768/2024), LAI, LGPD e Lei 14.133/2021; Lei 7.498/1986, Decreto 94.406/1987, Código de Ética (Res. 564/2017) e Processo de Enfermagem (Res. 736/2024); inscrição e responsabilidade técnica (Res. 769/2024 e 782/2025); processos éticos (Res. 706/2022), Comissões de Ética (Res. 792/2025), desagravo público (Res. 774/2025) e PAD de conselheiros (Res. 645/2020); apoio à fiscalização (Res. 725/2023) e à conciliação (Res. 810/2026), escuta ativa e negociação; comunicação e produção técnica, gestão de processos, metas e indicadores, tecnologias aplicadas e IA; educação permanente, metodologias de ensino, educação a distância e design instrucional; e enfermagem assistencial: clínica médica, urgência e emergência e suporte básico de vida, clínica cirúrgica, infectologia, pediatria e neonatologia e saúde da mulher. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.143 páginas, feito pelo Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix)",
+      "2.699 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
+      "Lei 7.498/1986, Decreto 94.406/1987, Código de Ética e Processo de Enfermagem (Res. 736/2024)",
+      "Processos éticos, Comissões de Ética, desagravo público e PAD de conselheiros",
+      "Apoio à fiscalização (Res. 725/2023) e conciliação (Res. 810/2026), escuta ativa e negociação",
+      "Educação permanente, metodologias de ensino, EaD e design instrucional",
+      "Enfermagem assistencial: clínica, urgência e SBV, cirúrgica, infectologia, pediatria e saúde da mulher",
+      "Discursiva com resposta-modelo; lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "coren-sp-enfermeiro-apoio-2027/images/capa.png",
+      "pdfKey": "coren-sp-enfermeiro-apoio-2027/docs/apostila-coren-sp-enfermeiro-apoio-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Coren-SP_Enfermeiro_Apoio.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Coren-SP Enfermeiro Apoio (revisão da véspera)",
+        "key": "coren-sp-enfermeiro-apoio-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Coren-SP_Enfermeiro_Apoio.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "coren-sp-enfermeiro-apoio-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, informática, pacote Office e inteligência artificial",
+          "key": "coren-sp-enfermeiro-apoio-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3",
+          "downloadName": "02-raciocinio-logico-informatica-e-ia.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Administração pública, ética dos empregados, assédio, Lei de Acesso à Informação, LGPD e contratos",
+          "key": "coren-sp-enfermeiro-apoio-2027/audio/pt-br-v1/03-administracao-publica-lai-lgpd-e-contratos.mp3",
+          "downloadName": "03-administracao-publica-lai-lgpd-e-contratos.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Exercício profissional, Código de Ética, Processo de Enfermagem, inscrição e responsabilidade técnica",
+          "key": "coren-sp-enfermeiro-apoio-2027/audio/pt-br-v1/04-exercicio-profissional-inscricao-e-rt.mp3",
+          "downloadName": "04-exercicio-profissional-inscricao-e-rt.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Processos éticos, comissões de ética, desagravo, apoio à fiscalização e conciliação",
+          "key": "coren-sp-enfermeiro-apoio-2027/audio/pt-br-v1/05-processos-eticos-fiscalizacao-e-conciliacao.mp3",
+          "downloadName": "05-processos-eticos-fiscalizacao-e-conciliacao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Comunicação e produção técnica, gestão de processos, tecnologias, educação em saúde e educação digital",
+          "key": "coren-sp-enfermeiro-apoio-2027/audio/pt-br-v1/06-comunicacao-processos-e-educacao.mp3",
+          "downloadName": "06-comunicacao-processos-e-educacao.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Enfermagem assistencial: clínica médica, urgência, clínica cirúrgica, infectologia, pediatria e saúde da mulher",
+          "key": "coren-sp-enfermeiro-apoio-2027/audio/pt-br-v1/07-enfermagem-assistencial.mp3",
+          "downloadName": "07-enfermagem-assistencial.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "A prova discursiva e como usar os simulados",
+          "key": "coren-sp-enfermeiro-apoio-2027/audio/pt-br-v1/08-discursiva-e-simulados.mp3",
+          "downloadName": "08-discursiva-e-simulados.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-03-07",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Concurso Público nº 01/2026 do Coren-SP (Anexo I, cronograma) — inscrições de 26/11/2026 a 11/01/2027; provas objetiva e discursiva em 07/03/2027, de manhã, para Enfermeiro Apoio às Atividades Finalísticas",
+      "sourceUrl": "https://www.quadrix.org.br/informacoes/3075/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Enfermeiro Apoio às Atividades Finalísticas no Coren-SP e qual é o salário?",
+        "a": "O edital oferece 17 vagas para o cargo 406: 3 imediatas (2 de ampla concorrência e 1 para pessoas negras) e 14 de cadastro reserva (9 de ampla concorrência, 1 para pessoas com deficiência, 3 para pessoas negras e 1 para indígenas). A lotação é em São Paulo, com 40 horas semanais. O salário-base é de R$ 8.440,59, mais benefícios, pela CLT."
+      },
+      {
+        "q": "Quais são os requisitos para Enfermeiro Apoio às Atividades Finalísticas do Coren-SP?",
+        "a": "Graduação em Enfermagem, registro ativo em Coren há no mínimo 6 meses (com inscrição definitiva no Coren-SP na admissão), 6 meses de experiência como Enfermeiro, CNH categoria B ou superior e certidão de que não houve condenação em processo ético transitada em julgado nos 5 anos anteriores, salvo reabilitação."
+      },
+      {
+        "q": "Quando é a prova do Coren-SP e qual é a banca?",
+        "a": "A banca é o Instituto Quadrix. As inscrições vão de 26/11/2026 a 11/01/2027, com taxa de R$ 109,60. As provas objetiva e discursiva estão previstas para 07/03/2027; o Enfermeiro Apoio faz prova de manhã, e o Enfermeiro Fiscal, à tarde, por isso é possível concorrer aos dois cargos."
+      },
+      {
+        "q": "Como é a prova de Enfermeiro Apoio às Atividades Finalísticas do Coren-SP?",
+        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é um estudo de caso de 20 a 30 linhas, valendo 100 pontos, com aprovação a partir de 50; para o cargo 406, são corrigidas 36 provas."
+      },
+      {
+        "q": "O que cai nos Conhecimentos Específicos de Enfermeiro Apoio do Coren-SP?",
+        "a": "Administração Pública e legislação institucional (Lei 5.905/1973, Res. 507/2016 e 768/2024, LAI, LGPD e Lei 14.133/2021); exercício profissional e ética (Lei 7.498/1986, Decreto 94.406/1987, Res. 564/2017 e 736/2024); inscrição e RT (Res. 769/2024 e 782/2025); processos éticos, comissões de ética, desagravo e PAD (Res. 706/2022, 792/2025, 774/2025 e 645/2020); apoio à fiscalização e à conciliação (Res. 725/2023 e 810/2026); comunicação, gestão de processos, educação em saúde e digital, tecnologias e enfermagem assistencial."
+      }
+    ],
+    "seoTitle": "Apostila Coren-SP 2027 Enfermeiro Apoio Quadrix | Trilha",
+    "seoDescription": "Apostila Coren-SP Enfermeiro Apoio às Atividades Finalísticas (Quadrix): 2.699 itens Certo ou Errado, ética, fiscalização, educação, assistencial e audiobook.",
+    "storefront": {
+      "badge": "COREN-SP 2027 • ENFERMEIRO APOIO • QUADRIX",
+      "cover3d": "/assets/capa-coren-sp-enfermeiro-apoio-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Coren-SP: Enfermeiro Apoio às Atividades Finalísticas com salário de R$ 8.440,59. Ética, fiscalização, educação, enfermagem assistencial e 2.699 itens Certo ou Errado",
+      "shortTag": "Coren-SP · Enfermeiro Apoio",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 + 2.459 itens comentados"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "Normas do Cofen na íntegra e estudo de caso"
+        }
+      ],
+      "subheadline": "Enfermeiro Apoio às Atividades Finalísticas · Nível superior · Banca Instituto Quadrix · Prova em 07/03/2027",
+      "comboCovers": [
+        "/assets/capa-coren-sp-enfermeiro-apoio-2027-simulados-3d.webp",
+        "/assets/capa-coren-sp-enfermeiro-apoio-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Conselho Regional de Enfermagem de São Paulo (Coren-SP)",
+        "cargo": "Enfermeiro Apoio às Atividades Finalísticas",
+        "salario": "R$ 8.440,59 + benefícios",
+        "vagas": "17",
+        "taxa": "R$ 109,60",
+        "inscricoes": "26/11/2026 a 11/01/2027",
+        "requisito": "Graduação em Enfermagem, 6 meses de registro no Coren e de experiência e CNH B",
+        "url": "https://www.quadrix.org.br/informacoes/3075/",
+        "paginas": 1143,
+        "questoes": 2699
+      },
+      "area": "saude"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "coren-sp-enfermeiro-fiscal-2027": {
     "slug": "coren-sp-enfermeiro-fiscal-2027",
     "active": true,

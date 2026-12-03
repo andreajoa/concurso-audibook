@@ -158,6 +158,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1432,
         'topics': ['enfermeiro fiscal', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
+    'coren-sp-enfermeiro-apoio-2027': {
+        'pages': 1143,
+        'topics': ['coren-sp', 'enfermeiro apoio', 'gabarito', 'simulado', 'escala de braden'],
+    },
     'coren-sp-enfermeiro-fiscal-2027': {
         'pages': 1039,
         'topics': ['coren-sp', 'interdição ética', 'dimensionamento', 'gabarito', 'simulado'],
