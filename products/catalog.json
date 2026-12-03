@@ -4747,6 +4747,171 @@
       "downsell": []
     }
   },
+  "cofen-analista-tecnico-2027": {
+    "slug": "cofen-analista-tecnico-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 406: Analista Técnico",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila Cofen 2027 Analista Técnico (Quadrix) + audiobook",
+    "shortName": "Cofen Analista Técnico",
+    "edition": "Pós-edital · edição de 02/12/2026 · Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Analista Técnico do Conselho Federal de Enfermagem, nível superior em qualquer área, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 3990,
+    "stripePriceEnv": "STRIPE_PRICE_COFEN_ANALISTA_TECNICO_2027",
+    "description": "Apostila digital para Analista Técnico (código 406) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.031 páginas com 2.669 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: direitos fundamentais e direitos humanos (Declaração Universal e Convenção Americana), noções de Direito Administrativo (administração indireta, atos e agentes), Administração Pública (estrutura, departamentalização, liderança, comunicação, controle e gestão da qualidade), contratos administrativos da Lei 14.133/2021, gestão e fiscalização de contratos (Decreto 11.246/2022 atualizado, recebimento, pagamento e conta vinculada), gestão de projetos (PMBOK, EAP, caminho crítico, PERT, valor agregado e riscos), organização e controle de documentos (arquivologia, Lei 8.159/1991, GED, digitalização pela Lei 12.682/2012 e pelo Decreto 10.278/2020 e assinaturas eletrônicas da Lei 14.063/2020) e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.031 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "2.669 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
+      "Gestão e fiscalização de contratos: Lei 14.133/2021 e Decreto 11.246/2022 atualizado",
+      "Gestão de projetos: PMBOK, EAP, caminho crítico, PERT, valor agregado e riscos",
+      "Documentos: arquivologia, GED, digitalização (Decreto 10.278/2020) e assinaturas eletrônicas",
+      "Direitos humanos: Constituição, Declaração Universal e Pacto de São José",
+      "Administração Pública: estrutura, liderança, controle e gestão da qualidade",
+      "Discursiva com resposta-modelo; lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cofen-analista-tecnico-2027/images/capa.png",
+      "pdfKey": "cofen-analista-tecnico-2027/docs/apostila-cofen-analista-tecnico-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Cofen_Analista_Tecnico.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Cofen Analista Técnico (revisão da véspera)",
+        "key": "cofen-analista-tecnico-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Cofen_Analista_Tecnico.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "cofen-analista-tecnico-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, informática, editores, planilhas e inteligência artificial",
+          "key": "cofen-analista-tecnico-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3",
+          "downloadName": "02-raciocinio-logico-informatica-e-ia.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Noções de Direito Constitucional e Administrativo e a legislação específica do Sistema Cofen",
+          "key": "cofen-analista-tecnico-2027/audio/pt-br-v1/03-direito-e-legislacao-especifica.mp3",
+          "downloadName": "03-direito-e-legislacao-especifica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Direitos humanos e noções de Direito Administrativo: administração indireta, atos e agentes públicos",
+          "key": "cofen-analista-tecnico-2027/audio/pt-br-v1/04-direitos-humanos-e-administrativo.mp3",
+          "downloadName": "04-direitos-humanos-e-administrativo.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Administração Pública: organizações, estrutura, processo organizacional e qualidade",
+          "key": "cofen-analista-tecnico-2027/audio/pt-br-v1/05-administracao-publica.mp3",
+          "downloadName": "05-administracao-publica.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Contratos administrativos e gestão de contratos: fiscalização, recebimento e pagamento",
+          "key": "cofen-analista-tecnico-2027/audio/pt-br-v1/06-contratos-e-gestao-de-contratos.mp3",
+          "downloadName": "06-contratos-e-gestao-de-contratos.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Gestão de projetos e organização e controle de documentos",
+          "key": "cofen-analista-tecnico-2027/audio/pt-br-v1/07-projetos-e-documentos.mp3",
+          "downloadName": "07-projetos-e-documentos.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Legislação e ética na Administração Pública e a prova discursiva",
+          "key": "cofen-analista-tecnico-2027/audio/pt-br-v1/08-legislacao-etica-e-discursiva.mp3",
+          "downloadName": "08-legislacao-etica-e-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-28",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Concurso Público nº 1/2026 do Cofen (edital de 25/11/2026) — inscrições de 26/11/2026 a 11/01/2027; provas objetiva e discursiva em 28/02/2027, à tarde",
+      "sourceUrl": "https://www.quadrix.org.br/informacoes/3002/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Analista Técnico no Cofen e qual é o salário?",
+        "a": "O edital oferece 40 oportunidades para Analista Técnico (cargo 406): 1 vaga imediata de ampla concorrência e 39 de cadastro reserva (25 de ampla concorrência, 2 para pessoas com deficiência, 10 para pessoas negras, 1 para indígenas e 1 para quilombolas), com lotação em Brasília/DF e jornada de 40 horas semanais. O salário-base é de R$ 18.950,52, mais benefícios como auxílio-refeição, auxílio-alimentação, auxílio-saúde, auxílio-creche e auxílio-transporte. A contratação é pela CLT."
+      },
+      {
+        "q": "Quais são os requisitos para Analista Técnico do Cofen?",
+        "a": "Diploma de graduação de nível superior em qualquer curso, reconhecido pelo MEC. O cargo aceita formação em qualquer área e não exige registro em conselho nem tempo de experiência."
+      },
+      {
+        "q": "O que faz o Analista Técnico do Cofen?",
+        "a": "Pelo edital, acompanha a execução de contratos, confere e atesta serviços e materiais, elabora relatórios, planos, estudos, projetos, rotinas e manuais, define normas e padrões, presta apoio técnico e administrativo à chefia, redige correspondências e ofícios e organiza arquivos."
+      },
+      {
+        "q": "Quando é a prova do Cofen e qual é a banca?",
+        "a": "A banca é o Instituto Quadrix. As inscrições vão de 26/11/2026 a 11/01/2027, até as 23h, com taxa de R$ 100,00. As provas objetiva e discursiva estão previstas para 28/02/2027, no turno da tarde, com duração total de 4 horas."
+      },
+      {
+        "q": "Como é a prova de Analista Técnico do Cofen?",
+        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é um texto de 20 a 30 linhas sobre os conhecimentos específicos, valendo 10 pontos, com aprovação a partir de 5; para Analista Técnico, são corrigidas 81 provas, respeitados os empates."
+      }
+    ],
+    "seoTitle": "Apostila Cofen 2027 Analista Técnico Quadrix | Trilha Aprova",
+    "seoDescription": "Apostila Cofen Analista Técnico (Quadrix): 2.669 itens Certo ou Errado, gestão de contratos, projetos, documentos, direitos humanos e audiobook.",
+    "storefront": {
+      "badge": "COFEN 2027 • ANALISTA TÉCNICO • QUADRIX",
+      "cover3d": "/assets/capa-cofen-analista-tecnico-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Cofen: Analista Técnico com salário de R$ 18.950,52 para qualquer graduação. Contratos, projetos, documentos e 2.669 itens Certo ou Errado",
+      "shortTag": "Cofen · Analista Técnico",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 + 2.429 itens comentados"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "Lei 14.133, Decreto 11.246, arquivos e resposta-modelo"
+        }
+      ],
+      "subheadline": "Analista Técnico · Qualquer graduação · Banca Instituto Quadrix · Prova em 28/02/2027",
+      "comboCovers": [
+        "/assets/capa-cofen-analista-tecnico-2027-simulados-3d.webp",
+        "/assets/capa-cofen-analista-tecnico-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Conselho Federal de Enfermagem (Cofen), Brasília/DF",
+        "cargo": "Analista Técnico",
+        "salario": "R$ 18.950,52 + benefícios",
+        "vagas": "1 + 39 CR",
+        "taxa": "R$ 100,00",
+        "inscricoes": "26/11/2026 a 11/01/2027",
+        "requisito": "Graduação de nível superior em qualquer curso",
+        "url": "https://www.quadrix.org.br/informacoes/3002/",
+        "paginas": 1031,
+        "questoes": 2669
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "cofen-enfermeiro-2027": {
     "slug": "cofen-enfermeiro-2027",
     "active": true,

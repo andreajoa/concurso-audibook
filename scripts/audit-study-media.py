@@ -106,6 +106,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1384,
         'topics': ['cofen', 'advogado', 'gabarito', 'simulado', 'lei 14.133'],
     },
+    'cofen-analista-tecnico-2027': {
+        'pages': 1031,
+        'topics': ['cofen', 'analista técnico', 'gabarito', 'simulado', 'decreto nº 11.246'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 730,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
