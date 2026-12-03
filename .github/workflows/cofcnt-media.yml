@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: cofcnt-media
+  group: cofcnt-media-b
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -14,55 +14,6 @@ env:
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
   SLUG: cofen-contador-2027
 jobs:
-  pdf:
-    runs-on: ubuntu-latest
-    timeout-minutes: 170
-    steps:
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
-      - run: python -m pip install -q pymupdf boto3
-      - name: Baixar pacote
-        run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/827445741 > b.zip
-          test "$(stat -c%s b.zip)" -eq 2094888 && mkdir v1 && unzip -q b.zip -d v1
-      - name: Montar PDF (Chrome headless) e conferir páginas vazias
-        run: cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py
-      - name: Conferir PDF (páginas, letra, textos obrigatórios e proibidos)
-        env:
-          DEVE: 'Cofen · Contador|Gabarito comentado — Simulado 2|Caderno de legislação|Instituto Quadrix|Lei nº 4.320/1964|Lei Complementar nº 101/2000|Lei nº 6.404/1976|Lei nº 10.833/2003|Lei nº 14.133/2021|cargo 410'
-          NAO: 'Cebraspe|CETESB|TCE-GO|Técnico do Seguro|SEDUC|BNCC|Vunesp|Cofen · Enfermeiro|Cofen · Adv|Cofen · Analista|cargo 400|cargo 404|cargo 406|cargo 411|Receita Federal · |Coren-SP · '
-        run: |
-          python - <<'PY'
-          import os, collections
-          import pymupdf as fitz
-          d = fitz.open('v1/apostila.pdf'); n = len(d); print('PAGINAS', n, flush=True)
-          assert n >= 400, 'menos de 400 páginas'
-          t = ' '.join(' '.join(p.get_text().split()) for p in d)
-          for s in os.environ['DEVE'].split('|'): assert s in t, ('faltou', s)
-          for s in os.environ['NAO'].split('|'): assert s not in t, ('sobrou', s)
-          c = collections.Counter()
-          for p in list(d)[20:60]:
-              for b in p.get_text('dict')['blocks']:
-                  for l in b.get('lines', []):
-                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
-          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, 'pt', flush=True)
-          assert corpo >= 10.5, 'letra pequena demais: algum elemento transbordou e o Chrome encolheu o PDF'
-          print('PDF_OK', n, 'páginas', len(t.split()), 'palavras', flush=True)
-          PY
-      - name: Guardar PDF no rascunho
-        if: always()
-        run: test -f v1/apostila.pdf && cp v1/apostila.pdf pdf_${SLUG}-0312.pdf && gh release upload untagged-178c210d37c1b32d5982 pdf_${SLUG}-0312.pdf --clobber -R ${{ github.repository }}
-      - name: Enviar PDF ao R2 (privado)
-        run: |
-          python - <<'PY'
-          import boto3, os
-          slug = os.environ['SLUG']
-          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
-                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          key = f'{slug}/docs/apostila-{slug}.pdf'
-          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
-          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
-          PY
   tts:
     runs-on: ubuntu-latest
     timeout-minutes: 350
@@ -70,7 +21,7 @@ jobs:
       fail-fast: false
       max-parallel: 10
       matrix:
-        nome: [01-a-prova-e-o-portugues, 02-raciocinio-logico-e-informatica, 03-direito-e-legislacao-especifica, 04-orcamento-e-contabilidade-publica, 05-contabilidade-geral-e-analise, 06-auditoria-tributos-e-folha, 07-conselhos-etica-e-discursiva, resumo]
+        nome: [05-contabilidade-geral-e-societaria, 06-analise-relatorios-e-auditoria, 07-tributos-folha-e-conselhos, 08-legislacao-etica-e-discursiva]
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
@@ -83,8 +34,8 @@ jobs:
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671778 > v.onnx
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
           sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/827445938 > tts.zip
-          test "$(stat -c%s tts.zip)" -eq 174165 && unzip -q tts.zip -d tts && test -s "tts/${{ matrix.nome }}.txt"
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/827523564 > tts.zip
+          test "$(stat -c%s tts.zip)" -eq 175258 && unzip -q tts.zip -d tts && test -s "tts/${{ matrix.nome }}.txt"
       - name: Sintetizar, validar ritmo e enviar ao R2
         run: |
           python - <<'PY'
