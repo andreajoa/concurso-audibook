@@ -1,0 +1,84 @@
+{
+  "slug": "cofen-analista-de-sistemas-2027",
+  "data": "2026-12-03",
+  "consultaPrincipal": "apostila cofen analista de sistemas",
+  "concorrentes": [
+    {
+      "url": "https://www.editorasolucao.com.br/blog/concurso/coren-sp",
+      "titulo": "Editora Solução: Coren-SP Analista Suporte à Gestão, PDF — cargo de analista equivalente do Sistema Cofen/Conselhos Regionais; sem apostila do Cofen Analista de Sistemas em 03/12/2026",
+      "cobre": [
+        "digital R$ 42,84"
+      ]
+    },
+    {
+      "url": "https://www.grancursosonline.com.br/cursos/por-concurso/cofen-conselho-federal-de-enfermagem-analista-tecnico-pre-edital",
+      "titulo": "Gran Cursos: cursos em vídeo do Cofen (não é apostila PDF)",
+      "cobre": [
+        "curso R$ 239,92"
+      ]
+    },
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/dataprev-analista-tecnologia-informacao-desenvolvimento-software-pdf",
+      "titulo": "Apostilas Opção: Dataprev Analista de TI — Desenvolvimento de Software (outro órgão; sem Cofen em 03/12/2026)",
+      "cobre": [
+        "outro concurso"
+      ]
+    }
+  ],
+  "precoRegra": "não há apostila PDF específica de Analista de Sistemas do Cofen nos concorrentes em 03/12/2026; referência: menor PDF de cargo de analista equivalente do Sistema Cofen/Conselhos Regionais, Editora Solução (Coren-SP Analista Suporte à Gestão), R$ 42,84; menos R$ 2,00 = R$ 40,84, arredondado para baixo até ,90: R$ 39,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila cofen analista de sistemas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cofen analista de sistemas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cofen ti",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cofen 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cofen 2026 quadrix",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cofen edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila concurso cofen 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso analista de sistemas 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso para desenvolvedor 2027",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Analista de Sistemas do Cofen?",
+      "resposta": "R$ 18.950,52 de salário-base, mais auxílios (refeição, alimentação, saúde, creche e transporte), pela CLT, em Brasília/DF, 40 horas.",
+      "fonte": "Edital nº 01/2026 do Cofen (Instituto Quadrix)"
+    },
+    {
+      "pergunta": "Quem pode fazer o concurso de Analista de Sistemas do Cofen?",
+      "resposta": "Quem tem graduação em Tecnologia da Informação, Ciência da Computação, Análise de Sistemas, Sistemas de Informação, Engenharia de Software ou Engenharia da Computação reconhecida pelo MEC.",
+      "fonte": "Edital nº 01/2026 do Cofen, Anexo II"
+    },
+    {
+      "pergunta": "Como é a prova do Cofen para Analista de Sistemas?",
+      "resposta": "120 itens Certo ou Errado (40 básicos com Língua Inglesa, 30 complementares, 50 específicos de computação, redes, segurança, banco de dados, engenharia e arquitetura de software, análise de sistemas, programação e projetos), um erro anula um acerto, e discursiva de 20 a 30 linhas, em 28/02/2027 à tarde.",
+      "fonte": "Edital nº 01/2026 do Cofen"
+    }
+  ]
+}

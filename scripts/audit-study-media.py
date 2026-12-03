@@ -118,6 +118,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1170,
         'topics': ['cofen', 'analista de tic', 'gabarito', 'simulado', 'in sgd/me nº 94/2022'],
     },
+    'cofen-analista-de-sistemas-2027': {
+        'pages': 1200,
+        'topics': ['cofen', 'analista de sistemas', 'gabarito', 'simulado', 'bpmn'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 730,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
