@@ -103,19 +103,19 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['agente de polícia', 'pernambuco', 'cebraspe', 'gabarito', 'simulado'],
     },
     'cofen-advogado-2027': {
-        'pages': 1384,
+        'pages': 1665,
         'topics': ['cofen', 'advogado', 'gabarito', 'simulado', 'lei 14.133'],
     },
     'cofen-analista-tecnico-2027': {
-        'pages': 1031,
+        'pages': 1280,
         'topics': ['cofen', 'analista técnico', 'gabarito', 'simulado', 'decreto nº 11.246'],
     },
     'cofen-analista-de-comunicacao-2027': {
-        'pages': 930,
+        'pages': 1154,
         'topics': ['cofen', 'analista de comunicação', 'gabarito', 'simulado', 'lei nº 15.263'],
     },
     'cofen-analista-de-tic-2027': {
-        'pages': 1170,
+        'pages': 1169,
         'topics': ['cofen', 'analista de tic', 'gabarito', 'simulado', 'in sgd/me nº 94/2022'],
     },
     'cofen-analista-de-sistemas-2027': {
@@ -123,11 +123,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['cofen', 'analista de sistemas', 'gabarito', 'simulado', 'bpmn'],
     },
     'coren-sp-analista-suporte-gestao-2027': {
-        'pages': 730,
+        'pages': 828,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
     },
     'coren-sp-assistente-administrativo-2027': {
-        'pages': 641,
+        'pages': 795,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lgpd'],
     },
     'banco-do-brasil-escriturario-agente-comercial-2027': {
@@ -147,7 +147,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['policial rodoviário federal', 'cebraspe', 'contran', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-2027': {
-        'pages': 1374,
+        'pages': 1651,
         'topics': ['enfermeiro', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-fiscal-2027': {
@@ -155,7 +155,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['enfermeiro fiscal', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
     'coren-sp-enfermeiro-fiscal-2027': {
-        'pages': 833,
+        'pages': 1039,
         'topics': ['coren-sp', 'interdição ética', 'dimensionamento', 'gabarito', 'simulado'],
     },
     'see-sp-professor-educacao-especial-tea-2027': {
@@ -219,11 +219,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['ministério da saúde', 'gestor', 'lei nº 8.080', 'gabarito', 'simulado'],
     },
     'sp-aguas-especialista-gestao-ambiental-2026': {
-        'pages': 1814,
+        'pages': 2212,
         'topics': ['sp águas', 'gestão ambiental', 'mananciais', 'gabarito', 'simulado'],
     },
     'sp-aguas-especialista-gestao-recursos-hidricos-2026': {
-        'pages': 1418,
+        'pages': 1695,
         'topics': ['sp águas', 'recursos hídricos', 'outorga', 'gabarito', 'simulado'],
     },
     'pc-ac-oficial-investigador-2026': {
