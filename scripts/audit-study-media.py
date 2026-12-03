@@ -102,6 +102,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1680,
         'topics': ['agente de polícia', 'pernambuco', 'cebraspe', 'gabarito', 'simulado'],
     },
+    'cofen-advogado-2027': {
+        'pages': 1384,
+        'topics': ['cofen', 'advogado', 'gabarito', 'simulado', 'lei 14.133'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 730,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],

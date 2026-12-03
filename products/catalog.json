@@ -4582,6 +4582,171 @@
       "downsell": []
     }
   },
+  "cofen-advogado-2027": {
+    "slug": "cofen-advogado-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 400: Advogado",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila Cofen 2027 Advogado (Quadrix) + audiobook",
+    "shortName": "Cofen Advogado",
+    "edition": "Pós-edital · edição de 02/12/2026 · Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Advogado do Conselho Federal de Enfermagem, nível superior, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 4590,
+    "stripePriceEnv": "STRIPE_PRICE_COFEN_ADVOGADO_2027",
+    "description": "Apostila digital para Advogado (código 400) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.384 páginas com 3.504 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: Direito Constitucional (teoria da Constituição, remédios, Poderes, funções essenciais à Justiça e controle de constitucionalidade), Direito Administrativo (atos, processo administrativo, licitações e contratos da Lei 14.133/2021, agentes públicos e responsabilidade civil do Estado), Direito Civil (LINDB, Parte Geral, prescrição, obrigações e contratos), Direito Processual Civil, Direito do Trabalho e Processual do Trabalho, ética, transparência e legislação institucional dos conselhos de fiscalização profissional (natureza autárquica, anuidades da Lei 12.514/2011, processo ético) e redação jurídica (pareceres, notas técnicas, contratos, LC 95/1998 e peças). Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.384 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "3.504 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
+      "Direito Constitucional e controle de constitucionalidade (ADI, ADC, ADO e ADPF)",
+      "Direito Administrativo e Lei 14.133/2021: do parecer jurídico às sanções",
+      "Direito Civil, Processo Civil (CPC) e Direito e Processo do Trabalho (CLT)",
+      "Conselhos profissionais: autarquias, anuidades (Lei 12.514), Temas 540, 732 e 877 do STF",
+      "Redação jurídica: parecer, nota técnica, contratos, LC 95/1998 e peças processuais",
+      "Discursiva com resposta-modelo; lei seca (CF, CC, CPC, CLT, LINDB) e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cofen-advogado-2027/images/capa.png",
+      "pdfKey": "cofen-advogado-2027/docs/apostila-cofen-advogado-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Cofen_Advogado.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Cofen Advogado (revisão da véspera)",
+        "key": "cofen-advogado-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Cofen_Advogado.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "cofen-advogado-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, informática, editores, planilhas e inteligência artificial",
+          "key": "cofen-advogado-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3",
+          "downloadName": "02-raciocinio-logico-informatica-e-ia.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Noções de Direito Constitucional e Administrativo e a legislação específica do Sistema Cofen",
+          "key": "cofen-advogado-2027/audio/pt-br-v1/03-direito-e-legislacao-especifica.mp3",
+          "downloadName": "03-direito-e-legislacao-especifica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Direito Constitucional: remédios, Poderes, funções essenciais à Justiça e controle de constitucionalidade",
+          "key": "cofen-advogado-2027/audio/pt-br-v1/04-direito-constitucional.mp3",
+          "downloadName": "04-direito-constitucional.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Direito Administrativo: atos, processo administrativo, licitações e contratos, agentes e responsabilidade do Estado",
+          "key": "cofen-advogado-2027/audio/pt-br-v1/05-direito-administrativo-e-licitacoes.mp3",
+          "downloadName": "05-direito-administrativo-e-licitacoes.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Direito Civil e Direito Processual Civil",
+          "key": "cofen-advogado-2027/audio/pt-br-v1/06-direito-civil-e-processo-civil.mp3",
+          "downloadName": "06-direito-civil-e-processo-civil.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Direito e Processo do Trabalho, ética, transparência e legislação institucional dos conselhos",
+          "key": "cofen-advogado-2027/audio/pt-br-v1/07-trabalho-etica-e-conselhos.mp3",
+          "downloadName": "07-trabalho-etica-e-conselhos.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Redação jurídica, prática institucional e a prova discursiva",
+          "key": "cofen-advogado-2027/audio/pt-br-v1/08-redacao-juridica-e-discursiva.mp3",
+          "downloadName": "08-redacao-juridica-e-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-28",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Concurso Público nº 1/2026 do Cofen (edital de 25/11/2026) — inscrições de 26/11/2026 a 11/01/2027; provas objetiva e discursiva em 28/02/2027, à tarde",
+      "sourceUrl": "https://www.quadrix.org.br/informacoes/3002/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Advogado no Cofen e qual é o salário?",
+        "a": "O edital oferece 40 oportunidades para Advogado (cargo 400): 1 vaga imediata de ampla concorrência e 39 de cadastro reserva (25 de ampla concorrência, 2 para pessoas com deficiência, 10 para pessoas negras, 1 para indígenas e 1 para quilombolas), com lotação em Brasília/DF e jornada de 40 horas semanais. O salário-base é de R$ 18.950,52, mais benefícios como auxílio-refeição, auxílio-alimentação, auxílio-saúde, auxílio-creche e auxílio-transporte. A contratação é pela CLT."
+      },
+      {
+        "q": "Quais são os requisitos para Advogado do Cofen?",
+        "a": "Graduação em Direito reconhecida pelo MEC e registro ativo na Ordem dos Advogados do Brasil (OAB). O edital não exige tempo mínimo de experiência para o cargo 400."
+      },
+      {
+        "q": "Quando é a prova do Cofen e qual é a banca?",
+        "a": "A banca é o Instituto Quadrix. As inscrições vão de 26/11/2026 a 11/01/2027, até as 23h, com taxa de R$ 100,00. As provas objetiva e discursiva estão previstas para 28/02/2027, no turno da tarde, com duração total de 4 horas."
+      },
+      {
+        "q": "Como é a prova de Advogado do Cofen?",
+        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é um texto de 20 a 30 linhas sobre os conhecimentos específicos, valendo 10 pontos, com aprovação a partir de 5; para Advogado, são corrigidas 81 provas, respeitados os empates."
+      },
+      {
+        "q": "O que cai nos Conhecimentos Específicos de Advogado (400) do Cofen?",
+        "a": "Direito Constitucional, Direito Administrativo (com licitações e contratos da Lei 14.133/2021), Direito Civil, Direito Processual Civil, Direito do Trabalho e Processual do Trabalho, legislação e ética na Administração Pública e legislação institucional (conselhos de fiscalização profissional, Lei 12.514/2011, processo ético) e redação jurídica e prática institucional (pareceres, contratos, atos normativos e peças)."
+      }
+    ],
+    "seoTitle": "Apostila Cofen 2027 Advogado Quadrix | Trilha Aprova",
+    "seoDescription": "Apostila Cofen Advogado (Quadrix): 3.504 itens Certo ou Errado, Constitucional, Administrativo e Lei 14.133, Civil, CPC, Trabalho e audiobook.",
+    "storefront": {
+      "badge": "COFEN 2027 • ADVOGADO • QUADRIX",
+      "cover3d": "/assets/capa-cofen-advogado-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Cofen: Advogado com salário de R$ 18.950,52. Constitucional, Administrativo, Lei 14.133, Civil, CPC, Trabalho e 3.504 itens Certo ou Errado",
+      "shortTag": "Cofen · Advogado",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 + 3.264 itens comentados"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "CF, CC, CPC, CLT, Lei 14.133 e resposta-modelo"
+        }
+      ],
+      "subheadline": "Advogado · Nível superior · Banca Instituto Quadrix · Prova em 28/02/2027",
+      "comboCovers": [
+        "/assets/capa-cofen-advogado-2027-simulados-3d.webp",
+        "/assets/capa-cofen-advogado-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Conselho Federal de Enfermagem (Cofen), Brasília/DF",
+        "cargo": "Advogado",
+        "salario": "R$ 18.950,52 + benefícios",
+        "vagas": "1 + 39 CR",
+        "taxa": "R$ 100,00",
+        "inscricoes": "26/11/2026 a 11/01/2027",
+        "requisito": "Graduação em Direito e registro ativo na OAB",
+        "url": "https://www.quadrix.org.br/informacoes/3002/",
+        "paginas": 1384,
+        "questoes": 3504
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "cofen-enfermeiro-2027": {
     "slug": "cofen-enfermeiro-2027",
     "active": true,
