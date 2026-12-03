@@ -5737,6 +5737,171 @@
       "downsell": []
     }
   },
+  "cofen-arquivista-2027": {
+    "slug": "cofen-arquivista-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 408: Arquivista",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila Cofen 2027 Arquivista (Quadrix) + audiobook",
+    "shortName": "Cofen Arquivista",
+    "edition": "Pós-edital · edição de 03/12/2026 · Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Arquivista do Conselho Federal de Enfermagem, graduados em Arquivologia, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 3990,
+    "stripePriceEnv": "STRIPE_PRICE_COFEN_ARQUIVISTA_2027",
+    "description": "Apostila digital para Arquivista (código 408) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.208 páginas com 2.356 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: fundamentos da arquivística (princípios, ciclo vital, funções arquivísticas, ética e estudos de usuários), políticas e legislação arquivística (Lei 8.159/1991, Decreto 4.073/2002, Decreto 12.939/2026, que criou o Siga e as novas regras das Comissões Permanentes de Avaliação, e a Lei 6.546/1978), diagnóstico, gestão de documentos e protocolo, classificação, avaliação, tabela de temporalidade, eliminação e microfilmagem (Lei 5.433/1968 e Decreto 1.799/1996), arranjo e descrição (ISAD(G), NOBRADE, ISAAR(CPF)), instrumentos de pesquisa, acesso à informação, LGPD nos arquivos e difusão, documentos digitais, SIGAD e e-ARQ Brasil, digitalização (Lei 12.682/2012 e Decreto 10.278/2020), assinaturas eletrônicas, preservação e curadoria digital (OAIS, RDC-Arq, Modelo Hipátia, Archivematica, AtoM e princípios FAIR) e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.208 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "2.356 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
+      "Legislação arquivística vigente: Lei 8.159/1991, Decreto 4.073/2002 e Decreto 12.939/2026 (Siga e CPAD)",
+      "Gestão de documentos, protocolo, classificação, avaliação, temporalidade e microfilmagem",
+      "Arranjo e descrição: ISAD(G), NOBRADE, ISAAR(CPF) e instrumentos de pesquisa",
+      "Documentos digitais: SIGAD, e-ARQ Brasil, digitalização (Decreto 10.278/2020) e assinaturas eletrônicas",
+      "Preservação digital: OAIS, RDC-Arq, Modelo Hipátia e curadoria digital",
+      "Discursiva com resposta-modelo; lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cofen-arquivista-2027/images/capa.png",
+      "pdfKey": "cofen-arquivista-2027/docs/apostila-cofen-arquivista-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Cofen_Arquivista.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Cofen Arquivista (revisão da véspera)",
+        "key": "cofen-arquivista-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Cofen_Arquivista.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "cofen-arquivista-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, matemática e noções de informática",
+          "key": "cofen-arquivista-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3",
+          "downloadName": "02-raciocinio-logico-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Noções de Direito Constitucional e Administrativo e a legislação específica do Sistema Cofen",
+          "key": "cofen-arquivista-2027/audio/pt-br-v1/03-direito-e-legislacao-especifica.mp3",
+          "downloadName": "03-direito-e-legislacao-especifica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Fundamentos da arquivística, políticas e legislação arquivística",
+          "key": "cofen-arquivista-2027/audio/pt-br-v1/04-fundamentos-e-legislacao-arquivistica.mp3",
+          "downloadName": "04-fundamentos-e-legislacao-arquivistica.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Gestão de documentos, protocolo, classificação, avaliação, temporalidade e microfilmagem",
+          "key": "cofen-arquivista-2027/audio/pt-br-v1/05-gestao-classificacao-e-avaliacao.mp3",
+          "downloadName": "05-gestao-classificacao-e-avaliacao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Arranjo, descrição, instrumentos de pesquisa, acesso à informação e difusão",
+          "key": "cofen-arquivista-2027/audio/pt-br-v1/06-arranjo-descricao-e-acesso.mp3",
+          "downloadName": "06-arranjo-descricao-e-acesso.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Documentos digitais, SIGAD, digitalização, preservação e curadoria digital",
+          "key": "cofen-arquivista-2027/audio/pt-br-v1/07-documentos-digitais-e-preservacao.mp3",
+          "downloadName": "07-documentos-digitais-e-preservacao.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Legislação e ética na Administração Pública e a prova discursiva",
+          "key": "cofen-arquivista-2027/audio/pt-br-v1/08-legislacao-etica-e-discursiva.mp3",
+          "downloadName": "08-legislacao-etica-e-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-28",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Concurso Público nº 1/2026 do Cofen (edital de 25/11/2026) — inscrições de 26/11/2026 a 11/01/2027; provas objetiva e discursiva em 28/02/2027, à tarde",
+      "sourceUrl": "https://www.quadrix.org.br/informacoes/3002/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Arquivista no Cofen e qual é o salário?",
+        "a": "O edital oferece 40 vagas para Arquivista (cargo 408): 1 vaga imediata de ampla concorrência e 39 de cadastro reserva (25 de ampla concorrência, 2 para pessoas com deficiência, 10 para pessoas negras, 1 para indígenas e 1 para quilombolas). A lotação é em Brasília/DF, com jornada de 40 horas semanais. O salário-base é de R$ 18.950,52, mais benefícios como auxílio-refeição, auxílio-alimentação, auxílio-saúde, auxílio-creche e auxílio-transporte. A contratação é pela CLT."
+      },
+      {
+        "q": "Quais são os requisitos para Arquivista do Cofen?",
+        "a": "Diploma de graduação de nível superior em Arquivologia, de instituição credenciada pelo MEC. Como a profissão não tem conselho de fiscalização, o edital não exige registro em conselho."
+      },
+      {
+        "q": "O que faz o Arquivista do Cofen?",
+        "a": "Pelo edital, gere e executa métodos arquivísticos para organizar e preservar o acervo, implanta e gere sistemas eletrônicos de gestão da informação (física, híbrida e nato-digital), propõe e gere projetos de gestão de arquivos, organiza, classifica, arquiva e dá acesso à informação, e propõe ações educativas e treinamentos."
+      },
+      {
+        "q": "Quando é a prova do Cofen e qual é a banca?",
+        "a": "A banca é o Instituto Quadrix. As inscrições vão de 26/11/2026 a 11/01/2027, até as 23h, com taxa de R$ 100,00. As provas objetiva e discursiva estão previstas para 28/02/2027, no turno da tarde, com duração total de 4 horas."
+      },
+      {
+        "q": "Como é a prova de Arquivista do Cofen?",
+        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é um texto de 20 a 30 linhas sobre os conhecimentos específicos, valendo 10 pontos, com aprovação a partir de 5; para Arquivista, são corrigidas 81 provas, respeitados os empates."
+      }
+    ],
+    "seoTitle": "Apostila Cofen 2027 Arquivista Quadrix | Trilha Aprova",
+    "seoDescription": "Apostila Cofen Arquivista (Quadrix): 2.356 itens Certo ou Errado, legislação arquivística, gestão, descrição, preservação digital e audiobook.",
+    "storefront": {
+      "badge": "COFEN 2027 • ARQUIVISTA • QUADRIX",
+      "cover3d": "/assets/capa-cofen-arquivista-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Cofen: Arquivista com salário de R$ 18.950,52. Legislação arquivística vigente, gestão de documentos, descrição, preservação digital e 2.356 itens Certo ou Errado",
+      "shortTag": "Cofen · Arquivista",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 + 2.116 itens comentados"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "Lei 8.159, Decretos 4.073 e 12.939 e resposta-modelo"
+        }
+      ],
+      "subheadline": "Arquivista · Graduação em Arquivologia · Banca Instituto Quadrix · Prova em 28/02/2027",
+      "comboCovers": [
+        "/assets/capa-cofen-arquivista-2027-simulados-3d.webp",
+        "/assets/capa-cofen-arquivista-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Conselho Federal de Enfermagem (Cofen), Brasília/DF",
+        "cargo": "Arquivista",
+        "salario": "R$ 18.950,52 + benefícios",
+        "vagas": "1 + 39 CR",
+        "taxa": "R$ 100,00",
+        "inscricoes": "26/11/2026 a 11/01/2027",
+        "requisito": "Graduação em Arquivologia",
+        "url": "https://www.quadrix.org.br/informacoes/3002/",
+        "paginas": 1208,
+        "questoes": 2356
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "cofen-enfermeiro-2027": {
     "slug": "cofen-enfermeiro-2027",
     "active": true,
