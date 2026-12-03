@@ -5407,6 +5407,165 @@
       "downsell": []
     }
   },
+  "cofen-contador-2027": {
+    "slug": "cofen-contador-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 410: Contador",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila Cofen 2027 Contador (Quadrix) + audiobook",
+    "shortName": "Cofen Contador",
+    "edition": "Pós-edital · edição de 03/12/2026 · Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Contador do Conselho Federal de Enfermagem, graduados em Ciências Contábeis com registro no CRC, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 3990,
+    "stripePriceEnv": "STRIPE_PRICE_COFEN_CONTADOR_2027",
+    "description": "Apostila digital para Contador (código 410) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.532 páginas com 2.962 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: orçamento público (Lei 4.320/1964, LRF, classificações da receita e da despesa, créditos adicionais, restos a pagar e o orçamento do Cofen), contabilidade aplicada ao setor público (sistemas, balanços e regimes contábeis), contabilidade geral e societária (Lei 6.404/1976 com as Leis 10.303/2001 e 11.941/2009, DFC, DMPL, DVA e CPCs), análise das demonstrações e relatórios gerenciais, auditoria e controle interno (papéis de trabalho, testes, revisão analítica, COSO e três linhas), tributos e retenções (CTN, Lei 10.833/2003, INSS, ISS, LC 123/2006, DCTFWeb e EFD-Reinf), folha de pagamento, provisões, encargos e eSocial, conselhos profissionais (anuidades da Lei 12.514/2011 e controle do TCU), conciliação contábil e bancária e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 7 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.532 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "2.962 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
+      "Orçamento público: Lei 4.320/1964, LRF, créditos adicionais, restos a pagar e orçamento do Cofen",
+      "Contabilidade geral e societária: Lei 6.404/1976, DFC, DMPL, DVA e CPCs",
+      "Análise das demonstrações: índices de liquidez, endividamento, rentabilidade e ciclos",
+      "Auditoria e controle interno; tributos, retenções, folha e eSocial",
+      "Conselhos profissionais: anuidades (Lei 12.514/2011), TCU e conciliação contábil",
+      "Discursiva com resposta-modelo; lei seca das normas do edital e audiobook em 7 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cofen-contador-2027/images/capa.png",
+      "pdfKey": "cofen-contador-2027/docs/apostila-cofen-contador-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Cofen_Contador.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Cofen Contador (revisão da véspera)",
+        "key": "cofen-contador-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Cofen_Contador.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "cofen-contador-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, matemática e noções de informática",
+          "key": "cofen-contador-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3",
+          "downloadName": "02-raciocinio-logico-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Noções de Direito Constitucional e Administrativo e a legislação específica do Sistema Cofen",
+          "key": "cofen-contador-2027/audio/pt-br-v1/03-direito-e-legislacao-especifica.mp3",
+          "downloadName": "03-direito-e-legislacao-especifica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Orçamento público e contabilidade aplicada ao setor público",
+          "key": "cofen-contador-2027/audio/pt-br-v1/04-orcamento-e-contabilidade-publica.mp3",
+          "downloadName": "04-orcamento-e-contabilidade-publica.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Contabilidade geral e societária, análise das demonstrações e relatórios",
+          "key": "cofen-contador-2027/audio/pt-br-v1/05-contabilidade-geral-e-analise.mp3",
+          "downloadName": "05-contabilidade-geral-e-analise.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Auditoria e controle interno, tributos, retenções e folha de pagamento",
+          "key": "cofen-contador-2027/audio/pt-br-v1/06-auditoria-tributos-e-folha.mp3",
+          "downloadName": "06-auditoria-tributos-e-folha.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Conselhos profissionais e conciliação, legislação e ética e a prova discursiva",
+          "key": "cofen-contador-2027/audio/pt-br-v1/07-conselhos-etica-e-discursiva.mp3",
+          "downloadName": "07-conselhos-etica-e-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-28",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Concurso Público nº 1/2026 do Cofen (edital de 25/11/2026) — inscrições de 26/11/2026 a 11/01/2027; provas objetiva e discursiva em 28/02/2027, à tarde",
+      "sourceUrl": "https://www.quadrix.org.br/informacoes/3002/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Contador no Cofen e qual é o salário?",
+        "a": "O edital oferece 30 vagas de cadastro reserva para Contador (cargo 410): 18 de ampla concorrência, 2 para pessoas com deficiência, 8 para pessoas negras, 1 para indígenas e 1 para quilombolas; não há vaga imediata. A lotação é em Brasília/DF, com jornada de 40 horas semanais. O salário-base é de R$ 18.950,52, mais benefícios como auxílio-refeição, auxílio-alimentação, auxílio-saúde, auxílio-creche e auxílio-transporte. A contratação é pela CLT."
+      },
+      {
+        "q": "Quais são os requisitos para Contador do Cofen?",
+        "a": "Diploma de graduação de nível superior em Ciências Contábeis, reconhecido pelo MEC, e registro ativo no Conselho Regional de Contabilidade (CRC)."
+      },
+      {
+        "q": "O que faz o Contador do Cofen?",
+        "a": "Pelo edital, analisa e emite pareceres e relatórios em processos de pagamento, convênios e prestação de contas, realiza auditoria nos Conselhos Regionais, propõe normas de procedimentos e controles internos, supervisiona a contabilidade financeira e patrimonial, escritura livros contábeis, elabora o orçamento, classifica receita e despesa públicas, acompanha a conciliação bancária e participa da elaboração e análise de balanços e balancetes."
+      },
+      {
+        "q": "Quando é a prova do Cofen e qual é a banca?",
+        "a": "A banca é o Instituto Quadrix. As inscrições vão de 26/11/2026 a 11/01/2027, até as 23h, com taxa de R$ 100,00. As provas objetiva e discursiva estão previstas para 28/02/2027, no turno da tarde, com duração total de 4 horas."
+      },
+      {
+        "q": "Como é a prova de Contador do Cofen?",
+        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é um texto de 20 a 30 linhas sobre os conhecimentos específicos, valendo 10 pontos, com aprovação a partir de 5; para Contador, são corrigidas 60 provas, respeitados os empates."
+      }
+    ],
+    "seoTitle": "Apostila Cofen 2027 Contador Quadrix | Trilha Aprova",
+    "seoDescription": "Apostila Cofen Contador (Quadrix): 2.962 itens Certo ou Errado, orçamento, contabilidade pública e geral, auditoria, tributos e audiobook.",
+    "storefront": {
+      "badge": "COFEN 2027 • CONTADOR • QUADRIX",
+      "cover3d": "/assets/capa-cofen-contador-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Cofen: Contador com salário de R$ 18.950,52. Orçamento, contabilidade pública e geral, auditoria, tributos e 2.962 itens Certo ou Errado",
+      "shortTag": "Cofen · Contador",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 + 2.722 itens comentados"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "Lei 4.320, LRF, Lei 6.404 e resposta-modelo"
+        }
+      ],
+      "subheadline": "Contador · Ciências Contábeis + CRC · Banca Instituto Quadrix · Prova em 28/02/2027",
+      "comboCovers": [
+        "/assets/capa-cofen-contador-2027-simulados-3d.webp",
+        "/assets/capa-cofen-contador-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Conselho Federal de Enfermagem (Cofen), Brasília/DF",
+        "cargo": "Contador",
+        "salario": "R$ 18.950,52 + benefícios",
+        "vagas": "30 CR",
+        "taxa": "R$ 100,00",
+        "inscricoes": "26/11/2026 a 11/01/2027",
+        "requisito": "Graduação em Ciências Contábeis e registro no CRC",
+        "url": "https://www.quadrix.org.br/informacoes/3002/",
+        "paginas": 1532,
+        "questoes": 2962
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "cofen-enfermeiro-2027": {
     "slug": "cofen-enfermeiro-2027",
     "active": true,
