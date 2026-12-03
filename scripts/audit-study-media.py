@@ -122,6 +122,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1200,
         'topics': ['cofen', 'analista de sistemas', 'gabarito', 'simulado', 'bpmn'],
     },
+    'cofen-contador-2027': {
+        'pages': 1532,
+        'topics': ['cofen', 'contador', 'gabarito', 'simulado', 'lei nº 4.320/1964'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 828,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
