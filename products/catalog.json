@@ -5422,7 +5422,7 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_CONTADOR_2027",
-    "description": "Apostila digital para Contador (código 410) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.532 páginas com 2.962 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: orçamento público (Lei 4.320/1964, LRF, classificações da receita e da despesa, créditos adicionais, restos a pagar e o orçamento do Cofen), contabilidade aplicada ao setor público (sistemas, balanços e regimes contábeis), contabilidade geral e societária (Lei 6.404/1976 com as Leis 10.303/2001 e 11.941/2009, DFC, DMPL, DVA e CPCs), análise das demonstrações e relatórios gerenciais, auditoria e controle interno (papéis de trabalho, testes, revisão analítica, COSO e três linhas), tributos e retenções (CTN, Lei 10.833/2003, INSS, ISS, LC 123/2006, DCTFWeb e EFD-Reinf), folha de pagamento, provisões, encargos e eSocial, conselhos profissionais (anuidades da Lei 12.514/2011 e controle do TCU), conciliação contábil e bancária e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 7 capítulos + resumo narrado.",
+    "description": "Apostila digital para Contador (código 410) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.532 páginas com 2.962 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: orçamento público (Lei 4.320/1964, LRF, classificações da receita e da despesa, créditos adicionais, restos a pagar e o orçamento do Cofen), contabilidade aplicada ao setor público (sistemas, balanços e regimes contábeis), contabilidade geral e societária (Lei 6.404/1976 com as Leis 10.303/2001 e 11.941/2009, DFC, DMPL, DVA e CPCs), análise das demonstrações e relatórios gerenciais, auditoria e controle interno (papéis de trabalho, testes, revisão analítica, COSO e três linhas), tributos e retenções (CTN, Lei 10.833/2003, INSS, ISS, LC 123/2006, DCTFWeb e EFD-Reinf), folha de pagamento, provisões, encargos e eSocial, conselhos profissionais (anuidades da Lei 12.514/2011 e controle do TCU), conciliação contábil e bancária e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
       "PDF único com 1.532 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.962 itens Certo ou Errado comentados, no formato da prova",
@@ -5432,7 +5432,7 @@
       "Análise das demonstrações: índices de liquidez, endividamento, rentabilidade e ciclos",
       "Auditoria e controle interno; tributos, retenções, folha e eSocial",
       "Conselhos profissionais: anuidades (Lei 12.514/2011), TCU e conciliação contábil",
-      "Discursiva com resposta-modelo; lei seca das normas do edital e audiobook em 7 capítulos + resumo",
+      "Discursiva com resposta-modelo; lei seca das normas do edital e audiobook em 8 capítulos + resumo",
       "Pagamento único — sem assinatura"
     ],
     "assets": {
@@ -5472,21 +5472,27 @@
         },
         {
           "id": "c5",
-          "title": "Contabilidade geral e societária, análise das demonstrações e relatórios",
-          "key": "cofen-contador-2027/audio/pt-br-v1/05-contabilidade-geral-e-analise.mp3",
-          "downloadName": "05-contabilidade-geral-e-analise.mp3"
+          "title": "Contabilidade geral e societária: patrimônio, registros, mercadorias, demonstrações contábeis, IFRS e CPC",
+          "key": "cofen-contador-2027/audio/pt-br-v1/05-contabilidade-geral-e-societaria.mp3",
+          "downloadName": "05-contabilidade-geral-e-societaria.mp3"
         },
         {
           "id": "c6",
-          "title": "Auditoria e controle interno, tributos, retenções e folha de pagamento",
-          "key": "cofen-contador-2027/audio/pt-br-v1/06-auditoria-tributos-e-folha.mp3",
-          "downloadName": "06-auditoria-tributos-e-folha.mp3"
+          "title": "Análise das demonstrações, relatórios contábeis e auditoria e controle interno",
+          "key": "cofen-contador-2027/audio/pt-br-v1/06-analise-relatorios-e-auditoria.mp3",
+          "downloadName": "06-analise-relatorios-e-auditoria.mp3"
         },
         {
           "id": "c7",
-          "title": "Conselhos profissionais e conciliação, legislação e ética e a prova discursiva",
-          "key": "cofen-contador-2027/audio/pt-br-v1/07-conselhos-etica-e-discursiva.mp3",
-          "downloadName": "07-conselhos-etica-e-discursiva.mp3"
+          "title": "Tributos, retenções, folha de pagamento e eSocial; contabilidade nos conselhos profissionais e conciliação",
+          "key": "cofen-contador-2027/audio/pt-br-v1/07-tributos-folha-e-conselhos.mp3",
+          "downloadName": "07-tributos-folha-e-conselhos.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Legislação e ética na Administração Pública e a prova discursiva",
+          "key": "cofen-contador-2027/audio/pt-br-v1/08-legislacao-etica-e-discursiva.mp3",
+          "downloadName": "08-legislacao-etica-e-discursiva.mp3"
         }
       ]
     },
