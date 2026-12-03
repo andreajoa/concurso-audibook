@@ -5077,6 +5077,171 @@
       "downsell": []
     }
   },
+  "cofen-analista-de-tic-2027": {
+    "slug": "cofen-analista-de-tic-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 407: Analista de Tecnologia da Informação e Comunicação",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila Cofen 2027 Analista de TIC (Quadrix) + audiobook",
+    "shortName": "Cofen Analista de TIC",
+    "edition": "Pós-edital · edição de 03/12/2026 · Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Analista de Tecnologia da Informação e Comunicação do Conselho Federal de Enfermagem, nível superior em TI, Sistemas de Informação, Ciência ou Engenharia da Computação, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 3990,
+    "stripePriceEnv": "STRIPE_PRICE_COFEN_ANALISTA_TIC_2027",
+    "description": "Apostila digital para Analista de Tecnologia da Informação e Comunicação (código 407) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.170 páginas com 2.302 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Língua Inglesa (leitura de textos técnicos, vocabulário de TI, manuais e gramática para compreensão). Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: fundamentos de computação (arquitetura, sistemas operacionais Windows e Linux, nuvem), redes (OSI, TCP/IP, IPv4 e IPv6, protocolos, VPN), segurança da informação (criptografia, certificação digital ICP-Brasil, Lei 14.063/2020, backup, ISO/IEC 27001 e 27002), banco de dados e SQL, engenharia de software (Scrum, Kanban, UML e testes), governança e gestão de TI e de TIC (ITIL 4, COBIT 2019, SLA, indicadores e PDTIC), políticas, riscos, controles e auditoria de TIC, contratações de TIC (Lei 14.133/2021 e IN SGD/ME 94/2022), gestão e fiscalização de contratos, infraestrutura e legislação e ética. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.170 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "2.302 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
+      "Língua Inglesa para TI: textos técnicos, vocabulário, manuais e gramática",
+      "Redes, segurança da informação, ISO/IEC 27001 e 27002 e certificação digital",
+      "Banco de dados e SQL, engenharia de software, Scrum, Kanban e UML",
+      "ITIL 4, COBIT 2019, SLA, indicadores, riscos e auditoria de TIC",
+      "Contratações de TIC: IN SGD/ME 94/2022, Lei 14.133 e fiscalização de contratos",
+      "Discursiva com resposta-modelo; lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cofen-analista-de-tic-2027/images/capa.png",
+      "pdfKey": "cofen-analista-de-tic-2027/docs/apostila-cofen-analista-de-tic-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Cofen_Analista_de_TIC.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Cofen Analista de TIC (revisão da véspera)",
+        "key": "cofen-analista-de-tic-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Cofen_Analista_de_TIC.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "cofen-analista-de-tic-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, matemática e Língua Inglesa",
+          "key": "cofen-analista-de-tic-2027/audio/pt-br-v1/02-raciocinio-logico-e-lingua-inglesa.mp3",
+          "downloadName": "02-raciocinio-logico-e-lingua-inglesa.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Noções de Direito Constitucional e Administrativo e a legislação específica do Sistema Cofen",
+          "key": "cofen-analista-de-tic-2027/audio/pt-br-v1/03-direito-e-legislacao-especifica.mp3",
+          "downloadName": "03-direito-e-legislacao-especifica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Fundamentos de computação, sistemas operacionais, nuvem e redes de computadores",
+          "key": "cofen-analista-de-tic-2027/audio/pt-br-v1/04-fundamentos-de-computacao-e-redes.mp3",
+          "downloadName": "04-fundamentos-de-computacao-e-redes.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Segurança da informação e banco de dados",
+          "key": "cofen-analista-de-tic-2027/audio/pt-br-v1/05-seguranca-da-informacao-e-banco-de-dados.mp3",
+          "downloadName": "05-seguranca-da-informacao-e-banco-de-dados.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Engenharia de software e governança e gestão de TI e de TIC",
+          "key": "cofen-analista-de-tic-2027/audio/pt-br-v1/06-engenharia-de-software-e-governanca.mp3",
+          "downloadName": "06-engenharia-de-software-e-governanca.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Políticas, riscos, auditoria, contratações de TIC e infraestrutura",
+          "key": "cofen-analista-de-tic-2027/audio/pt-br-v1/07-auditoria-contratacoes-e-infraestrutura.mp3",
+          "downloadName": "07-auditoria-contratacoes-e-infraestrutura.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Legislação e ética na Administração Pública e a prova discursiva",
+          "key": "cofen-analista-de-tic-2027/audio/pt-br-v1/08-legislacao-etica-e-discursiva.mp3",
+          "downloadName": "08-legislacao-etica-e-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-28",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Concurso Público nº 1/2026 do Cofen (edital de 25/11/2026) — inscrições de 26/11/2026 a 11/01/2027; provas objetiva e discursiva em 28/02/2027, à tarde",
+      "sourceUrl": "https://www.quadrix.org.br/informacoes/3002/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Analista de TIC no Cofen e qual é o salário?",
+        "a": "O edital oferece 1 vaga imediata de ampla concorrência e 39 de cadastro reserva para Analista de Tecnologia da Informação e Comunicação (cargo 407): 25 de ampla concorrência, 2 para pessoas com deficiência, 10 para pessoas negras, 1 para indígenas e 1 para quilombolas, num total de 40 oportunidades. A lotação é em Brasília/DF, com jornada de 40 horas semanais e salário-base de R$ 18.950,52, mais benefícios como auxílio-refeição, auxílio-alimentação, auxílio-saúde, auxílio-creche e auxílio-transporte. A contratação é pela CLT."
+      },
+      {
+        "q": "Quais são os requisitos para Analista de TIC do Cofen?",
+        "a": "Diploma de graduação de nível superior em Tecnologia da Informação, Sistemas de Informação, Engenharia de Sistemas, Ciência da Computação e/ou Engenharia da Computação, de instituição credenciada pelo MEC."
+      },
+      {
+        "q": "O que faz o Analista de TIC do Cofen?",
+        "a": "Pelo edital, propõe e mantém normas e padrões da área, elabora relatórios técnicos e indicadores, supervisiona ações e processos de TIC, presta suporte técnico ao Sistema Cofen/Conselhos Regionais, emite pareceres e responde demandas, inclusive da Ouvidoria, aplica políticas de segurança da informação, auditorias e gestão de riscos, participa de contratações e atua na gestão e fiscalização de contratos, além de apoiar a infraestrutura tecnológica e a preservação das informações."
+      },
+      {
+        "q": "Quando é a prova do Cofen e qual é a banca?",
+        "a": "A banca é o Instituto Quadrix. As inscrições vão de 26/11/2026 a 11/01/2027, até as 23h, com taxa de R$ 100,00. As provas objetiva e discursiva estão previstas para 28/02/2027, no turno da tarde, com duração total de 4 horas."
+      },
+      {
+        "q": "Como é a prova de Analista de TIC do Cofen?",
+        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (Língua Portuguesa, Raciocínio Lógico e Matemática e Língua Inglesa, mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é um texto de 20 a 30 linhas sobre os conhecimentos específicos, valendo 10 pontos, com aprovação a partir de 5; para Analista de TIC, são corrigidas 81 provas, respeitados os empates."
+      }
+    ],
+    "seoTitle": "Apostila Cofen 2027 Analista de TIC Quadrix | Trilha Aprova",
+    "seoDescription": "Apostila Cofen Analista de TIC (Quadrix): 2.302 itens Certo ou Errado, redes, segurança, ITIL, COBIT, contratos de TIC, inglês e audiobook.",
+    "storefront": {
+      "badge": "COFEN 2027 • ANALISTA DE TIC • QUADRIX",
+      "cover3d": "/assets/capa-cofen-analista-de-tic-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Cofen: Analista de TIC com salário de R$ 18.950,52 para formados em TI. Redes, segurança, governança, contratos de TIC, inglês e 2.302 itens Certo ou Errado",
+      "shortTag": "Cofen · Analista de TIC",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 + 2.062 itens comentados"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "Lei 14.133, Lei 14.063, LGPD e resposta-modelo"
+        }
+      ],
+      "subheadline": "Analista de Tecnologia da Informação e Comunicação · Banca Instituto Quadrix · Prova em 28/02/2027",
+      "comboCovers": [
+        "/assets/capa-cofen-analista-de-tic-2027-simulados-3d.webp",
+        "/assets/capa-cofen-analista-de-tic-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Conselho Federal de Enfermagem (Cofen), Brasília/DF",
+        "cargo": "Analista de Tecnologia da Informação e Comunicação",
+        "salario": "R$ 18.950,52 + benefícios",
+        "vagas": "1 + 39 CR",
+        "taxa": "R$ 100,00",
+        "inscricoes": "26/11/2026 a 11/01/2027",
+        "requisito": "Graduação em TI, Sistemas de Informação ou Computação",
+        "url": "https://www.quadrix.org.br/informacoes/3002/",
+        "paginas": 1170,
+        "questoes": 2302
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "cofen-enfermeiro-2027": {
     "slug": "cofen-enfermeiro-2027",
     "active": true,
