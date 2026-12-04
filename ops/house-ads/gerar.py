@@ -66,7 +66,7 @@ ADS = [
         "steps": [("01", "REGISTRE O ERRO", "Questão, matéria e o motivo"),
                   ("02", "REVISÃO AGENDADA", "A questão volta no dia certo"),
                   ("03", "ACHE O PADRÃO", "Conteúdo ou leitura do enunciado?")],
-        "big": "GRÁTIS NO SEU APARELHO", "price": "EM TODOS OS APARELHOS NO TRILHA PLUS · R$ 24,90/MÊS",
+        "big": "GRÁTIS NO SEU APARELHO", "price": "EM TODOS OS APARELHOS NO TRILHA PLUS · R$\u00a024,90/MÊS",
         "bullets": ["Revisão agendada", "Funciona no celular", "Salvo no navegador"],
         "cta": "ABRIR O CADERNO →", "url": "concursotrilhaaprova.online/ferramentas/caderno-de-erros",
     },
@@ -146,7 +146,7 @@ def page(ad: dict, w: int, h: int) -> str:
         f'<div class="step" id="st{i}"><div class="badge mono">{E(c)}</div><div><div class="st-t grav">{E(t)}</div>'
         f'<div class="st-d">{E(d)}</div></div></div>' for i, (c, t, d) in enumerate(ad["steps"]))
     bullets = "".join(f'<span class="pill mono" id="bp{i}">✓ {E(b)}</span>' for i, b in enumerate(ad["bullets"]))
-    big_size = (60 if len(ad["big"]) > 14 else 92) if v else (54 if len(ad["big"]) > 14 else 84)
+    big_size = (60 if len(ad["big"]) > 10 else 92) if v else (54 if len(ad["big"]) > 14 else 84)
     # geometria por formato
     if v:
         hook_box = "left:44px;right:44px;bottom:70px"
