@@ -35,6 +35,7 @@ def materia(m):
     if len(m2) >= 4: m = m2
     m3 = re.sub(r'^(B[áa]sicos|Gerais|Espec[íi]ficos|Comuns)\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇa-z])(?!(Avan[çc]ados|e\b))', '', m, flags=re.I)
     if len(m3) >= 4 and m3 != m: m = m3
+    if re.fullmatch(r'(B[áa]sicos|Gerais|Espec[íi]ficos|Especializados|Pedag[óo]gicos)', m, flags=re.I): m = 'Conhecimentos ' + m
     m = re.sub(r'(?i)racioc[íi]nio l[óo]gico[- ]+matem[áa]tico', 'Raciocínio Lógico-Matemático', m)
     if not m: return 'Geral'
     pal = []
