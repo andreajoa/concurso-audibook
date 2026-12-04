@@ -225,6 +225,15 @@ def casa_gabarito(cargo_rod, nome_arq, gabs, nq):
     N = max(1, len(nomes))
     peso = lambda w: math.log(1 + N / df.get(w, 0.5))
     soma = lambda s: sum(peso(w) for w in s)
+    # palavra que só um gabarito tem (Medicina, Biblioteconomia...) decide, se o nº de questões bate
+    unicas = [w for w in alvo if df.get(w) == 1]
+    donos = {}
+    for (cargo, tipo, g, origem) in gabs:
+        if tipo == 1 and len(g) == nq and any(w in tokens(cargo) for w in unicas):
+            donos[cargo] = g
+    if len(donos) == 1:
+        cargo, g = next(iter(donos.items()))
+        return (cargo, g), 9.0
     cand = []
     for (cargo, tipo, g, origem) in gabs:
         if tipo != 1 or len(g) != nq:
