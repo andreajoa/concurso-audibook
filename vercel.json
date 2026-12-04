@@ -28,6 +28,10 @@
     {
       "source": "/api/corretor",
       "destination": "/api/forms?op=corretor"
+    },
+    {
+      "source": "/api/metric",
+      "destination": "/api/track?op=metric"
     }
   ],
   "functions": {

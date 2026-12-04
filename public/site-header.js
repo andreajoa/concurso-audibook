@@ -132,3 +132,14 @@
     card.setAttribute('data-card-asset', arquivo);
   });
 })();
+
+/* Métricas de uso das ferramentas e dos anúncios do portal (04/12/2026):
+   carregadas daqui para valer em toda página que usa o cabeçalho, sem editar
+   cada uma. O próprio arquivo só envia com o consentimento de cookies. */
+(function () {
+  if (document.querySelector('script[src^="/trilha-metric.js"]')) return;
+  var s = document.createElement('script');
+  s.src = '/trilha-metric.js?v=20261204';
+  s.defer = true;
+  document.head.appendChild(s);
+})();
