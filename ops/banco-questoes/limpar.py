@@ -51,3 +51,17 @@ mats = collections.Counter()
 for c in novos: mats.update(c['materias'])
 print('FINAL', sum(c['total'] for c in novos), 'questões em', len(novos), 'provas de', len({c['concurso_slug'] for c in novos}), 'concursos')
 print('materias', len(mats), mats.most_common(25))
+
+# metadados públicos (sem questões) para as páginas de SEO: concurso, ano, cargos, matérias e totais
+import os
+meta = collections.defaultdict(lambda: {'cargos': {}, 'materias': collections.Counter(), 'total': 0})
+for c in novos:
+    m = meta[c['concurso_slug']]
+    m.update({'banca': c['banca'], 'concurso': c['concurso'], 'ano': c['ano'], 'slug': c['concurso_slug']})
+    m['cargos'][c['cargo']] = m['cargos'].get(c['cargo'], 0) + c['total']
+    m['materias'].update(c['materias']); m['total'] += c['total']
+os.makedirs('saida', exist_ok=True)
+json.dump({'atualizado_em': P.HOJE, 'total': sum(c['total'] for c in novos),
+           'concursos': sorted([{**v, 'materias': dict(v['materias'])} for v in meta.values()], key=lambda x: (-(x['ano'] or 0), x['concurso']))},
+          open('saida/banco-meta.json', 'w'), ensure_ascii=False, indent=1)
+print('meta', len(meta), 'concursos')

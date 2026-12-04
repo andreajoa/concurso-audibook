@@ -151,6 +151,7 @@ def ler_caderno(pdf):
     qs, cur, esperado, materia = [], None, 1, ''
     apoio, apoio_escopo, alt = None, None, None
     fora = []   # texto fora de questão acumulado (texto de apoio)
+    titulo_aberto = False
 
     def fecha_fora():
         nonlocal apoio, apoio_escopo, fora
@@ -176,14 +177,16 @@ def ler_caderno(pdf):
             cur = {'num': esperado, 'materia': materia, 'enunciado': '', 'alts': {}, 'imagem': False, 'apoio': None}
             if apoio and (apoio_escopo is None or esperado in apoio_escopo):
                 cur['apoio'] = apoio
-            esperado += 1; alt = None
+            esperado += 1; alt = None; titulo_aberto = False
             continue
         if tam >= base + 1.5 and tipo == 'b' and len(txt) <= 70 and not re.match(r'^\(?[A-E]\)', txt):
             # título de matéria
             fecha_fora()
             if cur:
                 qs.append(cur); cur = None
-            materia = txt; apoio = None; apoio_escopo = None
+            # título quebrado em duas linhas ("Conhecimentos Específicos" / "Avançados") vira um só
+            materia = (materia + ' ' + txt) if titulo_aberto else txt
+            titulo_aberto = True; apoio = None; apoio_escopo = None
             continue
         m = re.match(r'^\(([A-E])\)\s*(.*)$', txt)
         if m and cur is not None and not fora:
