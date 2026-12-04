@@ -312,10 +312,10 @@ Cobertura: 97 apostilas para concursos nacionais e estaduais (São Paulo (SP), G
 - [Questões de Raciocínio Lógico-matemático](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico-matematico): 1.676 questões de provas oficiais.
 - [Questões de Atualidades](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/atualidades): 706 questões de provas oficiais.
 - [Questões de Raciocínio Lógico](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico): 705 questões de provas oficiais.
+- [Questões de Noções de Direito](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito): 694 questões de provas oficiais.
 - [Questões de Noções de Informática](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-informatica): 679 questões de provas oficiais.
 - [Questões de Língua Inglesa](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/lingua-inglesa): 644 questões de provas oficiais.
-- [Questões de Noções de Direito](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito): 554 questões de provas oficiais.
-- [Questões de Legislação Institucional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-institucional): 477 questões de provas oficiais.
+- [Questões de Legislação Institucional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-institucional): 507 questões de provas oficiais.
 - [Questões de Direito Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-administrativo): 410 questões de provas oficiais.
 - [Questões de Políticas Públicas de Saúde e Educação](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/politicas-publicas-de-saude-e-educacao): 390 questões de provas oficiais.
 - [Questões de Legislação Educacional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-educacional): 376 questões de provas oficiais.
@@ -336,7 +336,6 @@ Cobertura: 97 apostilas para concursos nacionais e estaduais (São Paulo (SP), G
 - [Questões de Administração Pública, Gestão e Fiscalização de Contratos](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/administracao-publica-gestao-e-fiscalizacao-de-contratos): 153 questões de provas oficiais.
 - [Questões de Direito Processual Civil](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-processual-civil): 147 questões de provas oficiais.
 - [Questões de Administração Financeira e Orçamentária](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/administracao-financeira-e-orcamentaria): 141 questões de provas oficiais.
-- [Questões de Básicos Noções de Direito](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/basicos-nocoes-de-direito): 140 questões de provas oficiais.
 - [Questões de Legislação Específica Sobre Saneamento](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-especifica-sobre-saneamento): 140 questões de provas oficiais.
 - [Questões de Legislação Ebserh](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-ebserh): 130 questões de provas oficiais.
 - [Questões de Administração Pública](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/administracao-publica): 122 questões de provas oficiais.
