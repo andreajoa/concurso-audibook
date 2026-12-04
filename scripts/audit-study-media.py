@@ -138,6 +138,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1417,
         'topics': ['cofen', 'analista de pessoal', 'gabarito', 'simulado', 'lei nº 7.418/1985'],
     },
+    'cofen-analista-de-suporte-tecnico-2027': {
+        'pages': 1188,
+        'topics': ['cofen', 'analista de suporte técnico', 'gabarito', 'simulado', 'service desk'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 828,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
