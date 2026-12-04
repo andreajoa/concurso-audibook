@@ -5902,6 +5902,171 @@
       "downsell": []
     }
   },
+  "cofen-analista-de-gestao-de-pessoas-2027": {
+    "slug": "cofen-analista-de-gestao-de-pessoas-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista de Gestão de Pessoas",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila Cofen 2027 Analista de Gestão de Pessoas (Quadrix) + audiobook",
+    "shortName": "Cofen Analista de Gestão de Pessoas",
+    "edition": "Pós-edital · edição de 03/12/2026 · Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Analista de Gestão de Pessoas do Conselho Federal de Enfermagem, graduados em Administração, Pedagogia, Psicologia ou Recursos Humanos, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 3990,
+    "stripePriceEnv": "STRIPE_PRICE_COFEN_ANALISTA_GESTAO_PESSOAS_2027",
+    "description": "Apostila digital para Analista de Gestão de Pessoas (código 402) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.354 páginas com 2.568 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: Administração Geral (planejamento, projetos, processos, qualidade e indicadores) e Administração Pública, fundamentos e gestão estratégica de pessoas (modelos, indicadores de turnover e absenteísmo, competências), recrutamento e seleção, cargos e salários, avaliação de desempenho, treinamento e desenvolvimento (Kirkpatrick, andragogia, educação corporativa), desenvolvimento organizacional, cultura, clima, motivação e liderança, administração de pessoal (contrato de trabalho, eSocial, folha de pagamento, férias, 13º, jornada com a EC 141/2026, ponto eletrônico, licenças e a nova licença-paternidade da Lei 15.371/2026), sistemas de informação em RH, qualidade de vida no trabalho, NRs e riscos psicossociais (NR-1), relações sindicais e negociação coletiva, Reforma Trabalhista, terceirização e trabalho temporário (Lei 6.019/1974), teletrabalho, inclusão da pessoa com deficiência (Lei 8.213/1991 e LBI), igualdade salarial (Lei 14.611/2023), Emprega + Mulheres (Lei 14.457/2022), estágio (Lei 11.788/2008), LGPD no RH e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.354 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "2.568 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
+      "Jornada já com a EC 141/2026 (42 h em 16/12/2026, 40 h em 16/12/2027) e licença-paternidade da Lei 15.371/2026",
+      "Recrutamento, seleção, cargos e salários, avaliação de desempenho e treinamento e desenvolvimento",
+      "Administração de pessoal: eSocial, folha, férias, 13º, ponto eletrônico (Portaria 671) e licenças",
+      "QVT, NR-1 e riscos psicossociais, relações sindicais e negociação coletiva",
+      "Lei seca: CLT, Lei 6.019, Lei 14.611, Lei 14.457, Lei 8.213 (art. 93), LBI e Lei do Estágio",
+      "Discursiva com resposta-modelo; lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cofen-analista-de-gestao-de-pessoas-2027/images/capa.png",
+      "pdfKey": "cofen-analista-de-gestao-de-pessoas-2027/docs/apostila-cofen-analista-de-gestao-de-pessoas-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Cofen_Analista_Gestao_de_Pessoas.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Cofen Analista de Gestão de Pessoas (revisão da véspera)",
+        "key": "cofen-analista-de-gestao-de-pessoas-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Cofen_Analista_Gestao_de_Pessoas.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "cofen-analista-de-gestao-de-pessoas-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, matemática e noções de informática",
+          "key": "cofen-analista-de-gestao-de-pessoas-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3",
+          "downloadName": "02-raciocinio-logico-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Noções de Direito Constitucional e Administrativo e a legislação específica do Sistema Cofen",
+          "key": "cofen-analista-de-gestao-de-pessoas-2027/audio/pt-br-v1/03-direito-e-legislacao-especifica.mp3",
+          "downloadName": "03-direito-e-legislacao-especifica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Administração Geral e Administração Pública",
+          "key": "cofen-analista-de-gestao-de-pessoas-2027/audio/pt-br-v1/04-administracao-geral-e-publica.mp3",
+          "downloadName": "04-administracao-geral-e-publica.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Fundamentos, gestão estratégica e processos de gestão de pessoas",
+          "key": "cofen-analista-de-gestao-de-pessoas-2027/audio/pt-br-v1/05-fundamentos-e-processos-de-gestao-de-pessoas.mp3",
+          "downloadName": "05-fundamentos-e-processos-de-gestao-de-pessoas.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Administração de pessoal: contratos, folha, jornada, licenças e sistemas de RH",
+          "key": "cofen-analista-de-gestao-de-pessoas-2027/audio/pt-br-v1/06-administracao-de-pessoal.mp3",
+          "downloadName": "06-administracao-de-pessoal.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Qualidade de vida, relações do trabalho e legislação aplicada ao RH",
+          "key": "cofen-analista-de-gestao-de-pessoas-2027/audio/pt-br-v1/07-qualidade-de-vida-relacoes-e-legislacao.mp3",
+          "downloadName": "07-qualidade-de-vida-relacoes-e-legislacao.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Legislação e ética na Administração Pública e a prova discursiva",
+          "key": "cofen-analista-de-gestao-de-pessoas-2027/audio/pt-br-v1/08-legislacao-etica-e-discursiva.mp3",
+          "downloadName": "08-legislacao-etica-e-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-28",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Concurso Público nº 1/2026 do Cofen (edital de 25/11/2026) — inscrições de 26/11/2026 a 11/01/2027; provas objetiva e discursiva em 28/02/2027, à tarde",
+      "sourceUrl": "https://www.quadrix.org.br/informacoes/3002/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Analista de Gestão de Pessoas no Cofen e qual é o salário?",
+        "a": "O edital oferece 30 vagas de cadastro reserva para Analista de Gestão de Pessoas (cargo 402): 18 de ampla concorrência, 2 para pessoas com deficiência, 8 para pessoas negras, 1 para indígenas e 1 para quilombolas. Não há vaga imediata; as vagas que surgirem na validade do concurso são providas pela lista. A lotação é em Brasília/DF, com jornada de 40 horas semanais. O salário-base é de R$ 18.950,52, mais benefícios como auxílio-refeição, auxílio-alimentação, auxílio-saúde, auxílio-creche e auxílio-transporte. A contratação é pela CLT."
+      },
+      {
+        "q": "Quais são os requisitos para Analista de Gestão de Pessoas do Cofen?",
+        "a": "Diploma de graduação de nível superior em Administração, Pedagogia, Psicologia e/ou Recursos Humanos, de instituição credenciada pelo MEC, e registro ativo no CRA (formados em Administração ou Recursos Humanos) ou no CRP (formados em Psicologia)."
+      },
+      {
+        "q": "O que faz o Analista de Gestão de Pessoas do Cofen?",
+        "a": "Pelo edital, elabora projetos de benefícios e programas de treinamento, levanta necessidades de pessoal, cria e mantém o programa de avaliação de desempenho e o plano de cargos e salários, padroniza políticas de RH no Sistema Cofen/Conselhos Regionais, atende demandas de empregados, faz entrevistas de seleção de estagiários e colabora nas negociações e na proposta de acordo coletivo de trabalho."
+      },
+      {
+        "q": "Quando é a prova do Cofen e qual é a banca?",
+        "a": "A banca é o Instituto Quadrix. As inscrições vão de 26/11/2026 a 11/01/2027, até as 23h, com taxa de R$ 100,00. As provas objetiva e discursiva estão previstas para 28/02/2027, no turno da tarde, com duração total de 4 horas."
+      },
+      {
+        "q": "Como é a prova de Analista de Gestão de Pessoas do Cofen?",
+        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é um texto de 20 a 30 linhas sobre os conhecimentos específicos, valendo 10 pontos, com aprovação a partir de 5; para este cargo, são corrigidas 60 provas, respeitados os empates."
+      }
+    ],
+    "seoTitle": "Apostila Cofen 2027 Analista de Gestão de Pessoas | Trilha Aprova",
+    "seoDescription": "Apostila Cofen Analista de Gestão de Pessoas (Quadrix): 2.568 itens Certo ou Errado, RH, administração de pessoal, CLT com EC 141 e audiobook.",
+    "storefront": {
+      "badge": "COFEN 2027 • GESTÃO DE PESSOAS • QUADRIX",
+      "cover3d": "/assets/capa-cofen-analista-de-gestao-de-pessoas-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Cofen: Analista de Gestão de Pessoas com salário de R$ 18.950,52. Processos de RH, administração de pessoal, CLT já com a EC 141/2026 e 2.568 itens Certo ou Errado",
+      "shortTag": "Cofen · Gestão de Pessoas",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 + 2.328 itens comentados"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "CLT, Lei 6.019, Lei 14.611 e resposta-modelo"
+        }
+      ],
+      "subheadline": "Analista de Gestão de Pessoas · Administração, Pedagogia, Psicologia ou RH · Banca Instituto Quadrix · Prova em 28/02/2027",
+      "comboCovers": [
+        "/assets/capa-cofen-analista-de-gestao-de-pessoas-2027-simulados-3d.webp",
+        "/assets/capa-cofen-analista-de-gestao-de-pessoas-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Conselho Federal de Enfermagem (Cofen), Brasília/DF",
+        "cargo": "Analista de Gestão de Pessoas",
+        "salario": "R$ 18.950,52 + benefícios",
+        "vagas": "30 CR",
+        "taxa": "R$ 100,00",
+        "inscricoes": "26/11/2026 a 11/01/2027",
+        "requisito": "Graduação em Administração, Pedagogia, Psicologia ou RH + CRA/CRP",
+        "url": "https://www.quadrix.org.br/informacoes/3002/",
+        "paginas": 1354,
+        "questoes": 2568
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "cofen-enfermeiro-2027": {
     "slug": "cofen-enfermeiro-2027",
     "active": true,
