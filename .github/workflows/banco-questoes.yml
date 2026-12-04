@@ -10,7 +10,7 @@ permissions: { contents: read }
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,7 +22,7 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           DRY: ''
         run: |
-          CMD="${{ github.event.inputs.cmd || 'limpar' }}"
+          CMD="${{ github.event.inputs.cmd || 'testar tjdft22' }}"
           set -- $CMD
           python ops/banco-questoes/$1.py "${@:2}"
       - uses: actions/upload-artifact@v4
