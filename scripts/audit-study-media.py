@@ -130,6 +130,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1208,
         'topics': ['cofen', 'arquivista', 'gabarito', 'simulado', 'lei nº 8.159/1991'],
     },
+    'cofen-analista-de-gestao-de-pessoas-2027': {
+        'pages': 1354,
+        'topics': ['cofen', 'gestão de pessoas', 'gabarito', 'simulado', 'lei nº 6.019/1974'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 828,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
