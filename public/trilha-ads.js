@@ -5,7 +5,8 @@
  *
  * Carregado pelo cabeçalho compartilhado. Entra só nas páginas de conteúdo (guias, concursos,
  * matérias, ferramentas e a home) — nunca nas páginas de venda, checkout, área do aluno ou legais.
- * Faixa larga no meio e no fim do texto; coluna vertical fixa só em telas muito largas (≥ 1720 px).
+ * No topo, na lateral (home: coluna da direita; páginas internas: à direita do título); no celular,
+ * logo no começo do conteúdo; mais um no meio. Página de apostila: um só, de complemento.
  * Vídeo só carrega perto da tela; com "reduzir movimento" fica a imagem parada.
  * Medição: data-ad (trilha-metric.js registra visto e clicado).
  */
@@ -144,7 +145,7 @@
         var todos = main.querySelectorAll('h2');
         h2 = Array.prototype.map.call(todos, function (h) { while (h && h.parentElement !== main) h = h.parentElement; return h; }).filter(Boolean);
       }
-      if (!noTopo && h2.length >= 1) poe(h2[Math.min(1, h2.length - 1)]);
+      if (!noTopo && !produto && h2.length >= 1) poe(h2[Math.min(1, h2.length - 1)]);
       if (h2.length >= 4) poe(h2[Math.ceil(h2.length / 2)]);
       if (!postos.length && !noTopo) postos.push(null);
     }
