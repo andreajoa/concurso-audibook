@@ -31,7 +31,11 @@
   /* O bloco se ajusta ao que a pessoa já fez, e reage sozinho porque o caderno
      muda o atributo no <html> a cada registro — não há como saber de antemão
      se o primeiro erro será anotado antes ou depois deste script carregar. */
+  // Na página do Trilha Plus (/plus) o bloco aparece sempre; no caderno, só depois do primeiro erro anotado.
+  var sempre = bloco.hasAttribute('data-assinatura-sempre');
+  var slug = bloco.getAttribute('data-assinatura-slug') || 'caderno-de-erros';
   function ajustar() {
+    if (sempre) { bloco.hidden = false; return; }
     var e = estado();
     bloco.hidden = e !== 'com-erros';
   }
@@ -103,7 +107,7 @@
         return fetch('/api/checkout', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ slug: 'caderno-de-erros', email: email, analytics: identidade })
+          body: JSON.stringify({ slug: slug, email: email, analytics: identidade })
         }).then(function (r) {
           return r.json().then(function (d) {
             if (!r.ok || !d.clientSecret) throw new Error(d.error || 'Não foi possível iniciar o pagamento.');

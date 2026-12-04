@@ -1,7 +1,7 @@
 const { createCheckout } = require('../lib/checkout-hosted');
 const { getSellableProduct } = require('../lib/catalog');
 const { rpc } = require('../lib/crm-rpc');
-const { PLANO, criarAssinatura, bancoPronto } = require('../lib/assinatura');
+const { PLANO, SLUGS, criarAssinatura, bancoPronto } = require('../lib/assinatura');
 
 let bundledPublicKey='';
 try { bundledPublicKey = String(require('../lib/payment-public-key') || '').trim(); } catch {}
@@ -52,7 +52,7 @@ module.exports=async(req,res)=>{
        PDF, não tem audiobook e não tem data de prova que a faça sair de venda.
        Ela também não pede WhatsApp — o acesso chega por e-mail e nada mais é
        necessário para entregar. */
-    if(slug===PLANO.slug){
+    if(SLUGS.has(slug)){
       const email=clean(body.email,240).toLowerCase();
       if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({error:'Confira o e-mail: é para ele que vai a chave do seu caderno.'});
       /* A única coisa pior que não vender é vender e não entregar. Se o banco

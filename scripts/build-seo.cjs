@@ -898,6 +898,52 @@ renderPage({
   priority: '0.7'
 });
 
+/* Trilha Plus (04/12/2026): a assinatura mensal do portal. A apostila continua com pagamento único;
+   o Plus guarda o caderno de erros em todos os aparelhos e libera 20 correções de redação com IA por mês.
+   Grátis continua existindo como amostra: 1 correção por mês e o caderno em um aparelho. */
+renderPage({
+  path: '/plus',
+  title: 'Trilha Plus: caderno de erros sincronizado e 20 correções de redação por mês',
+  metaTitle: 'Trilha Plus — R$ 24,90/mês: correção de redação com IA e caderno de erros | Trilha Aprova',
+  description: 'Assinatura Trilha Plus por R$ 24,90 por mês: 20 correções de redação com IA por mês, com nota por critério, e caderno de erros sincronizado entre celular e computador. Cancele quando quiser.',
+  kicker: 'TRILHA PLUS · ASSINATURA MENSAL',
+  lead: 'A apostila você paga uma vez. O Plus é para o estudo de todo dia: correção de redação com IA, com nota por critério e versão reescrita, e o seu caderno de erros guardado e igual no celular e no computador.',
+  keyFacts: [['Preço', 'R$ 24,90 por mês'], ['Redação', '20 correções com IA por mês'], ['Caderno de erros', 'Sincronizado em todos os aparelhos'], ['Cancelamento', 'Quando quiser, nesta página']],
+  body:
+    '<h2>O que vem no Plus</h2>' +
+    '<div class="plus-grid">' +
+    '<article class="plus-card"><span class="plus-tag">Redação</span><h3>20 correções com IA por mês</h3><p>Mande a foto da redação escrita à mão, um PDF ou o texto. Em menos de um minuto: nota por critério, cada erro com a correção, dicas para o próximo texto e uma versão reescrita para baixar. <a href="/corretor">Abrir o corretor →</a></p></article>' +
+    '<article class="plus-card"><span class="plus-tag">Caderno de erros</span><h3>O mesmo caderno em todos os aparelhos</h3><p>O erro anotado no celular entra na fila de revisão do computador, e a trilha do dia dos dois aparelhos conta os mesmos erros. O que você já anotou sobe junto na primeira vez. <a href="/ferramentas/caderno-de-erros">Abrir o caderno →</a></p></article>' +
+    '</div>' +
+    '<h2>Grátis × Plus</h2>' +
+    '<div class="plus-table"><table><thead><tr><th></th><th>Grátis</th><th>Trilha Plus</th></tr></thead><tbody>' +
+    '<tr><td>Correção de redação com IA</td><td>1 por mês</td><td><b>20 por mês</b></td></tr>' +
+    '<tr><td>Caderno de erros</td><td>Em um aparelho</td><td><b>Em todos, sincronizado</b></td></tr>' +
+    '<tr><td>Cronograma, edital verticalizado, trilha do dia e calculadora</td><td>Grátis</td><td>Grátis</td></tr>' +
+    '<tr><td>Preço</td><td>R$ 0</td><td><b>R$ 24,90 por mês</b></td></tr>' +
+    '</tbody></table></div>' +
+    '<section class="tool-assinatura plus-assinar" id="assinar" data-assinatura data-assinatura-sempre data-assinatura-slug="trilha-plus" aria-labelledby="assinatura-titulo"><div data-assinatura-oferta>' +
+    '<h2 id="assinatura-titulo">Assinar o Trilha Plus</h2><p>R$ 24,90 por mês, no cartão. A chave de acesso chega no seu e-mail: abra o link uma vez em cada aparelho. Não há senha.</p>' +
+    '<form data-assinatura-form novalidate><label for="assinatura-email">E-mail para receber a chave</label><input id="assinatura-email" data-assinatura-email type="email" name="email" autocomplete="email" inputmode="email" placeholder="voce@exemplo.com" required>' +
+    '<button type="submit" class="tool-button" data-assinatura-botao>Assinar por R$ 24,90 por mês</button></form><p class="tool-erro" data-assinatura-erro role="alert" hidden></p>' +
+    '<p class="tool-note">Cancele quando quiser aqui mesmo: o Plus continua valendo até o fim do mês já pago, e o seu caderno não é apagado.</p></div>' +
+    '<div data-assinatura-palco hidden><div data-assinatura-stripe></div></div></section>' +
+    '<section class="plus-conta" id="minha-assinatura" hidden><h2>Minha assinatura</h2><p class="plus-situacao" role="status"></p><button type="button" class="plus-cancelar" hidden>Cancelar a renovação</button><p class="plus-msg" role="status"></p></section>' +
+    '<h2>Comprou uma apostila? Você ganha 30 dias de Plus</h2><p>Na sua área do aluno aparece o botão para liberar 30 dias de Trilha Plus, uma vez por compra, sem cartão.</p>' +
+    disclaimer,
+  faq: [
+    { q: 'A apostila também vira assinatura?', a: 'Não. A apostila continua com pagamento único e acesso ao PDF e ao audiobook. O Trilha Plus é só para os serviços de todo dia: correção de redação com IA e caderno de erros sincronizado.' },
+    { q: 'Como cancelo?', a: 'Nesta página, em Minha assinatura, no aparelho em que você abriu o link do e-mail. A renovação para na hora e o Plus continua valendo até o fim do mês já pago.' },
+    { q: 'O que acontece com o meu caderno se eu cancelar?', a: 'Ele continua no seu aparelho, inteiro. O que para é a sincronização; o que estava guardado não é apagado e volta se você assinar de novo.' },
+    { q: 'As correções que sobram acumulam?', a: 'Não. São 20 por mês e elas renovam no dia 1º.' },
+    { q: 'Quem não assina pode corrigir redação?', a: 'Pode: 1 correção grátis por mês, para conhecer. O Curso de Redação também inclui 60 correções.' }
+  ],
+  styles: ['/ferramentas.css', '/plus.css'],
+  scripts: ['/assinatura-checkout.js', '/plus.js'],
+  trail: [['Ferramentas', '/ferramentas']],
+  priority: '0.8'
+});
+
 /* Simulados avulsos (13/11/2026, pedido do André): 5 simulados por R$ 15,99, amostra de 10 páginas
    com marca d'água em pop-up (com download) e entrega pela mesma área de acesso. */
 function simuladoCard(s) {
