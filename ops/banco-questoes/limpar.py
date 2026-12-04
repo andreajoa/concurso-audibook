@@ -26,6 +26,10 @@ SIGLAS = {'SUS', 'TI', 'LGPD', 'CLT', 'ECA', 'LDB', 'SQL', 'BIM', 'CF', 'TCE', '
 def materia(m):
     m = re.sub(r'^(M[óo]dulo|Bloco|Parte|Prova)\s+[IVX0-9]+\s*[–:-]\s*', '', m.strip(), flags=re.I)
     m = re.sub(r'\s+', ' ', m).strip(' –-:')
+    # título do bloco grudado na matéria: "Conhecimentos Básicos Língua Portuguesa" → "Língua Portuguesa"
+    m2 = re.sub(r'^Conhecimentos\s+(B[áa]sicos|Gerais|Espec[íi]ficos|Complementares|Comuns)\s*[–:-]?\s+(?!(Avan[çc]ados|Complementares|e\b))', '', m, flags=re.I)
+    if len(m2) >= 4: m = m2
+    m = re.sub(r'(?i)racioc[íi]nio l[óo]gico[- ]+matem[áa]tico', 'Raciocínio Lógico-Matemático', m)
     if not m: return 'Geral'
     pal = []
     for i, w in enumerate(m.split(' ')):
@@ -51,3 +55,17 @@ mats = collections.Counter()
 for c in novos: mats.update(c['materias'])
 print('FINAL', sum(c['total'] for c in novos), 'questões em', len(novos), 'provas de', len({c['concurso_slug'] for c in novos}), 'concursos')
 print('materias', len(mats), mats.most_common(25))
+
+# metadados públicos (sem questões) para as páginas de SEO: concurso, ano, cargos, matérias e totais
+import os
+meta = collections.defaultdict(lambda: {'cargos': {}, 'materias': collections.Counter(), 'total': 0})
+for c in novos:
+    m = meta[c['concurso_slug']]
+    m.update({'banca': c['banca'], 'concurso': c['concurso'], 'ano': c['ano'], 'slug': c['concurso_slug']})
+    m['cargos'][c['cargo']] = m['cargos'].get(c['cargo'], 0) + c['total']
+    m['materias'].update(c['materias']); m['total'] += c['total']
+os.makedirs('saida', exist_ok=True)
+json.dump({'atualizado_em': P.HOJE, 'total': sum(c['total'] for c in novos),
+           'concursos': sorted([{**v, 'materias': dict(v['materias'])} for v in meta.values()], key=lambda x: (-(x['ano'] or 0), x['concurso']))},
+          open('saida/banco-meta.json', 'w'), ensure_ascii=False, indent=1)
+print('meta', len(meta), 'concursos')

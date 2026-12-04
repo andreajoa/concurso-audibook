@@ -25,3 +25,9 @@ jobs:
           CMD="${{ github.event.inputs.cmd || 'limpar' }}"
           set -- $CMD
           python ops/banco-questoes/$1.py "${@:2}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: banco-saida
+          path: saida/
+          if-no-files-found: ignore

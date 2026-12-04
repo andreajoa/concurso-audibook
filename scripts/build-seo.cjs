@@ -985,6 +985,8 @@ for (const c of BANCO.concursos) {
 const bancoMaterias = {};
 for (const p of bancoPaginas) for (const [m, t] of p.mats) {
   if (MATERIAS_GENERICAS.has(m) || m.length < 4) continue;
+  // só nomes de matéria reconhecíveis viram página (fora fragmentos de título quebrado e "Módulo de…")
+  if (!/^(l[íi]ngua|direito|no[çc][õo]es|racioc[íi]nio|matem[áa]tica|inform[áa]tica|atualidades|legisla[çc][ãa]o|administra[çc][ãa]o|controle|conhecimentos pedag|fundamentos|pol[íi]ticas|geografia|hist[óo]ria|contabilidade|economia|auditoria|estat[íi]stica|[ée]tica|arquivologia|regimento|sa[úu]de|educa[çc][ãa]o|enfermagem|finan[çc]as|gest[ãa]o|tecnologia|seguran[çc]a|criminologia|medicina)/i.test(m)) continue;
   const k = bancoSlug(m);
   const e = (bancoMaterias[k] = bancoMaterias[k] || { total: 0, provas: [], nomes: {} });
   e.total += t; e.nomes[m] = (e.nomes[m] || 0) + t;

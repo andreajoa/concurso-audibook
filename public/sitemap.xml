@@ -157,6 +157,7 @@
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/psstjba23</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/agemg22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/agenersa2022</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/epe22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/pmesp22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/pmsa22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/pgesc22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -167,6 +168,7 @@
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/cbmerj22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/mpgo22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/mpsc22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/tceto22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/tjdft22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/tjms22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/tjpe22</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -191,6 +193,7 @@
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/estagiomprj16</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/conselhotutelardf</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/tjgo14</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/trt13</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/codemig</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/camaracaruaru</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/cmfor</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
@@ -220,33 +223,30 @@
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/tjsc</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/lingua-portuguesa</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico-matematico</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-informatica</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/atualidades</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-informatica</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/lingua-inglesa</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-administrativo</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-institucional</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-administrativo</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/politicas-publicas-de-saude-e-educacao</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-educacional</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/fundamentos-da-educacao</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/crianca-e-do-adolescente</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-constitucional</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/matematica</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/conhecimentos-pedagogicos</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/controle-externo</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/conhecimentos-especializados</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/conhecimentos-pedagogicos</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/geografia-e-historia-de-rondonia</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/informatica</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/rondonia</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/constitucional-e-administrativo</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/historia-geografia-e-atualidades-de-rondonia</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-especifica-e-nocoes-de-direito-constitucional-e-administrativo</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito-constitucional</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/mobiliarios-mvm</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito-constitucional-e-de-direito-administrativo</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/regimento-interno-da-camara-municipal-de-fortaleza</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito-administrativo</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-civil</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/de-fortaleza</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/orcamentaria</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
-  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/fiscalizacao-de-contratos</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-administracao-publica</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
+  <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/administracao-publica-gestao-e-fiscalizacao-de-contratos</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico-e-matematico</loc><lastmod>2026-12-04</lastmod><priority>0.6</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/banco-de-questoes</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
   <url><loc>https://www.concursotrilhaaprova.online/plus</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
