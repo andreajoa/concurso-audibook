@@ -53,6 +53,14 @@
       sel('materia').disabled = !c; botao.disabled = !c;
       sel('materia').innerHTML = '<option value="">Todas</option>' + (c ? Object.keys(c.materias || {}).map(function (m) { return '<option value="' + esc(m) + '">' + esc(m) + ' (' + c.materias[m] + ')</option>'; }).join('') : '');
     };
+    var pre = raiz.getAttribute('data-bq-concurso');
+    if (pre) {
+      var alvo = estado.idx.find(function (c) { return c.slug === pre; });
+      if (alvo) {
+        var k = alvo.banca + ' · ' + alvo.concurso + (alvo.ano ? ' (' + alvo.ano + ')' : '');
+        sel('concurso').value = k; sel('concurso').onchange();
+      }
+    }
     aviso('');
   }).catch(function () { aviso('Falha de conexão ao carregar o banco.', true); });
 

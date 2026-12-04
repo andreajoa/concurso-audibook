@@ -901,6 +901,126 @@ renderPage({
 /* Trilha Plus (04/12/2026): a assinatura mensal do portal. A apostila continua com pagamento único;
    o Plus guarda o caderno de erros em todos os aparelhos e libera 20 correções de redação com IA por mês.
    Grátis continua existindo como amostra: 1 correção por mês e o caderno em um aparelho. */
+/* ------------------------------------------------------------------ *
+ * Banco de questões: páginas de cauda longa por concurso e por matéria
+ * (metadados públicos em content/banco-meta.json — as questões ficam no R2)
+ * ------------------------------------------------------------------ */
+const BANCO = fs.existsSync('content/banco-meta.json') ? JSON.parse(fs.readFileSync('content/banco-meta.json', 'utf8')) : { total: 0, concursos: [] };
+const bancoSlug = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
+const UF = { 'acre': 'AC', 'alagoas': 'AL', 'amapá': 'AP', 'amazonas': 'AM', 'bahia': 'BA', 'ceará': 'CE', 'distrito federal': 'DF', 'espírito santo': 'ES', 'goiás': 'GO', 'maranhão': 'MA', 'mato grosso do sul': 'MS', 'mato grosso': 'MT', 'minas gerais': 'MG', 'pará': 'PA', 'paraíba': 'PB', 'paraná': 'PR', 'pernambuco': 'PE', 'piauí': 'PI', 'rio de janeiro': 'RJ', 'rio grande do norte': 'RN', 'rio grande do sul': 'RS', 'rondônia': 'RO', 'roraima': 'RR', 'santa catarina': 'SC', 'são paulo': 'SP', 'sergipe': 'SE', 'tocantins': 'TO' };
+const ufDe = s => { const k = Object.keys(UF).find(n => s.toLowerCase().startsWith(n)); return k ? [UF[k], s.slice(k.length)] : null; };
+const bancoCurto = n => {
+  let s = String(n)
+    .replace(/^(Concurso P[úu]blico|Processo Seletivo( Simplificado)?|Exame|Sele[çc][ãa]o P[úu]blica)\s+(para|do|da|de|dos|das)\s+(o|a|os|as)?\s*/i, '')
+    .replace(/\s+[–-]\s*$/, '').replace(/\s+/g, ' ').trim();
+  s = s.replace(/ do Munic[íi]pio d[eo] /i, ' de ');
+  const nomesUF = Object.keys(UF).sort((x, y) => y.length - x.length).join('|');
+  s = s.replace(new RegExp(`\\s(?:do|da|de) Estado (?:de |do |da )?(${nomesUF})\\b`, 'i'), (m, n) => ' ' + UF[n.toLowerCase()]);
+  s = s.replace(new RegExp(`^(Secretaria .{4,40}?) (?:de|do|da) (${nomesUF})$`, 'i'), (m, a, n) => a + ' ' + UF[n.toLowerCase()]);
+  const orgaos = [
+    [/^Tribunal de Justi[çc]a (?:do Estado )?(?:de |do |da )?/i, 'TJ'], [/^Tribunal de Contas (?:do Estado )?(?:de |do |da )?/i, 'TCE'],
+    [/^Defensoria P[úu]blica (?:do Estado )?(?:de |do |da )?/i, 'DPE'], [/^Minist[ée]rio P[úu]blico (?:do Estado )?(?:de |do |da )?/i, 'MP'],
+    [/^Assembleia Legislativa (?:do Estado )?(?:de |do |da )?/i, 'Assembleia Legislativa'], [/^Pol[íi]cia Militar (?:do Estado )?(?:de |do |da )?/i, 'PM'],
+    [/^Procuradoria[- ]Geral (?:do Estado )?(?:de |do |da )?/i, 'PGE']
+  ];
+  for (const [re, sig] of orgaos) {
+    if (re.test(s)) {
+      const resto = s.replace(re, ''); const uf = ufDe(resto);
+      if (uf) {
+        const resto2 = uf[1].replace(/\((?:TJ|TCE|DPE|MP|PM|PGE)[A-Z]{2,4}\)/g, '').replace(/\b(?:TJ|TCE|DPE|MP|PM|PGE)\s*-?\s*[A-Z]{2}\b|\b(?:TJ|TCE|DPE|MP|PGE)[A-Z]{2,4}\b/g, '')
+          .replace(/^[\s–-]+|[\s–-]+$/g, '').replace(/\s+/g, ' ');
+        return (sig.length <= 3 ? `${sig}-${uf[0]}` : `${sig} ${uf[0]}`) + (resto2 ? ' ' + resto2 : '');
+      }
+    }
+  }
+  s = s.replace(/^Tribunal Regional do Trabalho da (\d+)ª Regi[ãa]o(?: \(TRT-\d+\))?/i, 'TRT $1ª Região')
+       .replace(/^Tribunal Regional Federal da (\d+)ª Regi[ãa]o/i, 'TRF $1ª Região')
+       .replace(/^Prefeitura Municipal de /i, 'Prefeitura de ')
+       .replace(/^Secretaria Municipal de Educa[çc][ãa]o (de|do|da) /i, 'Educação de ');
+  const sig = s.match(/\s[–-]\s([A-ZÁÉÍÓÚÇ]{3,}[A-Z0-9-]*)\b(.*)$/);
+  if (sig && s.length > 50) return (sig[1] + sig[2]).replace(/^([A-Z0-9-]+)\s*[–-]\s*/, '$1 ').trim();
+  return s;
+};
+const corta = (s, n) => s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[\s,–-]+$/, '').replace(/\s+(de|do|da|dos|das|e|em|para|a|o)$/i, '');
+const MATERIAS_GENERICAS = new Set(['Conhecimentos Específicos', 'Específicos', 'Geral', 'Avançados', 'Conhecimentos Básicos', 'Conhecimentos Gerais', 'Específicos Avançados', 'Conhecimentos Específicos Avançados', 'Legislação', 'Legislação Específica', 'Conhecimentos Complementares', 'Básicos']);
+const bancoTitulos = new Set();
+const bancoPaginas = [];
+for (const c of BANCO.concursos) {
+  const curto = bancoCurto(c.concurso);
+  let mt = `Questões ${corta(curto, 44)} com gabarito (${c.banca}${c.ano ? ' ' + c.ano : ''})`;
+  if (bancoTitulos.has(mt)) mt = corta(`Questões ${corta(curto, 30)} ${Object.keys(c.cargos)[0]}`, 56) + ` (${c.banca}${c.ano ? ' ' + c.ano : ''})`;
+  bancoTitulos.add(mt);
+  const cargos = Object.entries(c.cargos).sort((a, b) => b[1] - a[1]);
+  const mats = Object.entries(c.materias).sort((a, b) => b[1] - a[1]);
+  let desc = `${fmtInt(c.total)} questões reais da prova ${c.banca} ${c.ano || ''} de ${curto}, com gabarito definitivo. Treine por cargo e matéria, grátis.`;
+  if (desc.length > 160) desc = `${fmtInt(c.total)} questões da prova ${c.banca} ${c.ano || ''} de ${corta(curto, 160 - 80)}, com gabarito definitivo. Treino grátis.`;
+  const path = `/banco-de-questoes/${bancoSlug(c.slug)}`;
+  bancoPaginas.push({ path, titulo: curto, ano: c.ano, total: c.total, banca: c.banca, mats });
+  renderPage({
+    path,
+    title: `Questões da prova ${c.banca} ${c.ano || ''}: ${curto}`,
+    metaTitle: mt,
+    description: desc,
+    kicker: `BANCO DE QUESTÕES · ${c.banca} ${c.ano || ''}`,
+    lead: `${fmtInt(c.total)} questões reais de ${cargos.length} prova(s) do concurso de ${curto}, copiadas do caderno oficial publicado pela ${c.banca} e corrigidas pelo gabarito definitivo. Escolha o cargo e a matéria e resolva agora.`,
+    keyFacts: [['Questões', fmtInt(c.total)], ['Banca', c.banca], ['Ano', String(c.ano || '—')], ['Cargos', fmtInt(cargos.length)]],
+    body:
+      `<section class="tool" aria-labelledby="bq-app"><h2 id="bq-app">Resolva as questões desta prova</h2><div data-banco-questoes data-bq-concurso="${esc(c.slug)}"></div>` +
+      '<noscript><p>O banco de questões precisa de JavaScript para funcionar.</p></noscript></section>' +
+      '<h2>Cargos com prova no banco</h2><ul>' + cargos.map(([n, t]) => `<li>${esc(n)}: ${fmtInt(t)} questões</li>`).join('') + '</ul>' +
+      '<h2>Matérias cobradas</h2><ul>' + mats.slice(0, 30).map(([n, t]) => `<li>${esc(n)}: ${fmtInt(t)} questões</li>`).join('') + '</ul>' +
+      `<h2>De onde vêm estas questões</h2><p>Do caderno de prova oficial e do gabarito definitivo publicados pela ${c.banca} na página pública do concurso. Questões anuladas e as que dependem de figura ficam de fora. Cada questão traz o link para o PDF oficial.</p>` +
+      '<p>Para resolver sem limite e ter a explicação dos erros com IA, conheça o <a href="/plus">Trilha Plus</a>. Veja também o <a href="/banco-de-questoes">banco completo</a>, o <a href="/ferramentas/caderno-de-erros">caderno de erros</a>, as <a href="/apostilas-para-concurso">apostilas com audiobook</a> e os <a href="/concursos">concursos abertos</a>.</p>',
+    faq: [
+      [`As questões de ${corta(curto, 60)} são da prova real?`, `Sim. Vêm do caderno de prova oficial publicado pela ${c.banca}, com a resposta do gabarito definitivo.`],
+      ['Quantas questões posso resolver de graça?', 'Dez por dia, sem cadastro. No Trilha Plus não há limite.']
+    ],
+    styles: ['/ferramentas.css', '/banco-questoes.css'],
+    scripts: ['/banco-questoes.js'],
+    trail: [['Banco de questões', '/banco-de-questoes']],
+    priority: '0.6'
+  });
+}
+// por matéria
+const bancoMaterias = {};
+for (const p of bancoPaginas) for (const [m, t] of p.mats) {
+  if (MATERIAS_GENERICAS.has(m) || m.length < 4) continue;
+  const k = bancoSlug(m);
+  const e = (bancoMaterias[k] = bancoMaterias[k] || { total: 0, provas: [], nomes: {} });
+  e.total += t; e.nomes[m] = (e.nomes[m] || 0) + t;
+  const ja = e.provas.find(x => x[0] === p);
+  if (ja) ja[1] += t; else e.provas.push([p, t]);
+}
+for (const e of Object.values(bancoMaterias)) e.nome = Object.entries(e.nomes).sort((a, b) => b[1] - a[1])[0][0];
+const bancoMateriaPaginas = [];
+for (const [, v] of Object.entries(bancoMaterias).filter(([, v]) => v.total >= 150).sort((a, b) => b[1].total - a[1].total)) {
+  const m = v.nome;
+  const path = `/banco-de-questoes/materia/${bancoSlug(m)}`;
+  bancoMateriaPaginas.push({ path, m, total: v.total });
+  let desc = `${fmtInt(v.total)} questões de ${m} de provas oficiais de concursos, com gabarito definitivo. Resolva grátis por concurso e cargo.`;
+  if (desc.length > 160) desc = corta(desc, 157) + '.';
+  renderPage({
+    path,
+    title: `Questões de ${m} para concursos, com gabarito oficial`,
+    metaTitle: corta(`Questões de ${m} de concursos com gabarito`, 70),
+    description: desc,
+    kicker: 'BANCO DE QUESTÕES · MATÉRIA',
+    lead: `${fmtInt(v.total)} questões de ${m} tiradas de ${v.provas.length} provas oficiais. Escolha a prova abaixo e filtre pela matéria para treinar.`,
+    keyFacts: [['Questões', fmtInt(v.total)], ['Provas', fmtInt(v.provas.length)], ['Gabarito', 'Definitivo, da banca'], ['Grátis', '10 por dia']],
+    body:
+      '<h2>Provas com questões de ' + esc(m) + '</h2><ul>' +
+      v.provas.sort((a, b) => b[1] - a[1]).map(([p, t]) => `<li><a href="${p.path}">${esc(p.titulo)} (${p.banca} ${p.ano || ''})</a>: ${fmtInt(t)} questões</li>`).join('') + '</ul>' +
+      '<h2>Como treinar</h2><p>Abra a prova, escolha o cargo e selecione a matéria no filtro. No treino o gabarito oficial aparece a cada resposta; no simulado, 20 questões com cronômetro. Errou? A IA explica. Sem limite no <a href="/plus">Trilha Plus</a>.</p>' +
+      '<p>Veja também o <a href="/banco-de-questoes">banco completo</a>, o <a href="/ferramentas/caderno-de-erros">caderno de erros</a> e as <a href="/apostilas-para-concurso">apostilas com audiobook</a>.</p>',
+    faq: [[`As questões de ${m} são de provas reais?`, 'Sim. Todas vêm de cadernos de prova oficiais, com o gabarito definitivo da banca.']],
+    trail: [['Banco de questões', '/banco-de-questoes']],
+    priority: '0.6'
+  });
+}
+const bancoIndiceHtml = BANCO.concursos.length ?
+  '<h2>Provas no banco</h2><ul class="bq-indice">' + bancoPaginas.map(p => `<li><a href="${p.path}">${esc(p.titulo)}</a> (${p.banca} ${p.ano || ''}) · ${fmtInt(p.total)} questões</li>`).join('') + '</ul>' +
+  '<h2>Questões por matéria</h2><ul class="bq-indice">' + bancoMateriaPaginas.map(p => `<li><a href="${p.path}">${esc(p.m)}</a> · ${fmtInt(p.total)} questões</li>`).join('') + '</ul>' : '';
+
 renderPage({
   path: '/banco-de-questoes',
   title: 'Banco de questões de concursos com provas oficiais e gabarito definitivo',
@@ -920,7 +1040,7 @@ renderPage({
     '<h2>Grátis e Trilha Plus</h2>' +
     '<p>Sem cadastro, você responde 10 questões por dia. No <a href="/plus">Trilha Plus</a> (R$ 24,90 por mês) não há limite de questões, e você tem 60 explicações com IA, 20 correções de redação por mês e o caderno de erros em todos os aparelhos.</p>' +
     '<h2>Pedido de remoção</h2>' +
-    '<p>É autor de um texto de apoio ou representa a banca e quer que algum conteúdo saia do banco? Escreva pelo <a href="/contato">atendimento</a> indicando a questão; removemos o conteúdo indicado.</p>',
+    '<p>É autor de um texto de apoio ou representa a banca e quer que algum conteúdo saia do banco? Escreva pelo <a href="/contato">atendimento</a> indicando a questão; removemos o conteúdo indicado.</p>' + bancoIndiceHtml,
   faq: [
     ['As questões são reais?', 'Sim. Todas vêm do caderno de prova oficial publicado pela banca, com a resposta do gabarito definitivo.'],
     ['Preciso me cadastrar?', 'Não. São 10 respostas grátis por dia sem cadastro. Para resolver sem limite, assine o Trilha Plus.'],
@@ -2835,6 +2955,14 @@ const llms =
   '\n\n## Matérias (atualizadas semanalmente)\n\n' +
   `- [Todas as matérias](${ORIGIN}/materias): seção de conteúdo sobre método de estudo, atualizada toda semana.\n` +
   articlesNewestFirst.map(a => `- [${a.title}](${ORIGIN}/materias/${a.slug}): ${a.description} Publicada em ${a.published}.`).join('\n') +
+  '\n\n## Banco de questões de provas oficiais\n\n' +
+  `- [Banco de questões](${ORIGIN}/banco-de-questoes): ${fmtInt(BANCO.total)} questões reais de concursos, tiradas dos cadernos de prova oficiais com o gabarito definitivo da banca. Treino e simulado; 10 respostas grátis por dia, sem limite no Trilha Plus.\n` +
+  bancoPaginas.map(p => `- [Questões ${p.titulo} (${p.banca} ${p.ano || ''})](${ORIGIN}${p.path}): ${fmtInt(p.total)} questões com gabarito definitivo.`).join('\n') + '\n' +
+  bancoMateriaPaginas.map(p => `- [Questões de ${p.m}](${ORIGIN}${p.path}): ${fmtInt(p.total)} questões de provas oficiais.`).join('\n') +
+  '\n\n## Assinatura e IA\n\n' +
+  `- [Trilha Plus](${ORIGIN}/plus): assinatura de R$ 24,90 por mês com banco de questões sem limite, 60 explicações de questão com IA, 20 correções de redação com IA e caderno de erros sincronizado.\n` +
+  `- [Explicação de questão com IA](${ORIGIN}/ferramentas/caderno-de-erros#ia-explica): cole a questão que errou e receba a resposta explicada, a pegadinha e como revisar; 3 por mês grátis.\n` +
+  `- [Correção de redação com IA](${ORIGIN}/corretor): nota por critério, erros apontados e versão reescrita; 1 correção grátis por mês.` +
   '\n\n## Ferramentas gratuitas (sem cadastro, sem envio de dados)\n\n' +
   `- [Todas as ferramentas](${ORIGIN}/ferramentas): ${tools.length} ferramentas que rodam no navegador do usuário, sem cadastro e sem e-mail.\n` +
   tools.map(t => `- [${t.title}](${ORIGIN}/ferramentas/${t.slug}): ${t.description} Gratuita, roda no navegador, os dados ficam no aparelho do usuário.`).join('\n') +
