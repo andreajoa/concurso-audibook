@@ -184,7 +184,7 @@ Cobertura: 97 apostilas para concursos nacionais e estaduais (São Paulo (SP), G
 
 ## Banco de questões de provas oficiais
 
-- [Banco de questões](https://www.concursotrilhaaprova.online/banco-de-questoes): 53.575 questões reais de concursos, tiradas dos cadernos de prova oficiais com o gabarito definitivo da banca. Treino e simulado; 10 respostas grátis por dia, sem limite no Trilha Plus.
+- [Banco de questões](https://www.concursotrilhaaprova.online/banco-de-questoes): 56.505 questões reais de concursos, tiradas dos cadernos de prova oficiais com o gabarito definitivo da banca. Treino e simulado; 10 respostas grátis por dia, sem limite no Trilha Plus.
 - [Questões EBSERH Área Médica (FGV 2026)](https://www.concursotrilhaaprova.online/banco-de-questoes/ebserh26): 1.506 questões com gabarito definitivo.
 - [Questões Defensoria Pública RO (FGV 2025)](https://www.concursotrilhaaprova.online/banco-de-questoes/dpero25): 1.325 questões com gabarito definitivo.
 - [Questões TRF 1ª Região (FGV 2025)](https://www.concursotrilhaaprova.online/banco-de-questoes/trf1juiz25): 96 questões com gabarito definitivo.
@@ -244,6 +244,7 @@ Cobertura: 97 apostilas para concursos nacionais e estaduais (São Paulo (SP), G
 - [Questões Tribunal de Justiça BA (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/psstjba23): 179 questões com gabarito definitivo.
 - [Questões Advocacia-Geral MG - AGE-MG (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/agemg22): 96 questões com gabarito definitivo.
 - [Questões AGENERSA (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/agenersa2022): 218 questões com gabarito definitivo.
+- [Questões Empresa de Pesquisa Energética - EPE (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/epe22): 527 questões com gabarito definitivo.
 - [Questões Polícia Militar SP (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/pmesp22): 50 questões com gabarito definitivo.
 - [Questões Prefeitura de Santo André (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/pmsa22): 68 questões com gabarito definitivo.
 - [Questões Procuradoria-Geral SC (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/pgesc22): 98 questões com gabarito definitivo.
@@ -254,6 +255,7 @@ Cobertura: 97 apostilas para concursos nacionais e estaduais (São Paulo (SP), G
 - [Questões Corpo de Bombeiros Militar RJ (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/cbmerj22): 75 questões com gabarito definitivo.
 - [Questões Ministério Público GO - Servidores (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/mpgo22): 502 questões com gabarito definitivo.
 - [Questões Ministério Público SC (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/mpsc22): 506 questões com gabarito definitivo.
+- [Questões Tribunal de Contas TO (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/tceto22): 1.380 questões com gabarito definitivo.
 - [Questões TJ-DF e dos Territórios (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjdft22): 923 questões com gabarito definitivo.
 - [Questões Tribunal de Justiça MS (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjms22): 59 questões com gabarito definitivo.
 - [Questões Tribunal de Justiça PE (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjpe22): 98 questões com gabarito definitivo.
@@ -278,6 +280,7 @@ Cobertura: 97 apostilas para concursos nacionais e estaduais (São Paulo (SP), G
 - [Questões VIII Exame de Admissão ao Estágio Forense (FGV 2016)](https://www.concursotrilhaaprova.online/banco-de-questoes/estagiomprj16): 49 questões com gabarito definitivo.
 - [Questões Processo de Escolha dos Membros do Conselho Tutelar do Distrito Federal - Quadriênio 2016/2019 (FGV 2016)](https://www.concursotrilhaaprova.online/banco-de-questoes/conselhotutelardf): 56 questões com gabarito definitivo.
 - [Questões Tribunal de Justiça GO (FGV 2014)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjgo14): 1.048 questões com gabarito definitivo.
+- [Questões Tribunal Regional do Trabalho - 13ª Região (FGV 2013)](https://www.concursotrilhaaprova.online/banco-de-questoes/trt13): 1.023 questões com gabarito definitivo.
 - [Questões Companhia de Desenvolvimento Econômico de Minas Gerais (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/codemig): 1.202 questões com gabarito definitivo.
 - [Questões Câmara Municipal de Caruaru (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/camaracaruaru): 467 questões com gabarito definitivo.
 - [Questões Câmara Municipal de Fortaleza (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/cmfor): 1.072 questões com gabarito definitivo.
@@ -305,35 +308,32 @@ Cobertura: 97 apostilas para concursos nacionais e estaduais (São Paulo (SP), G
 - [Questões Tribunal de Justiça BA (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/tjba): 296 questões com gabarito definitivo.
 - [Questões Tribunal de Justiça RO (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/tjro): 1.414 questões com gabarito definitivo.
 - [Questões Tribunal de Justiça SC (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/tjsc): 460 questões com gabarito definitivo.
-- [Questões de Língua Portuguesa](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/lingua-portuguesa): 10.242 questões de provas oficiais.
-- [Questões de Raciocínio Lógico Matemático](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico-matematico): 1.377 questões de provas oficiais.
-- [Questões de Raciocínio Lógico](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico): 766 questões de provas oficiais.
+- [Questões de Língua Portuguesa](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/lingua-portuguesa): 10.541 questões de provas oficiais.
+- [Questões de Raciocínio Lógico-matemático](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico-matematico): 1.524 questões de provas oficiais.
+- [Questões de Atualidades](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/atualidades): 706 questões de provas oficiais.
 - [Questões de Noções de Informática](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-informatica): 668 questões de provas oficiais.
-- [Questões de Atualidades](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/atualidades): 658 questões de provas oficiais.
-- [Questões de Noções de Direito](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito): 594 questões de provas oficiais.
-- [Questões de Língua Inglesa](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/lingua-inglesa): 580 questões de provas oficiais.
-- [Questões de Direito Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-administrativo): 564 questões de provas oficiais.
-- [Questões de Legislação Institucional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-institucional): 507 questões de provas oficiais.
+- [Questões de Raciocínio Lógico](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico): 651 questões de provas oficiais.
+- [Questões de Língua Inglesa](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/lingua-inglesa): 638 questões de provas oficiais.
+- [Questões de Noções de Direito](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito): 554 questões de provas oficiais.
+- [Questões de Legislação Institucional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-institucional): 468 questões de provas oficiais.
+- [Questões de Direito Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-administrativo): 410 questões de provas oficiais.
 - [Questões de Políticas Públicas de Saúde e Educação](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/politicas-publicas-de-saude-e-educacao): 390 questões de provas oficiais.
 - [Questões de Legislação Educacional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-educacional): 376 questões de provas oficiais.
 - [Questões de Fundamentos da Educação](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/fundamentos-da-educacao): 372 questões de provas oficiais.
-- [Questões de Criança e do Adolescente](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/crianca-e-do-adolescente): 344 questões de provas oficiais.
-- [Questões de Direito Constitucional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-constitucional): 325 questões de provas oficiais.
+- [Questões de Direito Constitucional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-constitucional): 319 questões de provas oficiais.
 - [Questões de Matemática](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/matematica): 304 questões de provas oficiais.
+- [Questões de Controle Externo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/controle-externo): 284 questões de provas oficiais.
 - [Questões de Conhecimentos Pedagógicos](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/conhecimentos-pedagogicos): 274 questões de provas oficiais.
-- [Questões de Controle Externo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/controle-externo): 244 questões de provas oficiais.
-- [Questões de Conhecimentos Especializados](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/conhecimentos-especializados): 243 questões de provas oficiais.
 - [Questões de Geografia e História de Rondônia](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/geografia-e-historia-de-rondonia): 225 questões de provas oficiais.
 - [Questões de Informática](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/informatica): 218 questões de provas oficiais.
-- [Questões de Rondônia](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/rondonia): 194 questões de provas oficiais.
-- [Questões de Constitucional e Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/constitucional-e-administrativo): 180 questões de provas oficiais.
+- [Questões de História, Geografia e Atualidades de Rondônia](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/historia-geografia-e-atualidades-de-rondonia): 194 questões de provas oficiais.
+- [Questões de Legislação Específica e Noções de Direito Constitucional e Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-especifica-e-nocoes-de-direito-constitucional-e-administrativo): 180 questões de provas oficiais.
 - [Questões de Noções de Direito Constitucional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito-constitucional): 178 questões de provas oficiais.
-- [Questões de Mobiliários (mvm)](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/mobiliarios-mvm): 170 questões de provas oficiais.
-- [Questões de Noções de Direito Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito-administrativo): 163 questões de provas oficiais.
-- [Questões de Direito Civil](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-civil): 161 questões de provas oficiais.
-- [Questões de De Fortaleza](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/de-fortaleza): 160 questões de provas oficiais.
-- [Questões de Orçamentária](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/orcamentaria): 159 questões de provas oficiais.
-- [Questões de Fiscalização de Contratos](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/fiscalizacao-de-contratos): 153 questões de provas oficiais.
+- [Questões de Noções de Direito Constitucional e de Direito Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito-constitucional-e-de-direito-administrativo): 168 questões de provas oficiais.
+- [Questões de Regimento Interno da Câmara Municipal de Fortaleza](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/regimento-interno-da-camara-municipal-de-fortaleza): 160 questões de provas oficiais.
+- [Questões de Noções de Direito Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito-administrativo): 155 questões de provas oficiais.
+- [Questões de Noções de Administração Pública](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-administracao-publica): 154 questões de provas oficiais.
+- [Questões de Administração Pública, Gestão e Fiscalização de Contratos](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/administracao-publica-gestao-e-fiscalizacao-de-contratos): 153 questões de provas oficiais.
 - [Questões de Raciocínio Lógico e Matemático](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico-e-matematico): 152 questões de provas oficiais.
 
 ## Assinatura e IA
