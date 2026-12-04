@@ -6401,6 +6401,171 @@
       "downsell": []
     }
   },
+  "cofen-bibliotecario-2027": {
+    "slug": "cofen-bibliotecario-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 409: Bibliotecário",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila Cofen 2027 Bibliotecário (Quadrix) + audiobook",
+    "shortName": "Cofen Bibliotecário",
+    "edition": "Pós-edital · edição de 04/12/2026 · Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Bibliotecário do Conselho Federal de Enfermagem, graduados em Biblioteconomia com registro no CRB, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 3990,
+    "stripePriceEnv": "STRIPE_PRICE_COFEN_BIBLIOTECARIO_2027",
+    "description": "Apostila digital para Bibliotecário (código 409) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.158 páginas com 2.374 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos (Conhecimentos Técnicos): documentação, Biblioteconomia e Ciência da Informação, as cinco leis de Ranganathan, fontes jurídicas de informação, bibliografia e estudos de usuários; normas da ABNT (NBR 6023 referências, NBR 6028 resumos, NBR 6027 sumário, NBR 6034 índice, NBR 6032 abreviação de títulos de periódicos e guias de bibliotecas), indexação, resumos e índices; sistemas de classificação, CDU (tabelas, sinais e auxiliares) e tesauro; catalogação descritiva e de multimeios, catálogos, AACR2r, RDA, MARC 21, dados de autoridade, metadados, conversão e interoperabilidade (Z39.50 e OAI-PMH); organização e administração de bibliotecas, marketing da informação, centros de documentação, redes e sistemas e desenvolvimento de coleções; serviço de referência, alerta e DSI, estratégia de busca, bases de dados, metabuscador e automação (formatos de intercâmbio, XML, OPAC e documentos eletrônicos); bibliotecas digitais, segurança da informação, Web Semântica e ontologias, Catálogo Pinakes, BrCris, BDTD, repositórios institucionais e Rede Cariniana; e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.158 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "2.374 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
+      "Normas da ABNT vigentes: NBR 6023:2018, NBR 6028:2021, sumário, índice e abreviação de títulos",
+      "CDU com sinais e tabelas auxiliares, tesauro, indexação e resumos",
+      "Catalogação: AACR2r, RDA, MARC 21, dados de autoridade e metadados (Dublin Core, OAI-PMH)",
+      "Gestão de bibliotecas, desenvolvimento de coleções, referência, DSI e automação",
+      "Catálogo Pinakes, BrCris, BDTD, Rede Cariniana, repositórios e Web Semântica",
+      "Discursiva com resposta-modelo; lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cofen-bibliotecario-2027/images/capa.png",
+      "pdfKey": "cofen-bibliotecario-2027/docs/apostila-cofen-bibliotecario-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Cofen_Bibliotecario.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Cofen Bibliotecário (revisão da véspera)",
+        "key": "cofen-bibliotecario-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Cofen_Bibliotecario.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "cofen-bibliotecario-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, matemática e noções de informática",
+          "key": "cofen-bibliotecario-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3",
+          "downloadName": "02-raciocinio-logico-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Noções de Direito Constitucional e Administrativo e a legislação específica do Sistema Cofen",
+          "key": "cofen-bibliotecario-2027/audio/pt-br-v1/03-direito-e-legislacao-especifica.mp3",
+          "downloadName": "03-direito-e-legislacao-especifica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Fundamentos da Biblioteconomia e da Ciência da Informação, normas da ABNT, indexação, resumos e índices",
+          "key": "cofen-bibliotecario-2027/audio/pt-br-v1/04-fundamentos-normas-e-indexacao.mp3",
+          "downloadName": "04-fundamentos-normas-e-indexacao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Classificação, CDU, tesauro, catalogação, AACR2r, RDA, MARC 21 e metadados",
+          "key": "cofen-bibliotecario-2027/audio/pt-br-v1/05-classificacao-e-catalogacao.mp3",
+          "downloadName": "05-classificacao-e-catalogacao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Organização e administração de bibliotecas, marketing, redes e desenvolvimento de coleções",
+          "key": "cofen-bibliotecario-2027/audio/pt-br-v1/06-gestao-e-colecoes.mp3",
+          "downloadName": "06-gestao-e-colecoes.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Referência, DSI, busca, automação, bibliotecas digitais, repositórios e Web Semântica",
+          "key": "cofen-bibliotecario-2027/audio/pt-br-v1/07-referencia-automacao-e-digitais.mp3",
+          "downloadName": "07-referencia-automacao-e-digitais.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Legislação e ética na Administração Pública e a prova discursiva",
+          "key": "cofen-bibliotecario-2027/audio/pt-br-v1/08-legislacao-etica-e-discursiva.mp3",
+          "downloadName": "08-legislacao-etica-e-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-28",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Concurso Público nº 1/2026 do Cofen (edital de 25/11/2026) — inscrições de 26/11/2026 a 11/01/2027; provas objetiva e discursiva em 28/02/2027, à tarde",
+      "sourceUrl": "https://www.quadrix.org.br/informacoes/3002/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Bibliotecário no Cofen e qual é o salário?",
+        "a": "O edital oferece 30 vagas de cadastro reserva para Bibliotecário (cargo 409): 18 de ampla concorrência, 2 para pessoas com deficiência, 8 para pessoas negras, 1 para indígenas e 1 para quilombolas. Não há vaga imediata. A lotação é em Brasília/DF, com jornada de 40 horas semanais. O salário-base é de R$ 18.950,52, mais benefícios como auxílio-refeição, auxílio-alimentação, auxílio-saúde, auxílio-creche e auxílio-transporte, pelo regime da CLT."
+      },
+      {
+        "q": "Quais são os requisitos para Bibliotecário do Cofen?",
+        "a": "Diploma de graduação de nível superior em Biblioteconomia, de instituição credenciada pelo MEC, e registro ativo no Conselho Regional de Biblioteconomia (CRB)."
+      },
+      {
+        "q": "O que faz o Bibliotecário do Cofen?",
+        "a": "Pelo edital, cataloga, organiza e classifica o acervo; seleciona e adquire material bibliográfico; orienta usuários internos e externos; divulga o material e as atividades da biblioteca; participa de projetos de implantação, avaliação e treinamento; atende consultas; controla a entrada e a saída de material; dissemina informação; e auxilia conselheiros e empregados na elaboração de trabalhos com indicações bibliográficas."
+      },
+      {
+        "q": "Quando é a prova do Cofen e qual é a banca?",
+        "a": "A banca é o Instituto Quadrix. As inscrições vão de 26/11/2026 a 11/01/2027, até as 23h, com taxa de R$ 100,00. As provas objetiva e discursiva estão previstas para 28/02/2027, no turno da tarde, com duração total de 4 horas."
+      },
+      {
+        "q": "Como é a prova de Bibliotecário do Cofen?",
+        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é um texto de 20 a 30 linhas sobre os conhecimentos específicos, valendo 10 pontos, com aprovação a partir de 5 pontos; para o Bibliotecário são corrigidas 60 provas."
+      }
+    ],
+    "seoTitle": "Apostila Cofen 2027 Bibliotecário Quadrix | Trilha Aprova",
+    "seoDescription": "Apostila Cofen Bibliotecário (Quadrix): 2.374 itens Certo ou Errado, CDU, MARC 21, RDA, normas ABNT, Pinakes, BrCris e audiobook.",
+    "storefront": {
+      "badge": "COFEN 2027 • BIBLIOTECÁRIO • QUADRIX",
+      "cover3d": "/assets/capa-cofen-bibliotecario-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Cofen: Bibliotecário com salário de R$ 18.950,52. CDU, catalogação em AACR2r, RDA e MARC 21, normas da ABNT, Pinakes, BrCris e 2.374 itens Certo ou Errado",
+      "shortTag": "Cofen · Bibliotecário",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 + 2.134 itens comentados"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "Normas do edital e resposta-modelo"
+        }
+      ],
+      "subheadline": "Bibliotecário · Biblioteconomia + CRB · Banca Instituto Quadrix · Prova em 28/02/2027",
+      "comboCovers": [
+        "/assets/capa-cofen-bibliotecario-2027-simulados-3d.webp",
+        "/assets/capa-cofen-bibliotecario-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Conselho Federal de Enfermagem (Cofen), Brasília/DF",
+        "cargo": "Bibliotecário",
+        "salario": "R$ 18.950,52 + benefícios",
+        "vagas": "30 CR",
+        "taxa": "R$ 100,00",
+        "inscricoes": "26/11/2026 a 11/01/2027",
+        "requisito": "Graduação em Biblioteconomia e registro no CRB",
+        "url": "https://www.quadrix.org.br/informacoes/3002/",
+        "paginas": 1158,
+        "questoes": 2374
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "cofen-enfermeiro-2027": {
     "slug": "cofen-enfermeiro-2027",
     "active": true,
