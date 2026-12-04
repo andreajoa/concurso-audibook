@@ -182,6 +182,166 @@ Cobertura: 97 apostilas para concursos nacionais e estaduais (São Paulo (SP), G
 - [Como transformar o conteúdo programático em cronograma de estudo](https://www.concursotrilhaaprova.online/materias/como-transformar-o-conteudo-programatico-em-cronograma-de-estudo): Converta o conteúdo programático do edital em um cronograma semanal realista, distribuindo horas pelo peso de cada matéria e com espaço fixo para revisão. Publicada em 2026-11-10.
 - [Como ler um edital de concurso sem perder nada importante](https://www.concursotrilhaaprova.online/materias/como-ler-um-edital-de-concurso-sem-perder-nada-importante): Percorra o edital seção por seção e veja o que cada parte decide na prática do seu estudo: cargo, requisitos, conteúdo programático e critérios de desempate. Publicada em 2026-09-13.
 
+## Banco de questões de provas oficiais
+
+- [Banco de questões](https://www.concursotrilhaaprova.online/banco-de-questoes): 53.575 questões reais de concursos, tiradas dos cadernos de prova oficiais com o gabarito definitivo da banca. Treino e simulado; 10 respostas grátis por dia, sem limite no Trilha Plus.
+- [Questões EBSERH Área Médica (FGV 2026)](https://www.concursotrilhaaprova.online/banco-de-questoes/ebserh26): 1.506 questões com gabarito definitivo.
+- [Questões Defensoria Pública RO (FGV 2025)](https://www.concursotrilhaaprova.online/banco-de-questoes/dpero25): 1.325 questões com gabarito definitivo.
+- [Questões TRF 1ª Região (FGV 2025)](https://www.concursotrilhaaprova.online/banco-de-questoes/trf1juiz25): 96 questões com gabarito definitivo.
+- [Questões TJ-CE (FGV 2025)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjce25): 97 questões com gabarito definitivo.
+- [Questões TJ-PR (FGV 2025)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjpr25): 98 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça GO (FGV 2025)](https://www.concursotrilhaaprova.online/banco-de-questoes/psstjgo2025): 60 questões com gabarito definitivo.
+- [Questões ADAB (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/adab24): 294 questões com gabarito definitivo.
+- [Questões Assembleia Legislativa SC (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/alesc24): 469 questões com gabarito definitivo.
+- [Questões Comissão de Valores Mobiliários - CVM (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/cvm24): 963 questões com gabarito definitivo.
+- [Questões DATAPREV (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/dataprev24): 1.046 questões com gabarito definitivo.
+- [Questões Polícia Militar SP (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/pmespsoldado24): 58 questões com gabarito definitivo.
+- [Questões Prefeitura de Canaã dos Carajás/PA (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/smacanaacarajas24): 2.191 questões com gabarito definitivo.
+- [Questões Prefeitura de Vitória - Guarda Municipal (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/guardavitoria24): 58 questões com gabarito definitivo.
+- [Questões Educação de Vitória (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/semevitoria24): 1.002 questões com gabarito definitivo.
+- [Questões Educação de São Lourenço da Mata (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/smesaolourencodamata24): 438 questões com gabarito definitivo.
+- [Questões Secretaria Municipal de Fazenda de Cuiabá (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/smfcuiaba24): 325 questões com gabarito definitivo.
+- [Questões SEAP BA (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/seapba24): 79 questões com gabarito definitivo.
+- [Questões Secretaria de Planejamento, Orçamento e Modernização da Gestão e Controladoria Geral de Niterói (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/seplagcgmnit24): 38 questões com gabarito definitivo.
+- [Questões TRF 1ª Região - Servidores (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/trf1servidor24): 943 questões com gabarito definitivo.
+- [Questões TRT 24ª Região (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/trt24): 226 questões com gabarito definitivo.
+- [Questões Tribunal de Contas GO (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/tcego24): 380 questões com gabarito definitivo.
+- [Questões Tribunal de Contas RR (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/tcerr24): 786 questões com gabarito definitivo.
+- [Questões TCE-PA (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/tcepa24): 2.188 questões com gabarito definitivo.
+- [Questões TJ-MT (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjmtjuiz24): 95 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça MS (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjms24): 1.219 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça PE - Juiz Substituto (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjpe24): 97 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça RR (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjrr24): 203 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça SC (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjscservidor24): 549 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça SC - Juiz Substituto (2024) (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjscjuiz24): 96 questões com gabarito definitivo.
+- [Questões Secretaria da Educação SP (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/seducsp24): 117 questões com gabarito definitivo.
+- [Questões Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/iphan24): 436 questões com gabarito definitivo.
+- [Questões Ministério da Cultura (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/pssminc24): 119 questões com gabarito definitivo.
+- [Questões Programa de Estágio de Pós-Graduação do Tribunal de Contas RJ (FGV 2024)](https://www.concursotrilhaaprova.online/banco-de-questoes/psstcerj24): 75 questões com gabarito definitivo.
+- [Questões Assembleia Legislativa MA (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/alema23): 2.259 questões com gabarito definitivo.
+- [Questões BB Tecnologia e Serviços (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/bbts23): 252 questões com gabarito definitivo.
+- [Questões Controladoria Geral PB (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/cgepb23): 388 questões com gabarito definitivo.
+- [Questões Fundação Hospitalar MG - FHEMIG (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/fhemig23): 3.079 questões com gabarito definitivo.
+- [Questões Guarda Civil Municipal de São José dos Campos (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/prefsjc23): 136 questões com gabarito definitivo.
+- [Questões Polícia Militar AC (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/pmac23): 410 questões com gabarito definitivo.
+- [Questões Prefeitura de São José dos Campos - Administrativo (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/prefsjc-administrativo23): 778 questões com gabarito definitivo.
+- [Questões Prefeitura de São José dos Campos - Educação (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/prefsjc-educacao23): 523 questões com gabarito definitivo.
+- [Questões Prefeitura do Jaboatão dos Guararapes (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/smejaboatao23): 696 questões com gabarito definitivo.
+- [Questões Secretaria de Estado de Fazenda MT (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/sefazmt23): 114 questões com gabarito definitivo.
+- [Questões Conselho Superior da Justiça do Trabalho (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/csjt23): 98 questões com gabarito definitivo.
+- [Questões DNIT (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/dnit23): 227 questões com gabarito definitivo.
+- [Questões Ministério Público GO (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/mpgo23): 97 questões com gabarito definitivo.
+- [Questões Tribunal de Contas BA - TCE - BA (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/tceba23): 79 questões com gabarito definitivo.
+- [Questões Tribunal de Contas SP - TCESP (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/tcesp23): 153 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça GO (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjgo2023): 98 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça SC - Juiz Substituto (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjsc2023): 98 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça SE - Analista Judiciário e Técnico Judiciário (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjseservidor23): 1.105 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça SE - Atividade Notarial e de Registro (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjsenotarial23): 196 questões com gabarito definitivo.
+- [Questões TJ-AP (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjap23): 1.272 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça ES (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjes23): 100 questões com gabarito definitivo.
+- [Questões TJ-PR (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjpr2023): 100 questões com gabarito definitivo.
+- [Questões Secretaria da Educação SP (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/seducsp23): 166 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça BA (FGV 2023)](https://www.concursotrilhaaprova.online/banco-de-questoes/psstjba23): 179 questões com gabarito definitivo.
+- [Questões Advocacia-Geral MG - AGE-MG (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/agemg22): 96 questões com gabarito definitivo.
+- [Questões AGENERSA (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/agenersa2022): 218 questões com gabarito definitivo.
+- [Questões Polícia Militar SP (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/pmesp22): 50 questões com gabarito definitivo.
+- [Questões Prefeitura de Santo André (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/pmsa22): 68 questões com gabarito definitivo.
+- [Questões Procuradoria-Geral SC (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/pgesc22): 98 questões com gabarito definitivo.
+- [Questões Receita Federal do Brasil (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/rfb22): 170 questões com gabarito definitivo.
+- [Questões Secretaria da Fazenda BA - SEFAZ (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/saebba22): 200 questões com gabarito definitivo.
+- [Questões Secretaria de Estado da Administração - SEAD-AP (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/seadap22): 99 questões com gabarito definitivo.
+- [Questões SEFAZ AM (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/sefazam22): 144 questões com gabarito definitivo.
+- [Questões Corpo de Bombeiros Militar RJ (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/cbmerj22): 75 questões com gabarito definitivo.
+- [Questões Ministério Público GO - Servidores (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/mpgo22): 502 questões com gabarito definitivo.
+- [Questões Ministério Público SC (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/mpsc22): 506 questões com gabarito definitivo.
+- [Questões TJ-DF e dos Territórios (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjdft22): 923 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça MS (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjms22): 59 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça PE (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjpe22): 98 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça SC - Juiz Substituto (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjscjuiz22): 98 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça TO (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjto22): 237 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça GO (FGV 2022)](https://www.concursotrilhaaprova.online/banco-de-questoes/psstjgo2022): 79 questões com gabarito definitivo.
+- [Questões Controladoria Geral da União (FGV 2021)](https://www.concursotrilhaaprova.online/banco-de-questoes/concursocgu21): 388 questões com gabarito definitivo.
+- [Questões PM-AM (FGV 2021)](https://www.concursotrilhaaprova.online/banco-de-questoes/pmam21): 807 questões com gabarito definitivo.
+- [Questões Secretaria de Segurança Pública AM (FGV 2021)](https://www.concursotrilhaaprova.online/banco-de-questoes/sspam21): 124 questões com gabarito definitivo.
+- [Questões Banco ES - BANESTES (FGV 2021)](https://www.concursotrilhaaprova.online/banco-de-questoes/banestes21): 171 questões com gabarito definitivo.
+- [Questões Corpo de Bombeiros Militar AM (FGV 2021)](https://www.concursotrilhaaprova.online/banco-de-questoes/cbmam21): 123 questões com gabarito definitivo.
+- [Questões Tribunal de Contas da União (FGV 2021)](https://www.concursotrilhaaprova.online/banco-de-questoes/tcu21): 94 questões com gabarito definitivo.
+- [Questões TJ-AP (FGV 2021)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjap21): 96 questões com gabarito definitivo.
+- [Questões Ingresso na Atividade Notarial e de Registro SC (FGV 2020)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjsc20): 195 questões com gabarito definitivo.
+- [Questões Polícia Civil RN (FGV 2020)](https://www.concursotrilhaaprova.online/banco-de-questoes/pcrn20): 197 questões com gabarito definitivo.
+- [Questões Prefeitura de Niterói (FGV 2020)](https://www.concursotrilhaaprova.online/banco-de-questoes/pmn20): 201 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça SC 2018 (FGV 2018)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjsc2018): 68 questões com gabarito definitivo.
+- [Questões COMPESA 2016 (FGV 2016)](https://www.concursotrilhaaprova.online/banco-de-questoes/compesa2016): 873 questões com gabarito definitivo.
+- [Questões Prefeitura de Paulínia 2016 (FGV 2016)](https://www.concursotrilhaaprova.online/banco-de-questoes/prefeituradepaulinia2016): 1.237 questões com gabarito definitivo.
+- [Questões Secretaria Municipal de Educação SP (FGV 2016)](https://www.concursotrilhaaprova.online/banco-de-questoes/sme-sp16): 485 questões com gabarito definitivo.
+- [Questões Tribunal Regional do Trabalho - 16ª Região (FGV 2016)](https://www.concursotrilhaaprova.online/banco-de-questoes/trt16): 893 questões com gabarito definitivo.
+- [Questões VIII Exame de Admissão ao Estágio Forense (FGV 2016)](https://www.concursotrilhaaprova.online/banco-de-questoes/estagiomprj16): 49 questões com gabarito definitivo.
+- [Questões Processo de Escolha dos Membros do Conselho Tutelar do Distrito Federal - Quadriênio 2016/2019 (FGV 2016)](https://www.concursotrilhaaprova.online/banco-de-questoes/conselhotutelardf): 56 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça GO (FGV 2014)](https://www.concursotrilhaaprova.online/banco-de-questoes/tjgo14): 1.048 questões com gabarito definitivo.
+- [Questões Companhia de Desenvolvimento Econômico de Minas Gerais (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/codemig): 1.202 questões com gabarito definitivo.
+- [Questões Câmara Municipal de Caruaru (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/camaracaruaru): 467 questões com gabarito definitivo.
+- [Questões Câmara Municipal de Fortaleza (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/cmfor): 1.072 questões com gabarito definitivo.
+- [Questões Câmara Municipal do Recife (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/camaradorecife): 1.544 questões com gabarito definitivo.
+- [Questões Defensoria Pública MT (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/dpmt): 849 questões com gabarito definitivo.
+- [Questões Defensoria Pública RO (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/dpe-ro): 1.279 questões com gabarito definitivo.
+- [Questões Prefeitura de Florianópolis - SC (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/pmf): 440 questões com gabarito definitivo.
+- [Questões Prefeitura de Paulínia (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/prefeituradepaulinia): 67 questões com gabarito definitivo.
+- [Questões Prefeitura da Cidade do Recife - Educação (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/pcr-aadee): 47 questões com gabarito definitivo.
+- [Questões Prefeitura de Nova Iguaçu (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/semefnovaiguacu): 250 questões com gabarito definitivo.
+- [Questões Prefeitura de São José dos Campos - Analista em Gestão Municipal (Tecnologia da Informação) e Técnico Tributário (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/prefsjc-analistaetecnico): 124 questões com gabarito definitivo.
+- [Questões Prefeitura de São José dos Campos - Auditor Tributário Municipal (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/prefsjc-auditor): 65 questões com gabarito definitivo.
+- [Questões Prefeitura de São José dos Campos - Procurador (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/prefsjc-procurador): 68 questões com gabarito definitivo.
+- [Questões Procuradoria Geral RO (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/pgero): 573 questões com gabarito definitivo.
+- [Questões Secretaria Municipal de Fazenda de Niterói (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/smfniteroi): 316 questões com gabarito definitivo.
+- [Questões Secretaria de Estado de Segurança Pública AM (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/ssp-am): 122 questões com gabarito definitivo.
+- [Questões Secretaria do Tesouro Nacional (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/stn): 198 questões com gabarito definitivo.
+- [Questões Banco do Nordeste do Brasil S/A (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/bancodonordeste): 69 questões com gabarito definitivo.
+- [Questões Ministério Público RJ (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/mprj): 351 questões com gabarito definitivo.
+- [Questões Ministério das Relações Exteriores (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/mre): 76 questões com gabarito definitivo.
+- [Questões TRF 1ª Região (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/trf1): 97 questões com gabarito definitivo.
+- [Questões Tribunal de Contas RJ (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/tcerj): 75 questões com gabarito definitivo.
+- [Questões TCE-SP (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/tcm-sp): 685 questões com gabarito definitivo.
+- [Questões TJ-MT Servidores (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/tjmtservidor): 269 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça BA (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/tjba): 296 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça RO (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/tjro): 1.414 questões com gabarito definitivo.
+- [Questões Tribunal de Justiça SC (FGV )](https://www.concursotrilhaaprova.online/banco-de-questoes/tjsc): 460 questões com gabarito definitivo.
+- [Questões de Língua Portuguesa](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/lingua-portuguesa): 10.242 questões de provas oficiais.
+- [Questões de Raciocínio Lógico Matemático](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico-matematico): 1.377 questões de provas oficiais.
+- [Questões de Raciocínio Lógico](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico): 766 questões de provas oficiais.
+- [Questões de Noções de Informática](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-informatica): 668 questões de provas oficiais.
+- [Questões de Atualidades](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/atualidades): 658 questões de provas oficiais.
+- [Questões de Noções de Direito](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito): 594 questões de provas oficiais.
+- [Questões de Língua Inglesa](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/lingua-inglesa): 580 questões de provas oficiais.
+- [Questões de Direito Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-administrativo): 564 questões de provas oficiais.
+- [Questões de Legislação Institucional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-institucional): 507 questões de provas oficiais.
+- [Questões de Políticas Públicas de Saúde e Educação](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/politicas-publicas-de-saude-e-educacao): 390 questões de provas oficiais.
+- [Questões de Legislação Educacional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/legislacao-educacional): 376 questões de provas oficiais.
+- [Questões de Fundamentos da Educação](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/fundamentos-da-educacao): 372 questões de provas oficiais.
+- [Questões de Criança e do Adolescente](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/crianca-e-do-adolescente): 344 questões de provas oficiais.
+- [Questões de Direito Constitucional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-constitucional): 325 questões de provas oficiais.
+- [Questões de Matemática](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/matematica): 304 questões de provas oficiais.
+- [Questões de Conhecimentos Pedagógicos](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/conhecimentos-pedagogicos): 274 questões de provas oficiais.
+- [Questões de Controle Externo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/controle-externo): 244 questões de provas oficiais.
+- [Questões de Conhecimentos Especializados](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/conhecimentos-especializados): 243 questões de provas oficiais.
+- [Questões de Geografia e História de Rondônia](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/geografia-e-historia-de-rondonia): 225 questões de provas oficiais.
+- [Questões de Informática](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/informatica): 218 questões de provas oficiais.
+- [Questões de Rondônia](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/rondonia): 194 questões de provas oficiais.
+- [Questões de Constitucional e Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/constitucional-e-administrativo): 180 questões de provas oficiais.
+- [Questões de Noções de Direito Constitucional](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito-constitucional): 178 questões de provas oficiais.
+- [Questões de Mobiliários (mvm)](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/mobiliarios-mvm): 170 questões de provas oficiais.
+- [Questões de Noções de Direito Administrativo](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/nocoes-de-direito-administrativo): 163 questões de provas oficiais.
+- [Questões de Direito Civil](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/direito-civil): 161 questões de provas oficiais.
+- [Questões de De Fortaleza](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/de-fortaleza): 160 questões de provas oficiais.
+- [Questões de Orçamentária](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/orcamentaria): 159 questões de provas oficiais.
+- [Questões de Fiscalização de Contratos](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/fiscalizacao-de-contratos): 153 questões de provas oficiais.
+- [Questões de Raciocínio Lógico e Matemático](https://www.concursotrilhaaprova.online/banco-de-questoes/materia/raciocinio-logico-e-matematico): 152 questões de provas oficiais.
+
+## Assinatura e IA
+
+- [Trilha Plus](https://www.concursotrilhaaprova.online/plus): assinatura de R$ 24,90 por mês com banco de questões sem limite, 60 explicações de questão com IA, 20 correções de redação com IA e caderno de erros sincronizado.
+- [Explicação de questão com IA](https://www.concursotrilhaaprova.online/ferramentas/caderno-de-erros#ia-explica): cole a questão que errou e receba a resposta explicada, a pegadinha e como revisar; 3 por mês grátis.
+- [Correção de redação com IA](https://www.concursotrilhaaprova.online/corretor): nota por critério, erros apontados e versão reescrita; 1 correção grátis por mês.
+
 ## Ferramentas gratuitas (sem cadastro, sem envio de dados)
 
 - [Todas as ferramentas](https://www.concursotrilhaaprova.online/ferramentas): 5 ferramentas que rodam no navegador do usuário, sem cadastro e sem e-mail.
