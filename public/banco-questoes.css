@@ -1,0 +1,21 @@
+.bq-filtros{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:end;margin:8px 0 6px}
+.bq-filtros label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:14px;min-width:0}
+.bq-filtros select{width:100%;min-width:0;padding:10px;border:1px solid #cfd6df;border-radius:8px;font:inherit;background:#fff}
+.bq-msg{min-height:1.4em;color:#33506a}.bq-msg.err,.bq-err{color:#9a3d3d}
+.bq-q{border:1px solid #e3dccb;background:#fff;border-radius:14px;padding:18px;margin-top:10px;overflow-wrap:anywhere}
+.bq-topo{display:flex;justify-content:space-between;font-weight:700;color:#08284f;font-size:14px}
+.bq-meta{font-size:13px;color:#5b6573;margin:6px 0 12px}
+.bq-apoio{background:#fbf8f1;border:1px solid #efe5cc;border-radius:10px;padding:10px 14px;margin-bottom:12px}
+.bq-apoio summary{cursor:pointer;font-weight:700;color:#08284f}.bq-apoio div{margin-top:8px;line-height:1.6;font-size:15px}
+.bq-enun{line-height:1.65;margin-bottom:12px}
+.bq-alts{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.bq-alts button{display:flex;gap:12px;width:100%;text-align:left;padding:10px 12px;border:1px solid #d6dde6;border-radius:10px;background:#fff;font:inherit;cursor:pointer;color:inherit}
+.bq-alts button b{flex:0 0 26px;height:26px;border-radius:50%;background:#08284f;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px}
+.bq-alts button:hover:not(:disabled){border-color:#08284f}
+.bq-alts button.ok{border-color:#15756e;background:#e9f5f3}.bq-alts button.ok b{background:#15756e}
+.bq-alts button.no{border-color:#c8552e;background:#fbeee9}.bq-alts button.no b{background:#c8552e}
+.bq-retorno{margin-top:12px}.bq-ok{color:#15756e}.bq-no{color:#c8552e}
+.bq-acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.bq-sec{background:#fff!important;color:#08284f!important;border:1px solid #08284f!important}
+.bq-ia .ia-saida{margin-top:12px;border:1px solid #e6dcc3;background:#fbf8f1;border-radius:12px;padding:14px}.bq-ia h3{font-size:15px;margin:10px 0 4px;color:#08284f}
+.bq-fonte{font-size:12px;color:#6b7480;margin:14px 0 0}
+.bq-fim h3{margin-top:0;color:#08284f}
