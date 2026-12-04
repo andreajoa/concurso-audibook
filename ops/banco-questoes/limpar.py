@@ -40,8 +40,15 @@ def materia(m):
         if w.upper() in SIGLAS: pal.append(w.upper()); continue
         lw = w.lower()
         pal.append(lw if (i and lw in ('de', 'da', 'do', 'das', 'dos', 'e', 'em', 'a', 'o', 'à', 'ao', 'para', 'com', 'na', 'no')) else lw[:1].upper() + lw[1:])
-    return re.sub(r'/(\w)', lambda x: '/' + x.group(1).upper(), ' '.join(pal))
+    s = re.sub(r'/(\w)', lambda x: '/' + x.group(1).upper(), ' '.join(pal))
+    return re.sub(r'\b(Ii|Iii|Iv|Vi|Vii|Viii|Ix|Xi|Xii)\b', lambda x: x.group(1).upper(), s)
 
+# matéria que aparece numa única questão do concurso inteiro = linha de tabela/figura lida como título
+uso_conc = collections.Counter()
+for c in idx['cadernos']:
+    if c['arquivo'] in dados:
+        for q in dados[c['arquivo']]:
+            uso_conc[(c['concurso_slug'], materia(q['materia']))] += 1
 novos = []
 for c in idx['cadernos']:
     a = c['arquivo']
@@ -65,7 +72,7 @@ for c in idx['cadernos']:
         runs.append((i, j)); i = j + 1
     for k, (i, j) in enumerate(runs):
         m = qs[i]['materia']
-        instrucao = re.search(r'(considere|exibid|a seguir|respectiv|\.$)', m, re.I)
+        instrucao = re.search(r'(considere|exibid|a seguir|respectiv|\.$)', m, re.I) or (j == i and uso_conc[(c['concurso_slug'], m)] <= 1)
         curto = (j - i + 1) <= 3 and 0 < k < len(runs) - 1 and qs[runs[k - 1][0]]['materia'] == qs[runs[k + 1][0]]['materia']
         if (instrucao or curto) and k > 0:
             for q in qs[i:j + 1]: q['materia'] = qs[runs[k - 1][0]]['materia']
