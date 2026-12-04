@@ -197,6 +197,8 @@ def ler_caderno(pdf):
             continue
         if txt in corrido:
             continue
+        if re.fullmatch(r'(ATEN[ÇC][ÃA]O|Aten[çc][ãa]o)[!:.]?', txt):
+            continue
         if (tam >= base + 1.5 and tipo == 'b' and len(txt) <= 70 and not re.match(r'^\(?[A-E]\)', txt)
                 # dentro de uma questão ainda sem as 5 alternativas é tabela/figura/destaque, não título
                 and not (cur is not None and len(cur['alts']) < 5)

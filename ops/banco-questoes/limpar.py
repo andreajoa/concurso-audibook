@@ -24,6 +24,7 @@ print('provas retiradas (3+ conflitos):', len(fora)); print('questões isoladas 
 
 SIGLAS = {'SUS', 'TI', 'LGPD', 'CLT', 'ECA', 'LDB', 'SQL', 'BIM', 'CF', 'TCE', 'TJ', 'MP', 'PCD'}
 def materia(m):
+    m = re.sub(r'\s+ATEN[ÇC][ÃA]O[!:.]?$', '', m.strip(), flags=re.I)
     m = re.sub(r'^Prova\s+Objetiva\s*[–:-]?\s*', '', m.strip(), flags=re.I)
     m = re.sub(r'^(M[óo]dulo|Bloco|Parte|Prova|Eixo)\s+[IVX0-9]+\s*[–:-]?\s*(?=\S)', '', m, flags=re.I)
     m = re.sub(r'^M[óo]dulo\s+de\s+', '', m, flags=re.I)
@@ -46,7 +47,13 @@ for c in idx['cadernos']:
     if a in fora:
         cli.delete_object(Bucket='apostila', Key=P.PREFIXO + a); continue
     qs = [q for q in dados[a] if q['id'] not in ids_conf]
-    for q in qs: q['materia'] = materia(q['materia'])
+    for q in qs:
+        bruto = q['materia']
+        q['materia'] = materia(bruto)
+        sem = lambda s: re.sub(r'\W+', ' ', s.lower()).strip()
+        m_, c_ = sem(q['materia']), sem(q.get('cargo', ''))
+        if m_ and c_ and (m_ in c_ or c_ in m_ or re.match(r'^(t[ée]cnico|analista|professor|m[ée]dico|enfermeiro|agente|auxiliar|assistente|engenheiro|psic[óo]logo|cirurgi[ãa]o|veterin[áa]rio|fiscal|auditor|procurador|juiz)\b', m_)):
+            q['materia'] = 'Conhecimentos Específicos'
     if len(qs) < 10:
         cli.delete_object(Bucket='apostila', Key=P.PREFIXO + a); continue
     P.grava(cli, a, qs)
