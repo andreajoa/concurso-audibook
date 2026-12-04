@@ -143,9 +143,25 @@ def ler_caderno(pdf):
                     continue
                 tam = max(s['size'] for s in ln['spans'])
                 negrito = all((s['flags'] & 16) or 'Bold' in s['font'] for s in ln['spans'] if s['text'].strip())
-                lcol = 0 if ln['bbox'][0] < W * 0.48 else 1
+                lx0, lx1 = ln['bbox'][0], ln['bbox'][2]
+                lcol = -1 if (lx0 < W * 0.46 and lx1 > W * 0.54) else (0 if lx0 < W * 0.48 else 1)
                 linhas.append((i, lcol, ly0, 'b' if negrito else 't', txt, tam))
-    linhas.sort(key=lambda r: (r[0], r[1], r[2]))
+    # página em 2 colunas: cada linha larga (título centralizado) abre uma faixa nova; a ordem de
+    # leitura é página → faixa → coluna → altura, assim o título fica entre o que vem antes e depois dele
+    largas = {}
+    for r in linhas:
+        if r[1] == -1:
+            largas.setdefault(r[0], []).append(r[2])
+    def faixa(r):
+        return sum(1 for y in largas.get(r[0], []) if y < r[2] - 0.5) + (0 if r[1] == -1 else 0.5)
+    linhas.sort(key=lambda r: (r[0], faixa(r), max(r[1], 0), r[2]))
+    # cabeçalho corrido (mesmo texto em negrito em 3+ páginas) não é título de matéria
+    from collections import defaultdict
+    pags_txt = defaultdict(set)
+    for r in linhas:
+        if r[3] == 'b':
+            pags_txt[r[4]].add(r[0])
+    corrido = {k for k, v in pags_txt.items() if len(v) >= 3 and not re.fullmatch(r'\d+', k)}
     corpo = sorted(r[5] for r in linhas if r[3] == 't')
     base = corpo[len(corpo) // 2] if corpo else 10
     qs, cur, esperado, materia = [], None, 1, ''
@@ -179,7 +195,14 @@ def ler_caderno(pdf):
                 cur['apoio'] = apoio
             esperado += 1; alt = None; titulo_aberto = False
             continue
-        if tam >= base + 1.5 and tipo == 'b' and len(txt) <= 70 and not re.match(r'^\(?[A-E]\)', txt):
+        if txt in corrido:
+            continue
+        if (tam >= base + 1.5 and tipo == 'b' and len(txt) <= 70 and not re.match(r'^\(?[A-E]\)', txt)
+                # dentro de uma questão ainda sem as 5 alternativas é tabela/figura/destaque, não título
+                and not (cur is not None and len(cur['alts']) < 5)
+                and re.search(r'[A-Za-zÀ-ÿ]{3,}', txt) and not re.match(r'^[\d(=.,-]', txt)
+                and not re.match(r'^(Texto|T[íi]tulo|Tabela|Figura|Gr[áa]fico|Quadro)\s*[IVX\d]', txt, re.I)
+                and not re.search(r'enunciado|quest(ões|ao|ão)\s+\d', txt, re.I)):
             # título de matéria
             fecha_fora()
             if cur:
