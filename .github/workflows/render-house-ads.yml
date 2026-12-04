@@ -1,0 +1,48 @@
+name: Render house ads
+# Anúncios do próprio portal (HyperFrames + GSAP, sem som, 8 s em loop) renderizados na nuvem.
+# Fonte: ops/house-ads (gerar.py). Saída: public/ads/*.mp4 + pôster .jpg, commitados no mesmo branch.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Renderizar só os slugs que contêm este texto (vazio = todos)'
+        required: false
+        default: ''
+  push:
+    branches-ignore: [main]
+    paths: ['ops/house-ads/ads/**', 'ops/house-ads/render.sh']
+permissions:
+  contents: write
+concurrency:
+  group: house-ads-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: FedericoCarboni/setup-ffmpeg@v3
+        id: ffmpeg
+      - name: ffmpeg ok
+        run: ffmpeg -version | head -1 && ffprobe -version | head -1
+      - name: Render
+        env:
+          ONLY: ${{ github.event.inputs.only }}
+        run: bash ops/house-ads/render.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: house-ads-qa
+          path: ops/house-ads/qa
+          retention-days: 7
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/ads
+          git diff --cached --quiet && exit 0
+          git commit -m "chore(ads): render dos anúncios do portal [skip ci]"
+          git push

@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "apostila-audiobook-wide",
+    "ad": "apostila-audiobook",
+    "variant": "wide",
+    "width": 1280,
+    "height": 720,
+    "clip_url": "https://assets.mixkit.co/active_storage/video_items/99899/1717706085/99899-video-720.mp4",
+    "href": "/apostilas-para-concurso"
+  },
+  {
+    "slug": "apostila-audiobook-vertical",
+    "ad": "apostila-audiobook",
+    "variant": "vertical",
+    "width": 720,
+    "height": 1280,
+    "clip_url": "https://assets.mixkit.co/active_storage/video_items/99899/1717706085/99899-video-720.mp4",
+    "href": "/apostilas-para-concurso"
+  },
+  {
+    "slug": "correcao-redacao-wide",
+    "ad": "correcao-redacao",
+    "variant": "wide",
+    "width": 1280,
+    "height": 720,
+    "clip_url": "https://assets.mixkit.co/videos/42655/42655-720.mp4",
+    "href": "/apostilas/curso-redacao-concursos-2026"
+  },
+  {
+    "slug": "correcao-redacao-vertical",
+    "ad": "correcao-redacao",
+    "variant": "vertical",
+    "width": 720,
+    "height": 1280,
+    "clip_url": "https://assets.mixkit.co/videos/42655/42655-720.mp4",
+    "href": "/apostilas/curso-redacao-concursos-2026"
+  },
+  {
+    "slug": "caderno-de-erros-wide",
+    "ad": "caderno-de-erros",
+    "variant": "wide",
+    "width": 1280,
+    "height": 720,
+    "clip_url": "https://assets.mixkit.co/videos/50126/50126-720.mp4",
+    "href": "/ferramentas/caderno-de-erros"
+  },
+  {
+    "slug": "caderno-de-erros-vertical",
+    "ad": "caderno-de-erros",
+    "variant": "vertical",
+    "width": 720,
+    "height": 1280,
+    "clip_url": "https://assets.mixkit.co/videos/50126/50126-720.mp4",
+    "href": "/ferramentas/caderno-de-erros"
+  },
+  {
+    "slug": "cronograma-edital-wide",
+    "ad": "cronograma-edital",
+    "variant": "wide",
+    "width": 1280,
+    "height": 720,
+    "clip_url": "https://assets.mixkit.co/videos/50109/50109-720.mp4",
+    "href": "/ferramentas/cronograma-de-estudos"
+  },
+  {
+    "slug": "cronograma-edital-vertical",
+    "ad": "cronograma-edital",
+    "variant": "vertical",
+    "width": 720,
+    "height": 1280,
+    "clip_url": "https://assets.mixkit.co/videos/50109/50109-720.mp4",
+    "href": "/ferramentas/cronograma-de-estudos"
+  },
+  {
+    "slug": "trilha-do-dia-wide",
+    "ad": "trilha-do-dia",
+    "variant": "wide",
+    "width": 1280,
+    "height": 720,
+    "clip_url": "https://assets.mixkit.co/videos/50133/50133-720.mp4",
+    "href": "/ferramentas/trilha-do-dia"
+  },
+  {
+    "slug": "trilha-do-dia-vertical",
+    "ad": "trilha-do-dia",
+    "variant": "vertical",
+    "width": 720,
+    "height": 1280,
+    "clip_url": "https://assets.mixkit.co/videos/50133/50133-720.mp4",
+    "href": "/ferramentas/trilha-do-dia"
+  },
+  {
+    "slug": "trilha-plus-wide",
+    "ad": "trilha-plus",
+    "variant": "wide",
+    "width": 1280,
+    "height": 720,
+    "clip_url": "https://assets.mixkit.co/videos/42741/42741-720.mp4",
+    "href": "/plus"
+  },
+  {
+    "slug": "trilha-plus-vertical",
+    "ad": "trilha-plus",
+    "variant": "vertical",
+    "width": 720,
+    "height": 1280,
+    "clip_url": "https://assets.mixkit.co/videos/42741/42741-720.mp4",
+    "href": "/plus"
+  },
+  {
+    "slug": "clube-wide",
+    "ad": "clube",
+    "variant": "wide",
+    "width": 1280,
+    "height": 720,
+    "clip_url": "https://assets.mixkit.co/videos/51612/51612-720.mp4",
+    "href": "/membros"
+  },
+  {
+    "slug": "clube-vertical",
+    "ad": "clube",
+    "variant": "vertical",
+    "width": 720,
+    "height": 1280,
+    "clip_url": "https://assets.mixkit.co/videos/51612/51612-720.mp4",
+    "href": "/membros"
+  }
+]
