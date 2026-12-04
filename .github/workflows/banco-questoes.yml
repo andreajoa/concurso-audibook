@@ -1,0 +1,27 @@
+name: Banco de questoes
+on:
+  workflow_dispatch:
+    inputs:
+      cmd: { description: 'comando', required: true, default: 'limpar' }
+  push:
+    branches-ignore: [main]
+    paths: ['ops/banco-questoes/**']
+permissions: { contents: read }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q pymupdf boto3
+      - name: Rodar
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          DRY: ''
+        run: |
+          CMD="${{ github.event.inputs.cmd || 'limpar' }}"
+          set -- $CMD
+          python ops/banco-questoes/$1.py "${@:2}"

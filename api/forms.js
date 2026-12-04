@@ -8,6 +8,7 @@ const membro=require('../lib/member');
 const corretor=require('../lib/corretor-handler');
 const plus=require('../lib/plus-handler');
 const ia=require('../lib/ia-explica');
+const questoes=require('../lib/questoes-handler');
 module.exports=(req,res)=>{
   // Clube de membros: o link do e-mail de confirmação chega aqui por GET.
   // Corretor de Redação com IA (bônus do curso): /api/corretor é reescrito para cá.
@@ -20,5 +21,6 @@ module.exports=(req,res)=>{
   if(req.body?.kind==='caderno')return caderno(req,res);
   if(req.body?.kind==='plus')return plus(req,res);
   if(req.body?.kind==='ia')return ia(req,res);
+  if(req.body?.kind==='questoes')return questoes(req,res);
   return res.status(400).json({error:'Solicitação inválida.'});
 };

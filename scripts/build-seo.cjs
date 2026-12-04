@@ -902,6 +902,38 @@ renderPage({
    o Plus guarda o caderno de erros em todos os aparelhos e libera 20 correções de redação com IA por mês.
    Grátis continua existindo como amostra: 1 correção por mês e o caderno em um aparelho. */
 renderPage({
+  path: '/banco-de-questoes',
+  title: 'Banco de questões de concursos com provas oficiais e gabarito definitivo',
+  metaTitle: 'Banco de questões de concurso grátis: provas oficiais FGV',
+  description: 'Resolva questões reais de concursos, tiradas das provas oficiais publicadas pela banca, com gabarito definitivo, treino e simulado. 10 por dia grátis.',
+  kicker: 'BANCO DE QUESTÕES · PROVAS OFICIAIS',
+  lead: 'Questões reais de concursos já aplicados, copiadas do caderno de prova oficial que a própria banca publica, com o gabarito definitivo. Treine por concurso, cargo e matéria ou faça um simulado com cronômetro.',
+  keyFacts: [['Questões no banco', '<span data-bq-total>—</span>'], ['Origem', 'Cadernos de prova e gabaritos oficiais'], ['Grátis', '10 respostas por dia, sem cadastro'], ['Trilha Plus', 'Sem limite + explicação com IA']],
+  body:
+    '<section class="tool" aria-labelledby="bq-app"><h2 id="bq-app">Resolva agora</h2><div data-banco-questoes></div>' +
+    '<noscript><p>O banco de questões precisa de JavaScript para funcionar.</p></noscript></section>' +
+    '<h2>De onde vêm as questões</h2>' +
+    '<p>Cada questão sai do caderno de prova oficial que a banca publica na página pública do concurso, e a resposta vem do gabarito definitivo, já com os recursos julgados. Questões anuladas ficam de fora, assim como as que dependem de figura ou gráfico, até que possamos mostrá-las do jeito da prova. Abaixo de cada questão há o link para o PDF oficial e para a página do concurso.</p>' +
+    '<p>Prova de concurso público é ato oficial e não tem proteção de direito autoral (Lei 9.610/1998, art. 8º, inciso I). Textos de apoio são reproduzidos como aparecem na prova, com a referência que a própria prova traz. A organização, a classificação por matéria e as explicações são do Trilha Aprova; não copiamos bancos de outras plataformas.</p>' +
+    '<h2>Treino ou simulado</h2>' +
+    '<p>No treino você vê o gabarito oficial a cada resposta. No simulado, 20 questões seguidas com cronômetro e o resultado por matéria no fim. Errou? Com um clique a IA explica a resposta certa, por que a sua alternativa está errada e qual era a pegadinha. Anote o erro no <a href="/ferramentas/caderno-de-erros">caderno de erros</a> para ele voltar na revisão.</p>' +
+    '<h2>Grátis e Trilha Plus</h2>' +
+    '<p>Sem cadastro, você responde 10 questões por dia. No <a href="/plus">Trilha Plus</a> (R$ 24,90 por mês) não há limite de questões, e você tem 60 explicações com IA, 20 correções de redação por mês e o caderno de erros em todos os aparelhos.</p>' +
+    '<h2>Pedido de remoção</h2>' +
+    '<p>É autor de um texto de apoio ou representa a banca e quer que algum conteúdo saia do banco? Escreva pelo <a href="/contato">atendimento</a> indicando a questão; removemos o conteúdo indicado.</p>',
+  faq: [
+    ['As questões são reais?', 'Sim. Todas vêm do caderno de prova oficial publicado pela banca, com a resposta do gabarito definitivo.'],
+    ['Preciso me cadastrar?', 'Não. São 10 respostas grátis por dia sem cadastro. Para resolver sem limite, assine o Trilha Plus.'],
+    ['De quais bancas são as questões?', 'Começamos pelas provas da FGV, que publica os cadernos e os gabaritos definitivos na página de cada concurso. Outras bancas entram à medida que publicam as provas.'],
+    ['A explicação com IA é confiável?', 'Ela parte do gabarito oficial, mas pode errar. Use como apoio e confira no material de estudo.']
+  ],
+  styles: ['/ferramentas.css', '/banco-questoes.css'],
+  scripts: ['/banco-questoes.js'],
+  trail: [['Ferramentas', '/ferramentas']],
+  priority: '0.8'
+});
+
+renderPage({
   path: '/plus',
   title: 'Trilha Plus: caderno de erros sincronizado e 20 correções de redação por mês',
   metaTitle: 'Trilha Plus: correção de redação com IA por R$ 24,90/mês',
@@ -920,6 +952,7 @@ renderPage({
     '<div class="plus-table"><table><thead><tr><th></th><th>Grátis</th><th>Trilha Plus</th></tr></thead><tbody>' +
     '<tr><td>Correção de redação com IA</td><td>1 por mês</td><td><b>20 por mês</b></td></tr>' +
     '<tr><td>Caderno de erros</td><td>Em um aparelho</td><td><b>Em todos, sincronizado</b></td></tr>' +
+    '<tr><td>Banco de questões de provas oficiais</td><td>10 por dia</td><td><b>Sem limite</b></td></tr>' +
     '<tr><td>Explicação de questão com IA</td><td>3 por mês</td><td><b>60 por mês</b></td></tr>' +
     '<tr><td>Cronograma, edital verticalizado, trilha do dia e calculadora</td><td>Grátis</td><td>Grátis</td></tr>' +
     '<tr><td>Preço</td><td>R$ 0</td><td><b>R$ 24,90 por mês</b></td></tr>' +
