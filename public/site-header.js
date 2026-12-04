@@ -143,3 +143,12 @@
   s.defer = true;
   document.head.appendChild(s);
 })();
+
+// Anúncios do próprio portal (vídeos HyperFrames sem som), só nas páginas de conteúdo.
+(function () {
+  if (document.querySelector('script[src^="/trilha-ads.js"]')) return;
+  var s = document.createElement('script');
+  s.src = '/trilha-ads.js?v=20261204';
+  s.defer = true;
+  document.head.appendChild(s);
+})();

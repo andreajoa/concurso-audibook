@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>trilha-apostila-audiobook-wide</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Grav";src:url("assets/InterDisplay-Black.ttf");font-weight:900}
+@font-face{font-family:"Flex";src:url("assets/RobotoFlex.ttf");font-weight:100 1000;font-stretch:25% 151%}
+@font-face{font-family:"Mono";src:url("assets/JetBrainsMono.ttf");font-weight:100 800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#041A35;overflow:hidden}
+#root{width:1280px;height:720px;position:relative;overflow:hidden;background:#041A35;color:#fff;font-family:"Flex",sans-serif}
+.a{position:absolute}
+.scene{position:absolute;left:0;top:0;width:1280px;height:720px;overflow:hidden}
+.mask{overflow:hidden;padding:3px 0}
+.mono{font-family:"Mono",monospace;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.grav{font-family:"Grav",sans-serif;font-weight:900;font-feature-settings:"cv11","cv10","ss07";letter-spacing:-.02em}
+#bg{position:absolute;left:0;top:0;width:1280px;height:720px;object-fit:cover;object-position:50% 40%}
+.hl{font-family:"Grav",sans-serif;font-weight:900;font-feature-settings:"cv11","cv10","ss07";letter-spacing:-.025em;font-size:60px;line-height:1.02;color:#fff}
+.hl.g{color:#E1BD61}
+.step{display:flex;align-items:center;gap:20px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14);border-left:8px solid #E1BD61;border-radius:16px;padding:18px 22px}
+.badge{min-width:66px;height:66px;border-radius:14px;background:#E1BD61;color:#0B1626;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}
+.st-t{font-size:25px;line-height:1.1;margin-bottom:5px}
+.st-d{font-size:19px;line-height:1.3;color:rgba(255,255,255,.84)}
+.pill{display:inline-block;background:#08284F;color:#fff;font-size:14px;padding:11px 16px;border-radius:999px}
+.grid{position:absolute;inset:-80px;background-image:linear-gradient(to right,#DED4BE88 1.5px,transparent 1.5px),linear-gradient(to bottom,#DED4BE88 1.5px,transparent 1.5px);background-size:72px 72px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-width="1280" data-height="720" data-fps="30" data-duration="8.000" data-start="0">
+
+  <!-- pessoa real: Mixkit #99899 (Mixkit Stock Video Free License) -->
+  <video id="bg" class="clip" src="assets/clip.mp4" muted playsinline data-start="0" data-duration="5.700" data-track-index="0" style="z-index:1"></video>
+
+  <!-- CENA 1 — gancho sobre a pessoa (0 – 3.2s) -->
+  <div id="s1" class="clip scene" data-start="0" data-duration="3.200" data-track-index="1" style="z-index:10" data-layout-allow-overlap>
+    <div id="shade" class="a" style="inset:0;background:linear-gradient(90deg,#041A35 0%,#041A35EE 38%,#041A3570 62%,#041A3500 85%)"></div>
+    <div class="a" style="left:64px;top:44px;display:flex;gap:12px;align-items:center">
+      <div id="logo" class="grav" style="font-size:26px;color:#fff;letter-spacing:.01em">TRILHA <span style="color:#E1BD61">APROVA</span></div>
+    </div>
+    <div class="a" style="left:64px;top:0;bottom:0;width:640px;display:flex;flex-direction:column;justify-content:center">
+      <div id="eb" class="mono" style="display:inline-block;align-self:flex-start;background:#E1BD61;color:#0B1626;font-size:15px;padding:9px 14px;border-radius:6px;margin-bottom:22px">APOSTILA COMPLETA + AUDIOBOOK</div>
+      <div><div class="mask"><div class="hl" id="hl0">ESTUDE LENDO</div></div>
+<div class="mask"><div class="hl g" id="hl1">E OUVINDO</div></div>
+<div class="mask"><div class="hl" id="hl2">NO CAMINHO.</div></div></div>
+      <div id="rule" style="width:420px;height:6px;background:#E1BD61;margin:24px 0 20px;transform-origin:0 50%"></div>
+      <div id="sub" style="font-size:24px;line-height:1.38;color:rgba(255,255,255,.92);max-width:560px">PDF completo do seu concurso, feito pelo edital, com audiobook incluso.</div>
+    </div>
+  </div>
+
+  <!-- CENA 2 — como funciona (3.2 – 5.7s), a pessoa continua ao fundo -->
+  <div id="s2" class="clip scene" data-start="3.200" data-duration="2.500" data-track-index="2" style="z-index:20" data-layout-allow-overlap>
+    <div id="dim" class="a" style="inset:0;background:#041A3566"></div>
+    <div id="panel" class="a" style="top:0;right:0;bottom:0;width:700px;border-radius:34px 0 0 34px;padding:56px 54px;display:flex;flex-direction:column;justify-content:center;background:#08284F;box-shadow:0 -10px 60px rgba(0,0,0,.35)">
+      <div id="s2t" class="grav" style="font-size:38px;line-height:1.08;margin-bottom:14px">COMO FUNCIONA</div>
+      <div id="s2bar" style="width:180px;height:6px;background:#E1BD61;margin-bottom:24px;transform-origin:0 50%"></div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+<div class="step" id="st0"><div class="badge mono">01</div><div><div class="st-t grav">ESCOLHA O CONCURSO</div><div class="st-d">Apostilas para concursos de todo o Brasil</div></div></div>
+<div class="step" id="st1"><div class="badge mono">02</div><div><div class="st-t grav">CHECKOUT SEGURO</div><div class="st-d">Pagamento único, sem mensalidade</div></div></div>
+<div class="step" id="st2"><div class="badge mono">03</div><div><div class="st-t grav">ACESSO NA HORA</div><div class="st-d">PDF + audiobook na sua área do aluno</div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CENA 3 — chamada clara, fundo creme (5.7 – 8.0s) -->
+  <div id="s3" class="clip scene" data-start="5.700" data-duration="2.300" data-track-index="3" style="z-index:30;background:#FBF8F1;color:#0B1626" data-layout-allow-overlap>
+    <div id="g3" class="grid"></div>
+    <div id="s3top" class="a" style="left:0;top:0;width:1280px;height:16px;background:#E1BD61;transform-origin:0 50%"></div>
+    <div id="card" class="a" style="left:150px;right:150px;top:70px;bottom:70px;padding:40px 60px;background:#fff;border:4px solid #0B1626;border-radius:26px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 24px 60px rgba(11,22,38,.14)">
+      <div class="mono" style="background:#08284F;color:#E1BD61;font-size:15px;padding:9px 18px;border-radius:8px;margin-bottom:16px">TRILHA APROVA</div>
+      <div id="big" class="grav" style="font-size:54px;line-height:1.0;color:#08284F;margin-bottom:12px">A PARTIR DE R$ 15,90</div>
+      <div class="mono" style="font-size:17px;color:#15756E;line-height:1.35;margin-bottom:18px">PAGAMENTO ÚNICO · SEM MENSALIDADE</div>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:22px"><span class="pill mono" id="bp0">✓ PDF completo</span><span class="pill mono" id="bp1">✓ Audiobook incluso</span><span class="pill mono" id="bp2">✓ Simulados com gabarito</span></div>
+      <div id="cta" class="grav" style="background:#E1BD61;color:#0B1626;font-size:28px;padding:18px 34px;border-radius:16px;border:3px solid #0B1626">VER APOSTILAS →</div>
+      <div class="mono" style="margin-top:14px;font-size:13px;color:#0B1626;opacity:.75;letter-spacing:.03em;text-transform:none">concursotrilhaaprova.online/apostilas-para-concurso</div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var tl = gsap.timeline({paused:true});
+  tl.fromTo("#bg",{scale:1.12},{scale:1.0,duration:5.7,ease:"none"},0);
+  tl.fromTo("#shade",{opacity:.55},{opacity:1,duration:.6,ease:"power2.out"},0);
+  tl.fromTo("#logo",{y:-20,opacity:0},{y:0,opacity:1,duration:.4,ease:"expo.out"},.05);
+  tl.fromTo("#eb",{x:-30,opacity:0},{x:0,opacity:1,duration:.36,ease:"expo.out"},.08);
+  tl.fromTo("#hl0",{yPercent:110,opacity:0},{yPercent:0,opacity:1,duration:.46,ease:"expo.out"},0.18);
+  tl.fromTo("#hl1",{yPercent:110,opacity:0},{yPercent:0,opacity:1,duration:.46,ease:"expo.out"},0.31);
+  tl.fromTo("#hl2",{yPercent:110,opacity:0},{yPercent:0,opacity:1,duration:.46,ease:"expo.out"},0.44);
+  tl.fromTo("#rule",{scaleX:0},{scaleX:1,duration:.5,ease:"expo.out"},.66);
+  tl.fromTo("#sub",{y:24,opacity:0},{y:0,opacity:1,duration:.44,ease:"expo.out"},.8);
+  tl.to("#hl1",{scale:1.04,transformOrigin:"0% 50%",duration:.3,ease:"sine.inOut"},1.9);
+  tl.to("#hl1",{scale:1.0,duration:.3,ease:"sine.inOut"},2.2);
+
+  tl.fromTo("#dim",{opacity:0},{opacity:1,duration:.3},3.2);
+  tl.fromTo("#panel",{x: 760},{x: 0,duration:.55,ease:"expo.out"},3.2);
+  tl.fromTo("#s2t",{y:24,opacity:0},{y:0,opacity:1,duration:.4,ease:"expo.out"},3.40);
+  tl.fromTo("#s2bar",{scaleX:0},{scaleX:1,duration:.4,ease:"expo.out"},3.50);
+  tl.fromTo("#st0",{x:60,opacity:0},{x:0,opacity:1,duration:.44,ease:"expo.out"},3.65);
+  tl.fromTo("#st1",{x:60,opacity:0},{x:0,opacity:1,duration:.44,ease:"expo.out"},3.95);
+  tl.fromTo("#st2",{x:60,opacity:0},{x:0,opacity:1,duration:.44,ease:"expo.out"},4.25);
+
+  tl.fromTo("#g3",{x:0,y:0},{x:-36,y:-36,duration:2.30,ease:"none"},5.7);
+  tl.fromTo("#s3top",{scaleX:0},{scaleX:1,duration:.35,ease:"expo.out"},5.7);
+  tl.fromTo("#card",{y:50,opacity:0,scale:.95},{y:0,opacity:1,scale:1,duration:.48,ease:"expo.out"},5.73);
+  tl.fromTo("#big",{scale:.86,opacity:0},{scale:1,opacity:1,duration:.42,ease:"back.out(1.6)"},5.88);
+  tl.fromTo("#bp0",{y:20,opacity:0},{y:0,opacity:1,duration:.32,ease:"back.out(1.6)"},6.25);
+  tl.fromTo("#bp1",{y:20,opacity:0},{y:0,opacity:1,duration:.32,ease:"back.out(1.6)"},6.37);
+  tl.fromTo("#bp2",{y:20,opacity:0},{y:0,opacity:1,duration:.32,ease:"back.out(1.6)"},6.49);
+  tl.fromTo("#cta",{scale:.86,opacity:0},{scale:1,opacity:1,duration:.42,ease:"back.out(1.7)"},6.50);
+  tl.to("#cta",{scale:1.05,duration:.28,ease:"sine.inOut"},7.15);
+  tl.to("#cta",{scale:1.0,duration:.28,ease:"sine.inOut"},7.43);
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+})();
+</script>
+</body>
+</html>
