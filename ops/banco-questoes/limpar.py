@@ -1,0 +1,53 @@
+"""Limpeza do banco no R2:
+1) gabarito conflitante: questões idênticas (enunciado + alternativas) com gabarito diferente entre provas.
+   Prova com 3+ conflitos = casamento de gabarito suspeito → sai inteira. Conflito isolado → sai só a questão.
+2) matéria padronizada (maiúsculas, prefixos "Módulo II –", variações de caixa)."""
+import json, re, sys, collections
+sys.path.insert(0, 'ops/banco-questoes')
+import processar as P
+cli = P.r2()
+ler = lambda k: json.loads(cli.get_object(Bucket='apostila', Key=P.PREFIXO + k)['Body'].read())
+idx = ler('indice.json')
+dados = {c['arquivo']: ler(c['arquivo']) for c in idx['cadernos']}
+chave = lambda q: re.sub(r'\W+', '', (q['enunciado'] + '|'.join(q['alternativas'][l] for l in 'ABCDE')).lower())
+grupos = collections.defaultdict(list)
+for arq, qs in dados.items():
+    for q in qs:
+        grupos[chave(q)].append((arq, q['id'], q['gabarito']))
+conf_por_arq = collections.Counter(); ids_conf = set()
+for v in grupos.values():
+    if len({g for _, _, g in v}) > 1:
+        for arq, qid, g in v:
+            conf_por_arq[arq] += 1; ids_conf.add(qid)
+fora = {a for a, n in conf_por_arq.items() if n >= 3}
+print('provas retiradas (3+ conflitos):', len(fora)); print('questões isoladas retiradas:', sum(1 for a, qs in dados.items() if a not in fora for q in qs if q['id'] in ids_conf))
+
+SIGLAS = {'SUS', 'TI', 'LGPD', 'CLT', 'ECA', 'LDB', 'SQL', 'BIM', 'CF', 'TCE', 'TJ', 'MP', 'PCD'}
+def materia(m):
+    m = re.sub(r'^(M[óo]dulo|Bloco|Parte|Prova)\s+[IVX0-9]+\s*[–:-]\s*', '', m.strip(), flags=re.I)
+    m = re.sub(r'\s+', ' ', m).strip(' –-:')
+    if not m: return 'Geral'
+    pal = []
+    for i, w in enumerate(m.split(' ')):
+        if w.upper() in SIGLAS: pal.append(w.upper()); continue
+        lw = w.lower()
+        pal.append(lw if (i and lw in ('de', 'da', 'do', 'das', 'dos', 'e', 'em', 'a', 'o', 'à', 'ao', 'para', 'com', 'na', 'no')) else lw[:1].upper() + lw[1:])
+    return ' '.join(pal)
+
+novos = []
+for c in idx['cadernos']:
+    a = c['arquivo']
+    if a in fora:
+        cli.delete_object(Bucket='apostila', Key=P.PREFIXO + a); continue
+    qs = [q for q in dados[a] if q['id'] not in ids_conf]
+    for q in qs: q['materia'] = materia(q['materia'])
+    if len(qs) < 10:
+        cli.delete_object(Bucket='apostila', Key=P.PREFIXO + a); continue
+    P.grava(cli, a, qs)
+    mats = collections.Counter(q['materia'] for q in qs)
+    novos.append({**c, 'total': len(qs), 'materias': dict(mats)})
+P.grava(cli, 'indice.json', {'atualizado_em': P.HOJE, 'total': sum(c['total'] for c in novos), 'cadernos': novos})
+mats = collections.Counter()
+for c in novos: mats.update(c['materias'])
+print('FINAL', sum(c['total'] for c in novos), 'questões em', len(novos), 'provas de', len({c['concurso_slug'] for c in novos}), 'concursos')
+print('materias', len(mats), mats.most_common(25))
