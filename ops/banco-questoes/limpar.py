@@ -26,6 +26,10 @@ SIGLAS = {'SUS', 'TI', 'LGPD', 'CLT', 'ECA', 'LDB', 'SQL', 'BIM', 'CF', 'TCE', '
 def materia(m):
     m = re.sub(r'^(M[óo]dulo|Bloco|Parte|Prova)\s+[IVX0-9]+\s*[–:-]\s*', '', m.strip(), flags=re.I)
     m = re.sub(r'\s+', ' ', m).strip(' –-:')
+    # título do bloco grudado na matéria: "Conhecimentos Básicos Língua Portuguesa" → "Língua Portuguesa"
+    m2 = re.sub(r'^Conhecimentos\s+(B[áa]sicos|Gerais|Espec[íi]ficos|Complementares|Comuns)\s*[–:-]?\s+(?!(Avan[çc]ados|Complementares|e\b))', '', m, flags=re.I)
+    if len(m2) >= 4: m = m2
+    m = re.sub(r'(?i)racioc[íi]nio l[óo]gico[- ]+matem[áa]tico', 'Raciocínio Lógico-Matemático', m)
     if not m: return 'Geral'
     pal = []
     for i, w in enumerate(m.split(' ')):
