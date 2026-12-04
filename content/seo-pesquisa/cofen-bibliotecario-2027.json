@@ -1,0 +1,93 @@
+{
+  "slug": "cofen-bibliotecario-2027",
+  "data": "2026-12-04",
+  "consultaPrincipal": "apostila cofen bibliotecário",
+  "concorrentes": [
+    {
+      "url": "https://www.editorasolucao.com.br/blog/concurso/coren-sp",
+      "titulo": "Editora Solução: Coren-SP Analista Suporte à Gestão, PDF — cargo de nível superior equivalente do Sistema Cofen/Conselhos Regionais; sem apostila do Cofen Bibliotecário em 04/12/2026",
+      "cobre": [
+        "digital R$ 42,84"
+      ]
+    },
+    {
+      "url": "https://www.aprovaconcursos.com.br/concursos/conselho-federal-de-enfermagem",
+      "titulo": "Aprova Concursos: preparação Cofen Bibliotecário (curso, não é apostila PDF)",
+      "cobre": [
+        "curso R$ 499,90"
+      ]
+    },
+    {
+      "url": "https://voceconcursado.com.br/blog/edital-verticalizado-cofen-2026/",
+      "titulo": "Você Concursado: edital verticalizado gratuito do Cofen 2026 (não é apostila)",
+      "cobre": [
+        "edital verticalizado"
+      ]
+    }
+  ],
+  "precoRegra": "não há apostila PDF específica de Bibliotecário do Cofen nos concorrentes em 04/12/2026; referência: menor PDF de cargo de nível superior equivalente do Sistema Cofen/Conselhos Regionais, Editora Solução (Coren-SP Analista Suporte à Gestão), R$ 42,84; menos R$ 2,00 = R$ 40,84, arredondado para baixo até ,90: R$ 39,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila cofen bibliotecário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cofen bibliotecário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cofen 2026 bibliotecário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cofen bibliotecário salário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cofen concurso quadrix",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital cofen 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cofen bibliotecário o que cai",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso bibliotecário 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila biblioteconomia concurso",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "catálogo pinakes brcris concurso",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Bibliotecário do Cofen?",
+      "resposta": "R$ 18.950,52 de salário-base, mais auxílios (refeição, alimentação, saúde, creche e transporte), pela CLT, em Brasília/DF, 40 horas.",
+      "fonte": "Edital nº 01/2026 do Cofen (Instituto Quadrix)"
+    },
+    {
+      "pergunta": "Quem pode fazer o concurso de Bibliotecário do Cofen?",
+      "resposta": "Quem tem graduação em Biblioteconomia de instituição credenciada pelo MEC e registro ativo no Conselho Regional de Biblioteconomia (CRB).",
+      "fonte": "Edital nº 01/2026 do Cofen, Anexo II"
+    },
+    {
+      "pergunta": "O que é o Catálogo Pinakes, cobrado no concurso do Cofen?",
+      "resposta": "É o catálogo coletivo integrado do Ibict, criado pelo Projeto Pinakes (iniciado no fim de 2019) para modernizar o CCN, a Rede Bibliodata e o COMUT.",
+      "fonte": "Ibict"
+    },
+    {
+      "pergunta": "Como é a prova do Cofen para Bibliotecário?",
+      "resposta": "120 itens Certo ou Errado (40 básicos, 30 complementares, 50 específicos), um erro anula um acerto, e discursiva de 20 a 30 linhas, em 28/02/2027 à tarde.",
+      "fonte": "Edital nº 01/2026 do Cofen"
+    }
+  ]
+}

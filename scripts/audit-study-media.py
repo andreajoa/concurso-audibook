@@ -142,6 +142,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1188,
         'topics': ['cofen', 'analista de suporte técnico', 'gabarito', 'simulado', 'service desk'],
     },
+    'cofen-bibliotecario-2027': {
+        'pages': 1158,
+        'topics': ['cofen', 'bibliotecário', 'gabarito', 'simulado', 'cdu'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 828,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
