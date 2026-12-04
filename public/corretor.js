@@ -72,6 +72,7 @@
         go.disabled = false;
         if (!x.j.ok) return erro(x.j.error || 'Não foi possível corrigir agora.');
         var r = x.j.resultado;
+        (window.__tmq = window.__tmq || []).push(['tool_use', 'corretor', 'corrigiu']);
         if (r.legivel === false) return erro(r.aviso || 'Não conseguimos ler a redação. Tire outra foto com mais luz e a folha inteira.');
         msg.textContent = ''; ultimo = r; mostrar(r, x.j.restantes);
       })
