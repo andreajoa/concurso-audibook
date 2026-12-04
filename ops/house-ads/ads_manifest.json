@@ -90,6 +90,24 @@
     "href": "/ferramentas/trilha-do-dia"
   },
   {
+    "slug": "trilha-plus-wide",
+    "ad": "trilha-plus",
+    "variant": "wide",
+    "width": 1280,
+    "height": 720,
+    "clip_url": "https://assets.mixkit.co/videos/42741/42741-720.mp4",
+    "href": "/plus"
+  },
+  {
+    "slug": "trilha-plus-vertical",
+    "ad": "trilha-plus",
+    "variant": "vertical",
+    "width": 720,
+    "height": 1280,
+    "clip_url": "https://assets.mixkit.co/videos/42741/42741-720.mp4",
+    "href": "/plus"
+  },
+  {
     "slug": "clube-wide",
     "ad": "clube",
     "variant": "wide",
