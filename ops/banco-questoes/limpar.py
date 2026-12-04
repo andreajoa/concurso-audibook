@@ -25,6 +25,7 @@ print('provas retiradas (3+ conflitos):', len(fora)); print('questões isoladas 
 SIGLAS = {'SUS', 'TI', 'LGPD', 'CLT', 'ECA', 'LDB', 'SQL', 'BIM', 'CF', 'TCE', 'TJ', 'MP', 'PCD'}
 def materia(m):
     m = re.sub(r'\s+ATEN[ÇC][ÃA]O[!:.]?$', '', m.strip(), flags=re.I)
+    m = re.sub(r'^[A-Za-z]{2,}\d{2,}_', '', m)
     m = re.sub(r'^Prova\s+Objetiva\s*[–:-]?\s*', '', m.strip(), flags=re.I)
     m = re.sub(r'^(M[óo]dulo|Bloco|Parte|Prova|Eixo)\s+[IVX0-9]+\s*[–:-]?\s*(?=\S)', '', m, flags=re.I)
     m = re.sub(r'^M[óo]dulo\s+de\s+', '', m, flags=re.I)
@@ -39,7 +40,7 @@ def materia(m):
         if w.upper() in SIGLAS: pal.append(w.upper()); continue
         lw = w.lower()
         pal.append(lw if (i and lw in ('de', 'da', 'do', 'das', 'dos', 'e', 'em', 'a', 'o', 'à', 'ao', 'para', 'com', 'na', 'no')) else lw[:1].upper() + lw[1:])
-    return ' '.join(pal)
+    return re.sub(r'/(\w)', lambda x: '/' + x.group(1).upper(), ' '.join(pal))
 
 novos = []
 for c in idx['cadernos']:
@@ -54,6 +55,20 @@ for c in idx['cadernos']:
         m_, c_ = sem(q['materia']), sem(q.get('cargo', ''))
         if m_ and c_ and (m_ in c_ or c_ in m_ or re.match(r'^(t[ée]cnico|analista|professor|m[ée]dico|enfermeiro|agente|auxiliar|assistente|engenheiro|psic[óo]logo|cirurgi[ãa]o|veterin[áa]rio|fiscal|auditor|procurador|juiz)\b', m_)):
             q['materia'] = 'Conhecimentos Específicos'
+    # trecho de enunciado/tabela lido como título: "matéria" de 1–3 questões, ou com cara de instrução,
+    # herda a matéria da questão anterior
+    qs.sort(key=lambda q: q['num'])
+    runs, i = [], 0
+    while i < len(qs):
+        j = i
+        while j + 1 < len(qs) and qs[j + 1]['materia'] == qs[i]['materia']: j += 1
+        runs.append((i, j)); i = j + 1
+    for k, (i, j) in enumerate(runs):
+        m = qs[i]['materia']
+        instrucao = re.search(r'(considere|exibid|a seguir|respectiv|\.$)', m, re.I)
+        curto = (j - i + 1) <= 3 and 0 < k < len(runs) - 1 and qs[runs[k - 1][0]]['materia'] == qs[runs[k + 1][0]]['materia']
+        if (instrucao or curto) and k > 0:
+            for q in qs[i:j + 1]: q['materia'] = qs[runs[k - 1][0]]['materia']
     if len(qs) < 10:
         cli.delete_object(Bucket='apostila', Key=P.PREFIXO + a); continue
     P.grava(cli, a, qs)
