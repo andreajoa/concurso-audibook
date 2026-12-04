@@ -77,7 +77,7 @@ def pagina_concurso(slug):
 
 
 # ---------------------------------------------------------------- gabarito
-RUIDO_GAB = re.compile(r'(TRIBUNAL|EDITAL|GABARITO|P[áa]gina\s+\d|PROVAS? APLICADA|CONCURSO|^FGV$|RETIFICA|ASSEMBLEIA|SECRETARIA|MINIST[ÉE]RIO|PREFEITURA|^\d{2}/\d{2}/\d{4})', re.I)
+RUIDO_GAB = re.compile(r'(Quest[ãa]o Anulada|TRIBUNAL|EDITAL|GABARITO|P[áa]gina\s+\d|PROVAS? APLICADA|CONCURSO|^FGV$|RETIFICA|ASSEMBLEIA|SECRETARIA|MINIST[ÉE]RIO|PREFEITURA|^\d{2}/\d{2}/\d{4})', re.I)
 
 
 def ler_gabaritos(pdf, origem=''):
@@ -216,6 +216,15 @@ def casa_gabarito(cargo_rod, nome_arq, gabs, nq):
     Se existe um cargo mais específico que o escolhido e o caderno tem palavras a mais, recusa
     (evita dar a uma prova de Medicina o gabarito da Área Administrativa geral)."""
     alvo = tokens(cargo_rod) or tokens(nome_arq)
+    import math
+    nomes = [tokens(c) for (c, tp, gg, o) in gabs if tp == 1]
+    df = {}
+    for s in nomes:
+        for w in s:
+            df[w] = df.get(w, 0) + 1
+    N = max(1, len(nomes))
+    peso = lambda w: math.log(1 + N / df.get(w, 0.5))
+    soma = lambda s: sum(peso(w) for w in s)
     cand = []
     for (cargo, tipo, g, origem) in gabs:
         if tipo != 1 or len(g) != nq:
@@ -224,13 +233,13 @@ def casa_gabarito(cargo_rod, nome_arq, gabs, nq):
         if not tk:
             continue
         inter = tk & alvo
-        nota = len(inter) / len(tk | alvo) + 0.5 * len(inter) / len(tk)
+        nota = soma(inter) / max(1e-9, soma(tk | alvo)) + 0.5 * soma(inter) / max(1e-9, soma(tk))
         cand.append((nota, cargo, g, tk, origem))
     if not cand:
         return None, 0
     cand.sort(key=lambda c: -c[0])
     nota, cargo, g, tk, origem = cand[0]
-    if nota < 0.75:
+    if nota < 0.7:
         return None, nota
     if len(cand) > 1 and abs(cand[1][0] - nota) < 1e-9 and cand[1][2] != g:
         return None, -1          # empate entre gabaritos diferentes
