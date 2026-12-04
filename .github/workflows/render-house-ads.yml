@@ -25,8 +25,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: ffmpeg
-        run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - uses: FedericoCarboni/setup-ffmpeg@v3
+        id: ffmpeg
+      - name: ffmpeg ok
+        run: ffmpeg -version | head -1 && ffprobe -version | head -1
       - name: Render
         env:
           ONLY: ${{ github.event.inputs.only }}
