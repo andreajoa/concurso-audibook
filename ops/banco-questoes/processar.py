@@ -77,25 +77,34 @@ def pagina_concurso(slug):
 
 
 # ---------------------------------------------------------------- gabarito
-def ler_gabaritos(pdf):
-    """{(cargo, tipo): {num: letra|None}}  None = anulada."""
+RUIDO_GAB = re.compile(r'(TRIBUNAL|EDITAL|GABARITO|P[áa]gina\s+\d|PROVAS? APLICADA|CONCURSO|^FGV$|RETIFICA|ASSEMBLEIA|SECRETARIA|MINIST[ÉE]RIO|PREFEITURA|^\d{2}/\d{2}/\d{4})', re.I)
+
+
+def ler_gabaritos(pdf, origem=''):
+    """Lista de (cargo, tipo, {num: letra|None}, origem). None = anulada.
+    O nome do cargo pode quebrar em mais de uma linha antes de '– TIPO n': junta as linhas pendentes."""
     doc = fitz.open(stream=pdf, filetype='pdf')
     linhas = []
     for p in doc:
         linhas += [l.strip() for l in p.get_text('text').splitlines() if l.strip()]
-    blocos, atual, nums = {}, None, []
+    blocos, atual, nums, pend = [], None, [], []
     for l in linhas:
-        m = re.match(r'(.+?)\s*[–-]\s*TIPO\s*(\d)\b', l, re.I)
-        if m:
-            atual = (m.group(1).strip(), int(m.group(2))); blocos[atual] = {}; nums = []; continue
-        if atual is None:
-            continue
+        m = re.match(r'(.*?)\s*[–-]?\s*TIPO\s*(\d)\b', l, re.I)
+        if m and re.search(r'TIPO\s*\d\s*$', l, re.I):
+            nome = ' '.join(pend + [m.group(1).strip(' –-')]).strip(' –-')
+            atual = [nome, int(m.group(2)), {}, origem]; blocos.append(atual); nums = []; pend = []; continue
         if re.fullmatch(r'\d{1,3}', l):
-            nums.append(int(l)); continue
-        if re.fullmatch(r'[A-E]|X|\*|ANULADA|ANUL\.?|-', l, re.I) and nums:
+            nums.append(int(l)); pend = []; continue
+        if atual is not None and re.fullmatch(r'[A-E]|X|\*|ANULADA|ANUL\.?|-', l, re.I) and nums:
             n = nums.pop(0)
-            blocos[atual][n] = l.upper() if re.fullmatch(r'[A-E]', l, re.I) else None
-    return {k: v for k, v in blocos.items() if len(v) >= 10}
+            atual[2][n] = l.upper() if re.fullmatch(r'[A-E]', l, re.I) else None
+            pend = []; continue
+        if not RUIDO_GAB.search(l) and len(l) < 120:
+            pend.append(l)
+            pend = pend[-3:]
+        else:
+            pend = []
+    return [tuple(b) for b in blocos if len(b[2]) >= 10]
 
 
 # ---------------------------------------------------------------- caderno
@@ -203,20 +212,34 @@ def valida(q):
 
 
 def casa_gabarito(cargo_rod, nome_arq, gabs, nq):
+    """Só aceita gabarito Tipo 1 com o MESMO número de questões e casamento sem ambiguidade.
+    Se existe um cargo mais específico que o escolhido e o caderno tem palavras a mais, recusa
+    (evita dar a uma prova de Medicina o gabarito da Área Administrativa geral)."""
     alvo = tokens(cargo_rod) or tokens(nome_arq)
-    melhor, nota = None, 0
-    for (cargo, tipo), g in gabs.items():
-        if tipo != 1:
+    cand = []
+    for (cargo, tipo, g, origem) in gabs:
+        if tipo != 1 or len(g) != nq:
             continue
         tk = tokens(cargo)
         if not tk:
             continue
-        j = len(tk & alvo) / len(tk | alvo) + 0.5 * len(tk & alvo) / len(tk)
-        if abs(len(g) - nq) > max(3, nq * 0.15):
-            j *= 0.6
-        if j > nota:
-            melhor, nota = (cargo, g), j
-    return (melhor, nota) if nota >= 0.75 else (None, nota)
+        inter = tk & alvo
+        nota = len(inter) / len(tk | alvo) + 0.5 * len(inter) / len(tk)
+        cand.append((nota, cargo, g, tk, origem))
+    if not cand:
+        return None, 0
+    cand.sort(key=lambda c: -c[0])
+    nota, cargo, g, tk, origem = cand[0]
+    if nota < 0.75:
+        return None, nota
+    if len(cand) > 1 and abs(cand[1][0] - nota) < 1e-9 and cand[1][2] != g:
+        return None, -1          # empate entre gabaritos diferentes
+    sobra = alvo - tk
+    if sobra:
+        todos = [set(tokens(c)) for (c, tp, gg, o) in gabs if tp == 1]
+        if any(tk < outro for outro in todos):
+            return None, -2      # há cargo mais específico; não arriscar
+    return (cargo, g), nota
 
 
 # ---------------------------------------------------------------- R2
@@ -252,10 +275,10 @@ def main():
             print('ERRO pagina', slug, e); continue
         if not cad or not gabl:
             continue
-        gabs = {}
+        gabs = []
         for g in gabl:
             try:
-                gabs.update(ler_gabaritos(get(g[0])))
+                gabs += ler_gabaritos(get(g[0]), g[0])
             except Exception as e:
                 print('  gabarito ilegível', g[0][-60:], e)
         if not gabs:
@@ -276,7 +299,7 @@ def main():
                 letra = g.get(q['num'], 'falta')
                 if letra in (None, 'falta') or not valida(q):
                     ruins += 1; continue
-                qid = hashlib.sha1(f"fgv|{slug}|{cargo}|{q['num']}".encode()).hexdigest()[:16]
+                qid = hashlib.sha1(f"fgv|{href}|{q['num']}".encode()).hexdigest()[:16]
                 ok.append({
                     'id': qid, 'banca': 'FGV', 'concurso': titulo, 'concurso_slug': slug, 'ano': ano_de(titulo, slug),
                     'cargo': cargo, 'num': q['num'], 'materia': q['materia'] or 'Geral',
@@ -295,7 +318,7 @@ def main():
                     print(json.dumps(q, ensure_ascii=False, indent=1)[:2500])
             if taxa < 0.6 or len(ok) < 10:
                 continue   # leitura duvidosa: fica de fora até revisão
-            chave = f"questoes/fgv/{slug}/{slugify(cargo)}.json"
+            chave = f"questoes/fgv/{slug}/{slugify(cargo)}-{hashlib.sha1(href.encode()).hexdigest()[:6]}.json"
             if cli:
                 grava(cli, chave, ok)
             mats = {}
