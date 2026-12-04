@@ -116,6 +116,8 @@ def ler_caderno(pdf):
             x0, y0, x1, y1 = b['bbox']
             col = 0 if x0 < W * 0.48 else 1
             if b['type'] == 1:
+                if i == len(doc) - 1 and y0 > H * 0.6:
+                    continue   # logo da contracapa
                 if (x1 - x0) > 40 and (y1 - y0) > 25 and y0 > H * 0.068 and y1 < H * 0.935:
                     linhas.append((i, col, y0, 'img', '', 0))
                 continue
@@ -127,6 +129,8 @@ def ler_caderno(pdf):
                 if ly1 <= H * 0.068 or ly0 >= H * 0.935:
                     if ly0 >= H * 0.935 and not cargo_rod and not CABECALHO.search(txt) and len(txt) > 8:
                         cargo_rod = txt
+                    continue
+                if re.fullmatch(r'Realiza[çc][ãa]o', txt):
                     continue
                 tam = max(s['size'] for s in ln['spans'])
                 negrito = all((s['flags'] & 16) or 'Bold' in s['font'] for s in ln['spans'] if s['text'].strip())

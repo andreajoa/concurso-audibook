@@ -2,7 +2,7 @@ name: Banco de questoes
 on:
   workflow_dispatch:
     inputs:
-      cmd: { description: 'comando', required: true, default: 'diag trt16' }
+      cmd: { description: 'comando', required: true, default: 'processar trt16 alema23 rfb22' }
   push:
     branches-ignore: [main]
     paths: ['ops/banco-questoes/**']
@@ -22,6 +22,6 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           DRY: ${{ github.event_name == 'push' && '1' || '' }}
         run: |
-          CMD="${{ github.event.inputs.cmd || 'diag trt16' }}"
+          CMD="${{ github.event.inputs.cmd || 'processar trt16 alema23 rfb22' }}"
           set -- $CMD
           python ops/banco-questoes/$1.py "${@:2}"
