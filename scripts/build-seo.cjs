@@ -987,7 +987,7 @@ for (const p of bancoPaginas) for (const [m, t] of p.mats) {
   if (MATERIAS_GENERICAS.has(m) || m.length < 4) continue;
   // só nome de matéria limpo vira página: sem número, sem bloco, sem lista longa de disciplinas
   if (m.length > 60 || /^[\d(=.,-]/.test(m) || /^(Bloco|M[óo]dulo|Parte|Prova|Eixo|Conte[úu]do)\b/i.test(m) || (m.match(/[,/]/g) || []).length >= 2 || !/[A-Za-zÀ-ÿ]{4,}/.test(m)) continue;
-  const k = bancoSlug(m);
+  const k = bancoSlug(m).replace('logico-e-matematico', 'logico-matematico');
   const e = (bancoMaterias[k] = bancoMaterias[k] || { total: 0, provas: [], nomes: {} });
   e.total += t; e.nomes[m] = (e.nomes[m] || 0) + t;
   const ja = e.provas.find(x => x[0] === p);
@@ -995,9 +995,9 @@ for (const p of bancoPaginas) for (const [m, t] of p.mats) {
 }
 for (const e of Object.values(bancoMaterias)) e.nome = Object.entries(e.nomes).sort((a, b) => b[1] - a[1])[0][0];
 const bancoMateriaPaginas = [];
-for (const [, v] of Object.entries(bancoMaterias).filter(([, v]) => v.total >= 150).sort((a, b) => b[1].total - a[1].total)) {
+for (const [k, v] of Object.entries(bancoMaterias).filter(([, v]) => v.total >= 100).sort((a, b) => b[1].total - a[1].total)) {
   const m = v.nome;
-  const path = `/banco-de-questoes/materia/${bancoSlug(m)}`;
+  const path = `/banco-de-questoes/materia/${k}`;
   bancoMateriaPaginas.push({ path, m, total: v.total });
   let desc = `${fmtInt(v.total)} questões de ${m} de provas oficiais de concursos, com gabarito definitivo. Resolva grátis por concurso e cargo.`;
   if (desc.length > 160) desc = corta(desc, 157) + '.';

@@ -1,6 +1,6 @@
 {
  "atualizado_em": "2026-12-04",
- "total": 56505,
+ "total": 56523,
  "concursos": [
   {
    "cargos": {
@@ -50,7 +50,7 @@
     "Técnico em Contabilidade - Classe A - Prova": 68,
     "Técnico em Audiovisual - Classe A - Prova": 64,
     "Técnico em Artes Gráficas - Classe A - Prova": 62,
-    "Técnico em Segurança do Trabalho - Classe A - Prova": 63,
+    "Técnico em Segurança do Trabalho - Classe A - Prova": 64,
     "Analista em Administração - Classe A - Prova": 69,
     "Analista Jurídico - Classe A - Prova": 69,
     "Analista em Assistência Social - Classe A - Prova": 66,
@@ -71,32 +71,11 @@
     "Legislação Institucional": 100,
     "Noções de Informática": 25,
     "História, Geografia e Atualidades de Rondônia": 194,
-    "Técnico Administrativo (classe A)": 29,
+    "Conhecimentos Específicos": 546,
     "Raciocínio Lógico-matemático": 5,
-    "Técnico em Informática (classe A)": 28,
-    "Técnico em Contabilidade (classe A)": 29,
-    "Técnico em Audiovisual (classe A)": 25,
-    "Técnico em Artes Gráficas (classe A)": 1,
-    "D e": 22,
-    "Técnico em Segurança do Trabalho (classe A)": 17,
-    "Etapa I Ii Iii": 7,
-    "Noções de Direito": 140,
-    "Analista em Administração - Classe a": 30,
-    "Analista Jurídico - Classe a": 30,
-    "Analista em Assistência Social - Classe a": 27,
-    "Analista Contábil - Classe a": 30,
-    "Analista em Psicologia - Classe a": 30,
-    "Analista em Comunicação Social (jornalismo) – Classe a": 28,
-    "Analista em Comunicação Social (publicidade e Propaganda) – Classe a": 24,
-    "Analista em Redação - Classe a": 29,
-    "Analista em Pedagogia - Classe a": 29,
-    "Analista de Sistemas - Classe B": 28,
-    "Analista Programador - Classe B": 30,
-    "Analista de Redes e Comunicação de Dados - Classe B": 29,
-    "Analista em Engenharia Civil - Classe B": 21,
-    "Analista em Engenharia Elétrica - Classe B": 22
+    "Noções de Direito": 140
    },
-   "total": 1325,
+   "total": 1326,
    "banca": "FGV",
    "concurso": "Concurso Público para a Defensoria Pública do Estado de Rondônia",
    "ano": 2025,
@@ -122,15 +101,15 @@
     "JUIZ SUBSTITUTO – PROVA": 97
    },
    "materias": {
-    "Bloco I Direito Civil": 14,
+    "Direito Civil": 14,
     "Direito Processual Civil": 14,
     "Direito do Consumidor": 6,
     "Direito da Criança e do Adolescente": 6,
-    "Bloco Ii Direito Penal": 7,
+    "Direito Penal": 7,
     "Direito Processual Penal": 6,
     "Direito Constitucional": 12,
     "Direito Eleitoral": 3,
-    "Bloco Iii Direito Empresarial": 4,
+    "Direito Empresarial": 4,
     "Direito Tributário e Financeiro": 4,
     "Direito Ambiental": 4,
     "Direito Administrativo": 6,
@@ -148,18 +127,18 @@
     "JUIZ SUBSTITUTO - PROVA": 98
    },
    "materias": {
-    "Bloco I Direito Civil": 10,
+    "Direito Civil": 10,
     "Direito Processual Civil": 10,
     "Direito do Consumidor": 5,
     "Direito da Criança e do Adolescente": 5,
-    "Bloco Ii Direito Penal": 8,
+    "Direito Penal": 8,
     "Direito Processual Penal": 7,
     "Direito Constitucional": 10,
     "Direito Eleitoral": 4,
     "Juizados Especiais": 4,
     "Código de Normas da Corregedoria-geral da Justiça": 3,
     "Código de Organização e Divisão Judiciárias do Estado do Paraná": 3,
-    "Bloco Iii Direito Empresarial": 4,
+    "Direito Empresarial": 4,
     "Direito Tributário": 4,
     "Direito Ambiental": 3,
     "Direito Administrativo": 10,
@@ -204,8 +183,7 @@
     "Noções de Direito Administrativo": 18,
     "Noções de Direito Constitucional": 18,
     "Igualdade Racial e de Gênero": 18,
-    "Defesa Sanitária e Inspeção Animal": 59,
-    "Defesa Sanitária Vegetal": 58,
+    "Conhecimentos Específicos": 117,
     "Legislação": 10,
     "Agricultura - Pecuária - Agroindústria": 24,
     "Defesa Sanitária": 25
@@ -226,10 +204,10 @@
     "ANALISTA LEGISLATIVO III - ECONOMISTA": 79
    },
    "materias": {
-    "Módulo de Conhecimentos Básicos Língua Portuguesa": 120,
+    "Língua Portuguesa": 120,
     "Raciocínio Lógico-matemático": 58,
     "Regimento Interno da Alesc": 30,
-    "Módulo de Conhecimentos Específicos": 236,
+    "Conhecimentos Específicos": 236,
     "Noções de Informática": 25
    },
    "total": 469,
@@ -250,7 +228,7 @@
     "Analista CVM - Perfil 9 - TI / Infraestrutura e Segurança": 107
    },
    "materias": {
-    "Prova Objetiva Conhecimentos Básicos Língua Portuguesa": 90,
+    "Língua Portuguesa": 90,
     "Estrutura do Mercado de Valores Mobiliários (mvm)": 90,
     "Fundamentos de Direito": 90,
     "Fluência em Dados": 36,
@@ -258,23 +236,22 @@
     "Funcionamento do Mercado de Valores Mobiliários (mvm)": 80,
     "Economia e Finanças": 51,
     "Contabilidade": 45,
-    "Auditoria": 45,
+    "Auditoria": 30,
     "Estatística": 27,
-    "Prova Objetiva Conhecimentos Específicos Contabilidade": 20,
+    "Conhecimentos Específicos": 60,
     "Sustentabilidade": 5,
-    "Prova Objetiva Conhecimentos Específicos Administração e Gestão Pública": 30,
+    "Administração e Gestão Pública": 30,
     "Direito Administrativo": 25,
     "Administração Financeira e Orçamentária": 34,
     "Auditoria Governamental": 20,
-    "Prova Objetiva Conhecimentos Específicos Contabilidade Voltada para o Setor Público": 30,
-    "Prova Objetiva Conhecimentos Específicos Ciência de Dados": 25,
+    "Contabilidade Voltada para o Setor Público": 30,
     "Linguagens e Banco de Dados": 18,
     "Matemática e Estatística": 13,
     "Gestão de Projetos": 9,
-    "Prova Objetiva Conhecimentos Específicos Engenharia de Software e Desenvolvimento de Sistemas": 38,
+    "Engenharia de Software e Desenvolvimento de Sistemas": 38,
     "Arquitetura de Computadores, Sistemas Operacionais e Redes": 19,
     "Projetos e Governança TI": 19,
-    "Prova Objetiva Conhecimentos Específicos Segurança da Informação": 15,
+    "Segurança da Informação": 15,
     "Serviços de Computação em Nuvem": 14,
     "Infraestrutura de Servidores": 10,
     "Infraestrutura de Redes": 10,
@@ -384,10 +361,10 @@
     "Psicólogo Clínico": 57
    },
    "materias": {
-    "Língua Portuguesa": 427,
+    "Língua Portuguesa": 418,
     "Raciocínio Lógico-matemático": 328,
     "Noções de Informática": 162,
-    "Conhecimentos Específicos": 974,
+    "Conhecimentos Específicos": 983,
     "Matemática": 102,
     "Atualidades": 58,
     "Informática para Desenvolvimento das Práticas Educativas": 60,
@@ -439,9 +416,9 @@
     "Professor de Educação Básica IV- PEB IV Coordenador de Turno": 59
    },
    "materias": {
-    "Língua Portuguesa": 180,
+    "Língua Portuguesa": 170,
     "Legislação Educacional": 180,
-    "Conhecimentos Específicos": 642
+    "Conhecimentos Específicos": 652
    },
    "total": 1002,
    "banca": "FGV",
@@ -463,20 +440,10 @@
     "Professor Intérprete de Libras": 42
    },
    "materias": {
-    "Língua Portuguesa": 41,
+    "Língua Portuguesa": 37,
     "Conhecimentos Didáticos- Pedagógicos Legislação Específica": 30,
     "Fundamentos da Educação": 111,
-    "Professor Multidisciplinar para Educação Infantil e Anos Iniciais do Ensino Fundamental": 26,
-    "Professor de Matemática": 21,
-    "Professor de Língua Portuguesa": 30,
-    "Professor de Ciências": 26,
-    "Professor de História": 22,
-    "Professor de Geografia": 25,
-    "Professor de Língua Inglesa": 26,
-    "Professor de Arte": 26,
-    "Professor de Educação Física": 30,
-    "Professor de Libras": 5,
-    "I - Ii - Iii - Iv": 19
+    "Conhecimentos Específicos": 260
    },
    "total": 438,
    "banca": "FGV",
@@ -494,22 +461,20 @@
    },
    "materias": {
     "Língua Portuguesa": 27,
-    "Raciocínio Lógico-matemático, Estatística e Matemática Financeira": 3,
-    "12 13 14": 12,
+    "Raciocínio Lógico-matemático, Estatística e Matemática Financeira": 15,
     "Direito Administrativo e Constitucional": 45,
     "Direito Tributário I": 45,
     "Direito Civil I, Empresarial I e Penal I": 30,
-    "Nscb006_contabilidade Geral": 9,
+    "Contabilidade Geral": 27,
     "Legislação Tributária Municipal": 20,
     "Auditoria Contábil e Auditoria Fiscal Eletrônica": 10,
     "Contabilidade Avançada e Contabilidade de Custos": 13,
-    "Direito Tributário Ii": 25,
+    "Direito Tributário II": 25,
     "Gestão e Liderança no Setor Público": 19,
-    "Contabilidade Geral": 18,
     "Direito Processual Civil": 10,
-    "Direito Civil Ii e Direito Empresarial Ii": 10,
-    "Direito Tributário Ii e Direito Processual Tributário": 20,
-    "Direito Administrativo Ii e Direito Constitucional Ii": 9
+    "Direito Civil II e Direito Empresarial II": 10,
+    "Direito Tributário II e Direito Processual Tributário": 20,
+    "Direito Administrativo II e Direito Constitucional II": 9
    },
    "total": 325,
    "banca": "FGV",
@@ -618,7 +583,7 @@
     "Língua Portuguesa": 60,
     "Língua Inglesa": 32,
     "Normas Específicas do Estado de Goiás": 40,
-    "Controle Externo": 56,
+    "Conhecimentos Específicos": 56,
     "Auditoria Governamental": 44,
     "Noções de Direito Constitucional": 12,
     "Noções de Direito Administrativo": 12,
@@ -660,16 +625,14 @@
     "Auditor Substituto de Conselheiro": 95
    },
    "materias": {
-    "Língua Portuguesa": 69,
+    "Língua Portuguesa": 88,
     "Raciocínio Lógico-matemático": 75,
     "Legislação Específica": 90,
     "Noções de Direito": 80,
     "Administração Pública": 80,
     "Matemática Financeira e Estatística": 59,
     "Conhecimentos Específicos Avançados": 279,
-    "Módulo I Língua Portuguesa": 9,
-    "Conhecimentos Específicos": 35,
-    "Conhecimento Gerais Língua Portuguesa": 10
+    "Conhecimentos Específicos": 35
    },
    "total": 786,
    "banca": "FGV",
@@ -712,7 +675,7 @@
     "História, Geografia e Conhecimentos do Estado do Pará": 57,
     "Básicos Noções de Direito": 140,
     "Administração Pública, Gestão e Fiscalização de Contratos": 153,
-    "Controle Externo": 165,
+    "Conhecimentos Específicos": 165,
     "Conhecimentos Específicos Avançados": 852,
     "Básicos Governança, Aquisição de Bens e Serviços, Gestão e Fiscalização de TI": 60,
     "Noções de Segurança da Informação": 54,
@@ -755,7 +718,7 @@
     "Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Infraestrutura de Redes": 59,
     "Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Segurança de T.I.": 58,
     "Técnico de Nível Superior - Analista de Sistemas Computacionais - Analista de Suporte de T.I.": 59,
-    "Técnico de Nível Superior - Analista de Sistemas Computacionais - Web Designer": 57,
+    "Técnico de Nível Superior - Analista de Sistemas Computacionais - Web Designer": 56,
     "Técnico de Nível Superior - Analista Técnico-Contábil - Contabilidade": 59,
     "Técnico de Nível Superior - Antropólogo - Antropologia": 58,
     "Técnico de Nível Superior - Arquiteto - Arquitetura": 59,
@@ -773,9 +736,9 @@
    "materias": {
     "Língua Portuguesa": 315,
     "Noções de Legislação": 84,
-    "Conhecimentos Específicos": 820
+    "Conhecimentos Específicos": 819
    },
-   "total": 1219,
+   "total": 1218,
    "banca": "FGV",
    "concurso": "Concurso Público para o Tribunal de Justiça do Estado de Mato Grosso do Sul",
    "ano": 2024,
@@ -838,14 +801,14 @@
   },
   {
    "cargos": {
-    "Juiz Substituto": 96
+    "Juiz Substituto": 97
    },
    "materias": {
     "Direito Civil, Direito Processual Civil, Direito do Consumidor e Direito da Criança e do Adolescente": 39,
     "Direito Penal, Direito Processual Penal, Direito Constitucional e Direito Eleitoral": 29,
-    "Direito Empresarial, Direito Tributário e Financeiro, Direito Ambiental, Direito Administrativo, Noções Gerais de Direito e Formação Humanística e Direitos Humanos": 28
+    "Direito Empresarial, Direito Tributário e Financeiro, Direito Ambiental, Direito Administrativo, Noções Gerais de Direito e Formação Humanística e Direitos Humanos": 29
    },
-   "total": 96,
+   "total": 97,
    "banca": "FGV",
    "concurso": "Concurso Público para o Tribunal de Justiça do Estado de Santa Catarina - Juiz Substituto (2024)",
    "ano": 2024,
@@ -860,10 +823,8 @@
    },
    "materias": {
     "Conteúdo Geral Conhecimentos Didáticos-pedagógicos": 40,
-    "Eixo 1 - Gestão e Negócios": 20,
-    "Eixo 2 - Saúde": 19,
-    "Eixo 3 - Turismos, Hospitalidade e Lazer": 20,
-    "Eixo 5 - Recursos Naturais": 18
+    "Conhecimentos Específicos": 57,
+    "Turismos, Hospitalidade e Lazer": 20
    },
    "total": 117,
    "banca": "FGV",
@@ -957,7 +918,7 @@
     "Técnico de Gestão Administrativa - Engenheiro Mecânico": 49,
     "Técnico de Gestão Administrativa - Farmacêutico": 57,
     "Técnico de Gestão Administrativa - Fisioterapeuta": 60,
-    "Técnico de Gestão Administrativa - Médico Cardiologista": 57,
+    "Técnico de Gestão Administrativa - Médico Cardiologista": 54,
     "Técnico de Gestão Administrativa - Médico do Trabalho": 59,
     "Técnico de Gestão Administrativa - Médico Otorrinolaringologista": 58,
     "Técnico de Gestão Administrativa - Médico Ginecologista": 60,
@@ -976,10 +937,9 @@
     "Língua Portuguesa": 795,
     "Informática": 180,
     "Legislação": 195,
-    "Conhecimentos Específicos": 1062,
-    "Técnico em Comunicação (jornalista e Rádio Tv)": 27
+    "Conhecimentos Específicos": 1086
    },
-   "total": 2259,
+   "total": 2256,
    "banca": "FGV",
    "concurso": "Concurso Público para a Assembleia Legislativa do Estado do Maranhão",
    "ano": 2023,
@@ -993,29 +953,29 @@
     "Técnico - Perfil Interno": 65
    },
    "materias": {
-    "Módulo de Conhecimentos Básicos Língua Portuguesa": 44,
+    "Língua Portuguesa": 44,
     "Raciocínio Lógico-matemático": 40,
     "Matemática": 14,
     "Noções de Estatística": 8,
     "Conhecimentos Gerais": 22,
-    "Módulo de Conhecimentos Específicos Língua Inglesa": 6,
+    "Língua Inglesa": 6,
     "Ciência de Dados": 4,
     "Desenvolvimento de Sistemas": 6,
     "Banco de Dados": 5,
     "Infraestrutura Tecnológica": 4,
     "Segurança da Informação": 4,
-    "Módulo de Conhecimentos Específicos Administração e Políticas Públicas": 6,
+    "Administração e Políticas Públicas": 6,
     "Administração Financeira e Orçamentária": 4,
     "Noções de Economia": 5,
     "Gestão Governamental": 6,
     "Controle e Gestão": 4,
     "Auditoria Governamental": 5,
-    "Módulo de Conhecimentos Específicos Noções Básicas de Eletricidade e Eletrônica": 3,
+    "Noções Básicas de Eletricidade e Eletrônica": 3,
     "Manutenção de Computadores": 8,
     "Arquitetura de Computadores": 6,
     "Equipamentos de Automação Bancária": 8,
     "Normas Regulamentadoras": 6,
-    "Módulo de Conhecimentos Específicos Informática Básica": 12,
+    "Informática Básica": 12,
     "Noções de Administração": 8,
     "Noções de Arquivologia": 6,
     "Manutenção e Arquitetura de Computadores": 8
@@ -1053,7 +1013,7 @@
     "Auditoria e Fiscalização de Contratos de Tecnologia da Informação": 6,
     "Conhecimentos Especializados Contabilidade Aplicada ao Setor Público": 15,
     "Contabilidade Geral e Societária": 10,
-    "Finanças Públicas": 10,
+    "Conhecimentos Específicos": 10,
     "Economia do Setor Público": 4,
     "Conhecimentos Especializados Administração Geral": 9,
     "Administração Pública": 10,
@@ -1140,13 +1100,9 @@
     "Raciocínio Lógico": 353,
     "Informática Básica": 35,
     "Legislação": 35,
-    "Conhecimentos Específicos": 969,
+    "Conhecimentos Específicos": 1026,
     "Atualidades": 325,
-    "Legislação Específica": 650,
-    "Psicólogo Clínico": 14,
-    "Terapeuta Ocupacional": 13,
-    "Mastologia": 15,
-    "Neonatologia": 15
+    "Legislação Específica": 650
    },
    "total": 3079,
    "banca": "FGV",
@@ -1192,13 +1148,8 @@
     "Legislação da Pmac": 10,
     "Legislação de Saúde": 24,
     "Legislação da Pm do Estado do Acre": 50,
-    "Cirurgião Dentista": 19,
-    "Legislação da Pm do Estado Acre": 10,
-    "Cirurgião Dentista Bucomaxilofacial": 20,
-    "Obstetra e Ginecologista": 20,
-    "Pediatra": 20,
-    "Clínico Geral": 20,
-    "Ortopedista e Traumatologista": 18
+    "Conhecimentos Específicos": 117,
+    "Legislação da Pm do Estado Acre": 10
    },
    "total": 410,
    "banca": "FGV",
@@ -1225,11 +1176,10 @@
    "materias": {
     "Língua Portuguesa": 190,
     "Matemática (nível Fundamental)": 9,
-    "Agente de Serviços Gerais": 17,
+    "Conhecimentos Específicos": 321,
     "Raciocínio Lógico-matemático": 98,
     "Noções de Informática": 100,
-    "Atualidades": 60,
-    "Conhecimentos Específicos": 304
+    "Atualidades": 60
    },
    "total": 778,
    "banca": "FGV",
@@ -1252,12 +1202,7 @@
     "Língua Portuguesa": 150,
     "Legislação Educacional": 96,
     "Fundamentos da Educação": 96,
-    "Matemática": 27,
-    "História": 29,
-    "Geografia": 19,
-    "Ciências": 22,
-    "Artes": 26,
-    "Educação Física": 30,
+    "Conhecimentos Específicos": 153,
     "Língua Inglesa": 28
    },
    "total": 523,
@@ -1289,12 +1234,10 @@
     "Ciências da Natureza": 4,
     "Geografia": 4,
     "História": 3,
-    "Língua Portuguesa": 85,
+    "Língua Portuguesa": 75,
     "Matemática": 2,
-    "Conhecimentos Específicos": 168,
-    "Conhecimentos Pedagógicos Legislação": 64,
-    "Brasil: Divisão Regional": 9,
-    "Educação Física": 25
+    "Conhecimentos Específicos": 212,
+    "Conhecimentos Pedagógicos Legislação": 64
    },
    "total": 696,
    "banca": "FGV",
@@ -1334,17 +1277,17 @@
     "Juiz do Trabalho Substituto": 98
    },
    "materias": {
-    "Bloco I Direito Individual do Trabalho": 16,
+    "Direito Individual do Trabalho": 16,
     "Direito Coletivo do Trabalho": 7,
     "Direito Administrativo": 6,
     "Direito Penal": 3,
     "Noções Gerais de Direito e Formação Humanística": 8,
-    "Bloco Ii Direito Processual do Trabalho": 12,
+    "Direito Processual do Trabalho": 12,
     "Direito Constitucional": 4,
     "Direito Constitucional do Trabalho": 5,
     "Direito Civil": 6,
     "Direito da Criança, do Adolescente e do Jovem": 3,
-    "Bloco Iii Direito Processual Civil": 12,
+    "Direito Processual Civil": 12,
     "Direito Internacional e Comunitário": 5,
     "Direito Previdenciário": 4,
     "Direito Empresarial": 4,
@@ -1403,7 +1346,7 @@
     "Língua Portuguesa": 14,
     "Raciocínio Lógico-quantitativo": 5,
     "Legislação Específica Aplicável": 5,
-    "Controle Externo": 7,
+    "Conhecimentos Específicos": 7,
     "Direito Constitucional": 6,
     "Direito Administrativo": 6,
     "Administração Financeira e Orçamentária": 7,
@@ -1440,9 +1383,9 @@
     "Juiz Substituto": 98
    },
    "materias": {
-    "Bloco I Direito Civil, Direito Processual Civil, Direito do Consumidor, Direito da Criança e do Adolescente": 40,
-    "Bloco Ii Direito Penal, Direito Processual Penal, Direito Constitucional, Direito Eleitoral": 30,
-    "Bloco Iii Direito Empresarial, Direito Tributário e Financeiro, Direito Ambiental, Direito Administrativo, Noções Gerais de Direito e Formação Humanística, Direitos Humanos": 28
+    "Direito Civil, Direito Processual Civil, Direito do Consumidor, Direito da Criança e do Adolescente": 40,
+    "Direito Penal, Direito Processual Penal, Direito Constitucional, Direito Eleitoral": 30,
+    "Direito Empresarial, Direito Tributário e Financeiro, Direito Ambiental, Direito Administrativo, Noções Gerais de Direito e Formação Humanística, Direitos Humanos": 28
    },
    "total": 98,
    "banca": "FGV",
@@ -1455,9 +1398,9 @@
     "Juiz Substituto": 98
    },
    "materias": {
-    "Bloco I Direito Civil, Direito Processual Civil, Direito do Consumidor, Direito da Criança e do Adolescente": 39,
-    "Bloco Ii Direito Penal, Direito Processual Penal, Direito Constitucional, Direito Eleitoral": 29,
-    "Bloco Iii Direito Empresarial, Direito Tributário e Financeiro, Direito Ambiental, Direito Administrativo, Noções Gerais de Direito e Formação Humanística, Direitos Humanos": 30
+    "Direito Civil, Direito Processual Civil, Direito do Consumidor, Direito da Criança e do Adolescente": 39,
+    "Direito Penal, Direito Processual Penal, Direito Constitucional, Direito Eleitoral": 29,
+    "Direito Empresarial, Direito Tributário e Financeiro, Direito Ambiental, Direito Administrativo, Noções Gerais de Direito e Formação Humanística, Direitos Humanos": 30
    },
    "total": 98,
    "banca": "FGV",
@@ -1530,18 +1473,17 @@
     "Analista Judiciário - Área Apoio Especializado - Especialidade Tecnologia da Informação - Desenvolvimento de Sistemas": 77,
     "Analista Judiciário - Área Judiciária": 80,
     "Analista Judiciário - Área Judiciária - Execução de Mandados": 80,
-    "Técnico Judiciário - Especialidade Técnico em Informática": 77,
+    "Técnico Judiciário - Especialidade Técnico em Informática": 78,
     "Técnico Judiciário - Área Judiciária/Administrativa": 80
    },
    "materias": {
     "Língua Portuguesa": 380,
     "Legislação Específica e Noções de Direito Constitucional e Administrativo": 180,
-    "Conhecimentos Específicos": 625,
+    "Conhecimentos Específicos": 653,
     "Legislação Específica": 40,
-    "Matemática": 20,
-    "Título 1": 27
+    "Matemática": 20
    },
-   "total": 1272,
+   "total": 1273,
    "banca": "FGV",
    "concurso": "Concurso Público para o Tribunal de Justiça do Estado do Amapá",
    "ano": 2023,
@@ -1567,9 +1509,9 @@
     "Juiz Substituto": 100
    },
    "materias": {
-    "Bloco I Direito Civil, Direito Processual Civil, Direito do Consumidor, Direito da Criança e do Adolescente": 30,
-    "Bloco Ii Direito Penal, Direito Processual Penal, Direito Constitucional, Direito Eleitoral, Juizados Especiais, Código de Normas da Corregedoria-geral da Justiça e Código de Organização e Divisão Judiciárias do Estado do Paraná": 40,
-    "Bloco Iii Direito Empresarial, Direito Tributário, Direito Ambiental, Direito Administrativo, Direito Previdenciário, Noções Gerais de Direito e Formação Humanística, Direitos Humanos": 30
+    "Direito Civil, Direito Processual Civil, Direito do Consumidor, Direito da Criança e do Adolescente": 30,
+    "Direito Penal, Direito Processual Penal, Direito Constitucional, Direito Eleitoral, Juizados Especiais, Código de Normas da Corregedoria-geral da Justiça e Código de Organização e Divisão Judiciárias do Estado do Paraná": 40,
+    "Direito Empresarial, Direito Tributário, Direito Ambiental, Direito Administrativo, Direito Previdenciário, Noções Gerais de Direito e Formação Humanística, Direitos Humanos": 30
    },
    "total": 100,
    "banca": "FGV",
@@ -1709,8 +1651,7 @@
    "materias": {
     "Língua Portuguesa e Interpretação de Texto": 19,
     "Matemática": 12,
-    "Conhecimentos Gerais": 7,
-    "1970 2000 2030": 3,
+    "Conhecimentos Gerais": 10,
     "Noções Básicas de Informática": 4,
     "Noções de Administração Pública": 5
    },
@@ -1725,11 +1666,11 @@
     "Agente de Políticas Públicas e Gestão Governamental (APPGG)": 68
    },
    "materias": {
-    "Módulo de Conhecimentos Básicos Língua Portuguesa": 15,
+    "Língua Portuguesa": 15,
     "Língua Inglesa": 5,
     "Geografia": 4,
     "História": 8,
-    "Módulo de Conhecimentos Específicos Noções Básicas do Estado Brasileiro": 7,
+    "Noções Básicas do Estado Brasileiro": 7,
     "Manual de Redação do Presidente da República": 7,
     "Legislação Municipal": 10,
     "Noções Básicas de Informática": 6,
@@ -1756,7 +1697,7 @@
     "Direito do Trabalho": 5,
     "Direito Ambiental": 5,
     "Direito Eleitoral": 3,
-    "Trabalho)": 13,
+    "Direito Processual (constitucional, Administrativo, Civil, Tributário e do Trabalho)": 13,
     "Legislação do Estado de Santa Catarina": 8
    },
    "total": 98,
@@ -1776,9 +1717,9 @@
     "Despacho Aduaneiro Operacional - Dda": 9,
     "Gestão do Crédito Tributário": 14,
     "Estado, Sociedade e Transformação Digital": 10,
-    "Tecnologia da Informação e Fluência em Dados Ii": 14,
+    "Tecnologia da Informação e Fluência em Dados II": 14,
     "Sigilo Fiscal": 8,
-    "Sistema Público de Escriturações Digitais - Sped": 8,
+    "Sistema Público de Escriturações Digitais": 8,
     "Tributação e Contencioso": 14,
     "Arrecadação, Cobrança e Controle do Crédito Tributário": 11,
     "Atendimento ao Contribuinte": 4,
@@ -1831,11 +1772,11 @@
     "Tradutor Intérprete De LIBRAS - Língua Portuguesa": 44
    },
    "materias": {
-    "Língua Portuguesa": 20,
+    "Língua Portuguesa": 10,
     "Legislação Educacional": 20,
     "História do Amapá": 8,
     "Geografia do Amapá": 8,
-    "Conhecimentos Específicos": 43
+    "Conhecimentos Específicos": 53
    },
    "total": 99,
    "banca": "FGV",
@@ -1849,20 +1790,19 @@
     "Assistente Administrativo da Fazenda Estadual": 76
    },
    "materias": {
-    "Língua Portuguesa": 10,
+    "Língua Portuguesa": 20,
     "Administração Pública": 10,
     "Direito Constitucional": 9,
     "Direito Administrativo": 10,
     "Direito Tributário": 10,
     "Sistema Normativo Anticorrupção": 10,
     "Análise das Demonstrações Contábeis": 9,
-    "Módulo I Língua Portuguesa": 10,
     "Raciocínio Lógico-matemático": 8,
     "Noções de Tecnologia da Informação": 9,
-    "Módulo Ii Contabilidade Geral": 9,
+    "Contabilidade Geral": 9,
     "Administração Geral": 9,
     "Noções de Administração Financeira e Orçamentária": 8,
-    "Módulo Iii Noções de Direito Administrativo": 8,
+    "Noções de Direito Administrativo": 8,
     "Noções de Direito Constitucional": 8,
     "Noções de Direito Tributário": 7
    },
@@ -1974,8 +1914,7 @@
    "materias": {
     "Língua Portuguesa": 355,
     "Legislação Específica e Noções de Direito": 70,
-    "Controle Externo": 40,
-    "Conhecimentos Específicos": 741,
+    "Conhecimentos Específicos": 781,
     "Legislação Específica": 65,
     "Noções de Direito": 100,
     "Noções de Controle Externo": 5,
@@ -1990,7 +1929,7 @@
   {
    "cargos": {
     "Analista Judiciário - Administração": 60,
-    "Analista Judiciário - Análise de Dados": 52,
+    "Analista Judiciário - Análise de Dados": 53,
     "Analista Judiciário - Análise de Sistemas": 56,
     "Analista Judiciário - Área Judiciária": 59,
     "Analista Judiciário - Arquivologia": 57,
@@ -2010,14 +1949,13 @@
     "Língua Portuguesa": 160,
     "Noções de Direito Administrativo e de Direito Constitucional": 60,
     "Ética no Serviço Público, Regimento Interno e Lei de Organização Judiciária": 70,
-    "Conhecimentos Específicos": 573,
+    "Conhecimentos Específicos": 584,
     "Língua Inglesa": 20,
-    "Cachorro Gato Rato Cachorro": 10,
     "Provimento Geral da Corregedoria": 10,
     "Provimento Judicial Aplicado ao Processo Judicial Eletrônico": 3,
     "Ética no Serviço Público Regimento Interno e Lei de Organização Judiciária": 17
    },
-   "total": 923,
+   "total": 924,
    "banca": "FGV",
    "concurso": "Concurso Público para o Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT)",
    "ano": 2022,
@@ -2043,9 +1981,9 @@
     "Juiz Substituto": 98
    },
    "materias": {
-    "Bloco I Direito Civil - Direito Processual Civil - Direito do Consumidor e Direito da Criança e do Adolescente": 39,
-    "Bloco Ii Direito Penal - Direito Processual Penal - Direito Constitucional e Direito Eleitoral": 29,
-    "Bloco Iii Direito Empresarial - Direito Financeiro e Tributário - Direito Ambiental - Direito Administrativo e Noções Gerais de Direito e Formação Humanística": 30
+    "Direito Civil - Direito Processual Civil - Direito do Consumidor e Direito da Criança e do Adolescente": 39,
+    "Direito Penal - Direito Processual Penal - Direito Constitucional e Direito Eleitoral": 29,
+    "Direito Empresarial - Direito Financeiro e Tributário - Direito Ambiental - Direito Administrativo e Noções Gerais de Direito e Formação Humanística": 30
    },
    "total": 98,
    "banca": "FGV",
@@ -2058,9 +1996,9 @@
     "Juiz Substituto": 98
    },
    "materias": {
-    "Bloco I Direito Processual Civil - Direito Civil - Direito do Consumidor - Direito da Criança e do Adolescente": 40,
-    "Bloco Ii Direito Processual Penal - Direito Penal - Direito Eleitoral - Direito Constitucional": 28,
-    "Bloco Iii Direito Empresarial - Direito Tributário - Direito Administrativo - Direito Ambiental - Noções Gerais de Direito e Formação Humanística": 30
+    "Direito Processual Civil - Direito Civil - Direito do Consumidor - Direito da Criança e do Adolescente": 40,
+    "Direito Processual Penal - Direito Penal - Direito Eleitoral - Direito Constitucional": 28,
+    "Direito Empresarial - Direito Tributário - Direito Administrativo - Direito Ambiental - Noções Gerais de Direito e Formação Humanística": 30
    },
    "total": 98,
    "banca": "FGV",
@@ -2136,7 +2074,7 @@
     "Conhecimentos Especializados Auditoria Governamental": 10,
     "Análise de Demonstrações Financeiras": 5,
     "Estatística": 5,
-    "Finanças": 9,
+    "Conhecimentos Específicos": 9,
     "Conhecimentos Especializados Direito Administrativo Sancionador": 16,
     "Direito Civil e Processual Civil": 8,
     "Direito Penal e Processual Penal": 8,
@@ -2259,19 +2197,19 @@
     "Auditor Federal de Controle Externo - Área Controle Externo (AUFC-CE)": 94
    },
    "materias": {
-    "Bloco I Língua Portuguesa": 9,
+    "Língua Portuguesa": 9,
     "Língua Inglesa": 5,
     "Matemática Financeira": 4,
-    "Controle Externo": 6,
+    "Conhecimentos Específicos": 6,
     "Administração Pública": 4,
-    "Bloco Ii Direito Constitucional": 6,
+    "Direito Constitucional": 6,
     "Direito Administrativo": 5,
     "Direito Civil": 2,
     "Direito Processual Civil": 2,
     "Sistema Normativo Anticorrupção": 5,
-    "Bloco I Estatística": 5,
+    "Estatística": 5,
     "Análise de Dados": 16,
-    "Bloco Ii Auditoria Governamental": 7,
+    "Auditoria Governamental": 7,
     "Contabilidade do Setor Público": 5,
     "Análise das Demonstrações Contábeis": 2,
     "Administração Financeira e Orçamentária": 7,
@@ -2288,15 +2226,15 @@
     "Juiz de Direito Substituto": 96
    },
    "materias": {
-    "Bloco I Direito Civil": 15,
+    "Direito Civil": 15,
     "Direito Processual Civil": 13,
     "Direito do Consumidor": 5,
     "Direito da Criança e do Adolescente": 5,
-    "Bloco Ii Direito Penal": 9,
+    "Direito Penal": 9,
     "Direito Processual Penal": 9,
     "Direito Constitucional": 9,
     "Direito Eleitoral": 2,
-    "Bloco Iii Direito Empresarial": 9,
+    "Direito Empresarial": 9,
     "Direito Tributário": 9,
     "Direito Administrativo": 9,
     "Direito Ambiental": 2
@@ -2364,14 +2302,12 @@
     "Agente Administrativo": 64
    },
    "materias": {
-    "Módulo I Língua Portuguesa": 39,
+    "Língua Portuguesa": 39,
     "Raciocínio Lógico": 24,
-    "Módulo Ii Legislação Institucional": 9,
+    "Legislação Institucional": 19,
     "Conhecimentos Gerais": 8,
-    "Módulo Iii Conhecimentos Específicos": 37,
-    "Noções de Informática": 21,
-    "Legislação Institucional": 10,
-    "Módulo Ii Conhecimentos Específicos": 53
+    "Conhecimentos Específicos": 90,
+    "Noções de Informática": 21
    },
    "total": 201,
    "banca": "FGV",
@@ -2398,7 +2334,7 @@
    "cargos": {
     "Analista de Gestão - Advogado": 60,
     "Analista de Gestão - Biólogo": 50,
-    "Analista de Gestão - Contador": 52,
+    "Analista de Gestão - Contador": 51,
     "Analista de Gestão - Economista": 55,
     "Analista de Gestão - Médico do Trabalho": 54,
     "Analista de Saneamento - Engenheiro de Meio Ambiente": 49,
@@ -2425,13 +2361,11 @@
     "Direito do Trabalho": 10,
     "Legislação Específica Sobre Saneamento": 140,
     "Conhecimentos Gerais": 66,
-    "Conhecimentos Específicos": 343,
-    "(contador)": 17,
-    "50": 10,
+    "Conhecimentos Específicos": 369,
     "Raciocínio-lógico": 8,
     "Noções de Informática": 40
    },
-   "total": 873,
+   "total": 872,
    "banca": "FGV",
    "concurso": "Concurso Público para Companhia Pernambucana de Saneamento - COMPESA 2016",
    "ano": 2016,
@@ -2469,28 +2403,9 @@
     "Língua Portuguesa": 266,
     "Legislação Específica": 152,
     "Conhecimentos Pedagógicos": 60,
-    "Artes": 16,
-    "Ciências": 19,
-    "Educação Especial": 26,
-    "Educação Física": 30,
-    "Informática": 19,
-    "Nas Questões 53, 54 e 55, Considere As Tabelas Relacionais T1 e T2, Exibidas a Seguir com As Respectivas Instâncias.": 5,
-    "Matemática": 24,
-    "Português": 29,
+    "Conhecimentos Específicos": 598,
     "Conhecimentos Gerais": 50,
-    "Médico Plantonista - Clínico Atenção! o Enunciado a Seguir Refere-se Às Questões 31 e 32.": 28,
-    "Médico Plantonista - Pediatra": 29,
-    "Cirurgião Dentista Plantonista": 30,
-    "Veterinário": 30,
-    "Engenheiro Agrônomo": 28,
-    "Engenheiro Civil": 19,
-    "Engenheiro Elétrico": 21,
-    "Contador": 28,
-    "Arquiteto": 28,
-    "Analista de Sistemas": 21,
     "Raciocínio Lógico": 57,
-    "Diretor de Unidade Escolar": 34,
-    "Conhecimentos Específicos": 134,
     "Noções de Informática": 54
    },
    "total": 1237,
@@ -2586,6 +2501,7 @@
   },
   {
    "cargos": {
+    "Analista Judiciário - Engenheiro Mecânico": 45,
     "Analista Judiciário - Área Judiciária": 49,
     "Analista Judiciário - Oficial de Justiça Avaliador": 49,
     "Analista Judiciário - Administrador de Empresas": 48,
@@ -2599,11 +2515,10 @@
     "Analista Judiciário - Contador": 47,
     "Analista Judiciário - Engenheiro Civil": 47,
     "Analista Judiciário - Engenheiro Eletricista": 44,
-    "Analista Judiciário - Engenheiro Mecânico": 45,
     "Analista Judiciário - Médico Cardiologista": 49,
     "Analista Judiciário - Médico Clínico": 47,
     "Analista Judiciário - Médico Ginecologista": 49,
-    "Analista Judiciário - Médico Ortopedista": 48,
+    "Analista Judiciário - Médico Ortopedista": 47,
     "Analista Judiciário - Odontólogo": 49,
     "Analista Judiciário - Pedagogo": 49,
     "Analista Judiciário - Psicólogo": 49,
@@ -2612,11 +2527,11 @@
    "materias": {
     "Língua Portuguesa": 330,
     "Geo-história de Goiás": 89,
-    "Legislação Complementar": 15,
-    "Conhecimentos Específicos": 519,
-    "Noções de Direito Constitucional e Administrativo": 95
+    "Noções de Direito Constitucional e Administrativo": 95,
+    "Conhecimentos Específicos": 518,
+    "Legislação Complementar": 15
    },
-   "total": 1048,
+   "total": 1047,
    "banca": "FGV",
    "concurso": "Concurso Público para o Tribunal de Justiça do Estado de Goiás",
    "ano": 2014,
@@ -2656,33 +2571,32 @@
   },
   {
    "cargos": {
-    "Analista de Apoio - Arquivista": 68,
-    "Analista de Apoio - Turismólogo": 68,
-    "Analista de Desenvolvimento Econômico - Advogado Societário": 68,
-    "Analista de Desenvolvimento Econômico - Analista Ambiental": 68,
-    "Analista de Desenvolvimento Econômico - Analista de Comunicação Integrada": 68,
-    "Analista de Desenvolvimento Econômico - Analista de Gestão de Recursos Humanos": 67,
-    "Analista de Desenvolvimento Econômico - Analista de Negócios": 68,
-    "Analista de Desenvolvimento Econômico - Analista de Participações": 68,
-    "Analista de Desenvolvimento Econômico - Analista de Projetos de Investimentos": 68,
-    "Analista de Desenvolvimento Econômico - Analista Estratégico de Participações": 68,
-    "Analista de Desenvolvimento Econômico - Analista Estratégico de Projetos de Investimentos": 68,
-    "Analista de Desenvolvimento Econômico - Contador Corporativo": 61,
-    "Analista de Desenvolvimento Econômico - Engenheiro Agrimensor": 62,
-    "Analista de Desenvolvimento Econômico - Engenheiro de Minas": 66,
-    "Analista de Desenvolvimento Econômico - Geólogo/Geologia Econômica": 68,
-    "Analista de Desenvolvimento Econômico - Geólogo de Petróleo": 63,
-    "Analista de Desenvolvimento Econômico - Geólogo Prospector/Minerais Industriais": 67,
-    "Analista de Desenvolvimento Econômico - Geólogo Prospector/Minerais Metálicos": 68
+    "Analista de Apoio - Arquivista": 69,
+    "Analista de Apoio - Turismólogo": 69,
+    "Analista de Desenvolvimento Econômico - Advogado Societário": 69,
+    "Analista de Desenvolvimento Econômico - Analista Ambiental": 69,
+    "Analista de Desenvolvimento Econômico - Analista de Comunicação Integrada": 69,
+    "Analista de Desenvolvimento Econômico - Analista de Gestão de Recursos Humanos": 68,
+    "Analista de Desenvolvimento Econômico - Analista de Negócios": 69,
+    "Analista de Desenvolvimento Econômico - Analista de Participações": 69,
+    "Analista de Desenvolvimento Econômico - Analista de Projetos de Investimentos": 69,
+    "Analista de Desenvolvimento Econômico - Analista Estratégico de Participações": 69,
+    "Analista de Desenvolvimento Econômico - Analista Estratégico de Projetos de Investimentos": 69,
+    "Analista de Desenvolvimento Econômico - Contador Corporativo": 62,
+    "Analista de Desenvolvimento Econômico - Engenheiro Agrimensor": 63,
+    "Analista de Desenvolvimento Econômico - Engenheiro de Minas": 67,
+    "Analista de Desenvolvimento Econômico - Geólogo/Geologia Econômica": 69,
+    "Analista de Desenvolvimento Econômico - Geólogo de Petróleo": 64,
+    "Analista de Desenvolvimento Econômico - Geólogo Prospector/Minerais Industriais": 68,
+    "Analista de Desenvolvimento Econômico - Geólogo Prospector/Minerais Metálicos": 69
    },
    "materias": {
     "Língua Portuguesa": 270,
     "Língua Inglesa": 270,
-    "Raciocínio Lógico": 108,
-    "3 2 4 1 5": 36,
+    "Raciocínio Lógico": 162,
     "Conhecimentos Específicos": 518
    },
-   "total": 1202,
+   "total": 1220,
    "banca": "FGV",
    "concurso": "Concurso Público para a Companhia de Desenvolvimento Econômico de Minas Gerais",
    "ano": null,
@@ -2852,12 +2766,11 @@
    },
    "materias": {
     "Língua Portuguesa": 366,
-    "Conhecimentos Específicos": 545,
+    "Conhecimentos Específicos": 546,
     "Legislação Institucional": 195,
     "Geografia e História de Rondônia": 100,
     "Raciocínio Lógico-matemático": 63,
-    "Noções de Informática": 9,
-    "Matéria-prima Mão de Obra Direta Custos": 1
+    "Noções de Informática": 9
    },
    "total": 1279,
    "banca": "FGV",
@@ -2925,14 +2838,14 @@
    "cargos": {
     "Auditor Fiscal do Tesouro Municipal": 94,
     "Analista Tributário do Tesouro Municipal": 78,
-    "Contador": 78
+    "Contador": 77
    },
    "materias": {
     "Língua Portuguesa": 26,
     "Raciocínio Lógico-matemático": 25,
     "Direito Administrativo": 5,
     "Direito Constitucional": 5,
-    "Tecnologia da Informação": 26,
+    "Tecnologia da Informação": 25,
     "Direito Tributário": 29,
     "Contabilidade Geral e Avançada": 15,
     "Auditoria": 15,
@@ -2943,7 +2856,7 @@
     "Administração Financeira e Orçamentária": 11,
     "Matemática Financeira": 7
    },
-   "total": 250,
+   "total": 249,
    "banca": "FGV",
    "concurso": "Concurso Público para a Prefeitura de Nova Iguaçu",
    "ano": null,
@@ -3019,16 +2932,15 @@
     "Analista da Procuradoria - Contador": 67,
     "Analista da Procuradoria - Processual": 67,
     "Analista da Procuradoria - Relações Públicas": 67,
-    "Técnico da Procuradoria - Contabilidade": 59,
+    "Técnico da Procuradoria - Contabilidade": 60,
     "Técnico da Procuradoria - Sem Especialidade": 56,
     "Técnico da Procuradoria - Tecnologia da Informação": 58
    },
    "materias": {
     "Conhecimentos Básicos": 162,
-    "Conhecimentos Específicos": 404,
-    "Quantidade Produtos Produzida": 7
+    "Conhecimentos Específicos": 412
    },
-   "total": 573,
+   "total": 574,
    "banca": "FGV",
    "concurso": "Concurso Público para a Procuradoria Geral do Estado de Rondônia",
    "ano": null,
@@ -3037,21 +2949,18 @@
   {
    "cargos": {
     "Fiscal de Tributos": 106,
-    "Agente Fazendário": 72,
+    "Agente Fazendário": 73,
     "Contador": 66,
-    "Fiscal de Posturas": 72
+    "Fiscal de Posturas": 73
    },
    "materias": {
-    "Língua Portuguesa": 62,
+    "Língua Portuguesa": 77,
     "Matemática Financeira": 19,
-    "Noções de Informática Atenção": 7,
+    "Noções de Informática": 22,
     "Conhecimentos Específicos": 182,
-    "5": 14,
-    "Matemática": 18,
-    "Noções de Informática": 11,
-    "=pi()*a2^2": 3
+    "Matemática": 18
    },
-   "total": 316,
+   "total": 318,
    "banca": "FGV",
    "concurso": "Concurso Público para a Secretaria Municipal de Fazenda de Niterói",
    "ano": null,
@@ -3164,11 +3073,9 @@
     "Juiz Federal Substituto": 97
    },
    "materias": {
-    "Tribunal Regional Federal da 1ª Região Bloco I - Direito Constitucional/direito Previdenciário/direito Penal/direito Processual Penal/direito Econômico e de Proteção ao Consumidor": 2,
-    "Fgv Conhecimento": 47,
-    "Tribunal Regional Federal da 1ª Região": 45,
-    "Tribunal Regional Federal da 1ª Região Bloco Ii - Direito Civil/direito Processual Civil/direito Empresarial/direito Financeiro e Tributário": 1,
-    "Fgv Conhecimento Bloco Iii - Direito Administrativo/direito Ambiental/direito Internacional Público e Privado/noções Gerais de Direito e Formação Humanística": 2
+    "Direito Constitucional/Direito Previdenciário/Direito Penal/Direito Processual Penal/Direito Econômico e de Proteção ao Consumidor": 38,
+    "Direito Civil/Direito Processual Civil/Direito Empresarial/Direito Financeiro e Tributário": 29,
+    "Direito Administrativo/Direito Ambiental/Direito Internacional Público e Privado/Noções Gerais de Direito e Formação Humanística": 30
    },
    "total": 97,
    "banca": "FGV",
@@ -3204,7 +3111,7 @@
    "cargos": {
     "Agente de Fiscalização - Administração": 99,
     "Agente de Fiscalização - Biblioteconomia": 100,
-    "Agente de Fiscalização - Ciências Contábeis": 97,
+    "Agente de Fiscalização - Ciências Contábeis": 98,
     "Agente de Fiscalização - Ciências Jurídicas": 99,
     "Agente de Fiscalização - Economia": 96,
     "Agente de Fiscalização - Engenharia Civil": 96,
@@ -3213,10 +3120,9 @@
    "materias": {
     "Conhecimentos Gerais": 168,
     "Conhecimentos Específicos": 279,
-    "Conhecimentos Especializados": 204,
-    "890.000": 34
+    "Conhecimentos Especializados": 239
    },
-   "total": 685,
+   "total": 686,
    "banca": "FGV",
    "concurso": "Concurso Público para o Tribunal de Contas do Município de São Paulo",
    "ano": null,
@@ -3303,7 +3209,7 @@
     "Analista Administrativo": 67,
     "Analista de Sistemas": 61,
     "Assistente Social": 65,
-    "Médico": 66,
+    "Médico": 65,
     "Odontólogo": 67,
     "Psicólogo": 66,
     "Técnico Judiciário Auxiliar": 68
@@ -3311,10 +3217,10 @@
    "materias": {
     "Língua Portuguesa": 91,
     "Noções de Direito": 90,
-    "Conhecimentos Específicos": 269,
+    "Conhecimentos Específicos": 268,
     "Raciocínio Lógico-matemático": 10
    },
-   "total": 460,
+   "total": 459,
    "banca": "FGV",
    "concurso": "Concurso Público para o Tribunal de Justiça do Estado de Santa Catarina",
    "ano": null,

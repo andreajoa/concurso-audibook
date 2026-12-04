@@ -22,7 +22,7 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
           DRY: ''
         run: |
-          CMD="${{ github.event.inputs.cmd || 'testar smfniteroi' }}"
+          CMD="${{ github.event.inputs.cmd || 'testar tjdft22' }}"
           set -- $CMD
           python ops/banco-questoes/$1.py "${@:2}"
       - uses: actions/upload-artifact@v4
