@@ -1,0 +1,98 @@
+{
+  "slug": "cofen-analista-de-suporte-tecnico-2027",
+  "data": "2026-12-04",
+  "consultaPrincipal": "apostila cofen analista de suporte técnico",
+  "concorrentes": [
+    {
+      "url": "https://www.grancursosonline.com.br/cursos/por-concurso/cofen-conselho-federal-de-enfermagem-analista-de-suporte-tecnico-ciencias-da-computacao-analise-de-sistemas",
+      "titulo": "Gran Cursos Online: curso Cofen Analista de Suporte Técnico (não é apostila PDF)",
+      "cobre": [
+        "curso"
+      ]
+    },
+    {
+      "url": "https://www.aprovaconcursos.com.br/concursos/conselho-federal-de-enfermagem/analista-de-suporte-tecnico",
+      "titulo": "Aprova Concursos: trilha Cofen Analista de Suporte Técnico por assinatura (não é apostila PDF)",
+      "cobre": [
+        "curso"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/coren-sp-analista-suporte-gestao",
+      "titulo": "Editora Solução: Coren-SP Analista Suporte à Gestão, PDF — cargo de nível superior equivalente do Sistema Cofen/Conselhos Regionais; sem apostila do Cofen Analista de Suporte Técnico em 04/12/2026",
+      "cobre": [
+        "digital R$ 42,84"
+      ]
+    }
+  ],
+  "precoRegra": "não há apostila PDF específica de Analista de Suporte Técnico do Cofen nos concorrentes em 04/12/2026; referência: menor PDF de cargo de nível superior equivalente do Sistema Cofen/Conselhos Regionais, Editora Solução (Coren-SP Analista Suporte à Gestão), R$ 42,84; menos R$ 2,00 = R$ 40,84, arredondado para baixo até ,90: R$ 39,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila cofen analista de suporte técnico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cofen analista de suporte técnico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cofen 2026 analista de suporte técnico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cofen analista de suporte técnico salário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cofen concurso quadrix ti",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital cofen 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cofen analista de suporte técnico o que cai",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila suporte técnico concurso",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "itil incidente e problema concurso",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "raid 5 quantos discos",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Analista de Suporte Técnico do Cofen?",
+      "resposta": "R$ 18.950,52 de salário-base, mais auxílios (refeição, alimentação, saúde, creche e transporte), pela CLT, em Brasília/DF, 40 horas.",
+      "fonte": "Edital nº 01/2026 do Cofen (Instituto Quadrix)"
+    },
+    {
+      "pergunta": "Quem pode fazer o concurso de Analista de Suporte Técnico do Cofen?",
+      "resposta": "Quem tem graduação em Tecnologia da Informação, Ciência da Computação, Análise de Sistemas, Sistemas de Informação, Engenharia de Software ou Engenharia da Computação.",
+      "fonte": "Edital nº 01/2026 do Cofen, Anexo II"
+    },
+    {
+      "pergunta": "Qual é a diferença entre incidente e problema no ITIL 4?",
+      "resposta": "Incidente é a interrupção não planejada de um serviço ou a redução da sua qualidade, e o objetivo é restaurar o serviço rápido; problema é a causa, ou causa potencial, de um ou mais incidentes, tratada no gerenciamento de problemas.",
+      "fonte": "ITIL 4 (Axelos)"
+    },
+    {
+      "pergunta": "RAID substitui backup?",
+      "resposta": "Não. O RAID protege contra a falha de disco, mas exclusões, corrupção de dados e ransomware se replicam nos discos do conjunto; o backup, de preferência na regra 3-2-1 e com teste de restauração, continua obrigatório.",
+      "fonte": "Boas práticas de infraestrutura (ISO/IEC 27002, controle 8.13)"
+    },
+    {
+      "pergunta": "Como é a prova do Cofen para Analista de Suporte Técnico?",
+      "resposta": "120 itens Certo ou Errado (40 básicos, com Língua Inglesa, 30 complementares, 50 específicos), um erro anula um acerto, e discursiva de 20 a 30 linhas, em 28/02/2027 à tarde.",
+      "fonte": "Edital nº 01/2026 do Cofen"
+    }
+  ]
+}
