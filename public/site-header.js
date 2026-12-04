@@ -148,7 +148,7 @@
 (function () {
   if (document.querySelector('script[src^="/trilha-ads.js"]')) return;
   var s = document.createElement('script');
-  s.src = '/trilha-ads.js?v=20261204';
+  s.src = '/trilha-ads.js?v=20261204b';
   s.defer = true;
   document.head.appendChild(s);
 })();
