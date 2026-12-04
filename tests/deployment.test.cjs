@@ -212,7 +212,7 @@ test('a volta do pagamento da assinatura tem para onde ir', () => {
    a oferta não pode aparecer para quem ainda não anotou nada. */
 test('a oferta da assinatura vive só no caderno e só depois do primeiro erro', () => {
   const build = fs.readFileSync(path.join(root, 'scripts/build-seo.cjs'), 'utf8');
-  assert.match(build, /t\.slug === 'caderno-de-erros'\s*\n?\s*\?\s*\['\/ferramentas\.js', '\/assinatura-checkout\.js'\]/,
+  assert.match(build, /t\.slug === 'caderno-de-erros'\s*\n?\s*\?\s*\['\/ferramentas\.js', '\/assinatura-checkout\.js'(, '\/ia-explica\.js')?\]/,
     'só o caderno pode carregar o script da assinatura');
 
   const ferramentas = require('../content/ferramentas.json');

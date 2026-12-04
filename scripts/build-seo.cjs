@@ -913,12 +913,14 @@ renderPage({
     '<h2>O que vem no Plus</h2>' +
     '<div class="plus-grid">' +
     '<article class="plus-card"><span class="plus-tag">Redação</span><h3>20 correções com IA por mês</h3><p>Mande a foto da redação escrita à mão, um PDF ou o texto. Em menos de um minuto: nota por critério, cada erro com a correção, dicas para o próximo texto e uma versão reescrita para baixar. <a href="/corretor">Abrir o corretor →</a></p></article>' +
+    '<article class="plus-card"><span class="plus-tag">IA</span><h3>60 explicações de questão por mês</h3><p>Errou e não entendeu? Cole a questão e a IA mostra a resposta explicada, por que a sua alternativa está errada, o conceito que decide e a pegadinha. <a href="/ferramentas/caderno-de-erros#ia-explica">Explicar uma questão →</a></p></article>' +
     '<article class="plus-card"><span class="plus-tag">Caderno de erros</span><h3>O mesmo caderno em todos os aparelhos</h3><p>O erro anotado no celular entra na fila de revisão do computador, e a trilha do dia dos dois aparelhos conta os mesmos erros. O que você já anotou sobe junto na primeira vez. <a href="/ferramentas/caderno-de-erros">Abrir o caderno →</a></p></article>' +
     '</div>' +
     '<h2>Grátis × Plus</h2>' +
     '<div class="plus-table"><table><thead><tr><th></th><th>Grátis</th><th>Trilha Plus</th></tr></thead><tbody>' +
     '<tr><td>Correção de redação com IA</td><td>1 por mês</td><td><b>20 por mês</b></td></tr>' +
     '<tr><td>Caderno de erros</td><td>Em um aparelho</td><td><b>Em todos, sincronizado</b></td></tr>' +
+    '<tr><td>Explicação de questão com IA</td><td>3 por mês</td><td><b>60 por mês</b></td></tr>' +
     '<tr><td>Cronograma, edital verticalizado, trilha do dia e calculadora</td><td>Grátis</td><td>Grátis</td></tr>' +
     '<tr><td>Preço</td><td>R$ 0</td><td><b>R$ 24,90 por mês</b></td></tr>' +
     '</tbody></table></div>' +
@@ -1470,7 +1472,7 @@ for (const t of tools) {
        gratuitas para sempre e não têm o que vender — mandar o arquivo para
        elas seria cobrar peso de página por uma oferta que não existe ali. */
     scripts: t.slug === 'caderno-de-erros'
-      ? ['/ferramentas.js', '/assinatura-checkout.js']
+      ? ['/ferramentas.js', '/assinatura-checkout.js', '/ia-explica.js']
       : ['/ferramentas.js'],
     priority: '0.8'
   });
