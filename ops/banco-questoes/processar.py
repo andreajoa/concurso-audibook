@@ -104,81 +104,93 @@ ALT = re.compile(r'^\(([A-E])\)\s*(.*)$', re.S)
 
 
 def ler_caderno(pdf):
+    """Lê linha a linha, por página → coluna → altura. Devolve (cargo do rodapé, questões)."""
     doc = fitz.open(stream=pdf, filetype='pdf')
-    capa = doc[0].get_text('text')
-    cargo_capa = ' '.join(l.strip() for l in capa.splitlines()[:8] if l.strip())
-    itens = []           # sequência de ('h', texto) | ('b', texto) | ('img', None)
-    cab_linhas = set()
+    cargo_rod = ''
+    linhas = []   # (pag, col, y, tipo, texto, tamanho)
     for i, p in enumerate(doc):
         if i == 0:
             continue
-        d = p.get_text('dict')
-        h = p.rect.height
-        for b in d['blocks']:
-            y0, y1 = b['bbox'][1], b['bbox'][3]
+        W, H = p.rect.width, p.rect.height
+        for b in p.get_text('dict')['blocks']:
+            x0, y0, x1, y1 = b['bbox']
+            col = 0 if x0 < W * 0.48 else 1
             if b['type'] == 1:
-                if (b['bbox'][2] - b['bbox'][0]) > 40 and (y1 - y0) > 25 and y0 > h * 0.08 and y1 < h * 0.95:
-                    itens.append(('img', None))
+                if (x1 - x0) > 40 and (y1 - y0) > 25 and y0 > H * 0.068 and y1 < H * 0.935:
+                    linhas.append((i, col, y0, 'img', '', 0))
                 continue
-            linhas = []
             for ln in b['lines']:
-                txt = ''.join(s['text'] for s in ln['spans']).rstrip()
-                if txt.strip():
-                    linhas.append(txt.strip())
-            if not linhas:
-                continue
-            texto = '\n'.join(linhas)
-            if y0 < h * 0.085 or y1 > h * 0.95 or CABECALHO.search(texto) and len(texto) < 140:
-                cab_linhas.add(linhas[0]); continue
-            itens.append(('b', texto))
-    # ---- monta questões
-    qs, cur, esperado, materia, apoio, apoio_escopo = [], None, 1, '', None, None
-    def fecha():
-        if cur:
-            qs.append(cur)
-    for tipo, texto in itens:
+                txt = ''.join(s['text'] for s in ln['spans']).strip()
+                if not txt:
+                    continue
+                ly0, ly1 = ln['bbox'][1], ln['bbox'][3]
+                if ly1 <= H * 0.068 or ly0 >= H * 0.935:
+                    if ly0 >= H * 0.935 and not cargo_rod and not CABECALHO.search(txt) and len(txt) > 8:
+                        cargo_rod = txt
+                    continue
+                tam = max(s['size'] for s in ln['spans'])
+                negrito = all((s['flags'] & 16) or 'Bold' in s['font'] for s in ln['spans'] if s['text'].strip())
+                lcol = 0 if ln['bbox'][0] < W * 0.48 else 1
+                linhas.append((i, lcol, ly0, 'b' if negrito else 't', txt, tam))
+    linhas.sort(key=lambda r: (r[0], r[1], r[2]))
+    corpo = sorted(r[5] for r in linhas if r[3] == 't')
+    base = corpo[len(corpo) // 2] if corpo else 10
+    qs, cur, esperado, materia = [], None, 1, ''
+    apoio, apoio_escopo, alt = None, None, None
+    fora = []   # texto fora de questão acumulado (texto de apoio)
+
+    def fecha_fora():
+        nonlocal apoio, apoio_escopo, fora
+        if not fora:
+            return
+        so = ' '.join(' '.join(fora).split())
+        rng = re.search(r'quest(?:ões|oes)\s+(\d+)\s*(?:a|e|até)\s*(\d+)', so, re.I)
+        apoio = '\n'.join(fora)
+        apoio_escopo = set(range(int(rng.group(1)), int(rng.group(2)) + 1)) if rng else None
+        fora = []
+
+    for pag, col, y, tipo, txt, tam in linhas:
         if tipo == 'img':
-            if cur: cur['imagem'] = True
+            if cur is not None and not fora:
+                cur['imagem'] = True
+            elif fora:
+                fora.append('[figura]')
             continue
-        primeira, _, resto = texto.partition('\n')
-        if re.fullmatch(r'%d' % esperado, primeira.strip()):
-            fecha()
-            cur = {'num': esperado, 'materia': materia, 'enunciado': resto.strip(), 'alts': {}, 'imagem': False, 'apoio': None}
+        if re.fullmatch(str(esperado), txt):
+            fecha_fora()
+            if cur:
+                qs.append(cur)
+            cur = {'num': esperado, 'materia': materia, 'enunciado': '', 'alts': {}, 'imagem': False, 'apoio': None}
             if apoio and (apoio_escopo is None or esperado in apoio_escopo):
                 cur['apoio'] = apoio
-            esperado += 1
+            esperado += 1; alt = None
             continue
-        m = ALT.match(texto)
-        if m and cur is not None:
-            # um bloco pode trazer várias alternativas
-            partes = re.split(r'\n(?=\([A-E]\)\s)', texto)
-            for parte in partes:
-                mm = ALT.match(parte)
-                if mm:
-                    cur['alts'][mm.group(1)] = ' '.join(mm.group(2).split())
-                elif cur['alts']:
-                    last = sorted(cur['alts'])[-1]; cur['alts'][last] += ' ' + ' '.join(parte.split())
+        if tam >= base + 1.5 and tipo == 'b' and len(txt) <= 70 and not re.match(r'^\(?[A-E]\)', txt):
+            # título de matéria
+            fecha_fora()
+            if cur:
+                qs.append(cur); cur = None
+            materia = txt; apoio = None; apoio_escopo = None
             continue
-        if cur is not None and not cur['alts']:
-            cur['enunciado'] += '\n' + texto
+        m = re.match(r'^\(([A-E])\)\s*(.*)$', txt)
+        if m and cur is not None and not fora:
+            alt = m.group(1); cur['alts'][alt] = m.group(2)
             continue
-        if cur is not None and cur['alts'] and len(cur['alts']) < 5 and not re.match(r'^(Texto|Atenção|Considere|Leia)', texto):
-            last = sorted(cur['alts'])[-1]; cur['alts'][last] += ' ' + ' '.join(texto.split())
+        if cur is not None and not fora:
+            if alt and len(cur['alts']) == 5 and alt == 'E' and re.match(r'^(Texto|Atenção|Leia|Considere o texto|O texto|Os textos)', txt):
+                fora.append(txt); qs.append(cur); cur = None; alt = None; continue
+            if alt:
+                cur['alts'][alt] += ' ' + txt
+            else:
+                cur['enunciado'] += ('\n' if cur['enunciado'] else '') + txt
             continue
-        # fora de questão: título de matéria ou texto de apoio
-        so = ' '.join(texto.split())
-        if len(so) <= 70 and '\n' not in texto and not re.search(r'[.:;?]$', so) and not re.match(r'^(Texto|Atenção)', so):
-            materia = so; apoio = None; apoio_escopo = None
-            continue
-        rng = re.search(r'quest(?:ões|oes)\s+(\d+)\s*(?:a|e|até)\s*(\d+)', so, re.I)
-        if apoio and not rng and re.match(r'^(Texto|Atenção|Considere|Leia)', so) is None:
-            apoio += '\n' + texto
-        else:
-            apoio = texto
-        apoio_escopo = set(range(int(rng.group(1)), int(rng.group(2)) + 1)) if rng else None
-    fecha()
-    # fonte do texto de apoio, quando a prova a traz no fim ("Adaptado de ...", "Fonte: ...")
-    return cargo_capa, qs
+        fora.append(txt)
+    if cur:
+        qs.append(cur)
+    for q in qs:
+        q['alts'] = {k: ' '.join(v.split()) for k, v in q['alts'].items()}
+        q['enunciado'] = re.sub(r'[ \t]+', ' ', q['enunciado']).strip()
+    return cargo_rod, qs
 
 
 def valida(q):
@@ -186,8 +198,8 @@ def valida(q):
             and not q['imagem'] and len(q['enunciado']) < 6000)
 
 
-def casa_gabarito(cargo_capa, nome_link, gabs, nq):
-    alvo = tokens(cargo_capa) | tokens(nome_link)
+def casa_gabarito(cargo_rod, nome_arq, gabs, nq):
+    alvo = tokens(cargo_rod) or tokens(nome_arq)
     melhor, nota = None, 0
     for (cargo, tipo), g in gabs.items():
         if tipo != 1:
@@ -195,12 +207,12 @@ def casa_gabarito(cargo_capa, nome_link, gabs, nq):
         tk = tokens(cargo)
         if not tk:
             continue
-        j = len(tk & alvo) / len(tk)
-        if abs(len(g) - nq) > max(3, nq * 0.1):
-            j *= 0.5
+        j = len(tk & alvo) / len(tk | alvo) + 0.5 * len(tk & alvo) / len(tk)
+        if abs(len(g) - nq) > max(3, nq * 0.15):
+            j *= 0.6
         if j > nota:
             melhor, nota = (cargo, g), j
-    return (melhor, nota) if nota >= 0.6 else (None, nota)
+    return (melhor, nota) if nota >= 0.75 else (None, nota)
 
 
 # ---------------------------------------------------------------- R2
@@ -251,7 +263,7 @@ def main():
             except Exception as e:
                 print('  caderno ilegível', href[-60:], e); continue
             nome = ctx[-120:]
-            par, nota = casa_gabarito(cargo_capa, href.split('/')[-1] + ' ' + nome, gabs, len(qs))
+            par, nota = casa_gabarito(cargo_capa, href.split('/')[-1], gabs, len(qs))
             if not par:
                 print(f'  SEM GABARITO ({nota:.2f})', href.split('/')[-1][:70]); relatorio.append({'slug': slug, 'caderno': href, 'erro': 'gabarito'}); continue
             cargo, g = par

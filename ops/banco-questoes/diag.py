@@ -6,12 +6,9 @@ g = P.ler_gabaritos(P.get(gab[-1][0]))
 print('GABARITOS:', [(k, len(v)) for k, v in list(g.items())[:6]])
 pdf = P.get(cad[0][0])
 doc = fitz.open(stream=pdf, filetype='pdf')
-for i in (2, 3):
-    d = doc[i].get_text('dict'); h = doc[i].rect.height
-    print(f'--- pagina {i+1} h={h}')
-    for b in d['blocks'][:30]:
-        if b['type'] == 1: print('IMG', [round(x) for x in b['bbox']]); continue
-        t = ' / '.join(''.join(s['text'] for s in l['spans']).strip() for l in b['lines'])
-        print([round(x) for x in b['bbox']], t[:110])
 capa, qs = P.ler_caderno(pdf)
-print('CAPA', capa[:150]); print('QUESTOES', len(qs), [ (q['num'], len(q['alts']), q['materia'][:20]) for q in qs[:12]])
+print('RODAPE', capa); print('QUESTOES', len(qs))
+for q in qs[:3] + qs[10:13] + qs[-2:]:
+    print(json.dumps(q, ensure_ascii=False)[:900])
+print('par', P.casa_gabarito(capa, cad[0][0].split('/')[-1], g, len(qs))[1])
+import collections; print(collections.Counter(q['materia'] for q in qs)); print('sem5', [q['num'] for q in qs if len(q['alts'])!=5], 'img', [q['num'] for q in qs if q['imagem']])
