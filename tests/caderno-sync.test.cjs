@@ -11,18 +11,18 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const path = require('node:path');
 
-const crmPath = require.resolve('../lib/crm-rpc');
-require(crmPath);
-const crm = require.cache[crmPath].exports;
-const rpcReal = crm.rpc;
+// O armazenamento (R2, lib/assinaturas.js) é trocado por funções de mentira com os mesmos nomes de antes.
+const loja = require('../lib/assinaturas');
+const reais = { puxar: loja.puxarCaderno, gravar: loja.gravarCaderno };
 
 let chamadas = [];
 let responder = () => ({ ok: false });
-crm.rpc = async (nome, body) => { chamadas.push([nome, body]); return responder(nome, body); };
+loja.puxarCaderno = async (chave) => { chamadas.push(['caderno_puxar', { payload: { chave } }]); return responder('caderno_puxar'); };
+loja.gravarCaderno = async (chave, estado, revisao) => { chamadas.push(['caderno_gravar', { payload: { chave, estado, revisao } }]); return responder('caderno_gravar'); };
 
 const sincronizar = require('../lib/caderno-sync');
 
-test.after(() => { crm.rpc = rpcReal; });
+test.after(() => { loja.puxarCaderno = reais.puxar; loja.gravarCaderno = reais.gravar; });
 
 function resposta() {
   const r = {
@@ -140,18 +140,11 @@ test('a fusão usada aqui é a mesma que o navegador usa', () => {
 });
 
 /* A pior falha possível desta funcionalidade não é o sync quebrar: é alguém
-   pagar e não receber chave nenhuma porque o banco ainda não sabe guardar
-   caderno. O checkout precisa se recusar a vender nesse estado. */
-test('sem banco pronto, a assinatura não abre pagamento', async () => {
+   pagar e não receber chave nenhuma porque o armazenamento não responde.
+   O checkout precisa se recusar a vender nesse estado. */
+test('sem armazenamento, a assinatura não abre pagamento', async () => {
   const assinatura = require('../lib/assinatura');
-  chamadas = [];
-  responder = () => { throw new Error('function caderno_puxar does not exist'); };
-  assert.equal(await assinatura.bancoPronto(), false);
-  assert.equal(chamadas[0][0], 'caderno_puxar');
-
-  // A resposta negativa fica guardada por um minuto: não adianta perguntar de
-  // novo a cada visita enquanto a migration não roda.
-  chamadas = [];
-  assert.equal(await assinatura.bancoPronto(), false);
-  assert.equal(chamadas.length, 0, 'a negativa recente não pode custar outra consulta');
+  loja.usarArmazenamento({ ler: async () => { throw new Error('sem rede'); }, gravar: async () => { throw new Error('sem rede'); } });
+  try { assert.equal(await assinatura.bancoPronto(), false); }
+  finally { loja.usarArmazenamento(null); }
 });

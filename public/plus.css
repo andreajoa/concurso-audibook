@@ -1,0 +1,15 @@
+.plus-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0 28px}
+.plus-card{border:1px solid #e6dcc3;border-radius:14px;padding:20px;background:#fbf8f1}
+.plus-card h3{margin:8px 0 6px;font-size:19px;color:#08284f}
+.plus-card p{margin:0;line-height:1.6}
+.plus-card a{color:#08284f;font-weight:700}
+.plus-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#08284f;color:#f3d887;padding:4px 9px;border-radius:6px}
+.plus-table{overflow-x:auto;margin:14px 0 28px}
+.plus-table table{width:100%;border-collapse:collapse;font-size:15px}
+.plus-table th,.plus-table td{padding:12px 10px;border-bottom:1px solid #ece4d0;text-align:left;vertical-align:top}
+.plus-table th{background:#08284f;color:#fff;font-size:13px}
+.plus-table td:first-child{min-width:150px}
+.plus-assinar{border:2px solid #e1bd61;border-radius:16px;padding:22px;margin:24px 0;background:#fff}
+.plus-conta{border:1px solid #d6e0e7;border-radius:14px;padding:20px;margin:24px 0;background:#f6f8fa}
+.plus-cancelar{border:1px solid #9a3d3d;color:#9a3d3d;background:#fff;border-radius:8px;padding:10px 14px;font-weight:700;cursor:pointer}
+.plus-msg{font-size:14px;color:#33506a}

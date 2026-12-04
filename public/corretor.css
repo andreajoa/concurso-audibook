@@ -37,3 +37,5 @@
 @keyframes crs{to{transform:rotate(360deg)}}
 @media(max-width:760px){.cr-row,.cr-grid2{grid-template-columns:1fr}.cr-nota{grid-template-columns:1fr;text-align:center}.cr-total{margin:auto}.cr-crit .c{grid-template-columns:1fr 54px}.cr-crit .bar{grid-column:1/-1;order:3}}
 @media print{.portal-header,#form-card,.cr-dl,#nova,.site-footer{display:none!important}.cr-card{box-shadow:none;break-inside:avoid}.cr-nota{background:#08284f!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+.cr-planos{font-size:14px;line-height:1.6;margin-top:10px;padding:10px 14px;border-radius:10px;background:#fbf8f1;border:1px solid #ecdfc0}.cr-planos a{color:#08284f;text-decoration:underline}.cr-plus-link{font-weight:700;color:#08284f;text-decoration:underline;margin-left:4px}

@@ -3,10 +3,18 @@
   var qs = new URLSearchParams(location.search);
   var sid = qs.get('session_id') || '';
   try { if (sid) localStorage.setItem('ta_corretor_sid', sid); else sid = localStorage.getItem('ta_corretor_sid') || ''; } catch (e) {}
+  // Trilha Plus: a mesma chave do caderno de erros (link do e-mail) libera 20 correções por mês.
+  var chave = (qs.get('chave') || '').trim().toLowerCase();
+  try {
+    if (/^[a-f0-9]{48}$/.test(chave)) { localStorage.setItem('trilha:ferramentas:v1:chave-caderno', JSON.stringify(chave)); history.replaceState(null, '', location.pathname); }
+    else chave = JSON.parse(localStorage.getItem('trilha:ferramentas:v1:chave-caderno') || '""') || '';
+  } catch (e) { chave = ''; }
+  var visitante = ''; try { visitante = localStorage.getItem('concurso_visitor_v1') || ''; } catch (e) {}
   if (sid) document.getElementById('voltar-area').href = '/acesso?session_id=' + encodeURIComponent(sid) + '&slug=curso-redacao-concursos-2026';
   var form = document.getElementById('cr-form'), msg = form.querySelector('.cr-msg'), go = form.querySelector('.cr-go');
   var file = document.getElementById('cr-file'), prev = document.getElementById('cr-prev'), dropTxt = document.getElementById('cr-drop-txt');
-  var modo = 'foto', payload = null, ultimo = null;
+  var modo = 'foto', payload = null, ultimo = null, plano = '';
+  var PLANO_TXT = { curso: 'Correções restantes no seu curso: ', plus: 'Correções restantes neste mês no Trilha Plus: ', gratis: 'Correções grátis restantes neste mês: ' };
 
   document.querySelectorAll('.cr-tabs button').forEach(function (b) {
     b.onclick = function () {
@@ -56,7 +64,7 @@
 
   form.onsubmit = function (ev) {
     ev.preventDefault();
-    var fd = new FormData(form), body = { session_id: sid, tema: fd.get('tema'), banca: fd.get('banca'), genero: fd.get('genero') };
+    var fd = new FormData(form), body = { session_id: sid, chave: chave, visitor_id: visitante, tema: fd.get('tema'), banca: fd.get('banca'), genero: fd.get('genero') };
     if (modo === 'texto') {
       var t = String(fd.get('texto') || '').trim();
       if (t.split(/\s+/).length < 40) return erro('Cole a redação inteira (mínimo de 40 palavras).');
@@ -70,11 +78,15 @@
       .then(function (r) { return r.json().then(function (j) { return { s: r.status, j: j }; }); })
       .then(function (x) {
         go.disabled = false;
-        if (!x.j.ok) return erro(x.j.error || 'Não foi possível corrigir agora.');
+        if (!x.j.ok) {
+          erro(x.j.error || 'Não foi possível corrigir agora.');
+          if (x.j.plus) { var a = document.createElement('a'); a.href = x.j.plus; a.className = 'cr-plus-link'; a.textContent = ' Conhecer o Trilha Plus →'; msg.appendChild(a); }
+          return;
+        }
         var r = x.j.resultado;
         (window.__tmq = window.__tmq || []).push(['tool_use', 'corretor', 'corrigiu']);
         if (r.legivel === false) return erro(r.aviso || 'Não conseguimos ler a redação. Tire outra foto com mais luz e a folha inteira.');
-        msg.textContent = ''; ultimo = r; mostrar(r, x.j.restantes);
+        msg.textContent = ''; ultimo = r; plano = x.j.plano || ''; mostrar(r, x.j.restantes);
       })
       .catch(function () { go.disabled = false; erro('Falha de conexão. Tente de novo.'); });
   };
@@ -84,7 +96,7 @@
   function mostrar(r, restantes) {
     document.getElementById('o-total').textContent = r.nota_total;
     document.getElementById('o-resumo').textContent = r.resumo || '';
-    document.getElementById('o-restam').textContent = (r.aviso ? r.aviso + ' ' : '') + (restantes != null ? 'Correções restantes no seu curso: ' + restantes + '.' : '');
+    document.getElementById('o-restam').textContent = (r.aviso ? r.aviso + ' ' : '') + (restantes != null ? (PLANO_TXT[plano] || 'Correções restantes: ') + restantes + '.' : '');
     document.getElementById('o-criterios').innerHTML = Object.keys(NOMES).map(function (k) {
       var n = (r.notas || {})[k] || 0;
       return '<div class="c"><b>' + NOMES[k] + '</b><div class="bar"><i style="width:' + (n * 5) + '%"></i></div><span>' + n + '/20</span><p>' + esc((r.comentarios_criterio || {})[k]) + '</p></div>';
