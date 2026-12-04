@@ -44,5 +44,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/ads
           git diff --cached --quiet && exit 0
-          git commit -m "chore(ads): render dos anúncios do portal [skip ci]"
+          git commit -m "chore(ads): render dos anúncios do portal"
           git push
