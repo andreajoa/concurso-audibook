@@ -904,8 +904,8 @@ renderPage({
 renderPage({
   path: '/plus',
   title: 'Trilha Plus: caderno de erros sincronizado e 20 correções de redação por mês',
-  metaTitle: 'Trilha Plus — R$ 24,90/mês: correção de redação com IA e caderno de erros | Trilha Aprova',
-  description: 'Assinatura Trilha Plus por R$ 24,90 por mês: 20 correções de redação com IA por mês, com nota por critério, e caderno de erros sincronizado entre celular e computador. Cancele quando quiser.',
+  metaTitle: 'Trilha Plus: correção de redação com IA por R$ 24,90/mês',
+  description: 'Trilha Plus por R$ 24,90/mês: 20 correções de redação com IA, nota por critério e caderno de erros em todos os aparelhos. Cancele quando quiser.',
   kicker: 'TRILHA PLUS · ASSINATURA MENSAL',
   lead: 'A apostila você paga uma vez. O Plus é para o estudo de todo dia: correção de redação com IA, com nota por critério e versão reescrita, e o seu caderno de erros guardado e igual no celular e no computador.',
   keyFacts: [['Preço', 'R$ 24,90 por mês'], ['Redação', '20 correções com IA por mês'], ['Caderno de erros', 'Sincronizado em todos os aparelhos'], ['Cancelamento', 'Quando quiser, nesta página']],
