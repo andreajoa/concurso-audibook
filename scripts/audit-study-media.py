@@ -134,6 +134,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1354,
         'topics': ['cofen', 'gestão de pessoas', 'gabarito', 'simulado', 'lei nº 6.019/1974'],
     },
+    'cofen-analista-de-pessoal-2027': {
+        'pages': 1417,
+        'topics': ['cofen', 'analista de pessoal', 'gabarito', 'simulado', 'lei nº 7.418/1985'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 828,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
