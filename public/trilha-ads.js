@@ -31,12 +31,13 @@
   var main = document.querySelector('main');
   if (!main) return;
   var home = path === '/';
-  var guia = main.classList.contains('guide') && !main.classList.contains('combo-page');
-  if (!home && !guia) return;
+  var produto = main.classList.contains('combo-page') || /^\/apostilas\//.test(path);
   if (/^\/(comprar|obrigado|acesso|recuperar|caderno-ativado|dashboard|meu-estudo|cookies|privacidade|termos|cancelamentos|contato)/.test(path)) return;
 
   function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return Math.abs(h); }
-  var lista = (/^\/ferramentas/.test(path) ? FERRAMENTAS : CONTEUDO).filter(function (id) { return ADS[id].href !== path; });
+  // na página de apostila só entram complementos (nunca outra apostila disputando a compra)
+  var COMPLEMENTOS = ['trilha-plus', 'correcao-redacao', 'caderno-de-erros', 'clube'];
+  var lista = (produto ? COMPLEMENTOS : /^\/ferramentas/.test(path) ? FERRAMENTAS : CONTEUDO).filter(function (id) { return ADS[id].href !== path; });
   var dia = Math.floor(Date.now() / 864e5);
   var base = hash(path) + dia;
   function escolher(n) { return lista[(base + n) % lista.length]; }
@@ -57,11 +58,13 @@
     '.ta-ad__txt small{display:block;font:400 13px/1.45 system-ui,sans-serif;color:rgba(255,255,255,.86);margin-top:2px}' +
     '.ta-ad__cta{flex-shrink:0;font:800 13px/1 system-ui,sans-serif;background:#E1BD61;color:#0B1626;padding:10px 14px;border-radius:999px;white-space:nowrap}' +
     '@media(max-width:560px){.ta-ad{margin:26px auto}.ta-ad__txt{flex-direction:column;align-items:flex-start;padding:12px 14px}.ta-ad__txt small{font-size:12px}}' +
-    '.ta-ad--rail{position:fixed;right:24px;top:120px;width:236px;margin:0;z-index:30;display:none}' +
+    '.ta-ad--rail{position:fixed;right:20px;top:110px;width:210px;margin:0;z-index:30;display:none}' +
     '.ta-ad--rail .ta-ad__media{aspect-ratio:9/16}' +
     '.ta-ad--rail .ta-ad__txt{flex-direction:column;align-items:flex-start}' +
     '.ta-ad__x{position:absolute;top:-10px;right:-10px;width:26px;height:26px;border-radius:50%;border:0;background:#0B1626;color:#fff;font:700 14px/26px system-ui;cursor:pointer;z-index:2}' +
-    '@media(min-width:1720px){.ta-ad--rail{display:block}}' +
+    '.ta-ad--rail{display:block}' +
+    '.ta-ad--topo{position:absolute;right:0;top:50%;transform:translateY(-50%);margin:0;z-index:3}' +
+    '.ta-ad--lado{margin:0 0 16px}' +
     '@media print{.ta-ad{display:none!important}}';
   var st = document.createElement('style');
   st.textContent = css;
@@ -104,22 +107,56 @@
   function filhosTopo(tag) { return Array.prototype.filter.call(main.children, function (c) { return c.tagName === tag; }); }
 
   function montar() {
+    var usados = 0;
+    function proximo() { return escolher(usados++); }
+    var noTopo = false;
+
+    // 1) NA LATERAL, NO TOPO — o que todo visitante vê sem rolar
+    if (home) {
+      var lado = document.querySelector('.portal-side-stack');
+      if (lado) { var bl = bloco(proximo(), 'wide'); bl.classList.add('ta-ad--lado'); lado.insertBefore(bl, lado.firstElementChild); noTopo = true; }
+    } else {
+      var faixa = document.querySelector('.portal-inner-hero .portal-wide');
+      var copia = faixa && faixa.querySelector('.portal-inner-copy');
+      if (faixa && copia) {
+        var fr = faixa.getBoundingClientRect(), cr = copia.getBoundingClientRect();
+        var livre = fr.right - cr.right - 48;
+        if (livre >= 330 && fr.height >= 300) {
+          var bt = bloco(proximo(), 'wide');
+          bt.classList.add('ta-ad--topo');
+          bt.style.width = Math.min(livre, 540) + 'px';
+          if (getComputedStyle(faixa).position === 'static') faixa.style.position = 'relative';
+          faixa.appendChild(bt); noTopo = true;
+        }
+      }
+    }
+
+    // 2) NO CONTEÚDO — no começo (quando não coube no topo) e no meio
     var postos = [];
+    function poe(el) { if (el && postos.indexOf(el) < 0) postos.push(el); }
     if (home) {
       var secoes = Array.prototype.filter.call(main.children, function (c) { return /^(SECTION|DIV)$/.test(c.tagName) && c.offsetHeight > 200; });
-      if (secoes.length >= 4) postos.push(secoes[Math.floor(secoes.length / 2)]);
+      if (!noTopo && secoes.length >= 2) poe(secoes[1]);
+      if (secoes.length >= 5) poe(secoes[Math.round(secoes.length * 0.4)]);
     } else {
       var h2 = filhosTopo('H2');
-      if (h2.length >= 3) postos.push(h2[Math.ceil(h2.length / 2)]);
-      if (h2.length >= 6) postos.push(h2[h2.length - 1]);
-      if (!postos.length && main.children.length > 6) postos.push(null); // fim do texto
+      if (!h2.length) {
+        var todos = main.querySelectorAll('h2');
+        h2 = Array.prototype.map.call(todos, function (h) { while (h && h.parentElement !== main) h = h.parentElement; return h; }).filter(Boolean);
+      }
+      if (!noTopo && h2.length >= 1) poe(h2[Math.min(1, h2.length - 1)]);
+      if (h2.length >= 4) poe(h2[Math.ceil(h2.length / 2)]);
+      if (!postos.length && !noTopo) postos.push(null);
     }
-    postos.forEach(function (ref, i) {
-      var b = bloco(escolher(i), 'wide');
+    postos.forEach(function (ref) {
+      var b = bloco(proximo(), 'wide');
       if (ref) main.insertBefore(b, ref); else main.appendChild(b);
     });
+
+    // 3) TRILHO VERTICAL FIXO em telas bem largas (sobra espaço fora do conteúdo)
     var off = false; try { off = sessionStorage.getItem('ta_ad_rail_off') === '1'; } catch (e) {}
-    if (!home && !off && window.innerWidth >= 1720) document.body.appendChild(bloco(escolher(postos.length), 'vertical'));
+    var sobra = window.innerWidth - main.getBoundingClientRect().right;
+    if (!produto && !off && sobra >= 250) document.body.appendChild(bloco(proximo(), 'vertical'));
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', montar); else montar();
 })();
