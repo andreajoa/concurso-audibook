@@ -146,6 +146,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1158,
         'topics': ['cofen', 'bibliotecário', 'gabarito', 'simulado', 'cdu'],
     },
+    'dpdf-analista-de-apoio-a-assistencia-judiciaria-2027': {
+        'pages': 4189,
+        'topics': ['dpdf', 'defensoria', 'gabarito', 'simulado', 'lodf'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 828,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
