@@ -6566,6 +6566,171 @@
       "downsell": []
     }
   },
+  "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027": {
+    "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 1: Analista de Apoio à Assistência Judiciária — Direito e Legislação",
+    "examBoard": "Instituto ACCESS",
+    "category": "Concursos públicos",
+    "name": "Apostila DPDF 2027 Analista de Apoio à Assistência Judiciária — Direito e Legislação (Instituto ACCESS) + audiobook",
+    "shortName": "DPDF Analista Direito e Legislação",
+    "edition": "Pós-edital · edição de 05/12/2026 · Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Direito e Legislação, da Defensoria Pública do Distrito Federal, graduados em Direito, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 7790,
+    "stripePriceEnv": "STRIPE_PRICE_DPDF_ANALISTA_DIREITO_2027",
+    "description": "Apostila digital para Analista de Apoio à Assistência Judiciária — Direito e Legislação (cargo 1) da Defensoria Pública do Distrito Federal (DPDF), feita pelo Edital nº 1-DPDF, de 26/10/2026, do Instituto ACCESS, item por item do conteúdo programático. PDF de 4.189 páginas com 3.909 questões comentadas de múltipla escolha (A a E, no formato da prova) e 2 simulados de 70 questões na distribuição exata do edital: 21 de Conhecimentos Básicos (peso 1) e 49 de Conhecimentos Específicos (peso 2). Básicos: Língua Portuguesa, Lei Orgânica do Distrito Federal e Lei Complementar distrital nº 828/2010 (Defensoria Pública do DF), Lei Complementar nº 840/2011 (regime jurídico dos servidores do DF), conhecimentos sobre o Distrito Federal e a RIDE, Plano Distrital de Política para Mulheres e Lei distrital nº 7.462/2024, Lei Maria da Penha, Noções de Informática (com LGPD e processo eletrônico) e Noções de Primeiros Socorros. Específicos: Direito Constitucional (controle de constitucionalidade, processo legislativo na LODF e Defensoria Pública), Direito Administrativo, Direito Civil, Direito Processual Civil (gratuidade da justiça e prerrogativas da Defensoria), Direito Penal, Direito Processual Penal (juiz das garantias, audiência de custódia e ANPP), Direito da Criança e do Adolescente, Direito do Consumidor (com superendividamento), Direitos Difusos e Coletivos (ação civil pública, ação popular e coisa julgada coletiva), Direitos Humanos (sistemas global e interamericano) e Normas Institucionais da Defensoria Pública e da DPDF (LC 80/1994, Lei distrital nº 4.516/2010 e resoluções do Conselho Superior, inclusive a Resolução nº 271/2023, sobre a comprovação da necessidade). Inclui a prova discursiva (dissertação de 30 linhas e 3 questões de 20 linhas) com respostas-modelo, a lei seca das normas do edital em texto vigente e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 4.189 páginas, feito pelo Edital nº 1-DPDF (Instituto ACCESS)",
+      "3.909 questões comentadas de múltipla escolha (A a E), no formato da prova",
+      "2 simulados de 70 questões (21 Básicos com peso 1 + 49 Específicos com peso 2)",
+      "LODF, LC distrital nº 828/2010 e LC nº 840/2011 em texto vigente, conferido no SINJ-DF",
+      "Normas institucionais: LC 80/1994, Lei distrital nº 4.516/2010 e resoluções do Conselho Superior da DPDF",
+      "Constitucional, Administrativo, Civil, Processo Civil, Penal e Processo Penal com a lei vigente em 2026",
+      "ECA, Consumidor, Direitos Difusos e Coletivos e Direitos Humanos",
+      "Discursiva com respostas-modelo e a fórmula de desconto por erro do edital",
+      "Lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/images/capa.png",
+      "pdfKey": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_DPDF_Analista_Direito_e_Legislacao.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - DPDF Analista Direito e Legislação (revisão da véspera)",
+        "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_DPDF_Analista_Direito.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto ACCESS e a Língua Portuguesa",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "LODF, LC distrital nº 828/2010, LC nº 840/2011, o DF, a RIDE e a Política para Mulheres",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/audio/pt-br-v1/02-lodf-lc828-lc840-e-df.mp3",
+          "downloadName": "02-lodf-lc828-lc840-e-df.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Lei Maria da Penha, noções de informática e primeiros socorros",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/audio/pt-br-v1/03-maria-penha-informatica-e-socorros.mp3",
+          "downloadName": "03-maria-penha-informatica-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Direito Constitucional e Direito Administrativo",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/audio/pt-br-v1/04-constitucional-e-administrativo.mp3",
+          "downloadName": "04-constitucional-e-administrativo.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Direito Civil e Direito Processual Civil",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/audio/pt-br-v1/05-civil-e-processo-civil.mp3",
+          "downloadName": "05-civil-e-processo-civil.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Direito Penal e Direito Processual Penal",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/audio/pt-br-v1/06-penal-e-processo-penal.mp3",
+          "downloadName": "06-penal-e-processo-penal.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "ECA, Direito do Consumidor, Direitos Difusos e Coletivos e Direitos Humanos",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/audio/pt-br-v1/07-eca-consumidor-coletivos-e-direitos-humanos.mp3",
+          "downloadName": "07-eca-consumidor-coletivos-e-direitos-humanos.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Normas institucionais da Defensoria Pública e da DPDF e a prova discursiva",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/audio/pt-br-v1/08-normas-institucionais-e-discursiva.mp3",
+          "downloadName": "08-normas-institucionais-e-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-21",
+      "confirmed": false,
+      "source": "Instituto ACCESS, Edital nº 1-DPDF, de 26/10/2026 (DODF nº 199) — inscrições de 03/12/2026 a 07/01/2027; provas objetiva (manhã) e discursiva (tarde) previstas para 21/02/2027",
+      "sourceUrl": "https://concursos.access.org.br/informacoes/172/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Analista de Direito e Legislação na DPDF e qual é o salário?",
+        "a": "O edital oferece 3 vagas imediatas (1 de ampla concorrência, 1 para pessoas com deficiência e 1 para pessoas negras) e 500 de cadastro reserva. A remuneração inicial é de R$ 11.514,95 (vencimento básico de R$ 8.731,96, Gratificação Judiciária de R$ 600,00 e GADP de R$ 2.182,99), mais auxílio-alimentação de R$ 1.701,41. A jornada é de 35 horas semanais, no regime estatutário da LC nº 840/2011."
+      },
+      {
+        "q": "Quais são os requisitos para Analista de Apoio à Assistência Judiciária — Direito e Legislação?",
+        "a": "Diploma de graduação em Direito reconhecido pelo MEC. O edital não exige inscrição na OAB."
+      },
+      {
+        "q": "O que faz o Analista de Apoio à Assistência Judiciária da DPDF?",
+        "a": "Pelo edital, realiza pesquisas jurídicas, atende ao público, dá assistência aos trabalhos dos Defensores Públicos (exceto em audiências), acompanha os feitos e os prazos processuais, elabora despachos, peças e pareceres técnico-jurídicos e pratica, sob supervisão do Defensor Público, os atos necessários à defesa de pessoas hipossuficientes."
+      },
+      {
+        "q": "Quando é a prova da DPDF e qual é a banca?",
+        "a": "A banca é o Instituto ACCESS. As inscrições vão de 03/12/2026 a 07/01/2027, com taxa de R$ 110,00 paga até 08/01/2027. As provas estão previstas para 21/02/2027 no Distrito Federal: a objetiva de manhã (4h30) e a discursiva à tarde (3h)."
+      },
+      {
+        "q": "Como é a prova de Analista de Direito e Legislação da DPDF?",
+        "a": "A objetiva tem 70 questões de múltipla escolha (A a E): 21 de Conhecimentos Básicos com peso 1 e 49 de Conhecimentos Específicos com peso 2, total de 119 pontos, sem desconto por erro. Para passar, é preciso fazer ao menos 59,5 pontos no total, 10,5 nos básicos e 49 nos específicos, sem zerar Língua Portuguesa. A discursiva vale 50 pontos: dissertação de até 30 linhas (20 pontos, mínimo 10) e 3 questões de até 20 linhas (10 pontos cada, mínimo de 15 no total). Há ainda avaliação de títulos de até 6 pontos."
+      }
+    ],
+    "seoTitle": "Apostila DPDF 2027 Analista Direito e Legislação | Trilha Aprova",
+    "seoDescription": "Apostila DPDF Analista de Apoio à Assistência Judiciária (Instituto ACCESS): 3.909 questões A–E, LODF, LC 828, LC 840, discursiva e audiobook.",
+    "storefront": {
+      "badge": "DPDF 2027 • DIREITO E LEGISLAÇÃO • ACCESS",
+      "cover3d": "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "DPDF: Analista de Direito e Legislação com R$ 11.514,95. LODF, LC 828, LC 840, normas da Defensoria e 3.909 questões comentadas no formato do Instituto ACCESS",
+      "shortTag": "DPDF · Analista Direito",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos e os 11 blocos de Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 70 + 3.769 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "Normas do edital e respostas-modelo"
+        }
+      ],
+      "subheadline": "Analista de Apoio à Assistência Judiciária · Graduação em Direito, sem OAB · Banca Instituto ACCESS · Prova em 21/02/2027",
+      "comboCovers": [
+        "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-2027-simulados-3d.webp",
+        "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Defensoria Pública do Distrito Federal (DPDF), Brasília/DF",
+        "cargo": "Analista de Apoio à Assistência Judiciária — Direito e Legislação",
+        "salario": "R$ 11.514,95 + auxílio-alimentação",
+        "vagas": "3 + 500 CR",
+        "taxa": "R$ 110,00",
+        "inscricoes": "03/12/2026 a 07/01/2027",
+        "requisito": "Graduação em Direito (sem exigência de OAB)",
+        "url": "https://concursos.access.org.br/informacoes/172/",
+        "paginas": 4189,
+        "questoes": 3909
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "cofen-enfermeiro-2027": {
     "slug": "cofen-enfermeiro-2027",
     "active": true,
