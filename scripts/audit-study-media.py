@@ -150,6 +150,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 2896,
         'topics': ['dpdf', 'contabilidade', 'gabarito', 'simulado', 'lei nº 4.320'],
     },
+    'dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027': {
+        'pages': 2719,
+        'topics': ['dpdf', 'banco de dados', 'gabarito', 'simulado', 'lei nº 14.133'],
+    },
     'dpdf-analista-de-apoio-a-assistencia-judiciaria-2027': {
         'pages': 4189,
         'topics': ['dpdf', 'defensoria', 'gabarito', 'simulado', 'lodf'],

@@ -6732,6 +6732,172 @@
       "downsell": []
     }
   },
+  "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027": {
+    "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 3: Analista de Apoio à Assistência Judiciária — Informática — Banco de Dados",
+    "examBoard": "Instituto ACCESS",
+    "category": "Concursos públicos",
+    "name": "Apostila DPDF 2027 Analista de Apoio à Assistência Judiciária — Informática — Banco de Dados (Instituto ACCESS) + audiobook",
+    "shortName": "DPDF Analista Banco de Dados",
+    "edition": "Pós-edital · edição de 06/12/2026 · Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Informática, área Banco de Dados, da Defensoria Pública do Distrito Federal, graduados em Tecnologia da Informação ou com especialização em TI, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 6790,
+    "stripePriceEnv": "STRIPE_PRICE_DPDF_ANALISTA_BANCO_DE_DADOS_2027",
+    "description": "Apostila digital para Analista de Apoio à Assistência Judiciária — Informática — Banco de Dados (cargo 3) da Defensoria Pública do Distrito Federal (DPDF), feita pelo Edital nº 1-DPDF, de 26/10/2026, do Instituto ACCESS, item por item do conteúdo programático. PDF de 2.719 páginas com 2.384 questões comentadas de múltipla escolha (A a E, no formato da prova) e 2 simulados de 70 questões na distribuição exata do edital: 21 de Conhecimentos Básicos (peso 1) e 49 de Conhecimentos Específicos (peso 2). Básicos: Língua Portuguesa, Lei Orgânica do Distrito Federal e Lei Complementar distrital nº 828/2010 (Defensoria Pública do DF), Lei Complementar nº 840/2011 (regime jurídico dos servidores do DF), conhecimentos sobre o Distrito Federal e a RIDE, Plano Distrital de Política para Mulheres e Lei distrital nº 7.462/2024, Lei Maria da Penha, Noções de Informática e Noções de Primeiros Socorros. Específicos: Fundamentos e Linguagens de Bancos de Dados (arquitetura ANSI/SPARC, modelo entidade-relacionamento, modelo relacional, álgebra relacional, normalização até a FNBC e a 4FN, SQL com DDL, DML, DCL e TCL, junções, subconsultas, funções de janela, visões, gatilhos, procedimentos, transações ACID, níveis de isolamento, bloqueios, MVCC e recuperação), Administração e Segurança (Oracle, SQL Server e PostgreSQL, instalação, patches, upgrade e downgrade, índices, particionamento, controle de acesso, criptografia TDE e TLS, auditoria, mascaramento e LGPD), Disponibilidade, Recuperação e Desempenho (backup completo, diferencial e incremental, RPO e RTO, PITR, replicação síncrona e assíncrona, failover, clusters, plano de execução, estatísticas e tuning), Migração, Automação e Suporte (migração homogênea e heterogênea, CDC, importação e exportação, ambientes e dados de teste, jobs e documentação), Bancos de Dados em Nuvem e Sistemas de Suporte à Decisão (DBaaS, responsabilidade compartilhada, data warehouse, ETL e ELT, modelagem dimensional, OLAP), Bancos de Dados NoSQL (CAP, BASE, chave-valor, documentos, colunas e grafos), Arquitetura de Software (camadas, MVC, REST, SOA, microsserviços, mensageria, ORM, pool de conexões e desenvolvimento seguro), Gestão e Governança de TI (ISO 38500, COBIT 2019, ITIL 4, PMBOK 7, PDTIC, segurança da informação, LAI, Lei distrital nº 4.990/2012 e LGPD) e Fiscalização de Contratos de TI (Lei nº 14.133/2021, IN SGD/ME nº 94/2022, IN SEGES/ME nº 65/2021, níveis de serviço e glosas). Inclui a prova discursiva (dissertação de 30 linhas e 3 questões técnicas de 20 linhas) com respostas-modelo de Banco de Dados, a lei seca das normas do edital em texto vigente (LAI, Lei distrital nº 4.990/2012, LGPD, Lei nº 14.133/2021, IN SGD/ME nº 94/2022 e IN SEGES/ME nº 65/2021, além de LODF, LC nº 828/2010 e LC nº 840/2011) e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.719 páginas, feito pelo Edital nº 1-DPDF (Instituto ACCESS)",
+      "2.384 questões comentadas de múltipla escolha (A a E), no formato da prova",
+      "2 simulados de 70 questões (21 Básicos com peso 1 + 49 Específicos com peso 2)",
+      "SQL, modelagem e normalização, transações, isolamento e recuperação",
+      "Administração de Oracle, SQL Server e PostgreSQL; índices, segurança e auditoria",
+      "Backup, RPO e RTO, replicação, alta disponibilidade e tuning de consultas",
+      "Migração, nuvem (DBaaS), data warehouse, ETL, OLAP e bancos NoSQL",
+      "Arquitetura de software, COBIT, ITIL, LGPD e contratos de TI (Lei 14.133 e IN 94)",
+      "LODF, LC distrital nº 828/2010 e LC nº 840/2011 em texto vigente, conferido no SINJ-DF",
+      "Discursiva com respostas-modelo, lei seca e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/images/capa.png",
+      "pdfKey": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_DPDF_Analista_Banco_de_Dados.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - DPDF Analista Banco de Dados (revisão da véspera)",
+        "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_DPDF_Analista_Banco_de_Dados.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto ACCESS e a Língua Portuguesa",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "LODF, LC distrital nº 828/2010, LC nº 840/2011, o DF, a RIDE e a Política para Mulheres",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/pt-br-v1/02-lodf-lc828-lc840-e-df.mp3",
+          "downloadName": "02-lodf-lc828-lc840-e-df.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Lei Maria da Penha, noções de informática e primeiros socorros",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/pt-br-v1/03-maria-penha-informatica-e-socorros.mp3",
+          "downloadName": "03-maria-penha-informatica-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Fundamentos e linguagens de bancos de dados (modelagem, normalização, SQL, transações) e administração e segurança",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/pt-br-v1/04-fundamentos-e-administracao.mp3",
+          "downloadName": "04-fundamentos-e-administracao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Disponibilidade, backup e recuperação, desempenho e tuning; migração e automação; nuvem, data warehouse e NoSQL",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/pt-br-v1/05-disponibilidade-migracao-nuvem-nosql.mp3",
+          "downloadName": "05-disponibilidade-migracao-nuvem-nosql.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Arquitetura de software e gestão e governança de TI (COBIT, ITIL, PMBOK, LAI e LGPD)",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/pt-br-v1/06-arquitetura-e-governanca.mp3",
+          "downloadName": "06-arquitetura-e-governanca.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Fiscalização de contratos de TI (Lei nº 14.133/2021, IN SGD/ME nº 94/2022 e IN SEGES/ME nº 65/2021)",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/pt-br-v1/07-contratos-de-ti.mp3",
+          "downloadName": "07-contratos-de-ti.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "A prova discursiva: dissertação e questões técnicas de Banco de Dados",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/pt-br-v1/08-discursiva.mp3",
+          "downloadName": "08-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-21",
+      "confirmed": false,
+      "source": "Instituto ACCESS, Edital nº 1-DPDF, de 26/10/2026 (DODF nº 199) — inscrições de 03/12/2026 a 07/01/2027; provas objetiva (manhã) e discursiva (tarde) previstas para 21/02/2027",
+      "sourceUrl": "https://concursos.access.org.br/informacoes/172/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Analista de Banco de Dados na DPDF e qual é o salário?",
+        "a": "O edital oferece 1 vaga imediata (ampla concorrência) e 50 de cadastro reserva para Informática – Banco de Dados. A remuneração inicial é de R$ 11.514,95 (vencimento básico de R$ 8.731,96, Gratificação Judiciária de R$ 600,00 e GADP de R$ 2.182,99), mais auxílio-alimentação de R$ 1.701,41. A jornada é de 35 horas semanais, no regime estatutário da LC nº 840/2011."
+      },
+      {
+        "q": "Quais são os requisitos para Analista de Apoio à Assistência Judiciária — Informática — Banco de Dados?",
+        "a": "Diploma de graduação em Tecnologia da Informação ou diploma de graduação em qualquer área com especialização em Tecnologia da Informação, de instituição reconhecida pelo MEC."
+      },
+      {
+        "q": "O que faz o Analista de Banco de Dados da DPDF?",
+        "a": "Pelo edital, elabora projetos de banco de dados corporativo (layout físico e lógico); instala, configura, gerencia, monitora e ajusta os SGBDs; cria estratégias de auditoria e de melhoria de desempenho, com upgrades, patches, backup e restore; planeja migrações, replicação e atualização de bases por importação e exportação; faz tuning de aplicação e de banco; presta suporte a usuários e desenvolvedores; elabora documentação, especificações técnicas e gere contratos com fornecedores."
+      },
+      {
+        "q": "Quando é a prova da DPDF e qual é a banca?",
+        "a": "A banca é o Instituto ACCESS. As inscrições vão de 03/12/2026 a 07/01/2027, com taxa de R$ 110,00 paga até 08/01/2027. As provas estão previstas para 21/02/2027 no Distrito Federal: a objetiva de manhã (4h30) e a discursiva à tarde (3h)."
+      },
+      {
+        "q": "Como é a prova de Analista de Banco de Dados da DPDF?",
+        "a": "A objetiva tem 70 questões de múltipla escolha (A a E): 21 de Conhecimentos Básicos com peso 1 e 49 de Conhecimentos Específicos com peso 2 (Fundamentos 5, Administração 6, Disponibilidade 6, Migração 6, Nuvem e Suporte à Decisão 6, NoSQL 5, Arquitetura de Software 6, Governança de TI 5 e Contratos de TI 4), total de 119 pontos, sem desconto por erro. Para passar, é preciso fazer ao menos 59,5 pontos no total, 10,5 nos básicos e 49 nos específicos, sem zerar Língua Portuguesa. A discursiva vale 50 pontos (dissertação de até 30 linhas e 3 questões técnicas de até 20 linhas) e só é corrigida para os 85 primeiros da especialidade."
+      }
+    ],
+    "seoTitle": "Apostila DPDF 2027 Analista Banco de Dados | Trilha Aprova",
+    "seoDescription": "Apostila DPDF Analista de Apoio – Informática – Banco de Dados (Instituto ACCESS): 2.384 questões A–E, SQL, backup, tuning, NoSQL, LGPD, contratos de TI e audiobook.",
+    "storefront": {
+      "badge": "DPDF 2027 • BANCO DE DADOS • ACCESS",
+      "cover3d": "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "DPDF: Analista de Banco de Dados com R$ 11.514,95. SQL, administração, backup, tuning, nuvem, NoSQL, governança e contratos de TI com 2.384 questões comentadas no formato do Instituto ACCESS",
+      "shortTag": "DPDF · Analista Banco de Dados",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos e as 9 disciplinas de Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 70 + 2.244 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "LGPD, LAI, Lei 14.133, IN 94 e respostas-modelo"
+        }
+      ],
+      "subheadline": "Analista de Apoio à Assistência Judiciária · Informática – Banco de Dados · Banca Instituto ACCESS · Prova em 21/02/2027",
+      "comboCovers": [
+        "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027-simulados-3d.webp",
+        "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Defensoria Pública do Distrito Federal (DPDF), Brasília/DF",
+        "cargo": "Analista de Apoio à Assistência Judiciária — Informática — Banco de Dados",
+        "salario": "R$ 11.514,95 + auxílio-alimentação",
+        "vagas": "1 + 50 CR",
+        "taxa": "R$ 110,00",
+        "inscricoes": "03/12/2026 a 07/01/2027",
+        "requisito": "Graduação em TI ou qualquer graduação com especialização em TI",
+        "url": "https://concursos.access.org.br/informacoes/172/",
+        "paginas": 2719,
+        "questoes": 2384
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027": {
     "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027",
     "active": true,
