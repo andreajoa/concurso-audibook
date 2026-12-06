@@ -154,6 +154,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 2719,
         'topics': ['dpdf', 'banco de dados', 'gabarito', 'simulado', 'lei nº 14.133'],
     },
+    'dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027': {
+        'pages': 2779,
+        'topics': ['dpdf', 'desenvolvimento de sistemas', 'gabarito', 'simulado', 'lei nº 14.133'],
+    },
     'dpdf-analista-de-apoio-a-assistencia-judiciaria-2027': {
         'pages': 4189,
         'topics': ['dpdf', 'defensoria', 'gabarito', 'simulado', 'lodf'],
