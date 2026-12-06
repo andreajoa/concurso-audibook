@@ -52,8 +52,10 @@ const destaque = products.find(p => p.storefront && p.storefront.destaque) || nu
 // apenas porque seus HTMLs antigos permanecem versionados no repositório.
 // A entrega paga usa o catálogo completo e permanece preservada.
 for (const product of Object.values(catalog).filter(p => !vendavel(p))) {
-  const stalePage = 'public/' + (product.kind === 'simulados' ? 'simulados/' : 'apostilas/') + product.slug + '.html';
-  if (fs.existsSync(stalePage)) fs.unlinkSync(stalePage);
+  const base = 'public/' + (product.kind === 'simulados' ? 'simulados/' : 'apostilas/') + product.slug;
+  for (const ext of ['.html', '.md']) {
+    if (fs.existsSync(base + ext)) fs.unlinkSync(base + ext);
+  }
 }
 const footer = fs.readFileSync('lib/site-footer.html', 'utf8');
 const COVER = products[0].storefront.cover3d;
@@ -169,7 +171,7 @@ const breadcrumbNode = (url, trail) => ({
   itemListElement: trail.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t[0], item: ORIGIN + t[1] }))
 });
 
-const webPageNode = (url, { title, description, image, updated, published, hasFaq, hasBreadcrumb }) => {
+const webPageNode = (url, { title, description, image, updated, published, hasFaq, hasBreadcrumb, speakableSelectors = ['h1', '.answer', '.key-facts'] }) => {
   const node = {
     '@type': 'WebPage',
     '@id': url + '#webpage',
@@ -182,7 +184,7 @@ const webPageNode = (url, { title, description, image, updated, published, hasFa
     datePublished: published || updated,
     dateModified: updated,
     primaryImageOfPage: { '@type': 'ImageObject', url: absoluteImageUrl(image) },
-    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '.answer', '.key-facts'] }
+    speakable: { '@type': 'SpeakableSpecification', cssSelector: speakableSelectors }
   };
   if (hasBreadcrumb) node.breadcrumb = { '@id': url + '#breadcrumb' };
   if (hasFaq) node.mainEntity = { '@id': url + '#faq' };
@@ -540,7 +542,7 @@ function heroHtml({ slot, trail, kicker, title, lead }) {
     crumbsHtml(trail) +
     (kicker ? `<span>${esc(kicker)}</span>` : '') +
     `<h1>${esc(title)}</h1>` +
-    (lead ? `<p>${esc(lead)}</p>` : '') +
+    (lead ? `<p class="answer">${esc(lead)}</p>` : '') +
     '</div></div></section>';
 }
 
@@ -548,7 +550,7 @@ function heroHtml({ slot, trail, kicker, title, lead }) {
  * <head> comum
  * ------------------------------------------------------------------ */
 
-function seoBlock({ path, title, description, image, nodes }) {
+function seoBlock({ path, title, description, image, nodes, markdownPath }) {
   const url = ORIGIN + path;
   const socialImage = absoluteImageUrl(image);
   const sizedPreview = socialImage.startsWith(ORIGIN + '/assets/social/');
@@ -557,6 +559,7 @@ function seoBlock({ path, title, description, image, nodes }) {
     `<link rel="canonical" href="${url}">` +
     `<link rel="alternate" hreflang="pt-BR" href="${url}">` +
     `<link rel="alternate" hreflang="x-default" href="${url}">` +
+    (markdownPath ? `<link rel="alternate" type="text/markdown" href="${ORIGIN}${markdownPath}">` : '') +
     '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">' +
     '<meta name="googlebot" content="index,follow,max-image-preview:large,max-snippet:-1">' +
     '<meta property="og:type" content="website">' +
@@ -592,13 +595,14 @@ function renderPage(opts) {
   const {
     path, title, metaTitle, description, kicker = '', lead = '', keyFacts = [],
     body, faq = [], nodes = [], trail = [], image = COVER, updated = BUILD_DATE,
-    priority = '0.6', images = [], styles = [], scripts = []
+    priority = '0.6', images = [], styles = [], scripts = [], markdownPath = ''
   } = opts;
 
   const url = ORIGIN + path;
   const fullTrail = [['Início', '/'], ...trail, [title, path]];
+  const speakableSelectors = ['h1', ...(lead ? ['.answer'] : []), ...(keyFacts && keyFacts.length ? ['.key-facts'] : [])];
   const graph = [
-    webPageNode(url, { title: metaTitle || title, description, image, updated, hasFaq: faq.length > 0, hasBreadcrumb: true }),
+    webPageNode(url, { title: metaTitle || title, description, image, updated, hasFaq: faq.length > 0, hasBreadcrumb: true, speakableSelectors }),
     breadcrumbNode(url, fullTrail),
     ...(faq.length ? [faqNode(url, faq)] : []),
     ...nodes
@@ -609,7 +613,7 @@ function renderPage(opts) {
     '<meta name="theme-color" content="#08284f">' +
     `<title>${esc(metaTitle || title)}</title>` +
     `<meta name="description" content="${esc(description)}">` +
-    seoBlock({ path, title: metaTitle || title, description, image, nodes: graph }) +
+    seoBlock({ path, title: metaTitle || title, description, image, nodes: graph, markdownPath }) +
     '<link rel="stylesheet" href="/legal.css"><link rel="stylesheet" href="/site-footer.css">' +
     HEADER_CSS_TAG +
     '<link rel="stylesheet" href="/newsletter.css"><link rel="stylesheet" href="/seo.css">' +
@@ -624,6 +628,7 @@ function renderPage(opts) {
        justamente a parte que nunca se repete entre duas cidades. */
     (opts.customHero ? opts.customHero(crumbsHtml(fullTrail)) : heroHtml({ slot: opts.hero || heroSlot(path), trail: fullTrail, kicker, title, lead })) +
     `<main class="guide portal-content-surface${opts.mainClass ? ' ' + esc(opts.mainClass) : ''}">` +
+    (opts.customHero && lead ? `<p class="answer">${esc(lead)}</p>` : '') +
     keyFactsHtml(keyFacts) +
     body +
     faqHtml(faq) +
@@ -645,22 +650,54 @@ function renderPage(opts) {
  * Páginas de produto
  * ------------------------------------------------------------------ */
 
+function writeMarkdownMirror(routePath, markdown) {
+  const full = 'public' + routePath + '.md';
+  const dir = full.substring(0, full.lastIndexOf('/'));
+  if (dir) fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(full, markdown.trim() + '\n');
+}
+
+const isTransversalProduct = p => !p.preEdital && p.kind !== 'curso' && p.kind !== 'simulados' &&
+  (p.examBoard === 'Conforme edital' || p.contest === 'Concursos públicos' || p.contest === 'Concursos de professor e pedagogo');
+
+function productRefLabel(p) {
+  if (p.kind === 'curso') return `${p.contest} · ${p.examBoard} (${p.edition})`;
+  if (isTransversalProduct(p)) return `${p.contest} · Principais bancas organizadoras (${p.edition})`;
+  if (p.preEdital) {
+    return /definir|futuro/i.test(String(p.examBoard || ''))
+      ? `${p.contest} · ${p.edition} · Banca a confirmar no futuro edital`
+      : `${p.contest} · Referência: ${p.examBoard} · ${p.edition}`;
+  }
+  return `${p.contest} · Banca ${p.examBoard} · ${p.edition}`;
+}
+
+function stripTrailingBuyCheck(s) {
+  return String(s || '')
+    .replace(/\s*(Compare o sum[áa]rio|Confira as regras)[^.]*antes d[ae] compr(?:a|ar)\.\s*$/i, '')
+    .trim();
+}
+
 for (const p of products) {
   const path = '/apostilas/' + p.slug;
   const url = ORIGIN + path;
   const price = money(p.priceCents);
   const isAutores = p.slug.startsWith('autores');
   const isRedacao = p.slug.startsWith('redacao');
+  const isTransversal = isTransversalProduct(p);
 
-  const fit = p.kind === 'curso'
-    ? 'Este curso serve para concursos públicos de nível médio e superior com prova de redação ou questões discursivas, de qualquer banca. O tipo de texto, o número de linhas e os critérios de correção estão no edital do seu concurso, que sempre prevalece. A nota da Correção Trilha Aprova é uma estimativa para treino.'
+  const fitCore = p.kind === 'curso'
+    ? 'Este curso atende candidatos de concursos públicos de nível médio e superior com prova de redação ou questões discursivas, de qualquer banca organizadora. O tipo de texto, o número de linhas e os critérios de correção seguem o edital do seu concurso, que sempre prevalece; a nota da Correção Trilha Aprova é uma estimativa para treino.'
     : p.preEdital
-    ? (p.preEditalFit || 'Esta é uma edição pré-edital para SME-SP PEIF 2026, organizada com referências históricas. Não representa o programa oficial de um futuro edital. Confira as regras, disciplinas e atualizações publicadas pela SME-SP antes da compra.')
+    ? stripTrailingBuyCheck(p.preEditalFit || 'Esta é uma edição pré-edital para SME-SP PEIF 2026, organizada com referências históricas. Não representa o programa oficial de um futuro edital.')
     : isAutores
-    ? 'Esta apostila revisa autores para Professor Adjunto I e Professor Adjunto II — Educação Especial, com foco na banca IBAM e na edição Santos 2026. Não substitui o estudo de todas as disciplinas do edital.'
+    ? 'Esta apostila revisa autores para Professor Adjunto I e Professor Adjunto II — Educação Especial, com foco na banca IBAM e na edição Santos 2026, sem substituir o estudo das demais disciplinas do edital.'
     : isRedacao
-      ? 'Esta apostila trabalha redação para candidatos de ensino fundamental completo. O gênero textual e os critérios cobrados variam conforme o edital; não é uma apostila específica de todas as disciplinas de um cargo.'
-      : `Esta apostila foi desenvolvida especificamente para ${p.audience}, com conteúdo direcionado a ${p.contest} e à banca ${p.examBoard}. Compare o sumário com o conteúdo programático oficial do cargo antes da compra.`;
+      ? 'Esta apostila trabalha produção textual e redação para candidatos de ensino fundamental completo em concursos municipais e estaduais. O gênero textual e os critérios cobrados variam conforme o edital; não substitui as demais disciplinas específicas de um cargo.'
+      : isTransversal
+        ? `Este material transversal foi elaborado para ${p.audience}, reunindo os tópicos recorrentes de ${p.shortName} cobrados pelas principais bancas organizadoras em ${p.contest.toLowerCase()}. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo.`
+        : `Esta apostila foi desenvolvida especificamente para ${p.audience}, com conteúdo direcionado a ${p.contest} e à banca ${p.examBoard}.`;
+
+  const fit = fitCore;
 
   const productNode = {
     '@type': 'Product',
@@ -719,13 +756,20 @@ for (const p of products) {
     ...(Array.isArray(p.faqExtra) ? p.faqExtra.filter(f => f && f.q && f.a) : [])
   ];
 
+  const sfConcurso = (p.storefront && p.storefront.concurso) || {};
+  const volumeLabel = sfConcurso.paginas && sfConcurso.questoes
+    ? `${fmtInt(sfConcurso.paginas)} páginas e ${fmtInt(sfConcurso.questoes)} questões comentadas`
+    : sfConcurso.paginas
+      ? `${fmtInt(sfConcurso.paginas)} páginas em PDF`
+      : 'PDF completo + questões comentadas';
+
   const keyFacts = [
     ['Preço', `${brl(p.priceCents)} — pagamento único, sem assinatura`],
-    ['Formatos', `PDF + resumo em áudio + ${p.assets.chapters.length} capítulos de audiobook`],
+    ['Formatos incluídos', `${volumeLabel} + resumo em áudio + ${p.assets.chapters.length} capítulos de audiobook`],
     ['Indicado para', p.audience],
-    ['Concurso de referência', p.preEdital ? `${p.contest} · ${p.edition} · Banca a confirmar no futuro edital` : `${p.contest} · Banca ${p.examBoard} · ${p.edition}`],
-    ['Autoria', AUTHOR_NAME],
-    ['Entrega', 'Digital e imediata após a confirmação do pagamento, em todo o Brasil']
+    ['Concurso / referência', productRefLabel(p)],
+    ['Autoria editorial', AUTHOR_NAME],
+    ['Entrega e garantia', 'Acesso digital imediato em todo o Brasil · 7 dias de arrependimento (CDC art. 49)']
   ];
 
   /* Página de venda padrão (13/11/2026): combo de 3 cadernos + audiobook, preço direto, amostra,
@@ -811,6 +855,14 @@ for (const p of products) {
     `<section class="combo-section"><h2>Conteúdo da apostila</h2><ul class="combo-list">${p.proofPoints.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
     `<p class="combo-desc">${esc(p.description)}</p></section>` +
     `<section class="combo-section"><h2>Audiobook: os ${nCap} capítulos</h2><ol class="chapter-list">${p.assets.chapters.map(c => `<li><strong>${esc(c.title)}</strong>${c.subtitle ? `<p>${esc(c.subtitle)}</p>` : ''}</li>`).join('')}</ol></section>` +
+    `<section class="combo-section combo-compare"><h2>Comparativo de formato: Combo Trilha Aprova × Apostila PDF isolada</h2>` +
+    `<div class="tabela-wrap"><table class="tabela"><thead><tr><th scope="col">Critério de preparação</th><th scope="col">${esc(p.kind === 'curso' ? 'Curso + Audiobook Trilha Aprova' : 'Combo Trilha Aprova (PDF + Áudio)')}</th><th scope="col">Apostila PDF isolada tradicional</th></tr></thead><tbody>` +
+    `<tr><td>Organização do conteúdo</td><td>${esc(p.kind === 'curso' ? 'Curso estruturado com modelos, critérios por banca e prática orientada' : '3 cadernos integrados em 1 PDF (Teoria direcionada, Simulados/questões e Revisão final)')}</td><td>Volume único estático apenas para leitura em tela ou papel</td></tr>` +
+    `<tr><td>Prática de prova</td><td>${esc(sfConcurso.questoes ? `${fmtInt(sfConcurso.questoes)} questões comentadas com explicação das alternativas` : 'Questões e propostas comentadas passo a passo')}</td><td>Muitas vezes traz apenas gabarito seco sem justificativa comentada</td></tr>` +
+    `<tr><td>Revisão fora da mesa</td><td>Resumo em áudio + audiobook em ${nCap} capítulos em português brasileiro (com download offline)</td><td>Sem versão narrada para deslocamento, caminhada ou rotina corrida</td></tr>` +
+    `<tr><td>Cobrança e acesso</td><td>${brl(p.priceCents)} em pagamento único, sem mensalidade, liberação digital imediata</td><td>Pagamento por exemplar (sujeito a frete e prazo quando impresso)</td></tr>` +
+    `<tr><td>Garantia legal</td><td>7 dias de direito de arrependimento conforme o art. 49 do CDC</td><td>Variável conforme o fornecedor</td></tr>` +
+    `</tbody></table></div></section>` +
     `<section class="combo-section"><h2>Este material serve para o meu concurso?</h2><p>${esc(fit)} Confira o conteúdo programático e as retificações no site oficial antes de comprar.</p></section>` +
     `<section class="combo-pack"><p class="combo-perks combo-perks-dark"><span>${PERK}</span><span>+ Audiobook incluso</span></p><h2>O pacote completo</h2><ul class="combo-list">` +
     ordered.map((c, i) => `<li><strong>${i + 1}. ${esc(c.titulo)}</strong> — ${esc(c.detalhe)}</li>`).join('') +
@@ -842,6 +894,50 @@ for (const p of products) {
     disclaimer +
     `<div class="combo-sticky" role="region" aria-label="Comprar"><span><b>${brl(p.priceCents)}</b> · ${esc(p.shortName)}</span><a href="${buyUrl}">Comprar agora</a></div>`;
 
+  const productLead = p.preEdital
+    ? (p.preEditalLead || `Prepare-se para SME-SP PEIF com 220 páginas de estudo, resumo complementar e ${p.assets.chapters.length} capítulos de audiobook, por ${brl(p.priceCents)} em pagamento único. Esta é uma edição pré-edital da Trilha Aprova: confirme a banca, as regras e o programa no futuro edital oficial.`)
+    : isTransversal
+      ? `${p.name} é um material digital transversal de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. Escrito por ${AUTHOR_NAME} para ${p.audience.toLowerCase()}, com foco nas principais bancas organizadoras do país.`
+      : p.kind === 'curso'
+        ? `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne curso em PDF, modelos, correção orientativa, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook para ${p.audience.toLowerCase()}.`
+        : `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. Foi escrito por ${AUTHOR_NAME} para ${p.audience.toLowerCase()}, tendo como referência ${p.contest} e a banca ${p.examBoard}.`;
+
+  writeMarkdownMirror(path, [
+    `# ${h1Text}`,
+    '',
+    `> ${productLead}`,
+    '',
+    `- **URL canônica:** ${url}`,
+    `- **Espelho Markdown:** ${url}.md`,
+    ...keyFacts.map(([k, v]) => `- **${k}:** ${v}`),
+    '',
+    '## O que está incluído no combo',
+    ...ordered.map((c, i) => `${i + 1}. **${c.titulo}** — ${c.detalhe}`),
+    `- **Audiobook (${nCap} capítulos)** em português brasileiro para ouvir online ou offline`,
+    `- **Resumo em áudio** para revisão de reta final`,
+    '',
+    '## Destaques do material',
+    ...p.proofPoints.map(pt => `- ${pt}`),
+    '',
+    `## Capítulos do audiobook (${nCap})`,
+    ...p.assets.chapters.map((c, i) => `${i + 1}. **${c.title}**${c.subtitle ? ` — ${c.subtitle}` : ''}`),
+    '',
+    '## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)',
+    '| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |',
+    '| --- | --- | --- |',
+    `| Organização | ${p.kind === 'curso' ? 'Curso em PDF + modelos + correção orientativa' : '3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão)'} | Volume único apenas para leitura visual |`,
+    `| Prática comentada | ${sfConcurso.questoes ? `${fmtInt(sfConcurso.questoes)} questões comentadas` : 'Questões e propostas comentadas'} | Frequentemente traz apenas gabarito simples |`,
+    `| Estudo em áudio | Resumo em áudio + ${nCap} capítulos de audiobook | Sem recurso de áudio |`,
+    `| Preço e acesso | ${brl(p.priceCents)} pagamento único, acesso digital imediato | Pagamento por exemplar |`,
+    '| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |',
+    '',
+    '## Adequação ao concurso',
+    `${fit} Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.`,
+    '',
+    '## Perguntas frequentes',
+    ...faq.flatMap(f => [`### ${f.q}`, f.a, ''])
+  ].join('\n'));
+
   renderPage({
     path,
     title: p.shortName + ' com audiobook',
@@ -849,10 +945,8 @@ for (const p of products) {
     // A descrição do catálogo é a de venda e pode ser longa; a da SERP tem de caber.
     description: p.seoDescription || p.description,
     kicker: `${p.edition} · ${p.category}`,
-    lead: p.preEdital
-      ? (p.preEditalLead || `Prepare-se para SME-SP PEIF com 220 páginas de estudo, resumo complementar e ${p.assets.chapters.length} capítulos de audiobook, por ${brl(p.priceCents)} em pagamento único. Esta é uma edição pré-edital da Trilha Aprova: confirme a banca, as regras e o programa no futuro edital oficial.`)
-      : `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne PDF, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. Foi escrito por ${AUTHOR_NAME} para ${p.audience.toLowerCase()}, tendo como referência ${p.contest} e a banca ${p.examBoard}.`,
-    keyFacts: [],
+    lead: productLead,
+    keyFacts,
     body,
     faq,
     customHero: hero,
@@ -863,7 +957,8 @@ for (const p of products) {
     trail: [['Apostilas', '/apostilas-para-concurso']],
     image: socialImageFor(p),
     priority: '0.9',
-    images: [p.storefront.cover3d]
+    images: [p.storefront.cover3d],
+    markdownPath: path + '.md'
   });
 }
 
@@ -1129,8 +1224,8 @@ for (const s of simulados) {
   renderPage({
     path,
     title: `${s.storefront.provas} simulados ${k.cargo || ''} ${k.local ? '— ' + k.local.replace('/GO', '') : ''} 2026`.replace(/\s+/g, ' ').trim(),
-    metaTitle: `5 Simulados PE-I Pedagogia Aparecida de Goiânia 2026 (250 questões) | Trilha Aprova`,
-    description: `5 simulados completos para PE-I Pedagogia de Aparecida de Goiânia (Verbena/UFG): 250 questões inéditas com gabarito comentado, por ${brl(s.priceCents)}. Veja a amostra grátis.`,
+    metaTitle: `5 Simulados PE-I Pedagogia Aparecida de Goiânia | Trilha Aprova`,
+    description: `5 simulados para PE-I Pedagogia de Aparecida de Goiânia (Verbena/UFG): 250 questões inéditas comentadas por ${brl(s.priceCents)}. Amostra grátis em PDF.`,
     kicker: 'SIMULADOS AVULSOS · ' + (s.examBoard || ''),
     lead: `Treine no formato da prova: ${s.storefront.provas} simulados completos de 50 questões, na mesma distribuição e com os mesmos pesos do edital, com cartão-resposta e comentário de cada questão. São ${s.storefront.questoes} questões inéditas, diferentes das que vêm na apostila.`,
     keyFacts: [['Simulados', s.storefront.provas + ' provas completas'], ['Questões', s.storefront.questoes + ' inéditas'], ['Formato', '4 alternativas · pesos do edital'], ['Preço', brl(s.priceCents)]],
@@ -1158,8 +1253,22 @@ for (const s of simulados) {
     trail: [['Apostilas', '/apostilas-para-concurso']],
     image: s.storefront.cover3d,
     images: [s.storefront.cover3d],
-    priority: '0.8'
+    priority: '0.8',
+    markdownPath: path + '.md'
   });
+  writeMarkdownMirror(path, [
+    `# ${s.name}`,
+    '',
+    `> ${s.description}`,
+    '',
+    `- **URL canônica:** ${url}`,
+    `- **Preço:** ${brl(s.priceCents)} (pagamento único)`,
+    `- **Provas:** ${s.storefront.provas} simulados completos (${s.storefront.questoes} questões inéditas comentadas)`,
+    `- **Banca de referência:** ${s.examBoard || 'Conforme edital'}`,
+    '',
+    '## Destaques',
+    ...s.proofPoints.map(x => `- ${x}`)
+  ].join('\n'));
 }
 
 /* ------------------------------------------------------------------ *
@@ -1442,8 +1551,22 @@ for (const g of guides) {
     nodes,
     trail: [['Guias de estudo', '/perguntas-frequentes']],
     updated: g.updated || BUILD_DATE,
-    priority: '0.8'
+    priority: '0.8',
+    markdownPath: path + '.md'
   });
+  writeMarkdownMirror(path, [
+    `# ${g.title}`,
+    '',
+    `> ${g.lead || g.description}`,
+    '',
+    `- **URL canônica:** ${ORIGIN}${path}`,
+    `- **Atualizado em:** ${g.updated || BUILD_DATE}`,
+    ...((g.keyFacts || []).map(([k, v]) => `- **${k}:** ${v}`)),
+    '',
+    plain(g.body),
+    '',
+    ...((g.faq || []).length ? ['## Perguntas frequentes', ...(g.faq || []).flatMap(f => [`### ${f.q}`, f.a, ''])] : [])
+  ].join('\n'));
 }
 
 /* ------------------------------------------------------------------ *
@@ -2253,7 +2376,7 @@ const homeDescription = 'Compre apostilas digitais para concursos públicos em P
 const HOME_FEATURE_IMAGE = ORIGIN + '/assets/social/trilha-aprova.jpg';
 
 const homeNodes = [
-  webPageNode(ORIGIN + '/', { title: homeTitle, description: homeDescription, image: HOME_FEATURE_IMAGE, updated: BUILD_DATE, hasFaq: true, hasBreadcrumb: false }),
+  webPageNode(ORIGIN + '/', { title: homeTitle, description: homeDescription, image: HOME_FEATURE_IMAGE, updated: BUILD_DATE, hasFaq: true, hasBreadcrumb: false, speakableSelectors: ['h1', '.catalog-summary', '.spec-list'] }),
   faqNode(ORIGIN + '/', homeFaq),
   {
     '@type': 'ItemList',
@@ -2802,7 +2925,7 @@ for (const [name, label, priority, description] of legalPages) {
   h = h.replace(/<meta name="description"[^>]*>/g, '')
     .replace('</title>', `</title><meta name="description" content="${esc(description)}">`);
   const nodes = [
-    webPageNode(ORIGIN + path, { title, description, image: COVER, updated: BUILD_DATE, hasFaq: false, hasBreadcrumb: true }),
+    webPageNode(ORIGIN + path, { title, description, image: COVER, updated: BUILD_DATE, hasFaq: false, hasBreadcrumb: true, speakableSelectors: ['h1'] }),
     breadcrumbNode(ORIGIN + path, [['Início', '/'], [label, path]])
   ];
   h = h.replace('</head>', seoBlock({ path, title, description, image: COVER, nodes }) + '</head>');
@@ -2946,14 +3069,15 @@ const llms =
   `- [Todas as apostilas](${ORIGIN}/apostilas-para-concurso): catálogo completo com ${products.length} apostilas em PDF + audiobook.\n` +
   `- [Apostilas por banca](${ORIGIN}/apostilas-por-banca): índice completo das bancas organizadoras.\n` +
   taxonomy.allHubs.map(h => `- [${h.title}](${ORIGIN}${h.path}): ${h.items.length} apostila(s). ${h.description}`).join('\n') + '\n\n' +
-  '## Apostilas\n\n' +
-  products.map(p => `- [${p.shortName}](${ORIGIN}/apostilas/${p.slug}): ${p.description} Preço: ${brl(p.priceCents)}, pagamento único. Público: ${p.audience}. Referência: ${p.contest}, banca ${p.examBoard}, ${p.edition}.`).join('\n') +
+  '## Apostilas (HTML + Espelhos Markdown para RAG)\n\n' +
+  `Cada página de apostila e guia de estudo possui também versão em Markdown limpo adicionando \`.md\` ao endereço (ex.: ${ORIGIN}/apostilas/${products[0].slug}.md).\n\n` +
+  products.map(p => `- [${p.shortName}](${ORIGIN}/apostilas/${p.slug}) ([MD](${ORIGIN}/apostilas/${p.slug}.md)): ${p.description} Preço: ${brl(p.priceCents)}, pagamento único. Público: ${p.audience}. Referência: ${productRefLabel(p)}.`).join('\n') +
   `\n- [Catálogo completo](${ORIGIN}/apostilas-para-concurso): todas as apostilas disponíveis com PDF e audiobook.\n\n` +
   '## Concurso professor SEE-SP 2027 por região\n\n' +
   `- [Panorama do concurso e busca por cidade](${ORIGIN}/concurso-professor-see-sp-2027): as 5.000 vagas por região de classificação, as 77 cidades de prova e os municípios atendidos (edital FGV de 19/11/2026).\n` +
   seespRegioes.map(r => `- [Região ${r.n} — ${r.nomes.join(', ')}](${ORIGIN}${r.path}): ${fmtInt(r.total)} vagas, ${r.sedes.length} cidade(s) de prova e ${r.municipios.length} município(s) atendido(s).`).join('\n') + '\n\n' +
   '## Guias de estudo\n\n' +
-  guides.map(g => `- [${g.title}](${ORIGIN}/${g.slug}): ${g.description}`).join('\n') +
+  guides.map(g => `- [${g.title}](${ORIGIN}/${g.slug}) ([MD](${ORIGIN}/${g.slug}.md)): ${g.description}`).join('\n') +
   '\n\n## Matérias (atualizadas semanalmente)\n\n' +
   `- [Todas as matérias](${ORIGIN}/materias): seção de conteúdo sobre método de estudo, atualizada toda semana.\n` +
   articlesNewestFirst.map(a => `- [${a.title}](${ORIGIN}/materias/${a.slug}): ${a.description} Publicada em ${a.published}.`).join('\n') +

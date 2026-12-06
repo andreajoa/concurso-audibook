@@ -4,6 +4,7 @@
 .crumb-sep{margin:0 6px;color:#a8b4bf}
 .updated{font-size:13px;color:#6b7a88;margin:0 0 24px}
 .answer{font-size:19px;line-height:1.75;color:#12314f;border-left:4px solid #b99754;padding:2px 0 2px 18px;margin:24px 0;max-width:820px}
+.portal-inner-copy p.answer{font-size:16px;line-height:1.55;color:#e0e8f0;border-left:3px solid rgba(228,201,130,.85);padding:0 0 0 16px;margin:14px 0 0;max-width:720px}
 .key-facts{max-width:820px;margin:28px 0;padding:20px 22px;background:#f5f7fa;border:1px solid #e1e7ee;border-radius:12px}
 .key-facts dt{font-weight:700;color:#08284f;font-size:14px;letter-spacing:.02em}
 .key-facts dd{margin:2px 0 14px;color:#2c4763}
@@ -51,7 +52,7 @@
 .article-list li>a:hover{text-decoration:underline}
 .article-list li p{margin:6px 0 0;color:#2c4763}
 .article-meta{font-size:13px;color:#6b7d90;letter-spacing:.02em}
-@media(max-width:650px){.answer{font-size:17px}.key-facts{padding:16px}.article-list li>a{font-size:19px}}
+@media(max-width:650px){.answer{font-size:17px}.portal-inner-copy p.answer{font-size:14px}.key-facts{padding:16px}.article-list li>a{font-size:19px}}
 
 /* Menu de concursos: estado → cidade.
    Abre no hover e também no foco do teclado, sem script — um painel que depende
@@ -60,7 +61,7 @@
    o rótulo vira link direto para /concursos, porque não há mouse para passar. */
 .faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary h3{margin:0}.faq-item summary:after{content:"+";flex:none;width:26px;height:26px;border-radius:50%;background:#08284f;color:#fff;font:700 17px/26px system-ui,sans-serif;text-align:center}.faq-item[open] summary:after{content:"–"}.faq-item[open] summary{margin-bottom:8px}
 
-.tabela-wrap{overflow-x:auto;margin:18px 0 26px;border:1px solid #e1e5e9;border-radius:10px;background:#fff}.tabela{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}.tabela th,.tabela td{padding:10px 12px;border-bottom:1px solid #e9edf0;text-align:left;vertical-align:top}.tabela thead th{background:#08284f;color:#fff;font-weight:600}.tabela tbody tr:nth-child(even){background:#f7f8f5}.tabela tfoot th{background:#f3f1e9;color:#08284f}@media(min-width:900px){.tabela thead th{white-space:nowrap}}
+.tabela-wrap{overflow-x:auto;margin:18px 0 26px;border:1px solid #e1e5e9;border-radius:10px;background:#fff}.tabela{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}.tabela th,.tabela td{padding:10px 12px;border-bottom:1px solid #e9edf0;text-align:left;vertical-align:top}.tabela thead th{background:#08284f;color:#fff;font-weight:600}.tabela tbody tr:nth-child(even){background:#f7f8f5}.tabela tfoot th{background:#f3f1e9;color:#08284f}@media(min-width:900px){.tabela thead th{white-space:normal}}
 
 .guide{overflow-wrap:break-word}.guide a{overflow-wrap:anywhere}.tabela{hyphens:auto}
 @media(max-width:640px){.guide{padding-left:16px;padding-right:16px}.tabela{font-size:13px}.tabela th,.tabela td{padding:8px 8px}}

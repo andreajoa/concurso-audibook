@@ -143,6 +143,7 @@ const pages = fs.readdirSync(path.join(root, 'public'))
     subdir('public/apostilas/area'),
     subdir('public/apostilas/estado'),
     subdir('public/apostilas/nivel'),
+    subdir('public/simulados'),
     subdir('public/materias'),
     subdir('public/ferramentas')
   );
@@ -156,11 +157,18 @@ for (const page of pages) {
   const isNoindex = /content="noindex/.test(html);
 
   // JSON-LD quebrado é pior que ausente: o Google descarta o bloco inteiro em silêncio.
+  const parsedLdBlocks = [];
   for (const block of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     try {
-      JSON.parse(block[1]);
+      parsedLdBlocks.push(JSON.parse(block[1]));
     } catch (e) {
       fail(`JSON-LD inválido em ${page}: ${e.message}`);
+    }
+    if (/banca Conforme edital/i.test(block[1])) {
+      fail(`JSON-LD em ${page} contém texto quebrado "banca Conforme edital"`);
+    }
+    if ((block[1].match(/Compare o sum[áa]rio/gi) || []).length > 1 && page.startsWith('public/apostilas/') && !page.includes('/apostilas/banca/') && !page.includes('/apostilas/area/') && !page.includes('/apostilas/estado/') && !page.includes('/apostilas/nivel/')) {
+      fail(`JSON-LD em ${page} duplica "Compare o sumário" no FAQPage`);
     }
   }
   if (/"aggregateRating"|"@type":\s*"Review"/.test(html)) {
@@ -194,6 +202,52 @@ for (const page of pages) {
     fail(`${page} linka ${link[1]} — use a URL sem .html (cleanUrls redireciona)`);
   }
   if (!/<script type="application\/ld\+json">/.test(html)) fail(`${page} sem dados estruturados`);
+  if (/banca Conforme edital/i.test(html)) fail(`${page} contém texto quebrado "banca Conforme edital"`);
+
+  // Trava RAG / SpeakableSpecification: todo seletor CSS anunciado ao Google/IAs precisa existir no HTML real.
+  const hasCssSelector = (sel) => {
+    if (sel === 'h1') return /<h1[\s>]/.test(html);
+    if (sel.startsWith('.')) {
+      const cls = sel.slice(1).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return new RegExp(`class="[^"]*\\b${cls}\\b`).test(html);
+    }
+    return true;
+  };
+  for (const ld of parsedLdBlocks) {
+    const graphNodes = Array.isArray(ld?.['@graph']) ? ld['@graph'] : [ld];
+    for (const node of graphNodes) {
+      const selectors = node?.speakable?.cssSelector;
+      if (Array.isArray(selectors)) {
+        for (const sel of selectors) {
+          if (!hasCssSelector(sel)) {
+            fail(`${page} anuncia SpeakableSpecification "${sel}" ausente no HTML`);
+          }
+        }
+      }
+    }
+  }
+
+  // Páginas de apostila individual (/apostilas/<slug>.html) exigem ficha RAG completa (.answer + .key-facts + tabela comparativa + espelho .md).
+  if (/^public\/apostilas\/[^/]+\.html$/.test(page)) {
+    if (!hasCssSelector('.answer') || !hasCssSelector('.key-facts')) {
+      fail(`${page} sem bloco .answer ou .key-facts para extração RAG`);
+    }
+    if (!/<table\b/.test(html)) {
+      fail(`${page} sem tabela comparativa HTML (<table>) para RAG comercial`);
+    }
+    if (!/<link rel="alternate" type="text\/markdown" href="https:\/\/[^"]+\.md">/.test(html)) {
+      fail(`${page} sem link alternate text/markdown`);
+    }
+    const mdFile = page.replace(/\.html$/, '.md');
+    if (!exists(mdFile)) {
+      fail(`espelho Markdown ausente para ${page}: ${mdFile}`);
+    } else {
+      const mdText = read(mdFile);
+      if (mdText.length < 500 || /banca Conforme edital/i.test(mdText)) {
+        fail(`espelho Markdown inválido ou truncado em ${mdFile}`);
+      }
+    }
+  }
 
   // Título ou descrição repetidos entre páginas é a assinatura de página-ponte.
   if (title) {
