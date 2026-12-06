@@ -6566,6 +6566,172 @@
       "downsell": []
     }
   },
+  "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027": {
+    "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 2: Analista de Apoio à Assistência Judiciária — Contabilidade",
+    "examBoard": "Instituto ACCESS",
+    "category": "Concursos públicos",
+    "name": "Apostila DPDF 2027 Analista de Apoio à Assistência Judiciária — Contabilidade (Instituto ACCESS) + audiobook",
+    "shortName": "DPDF Analista Contabilidade",
+    "edition": "Pós-edital · edição de 05/12/2026 · Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Contabilidade, da Defensoria Pública do Distrito Federal, graduados em Ciências Contábeis com registro no CRC, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 6290,
+    "stripePriceEnv": "STRIPE_PRICE_DPDF_ANALISTA_CONTABILIDADE_2027",
+    "description": "Apostila digital para Analista de Apoio à Assistência Judiciária — Contabilidade (cargo 2) da Defensoria Pública do Distrito Federal (DPDF), feita pelo Edital nº 1-DPDF, de 26/10/2026, do Instituto ACCESS, item por item do conteúdo programático. PDF de 2.896 páginas com 2.621 questões comentadas de múltipla escolha (A a E, no formato da prova) e 2 simulados de 70 questões na distribuição exata do edital: 21 de Conhecimentos Básicos (peso 1) e 49 de Conhecimentos Específicos (peso 2). Básicos: Língua Portuguesa, Lei Orgânica do Distrito Federal e Lei Complementar distrital nº 828/2010 (Defensoria Pública do DF), Lei Complementar nº 840/2011 (regime jurídico dos servidores do DF), conhecimentos sobre o Distrito Federal e a RIDE, Plano Distrital de Política para Mulheres e Lei distrital nº 7.462/2024, Lei Maria da Penha, Noções de Informática e Noções de Primeiros Socorros. Específicos: Contabilidade Geral (Lei nº 6.404/1976, demonstrações contábeis, DFC, DVA, DMPL, estoques, imobilizado, intangível, instrumentos financeiros, hedge, valor justo, impairment, provisões, arrendamento, investimentos e MEP, combinação de negócios e consolidação, correção integral), Contabilidade de Custos e Análise Econômico-Financeira (custeio por absorção, variável e ABC, ponto de equilíbrio, margem de contribuição, custo-padrão, índices de liquidez, endividamento e rentabilidade, prazos e ciclos), Contabilidade Pública (NBC TSP, MCASP, PCASP, VPA e VPD, DCASP: balanços orçamentário, financeiro e patrimonial, DVP e DFC), Orçamento e Finanças Públicas (Lei nº 4.320/1964, LRF, receita e despesa, restos a pagar, SIAFI e SIGGo, Decreto distrital nº 32.598/2010), Auditoria Contábil (NBC TA, controle interno, materialidade, amostragem, relatório e opinião) e Perícia Contábil (NBC TP 01 e NBC PP 01, laudo e parecer, quesitos, CPC e cálculos de atualização). Os cálculos são resolvidos passo a passo à mão, porque o edital proíbe calculadora. Inclui a prova discursiva (dissertação de 30 linhas e 3 questões técnicas de 20 linhas) com respostas-modelo, a lei seca das normas do edital em texto vigente (Lei nº 4.320/1964, LRF, Decreto nº 32.598/2010, partes contábeis da Lei nº 6.404/1976, NBC TP 01 e NBC PP 01) e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.896 páginas, feito pelo Edital nº 1-DPDF (Instituto ACCESS)",
+      "2.621 questões comentadas de múltipla escolha (A a E), no formato da prova",
+      "2 simulados de 70 questões (21 Básicos com peso 1 + 49 Específicos com peso 2)",
+      "Contabilidade Geral pela Lei nº 6.404/1976 e pelos pronunciamentos do CPC",
+      "Custos e Análise com cálculos resolvidos à mão (o edital proíbe calculadora)",
+      "Contabilidade Pública pelas NBC TSP, MCASP e PCASP; Lei nº 4.320/1964 e LRF",
+      "Execução orçamentária do DF: Decreto distrital nº 32.598/2010, SIAFI e SIGGo",
+      "Auditoria (NBC TA) e Perícia Contábil (NBC TP 01 e NBC PP 01)",
+      "LODF, LC distrital nº 828/2010 e LC nº 840/2011 em texto vigente, conferido no SINJ-DF",
+      "Discursiva com respostas-modelo, lei seca e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/images/capa.png",
+      "pdfKey": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_DPDF_Analista_Contabilidade.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - DPDF Analista Contabilidade (revisão da véspera)",
+        "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_DPDF_Analista_Contabilidade.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto ACCESS e a Língua Portuguesa",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "LODF, LC distrital nº 828/2010, LC nº 840/2011, o DF, a RIDE e a Política para Mulheres",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/audio/pt-br-v1/02-lodf-lc828-lc840-e-df.mp3",
+          "downloadName": "02-lodf-lc828-lc840-e-df.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Lei Maria da Penha, noções de informática e primeiros socorros",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/audio/pt-br-v1/03-maria-penha-informatica-e-socorros.mp3",
+          "downloadName": "03-maria-penha-informatica-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Contabilidade Geral: Lei nº 6.404/1976, demonstrações contábeis e pronunciamentos do CPC",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/audio/pt-br-v1/04-contabilidade-geral.mp3",
+          "downloadName": "04-contabilidade-geral.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Contabilidade de Custos e Análise Econômico-Financeira",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/audio/pt-br-v1/05-custos-e-analise.mp3",
+          "downloadName": "05-custos-e-analise.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Contabilidade Pública, Orçamento e Finanças Públicas (Lei nº 4.320/1964, LRF e Decreto distrital nº 32.598/2010)",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/audio/pt-br-v1/06-contabilidade-publica-e-orcamento.mp3",
+          "downloadName": "06-contabilidade-publica-e-orcamento.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Auditoria Contábil (NBC TA) e Perícia Contábil (NBC TP 01 e PP 01)",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/audio/pt-br-v1/07-auditoria-e-pericia.mp3",
+          "downloadName": "07-auditoria-e-pericia.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "A prova discursiva: dissertação e questões técnicas de Contabilidade",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/audio/pt-br-v1/08-discursiva.mp3",
+          "downloadName": "08-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-21",
+      "confirmed": false,
+      "source": "Instituto ACCESS, Edital nº 1-DPDF, de 26/10/2026 (DODF nº 199) — inscrições de 03/12/2026 a 07/01/2027; provas objetiva (manhã) e discursiva (tarde) previstas para 21/02/2027",
+      "sourceUrl": "https://concursos.access.org.br/informacoes/172/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Analista de Contabilidade na DPDF e qual é o salário?",
+        "a": "O edital oferece 1 vaga imediata (ampla concorrência) e 50 de cadastro reserva. A remuneração inicial é de R$ 11.514,95 (vencimento básico de R$ 8.731,96, Gratificação Judiciária de R$ 600,00 e GADP de R$ 2.182,99), mais auxílio-alimentação de R$ 1.701,41. A jornada é de 35 horas semanais, no regime estatutário da LC nº 840/2011."
+      },
+      {
+        "q": "Quais são os requisitos para Analista de Apoio à Assistência Judiciária — Contabilidade?",
+        "a": "Diploma de graduação em Ciências Contábeis reconhecido pelo MEC e registro no Conselho de Classe (CRC)."
+      },
+      {
+        "q": "O que faz o Analista de Contabilidade da DPDF?",
+        "a": "Pelo edital, audita a arrecadação do Fundo de Aparelhamento da Defensoria (PRODEF), faz perícias técnicas e pareceres em processos judiciais e administrativos de interesse da DPDF, orienta o plano de contas, analisa balancetes, balanços e demonstrativos, opina sobre empenhos, contratos e convênios, elabora folha de pagamento, calcula índices econômico-financeiros e realiza auditoria contábil quando solicitado."
+      },
+      {
+        "q": "Quando é a prova da DPDF e qual é a banca?",
+        "a": "A banca é o Instituto ACCESS. As inscrições vão de 03/12/2026 a 07/01/2027, com taxa de R$ 110,00 paga até 08/01/2027. As provas estão previstas para 21/02/2027 no Distrito Federal: a objetiva de manhã (4h30) e a discursiva à tarde (3h). O uso de calculadora é proibido."
+      },
+      {
+        "q": "Como é a prova de Analista de Contabilidade da DPDF?",
+        "a": "A objetiva tem 70 questões de múltipla escolha (A a E): 21 de Conhecimentos Básicos com peso 1 e 49 de Conhecimentos Específicos com peso 2 (Contabilidade Geral 12, Custos e Análise 8, Contabilidade Pública 12, Orçamento e Finanças Públicas 8, Auditoria 5 e Perícia 4), total de 119 pontos, sem desconto por erro. Para passar, é preciso fazer ao menos 59,5 pontos no total, 10,5 nos básicos e 49 nos específicos, sem zerar Língua Portuguesa. A discursiva vale 50 pontos (dissertação de até 30 linhas e 3 questões técnicas de até 20 linhas) e só é corrigida para os 85 primeiros da especialidade."
+      }
+    ],
+    "seoTitle": "Apostila DPDF 2027 Analista Contabilidade | Trilha Aprova",
+    "seoDescription": "Apostila DPDF Analista de Apoio – Contabilidade (Instituto ACCESS): 2.621 questões A–E, CPC, Lei 4.320, LRF, NBC TA, perícia, discursiva e audiobook.",
+    "storefront": {
+      "badge": "DPDF 2027 • CONTABILIDADE • ACCESS",
+      "cover3d": "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "DPDF: Analista de Contabilidade com R$ 11.514,95. Contabilidade Geral, Custos, Pública, Orçamento, Auditoria e Perícia com 2.621 questões comentadas no formato do Instituto ACCESS",
+      "shortTag": "DPDF · Analista Contabilidade",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos e os 6 blocos de Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 70 + 2.481 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "Lei 4.320, LRF, NBC TP/PP 01 e respostas-modelo"
+        }
+      ],
+      "subheadline": "Analista de Apoio à Assistência Judiciária · Ciências Contábeis com CRC · Banca Instituto ACCESS · Prova em 21/02/2027",
+      "comboCovers": [
+        "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027-simulados-3d.webp",
+        "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Defensoria Pública do Distrito Federal (DPDF), Brasília/DF",
+        "cargo": "Analista de Apoio à Assistência Judiciária — Contabilidade",
+        "salario": "R$ 11.514,95 + auxílio-alimentação",
+        "vagas": "1 + 50 CR",
+        "taxa": "R$ 110,00",
+        "inscricoes": "03/12/2026 a 07/01/2027",
+        "requisito": "Graduação em Ciências Contábeis e registro no CRC",
+        "url": "https://concursos.access.org.br/informacoes/172/",
+        "paginas": 2896,
+        "questoes": 2621
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027": {
     "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027",
     "active": true,

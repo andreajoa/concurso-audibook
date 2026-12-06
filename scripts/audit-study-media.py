@@ -146,6 +146,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1158,
         'topics': ['cofen', 'bibliotecário', 'gabarito', 'simulado', 'cdu'],
     },
+    'dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027': {
+        'pages': 2896,
+        'topics': ['dpdf', 'contabilidade', 'gabarito', 'simulado', 'lei nº 4.320'],
+    },
     'dpdf-analista-de-apoio-a-assistencia-judiciaria-2027': {
         'pages': 4189,
         'topics': ['dpdf', 'defensoria', 'gabarito', 'simulado', 'lodf'],
