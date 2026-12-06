@@ -35,6 +35,11 @@
 .combo-days{font-weight:800}
 /* corpo */
 .combo-page{max-width:1000px}
+.combo-page>.answer{max-width:920px;margin:6px 0 20px;padding:14px 18px;background:#fbf8f1;border-left:4px solid #caa65a;border-radius:0 12px 12px 0;font-size:16px;line-height:1.65;color:#15304e}
+.combo-page>.key-facts{max-width:920px;margin:0 0 30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;background:#f7f9fc;border:1px solid #dfe6ee;border-radius:14px;padding:18px 22px}
+.combo-page>.key-facts div{min-width:0}
+.combo-page>.key-facts dd{margin:2px 0 0;overflow-wrap:break-word}
+@media(max-width:640px){.combo-page>.key-facts{grid-template-columns:1fr;gap:10px;padding:16px}}
 .combo-section{margin:34px 0}
 .combo-section h2,.combo-pack h2{margin-top:0}
 .combo-lead{color:#4a5b6e}

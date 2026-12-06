@@ -4,6 +4,7 @@
 .crumb-sep{margin:0 6px;color:#a8b4bf}
 .updated{font-size:13px;color:#6b7a88;margin:0 0 24px}
 .answer{font-size:19px;line-height:1.75;color:#12314f;border-left:4px solid #b99754;padding:2px 0 2px 18px;margin:24px 0;max-width:820px}
+.portal-inner-copy p.answer{font-size:16px;line-height:1.55;color:#e0e8f0;border-left:3px solid rgba(228,201,130,.85);padding:0 0 0 16px;margin:14px 0 0;max-width:720px}
 .key-facts{max-width:820px;margin:28px 0;padding:20px 22px;background:#f5f7fa;border:1px solid #e1e7ee;border-radius:12px}
 .key-facts dt{font-weight:700;color:#08284f;font-size:14px;letter-spacing:.02em}
 .key-facts dd{margin:2px 0 14px;color:#2c4763}
@@ -51,7 +52,7 @@
 .article-list li>a:hover{text-decoration:underline}
 .article-list li p{margin:6px 0 0;color:#2c4763}
 .article-meta{font-size:13px;color:#6b7d90;letter-spacing:.02em}
-@media(max-width:650px){.answer{font-size:17px}.key-facts{padding:16px}.article-list li>a{font-size:19px}}
+@media(max-width:650px){.answer{font-size:17px}.portal-inner-copy p.answer{font-size:14px}.key-facts{padding:16px}.article-list li>a{font-size:19px}}
 
 /* Menu de concursos: estado → cidade.
    Abre no hover e também no foco do teclado, sem script — um painel que depende
