@@ -67,3 +67,4 @@ jobs:
           git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
           git commit -q -m "DPDF Analista de Apoio (Informática – Banco de Dados): capas, amostra e páginas do site geradas na nuvem (build-seo)"
           git push -q origin HEAD:claude/dpdfbd-site
+# rodada 2
