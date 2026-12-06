@@ -6898,6 +6898,172 @@
       "downsell": []
     }
   },
+  "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027": {
+    "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 4: Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas",
+    "examBoard": "Instituto ACCESS",
+    "category": "Concursos públicos",
+    "name": "Apostila DPDF 2027 Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas (Instituto ACCESS) + audiobook",
+    "shortName": "DPDF Analista Desenvolvimento de Sistemas",
+    "edition": "Pós-edital · edição de 06/12/2026 · Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Informática, área Desenvolvimento de Sistemas, da Defensoria Pública do Distrito Federal, graduados em Tecnologia da Informação ou com especialização em TI, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 6790,
+    "stripePriceEnv": "STRIPE_PRICE_DPDF_ANALISTA_DESENVOLVIMENTO_2027",
+    "description": "Apostila digital para Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas (cargo 4) da Defensoria Pública do Distrito Federal (DPDF), feita pelo Edital nº 1-DPDF, de 26/10/2026, do Instituto ACCESS, item por item do conteúdo programático. PDF de 2.779 páginas com 2.343 questões comentadas de múltipla escolha (A a E, no formato da prova) e 2 simulados de 70 questões na distribuição exata do edital: 21 de Conhecimentos Básicos (peso 1) e 49 de Conhecimentos Específicos (peso 2). Básicos: Língua Portuguesa, Lei Orgânica do Distrito Federal e Lei Complementar distrital nº 828/2010 (Defensoria Pública do DF), Lei Complementar nº 840/2011 (regime jurídico dos servidores do DF), conhecimentos sobre o Distrito Federal e a RIDE, Plano Distrital de Política para Mulheres e Lei distrital nº 7.462/2024, Lei Maria da Penha, Noções de Informática e Noções de Primeiros Socorros. Específicos: Engenharia de Software e Engenharia de Requisitos (ciclos de vida, requisitos funcionais e não funcionais, casos de uso, histórias de usuário, UML, SOLID, padrões de projeto, Scrum e Kanban), Desenvolvimento de Sistemas (Java e orientação a objetos, coleções e streams, JPA e Hibernate, HTML5, CSS3, JavaScript e TypeScript, acessibilidade, APIs REST, HTTP, JSON, OAuth 2.0 e JWT, versionamento e Git), Arquitetura de Software (camadas, MVC, microsserviços, mensageria e integração), Banco de Dados e Gestão de Dados (SQL, índices, transações, NoSQL, governança e qualidade de dados, DAMA-DMBOK), Qualidade e Testes de Software (níveis e tipos de teste, TDD, BDD, cobertura, testes automatizados, revisão de código e métricas), DevOps e Entrega de Software (integração e entrega contínuas, pipelines, contêineres, Docker e Kubernetes, infraestrutura como código e observabilidade), Segurança da Informação e Desenvolvimento Seguro (OWASP Top 10, ASVS, autenticação, criptografia, ISO/IEC 27001 e 27002 e LGPD), Documentação, Manutenção e Suporte de Sistemas, Gestão e Governança de TI (ISO 38500, COBIT 2019, ITIL 4, PMBOK 7, PDTIC, LAI, Lei distrital nº 4.990/2012 e LGPD) e Fiscalização de Contratos de TI (Lei nº 14.133/2021, IN SGD/ME nº 94/2022, IN SEGES/ME nº 65/2021, níveis de serviço e glosas). Inclui a prova discursiva (dissertação de 30 linhas e 3 questões técnicas de 20 linhas) com respostas-modelo de Desenvolvimento de Sistemas, a lei seca das normas do edital em texto vigente (LAI, Lei distrital nº 4.990/2012, LGPD, Lei nº 14.133/2021, IN SGD/ME nº 94/2022 e IN SEGES/ME nº 65/2021, além de LODF, LC nº 828/2010 e LC nº 840/2011) e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.779 páginas, feito pelo Edital nº 1-DPDF (Instituto ACCESS)",
+      "2.343 questões comentadas de múltipla escolha (A a E), no formato da prova",
+      "2 simulados de 70 questões (21 Básicos com peso 1 + 49 Específicos com peso 2)",
+      "Engenharia de requisitos, UML, SOLID, padrões de projeto, Scrum e Kanban",
+      "Java, JPA, HTML5, CSS3, JavaScript, TypeScript, APIs REST, OAuth e JWT",
+      "Testes, TDD, CI/CD, Docker, Kubernetes e observabilidade",
+      "OWASP Top 10, desenvolvimento seguro, SQL, NoSQL e governança de dados",
+      "Arquitetura de software, COBIT, ITIL, LGPD e contratos de TI (Lei 14.133 e IN 94)",
+      "LODF, LC distrital nº 828/2010 e LC nº 840/2011 em texto vigente, conferido no SINJ-DF",
+      "Discursiva com respostas-modelo, lei seca e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/images/capa.png",
+      "pdfKey": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_DPDF_Analista_Desenvolvimento_de_Sistemas.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - DPDF Analista Desenvolvimento de Sistemas (revisão da véspera)",
+        "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_DPDF_Analista_Desenvolvimento_de_Sistemas.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto ACCESS e a Língua Portuguesa",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "LODF, LC distrital nº 828/2010, LC nº 840/2011, o DF, a RIDE e a Política para Mulheres",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/02-lodf-lc828-lc840-e-df.mp3",
+          "downloadName": "02-lodf-lc828-lc840-e-df.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Lei Maria da Penha, noções de informática e primeiros socorros",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/03-maria-penha-informatica-e-socorros.mp3",
+          "downloadName": "03-maria-penha-informatica-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Engenharia de software e de requisitos, documentação, manutenção e suporte, e desenvolvimento de sistemas (Java, web, APIs REST e persistência)",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/04-engenharia-e-desenvolvimento.mp3",
+          "downloadName": "04-engenharia-e-desenvolvimento.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Qualidade e testes, DevOps, banco de dados e gestão de dados, segurança e desenvolvimento seguro",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/05-qualidade-devops-dados-e-seguranca.mp3",
+          "downloadName": "05-qualidade-devops-dados-e-seguranca.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Arquitetura de software e gestão e governança de TI (COBIT, ITIL, PMBOK, LAI e LGPD)",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/06-arquitetura-e-governanca.mp3",
+          "downloadName": "06-arquitetura-e-governanca.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Fiscalização de contratos de TI (Lei nº 14.133/2021, IN SGD/ME nº 94/2022 e IN SEGES/ME nº 65/2021)",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/07-contratos-de-ti.mp3",
+          "downloadName": "07-contratos-de-ti.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "A prova discursiva: dissertação e questões técnicas de Desenvolvimento de Sistemas",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/08-discursiva.mp3",
+          "downloadName": "08-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-21",
+      "confirmed": false,
+      "source": "Instituto ACCESS, Edital nº 1-DPDF, de 26/10/2026 (DODF nº 199) — inscrições de 03/12/2026 a 07/01/2027; provas objetiva (manhã) e discursiva (tarde) previstas para 21/02/2027",
+      "sourceUrl": "https://concursos.access.org.br/informacoes/172/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Analista de Desenvolvimento de Sistemas na DPDF e qual é o salário?",
+        "a": "O edital oferece 1 vaga imediata (ampla concorrência) e 50 de cadastro reserva para Informática – Desenvolvimento de Sistemas. A remuneração inicial é de R$ 11.514,95 (vencimento básico de R$ 8.731,96, Gratificação Judiciária de R$ 600,00 e GADP de R$ 2.182,99), mais auxílio-alimentação de R$ 1.701,41. A jornada é de 35 horas semanais, no regime estatutário da LC nº 840/2011."
+      },
+      {
+        "q": "Quais são os requisitos para Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas?",
+        "a": "Diploma de graduação em Tecnologia da Informação ou diploma de graduação em qualquer área com especialização em Tecnologia da Informação, de instituição reconhecida pelo MEC."
+      },
+      {
+        "q": "O que faz o Analista de Desenvolvimento de Sistemas da DPDF?",
+        "a": "Pelo edital, analisa as necessidades dos usuários e especifica casos de uso; coordena e gere processos de desenvolvimento com normas, padrões e metodologia; constrói protótipos; elabora, implementa e testa programas conforme o plano de teste; produz documentação e treina usuários; faz manutenções e acompanha o desempenho dos sistemas; prospecta e implanta novas ferramentas; administra componentes reutilizáveis e repositórios e inspeciona modelos e códigos."
+      },
+      {
+        "q": "Quando é a prova da DPDF e qual é a banca?",
+        "a": "A banca é o Instituto ACCESS. As inscrições vão de 03/12/2026 a 07/01/2027, com taxa de R$ 110,00 paga até 08/01/2027. As provas estão previstas para 21/02/2027 no Distrito Federal: a objetiva de manhã (4h30) e a discursiva à tarde (3h)."
+      },
+      {
+        "q": "Como é a prova de Analista de Desenvolvimento de Sistemas da DPDF?",
+        "a": "A objetiva tem 70 questões de múltipla escolha (A a E): 21 de Conhecimentos Básicos com peso 1 e 49 de Conhecimentos Específicos com peso 2 (Engenharia de Software e Requisitos 6, Desenvolvimento de Sistemas 8, Arquitetura de Software 5, Banco de Dados e Gestão de Dados 4, Qualidade e Testes 4, DevOps 5, Segurança e Desenvolvimento Seguro 4, Documentação, Manutenção e Suporte 4, Governança de TI 5 e Contratos de TI 4), total de 119 pontos, sem desconto por erro. Para passar, é preciso fazer ao menos 59,5 pontos no total, 10,5 nos básicos e 49 nos específicos, sem zerar Língua Portuguesa. A discursiva vale 50 pontos (dissertação de até 30 linhas e 3 questões técnicas de até 20 linhas) e só é corrigida para os 85 primeiros da especialidade."
+      }
+    ],
+    "seoTitle": "Apostila DPDF 2027 Analista Desenvolvimento de Sistemas | Trilha Aprova",
+    "seoDescription": "Apostila DPDF Analista – Desenvolvimento de Sistemas (Instituto ACCESS): 2.343 questões A–E, Java, APIs, testes, DevOps, OWASP, contratos de TI e audiobook.",
+    "storefront": {
+      "badge": "DPDF 2027 • DESENVOLVIMENTO • ACCESS",
+      "cover3d": "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "DPDF: Analista de Desenvolvimento de Sistemas com R$ 11.514,95. Requisitos, Java, web, APIs, testes, DevOps, segurança, governança e contratos de TI com 2.343 questões comentadas no formato do Instituto ACCESS",
+      "shortTag": "DPDF · Analista Desenvolvimento",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos e as 10 disciplinas de Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 70 + 2.203 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "LGPD, LAI, Lei 14.133, IN 94 e respostas-modelo"
+        }
+      ],
+      "subheadline": "Analista de Apoio à Assistência Judiciária · Informática – Desenvolvimento de Sistemas · Banca Instituto ACCESS · Prova em 21/02/2027",
+      "comboCovers": [
+        "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027-simulados-3d.webp",
+        "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Defensoria Pública do Distrito Federal (DPDF), Brasília/DF",
+        "cargo": "Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas",
+        "salario": "R$ 11.514,95 + auxílio-alimentação",
+        "vagas": "1 + 50 CR",
+        "taxa": "R$ 110,00",
+        "inscricoes": "03/12/2026 a 07/01/2027",
+        "requisito": "Graduação em TI ou qualquer graduação com especialização em TI",
+        "url": "https://concursos.access.org.br/informacoes/172/",
+        "paginas": 2779,
+        "questoes": 2343
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027": {
     "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027",
     "active": true,
