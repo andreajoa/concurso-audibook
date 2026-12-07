@@ -1,0 +1,45 @@
+name: Fontes - texto oficial de resoluções do Contran (gov.br) para a apostila Detran-MA Analista
+on:
+  push:
+    branches: [claude/contran-fontes]
+    paths: ['.github/workflows/contran-fontes.yml']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  fontes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf
+      - name: Baixar e extrair
+        run: |
+          mkdir -p contran && cd contran
+          B=https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes
+          while read n f; do
+            curl -s -L -m 120 -A "Mozilla/5.0" -o "r$n.pdf" "$B/$f/@@display-file/file"; echo "$n $(stat -c%s r$n.pdf) $(file -b r$n.pdf | cut -c1-30)"
+          done <<'L'
+          886 Resolucao8862021F.pdf
+          927 Resolucao9272022.pdf
+          927a Resolucao9272022ANEXO.pdf
+          900 Resolucao9002022.pdf
+          932 Resolucao9322022.pdf
+          808 Resolucao8082020.pdf
+          1025 resolucao10252026c.pdf
+          1032 resolucao10322026.pdf
+          811 Resolucao8112020.pdf
+          931 Resolucao9312022.pdf
+          844 Resolucao8442021.pdf
+          L
+          python - <<'PY'
+          import glob, pymupdf as fitz
+          for f in sorted(glob.glob('*.pdf')):
+              try:
+                  d = fitz.open(f); t = '\n'.join(p.get_text() for p in d)
+                  open(f[:-4] + '.txt', 'w', encoding='utf-8').write(t); print(f, len(d), 'págs', len(t.split()), 'palavras')
+              except Exception as e: print('ERRO', f, e)
+          PY
+          cd .. && zip -qr contran_fontes_0712.zip contran && gh release upload untagged-178c210d37c1b32d5982 contran_fontes_0712.zip --clobber -R ${{ github.repository }}
