@@ -1,8 +1,10 @@
-const { request } = require('../lib/stripe');
+const { request, baseUrl } = require('../lib/stripe');
 const { rpc } = require('../lib/crm-rpc');
 const { commercialData } = require('../lib/dashboard-data');
-const { catalog } = require('../lib/catalog');
+const { catalog, getSellableProduct } = require('../lib/catalog');
 const { examWatch } = require('../lib/exam-watch');
+const { validateCoupon, applyDiscount } = require('../lib/coupons');
+const { sendCouponRecoveryEmail } = require('../lib/email');
 const metricas = require('../lib/metricas');
 
 module.exports = async (req, res) => {
@@ -10,6 +12,33 @@ module.exports = async (req, res) => {
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return res.status(405).json({error:'Método não permitido.'}); }
   const key=String(req.headers['x-dashboard-key']||'');
   if(key.length<20||key.length>256)return res.status(401).json({error:'Acesso negado.'});
+
+  if (req.body?.action === 'send_coupon_email') {
+    try { await rpc('crm_dashboard_activity', { p_admin_key: key, p_days: 1 }); }
+    catch { return res.status(401).json({ error: 'Não foi possível validar o acesso.' }); }
+    const email = String(req.body.email || '').trim().toLowerCase().slice(0, 240);
+    const slug = String(req.body.slug || '').trim().slice(0, 120);
+    const name = String(req.body.name || '').trim().slice(0, 120);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return res.status(400).json({ error: 'E-mail inválido.' });
+    const product = getSellableProduct(slug);
+    if (!product) return res.status(400).json({ error: 'Apostila indisponível para venda.' });
+    const coupon = validateCoupon(req.body.coupon || 'TRILHA10');
+    if (!coupon.valid) return res.status(400).json({ error: coupon.error });
+    const finalCents = applyDiscount(product.priceCents, coupon);
+    const origin = baseUrl(req);
+    const ctaUrl = `${origin}/comprar?produto=${encodeURIComponent(product.slug)}&cupom=${encodeURIComponent(coupon.code)}&email=${encodeURIComponent(email)}`;
+    try {
+      const sent = await sendCouponRecoveryEmail({
+        to: email, name, product, coupon, finalCents, origin, ctaUrl,
+        idempotencyKey: `coupon-${coupon.code}-${email}-${product.slug}`
+      });
+      return res.status(200).json({ ok: true, sentTo: email, product: product.shortName, coupon: coupon.code, finalCents, provider: sent?.provider || 'ok' });
+    } catch (error) {
+      console.error('dashboard_coupon_email', error);
+      return res.status(502).json({ error: 'Falha ao enviar o e-mail: ' + (error?.message || 'erro no provedor') });
+    }
+  }
+
   const days=Number(req.body?.days||30);
   if(![1,7,30,90].includes(days))return res.status(400).json({error:'Período inválido.'});
   let activity;

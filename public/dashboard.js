@@ -21,7 +21,24 @@
     $('#exam-alert').hidden=!urgent.length;
     $('#exam-alert').textContent=urgent.length?`${urgent.length===1?'Uma apostila precisa':`${urgent.length} apostilas precisam`} de decisão hoje: ${urgent.map(e=>`${e.name} — ${e.headline}`).join(' · ')}.`:'';
   }
-  function buyers(){const query=$('#buyer-search').value.trim().toLowerCase();const rows=(commerce?.rows||[]).filter(r=>`${r.name} ${r.email} ${r.product} ${r.payment_detail||''} ${r.local_compra||''} ${r.locais_acesso||''}`.toLowerCase().includes(query));$('#buyers').innerHTML=rows.map(r=>{const paid=r.payment_status==='paid',expired=r.status==='expired';return `<tr><td><b>${esc(r.name||'Nome não informado')}</b><small>${esc(r.email||'E-mail não informado')}</small><div class="product-caption">${esc(r.product)}</div></td><td>${date(r.created_at)}</td><td><span class="badge ${paid?'':expired?'expired':'pending'}">${paid?'Pago':expired?'Expirado':'Não pago'}</span>${!paid&&r.payment_detail?`<small>${esc(r.payment_detail)}</small>`:''}</td><td class="money">${money(r.amount_total,r.currency||'brl')}</td><td><b>${esc(r.local_compra||'—')}</b><small>${r.locais_acesso?'Abriu em: '+esc(r.locais_acesso):(paid?'Ainda sem acesso registrado':'')}${r.aparelhos?' · '+number(r.aparelhos)+' aparelho'+(r.aparelhos>1?'s':''):''}</small></td><td><b>${number(r.access_count)} acessos</b><small>${number(r.pdf_downloads)} PDFs · ${number(r.audio_plays)} reproduções</small></td></tr>`}).join('')||`<tr><td colspan="6">${empty(commerce?(query?'Nenhum resultado para esta busca.':'Nenhum checkout neste período.'):'Dados de pagamento indisponíveis no momento.')}</td></tr>`;}
+  const couponUntilMs=Date.parse('2026-12-07T23:00:00-03:00');
+  const sentCoupons=new Set();
+  function buyers(){const query=$('#buyer-search').value.trim().toLowerCase();const canSendCoupon=Date.now()<couponUntilMs;const rows=(commerce?.rows||[]).filter(r=>`${r.name} ${r.email} ${r.product} ${r.payment_detail||''} ${r.local_compra||''} ${r.locais_acesso||''}`.toLowerCase().includes(query));$('#buyers').innerHTML=rows.map(r=>{const paid=r.payment_status==='paid',expired=r.status==='expired',ck=`${r.email}|${r.product_slug}`,alreadySent=sentCoupons.has(ck);const sendBtn=!paid&&canSendCoupon&&r.email&&r.product_slug?`<button type="button" class="send-coupon-btn${alreadySent?' is-sent':''}" data-send-coupon data-email="${esc(r.email)}" data-slug="${esc(r.product_slug)}" data-name="${esc(r.name||'')}" ${alreadySent?'disabled':''}>${alreadySent?'✓ 10% OFF enviado':'✉ Enviar 10% OFF (até 23h)'}</button>`:'';return `<tr><td><b>${esc(r.name||'Nome não informado')}</b><small>${esc(r.email||'E-mail não informado')}</small><div class="product-caption">${esc(r.product)}</div></td><td>${date(r.created_at)}</td><td><span class="badge ${paid?'':expired?'expired':'pending'}">${paid?'Pago':expired?'Expirado':'Não pago'}</span>${!paid&&r.payment_detail?`<small>${esc(r.payment_detail)}</small>`:''}${sendBtn}</td><td class="money">${money(r.amount_total,r.currency||'brl')}</td><td><b>${esc(r.local_compra||'—')}</b><small>${r.locais_acesso?'Abriu em: '+esc(r.locais_acesso):(paid?'Ainda sem acesso registrado':'')}${r.aparelhos?' · '+number(r.aparelhos)+' aparelho'+(r.aparelhos>1?'s':''):''}</small></td><td><b>${number(r.access_count)} acessos</b><small>${number(r.pdf_downloads)} PDFs · ${number(r.audio_plays)} reproduções</small></td></tr>`}).join('')||`<tr><td colspan="6">${empty(commerce?(query?'Nenhum resultado para esta busca.':'Nenhum checkout neste período.'):'Dados de pagamento indisponíveis no momento.')}</td></tr>`;}
+  $('#buyers').addEventListener('click',async e=>{
+    const btn=e.target.closest('[data-send-coupon]');if(!btn||btn.disabled)return;
+    const email=btn.dataset.email,slug=btn.dataset.slug,name=btn.dataset.name;
+    btn.disabled=true;btn.textContent='Enviando…';
+    try{
+      const r=await fetch('/api/dashboard',{method:'POST',headers:{'Content-Type':'application/json','x-dashboard-key':key},body:JSON.stringify({action:'send_coupon_email',email,slug,name,coupon:'TRILHA10'})});
+      const d=await r.json().catch(()=>({}));
+      if(!r.ok||!d.ok)throw new Error(d.error||'Falha ao enviar.');
+      sentCoupons.add(`${email}|${slug}`);
+      btn.classList.add('is-sent');btn.textContent='✓ 10% OFF enviado';
+    }catch(err){
+      btn.disabled=false;btn.textContent='Erro — tentar de novo';
+      alert(err.message||'Não foi possível enviar o e-mail.');
+    }
+  });
   function tools(f){
     const box=['#tools-kpis','#tools-table','#tools-return','#tools-sources','#tools-locations','#tools-daily','#ads-table'];
     if(!f){box.forEach(id=>$(id).innerHTML='');$('#tools-kpis').innerHTML=empty('Sem dados de ferramentas ainda. A contagem começa quando visitantes que aceitaram os cookies de análise usam as ferramentas.');return;}
