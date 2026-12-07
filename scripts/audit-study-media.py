@@ -447,6 +447,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 616,
         'topics': ['informática', 'excel', 'gabarito', 'simulado'],
     },
+    'detran-ma-assistente-de-transito-2027': {
+        'pages': 1983,
+        'topics': ['detran-ma', 'código de trânsito', 'gabarito', 'simulado', 'lei nº 13.709'],
+    },
     'detran-sp-agente-de-transito-2026': {
         'pages': 49,
         'topics': ['detran-sp', 'agente estadual de trânsito', 'instituto avalia', 'contran', 'gabarito'],
