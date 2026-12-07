@@ -1,0 +1,86 @@
+{
+  "slug": "sead-ma-assistente-de-administracao-2027",
+  "data": "2026-12-07",
+  "consultaPrincipal": "apostila assistente de administração sead ma",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/concurso-unificado-ma-assistente-tecnico-assistente-administracao-pdf",
+      "titulo": "Apostilas Opção: Concurso Unificado MA Assistente Técnico – Assistente de Administração (PDF)",
+      "cobre": [
+        "digital R$ 42,97"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/concurso-unificado-ma-assistente-tecnico-assistente-administracao-pdf",
+      "titulo": "Editora Solução: Concurso Unificado MA Assistente Técnico – Assistente de Administração (PDF)",
+      "cobre": [
+        "digital R$ 45,70"
+      ]
+    }
+  ],
+  "precoRegra": "menor apostila PDF do mesmo cargo e edital em 07/12/2026: Apostilas Opção, R$ 42,97; menos R$ 2,00 = R$ 40,97, arredondado para baixo até ,90: R$ 40,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila assistente de administração sead ma",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila concurso unificado ma pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila concurso unificado maranhão 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso unificado ma 2026 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "assistente técnico sead ma salário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso sead ma 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso unificado ma nível médio",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "simulado concurso unificado ma",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila assistente técnico concurso unificado ma",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso unificado ma fcc",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Assistente de Administração da SEAD-MA?",
+      "resposta": "O vencimento inicial é de R$ 1.631,76 para 30 horas semanais.",
+      "fonte": "Edital nº 01/2026 do Concurso Unificado MA (FCC), quadro de cargos e Anexo VI"
+    },
+    {
+      "pergunta": "Quais matérias caem para Assistente de Administração da SEAD-MA?",
+      "resposta": "20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), peso 1, e 30 de Específicos (Administração Geral, Estratégica, de Projetos, Financeira e Orçamentária, de Materiais, Gestão de Pessoas e Comunicação e Comportamento Organizacional), peso 2.",
+      "fonte": "Edital nº 01/2026, Anexo V"
+    },
+    {
+      "pergunta": "O concurso da SEAD-MA tem redação para Assistente de Administração?",
+      "resposta": "Não. Para o nível médio não há prova discursiva nem de títulos: a classificação sai só das provas objetivas, com aprovação a partir da média 6,00.",
+      "fonte": "Edital nº 01/2026, capítulo das provas"
+    },
+    {
+      "pergunta": "Onde é a prova da SEAD-MA?",
+      "resposta": "Em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro ou São Luís, conforme a opção feita na inscrição; a aplicação está prevista para 04/04/2027, à tarde.",
+      "fonte": "Edital nº 01/2026, cronograma de aplicação das provas"
+    }
+  ]
+}
