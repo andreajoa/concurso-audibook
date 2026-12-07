@@ -99,7 +99,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['técnico legislativo', 'santa helena', 'regimento', 'gabarito', 'simulado'],
     },
     'pc-pe-agente-de-policia-2026': {
-        'pages': 1680,
+        'pages': 1664,
         'topics': ['agente de polícia', 'pernambuco', 'cebraspe', 'gabarito', 'simulado'],
     },
     'cofen-advogado-2027': {
@@ -163,7 +163,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['dpdf', 'redes de computadores', 'gabarito', 'simulado', 'lei nº 14.133'],
     },
     'dpdf-analista-de-apoio-a-assistencia-judiciaria-2027': {
-        'pages': 4189,
+        'pages': 4187,
         'topics': ['dpdf', 'defensoria', 'gabarito', 'simulado', 'lodf'],
     },
     'coren-sp-analista-suporte-gestao-2027': {
@@ -251,7 +251,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['gestão de sala de aula', 'lemov', 'currículo paulista', 'gabarito', 'simulado'],
     },
     'policia-penal-pe-2026': {
-        'pages': 1800,
+        'pages': 1786,
         'topics': ['policial penal', 'pernambuco', 'execução penal', 'cebraspe', 'gabarito', 'simulado'],
     },
     'guarda-municipal-campinas-2026': {
@@ -263,7 +263,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['técnico administrativo', 'cetesb', '13.303', 'gabarito', 'simulado'],
     },
     'ministerio-saude-gestor-2026': {
-        'pages': 2134,
+        'pages': 2124,
         'topics': ['ministério da saúde', 'gestor', 'lei nº 8.080', 'gabarito', 'simulado'],
     },
     'sp-aguas-especialista-gestao-ambiental-2026': {
@@ -275,11 +275,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['sp águas', 'recursos hídricos', 'outorga', 'gabarito', 'simulado'],
     },
     'pc-ac-oficial-investigador-2026': {
-        'pages': 1967,
+        'pages': 1962,
         'topics': ['pc-ac', 'oficial investigador', 'acre', 'gabarito', 'simulado'],
     },
     'ministerio-saude-tecnico-analista-2026': {
-        'pages': 1727,
+        'pages': 1717,
         'topics': ['ministério da saúde', 'sus', 'lei nº 8.080', 'gabarito', 'simulado'],
     },
     'sme-sao-joao-de-meriti-professor-ii-mediador-2026': {
@@ -347,7 +347,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['supervisão escolar', 'seduc-ma', 'socioeducativo', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-matematica-2026': {
-        'pages': 1108,
+        'pages': 1102,
         'topics': ['professor de matemática', 'seduc-ma', 'maranhão', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-lingua-portuguesa-2026': {
@@ -448,7 +448,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['informática', 'excel', 'gabarito', 'simulado'],
     },
     'stc-ma-auditor-area-geral-2027': {
-        'pages': 2313,
+        'pages': 2311,
         'topics': ['stc-ma', 'auditoria', 'gabarito', 'simulado', 'responsabilidade fiscal', 'estudo de caso'],
     },
     'sead-ma-assistente-de-administracao-2027': {
