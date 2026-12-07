@@ -1,11 +1,11 @@
 # Apostila PC-AC — Oficial Investigador de Polícia (IDECAN) — PDF + Audiobook
 
-> Apostila PC-AC 2026 Oficial Investigador de Polícia · Polícia Civil do Acre (Idecan) em PDF + audiobook é um material digital de R$ 56,90, em pagamento único, que reúne 1.967 páginas e 2.650 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de oficial investigador de polícia da polícia civil do estado do acre (74 vagas, nível superior em qualquer área), tendo como referência Concurso da Polícia Civil do Estado do Acre (PC-AC) — Edital nº 001/2026 SEAD/PCAC, Idecan: Oficial Investigador de Polícia e a banca Idecan.
+> Apostila PC-AC 2026 Oficial Investigador de Polícia · Polícia Civil do Acre (Idecan) em PDF + audiobook é um material digital de R$ 56,90, em pagamento único, que reúne 1.962 páginas e 2.650 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de oficial investigador de polícia da polícia civil do estado do acre (74 vagas, nível superior em qualquer área), tendo como referência Concurso da Polícia Civil do Estado do Acre (PC-AC) — Edital nº 001/2026 SEAD/PCAC, Idecan: Oficial Investigador de Polícia e a banca Idecan.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pc-ac-oficial-investigador-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pc-ac-oficial-investigador-2026.md
 - **Preço:** R$ 56,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.967 páginas e 2.650 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.962 páginas e 2.650 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos ao cargo de Oficial Investigador de Polícia da Polícia Civil do Estado do Acre (74 vagas, nível superior em qualquer área)
 - **Concurso / referência:** Concurso da Polícia Civil do Estado do Acre (PC-AC) — Edital nº 001/2026 SEAD/PCAC, Idecan: Oficial Investigador de Polícia · Banca Idecan · Pós-edital · edição de 28/11/2026 · Edital nº 001/2026 SEAD/PCAC (Idecan), de 05/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 100 + 2.450 questões comentadas
-2. **Apostila Completa** — 1.967 páginas: Básicos, Jurídicos e Específicos
+2. **Apostila Completa** — 1.962 páginas: Básicos, Jurídicos e Específicos
 3. **Redação Técnica** — Roteiro, critérios e modelos comentados
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.967 páginas, feito pelo Edital nº 001/2026 SEAD/PCAC (Idecan)
+- PDF único com 1.962 páginas, feito pelo Edital nº 001/2026 SEAD/PCAC (Idecan)
 - 2.650 questões comentadas com cinco alternativas, no formato da banca
 - 2 simulados de 100 questões na ordem do edital, com o cálculo da nota (peso 2 nos Específicos)
 - Todos os Específicos: Contabilidade e Análise Financeira, Estatística, Arquivologia, TI, Análise de Dados e Administração
@@ -69,7 +69,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila da PC-AC 2026 para Oficial Investigador?
-R$ 56,90 em pagamento único, com PDF de 1.967 páginas, 2.650 questões comentadas, 2 simulados de 100 questões, lei seca, guia da redação técnica e audiobook em 8 capítulos.
+R$ 56,90 em pagamento único, com PDF de 1.962 páginas, 2.650 questões comentadas, 2 simulados de 100 questões, lei seca, guia da redação técnica e audiobook em 8 capítulos.
 
 ### O que cai na prova de Oficial Investigador da Polícia Civil do Acre?
 São 100 questões de cinco alternativas: 24 de Conhecimentos Básicos (Português, Raciocínio Lógico, Informática e Realidade do Acre) e 16 de Conhecimentos Jurídicos (Constitucional, Administrativo, Penal e Processual Penal e Legislação Institucional), com peso 1, e 60 de Conhecimentos Específicos, com peso 2 (Contabilidade e Análise Financeira, Estatística, Arquivologia, TI e Segurança da Informação, Análise de Dados e Informações e Administração). Há ainda uma redação técnica de 20 a 30 linhas, valendo 40 pontos.

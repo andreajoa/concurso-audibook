@@ -1172,9 +1172,9 @@
     "currency": "brl",
     "priceCents": 4290,
     "stripePriceEnv": "STRIPE_PRICE_STC_MA_AUDITOR_AREA_GERAL_2027",
-    "description": "Apostila digital para Auditor – Área Geral (cargo 31) da Secretaria de Estado de Transparência e Controle (STC) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.313 páginas com 2.549 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 80 questões na distribuição do edital: 30 de Conhecimentos Gerais (peso 1) e 50 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico com estatística, Geografia e História do Maranhão e Noções de Informática com LGPD. Conhecimentos Específicos: Auditoria (tipos, NBASP e ISSAI, Normas Globais do IIA, independência e ceticismo, planejamento, materialidade, amostragem, risco de auditoria, COSO e três linhas, técnicas, evidências, papéis de trabalho, matriz de achados, relatório, monitoramento, auditoria baseada em riscos, fraudes, sobrepreço e superfaturamento); Auditoria Governamental (controle interno e externo, governança, accountability, auditoria de conformidade, operacional e financeira, avaliação, consultoria e apuração, PGMQ e IA-CM); Administração Pública, modelos de administração e Direito Administrativo; Contabilidade Aplicada ao Setor Público (MCASP, PCASP e DCASP); Orçamento, Finanças Públicas e LRF; Licitações e Contratos (Lei nº 14.133/2021); Controle e Responsabilização (Tribunais de Contas, LINDB, improbidade); Transparência, Integridade e Acesso à Informação (LAI, Lei Anticorrupção, Lei nº 13.460/2017); e Avaliação de Políticas Públicas (ciclo, modelo lógico, monitoramento e desenhos de avaliação). Traz o método da Prova Discursiva – Estudo de Caso com cinco casos resolvidos, o caderno de lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, Lei de Improbidade, Lei Anticorrupção e LAI, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Auditor – Área Geral (cargo 31) da Secretaria de Estado de Transparência e Controle (STC) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.311 páginas com 2.549 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 80 questões na distribuição do edital: 30 de Conhecimentos Gerais (peso 1) e 50 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico com estatística, Geografia e História do Maranhão e Noções de Informática com LGPD. Conhecimentos Específicos: Auditoria (tipos, NBASP e ISSAI, Normas Globais do IIA, independência e ceticismo, planejamento, materialidade, amostragem, risco de auditoria, COSO e três linhas, técnicas, evidências, papéis de trabalho, matriz de achados, relatório, monitoramento, auditoria baseada em riscos, fraudes, sobrepreço e superfaturamento); Auditoria Governamental (controle interno e externo, governança, accountability, auditoria de conformidade, operacional e financeira, avaliação, consultoria e apuração, PGMQ e IA-CM); Administração Pública, modelos de administração e Direito Administrativo; Contabilidade Aplicada ao Setor Público (MCASP, PCASP e DCASP); Orçamento, Finanças Públicas e LRF; Licitações e Contratos (Lei nº 14.133/2021); Controle e Responsabilização (Tribunais de Contas, LINDB, improbidade); Transparência, Integridade e Acesso à Informação (LAI, Lei Anticorrupção, Lei nº 13.460/2017); e Avaliação de Políticas Públicas (ciclo, modelo lógico, monitoramento e desenhos de avaliação). Traz o método da Prova Discursiva – Estudo de Caso com cinco casos resolvidos, o caderno de lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, Lei de Improbidade, Lei Anticorrupção e LAI, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 2.313 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 31",
+      "PDF único com 2.311 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 31",
       "2.549 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 80 questões: 30 Gerais + 50 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "Auditoria completa: normas, planejamento, riscos, COSO, evidências, achados e fraudes",
@@ -1256,7 +1256,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Auditor – Área Geral da STC-MA?",
-        "a": "R$ 42,90 em pagamento único, com PDF de 2.313 páginas, 2.549 questões comentadas, 2 simulados de 80 questões, método do Estudo de Caso, lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI) e audiobook em 8 capítulos + resumo."
+        "a": "R$ 42,90 em pagamento único, com PDF de 2.311 páginas, 2.549 questões comentadas, 2 simulados de 80 questões, método do Estudo de Caso, lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI) e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Auditor – Área Geral da STC-MA?",
@@ -1286,7 +1286,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "2.313 páginas: Gerais + todos os Específicos + Estudo de Caso"
+          "detalhe": "2.311 páginas: Gerais + todos os Específicos + Estudo de Caso"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -1311,7 +1311,7 @@
         "inscricoes": "14/12/2026 a 29/01/2027",
         "requisito": "Graduação em Ciências Contábeis, Economia, Direito, TI ou Engenharia Civil e registro profissional",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 2313,
+        "paginas": 2311,
         "questoes": 2549
       },
       "area": "administrativo"
@@ -1958,9 +1958,9 @@
     "currency": "brl",
     "priceCents": 3490,
     "stripePriceEnv": "STRIPE_PRICE_PC_PE_AGENTE_DE_POLICIA_2026",
-    "description": "Apostila digital para Agente de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático. PDF único de 1.680 páginas com 1.834 questões comentadas de cinco alternativas (a prova da PC-PE é de múltipla escolha A a E) e 2 simulados de 60 questões no formato exato da prova: 20 de Noções de Direito e 40 de Conhecimentos Específicos. Noções de Direito completas: Legislação Estadual de Pernambuco (Constituição Estadual, arts. 101 a 105-B; Estatuto do Policial Civil, Lei 6.425/1972; Estatuto do Servidor, Lei 6.123/1968; LC 137/2008 e LC 317/2015), Direito Constitucional, Direito Administrativo, Direito Penal (princípios, aplicação da lei penal, crimes contra a pessoa, o patrimônio, a dignidade sexual e a Administração), legislação penal especial (hediondos, racismo, abuso de autoridade, tortura, ECA, organizações criminosas, crimes de trânsito, Maria da Penha, Lei de Drogas, Lei Henry Borel, crimes ambientais, Estatuto do Desarmamento e Estatuto da Juventude) e Direito Processual Penal (inquérito, provas e cadeia de custódia, prisões, cautelares, fiança, prisão temporária, Juizados e Lei 12.830). Conhecimentos Específicos: Língua Portuguesa com redação oficial, Informática (Windows, Microsoft 365, redes, deep web e dark web, segurança e nuvem), Raciocínio Lógico, Contabilidade Geral e Estatística. Inclui módulo da redação de 30 linhas sobre segurança pública (fórmula de nota do Cebraspe e redações-modelo), lei seca de toda a legislação do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Agente de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático. PDF único de 1.664 páginas com 1.834 questões comentadas de cinco alternativas (a prova da PC-PE é de múltipla escolha A a E) e 2 simulados de 60 questões no formato exato da prova: 20 de Noções de Direito e 40 de Conhecimentos Específicos. Noções de Direito completas: Legislação Estadual de Pernambuco (Constituição Estadual, arts. 101 a 105-B; Estatuto do Policial Civil, Lei 6.425/1972; Estatuto do Servidor, Lei 6.123/1968; LC 137/2008 e LC 317/2015), Direito Constitucional, Direito Administrativo, Direito Penal (princípios, aplicação da lei penal, crimes contra a pessoa, o patrimônio, a dignidade sexual e a Administração), legislação penal especial (hediondos, racismo, abuso de autoridade, tortura, ECA, organizações criminosas, crimes de trânsito, Maria da Penha, Lei de Drogas, Lei Henry Borel, crimes ambientais, Estatuto do Desarmamento e Estatuto da Juventude) e Direito Processual Penal (inquérito, provas e cadeia de custódia, prisões, cautelares, fiança, prisão temporária, Juizados e Lei 12.830). Conhecimentos Específicos: Língua Portuguesa com redação oficial, Informática (Windows, Microsoft 365, redes, deep web e dark web, segurança e nuvem), Raciocínio Lógico, Contabilidade Geral e Estatística. Inclui módulo da redação de 30 linhas sobre segurança pública (fórmula de nota do Cebraspe e redações-modelo), lei seca de toda a legislação do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.680 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe)",
+      "PDF único com 1.664 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe)",
       "1.834 questões comentadas com cinco alternativas, no formato da prova da PC-PE",
       "2 simulados de 60 questões no formato exato da prova (20 de Direito + 40 Específicos)",
       "Legislação de Pernambuco completa: CE-PE, Leis 6.425 e 6.123, LCs 137 e 317",
@@ -2075,7 +2075,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.680 páginas: Noções de Direito + Específicos"
+          "detalhe": "1.664 páginas: Noções de Direito + Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -2100,7 +2100,7 @@
         "inscricoes": "15/10/2026 a 16/12/2026",
         "requisito": "Nível superior + CNH B",
         "url": "https://www.cebraspe.org.br/concursos/pc_pe_26",
-        "paginas": 1680,
+        "paginas": 1664,
         "questoes": 1834
       },
       "area": "seguranca",
@@ -2109,7 +2109,7 @@
         "tag": "POLÍCIA CIVIL DE PERNAMBUCO • EDITAL Nº 1/2026 • CEBRASPE",
         "titulo": "Agente de Polícia",
         "tituloEm": "— PC-PE 2026",
-        "resumo": "Apostila completa para Agente de Polícia da Polícia Civil de Pernambuco: 1.680 páginas, 1.834 questões comentadas de cinco alternativas, dois simulados de 60 questões, lei seca e audiobook em português brasileiro.",
+        "resumo": "Apostila completa para Agente de Polícia da Polícia Civil de Pernambuco: 1.664 páginas, 1.834 questões comentadas de cinco alternativas, dois simulados de 60 questões, lei seca e audiobook em português brasileiro.",
         "conteudo": "Legislação de PE, Constitucional, Administrativo, Penal, Processo Penal, Português, Informática, Raciocínio Lógico, Contabilidade e Estatística",
         "prova": "60 questões A–E + redação; 07/03/2027 (tarde)",
         "numeros": [
@@ -2195,9 +2195,9 @@
     "currency": "brl",
     "priceCents": 5690,
     "stripePriceEnv": "STRIPE_PRICE_PC_AC_OFICIAL_INVESTIGADOR_2026",
-    "description": "Apostila digital para Oficial Investigador de Polícia da Polícia Civil do Acre (PC-AC), feita pelo Edital nº 001/2026 SEAD/PCAC (Idecan, 74 vagas, R$ 6.342,07). PDF único de 1.967 páginas com 2.650 questões comentadas de cinco alternativas, 2 simulados de 100 questões na ordem do edital (24 Básicos, 16 Jurídicos e 60 Específicos com peso 2) e lei seca. Conhecimentos Básicos: Língua Portuguesa (com gêneros digitais e IA), Raciocínio Lógico, Noções de Informática (Windows 11, Linux Ubuntu, Word, Writer, Excel e Calc) e a realidade étnica, social, geográfica, cultural, política e econômica do Acre. Conhecimentos Jurídicos: Direito Constitucional (com o art. 144 e a Constituição do Acre), Direito Administrativo e improbidade, Direito Penal e Processual Penal (fé pública, crimes contra a administração, tortura, abuso de autoridade, identificação criminal, inquérito, provas, cadeia de custódia e prisões) e Legislação Institucional (Lei nº 14.735/2023, LC nº 129/2004 e PCCR). Todos os Conhecimentos Específicos: Contabilidade Geral e Análise Financeira (extratos, PIX, TED e movimentações atípicas), Estatística, Arquivologia, Tecnologia e Segurança da Informação, Análise de Dados e Informações (vínculos, linha do tempo, registros de comunicação e análise geográfica) e Noções de Administração. Inclui guia da redação técnica com modelos comentados e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Oficial Investigador de Polícia da Polícia Civil do Acre (PC-AC), feita pelo Edital nº 001/2026 SEAD/PCAC (Idecan, 74 vagas, R$ 6.342,07). PDF único de 1.962 páginas com 2.650 questões comentadas de cinco alternativas, 2 simulados de 100 questões na ordem do edital (24 Básicos, 16 Jurídicos e 60 Específicos com peso 2) e lei seca. Conhecimentos Básicos: Língua Portuguesa (com gêneros digitais e IA), Raciocínio Lógico, Noções de Informática (Windows 11, Linux Ubuntu, Word, Writer, Excel e Calc) e a realidade étnica, social, geográfica, cultural, política e econômica do Acre. Conhecimentos Jurídicos: Direito Constitucional (com o art. 144 e a Constituição do Acre), Direito Administrativo e improbidade, Direito Penal e Processual Penal (fé pública, crimes contra a administração, tortura, abuso de autoridade, identificação criminal, inquérito, provas, cadeia de custódia e prisões) e Legislação Institucional (Lei nº 14.735/2023, LC nº 129/2004 e PCCR). Todos os Conhecimentos Específicos: Contabilidade Geral e Análise Financeira (extratos, PIX, TED e movimentações atípicas), Estatística, Arquivologia, Tecnologia e Segurança da Informação, Análise de Dados e Informações (vínculos, linha do tempo, registros de comunicação e análise geográfica) e Noções de Administração. Inclui guia da redação técnica com modelos comentados e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.967 páginas, feito pelo Edital nº 001/2026 SEAD/PCAC (Idecan)",
+      "PDF único com 1.962 páginas, feito pelo Edital nº 001/2026 SEAD/PCAC (Idecan)",
       "2.650 questões comentadas com cinco alternativas, no formato da banca",
       "2 simulados de 100 questões na ordem do edital, com o cálculo da nota (peso 2 nos Específicos)",
       "Todos os Específicos: Contabilidade e Análise Financeira, Estatística, Arquivologia, TI, Análise de Dados e Administração",
@@ -2272,7 +2272,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila da PC-AC 2026 para Oficial Investigador?",
-        "a": "R$ 56,90 em pagamento único, com PDF de 1.967 páginas, 2.650 questões comentadas, 2 simulados de 100 questões, lei seca, guia da redação técnica e audiobook em 8 capítulos."
+        "a": "R$ 56,90 em pagamento único, com PDF de 1.962 páginas, 2.650 questões comentadas, 2 simulados de 100 questões, lei seca, guia da redação técnica e audiobook em 8 capítulos."
       },
       {
         "q": "O que cai na prova de Oficial Investigador da Polícia Civil do Acre?",
@@ -2302,7 +2302,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.967 páginas: Básicos, Jurídicos e Específicos"
+          "detalhe": "1.962 páginas: Básicos, Jurídicos e Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -2327,7 +2327,7 @@
         "inscricoes": "11/11/2026 a 14/12/2026",
         "requisito": "Nível superior em qualquer área + CNH categoria AB",
         "url": "https://www.idecan.org.br/",
-        "paginas": 1967,
+        "paginas": 1962,
         "questoes": 2650
       },
       "area": "seguranca"
@@ -2688,9 +2688,9 @@
     "currency": "brl",
     "priceCents": 4790,
     "stripePriceEnv": "STRIPE_PRICE_POLICIA_PENAL_PE_2026",
-    "description": "Apostila digital para Policial Penal de Pernambuco (SEAP-PE), feita pelo Edital nº 1 – SAD/SEAP-PE/2026 do Cebraspe, item por item do conteúdo programático. PDF único de 1.800 páginas com 1.563 questões comentadas de cinco alternativas (a prova é de múltipla escolha A a E) e 2 simulados de 60 questões no formato exato da prova: 20 de Conhecimentos Gerais e 40 de Conhecimentos Específicos. Conhecimentos Gerais: Língua Portuguesa, Ética no Serviço Público (Código de Ética dos Agentes Públicos de PE, Decreto 46.852/2018, e processo disciplinar), Legislação Estadual (Código Penitenciário de Pernambuco, Lei 15.755/2016; LCs 106/2007, 150/2009, 422/2019 e 478/2022; Constituição de Pernambuco com a EC 53/2020; Estatuto do Servidor, Lei 6.123/1968) e Noções de Informática com LGPD. Conhecimentos Específicos: Direito Administrativo, Direito Constitucional, Direito Penal, Direito Processual Penal, legislação especial (drogas, hediondos, tortura, abuso de autoridade, organizações criminosas, Lei Antifacção 15.358/2026, lavagem de dinheiro, interceptação telefônica, Estatuto do Desarmamento, Maria da Penha, ECA, Pessoa Idosa, crimes ambientais, de trânsito e eleitorais), Execução Penal (LEP com as mudanças de 2024 a 2026, presídios federais, Lei 11.671/2008 e resoluções do CNPCP) e Noções de Direitos Humanos. Inclui módulo da prova discursiva (fórmula de nota do Cebraspe e textos-modelo), lei seca de toda a legislação do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Policial Penal de Pernambuco (SEAP-PE), feita pelo Edital nº 1 – SAD/SEAP-PE/2026 do Cebraspe, item por item do conteúdo programático. PDF único de 1.786 páginas com 1.563 questões comentadas de cinco alternativas (a prova é de múltipla escolha A a E) e 2 simulados de 60 questões no formato exato da prova: 20 de Conhecimentos Gerais e 40 de Conhecimentos Específicos. Conhecimentos Gerais: Língua Portuguesa, Ética no Serviço Público (Código de Ética dos Agentes Públicos de PE, Decreto 46.852/2018, e processo disciplinar), Legislação Estadual (Código Penitenciário de Pernambuco, Lei 15.755/2016; LCs 106/2007, 150/2009, 422/2019 e 478/2022; Constituição de Pernambuco com a EC 53/2020; Estatuto do Servidor, Lei 6.123/1968) e Noções de Informática com LGPD. Conhecimentos Específicos: Direito Administrativo, Direito Constitucional, Direito Penal, Direito Processual Penal, legislação especial (drogas, hediondos, tortura, abuso de autoridade, organizações criminosas, Lei Antifacção 15.358/2026, lavagem de dinheiro, interceptação telefônica, Estatuto do Desarmamento, Maria da Penha, ECA, Pessoa Idosa, crimes ambientais, de trânsito e eleitorais), Execução Penal (LEP com as mudanças de 2024 a 2026, presídios federais, Lei 11.671/2008 e resoluções do CNPCP) e Noções de Direitos Humanos. Inclui módulo da prova discursiva (fórmula de nota do Cebraspe e textos-modelo), lei seca de toda a legislação do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.800 páginas, feito pelo Edital nº 1 – SAD/SEAP-PE/2026 (Cebraspe)",
+      "PDF único com 1.786 páginas, feito pelo Edital nº 1 – SAD/SEAP-PE/2026 (Cebraspe)",
       "1.563 questões comentadas com cinco alternativas, no formato da prova",
       "2 simulados de 60 questões no formato exato da prova (20 Gerais + 40 Específicos)",
       "Execução Penal completa: LEP atualizada, RDD, remição, progressão e presídios federais",
@@ -2805,7 +2805,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.800 páginas: Conhecimentos Gerais + Específicos"
+          "detalhe": "1.786 páginas: Conhecimentos Gerais + Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -2830,7 +2830,7 @@
         "inscricoes": "12/11/2026 a 04/01/2027",
         "requisito": "Nível superior + CNH B",
         "url": "https://www.cebraspe.org.br/concursos/seap_pe_26",
-        "paginas": 1800,
+        "paginas": 1786,
         "questoes": 1563
       },
       "area": "seguranca"
@@ -7911,9 +7911,9 @@
     "currency": "brl",
     "priceCents": 7790,
     "stripePriceEnv": "STRIPE_PRICE_DPDF_ANALISTA_DIREITO_2027",
-    "description": "Apostila digital para Analista de Apoio à Assistência Judiciária — Direito e Legislação (cargo 1) da Defensoria Pública do Distrito Federal (DPDF), feita pelo Edital nº 1-DPDF, de 26/10/2026, do Instituto ACCESS, item por item do conteúdo programático. PDF de 4.189 páginas com 3.909 questões comentadas de múltipla escolha (A a E, no formato da prova) e 2 simulados de 70 questões na distribuição exata do edital: 21 de Conhecimentos Básicos (peso 1) e 49 de Conhecimentos Específicos (peso 2). Básicos: Língua Portuguesa, Lei Orgânica do Distrito Federal e Lei Complementar distrital nº 828/2010 (Defensoria Pública do DF), Lei Complementar nº 840/2011 (regime jurídico dos servidores do DF), conhecimentos sobre o Distrito Federal e a RIDE, Plano Distrital de Política para Mulheres e Lei distrital nº 7.462/2024, Lei Maria da Penha, Noções de Informática (com LGPD e processo eletrônico) e Noções de Primeiros Socorros. Específicos: Direito Constitucional (controle de constitucionalidade, processo legislativo na LODF e Defensoria Pública), Direito Administrativo, Direito Civil, Direito Processual Civil (gratuidade da justiça e prerrogativas da Defensoria), Direito Penal, Direito Processual Penal (juiz das garantias, audiência de custódia e ANPP), Direito da Criança e do Adolescente, Direito do Consumidor (com superendividamento), Direitos Difusos e Coletivos (ação civil pública, ação popular e coisa julgada coletiva), Direitos Humanos (sistemas global e interamericano) e Normas Institucionais da Defensoria Pública e da DPDF (LC 80/1994, Lei distrital nº 4.516/2010 e resoluções do Conselho Superior, inclusive a Resolução nº 271/2023, sobre a comprovação da necessidade). Inclui a prova discursiva (dissertação de 30 linhas e 3 questões de 20 linhas) com respostas-modelo, a lei seca das normas do edital em texto vigente e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Apoio à Assistência Judiciária — Direito e Legislação (cargo 1) da Defensoria Pública do Distrito Federal (DPDF), feita pelo Edital nº 1-DPDF, de 26/10/2026, do Instituto ACCESS, item por item do conteúdo programático. PDF de 4.187 páginas com 3.909 questões comentadas de múltipla escolha (A a E, no formato da prova) e 2 simulados de 70 questões na distribuição exata do edital: 21 de Conhecimentos Básicos (peso 1) e 49 de Conhecimentos Específicos (peso 2). Básicos: Língua Portuguesa, Lei Orgânica do Distrito Federal e Lei Complementar distrital nº 828/2010 (Defensoria Pública do DF), Lei Complementar nº 840/2011 (regime jurídico dos servidores do DF), conhecimentos sobre o Distrito Federal e a RIDE, Plano Distrital de Política para Mulheres e Lei distrital nº 7.462/2024, Lei Maria da Penha, Noções de Informática (com LGPD e processo eletrônico) e Noções de Primeiros Socorros. Específicos: Direito Constitucional (controle de constitucionalidade, processo legislativo na LODF e Defensoria Pública), Direito Administrativo, Direito Civil, Direito Processual Civil (gratuidade da justiça e prerrogativas da Defensoria), Direito Penal, Direito Processual Penal (juiz das garantias, audiência de custódia e ANPP), Direito da Criança e do Adolescente, Direito do Consumidor (com superendividamento), Direitos Difusos e Coletivos (ação civil pública, ação popular e coisa julgada coletiva), Direitos Humanos (sistemas global e interamericano) e Normas Institucionais da Defensoria Pública e da DPDF (LC 80/1994, Lei distrital nº 4.516/2010 e resoluções do Conselho Superior, inclusive a Resolução nº 271/2023, sobre a comprovação da necessidade). Inclui a prova discursiva (dissertação de 30 linhas e 3 questões de 20 linhas) com respostas-modelo, a lei seca das normas do edital em texto vigente e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 4.189 páginas, feito pelo Edital nº 1-DPDF (Instituto ACCESS)",
+      "PDF único com 4.187 páginas, feito pelo Edital nº 1-DPDF (Instituto ACCESS)",
       "3.909 questões comentadas de múltipla escolha (A a E), no formato da prova",
       "2 simulados de 70 questões (21 Básicos com peso 1 + 49 Específicos com peso 2)",
       "LODF, LC distrital nº 828/2010 e LC nº 840/2011 em texto vigente, conferido no SINJ-DF",
@@ -8049,7 +8049,7 @@
         "inscricoes": "03/12/2026 a 07/01/2027",
         "requisito": "Graduação em Direito (sem exigência de OAB)",
         "url": "https://concursos.access.org.br/informacoes/172/",
-        "paginas": 4189,
+        "paginas": 4187,
         "questoes": 3909
       },
       "area": "administrativo"
@@ -13438,9 +13438,9 @@
     "currency": "brl",
     "priceCents": 3490,
     "stripePriceEnv": "STRIPE_PRICE_SEDUC_MA_PROFESSOR_MAT_2026",
-    "description": "Apostila digital para Professor de Matemática da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 23, 277 vagas). PDF único de 1.108 páginas com 2.056 questões comentadas de cinco alternativas no estilo FCC, entre elas 320 questões calculadas com distratores construídos a partir de erros típicos, e 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos), com o cálculo da nota pelos pesos do edital. Conhecimentos Gerais do cargo 23: Língua Portuguesa (interpretação, redação oficial, ortografia, crase, concordância, regência, pontuação e vozes verbais), Geografia e História do Maranhão e Noções de Informática (Windows, Office e Google Workspace, Teams, Zoom e Meet, segurança, nuvem, IA generativa com Copilot e Gemini, LGPD e governo digital). Conhecimentos Específicos completos: números, divisibilidade e fatoração; proporcionalidade e regra de três composta; PA e PG; matemática financeira com juros simples e compostos; medidas; funções afim, quadrática, exponencial, logarítmica e trigonométricas; polinômios e relações de Girard; sistemas lineares e matrizes; contagem; probabilidade condicional e geométrica; estatística com desvio médio, variância e desvio padrão; geometria plana e espacial, Tales, semelhança, leis dos senos e dos cossenos; geometria analítica (distâncias, retas, circunferência); e didática da matemática (história da matemática, resolução de problemas, modelagem, etnomatemática, tecnologia, material concreto, avaliação e interdisciplinaridade). Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Professor de Matemática da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 23, 277 vagas). PDF único de 1.102 páginas com 2.056 questões comentadas de cinco alternativas no estilo FCC, entre elas 320 questões calculadas com distratores construídos a partir de erros típicos, e 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos), com o cálculo da nota pelos pesos do edital. Conhecimentos Gerais do cargo 23: Língua Portuguesa (interpretação, redação oficial, ortografia, crase, concordância, regência, pontuação e vozes verbais), Geografia e História do Maranhão e Noções de Informática (Windows, Office e Google Workspace, Teams, Zoom e Meet, segurança, nuvem, IA generativa com Copilot e Gemini, LGPD e governo digital). Conhecimentos Específicos completos: números, divisibilidade e fatoração; proporcionalidade e regra de três composta; PA e PG; matemática financeira com juros simples e compostos; medidas; funções afim, quadrática, exponencial, logarítmica e trigonométricas; polinômios e relações de Girard; sistemas lineares e matrizes; contagem; probabilidade condicional e geométrica; estatística com desvio médio, variância e desvio padrão; geometria plana e espacial, Tales, semelhança, leis dos senos e dos cossenos; geometria analítica (distâncias, retas, circunferência); e didática da matemática (história da matemática, resolução de problemas, modelagem, etnomatemática, tecnologia, material concreto, avaliação e interdisciplinaridade). Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.108 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 23",
+      "PDF único com 1.102 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 23",
       "2.056 questões comentadas com cinco alternativas, no estilo FCC",
       "320 questões calculadas, com distratores de erros típicos",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
@@ -13519,7 +13519,7 @@
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Concurso Unificado MA 2026 Matemática em PDF | Trilha Aprova",
-    "seoDescription": "Comprar apostila Concurso Unificado MA 2026 SEDUC-MA Professor de Matemática em PDF (FCC): 1.108 páginas, 2.056 questões, redação e audiobook.",
+    "seoDescription": "Comprar apostila Concurso Unificado MA 2026 SEDUC-MA Professor de Matemática em PDF (FCC): 1.102 páginas, 2.056 questões, redação e audiobook.",
     "storefront": {
       "badge": "CONCURSO UNIFICADO MA • SEDUC • PROFESSOR DE MATEMÁTICA • FCC",
       "cover3d": "/assets/capa-seduc-ma-professor-matematica-2026-completa-3d.webp",
@@ -13529,7 +13529,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.108 páginas: Gerais + todos os Específicos"
+          "detalhe": "1.102 páginas: Gerais + todos os Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -13554,7 +13554,7 @@
         "inscricoes": "14/12/2026 a 29/01/2027",
         "requisito": "Licenciatura em Matemática (ou em Ciências com habilitação em Matemática)",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 1108,
+        "paginas": 1102,
         "questoes": 2056
       },
       "area": "educacao"
@@ -13568,7 +13568,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Professor de Matemática da SEDUC-MA?",
-        "a": "R$ 34,90 em pagamento único, com PDF de 1.108 páginas, 2.056 questões comentadas (320 calculadas), 2 simulados de 50 questões, curso de redação FCC e audiobook em 8 capítulos."
+        "a": "R$ 34,90 em pagamento único, com PDF de 1.102 páginas, 2.056 questões comentadas (320 calculadas), 2 simulados de 50 questões, curso de redação FCC e audiobook em 8 capítulos."
       },
       {
         "q": "O que cai na prova de Professor de Matemática do Concurso Unificado MA?",
@@ -15916,9 +15916,9 @@
     "currency": "brl",
     "priceCents": 2690,
     "stripePriceEnv": "STRIPE_PRICE_MINISTERIO_SAUDE_TECNICO_ANALISTA_2026",
-    "description": "Apostila digital para o Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde), Edital nº 1/2026, organizado pelo Instituto Avalia: os perfis 401 (Técnico Administrativo), 402 (Analista de Dados e Controle de Qualidade), 403 (Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde), 404 (Analista Técnico em Edificações) e 405 (Analista Técnico em Equipamentos) fazem a mesma prova de 40 questões, e esta apostila cobre todos. PDF único de 1.727 páginas com 1.737 questões comentadas de cinco alternativas, 2 simulados de 40 questões na ordem do edital (Português, Direito Administrativo, Direito Constitucional, Raciocínio Lógico e 20 de Legislação Federal do SUS) e lei seca completa. Legislação Federal do SUS, que vale metade da prova, conferida no texto vigente: Lei nº 8.080/1990 (com as mudanças de 2024 a 2026: atenção humanizada, Complexo Econômico-Industrial da Saúde, Conitec, imunoterapia e tempo de espera), Lei nº 8.142/1990, Decreto nº 7.508/2011, Decreto nº 1.232/1994 e Lei Complementar nº 141/2012 (com as LCs nº 209/2024, 227/2026 e 234/2026). Direito Constitucional com os arts. 196 a 200 e as emendas de 2024 a 2026 (EC 140/2026 dos agentes comunitários de saúde, EC 141/2026 da jornada de 40 horas e EC 138/2025). Direito Administrativo com a Lei nº 14.133/2021 e os valores de 2026, Lei nº 13.460/2017, Decreto nº 9.094/2017, Lei nº 8.745/1993 com a Lei nº 15.367/2026 e Lei nº 8.112/1990. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para o Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde), Edital nº 1/2026, organizado pelo Instituto Avalia: os perfis 401 (Técnico Administrativo), 402 (Analista de Dados e Controle de Qualidade), 403 (Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde), 404 (Analista Técnico em Edificações) e 405 (Analista Técnico em Equipamentos) fazem a mesma prova de 40 questões, e esta apostila cobre todos. PDF único de 1.717 páginas com 1.737 questões comentadas de cinco alternativas, 2 simulados de 40 questões na ordem do edital (Português, Direito Administrativo, Direito Constitucional, Raciocínio Lógico e 20 de Legislação Federal do SUS) e lei seca completa. Legislação Federal do SUS, que vale metade da prova, conferida no texto vigente: Lei nº 8.080/1990 (com as mudanças de 2024 a 2026: atenção humanizada, Complexo Econômico-Industrial da Saúde, Conitec, imunoterapia e tempo de espera), Lei nº 8.142/1990, Decreto nº 7.508/2011, Decreto nº 1.232/1994 e Lei Complementar nº 141/2012 (com as LCs nº 209/2024, 227/2026 e 234/2026). Direito Constitucional com os arts. 196 a 200 e as emendas de 2024 a 2026 (EC 140/2026 dos agentes comunitários de saúde, EC 141/2026 da jornada de 40 horas e EC 138/2025). Direito Administrativo com a Lei nº 14.133/2021 e os valores de 2026, Lei nº 13.460/2017, Decreto nº 9.094/2017, Lei nº 8.745/1993 com a Lei nº 15.367/2026 e Lei nº 8.112/1990. Inclui audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.727 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia)",
+      "PDF único com 1.717 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia)",
       "Serve para os 5 perfis com a mesma prova: Técnico Administrativo e Analistas 402 a 405",
       "1.737 questões comentadas com cinco alternativas, no formato da banca",
       "2 simulados de 40 questões na ordem do edital, com o cálculo da nota (2 pontos por acerto)",
@@ -15993,7 +15993,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila do Ministério da Saúde 2026 para Técnico e Analista?",
-        "a": "R$ 26,90 em pagamento único, com PDF de 1.727 páginas, 1.737 questões comentadas, 2 simulados de 40 questões, lei seca completa e audiobook em 8 capítulos."
+        "a": "R$ 26,90 em pagamento único, com PDF de 1.717 páginas, 1.737 questões comentadas, 2 simulados de 40 questões, lei seca completa e audiobook em 8 capítulos."
       },
       {
         "q": "A apostila serve para Analista de Requisitos, Analista de Dados, Edificações e Equipamentos?",
@@ -16023,7 +16023,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.727 páginas: Gerais + toda a Legislação do SUS"
+          "detalhe": "1.717 páginas: Gerais + toda a Legislação do SUS"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -16048,7 +16048,7 @@
         "inscricoes": "12/11/2026 a 14/12/2026",
         "requisito": "Nível superior (área conforme o perfil)",
         "url": "https://www.avalia.org.br/concursos/644",
-        "paginas": 1727,
+        "paginas": 1717,
         "questoes": 1737
       },
       "area": "saude"
@@ -16081,9 +16081,9 @@
     "currency": "brl",
     "priceCents": 3490,
     "stripePriceEnv": "STRIPE_PRICE_MINISTERIO_SAUDE_GESTOR_2026",
-    "description": "Apostila digital para o perfil 406 – Gestor do Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde), Edital nº 1/2026, Instituto Avalia: prova de 50 questões com pesos diferentes por disciplina. PDF único de 2.134 páginas com 2.117 questões comentadas de cinco alternativas, 2 simulados de 50 questões na ordem e com os pesos da Tabela 10.2 do edital e lei seca completa. Conhecimentos Gerais: Língua Portuguesa, Raciocínio Lógico, Direito Constitucional (com os arts. 196 a 200 e as emendas de 2024 a 2026) e Direito Administrativo (Lei 14.133 com os valores de 2026, Lei 13.460, Decreto 9.094, Lei 8.745 com a Lei 15.367/2026 e Lei 8.112). Legislação Federal do SUS no texto vigente: Lei 8.080, Lei 8.142, Decreto 7.508, Decreto 1.232 e LC 141. Específicos do Gestor: Administração Pública Federal (arts. 37 a 41 da Constituição e Decreto-Lei nº 200/1967), Finanças Públicas (funções econômicas do Estado, tributação, financiamento das políticas públicas, PPA, LDO e LOA, federalismo fiscal com a reforma tributária e Lei de Responsabilidade Fiscal) e Políticas Públicas de saúde (história do SUS, estrutura, financiamento e critérios de alocação, determinantes da demanda, modelos assistenciais e análise de políticas). Inclui audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para o perfil 406 – Gestor do Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde), Edital nº 1/2026, Instituto Avalia: prova de 50 questões com pesos diferentes por disciplina. PDF único de 2.124 páginas com 2.117 questões comentadas de cinco alternativas, 2 simulados de 50 questões na ordem e com os pesos da Tabela 10.2 do edital e lei seca completa. Conhecimentos Gerais: Língua Portuguesa, Raciocínio Lógico, Direito Constitucional (com os arts. 196 a 200 e as emendas de 2024 a 2026) e Direito Administrativo (Lei 14.133 com os valores de 2026, Lei 13.460, Decreto 9.094, Lei 8.745 com a Lei 15.367/2026 e Lei 8.112). Legislação Federal do SUS no texto vigente: Lei 8.080, Lei 8.142, Decreto 7.508, Decreto 1.232 e LC 141. Específicos do Gestor: Administração Pública Federal (arts. 37 a 41 da Constituição e Decreto-Lei nº 200/1967), Finanças Públicas (funções econômicas do Estado, tributação, financiamento das políticas públicas, PPA, LDO e LOA, federalismo fiscal com a reforma tributária e Lei de Responsabilidade Fiscal) e Políticas Públicas de saúde (história do SUS, estrutura, financiamento e critérios de alocação, determinantes da demanda, modelos assistenciais e análise de políticas). Inclui audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 2.134 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia), perfil 406",
+      "PDF único com 2.124 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia), perfil 406",
       "2.117 questões comentadas com cinco alternativas, no formato da banca",
       "2 simulados de 50 questões com a ordem e os pesos da Tabela 10.2 do edital",
       "Administração Pública Federal: arts. 37 a 41 da CF e Decreto-Lei nº 200/1967",
@@ -16158,7 +16158,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila do Ministério da Saúde 2026 para Gestor?",
-        "a": "R$ 34,90 em pagamento único, com PDF de 2.134 páginas, 2.117 questões comentadas, 2 simulados de 50 questões, lei seca completa e audiobook em 8 capítulos."
+        "a": "R$ 34,90 em pagamento único, com PDF de 2.124 páginas, 2.117 questões comentadas, 2 simulados de 50 questões, lei seca completa e audiobook em 8 capítulos."
       },
       {
         "q": "O que cai na prova de Gestor do Ministério da Saúde (FNS)?",
@@ -16188,7 +16188,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "2.134 páginas: Gerais + SUS + específicos do Gestor"
+          "detalhe": "2.124 páginas: Gerais + SUS + específicos do Gestor"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -16213,7 +16213,7 @@
         "inscricoes": "12/11/2026 a 14/12/2026",
         "requisito": "Nível superior em Administração, Contábeis, Economia, Gestão Pública, Direito ou área da saúde",
         "url": "https://www.avalia.org.br/concursos/644",
-        "paginas": 2134,
+        "paginas": 2124,
         "questoes": 2117
       },
       "area": "saude"

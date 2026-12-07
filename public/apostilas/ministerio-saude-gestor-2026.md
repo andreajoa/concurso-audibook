@@ -1,11 +1,11 @@
 # Apostila Ministério da Saúde — Gestor (FNS) (Instituto Avalia) — PDF + Audiobook
 
-> Apostila Ministério da Saúde 2026 Gestor · Processo Seletivo FNS (Instituto Avalia) em PDF + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 2.134 páginas e 2.117 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao perfil 406 – gestor do ministério da saúde – fundo nacional de saúde (vagas em brasília, subsídio de r$ 10.354,29), tendo como referência Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor e a banca Instituto Avalia.
+> Apostila Ministério da Saúde 2026 Gestor · Processo Seletivo FNS (Instituto Avalia) em PDF + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 2.124 páginas e 2.117 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao perfil 406 – gestor do ministério da saúde – fundo nacional de saúde (vagas em brasília, subsídio de r$ 10.354,29), tendo como referência Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor e a banca Instituto Avalia.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/ministerio-saude-gestor-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/ministerio-saude-gestor-2026.md
 - **Preço:** R$ 34,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 2.134 páginas e 2.117 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 2.124 páginas e 2.117 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29)
 - **Concurso / referência:** Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor · Banca Instituto Avalia · Pós-edital · edição de 28/11/2026 · Edital nº 1, de 11/11/2026 (Instituto Avalia)
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 50 + 2.017 questões comentadas
-2. **Apostila Completa** — 2.134 páginas: Gerais + SUS + específicos do Gestor
+2. **Apostila Completa** — 2.124 páginas: Gerais + SUS + específicos do Gestor
 3. **Lei Seca Atualizada** — SUS, Constituição, DL 200 e LRF
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 2.134 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia), perfil 406
+- PDF único com 2.124 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia), perfil 406
 - 2.117 questões comentadas com cinco alternativas, no formato da banca
 - 2 simulados de 50 questões com a ordem e os pesos da Tabela 10.2 do edital
 - Administração Pública Federal: arts. 37 a 41 da CF e Decreto-Lei nº 200/1967
@@ -69,7 +69,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila do Ministério da Saúde 2026 para Gestor?
-R$ 34,90 em pagamento único, com PDF de 2.134 páginas, 2.117 questões comentadas, 2 simulados de 50 questões, lei seca completa e audiobook em 8 capítulos.
+R$ 34,90 em pagamento único, com PDF de 2.124 páginas, 2.117 questões comentadas, 2 simulados de 50 questões, lei seca completa e audiobook em 8 capítulos.
 
 ### O que cai na prova de Gestor do Ministério da Saúde (FNS)?
 São 50 questões de cinco alternativas: Língua Portuguesa (5, peso 2), Direito Administrativo (5, peso 1,5), Direito Constitucional (5, peso 1,5), Raciocínio Lógico (5, peso 1), Legislação Federal do SUS (10, peso 1,5), Administração Pública Federal (10, peso 1,5), Finanças Públicas (5, peso 2) e Políticas Públicas (5, peso 2), somando 80 pontos. É eliminado quem fizer menos de 40 pontos ou zerar alguma área.
