@@ -3,6 +3,9 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const catalog = require('../products/catalog.json');
+const { sellable } = require('../lib/exam-watch');
+// Mesma data do build: produto com prova já realizada sai da vitrine e não tem página gerada.
+const NOW = process.env.SITE_UPDATED ? new Date(process.env.SITE_UPDATED + 'T12:00:00Z') : new Date();
 const ORIGIN = 'https://www.concursotrilhaaprova.online';
 const ROOT = path.resolve(__dirname, '..', 'public');
 
@@ -31,7 +34,7 @@ test('home social preview shows brand logo, not any product cover', () => {
 });
 
 test('each apostila has a distinct absolute, JPG social preview', () => {
-  const products = Object.values(catalog).filter(p => p.active && p.kind !== 'simulados');
+  const products = Object.values(catalog).filter(p => p.active && p.kind !== 'simulados' && sellable(p, NOW));
   assert.ok(products.length > 0);
   for (const product of products) {
     checkPage(`apostilas/${product.slug}.html`, `${ORIGIN}/assets/social/${product.slug}.jpg`);

@@ -7064,6 +7064,172 @@
       "downsell": []
     }
   },
+  "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027": {
+    "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 5: Analista de Apoio à Assistência Judiciária — Informática — Redes",
+    "examBoard": "Instituto ACCESS",
+    "category": "Concursos públicos",
+    "name": "Apostila DPDF 2027 Analista de Apoio à Assistência Judiciária — Informática — Redes (Instituto ACCESS) + audiobook",
+    "shortName": "DPDF Analista Informática Redes",
+    "edition": "Pós-edital · edição de 06/12/2026 · Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Informática, área Redes, da Defensoria Pública do Distrito Federal, graduados em Tecnologia da Informação ou com especialização em TI, em Brasília/DF",
+    "currency": "brl",
+    "priceCents": 6790,
+    "stripePriceEnv": "STRIPE_PRICE_DPDF_ANALISTA_REDES_2027",
+    "description": "Apostila digital para Analista de Apoio à Assistência Judiciária — Informática — Redes (cargo 5) da Defensoria Pública do Distrito Federal (DPDF), feita pelo Edital nº 1-DPDF, de 26/10/2026, do Instituto ACCESS, item por item do conteúdo programático. PDF de 2.362 páginas com 2.479 questões comentadas de múltipla escolha (A a E, no formato da prova) e 2 simulados de 70 questões na distribuição exata do edital: 21 de Conhecimentos Básicos (peso 1) e 49 de Conhecimentos Específicos (peso 2). Básicos: Língua Portuguesa, Lei Orgânica do Distrito Federal e Lei Complementar distrital nº 828/2010 (Defensoria Pública do DF), Lei Complementar nº 840/2011 (regime jurídico dos servidores do DF), conhecimentos sobre o Distrito Federal e a RIDE, Plano Distrital de Política para Mulheres e Lei distrital nº 7.462/2024, Lei Maria da Penha, Noções de Informática e Noções de Primeiros Socorros. Específicos: Redes de Computadores (modelos OSI e TCP/IP, endereçamento IPv4 e cálculo de sub-redes com exemplos resolvidos, IPv6, NAT, DNS, DHCP, roteamento estático e dinâmico, OSPF e BGP, VLAN, STP, Wi-Fi, VPN e 802.1X), Sistemas Operacionais e Serviços (Linux e Windows Server, permissões, systemd, Active Directory, LDAP, GPO, Kerberos, servidores web, proxy reverso, Bash, PowerShell e Python), Hardware e Infraestrutura (servidores, redundância, data center, Tiers, energia, climatização e cabeamento estruturado), Armazenamento e Backup (DAS, NAS, SAN, iSCSI, RAID, snapshots, replicação, backup, RPO e RTO), Virtualização e Nuvem (hipervisores, alta disponibilidade, Docker, Kubernetes, IaaS, PaaS, SaaS e nuvem híbrida), Segurança da Informação (PKI, firewalls, IDS/IPS, hardening, gestão de vulnerabilidades, malware, resposta a incidentes e ISO/IEC 27001 e 27002), Monitoramento e Continuidade (SNMP, Syslog, Zabbix, Prometheus, infraestrutura como código, clusters, failover e continuidade de negócios), Bancos de Dados (arquitetura de SGBDs, instalação, conectividade, segurança, backup e recuperação), Gestão e Governança de TI (COBIT 2019, ITIL 4, PDTIC, LAI, Lei distrital nº 4.990/2012 e LGPD) e Fiscalização de Contratos de TI (Lei nº 14.133/2021, IN SGD/ME nº 94/2022, IN SEGES/ME nº 65/2021, níveis de serviço e glosas). Inclui a prova discursiva (dissertação de 30 linhas e 3 questões técnicas de 20 linhas) com respostas-modelo de Redes e Infraestrutura, a lei seca das normas do edital em texto vigente (LAI, Lei distrital nº 4.990/2012, LGPD, Lei nº 14.133/2021, IN SGD/ME nº 94/2022 e IN SEGES/ME nº 65/2021, além de LODF, LC nº 828/2010 e LC nº 840/2011) e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.362 páginas, feito pelo Edital nº 1-DPDF (Instituto ACCESS)",
+      "2.479 questões comentadas de múltipla escolha (A a E), no formato da prova",
+      "2 simulados de 70 questões (21 Básicos com peso 1 + 49 Específicos com peso 2)",
+      "TCP/IP, sub-redes com exemplos resolvidos, IPv6, roteamento, VLAN, Wi-Fi e VPN",
+      "Linux, Windows Server, Active Directory, DNS, DHCP, Bash e PowerShell",
+      "Data center, SAN, NAS, RAID, backup, RPO e RTO",
+      "Virtualização, Docker, Kubernetes e computação em nuvem",
+      "Firewalls, IDS/IPS, PKI, hardening, SNMP, Syslog e infraestrutura como código",
+      "LODF, LC distrital nº 828/2010 e LC nº 840/2011 em texto vigente, conferido no SINJ-DF",
+      "Discursiva com respostas-modelo, lei seca e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/images/capa.png",
+      "pdfKey": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_DPDF_Analista_Informatica_Redes.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - DPDF Analista Informática Redes (revisão da véspera)",
+        "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_DPDF_Analista_Informatica_Redes.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto ACCESS e a Língua Portuguesa",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "LODF, LC distrital nº 828/2010, LC nº 840/2011, o DF, a RIDE e a Política para Mulheres",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/audio/pt-br-v1/02-lodf-lc828-lc840-e-df.mp3",
+          "downloadName": "02-lodf-lc828-lc840-e-df.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Lei Maria da Penha, noções de informática e primeiros socorros",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/audio/pt-br-v1/03-maria-penha-informatica-e-socorros.mp3",
+          "downloadName": "03-maria-penha-informatica-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Redes de computadores (TCP/IP, sub-redes, IPv6, roteamento, VLAN, Wi-Fi e VPN) e sistemas operacionais e serviços (Linux, Windows Server, Active Directory, DNS, DHCP e servidores web)",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/audio/pt-br-v1/04-redes-e-sistemas-operacionais.mp3",
+          "downloadName": "04-redes-e-sistemas-operacionais.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Hardware e infraestrutura de data center, armazenamento e backup (SAN, NAS, RAID, RPO e RTO), virtualização, contêineres, nuvem e bancos de dados",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/audio/pt-br-v1/05-hardware-armazenamento-nuvem-e-dados.mp3",
+          "downloadName": "05-hardware-armazenamento-nuvem-e-dados.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Segurança da informação, monitoramento e continuidade (SNMP, Syslog, IaC, alta disponibilidade) e governança de TI (COBIT, ITIL, LAI e LGPD)",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/audio/pt-br-v1/06-seguranca-monitoramento-e-governanca.mp3",
+          "downloadName": "06-seguranca-monitoramento-e-governanca.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Fiscalização de contratos de TI (Lei nº 14.133/2021, IN SGD/ME nº 94/2022 e IN SEGES/ME nº 65/2021)",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/audio/pt-br-v1/07-contratos-de-ti.mp3",
+          "downloadName": "07-contratos-de-ti.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "A prova discursiva: dissertação e questões técnicas de Redes e Infraestrutura",
+          "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/audio/pt-br-v1/08-discursiva.mp3",
+          "downloadName": "08-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-21",
+      "confirmed": false,
+      "source": "Instituto ACCESS, Edital nº 1-DPDF, de 26/10/2026 (DODF nº 199) — inscrições de 03/12/2026 a 07/01/2027; provas objetiva (manhã) e discursiva (tarde) previstas para 21/02/2027",
+      "sourceUrl": "https://concursos.access.org.br/informacoes/172/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Analista de Redes na DPDF e qual é o salário?",
+        "a": "O edital oferece 1 vaga imediata (ampla concorrência) e 50 de cadastro reserva para Informática – Redes. A remuneração inicial é de R$ 11.514,95 (vencimento básico de R$ 8.731,96, Gratificação Judiciária de R$ 600,00 e GADP de R$ 2.182,99), mais auxílio-alimentação de R$ 1.701,41. A jornada é de 35 horas semanais, no regime estatutário da LC nº 840/2011."
+      },
+      {
+        "q": "Quais são os requisitos para Analista de Apoio à Assistência Judiciária — Informática — Redes?",
+        "a": "Diploma de graduação em Tecnologia da Informação ou diploma de graduação em qualquer área com especialização em Tecnologia da Informação, de instituição reconhecida pelo MEC."
+      },
+      {
+        "q": "O que faz o Analista de Redes da DPDF?",
+        "a": "Pelo edital, planeja e monitora a rede corporativa da Defensoria; instala, configura e mantém os sistemas operacionais dos servidores; elabora projetos de instalação e ampliação da rede local, das sub-redes e da rede remota; avalia tecnicamente hardwares, softwares e novas tecnologias; elabora especificações técnicas e gere contratos de bens e serviços de TI; e emite pareceres técnicos e relatórios."
+      },
+      {
+        "q": "Quando é a prova da DPDF e qual é a banca?",
+        "a": "A banca é o Instituto ACCESS. As inscrições vão de 03/12/2026 a 07/01/2027, com taxa de R$ 110,00 paga até 08/01/2027. As provas estão previstas para 21/02/2027 no Distrito Federal: a objetiva de manhã (4h30) e a discursiva à tarde (3h)."
+      },
+      {
+        "q": "Como é a prova de Analista de Redes da DPDF?",
+        "a": "A objetiva tem 70 questões de múltipla escolha (A a E): 21 de Conhecimentos Básicos com peso 1 e 49 de Conhecimentos Específicos com peso 2 (Redes de Computadores 8, Sistemas Operacionais e Serviços 4, Hardware e Infraestrutura 6, Armazenamento e Backup 5, Virtualização e Nuvem 5, Segurança da Informação 4, Monitoramento e Continuidade 4, Bancos de Dados 4, Governança de TI 5 e Contratos de TI 4), total de 119 pontos, sem desconto por erro. Para passar, é preciso fazer ao menos 59,5 pontos no total, 10,5 nos básicos e 49 nos específicos, sem zerar Língua Portuguesa. Na discursiva, só são corrigidos os 85 primeiros classificados de Informática – Redes na ampla concorrência."
+      }
+    ],
+    "seoTitle": "Apostila DPDF 2027 Analista Informática Redes | Trilha Aprova",
+    "seoDescription": "Apostila DPDF Analista – Informática Redes (Instituto ACCESS): 2.479 questões A–E, TCP/IP, sub-redes, Linux, Windows, nuvem, segurança e audiobook.",
+    "storefront": {
+      "badge": "DPDF 2027 • REDES • ACCESS",
+      "cover3d": "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "DPDF: Analista de Redes com R$ 11.514,95. TCP/IP, sub-redes, servidores, data center, backup, nuvem, segurança, governança e contratos de TI com 2.479 questões comentadas no formato do Instituto ACCESS",
+      "shortTag": "DPDF · Analista Redes",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos e as 10 disciplinas de Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 70 + 2.339 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "LGPD, LAI, Lei 14.133, IN 94 e respostas-modelo"
+        }
+      ],
+      "subheadline": "Analista de Apoio à Assistência Judiciária · Informática – Redes · Banca Instituto ACCESS · Prova em 21/02/2027",
+      "comboCovers": [
+        "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027-simulados-3d.webp",
+        "/assets/capa-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Defensoria Pública do Distrito Federal (DPDF), Brasília/DF",
+        "cargo": "Analista de Apoio à Assistência Judiciária — Informática — Redes",
+        "salario": "R$ 11.514,95 + auxílio-alimentação",
+        "vagas": "1 + 50 CR",
+        "taxa": "R$ 110,00",
+        "inscricoes": "03/12/2026 a 07/01/2027",
+        "requisito": "Graduação em TI ou qualquer graduação com especialização em TI",
+        "url": "https://concursos.access.org.br/informacoes/172/",
+        "paginas": 2362,
+        "questoes": 2479
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027": {
     "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027",
     "active": true,

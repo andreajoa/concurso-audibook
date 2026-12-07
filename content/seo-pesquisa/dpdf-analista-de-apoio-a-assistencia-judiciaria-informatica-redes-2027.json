@@ -1,0 +1,86 @@
+{
+  "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027",
+  "data": "2026-12-06",
+  "consultaPrincipal": "apostila dpdf analista redes",
+  "concorrentes": [
+    {
+      "url": "https://dominaconcursos.com.br/produto/apostila-analista-redes-dp-df-2027/",
+      "titulo": "Domina Concursos: Apostila Analista Redes DP DF 2027 (PDF, em fase de finalização)",
+      "cobre": [
+        "digital R$ 69,99"
+      ]
+    },
+    {
+      "url": "https://www.grancursosonline.com.br/cursos/por-concurso/dpdf-defensoria-publica-do-distrito-federal-cargo-5-analista-de-apoio-a-assistencia-judiciaria-area-informatica-redes-pos-edital",
+      "titulo": "Gran Cursos: DPDF Analista Informática Redes pós-edital (curso por assinatura, não é apostila PDF)",
+      "cobre": [
+        "curso"
+      ]
+    }
+  ],
+  "precoRegra": "menor apostila PDF do mesmo cargo e edital em 06/12/2026: Domina Concursos, R$ 69,99 (Opção, Solução, Nova Concursos e Maxieduca sem apostila de Redes da DPDF); menos R$ 2,00 = R$ 67,99, arredondado para baixo até ,90: R$ 67,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila dpdf redes",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila dpdf analista redes",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso dpdf analista de redes",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "dpdf analista de apoio informática",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso defensoria pública df ti",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "dpdf instituto access informática",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital dpdf 2026 redes",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "dpdf salário analista",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso dpdf o que cai redes",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "in 94 2022 contratações de tic",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Analista de Redes da DPDF?",
+      "resposta": "R$ 11.514,95 de remuneração inicial (vencimento de R$ 8.731,96 + Gratificação Judiciária de R$ 600,00 + GADP de R$ 2.182,99), mais auxílio-alimentação de R$ 1.701,41, com 35 horas semanais.",
+      "fonte": "Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS)"
+    },
+    {
+      "pergunta": "Precisa ser formado em TI para Analista de Redes da DPDF?",
+      "resposta": "Não necessariamente: vale graduação em Tecnologia da Informação ou graduação em qualquer área com especialização em Tecnologia da Informação.",
+      "fonte": "Edital nº 1-DPDF, item 2.7"
+    },
+    {
+      "pergunta": "Quantas questões de Redes caem na prova da DPDF?",
+      "resposta": "49 específicas com peso 2: Redes de Computadores 8, Sistemas Operacionais e Serviços 4, Hardware e Infraestrutura 6, Armazenamento e Backup 5, Virtualização e Nuvem 5, Segurança da Informação 4, Monitoramento e Continuidade 4, Bancos de Dados 4, Governança de TI 5 e Contratos de TI 4, além de 21 básicas com peso 1.",
+      "fonte": "Edital nº 1-DPDF, quadro de provas"
+    },
+    {
+      "pergunta": "A IN SGD/ME nº 94/2022 vale para a DPDF?",
+      "resposta": "A IN 94 é obrigatória para os órgãos federais do SISP; a DPDF não integra o SISP, mas o edital a cobra como referência de boas práticas de contratação de soluções de TIC.",
+      "fonte": "Edital nº 1-DPDF, conteúdo programático"
+    }
+  ]
+}
