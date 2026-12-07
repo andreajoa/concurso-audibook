@@ -447,6 +447,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 616,
         'topics': ['informática', 'excel', 'gabarito', 'simulado'],
     },
+    'stc-ma-auditor-area-geral-2027': {
+        'pages': 2313,
+        'topics': ['stc-ma', 'auditoria', 'gabarito', 'simulado', 'responsabilidade fiscal', 'estudo de caso'],
+    },
     'sead-ma-assistente-de-administracao-2027': {
         'pages': 1432,
         'topics': ['sead-ma', 'administração', 'gabarito', 'simulado', 'responsabilidade fiscal', 'lei nº 14.133'],

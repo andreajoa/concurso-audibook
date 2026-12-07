@@ -1157,6 +1157,172 @@
     },
     "exam": null
   },
+  "stc-ma-auditor-area-geral-2027": {
+    "slug": "stc-ma-auditor-area-geral-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado de Transparência e Controle do Maranhão (STC), Edital nº 01/2026 (FCC), cargo 31: Auditor – Área Geral",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila STC-MA 2027 Auditor – Área Geral · Concurso Unificado MA (FCC) + audiobook",
+    "shortName": "STC-MA Auditor – Área Geral — Concurso Unificado MA",
+    "edition": "Pós-edital · edição de 07/12/2026 · Edital nº 01/2026 (FCC), assinado em 17/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Auditor – Área Geral da Secretaria de Estado de Transparência e Controle do Maranhão (STC), cargo 31 do Concurso Unificado MA, nível superior",
+    "currency": "brl",
+    "priceCents": 4290,
+    "stripePriceEnv": "STRIPE_PRICE_STC_MA_AUDITOR_AREA_GERAL_2027",
+    "description": "Apostila digital para Auditor – Área Geral (cargo 31) da Secretaria de Estado de Transparência e Controle (STC) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.313 páginas com 2.549 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 80 questões na distribuição do edital: 30 de Conhecimentos Gerais (peso 1) e 50 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico com estatística, Geografia e História do Maranhão e Noções de Informática com LGPD. Conhecimentos Específicos: Auditoria (tipos, NBASP e ISSAI, Normas Globais do IIA, independência e ceticismo, planejamento, materialidade, amostragem, risco de auditoria, COSO e três linhas, técnicas, evidências, papéis de trabalho, matriz de achados, relatório, monitoramento, auditoria baseada em riscos, fraudes, sobrepreço e superfaturamento); Auditoria Governamental (controle interno e externo, governança, accountability, auditoria de conformidade, operacional e financeira, avaliação, consultoria e apuração, PGMQ e IA-CM); Administração Pública, modelos de administração e Direito Administrativo; Contabilidade Aplicada ao Setor Público (MCASP, PCASP e DCASP); Orçamento, Finanças Públicas e LRF; Licitações e Contratos (Lei nº 14.133/2021); Controle e Responsabilização (Tribunais de Contas, LINDB, improbidade); Transparência, Integridade e Acesso à Informação (LAI, Lei Anticorrupção, Lei nº 13.460/2017); e Avaliação de Políticas Públicas (ciclo, modelo lógico, monitoramento e desenhos de avaliação). Traz o método da Prova Discursiva – Estudo de Caso com cinco casos resolvidos, o caderno de lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, Lei de Improbidade, Lei Anticorrupção e LAI, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.313 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 31",
+      "2.549 questões comentadas com cinco alternativas, no estilo FCC",
+      "2 simulados de 80 questões: 30 Gerais + 50 Específicos, com o cálculo da nota pelos pesos 1 e 2",
+      "Auditoria completa: normas, planejamento, riscos, COSO, evidências, achados e fraudes",
+      "Auditoria governamental, governança e accountability",
+      "Contabilidade pública (MCASP, PCASP e DCASP), orçamento e LRF",
+      "Licitações (Lei nº 14.133/2021), controle, improbidade, LAI e Lei Anticorrupção",
+      "Avaliação de políticas públicas: modelo lógico, monitoramento e desenhos de avaliação",
+      "Método do Estudo de Caso com cinco casos resolvidos",
+      "Lei seca de LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI, e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "stc-ma-auditor-area-geral-2027/images/capa.png",
+      "pdfKey": "stc-ma-auditor-area-geral-2027/docs/apostila-stc-ma-auditor-area-geral-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_STC_MA_Auditor_Area_Geral.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - STC-MA Auditor – Área Geral",
+        "key": "stc-ma-auditor-area-geral-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_STC_MA_Auditor_Area_Geral.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da FCC e a Geografia e a História do Maranhão",
+          "key": "stc-ma-auditor-area-geral-2027/audio/pt-br-v1/01-a-prova-e-o-maranhao.mp3",
+          "downloadName": "01-a-prova-e-o-maranhao.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Língua Portuguesa, Matemática e Raciocínio Lógico e Noções de Informática",
+          "key": "stc-ma-auditor-area-geral-2027/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3",
+          "downloadName": "02-portugues-matematica-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Auditoria: fundamentos, normas, planejamento, riscos e controles, evidências, achados e fraudes",
+          "key": "stc-ma-auditor-area-geral-2027/audio/pt-br-v1/03-auditoria-fundamentos-e-execucao.mp3",
+          "downloadName": "03-auditoria-fundamentos-e-execucao.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Auditoria Governamental, Administração Pública e Direito Administrativo",
+          "key": "stc-ma-auditor-area-geral-2027/audio/pt-br-v1/04-auditoria-governamental-e-administracao.mp3",
+          "downloadName": "04-auditoria-governamental-e-administracao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Contabilidade Aplicada ao Setor Público (MCASP, PCASP e DCASP)",
+          "key": "stc-ma-auditor-area-geral-2027/audio/pt-br-v1/05-contabilidade-publica.mp3",
+          "downloadName": "05-contabilidade-publica.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Orçamento, Finanças Públicas e Lei de Responsabilidade Fiscal",
+          "key": "stc-ma-auditor-area-geral-2027/audio/pt-br-v1/06-orcamento-e-lrf.mp3",
+          "downloadName": "06-orcamento-e-lrf.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Licitações e Contratos (Lei nº 14.133/2021), Controle da Administração e Responsabilização",
+          "key": "stc-ma-auditor-area-geral-2027/audio/pt-br-v1/07-licitacoes-e-controle.mp3",
+          "downloadName": "07-licitacoes-e-controle.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Transparência e Integridade, Avaliação de Políticas Públicas e o Estudo de Caso",
+          "key": "stc-ma-auditor-area-geral-2027/audio/pt-br-v1/08-transparencia-politicas-e-estudo-de-caso.mp3",
+          "downloadName": "08-transparencia-politicas-e-estudo-de-caso.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-04",
+      "confirmed": false,
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas previstas para 04/04/2027, pela manhã, e Estudo de Caso à tarde (cronograma sujeito a alterações)",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Auditor – Área Geral da STC-MA?",
+        "a": "R$ 42,90 em pagamento único, com PDF de 2.313 páginas, 2.549 questões comentadas, 2 simulados de 80 questões, método do Estudo de Caso, lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI) e audiobook em 8 capítulos + resumo."
+      },
+      {
+        "q": "O que cai na prova de Auditor – Área Geral da STC-MA?",
+        "a": "Pelo Edital nº 01/2026 (FCC), cargo 31: 30 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 50 de Conhecimentos Específicos, com peso 2: Auditoria, Administração Pública, Contabilidade Aplicada ao Setor Público, Orçamento e Finanças Públicas, Licitações e Contratos, Responsabilidade Fiscal, Transparência e Integridade e Avaliação de Políticas Públicas. À tarde há a Prova Discursiva – Estudo de Caso, com 2 questões práticas."
+      },
+      {
+        "q": "Quantas vagas há para Auditor – Área Geral na STC-MA e qual é o salário?",
+        "a": "São 14 vagas (10 de ampla concorrência, 1 para pessoas com deficiência e 3 para candidatos negros), além de cadastro de reserva. O vencimento inicial é de R$ 14.950,78 para 30 horas semanais. O requisito é graduação em Ciências Contábeis, Economia, Direito, Tecnologia da Informação ou Engenharia Civil, com registro profissional equivalente."
+      },
+      {
+        "q": "Quando é a prova de Auditor da STC-MA?",
+        "a": "As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 250,00. As provas objetivas estão previstas para 04/04/2027, pela manhã (4 horas), e o Estudo de Caso à tarde (3 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+      },
+      {
+        "q": "Onde comprar a apostila da STC-MA em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ],
+    "seoTitle": "Apostila STC-MA Auditor Área Geral em PDF | Trilha Aprova",
+    "seoDescription": "Apostila STC-MA 2027 Auditor – Área Geral em PDF (FCC, Concurso Unificado MA): auditoria, contabilidade pública, LRF, controle, 2.549 questões e audiobook.",
+    "storefront": {
+      "badge": "CONCURSO UNIFICADO MA • STC-MA • AUDITOR – ÁREA GERAL • FCC",
+      "cover3d": "/assets/capa-stc-ma-auditor-area-geral-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "STC-MA: 14 vagas para Auditor – Área Geral, R$ 14.950,78. Auditoria, contabilidade pública, orçamento e LRF, controle, transparência e 2.549 questões",
+      "shortTag": "STC-MA · Auditor – Área Geral",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "2.313 páginas: Gerais + todos os Específicos + Estudo de Caso"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 + 2.389 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI"
+        }
+      ],
+      "subheadline": "Auditor – Área Geral · Cargo 31 · Banca FCC · Provas previstas para 04/04/2027",
+      "comboCovers": [
+        "/assets/capa-stc-ma-auditor-area-geral-2027-simulados-3d.webp",
+        "/assets/capa-stc-ma-auditor-area-geral-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Transparência e Controle do Maranhão (STC)",
+        "cargo": "Auditor – Área Geral",
+        "salario": "R$ 14.950,78 (30h)",
+        "vagas": "14",
+        "taxa": "R$ 250,00",
+        "inscricoes": "14/12/2026 a 29/01/2027",
+        "requisito": "Graduação em Ciências Contábeis, Economia, Direito, TI ou Engenharia Civil e registro profissional",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 2313,
+        "questoes": 2549
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "sead-ma-assistente-de-administracao-2027": {
     "slug": "sead-ma-assistente-de-administracao-2027",
     "active": true,
