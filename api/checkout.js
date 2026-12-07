@@ -2,6 +2,7 @@ const { createCheckout } = require('../lib/checkout-hosted');
 const { getSellableProduct } = require('../lib/catalog');
 const { rpc } = require('../lib/crm-rpc');
 const { PLANO, SLUGS, criarAssinatura, bancoPronto } = require('../lib/assinatura');
+const { validateCoupon, applyDiscount } = require('../lib/coupons');
 
 let bundledPublicKey='';
 try { bundledPublicKey = String(require('../lib/payment-public-key') || '').trim(); } catch {}
@@ -24,6 +25,16 @@ module.exports=async(req,res)=>{
     if(!email)return res.status(200).json({member:false});
     const d=await m.discountFor(req,email).catch(()=>null);
     return res.status(200).json({member:true,email,percent:d?d.percent:15,first:d?d.first:true});
+  }
+  if((req.query||{}).op==='cupom'){ // valida código de desconto com relógio do servidor
+    res.setHeader('Cache-Control','private, no-store');
+    const q=req.query||{};
+    const check=validateCoupon(q.code);
+    if(!check.valid)return res.status(200).json(check);
+    const product=q.slug?getSellableProduct(clean(q.slug,120)):null;
+    const originalCents=product?product.priceCents:null;
+    const finalCents=product?applyDiscount(product.priceCents,check):null;
+    return res.status(200).json({valid:true,code:check.code,percent:check.percent,expiresAt:check.expiresAt,expiresLabel:check.expiresLabel,originalCents,finalCents});
   }
   res.setHeader('Cache-Control','private, no-store, max-age=0');
   const pk=publishableKey();
@@ -75,12 +86,26 @@ module.exports=async(req,res)=>{
     if(name.length<3||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||whatsapp.length<10){
       return res.status(400).json({error:'Confira nome, e-mail e telefone.'});
     }
+    const couponCode=clean(body.coupon,32);
+    let cupom=null;
+    if(couponCode){
+      const check=validateCoupon(couponCode);
+      if(!check.valid)return res.status(400).json({error:check.error});
+      cupom=check;
+    }
     await rpc('crm_upsert_lead',{payload:{email,name,whatsapp,product_slug:slug,marketing_consent:marketingConsent,visitor_id:clean(analytics.visitorId,120),session_id:clean(analytics.sessionId,120)}}).catch(error=>console.error('crm_upsert_lead',error));
     const desconto=await require('../lib/member').discountFor(req,email).catch(()=>null);
     const opts={name,email,analytics,marketingConsent,embedded:true,bump:body.bump===true};
-    if(desconto){opts.priceCents=Math.round(product.priceCents*(1-desconto.off));opts.offer=`membro${desconto.percent}`;}
+    if(desconto&&(!cupom||desconto.off>=cupom.off)){
+      opts.priceCents=Math.round(product.priceCents*(1-desconto.off));
+      opts.offer=`membro${desconto.percent}`;
+    }else if(cupom){
+      opts.priceCents=applyDiscount(product.priceCents,cupom);
+      opts.offer=`cupom_${cupom.code}`;
+      opts.expiresAtMs=cupom.expiresMs;
+    }
     const session=await createCheckout(req,slug,opts);
-    await rpc('crm_mark_checkout',{payload:{email,name,whatsapp,product_slug:slug,marketing_consent:marketingConsent,visitor_id:clean(analytics.visitorId,120),session_id:clean(analytics.sessionId,120),source:clean(analytics.source,120),medium:clean(analytics.medium,80),campaign:clean(analytics.campaign,240),stripe_session_id:session.id,amount_total_cents:product.priceCents,currency:product.currency}}).catch(error=>console.error('crm_mark_checkout',error));
+    await rpc('crm_mark_checkout',{payload:{email,name,whatsapp,product_slug:slug,marketing_consent:marketingConsent,visitor_id:clean(analytics.visitorId,120),session_id:clean(analytics.sessionId,120),source:clean(analytics.source,120),medium:clean(analytics.medium,80),campaign:clean(analytics.campaign,240),stripe_session_id:session.id,amount_total_cents:opts.priceCents||product.priceCents,currency:product.currency}}).catch(error=>console.error('crm_mark_checkout',error));
     if(!session.client_secret)throw new Error('Embedded payment session did not return a client secret.');
     return res.status(200).json({mode:'embedded',clientSecret:session.client_secret,sessionId:session.id});
   }catch(error){

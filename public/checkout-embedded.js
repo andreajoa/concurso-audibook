@@ -1,13 +1,17 @@
 (()=>{
 const form=document.getElementById('checkout-form');if(!form)return;
 const lead=document.getElementById('lead-stage'),stage=document.getElementById('embedded-stage'),target=document.getElementById('embedded-checkout'),loading=document.getElementById('embedded-loading'),err=document.getElementById('checkout-error'),edit=document.getElementById('edit-buyer');
-const slug=new URLSearchParams(location.search).get('produto')||'autores-ibam-2026';
+const qs=new URLSearchParams(location.search);
+const slug=qs.get('produto')||'autores-ibam-2026';
 /* O texto visível vem do catálogo publicado na própria página. O pagamento já
    seguia o slug certo, mas a descrição era fixa: quem clicava em "Comprar" na
    apostila de Inspetor lia a apostila de Autores na hora de pagar. O HTML
    escrito à mão continua sendo o que aparece quando o JS não roda. */
 const produto=(()=>{try{return JSON.parse(document.getElementById('produtos-json')?.textContent||'{}')[slug]||null}catch{return null}})();
-let price=produto?.centavos||2499;
+const basePrice=produto?.centavos||2499;
+let price=basePrice;
+const brl=c=>'R$ '+(Number(c||0)/100).toFixed(2).replace('.',',');
+const setPriceText=v=>document.querySelectorAll('[data-produto="preco"]').forEach(el=>{el.textContent=v});
 if(produto){
   const set=(k,v)=>document.querySelectorAll('[data-produto="'+k+'"]').forEach(el=>{el.textContent=v});
   set('badge',produto.badge);set('nome',produto.nome);set('descricao',produto.descricao);set('publico',produto.publico);set('preco',produto.preco);
@@ -22,13 +26,60 @@ if(produto){
     row.append(mark,text);return row}));
   document.title='Comprar '+produto.nome+' | Trilha Aprova';
 }
+if(qs.get('email')&&form.elements.email&&!form.elements.email.value){form.elements.email.value=qs.get('email').trim().toLowerCase();}
+let activeCoupon=null,couponTimer=null;
+const couponWrap=document.createElement('div');couponWrap.className='coupon-box';
+couponWrap.innerHTML='<label for="buyer-coupon">Código de desconto (se tiver)</label><div class="coupon-row"><input id="buyer-coupon" name="coupon" autocomplete="off" maxlength="32" placeholder="Ex.: TRILHA10"><button type="button" id="apply-coupon">Aplicar</button></div><p id="coupon-status" class="coupon-status" role="status"></p>';
+const submitBtn=form.querySelector('button[type="submit"]');
+form.insertBefore(couponWrap,submitBtn);
+const couponInput=couponWrap.querySelector('#buyer-coupon'),applyCouponBtn=couponWrap.querySelector('#apply-coupon'),couponStatus=couponWrap.querySelector('#coupon-status');
+function clearCoupon(msg,isErr=false){
+  activeCoupon=null;if(couponTimer){clearInterval(couponTimer);couponTimer=null;}
+  price=basePrice;if(produto)setPriceText(produto.preco);
+  couponStatus.textContent=msg||'';couponStatus.className='coupon-status'+(isErr?' is-error':'');
+}
+function fmtLeft(ms){
+  const s=Math.max(0,Math.floor(ms/1000));
+  const h=String(Math.floor(s/3600)).padStart(2,'0'),m=String(Math.floor((s%3600)/60)).padStart(2,'0'),sec=String(s%60).padStart(2,'0');
+  return `${h}h ${m}m ${sec}s`;
+}
+async function applyCoupon(raw){
+  const code=String(raw??couponInput.value).trim().toUpperCase();
+  couponInput.value=code;
+  if(!code){clearCoupon('');return;}
+  applyCouponBtn.disabled=true;applyCouponBtn.textContent='Validando…';
+  try{
+    const r=await fetch('/api/checkout?op=cupom&code='+encodeURIComponent(code)+'&slug='+encodeURIComponent(slug),{cache:'no-store'});
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok||!d.valid){clearCoupon(d.error||'Código de desconto inválido.',true);return;}
+    activeCoupon=d;
+    const finalCents=d.finalCents||Math.round(basePrice*(1-d.percent/100));
+    price=finalCents;setPriceText(brl(finalCents));
+    const expMs=Date.parse(d.expiresAt);
+    const updateMsg=()=>{
+      const left=expMs-Date.now();
+      if(Number.isFinite(expMs)&&left<=0){clearCoupon(`O cupom ${d.code} expirou.`,true);return;}
+      couponStatus.className='coupon-status is-ok';
+      couponStatus.textContent=`✓ Cupom ${d.code} aplicado: ${d.percent}% OFF (${brl(basePrice)} → ${brl(finalCents)}) · válido até ${d.expiresLabel}`+(Number.isFinite(expMs)?` · expira em ${fmtLeft(left)}`:'');
+    };
+    if(couponTimer)clearInterval(couponTimer);
+    updateMsg();
+    if(Number.isFinite(expMs))couponTimer=setInterval(updateMsg,1000);
+  }catch{clearCoupon('Não foi possível validar o cupom agora.',true);}
+  finally{applyCouponBtn.disabled=false;applyCouponBtn.textContent='Aplicar';}
+}
+applyCouponBtn.addEventListener('click',()=>applyCoupon());
+couponInput.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();applyCoupon();}});
+couponInput.addEventListener('input',()=>{if(!couponInput.value.trim()&&activeCoupon)clearCoupon('');});
+const urlCoupon=qs.get('cupom')||qs.get('desconto')||qs.get('coupon');
+if(urlCoupon)applyCoupon(urlCoupon);
 const steps=[...document.querySelectorAll('[data-step]')];let checkout=null,cfgPromise=null;
 const identity=()=>window.concursoCRM?.identity?.()||{};
 const setStep=n=>steps.forEach(x=>x.classList.toggle('is-active',Number(x.dataset.step)<=n));
 const getConfig=()=>cfgPromise||(cfgPromise=fetch('/api/checkout',{cache:'no-store'}).then(async r=>{const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Pagamento indisponível');return d}));
 function loadLibrary(){if(window.Stripe)return Promise.resolve();return new Promise((resolve,reject)=>{const old=document.querySelector('script[data-payment-library]');if(old){old.addEventListener('load',resolve,{once:true});old.addEventListener('error',reject,{once:true});return}const s=document.createElement('script');s.src='https://js.stripe.com/v3/';s.async=true;s.dataset.paymentLibrary='1';s.onload=resolve;s.onerror=()=>reject(new Error('Biblioteca de pagamento indisponível'));document.head.appendChild(s)})}
 async function reset(){if(checkout){try{checkout.destroy()}catch{}checkout=null}target.innerHTML='';loading.hidden=false;stage.hidden=true;lead.hidden=false;setStep(1);err.textContent='';const b=form.querySelector('button[type="submit"]');b.disabled=false;b.textContent='Continuar para o pagamento seguro'}
-form.addEventListener('submit',async e=>{e.preventDefault();const b=form.querySelector('button[type="submit"]'),name=form.elements.name.value.trim(),email=form.elements.email.value.trim().toLowerCase(),whatsapp=form.elements.whatsapp.value.replace(/\D/g,''),marketing=form.elements.marketing.checked;if(name.length<3||!/^\S+@\S+\.\S+$/.test(email)||whatsapp.length<10){err.textContent='Confira nome, e-mail e telefone antes de continuar.';return}b.disabled=true;b.textContent='Preparando pagamento seguro…';err.textContent='';try{const cfg=await getConfig();if(!cfg.embedded||!String(cfg.publishableKey||'').startsWith('pk_'))throw new Error('O pagamento seguro está temporariamente indisponível.');window.concursoCRM?.track('lead_submitted',{product_slug:slug,value_cents:price});window.concursoCRM?.track('checkout_started',{product_slug:slug,value_cents:price});const r=await fetch('/api/checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug,name,email,whatsapp,marketingConsent:marketing,analytics:identity(),embedded:true,bump:!!(form.elements.bump&&form.elements.bump.checked)})});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Não foi possível iniciar o pagamento.');if(d.mode!=='embedded'||!d.clientSecret)throw new Error('O pagamento dentro da página não pôde ser iniciado.');await loadLibrary();lead.hidden=true;stage.hidden=false;setStep(2);stage.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});checkout=await window.Stripe(cfg.publishableKey).initEmbeddedCheckout({clientSecret:d.clientSecret});loading.hidden=true;checkout.mount('#embedded-checkout')}catch(error){console.error(error);err.textContent=error.message&&error.message.length<180?error.message:'Não foi possível abrir o pagamento agora. Tente novamente.';b.disabled=false;b.textContent='Continuar para o pagamento seguro';lead.hidden=false;stage.hidden=true;setStep(1)}});
+form.addEventListener('submit',async e=>{e.preventDefault();const b=form.querySelector('button[type="submit"]'),name=form.elements.name.value.trim(),email=form.elements.email.value.trim().toLowerCase(),whatsapp=form.elements.whatsapp.value.replace(/\D/g,''),marketing=form.elements.marketing.checked;if(name.length<3||!/^\S+@\S+\.\S+$/.test(email)||whatsapp.length<10){err.textContent='Confira nome, e-mail e telefone antes de continuar.';return}b.disabled=true;b.textContent='Preparando pagamento seguro…';err.textContent='';try{const typedCoupon=couponInput.value.trim().toUpperCase();const couponToSend=activeCoupon?activeCoupon.code:typedCoupon;const cfg=await getConfig();if(!cfg.embedded||!String(cfg.publishableKey||'').startsWith('pk_'))throw new Error('O pagamento seguro está temporariamente indisponível.');window.concursoCRM?.track('lead_submitted',{product_slug:slug,value_cents:price});window.concursoCRM?.track('checkout_started',{product_slug:slug,value_cents:price});const r=await fetch('/api/checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({slug,name,email,whatsapp,marketingConsent:marketing,analytics:identity(),embedded:true,bump:!!(form.elements.bump&&form.elements.bump.checked),coupon:couponToSend||undefined})});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Não foi possível iniciar o pagamento.');if(d.mode!=='embedded'||!d.clientSecret)throw new Error('O pagamento dentro da página não pôde ser iniciado.');await loadLibrary();lead.hidden=true;stage.hidden=false;setStep(2);stage.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});checkout=await window.Stripe(cfg.publishableKey).initEmbeddedCheckout({clientSecret:d.clientSecret});loading.hidden=true;checkout.mount('#embedded-checkout')}catch(error){console.error(error);err.textContent=error.message&&error.message.length<180?error.message:'Não foi possível abrir o pagamento agora. Tente novamente.';b.disabled=false;b.textContent='Continuar para o pagamento seguro';lead.hidden=false;stage.hidden=true;setStep(1)}});
 edit?.addEventListener('click',reset);getConfig().catch(()=>null);
 })();
 
