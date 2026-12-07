@@ -1157,6 +1157,172 @@
     },
     "exam": null
   },
+  "seplan-ma-especialista-em-gestao-publica-2027": {
+    "slug": "seplan-ma-especialista-em-gestao-publica-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado do Planejamento e Orçamento do Maranhão (SEPLAN), Edital nº 01/2026 (FCC), cargo 28: Especialista em Gestão Pública",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEPLAN-MA 2027 Especialista em Gestão Pública · Concurso Unificado MA (FCC) + audiobook",
+    "shortName": "SEPLAN-MA Especialista em Gestão Pública — Concurso Unificado MA",
+    "edition": "Pós-edital · edição de 07/12/2026 · Edital nº 01/2026 (FCC), assinado em 17/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Especialista em Gestão Pública da Secretaria de Estado do Planejamento e Orçamento do Maranhão (SEPLAN), cargo 28 do Concurso Unificado MA, nível superior",
+    "currency": "brl",
+    "priceCents": 4290,
+    "stripePriceEnv": "STRIPE_PRICE_SEPLAN_MA_ESPECIALISTA_GESTAO_PUBLICA_2027",
+    "description": "Apostila digital para Especialista em Gestão Pública (cargo 28) da Secretaria de Estado do Planejamento e Orçamento (SEPLAN) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 1.401 páginas com 1.817 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Administração Geral e Processo Organizacional (teorias, estruturas, departamentalização, mudança, decisão, comunicação e conflitos); Planejamento Estratégico (escolas, 5 Ps, SWOT, cenários, cadeia de valor público, 5W2H, GUT, Ishikawa, BSC); Administração Pública e Governança (princípios, administração gerencial, governança e governabilidade, transparência e participação popular); Gestão de Pessoas e do Conhecimento (desempenho, competências, liderança); Projetos, Processos e Qualidade (PMBOK, canvas, teoria da mudança, BPM); Políticas Públicas (ciclo, agenda, evidências, ODS, monitoramento, indicadores, KPI, OKR, SMART, Decreto nº 39.336/2013), Avaliação e Inferência Causal (ex ante e ex post, modelo lógico, contrafactual, experimentos, diferença em diferenças, regressão descontínua, pareamento, controle sintético); e Administração Financeira e Orçamentária (princípios, ciclo, PPA, LDO e LOA, orçamento participativo e sensível a raça, gênero e primeira infância, receita, despesa, restos a pagar, suprimento de fundos, créditos adicionais, dívida ativa, fonte e destinação, LRF e Lei nº 4.320/1964). Traz o método da Redação da FCC com redações-modelo, o caderno de lei seca (CF arts. 165 a 169, LRF, Lei nº 4.320/1964 e Decreto nº 39.336/2013, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.401 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 28",
+      "1.817 questões comentadas com cinco alternativas, no estilo FCC",
+      "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
+      "Administração geral, planejamento estratégico e ferramentas de gestão",
+      "Administração pública, governança, transparência e gestão de pessoas",
+      "Projetos (PMBOK), processos (BPM) e qualidade",
+      "Políticas públicas: ciclo, monitoramento, indicadores, avaliação e inferência causal",
+      "Orçamento público, PPA, LDO, LOA, LRF e Lei nº 4.320/1964",
+      "Método da Redação da FCC com redações-modelo",
+      "Lei seca da CF (arts. 165 a 169), LRF, Lei nº 4.320/1964 e Decreto nº 39.336/2013, e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seplan-ma-especialista-em-gestao-publica-2027/images/capa.png",
+      "pdfKey": "seplan-ma-especialista-em-gestao-publica-2027/docs/apostila-seplan-ma-especialista-em-gestao-publica-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEPLAN_MA_Especialista_Gestao_Publica.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEPLAN-MA Especialista em Gestão Pública",
+        "key": "seplan-ma-especialista-em-gestao-publica-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEPLAN_MA_Especialista_Gestao_Publica.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da FCC e a Geografia e a História do Maranhão",
+          "key": "seplan-ma-especialista-em-gestao-publica-2027/audio/pt-br-v1/01-a-prova-e-o-maranhao.mp3",
+          "downloadName": "01-a-prova-e-o-maranhao.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Língua Portuguesa, Matemática e Raciocínio Lógico e Noções de Informática",
+          "key": "seplan-ma-especialista-em-gestao-publica-2027/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3",
+          "downloadName": "02-portugues-matematica-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Administração Geral, Processo Organizacional e Planejamento Estratégico",
+          "key": "seplan-ma-especialista-em-gestao-publica-2027/audio/pt-br-v1/03-administracao-e-planejamento.mp3",
+          "downloadName": "03-administracao-e-planejamento.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Administração Pública e Governança, Gestão de Pessoas e do Conhecimento",
+          "key": "seplan-ma-especialista-em-gestao-publica-2027/audio/pt-br-v1/04-administracao-publica-e-pessoas.mp3",
+          "downloadName": "04-administracao-publica-e-pessoas.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Gestão de Projetos, de Processos e da Qualidade",
+          "key": "seplan-ma-especialista-em-gestao-publica-2027/audio/pt-br-v1/05-projetos-processos-e-qualidade.mp3",
+          "downloadName": "05-projetos-processos-e-qualidade.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Formulação, Monitoramento e Avaliação de Políticas Públicas",
+          "key": "seplan-ma-especialista-em-gestao-publica-2027/audio/pt-br-v1/06-politicas-publicas.mp3",
+          "downloadName": "06-politicas-publicas.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Administração Financeira e Orçamentária e Lei de Responsabilidade Fiscal",
+          "key": "seplan-ma-especialista-em-gestao-publica-2027/audio/pt-br-v1/07-orcamento-e-lrf.mp3",
+          "downloadName": "07-orcamento-e-lrf.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "A Redação da FCC: texto dissertativo-argumentativo",
+          "key": "seplan-ma-especialista-em-gestao-publica-2027/audio/pt-br-v1/08-redacao.mp3",
+          "downloadName": "08-redacao.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-04",
+      "confirmed": false,
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas e Redação previstas para 04/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Especialista em Gestão Pública da SEPLAN-MA?",
+        "a": "R$ 42,90 em pagamento único, com PDF de 1.401 páginas, 1.817 questões comentadas, 2 simulados de 50 questões, método da Redação, lei seca (CF arts. 165 a 169, LRF, Lei nº 4.320/1964 e Decreto nº 39.336/2013) e audiobook em 8 capítulos + resumo."
+      },
+      {
+        "q": "O que cai na prova de Especialista em Gestão Pública da SEPLAN-MA?",
+        "a": "Pelo Edital nº 01/2026 (FCC), cargo 28: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: administração geral, planejamento estratégico, administração pública e governança, gestão de pessoas, projetos e processos, políticas públicas (formulação, monitoramento e avaliação) e administração financeira e orçamentária. Há ainda Redação (20 a 30 linhas) e prova de títulos."
+      },
+      {
+        "q": "Quantas vagas há para Especialista em Gestão Pública na SEPLAN-MA e qual é o salário?",
+        "a": "São 8 vagas (5 de ampla concorrência, 1 para pessoas com deficiência e 2 para candidatos negros), além de cadastro de reserva. O vencimento inicial é de R$ 11.662,98 para 40 horas semanais. O requisito é graduação em qualquer área com pós-graduação em Gestão Pública ou equivalente."
+      },
+      {
+        "q": "Quando é a prova da SEPLAN-MA?",
+        "a": "As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 180,00. As provas objetivas e a Redação estão previstas para 04/04/2027, pela manhã (4 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+      },
+      {
+        "q": "Onde comprar a apostila da SEPLAN-MA em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ],
+    "seoTitle": "Apostila SEPLAN-MA Especialista em Gestão Pública PDF | Trilha Aprova",
+    "seoDescription": "Apostila SEPLAN-MA 2027 Especialista em Gestão Pública em PDF (FCC, Concurso Unificado MA): políticas públicas, orçamento, LRF, 1.817 questões e audiobook.",
+    "storefront": {
+      "badge": "CONCURSO UNIFICADO MA • SEPLAN-MA • ESPECIALISTA EM GESTÃO PÚBLICA • FCC",
+      "cover3d": "/assets/capa-seplan-ma-especialista-em-gestao-publica-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEPLAN-MA: 8 vagas para Especialista em Gestão Pública, R$ 11.662,98. Políticas públicas, planejamento, projetos, orçamento e LRF e 1.817 questões",
+      "shortTag": "SEPLAN-MA · Especialista em Gestão Pública",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.401 páginas: Gerais + todos os Específicos + Redação"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 1.717 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "CF arts. 165 a 169, LRF, Lei nº 4.320/1964 e Decreto nº 39.336/2013"
+        }
+      ],
+      "subheadline": "Especialista em Gestão Pública · Cargo 28 · Banca FCC · Provas previstas para 04/04/2027",
+      "comboCovers": [
+        "/assets/capa-seplan-ma-especialista-em-gestao-publica-2027-simulados-3d.webp",
+        "/assets/capa-seplan-ma-especialista-em-gestao-publica-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado do Planejamento e Orçamento do Maranhão (SEPLAN)",
+        "cargo": "Especialista em Gestão Pública",
+        "salario": "R$ 11.662,98 (40h)",
+        "vagas": "8",
+        "taxa": "R$ 180,00",
+        "inscricoes": "14/12/2026 a 29/01/2027",
+        "requisito": "Graduação em qualquer área e pós-graduação em Gestão Pública ou equivalente",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 1401,
+        "questoes": 1817
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "stc-ma-auditor-area-geral-2027": {
     "slug": "stc-ma-auditor-area-geral-2027",
     "active": true,
