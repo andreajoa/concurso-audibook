@@ -21,11 +21,14 @@ test('card only when STRIPE_PIX_ENABLED=false', async () => {
 
 test('Pix joins the checkout by default, expiring with the session', async () => {
   delete process.env.STRIPE_PIX_ENABLED;
-  await createCheckout(req, 'redacao-nivel-fundamental-2026', { embedded: true });
+  await createCheckout(req, 'redacao-nivel-fundamental-2026', { embedded: true, name: 'Maria Silva' });
   const params = sent.at(-1);
   assert.equal(params['payment_method_types[0]'], 'card');
   assert.equal(params['payment_method_types[1]'], 'pix');
   assert.equal(params['payment_method_options[pix][expires_after_seconds]'], String(24 * 60 * 60 - 60));
+  assert.equal(params['payment_method_options[card][setup_future_usage]'], undefined, 'pagamento único não deve pedir autorização de cobranças futuras');
+  assert.ok(String(params['payment_intent_data[description]'] || '').startsWith('Trilha Aprova — '), 'descrição identifica Trilha Aprova');
+  assert.equal(params['metadata[buyer_name]'], 'Maria Silva');
   const ttl = Number(params.expires_at) - Math.floor(Date.now() / 1000);
   assert.ok(ttl > 23 * 3600 && ttl <= 24 * 3600, 'checkout e QR do Pix valem 24 h (limite da Stripe)');
   assert.equal(params['adaptive_pricing[enabled]'], 'false', 'Pix needs the checkout to stay in BRL');

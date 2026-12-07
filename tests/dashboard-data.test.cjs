@@ -10,6 +10,19 @@ test('dashboard mostra a cidade da compra, as cidades de acesso e os aparelhos',
  const r=commercialData([row('g',{metadata:meta})],[],false).rows[0];
  assert.equal(r.local_compra,'Goiânia/GO');assert.equal(r.locais_acesso,'Goiânia/GO; Anápolis/GO');assert.equal(r.aparelhos,2);
 });
+test('dashboard detalha motivo de não pagamento e usa buyer_name quando Stripe não traz nome',()=>{
+ const baseMeta={site_id:'concurso_audiobook',project_id:'concurso_audiobook',product_slug:'redacao-nivel-fundamental-2026',buyer_name:'Andrea Lahas'};
+ const declined=row('d1',{payment_status:'unpaid',status:'open',metadata:baseMeta,payment_intent:{status:'requires_payment_method',last_payment_error:{decline_code:'do_not_honor'}}});
+ const pixOpen=row('d2',{payment_status:'unpaid',status:'open',metadata:baseMeta,payment_intent:{status:'requires_action',next_action:{type:'pix_display_qr_code'}}});
+ const abandoned=row('d3',{payment_status:'unpaid',status:'open',metadata:baseMeta,payment_intent:null});
+ const paid=row('d4',{payment_status:'paid',status:'complete',metadata:baseMeta});
+ const rows=commercialData([declined,pixOpen,abandoned,paid],[],false).rows;
+ assert.equal(rows[0].name,'Andrea Lahas');
+ assert.equal(rows[0].payment_detail,'Recusado: Recusado pelo banco');
+ assert.equal(rows[1].payment_detail,'Pix gerado (aguardando pagamento)');
+ assert.equal(rows[2].payment_detail,'Abriu o checkout sem enviar pagamento');
+ assert.equal(rows[3].payment_detail,'');
+});
 test('cidade vem dos cabeçalhos da borda, sem IP, e a lista não repete',()=>{
  const {localDoPedido,somarLocal}=require('../lib/geo');
  assert.equal(localDoPedido({headers:{'x-vercel-ip-city':'Goi%C3%A2nia','x-vercel-ip-country-region':'GO','x-vercel-ip-country':'BR'}}),'Goiânia/GO');

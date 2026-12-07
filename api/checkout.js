@@ -77,7 +77,7 @@ module.exports=async(req,res)=>{
     }
     await rpc('crm_upsert_lead',{payload:{email,name,whatsapp,product_slug:slug,marketing_consent:marketingConsent,visitor_id:clean(analytics.visitorId,120),session_id:clean(analytics.sessionId,120)}}).catch(error=>console.error('crm_upsert_lead',error));
     const desconto=await require('../lib/member').discountFor(req,email).catch(()=>null);
-    const opts={email,analytics,marketingConsent,embedded:true,bump:body.bump===true};
+    const opts={name,email,analytics,marketingConsent,embedded:true,bump:body.bump===true};
     if(desconto){opts.priceCents=Math.round(product.priceCents*(1-desconto.off));opts.offer=`membro${desconto.percent}`;}
     const session=await createCheckout(req,slug,opts);
     await rpc('crm_mark_checkout',{payload:{email,name,whatsapp,product_slug:slug,marketing_consent:marketingConsent,visitor_id:clean(analytics.visitorId,120),session_id:clean(analytics.sessionId,120),source:clean(analytics.source,120),medium:clean(analytics.medium,80),campaign:clean(analytics.campaign,240),stripe_session_id:session.id,amount_total_cents:product.priceCents,currency:product.currency}}).catch(error=>console.error('crm_mark_checkout',error));

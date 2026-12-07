@@ -154,6 +154,21 @@ module.exports = async (req,res) => {
       return res.status(200).json({received:true,pixExpired:true});
     }
 
+    if (event.type==='payment_intent.requires_action') {
+      const pi=event.data?.object;
+      if (!pi?.id || !belongs(pi.metadata||{})) return res.status(200).json({received:true,ignored:true});
+      const qr=pi.next_action?.pix_display_qr_code;
+      if (!qr) return res.status(200).json({received:true});
+      const product=getProduct(pi.metadata.product_slug);
+      const session=await sessionForPaymentIntent(pi.id).catch(()=>null);
+      const email=pi.receipt_email||sessionEmail(session);
+      if (product&&email) {
+        const key=`pix-pending-${session?.id||pi.id}`;
+        await sendRecoveryEmail({to:email,step:'pix',product,origin:baseUrl(req),ctaUrl:`${baseUrl(req)}/comprar.html?produto=${encodeURIComponent(product.slug)}&utm_source=email&utm_medium=transactional&utm_campaign=pix_pending`,pix:{code:qr.data,url:qr.hosted_instructions_url,expiresAt:qr.expires_at},idempotencyKey:key}).catch(error=>console.error('pix_email',error));
+      }
+      return res.status(200).json({received:true,pixPending:true});
+    }
+
     if (event.type==='payment_intent.payment_failed') {
       const pi=event.data?.object;
       if (!pi?.id || !belongs(pi.metadata||{})) return res.status(200).json({received:true,ignored:true});

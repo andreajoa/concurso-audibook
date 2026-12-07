@@ -23,7 +23,7 @@ module.exports = async (req, res) => {
   try {
     const all=[];let after='',truncated=false;
     for(let page=0;page<20;page++){
-      const params={limit:100,'created[gte]':Math.floor(new Date(activity.since).getTime()/1000)};
+      const params={limit:100,'created[gte]':Math.floor(new Date(activity.since).getTime()/1000),'expand[]':'data.payment_intent'};
       if(after)params.starting_after=after;
       const result=await request('/checkout/sessions',{method:'GET',params});
       const rows=Array.isArray(result.data)?result.data:[];all.push(...rows);
