@@ -22,17 +22,10 @@ jobs:
           while read n f; do
             curl -s -L -m 120 -A "Mozilla/5.0" -o "r$n.pdf" "$B/$f/@@display-file/file"; echo "$n $(stat -c%s r$n.pdf) $(file -b r$n.pdf | cut -c1-30)"
           done <<'L'
-          886 Resolucao8862021F.pdf
-          927 Resolucao9272022.pdf
-          927a Resolucao9272022ANEXO.pdf
-          900 Resolucao9002022.pdf
-          932 Resolucao9322022.pdf
-          808 Resolucao8082020.pdf
-          1025 resolucao10252026c.pdf
-          1032 resolucao10322026.pdf
-          811 Resolucao8112020.pdf
-          931 Resolucao9312022.pdf
-          844 Resolucao8442021.pdf
+          991 Resolucao9912023.pdf
+          998 Resolucao9982023n.pdf
+          1006 Resolucao10062024.pdf
+          976 Resolucao9762022n2.pdf
           L
           python - <<'PY'
           import glob, pymupdf as fitz
@@ -42,4 +35,4 @@ jobs:
                   open(f[:-4] + '.txt', 'w', encoding='utf-8').write(t); print(f, len(d), 'págs', len(t.split()), 'palavras')
               except Exception as e: print('ERRO', f, e)
           PY
-          cd .. && zip -qr contran_fontes_0712.zip contran && gh release upload untagged-178c210d37c1b32d5982 contran_fontes_0712.zip --clobber -R ${{ github.repository }}
+          cd .. && zip -qr contran_fontes_0712b.zip contran && gh release upload untagged-178c210d37c1b32d5982 contran_fontes_0712b.zip --clobber -R ${{ github.repository }}
