@@ -1,0 +1,93 @@
+{
+  "slug": "detran-ma-assistente-de-transito-2027",
+  "data": "2026-12-07",
+  "consultaPrincipal": "apostila detran ma",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/concurso-unificado-ma-assistente-transito-pdf",
+      "titulo": "Apostilas Opção: Concurso Unificado MA Assistente de Trânsito (PDF)",
+      "cobre": [
+        "digital R$ 42,97"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/concurso-unificado-ma-assistente-transito",
+      "titulo": "Editora Solução: Concurso Unificado MA Assistente de Trânsito",
+      "cobre": [
+        "digital R$ 45,70"
+      ]
+    },
+    {
+      "url": "https://www.novaconcursos.com.br/apostila/concurso-unificado-ma-assistente-transito",
+      "titulo": "Nova Concursos: Concurso Unificado MA Assistente de Trânsito",
+      "cobre": [
+        "digital R$ 70,00"
+      ]
+    }
+  ],
+  "precoRegra": "menor apostila PDF do mesmo cargo e edital em 07/12/2026: Apostilas Opção, R$ 42,97; menos R$ 2,00 = R$ 40,97, arredondado para baixo até ,90: R$ 40,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila detran ma pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila detran ma 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila concurso detran ma",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso detran ma 2026 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso detran maranhão 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso detran ma 2026 inscrições",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso detran materias",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "assistente de transito detran ma salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "simulado detran ma 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso detran ma edital",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Assistente de Trânsito do Detran-MA?",
+      "resposta": "O vencimento inicial é de R$ 2.080,24 para 30 horas semanais, mais a Gratificação de Atividade de Trânsito (GAT, Lei estadual nº 12.420/2024) prevista no Anexo VI do edital.",
+      "fonte": "Edital nº 02/2026 do Concurso Unificado MA (FCC), item 2.1 e Anexo VI"
+    },
+    {
+      "pergunta": "Quais matérias caem para Assistente de Trânsito do Detran-MA?",
+      "resposta": "20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), peso 1, e 30 de Específicos (Direito Constitucional e Administrativo, Legislação de Trânsito, Educação para o Trânsito, Atendimento ao Público e Gestão de Documentos), peso 2.",
+      "fonte": "Edital nº 02/2026, quadro de provas e Anexo V"
+    },
+    {
+      "pergunta": "O concurso do Detran-MA tem redação para Assistente de Trânsito?",
+      "resposta": "Não. Para o cargo 37 há só a prova objetiva de 50 questões, em 3 horas; a aprovação exige nota igual ou superior a 6,00.",
+      "fonte": "Edital nº 02/2026, quadro de provas e item 9.3"
+    },
+    {
+      "pergunta": "Onde é a prova do Detran-MA?",
+      "resposta": "Em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro ou São Luís, conforme a opção feita na inscrição; a aplicação está prevista para 11/04/2027, pela manhã.",
+      "fonte": "Edital nº 02/2026, Anexo III e cronograma de aplicação das provas"
+    }
+  ]
+}
