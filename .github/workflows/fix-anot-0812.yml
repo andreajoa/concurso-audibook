@@ -50,7 +50,7 @@ jobs:
           for velho in ['incluído pela Lei nº 8.930', 'Revogado pela Lei nº 9.455, de 7.4.1997', '2017 Vigência', 'Art. 232 - Promoção de migração ilegal', 'Art. 232. Promoção de migração ilegal', 'VII-A – (VETADO)', 'Parágrafo incluído pela Lei', 'Artigo incluído pela Lei', 'Inciso incluído pela Lei']:
               assert velho not in t2, ('sobrou anotação', velho)
           t1 = re.sub(r'(§ ?\d{1,2})o(?=-[A-Z]\b|[\s,;.)])', r'\1º', t1).replace('Lei no ', 'Lei nº ')
-          for m in re.finditer(r'(?<![A-Za-z])([a-z])\) (?:\(VETADO\) )?([a-z])\) ', t2):
+          for m in re.finditer(r'(?<![A-Za-z])([a-z])\) ([a-z])\) ', t2):
               assert ord(m.group(2)) != ord(m.group(1)) + 1, ('rótulo colado', t2[m.start()-40:m.end()+40])
           a, b = collections.Counter(t1.split()), collections.Counter(t2.split())
           sai, entra = a - b, b - a
