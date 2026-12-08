@@ -1,0 +1,88 @@
+{
+  "slug": "pc-pe-delegado-de-policia-2026",
+  "data": "2026-12-08",
+  "consultaPrincipal": "apostila delegado pc pe",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/pc-pe-delegado-policia-pdf",
+      "titulo": "Apostilas Opção: Apostila PC-PE 2026 em PDF - Delegado de Polícia",
+      "cobre": [
+        "digital R$ 84,63",
+        "792 páginas"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/pc-pe-delegado-policia-pdf",
+      "titulo": "Editora Solução: Apostila PC-PE 2026 em PDF - Delegado de Polícia",
+      "cobre": [
+        "digital R$ 86,02",
+        "790 páginas"
+      ]
+    }
+  ],
+  "precoRegra": "menor PDF do cargo em 08/12/2026: Apostilas Opção, R$ 84,63; menos R$ 2,00 = R$ 82,63, arredondado para baixo até ,90: R$ 81,90",
+  "caudaLonga": [
+    {
+      "consulta": "concurso delegado pc pe 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "delegado pc pe salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "delegado pc pe edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "delegado pc pe materias",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "delegado pc pe cebraspe",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital pc pe delegado 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pc pe delegado 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "delegado policia civil pernambuco salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso delegado policia civil pernambuco",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "quanto ganha um delegado da polícia civil pernambuco",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Delegado de Polícia da PC-PE?",
+      "resposta": "A remuneração inicial é de R$ 13.560,00 (Lei Complementar nº 548/2024).",
+      "fonte": "Edital nº 1 – PCPE/2026 (Cebraspe), item 2"
+    },
+    {
+      "pergunta": "Quais matérias caem para Delegado da PC-PE?",
+      "resposta": "Na objetiva: Constitucional 12, Administrativo 12, Penal 15, Processo Penal 15, Extravagante 10, Legislação Estadual 5, Medicina Legal 5, Criminologia 5, Civil e Empresarial 6, Direitos Humanos 5, Tributário 5 e Ambiental 5. A discursiva cobra Constitucional, Penal, Processo Penal e Extravagante.",
+      "fonte": "Edital nº 1 – PCPE/2026, item 22"
+    },
+    {
+      "pergunta": "Como é a peça prático-profissional do Delegado da PC-PE?",
+      "resposta": "Até 60 linhas, 70 dos 100 pontos da discursiva: representação por prisão temporária ou preventiva, busca e apreensão, interceptação telefônica, telemática ou ambiental, ou quebra de sigilo de dados.",
+      "fonte": "Edital nº 1 – PCPE/2026, item 9"
+    },
+    {
+      "pergunta": "Quantas vagas há para Delegado de Polícia na PC-PE 2026?",
+      "resposta": "45 vagas: 29 de ampla concorrência, 3 PcD, 11 para pretos e pardos, 1 para indígenas e 1 para quilombolas.",
+      "fonte": "Edital nº 1 – PCPE/2026, item 4.1"
+    }
+  ]
+}

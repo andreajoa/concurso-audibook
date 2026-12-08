@@ -2607,6 +2607,170 @@
       "note": "Prova objetiva realizada em 01/11/2026. Produto retirado da venda em 12/11/2026; manter acesso dos compradores anteriores."
     }
   },
+  "pc-pe-delegado-de-policia-2026": {
+    "slug": "pc-pe-delegado-de-policia-2026",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 2: Delegado de Polícia",
+    "examBoard": "Cebraspe",
+    "category": "Concursos públicos",
+    "name": "Apostila PC-PE Delegado de Polícia 2026 (Cebraspe) + audiobook",
+    "shortName": "PC-PE Delegado de Polícia 2026",
+    "edition": "Pós-edital · edição de 08/12/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3",
+    "author": "Trilha Aprova",
+    "audience": "Bacharéis em Direito candidatos a Delegado de Polícia da Polícia Civil de Pernambuco",
+    "currency": "brl",
+    "priceCents": 8190,
+    "stripePriceEnv": "STRIPE_PRICE_PC_PE_DELEGADO_DE_POLICIA_2026",
+    "description": "Apostila digital para Delegado de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático do cargo 2. PDF único de 1.774 páginas com 1.281 questões comentadas de cinco alternativas (a prova objetiva da PC-PE é de múltipla escolha A a E) e 2 simulados de 100 questões na distribuição exata da P1. As 12 disciplinas da objetiva: Direito Constitucional, Administrativo, Penal e Processual Penal; Legislação Penal e Processual Penal Extravagante; Legislação Estadual de Pernambuco; Medicina Legal; Criminologia; Direito Civil e Empresarial; Direitos Humanos; Direito Tributário e Direito Ambiental. Para a prova discursiva, um módulo inteiro sobre a peça prático-profissional do Delegado, com modelos de representação por prisão preventiva e temporária, busca e apreensão, interceptação telefônica e telemática e quebra de sigilo. Inclui a lei seca da legislação central (CP, CPP, Lei 9.296, LC 105, Lei 12.830, lavagem, terrorismo, organizações criminosas, drogas e legislação de PE) e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.774 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Delegado",
+      "1.281 questões comentadas com cinco alternativas, no formato da P1",
+      "2 simulados de 100 questões na distribuição exata da prova objetiva",
+      "Peça prático-profissional: modelos de representação do Delegado",
+      "Medicina Legal, Criminologia, Tributário e Ambiental do zero, conferidos na lei vigente",
+      "Legislação Extravagante com as leis novas e as penas atualizadas",
+      "Legislação de Pernambuco: CE-PE, Leis 6.425 e 6.123, LCs 137 e 317",
+      "Lei seca da legislação central e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "pc-pe-delegado-de-policia-2026/images/capa.png",
+      "pdfKey": "pc-pe-delegado-de-policia-2026/docs/apostila-pc-pe-delegado-de-policia-2026.pdf",
+      "pdfDownloadName": "Trilha_Aprova_PC-PE_Delegado_de_Policia.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PC-PE Delegado de Polícia (revisão da véspera)",
+        "key": "pc-pe-delegado-de-policia-2026/audio/resumo.mp3",
+        "downloadName": "Resumo_PC-PE_Delegado_de_Policia.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso de Delegado da PC-PE e Direito Constitucional",
+          "key": "pc-pe-delegado-de-policia-2026/audio/pt-br-v1/01-o-concurso-e-direito-constitucional.mp3",
+          "downloadName": "01-o-concurso-e-direito-constitucional.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Direito Administrativo e legislação estadual de Pernambuco",
+          "key": "pc-pe-delegado-de-policia-2026/audio/pt-br-v1/02-direito-administrativo-e-legislacao-de-pernambuco.mp3",
+          "downloadName": "02-direito-administrativo-e-legislacao-de-pernambuco.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Direito Penal: parte geral, crimes em espécie e jurisprudência",
+          "key": "pc-pe-delegado-de-policia-2026/audio/pt-br-v1/03-direito-penal.mp3",
+          "downloadName": "03-direito-penal.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Processo Penal, inquérito policial e a peça prático-profissional do Delegado",
+          "key": "pc-pe-delegado-de-policia-2026/audio/pt-br-v1/04-processo-penal-e-a-peca-do-delegado.mp3",
+          "downloadName": "04-processo-penal-e-a-peca-do-delegado.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Legislação Penal e Processual Penal Extravagante",
+          "key": "pc-pe-delegado-de-policia-2026/audio/pt-br-v1/05-legislacao-penal-extravagante.mp3",
+          "downloadName": "05-legislacao-penal-extravagante.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Medicina Legal e Criminologia",
+          "key": "pc-pe-delegado-de-policia-2026/audio/pt-br-v1/06-medicina-legal-e-criminologia.mp3",
+          "downloadName": "06-medicina-legal-e-criminologia.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Direito Civil, Direito Empresarial e Direito Tributário",
+          "key": "pc-pe-delegado-de-policia-2026/audio/pt-br-v1/07-direito-civil-empresarial-e-tributario.mp3",
+          "downloadName": "07-direito-civil-empresarial-e-tributario.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Direitos Humanos e Direito Ambiental",
+          "key": "pc-pe-delegado-de-policia-2026/audio/pt-br-v1/08-direitos-humanos-e-direito-ambiental.mp3",
+          "downloadName": "08-direitos-humanos-e-direito-ambiental.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-03-14",
+      "confirmed": false,
+      "source": "Cebraspe, Edital nº 1 – PCPE, de 2/10/2026 (cronograma) — inscrições de 15/10/2026 a 16/12/2026; prova objetiva de Delegado de Polícia em 14/3/2027, pela manhã, e discursiva à tarde",
+      "sourceUrl": "https://www.cebraspe.org.br/concursos/pc_pe_26"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Delegado de Polícia na PC-PE e qual é o salário?",
+        "a": "O Edital nº 1 – PCPE/2026 oferece 45 vagas de Delegado de Polícia (29 de ampla concorrência, 3 para pessoas com deficiência, 11 para pessoas pretas e pardas, 1 para indígenas e 1 para quilombolas), dentro de um total de 1.315 vagas. A remuneração inicial é de R$ 13.560,00 (Lei Complementar nº 548/2024)."
+      },
+      {
+        "q": "Quais são os requisitos para Delegado da PC-PE?",
+        "a": "Bacharelado em Direito, 3 anos de atividade jurídica ou policial, comprovados na posse, e CNH de categoria B, no mínimo, conforme o edital retificado pelo Edital nº 3, de 9/11/2026."
+      },
+      {
+        "q": "Quando é a prova de Delegado da PC-PE e qual é a banca?",
+        "a": "A banca é o Cebraspe, com participação da OAB em todas as fases. As inscrições vão de 15/10/2026 a 16/12/2026, até as 18h, pelo site cebraspe.org.br/concursos/pc_pe_26, com taxa de R$ 350,00 paga até 18/12/2026. A prova objetiva (100 questões, 5 horas) é em 14/3/2027, pela manhã, e a discursiva (4 horas), à tarde, em Arcoverde, Caruaru, Petrolina e Recife."
+      },
+      {
+        "q": "Como é a prova discursiva de Delegado da PC-PE?",
+        "a": "Vale 100 pontos: 2 questões de até 10 linhas (15 pontos cada) e uma peça prático-profissional de até 60 linhas (70 pontos), como a representação por prisão preventiva ou temporária, busca e apreensão, interceptação ou quebra de sigilo. É eliminado quem faz menos de 50 pontos. Depois vêm prova oral, títulos, exames, TAF, investigação social, avaliação psicológica e curso de formação."
+      },
+      {
+        "q": "Onde comprar a apostila de Delegado da PC-PE em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ],
+    "seoTitle": "Apostila PC-PE Delegado de Polícia 2026 PDF | Trilha Aprova",
+    "seoDescription": "Apostila PC-PE Delegado de Polícia em PDF (Cebraspe): 12 disciplinas da P1, peça do Delegado, 1.281 questões, 2 simulados de 100 e audiobook.",
+    "storefront": {
+      "badge": "POLÍCIA CIVIL DE PERNAMBUCO • DELEGADO DE POLÍCIA • CEBRASPE",
+      "cover3d": "/assets/capa-pc-pe-delegado-de-policia-2026-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PC-PE: 45 vagas para Delegado de Polícia. As 12 disciplinas, a peça do Delegado e 1.281 questões",
+      "shortTag": "PC-PE · Delegado de Polícia",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.774 páginas: as 12 disciplinas da P1 + peça do Delegado"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 + 1.081 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "CP, CPP, Lei 9.296, LC 105, leis penais especiais e legislação de PE"
+        }
+      ],
+      "subheadline": "Delegado de Polícia · Cargo 2 · Bacharel em Direito · Banca Cebraspe · Prova em 14/03/2027",
+      "comboCovers": [
+        "/assets/capa-pc-pe-delegado-de-policia-2026-simulados-3d.webp",
+        "/assets/capa-pc-pe-delegado-de-policia-2026-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Polícia Civil de Pernambuco (PE)",
+        "cargo": "Delegado de Polícia",
+        "salario": "R$ 13.560,00",
+        "vagas": "45",
+        "taxa": "R$ 350,00",
+        "inscricoes": "15/10/2026 a 16/12/2026",
+        "requisito": "Bacharel em Direito + 3 anos de atividade jurídica ou policial + CNH B",
+        "url": "https://www.cebraspe.org.br/concursos/pc_pe_26",
+        "paginas": 1774,
+        "questoes": 1281
+      },
+      "area": "seguranca"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "pc-pe-escrivao-de-policia-2026": {
     "slug": "pc-pe-escrivao-de-policia-2026",
     "active": true,
