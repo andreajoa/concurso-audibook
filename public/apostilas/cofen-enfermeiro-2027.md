@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.651 páginas, feito pelo Concurso Público nº 1/2026 do Cofen (Instituto Quadrix), cargo 411
+- PDF único com 1.650 páginas, feito pelo Concurso Público nº 1/2026 do Cofen (Instituto Quadrix), cargo 411
 - 3.039 itens Certo ou Errado comentados, no formato da prova
 - 2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)
 - Complementares completos: Direito Constitucional, Direito Administrativo e legislação específica do edital
