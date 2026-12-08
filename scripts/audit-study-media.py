@@ -135,7 +135,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['cofen', 'arquivista', 'gabarito', 'simulado', 'lei nº 8.159/1991'],
     },
     'cofen-analista-de-gestao-de-pessoas-2027': {
-        'pages': 1354,
+        'pages': 1346,
         'topics': ['cofen', 'gestão de pessoas', 'gabarito', 'simulado', 'lei nº 6.019/1974'],
     },
     'cofen-analista-de-pessoal-2027': {
