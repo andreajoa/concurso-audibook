@@ -195,7 +195,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['policial rodoviário federal', 'cebraspe', 'contran', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-2027': {
-        'pages': 1651,
+        'pages': 1650,
         'topics': ['enfermeiro', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-fiscal-2027': {

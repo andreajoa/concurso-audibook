@@ -1,0 +1,32 @@
+name: Cofen GP 1.346 e Enfermeiro 1.650 paginas - site
+on:
+  push:
+    branches: [claude/cofgp-paginas]
+    paths: ['.github/workflows/cofgp-paginas.yml']
+permissions:
+  contents: write
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Gerar HTML, sitemap, llms e feed
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: |
+          npm run verify && npm run verify:seo
+          ! grep -rl "1\.354 páginas\|1\.651 páginas" public/apostilas public/llms.txt public/llms-full.txt
+          grep -c "1.346 páginas" public/apostilas/cofen-analista-de-gestao-de-pessoas-2027.md
+      - name: Gravar no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/cofgp-paginas.yml
+          git add -A public content products
+          git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
+          git commit -q -m "Cofen Enfermeiro: páginas do site com 1.650 páginas (build-seo)"
+          git push -q origin HEAD:claude/cofgp-paginas
