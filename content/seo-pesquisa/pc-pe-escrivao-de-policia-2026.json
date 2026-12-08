@@ -1,0 +1,95 @@
+{
+  "slug": "pc-pe-escrivao-de-policia-2026",
+  "data": "2026-12-08",
+  "consultaPrincipal": "apostila escrivão pc pe",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/pc-pe-escrivao-policia-pdf",
+      "titulo": "Apostilas Opção: Apostila PC-PE 2026 em PDF - Escrivão de Polícia",
+      "cobre": [
+        "digital R$ 62,50",
+        "518 páginas"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/pc-pe-escrivao-policia-pdf",
+      "titulo": "Editora Solução: Apostila PC-PE 2026 em PDF - Escrivão de Polícia",
+      "cobre": [
+        "digital R$ 65,86"
+      ]
+    },
+    {
+      "url": "https://www.novaconcursos.com.br/apostila/pc-pe-escrivao-policia-pdf",
+      "titulo": "Nova Concursos: Apostila PC-PE 2026 em PDF - Escrivão de Polícia",
+      "cobre": [
+        "digital R$ 98,00",
+        "562 páginas"
+      ]
+    }
+  ],
+  "precoRegra": "menor PDF do cargo em 08/12/2026: Apostilas Opção, R$ 62,50; menos R$ 2,00 = R$ 60,50, arredondado para baixo até ,90: R$ 59,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila escrivão pc pe",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pc pe escrivão 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "escrivão polícia civil pernambuco salário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "pc pe escrivão arquivologia",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "prova de digitação pc pe escrivão",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila pc pe 2026 pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso polícia civil pernambuco cebraspe",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "simulado pc pe escrivão",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "noções de arquivologia cebraspe",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "escrivão pc pe vagas",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Escrivão de Polícia da PC-PE?",
+      "resposta": "A remuneração inicial é de R$ 5.667,92 (Lei Complementar nº 551/2024), para 40 horas semanais.",
+      "fonte": "Edital nº 1 – PCPE/2026 (Cebraspe), item 2"
+    },
+    {
+      "pergunta": "O que cai de diferente para Escrivão na PC-PE?",
+      "resposta": "Noções de Arquivologia, no lugar da Contabilidade Geral do Agente, e a prova prática de digitação, eliminatória, com mínimo de 100 toques líquidos.",
+      "fonte": "Edital nº 1 – PCPE/2026, itens 14 (digitação) e 22 (objetos de avaliação)"
+    },
+    {
+      "pergunta": "Como é calculada a nota da digitação do Escrivão da PC-PE?",
+      "resposta": "Toques líquidos = (total de toques − 3 × erros) ÷ 10, em 10 minutos; elimina quem fica abaixo de 100.",
+      "fonte": "Edital nº 1 – PCPE/2026, item 14"
+    },
+    {
+      "pergunta": "Quantas vagas há para Escrivão de Polícia na PC-PE 2026?",
+      "resposta": "70 vagas: 45 de ampla concorrência, 4 PcD, 18 para pretos e pardos, 2 para indígenas e 1 para quilombolas.",
+      "fonte": "Edital nº 1 – PCPE/2026, item 4.1"
+    }
+  ]
+}

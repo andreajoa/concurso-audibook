@@ -98,6 +98,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 638,
         'topics': ['técnico legislativo', 'santa helena', 'regimento', 'gabarito', 'simulado'],
     },
+    'pc-pe-escrivao-de-policia-2026': {
+        'pages': 1619,
+        'topics': ['escrivão de polícia', 'pernambuco', 'cebraspe', 'arquivologia', 'gabarito', 'simulado'],
+    },
     'pc-pe-agente-de-policia-2026': {
         'pages': 1664,
         'topics': ['agente de polícia', 'pernambuco', 'cebraspe', 'gabarito', 'simulado'],
