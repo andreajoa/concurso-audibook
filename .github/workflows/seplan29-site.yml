@@ -67,3 +67,4 @@ jobs:
           git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
           git commit -q -m "SEPLAN-MA Analista de Planejamento e Orçamento: capas, amostra e páginas do site geradas na nuvem (build-seo)"
           git push -q origin HEAD:claude/seplan29-site
+# seo curto
