@@ -1,11 +1,11 @@
 # Apostila Cofen Analista de Gestão de Pessoas (Quadrix) — PDF + Audiobook
 
-> Apostila Cofen 2027 Analista de Gestão de Pessoas (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 1.354 páginas e 2.568 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de analista de gestão de pessoas do conselho federal de enfermagem, graduados em administração, pedagogia, psicologia ou recursos humanos, em brasília/df, tendo como referência Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista de Gestão de Pessoas e a banca Instituto Quadrix.
+> Apostila Cofen 2027 Analista de Gestão de Pessoas (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 1.346 páginas e 2.568 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de analista de gestão de pessoas do conselho federal de enfermagem, graduados em administração, pedagogia, psicologia ou recursos humanos, em brasília/df, tendo como referência Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista de Gestão de Pessoas e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cofen-analista-de-gestao-de-pessoas-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cofen-analista-de-gestao-de-pessoas-2027.md
 - **Preço:** R$ 39,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.354 páginas e 2.568 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.346 páginas e 2.568 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos ao cargo de Analista de Gestão de Pessoas do Conselho Federal de Enfermagem, graduados em Administração, Pedagogia, Psicologia ou Recursos Humanos, em Brasília/DF
 - **Concurso / referência:** Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista de Gestão de Pessoas · Banca Instituto Quadrix · Pós-edital · edição de 03/12/2026 · Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)
 - **Autoria editorial:** Trilha Aprova

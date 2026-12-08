@@ -464,7 +464,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['seplan-ma', 'plano plurianual', 'gabarito', 'simulado', 'responsabilidade fiscal', 'redação'],
     },
     'seplan-ma-especialista-em-gestao-publica-2027': {
-        'pages': 1401,
+        'pages': 1392,
         'topics': ['seplan-ma', 'políticas públicas', 'gabarito', 'simulado', 'responsabilidade fiscal', 'redação'],
     },
     'stc-ma-auditor-area-geral-2027': {
