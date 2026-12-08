@@ -1,0 +1,80 @@
+name: Lei seca - anotacoes do Planalto (12 PDFs)
+on:
+  push:
+    branches: [claude/fix-anot-0812]
+    paths: ['.github/workflows/fix-anot-0812.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fix-anot-0812
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include: [{"slug": "cofen-advogado-2027", "asset": "850989758", "size": "2210708"}, {"slug": "cofen-analista-de-gestao-de-pessoas-2027", "asset": "850989745", "size": "2048571"}, {"slug": "cofen-analista-de-pessoal-2027", "asset": "850989751", "size": "2079996"}, {"slug": "guarda-municipal-sao-goncalo-2026", "asset": "850989752", "size": "2165223"}, {"slug": "ministerio-saude-gestor-2026", "asset": "850989749", "size": "2093996"}, {"slug": "ministerio-saude-tecnico-analista-2026", "asset": "850989857", "size": "1983762"}, {"slug": "pc-ac-oficial-investigador-2026", "asset": "850989876", "size": "2174704"}, {"slug": "pc-pe-agente-de-policia-2026", "asset": "850989938", "size": "2088635"}, {"slug": "policia-penal-pe-2026", "asset": "850989917", "size": "2189594"}, {"slug": "prf-policial-rodoviario-federal-2027", "asset": "850989923", "size": "2288236"}, {"slug": "sme-sao-joao-de-meriti-professor-ii-2026", "asset": "850989990", "size": "2077887"}, {"slug": "sme-sao-joao-de-meriti-professor-ii-mediador-2026", "asset": "850990015", "size": "2071136"}]
+    env:
+      SLUG: ${{ matrix.slug }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF (Chrome headless)
+        run: cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py
+      - name: Conferir PDF novo contra o PDF atual do R2
+        run: |
+          python - <<'PY'
+          import os, re, collections, boto3
+          import pymupdf as fitz
+          slug = os.environ['SLUG']; key = f'{slug}/docs/apostila-{slug}.pdf'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'velho.pdf')
+          def txt(f):
+              d = fitz.open(f); return len(d), ' '.join(' '.join(p.get_text().split()) for p in d), d
+          n1, t1, _ = txt('velho.pdf'); n2, t2, d = txt('v1/apostila.pdf')
+          print('PAGINAS velho', n1, 'novo', n2, flush=True)
+          assert abs(n1 - n2) <= 2, 'número de páginas mudou demais'
+          for velho in ['incluído pela Lei nº 8.930', 'Revogado pela Lei nº 9.455, de 7.4.1997', '2017 Vigência', 'Art. 232 - Promoção de migração ilegal', 'Art. 232. Promoção de migração ilegal', 'VII-A – (VETADO)', 'Parágrafo incluído pela Lei', 'Artigo incluído pela Lei', 'Inciso incluído pela Lei']:
+              assert velho not in t2, ('sobrou anotação', velho)
+          t1 = re.sub(r'(§ ?\d{1,2})o(?=-[A-Z]\b|[\s,;.)])', r'\1º', t1).replace('Lei no ', 'Lei nº ')
+          for m in re.finditer(r'(?<![A-Za-z])([a-z])\) (?:\(VETADO\) )?([a-z])\) ', t2):
+              assert ord(m.group(2)) != ord(m.group(1)) + 1, ('rótulo colado', t2[m.start()-40:m.end()+40])
+          a, b = collections.Counter(t1.split()), collections.Counter(t2.split())
+          sai, entra = a - b, b - a
+          print('SAIU', sum(sai.values()), dict(sai.most_common(40)), flush=True)
+          print('ENTROU', sum(entra.values()), dict(entra.most_common(40)), flush=True)
+          assert sum(sai.values()) <= 400 and sum(entra.values()) <= 150, 'diferença maior que a correção'
+          c = collections.Counter()
+          for p in list(d)[20:60]:
+              for bl in p.get_text('dict')['blocks']:
+                  for l in bl.get('lines', []):
+                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
+          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, flush=True); assert corpo >= 10.5
+          print('PDF_OK', slug, n2, flush=True)
+          PY
+      - name: Guardar PDF no rascunho
+        run: cp v1/apostila.pdf pdf_${SLUG}-anot0812.pdf && gh release upload untagged-178c210d37c1b32d5982 pdf_${SLUG}-anot0812.pdf --clobber -R ${{ github.repository }}
+      - name: Enviar PDF ao R2 (privado)
+        run: |
+          python - <<'PY'
+          import boto3, os
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = f'{slug}/docs/apostila-{slug}.pdf'
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
