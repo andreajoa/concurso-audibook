@@ -1,0 +1,136 @@
+name: Audiobooks - refaz faixas com separador de tabela lido em voz alta
+on:
+  push:
+    branches: [claude/traco-audio-0812]
+    paths: ['.github/workflows/traco-audio-0812.yml']
+permissions:
+  contents: write
+concurrency:
+  group: traco-audio-0812
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        include:
+          - {slug: detran-ma-analista-de-transito-2027, nome: 02-portugues-matematica-e-informatica}
+          - {slug: detran-ma-assistente-de-transito-2027, nome: 02-portugues-matematica-e-informatica}
+          - {slug: guarda-civil-municipal-angra-dos-reis-2026, nome: 08-gramatica-e-raciocinio-logico}
+          - {slug: ministerio-saude-gestor-2026, nome: 08-raciocinio-logico}
+          - {slug: ministerio-saude-tecnico-analista-2026, nome: 08-raciocinio-logico}
+          - {slug: pc-ac-oficial-investigador-2026, nome: 03-contabilidade-e-analise-financeira}
+          - {slug: pc-ac-oficial-investigador-2026, nome: 04-estatistica-arquivologia-e-administracao}
+          - {slug: pc-ac-oficial-investigador-2026, nome: 08-raciocinio-logico-e-informatica}
+          - {slug: pc-pe-agente-de-policia-2026, nome: 05-contabilidade-e-legislacao-de-pernambuco}
+          - {slug: sead-ma-assistente-de-administracao-2027, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-especialista-supervisao-escolar-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-aee-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-arte-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-biologia-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-educacao-fisica-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-filosofia-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-fisica-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-geografia-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-historia-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-ingles-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-matematica-2026, nome: 03-numeros-e-financeira}
+          - {slug: seduc-ma-professor-matematica-2026, nome: 04-funcoes-e-polinomios}
+          - {slug: seduc-ma-professor-matematica-2026, nome: 05-geometria}
+          - {slug: seduc-ma-professor-matematica-2026, nome: 06-contagem-probabilidade-estatistica}
+          - {slug: seduc-ma-professor-quimica-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seduc-ma-professor-sociologia-2026, nome: 02-portugues-matematica-e-informatica}
+          - {slug: see-sp-professor-ciencias-2027, nome: 01-a-prova-e-a-gestao-da-sala-de-aula}
+          - {slug: see-sp-professor-educacao-especial-di-2027, nome: 01-a-prova-e-a-gestao-da-sala-de-aula}
+          - {slug: see-sp-professor-educacao-especial-tea-2027, nome: 01-a-prova-e-a-gestao-da-sala-de-aula}
+          - {slug: see-sp-professor-educacao-fisica-2027, nome: 01-a-prova-e-a-gestao-da-sala-de-aula}
+          - {slug: see-sp-professor-fisica-2027, nome: 01-a-prova-e-a-gestao-da-sala-de-aula}
+          - {slug: see-sp-professor-geografia-2027, nome: 01-a-prova-e-a-gestao-da-sala-de-aula}
+          - {slug: see-sp-professor-ingles-2027, nome: 01-a-prova-e-a-gestao-da-sala-de-aula}
+          - {slug: see-sp-professor-lingua-portuguesa-2027, nome: 01-a-prova-e-a-gestao-da-sala-de-aula}
+          - {slug: see-sp-professor-matematica-2027, nome: 01-a-prova-e-a-gestao-da-sala-de-aula}
+          - {slug: see-sp-professor-quimica-2027, nome: 01-a-prova-e-a-gestao-da-sala-de-aula}
+          - {slug: seplan-ma-analista-financas-controle-2027, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seplan-ma-analista-planejamento-orcamento-2027, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seplan-ma-especialista-em-gestao-publica-2027, nome: 02-portugues-matematica-e-informatica}
+          - {slug: sp-aguas-especialista-gestao-ambiental-2026, nome: 04-hidrologia-e-mudancas-climaticas}
+          - {slug: sp-aguas-especialista-gestao-ambiental-2026, nome: 05-geoprocessamento}
+          - {slug: sp-aguas-especialista-gestao-ambiental-2026, nome: 07-pensamento-analitico-e-digital}
+          - {slug: sp-aguas-especialista-gestao-recursos-hidricos-2026, nome: 02-hidrologia}
+          - {slug: sp-aguas-especialista-gestao-recursos-hidricos-2026, nome: 03-hidraulica-e-infraestrutura}
+          - {slug: sp-aguas-especialista-gestao-recursos-hidricos-2026, nome: 04-hidrogeologia-e-barragens}
+          - {slug: sp-aguas-especialista-gestao-recursos-hidricos-2026, nome: 06-meio-ambiente-e-geoprocessamento}
+          - {slug: sp-aguas-especialista-gestao-recursos-hidricos-2026, nome: 07-pensamento-analitico-e-digital}
+          - {slug: stc-ma-auditor-area-geral-2027, nome: 02-portugues-matematica-e-informatica}
+    env:
+      SLUG: ${{ matrix.slug }}
+      N: ${{ matrix.nome }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3
+      - name: Voz aprovada e roteiro corrigido
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671778 > v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
+          sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/850725481 > t.zip
+          test "$(stat -c%s t.zip)" -eq 1495186 && unzip -q t.zip -d src && mkdir -p tts && cp "src/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+          ! grep -q 'traço, traço, traço traço, traço, traço' "tts/$N.txt"
+
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None
+          for txt, pausa in partes:
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+          w.close()
+          PY
+          for f in b/*.txt; do i=$(basename $f .txt); timeout 900 python s.py $f b/$i.wav || { echo "FALHOU $i: $(head -c 400 $f)"; exit 1; }; done
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
