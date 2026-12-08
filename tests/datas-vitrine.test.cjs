@@ -18,14 +18,19 @@ test('textos sem data ou já encerrados não mudam', () => {
   assert.equal(inscricoesTexto(null, '2027-01-01'), null);
 });
 
-test('Matão Assistente sai da venda no dia seguinte à prova; Santos já foi retirada', () => {
+test('Matão Assistente e Santos retiradas da venda depois da prova', () => {
   const catalog = require('../products/catalog.json');
   const santos = catalog['professor-adjunto-i-ibam-santos-2026'];
   const matao = catalog['matao-sp-assistente-administrativo-2026'];
   assert.equal(santos.active, false);
   assert.equal(sellable(santos, new Date('2026-11-30T12:00:00Z')), false);
-  assert.equal(sellable(matao, new Date('2026-12-06T12:00:00Z')), true);
-  assert.equal(sellable(matao, new Date('2026-12-07T12:00:00Z')), false);
+  assert.equal(matao.active, false);
+  assert.equal(matao.withdrawal.preserveExistingAccess, true);
+  assert.equal(sellable(matao, new Date('2026-12-08T12:00:00Z')), false);
+  // A regra de data continua valendo para qualquer apostila ativa: vende no dia da prova, sai no dia seguinte.
+  const ativa = { ...matao, active: true };
+  assert.equal(sellable(ativa, new Date('2026-12-06T12:00:00Z')), true);
+  assert.equal(sellable(ativa, new Date('2026-12-07T12:00:00Z')), false);
 });
 
 test('Kit Base a R$ 49,90', () => {
