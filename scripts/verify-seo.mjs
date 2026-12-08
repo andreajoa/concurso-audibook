@@ -406,18 +406,19 @@ if (!exists(paginaMatao)) {
   const avisoAberto = html.includes('Já há concursos com inscrições abertas em Matão.');
   const avisoFechado = html.includes('Quer saber quando abrir concurso em Matão?');
   if (avisoAberto === avisoFechado) fail('Matão precisa exibir exatamente um aviso de inscrições (aberto ou fechado)');
-  if (!html.includes('apostila-matao')) fail('Matão sem apresentação da nova apostila');
-  if (!/R\$ \d+,\d{2}/.test(html)) fail('Matão sem preço da nova apostila');
   const temCheckout = html.includes('href="/comprar?produto=matao-sp-assistente-administrativo-2026"');
   const { createRequire } = await import('node:module');
   const { sellable } = createRequire(import.meta.url)('../lib/exam-watch.js');
   if (catMatao?.active === true && sellable(catMatao, process.env.SITE_UPDATED ? new Date(process.env.SITE_UPDATED + 'T12:00:00Z') : new Date())) {
+    if (!html.includes('apostila-matao')) fail('Matão sem apresentação da nova apostila');
+    if (!/R\$ \d+,\d{2}/.test(html)) fail('Matão sem preço da nova apostila');
     if (!temCheckout) fail('produto de Matão ativo sem link de compra na página do concurso');
   } else {
+    // Retirada da venda (08/12/2026): nem checkout nem a apresentação da apostila na página do município.
     if (temCheckout) fail('Matão indisponível com checkout liberado indevidamente');
-    if (!html.includes('disabled aria-disabled="true"')) fail('Matão indisponível sem sinalização do botão de compra');
+    if (html.includes('class="apostila-matao"')) fail('Matão retirada da venda ainda aparece na página do município');
   }
-  ok('Matão com inscrições abertas, apostila e checkout sincronizado com catálogo');
+  ok('Página de Matão com checkout e apresentação da apostila sincronizados com o catálogo');
 }
 
 // ------------------------------------------------------------------ IndexNow

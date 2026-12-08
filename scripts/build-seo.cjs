@@ -1916,6 +1916,8 @@ function apostilaMunicipio(m) {
   if (m.uf !== 'SP' || m.municipioSlug !== 'matao') return '';
   const slug = 'matao-sp-assistente-administrativo-2026';
   const p = catalog[slug];
+  // Retirada da venda (prova já realizada): a página do município não mostra a apostila (nem "em preparação").
+  if (!p || p.active === false || !vendavel(p)) return '';
   const disponivel = vendavel(p) && p?.assets?.chapters?.length === 8;
   const capa = disponivel
     ? p.storefront.cover3d

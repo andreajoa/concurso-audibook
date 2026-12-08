@@ -190,6 +190,11 @@
       "source": "/apostilas/professor-adjunto-i-ibam-santos-2026",
       "destination": "/apostilas-para-concurso",
       "permanent": true
+    },
+    {
+      "source": "/apostilas/matao-sp-assistente-administrativo-2026",
+      "destination": "/apostilas-para-concurso",
+      "permanent": true
     }
   ]
 }

@@ -17394,7 +17394,7 @@
   },
   "matao-sp-assistente-administrativo-2026": {
     "slug": "matao-sp-assistente-administrativo-2026",
-    "active": true,
+    "active": false,
     "brand": "Trilha Aprova",
     "contest": "Prefeitura de Matão - Concurso Público 01/2026",
     "examBoard": "IBAM",
@@ -17539,6 +17539,12 @@
       "confirmed": true,
       "source": "IBAM, Edital de Convocação para as Provas Objetivas do Concurso Público 01/2026 da Prefeitura de Matão — provas em 06/12/2026 (domingo)",
       "sourceUrl": "https://www.ibamsp-concursos.org.br/informacoes/204/"
+    },
+    "withdrawal": {
+      "date": "2026-12-08",
+      "reason": "Retirada da venda e do site por decisão do André: a prova foi em 06/12/2026. Ninguém novo vê nem compra. Material guardado para um próximo concurso de Assistente Administrativo em Matão (trocar edital e revisar antes de reativar).",
+      "preserveExistingAccess": true,
+      "reuseForNextContest": true
     }
   },
   "guarda-civil-municipal-angra-dos-reis-2026": {
