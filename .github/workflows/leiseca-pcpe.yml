@@ -1,4 +1,4 @@
-name: PC-PE Agente e Escrivão - PDF com a lei seca corrigida
+name: PC-PE Agente, Escrivão e Delegado - PDF com lei seca e pontuação corrigidas
 on:
   push:
     branches: [claude/leiseca-pcpe]
@@ -19,12 +19,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { SLUG: pc-pe-agente-de-policia-2026, ASSET: 852781347, SIZE: 2086818, TAG: ag,
+          - { SLUG: pc-pe-agente-de-policia-2026, ASSET: 852816651, SIZE: 2086787, TAG: ag,
               DEVE: 'PC-PE · Agente de Polícia|Gabarito comentado — Simulado 2|Contabilidade Geral|Edital nº 1 – PCPE|Cebraspe|Estatuto do Policial Civil|Agente de Polícia|Lei nº 12.850',
-              NAO: 'PC-PE · Escrivão|Noções de Arquivologia|Prova prática de digitação|Cofen|Enfermagem|IFG|Instituto Federal|Fundação Carlos Chagas|SEAD-MA|PC-AC|Revogado pela|Incluído pela|Redação dada|passa a vigorar|passam a vigorar|recém-nascido Art|mediante fraude Art|VETADO' }
-          - { SLUG: pc-pe-escrivao-de-policia-2026, ASSET: 852781345, SIZE: 2110113, TAG: escr,
+              NAO: 'PC-PE · Escrivão|Noções de Arquivologia|Prova prática de digitação|Cofen|Enfermagem|IFG|Instituto Federal|Fundação Carlos Chagas|SEAD-MA|PC-AC|Revogado pela|Incluído pela|Redação dada|passa a vigorar|passam a vigorar|recém-nascido Art|mediante fraude Art|VETADO|:. Pena' }
+          - { SLUG: pc-pe-escrivao-de-policia-2026, ASSET: 852816622, SIZE: 2110089, TAG: escr,
               DEVE: 'PC-PE · Escrivão de Polícia|Gabarito comentado — Simulado 2|Noções de Arquivologia|Prova prática de digitação|Lei nº 8.159|Decreto nº 10.278|Edital nº 1 – PCPE|Cebraspe|Estatuto do Policial Civil|Escrivão de Polícia',
-              NAO: 'Contabilidade Geral|PC-PE · Agente|Cofen|Enfermagem|IFG|Instituto Federal|Fundação Carlos Chagas|SEAD-MA|PC-AC|Revogado pela|Incluído pela|Redação dada|1.834 questões|passa a vigorar|passam a vigorar|recém-nascido Art|mediante fraude Art|VETADO' }
+              NAO: 'Contabilidade Geral|PC-PE · Agente|Cofen|Enfermagem|IFG|Instituto Federal|Fundação Carlos Chagas|SEAD-MA|PC-AC|Revogado pela|Incluído pela|Redação dada|1.834 questões|passa a vigorar|passam a vigorar|recém-nascido Art|mediante fraude Art|VETADO|:. Pena' }
+          - { SLUG: pc-pe-delegado-de-policia-2026, ASSET: 852816621, SIZE: 2341280, TAG: del,
+              DEVE: 'PC-PE · Delegado de Polícia|Gabarito comentado — Simulado 2|Medicina Legal|Criminologia|Lei nº 9.296/1996|Lei Complementar nº 105/2001|Edital nº 1 – PCPE|Cebraspe|ACADEPOL|Delegado de Polícia|peça prático-profissional',
+              NAO: 'Contabilidade Geral|PC-PE · Agente|PC-PE · Escrivão|Arquivologia|Cofen|IFG|Instituto Federal|Fundação Carlos Chagas|SEAD-MA|Maranhão|PC-AC|Revogado pela|Incluído pela|Redação dada|1.819 questões|1.834 questões|60 questões|DPDF|prova prática de digitação|passa a vigorar|passam a vigorar|VETADO|:. Pena' }
     env:
       SLUG: ${{ matrix.SLUG }}
     timeout-minutes: 170
