@@ -1,0 +1,86 @@
+{
+  "slug": "sead-ma-tecnico-em-contabilidade-2027",
+  "data": "2026-12-08",
+  "consultaPrincipal": "apostila sead ma técnico em contabilidade",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/concurso-unificado-ma-assistente-tecnico-tecnico-contabilidade-pdf",
+      "titulo": "Apostilas Opção: Concurso Unificado MA Assistente Técnico – Técnico em Contabilidade (PDF)",
+      "cobre": [
+        "digital R$ 42,97"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/concurso-unificado-ma-assistente-tecnico-tecnico-contabilidade",
+      "titulo": "Editora Solução: Concurso Unificado MA Assistente Técnico – Técnico em Contabilidade",
+      "cobre": [
+        "digital R$ 45,02"
+      ]
+    }
+  ],
+  "precoRegra": "menor PDF do cargo em 08/12/2026: Apostilas Opção, R$ 42,97; menos R$ 2,00 = R$ 40,97, arredondado para baixo até ,90: R$ 40,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila sead ma",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso sead ma 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "técnico em contabilidade sead ma",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso unificado ma técnico em contabilidade",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila concurso unificado ma pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso unificado ma nível médio",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso sead maranhão",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "simulado concurso unificado ma",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso unificado ma fcc",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila técnico em contabilidade fcc",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Técnico em Contabilidade da SEAD-MA?",
+      "resposta": "O vencimento inicial é de R$ 1.631,76 para 30 horas semanais; o Anexo VI do edital informa que não há gratificação específica.",
+      "fonte": "Edital nº 01/2026 do Concurso Unificado MA (FCC), quadro de cargos e Anexo VI"
+    },
+    {
+      "pergunta": "Quais matérias caem para Técnico em Contabilidade da SEAD-MA?",
+      "resposta": "20 questões de Conhecimentos Gerais (peso 1) e 30 de Específicos (peso 2): contabilidade geral, contabilidade aplicada ao setor público, orçamento público e administração financeira e orçamentária.",
+      "fonte": "Edital nº 01/2026, Anexo V, cargo 42"
+    },
+    {
+      "pergunta": "Tem redação na prova de Técnico em Contabilidade da SEAD-MA?",
+      "resposta": "Não. Para o nível médio há só a prova objetiva, com 50 questões de cinco alternativas em 3 horas.",
+      "fonte": "Edital nº 01/2026, quadro de provas"
+    },
+    {
+      "pergunta": "Qual é o requisito para Técnico em Contabilidade da SEAD-MA?",
+      "resposta": "Certificado de conclusão de curso de formação profissional técnica de nível médio e habilitação legal específica, nos termos da especialidade do cargo.",
+      "fonte": "Edital nº 01/2026, quadro de cargos e requisitos"
+    }
+  ]
+}

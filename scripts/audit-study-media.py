@@ -463,6 +463,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 2311,
         'topics': ['stc-ma', 'auditoria', 'gabarito', 'simulado', 'responsabilidade fiscal', 'estudo de caso'],
     },
+    'sead-ma-tecnico-em-contabilidade-2027': {
+        'pages': 1450,
+        'topics': ['sead-ma', 'contabilidade', 'gabarito', 'simulado', 'nbc tsp', 'orçamento'],
+    },
     'sead-ma-assistente-de-administracao-2027': {
         'pages': 1432,
         'topics': ['sead-ma', 'administração', 'gabarito', 'simulado', 'responsabilidade fiscal', 'lei nº 14.133'],
