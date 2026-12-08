@@ -1,0 +1,79 @@
+name: Referencias entre modulos - PDF da Policia Penal PE
+on:
+  push:
+    branches: [claude/fix-refs-0812]
+    paths: ['.github/workflows/fix-refs-pe.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fix-refs-pe
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        include: [{"slug": "policia-penal-pe-2026", "asset": "850783818", "size": "2184751"}]
+    env:
+      SLUG: ${{ matrix.slug }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF (Chrome headless)
+        run: cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py
+      - name: Conferir PDF novo contra o PDF atual do R2
+        run: |
+          python - <<'PY'
+          import os, re, collections, boto3
+          import pymupdf as fitz
+          slug = os.environ['SLUG']; key = f'{slug}/docs/apostila-{slug}.pdf'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'velho.pdf')
+          def txt(f):
+              d = fitz.open(f); return len(d), ' '.join(' '.join(p.get_text().split()) for p in d), d
+          n1, t1, _ = txt('velho.pdf'); n2, t2, d = txt('v1/apostila.pdf')
+          print('PAGINAS velho', n1, 'novo', n2, flush=True)
+          assert abs(n1 - n2) <= 2, 'número de páginas mudou demais'
+          for velho in ['detalhados no Módulo 14 (redação oficial)', 'correspondência formal (Módulo 14)', 'duas ou mais (Módulo 9)', 'banco do Módulo 11', 'está no Módulo 16 (Lei Seca)', 'custos (Módulo 11)', '(CPC 01), estudado no Módulo 10']:
+              assert velho not in t2, ('sobrou referência errada', velho)
+          for m in re.finditer(r'(?<![A-Za-z])([a-z])\) ([a-z])\) ', t2):
+              assert ord(m.group(2)) != ord(m.group(1)) + 1, ('rótulo colado', t2[m.start()-40:m.end()+40])
+          a, b = collections.Counter(t1.split()), collections.Counter(t2.split())
+          sai, entra = a - b, b - a
+          print('SAIU', sum(sai.values()), dict(sai.most_common(40)), flush=True)
+          print('ENTROU', sum(entra.values()), dict(entra.most_common(40)), flush=True)
+          assert sum(sai.values()) <= 60 and sum(entra.values()) <= 60, 'diferença maior que a correção'
+          c = collections.Counter()
+          for p in list(d)[20:60]:
+              for bl in p.get_text('dict')['blocks']:
+                  for l in bl.get('lines', []):
+                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
+          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, flush=True); assert corpo >= 10.5
+          print('PDF_OK', slug, n2, flush=True)
+          PY
+      - name: Guardar PDF no rascunho
+        run: cp v1/apostila.pdf pdf_${SLUG}-refs0812.pdf && gh release upload untagged-178c210d37c1b32d5982 pdf_${SLUG}-refs0812.pdf --clobber -R ${{ github.repository }}
+      - name: Enviar PDF ao R2 (privado)
+        run: |
+          python - <<'PY'
+          import boto3, os
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = f'{slug}/docs/apostila-{slug}.pdf'
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
