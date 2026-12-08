@@ -1172,7 +1172,7 @@
     "currency": "brl",
     "priceCents": 4990,
     "stripePriceEnv": "STRIPE_PRICE_SEPLAN_MA_ANALISTA_PLANEJAMENTO_ORCAMENTO_2027",
-    "description": "Apostila digital para Analista de Planejamento e Finanças Públicas – Planejamento e Orçamento (cargo 29) da Secretaria de Estado do Planejamento e Orçamento (SEPLAN) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 1.594 páginas com 1.991 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Administração Pública e Gestão Organizacional; Planejamento Estratégico e Governamental (PPA, regionalização, programas e indicadores, planejamento estratégico situacional); Formulação, Monitoramento e Avaliação de Políticas Públicas; Administração Financeira e Orçamentária (princípios, ciclo, classificações, receita, despesa, créditos adicionais e alterações orçamentárias); Finanças Públicas e Responsabilidade Fiscal (resultados fiscais, dívida, operações de crédito, LRF); Planejamento, Orçamento e Finanças Públicas do Maranhão (SEPLAN, Plano Maranhão 2050, PPA 2024-2027, LDO e LOA estaduais, SIGEF/MA, emendas impositivas estaduais); Legislação (LRF, LC nº 131/2009, LAI e Constituição do Maranhão); e Gestão de Projetos, Processos e Inovação. Traz o método da Redação da FCC com redações-modelo, o caderno de lei seca (CF arts. 165 a 169, LRF, Lei nº 4.320/1964, LAI e Constituição do Maranhão, sem trechos revogados) e audiobook em 9 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Planejamento e Finanças Públicas – Planejamento e Orçamento (cargo 29) da Secretaria de Estado do Planejamento e Orçamento (SEPLAN) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 1.594 páginas com 1.991 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Administração Pública e Gestão Organizacional; Planejamento Estratégico e Governamental (PPA, regionalização, programas e indicadores, planejamento estratégico situacional); Formulação, Monitoramento e Avaliação de Políticas Públicas; Administração Financeira e Orçamentária (princípios, ciclo, classificações, receita, despesa, créditos adicionais e alterações orçamentárias); Finanças Públicas e Responsabilidade Fiscal (resultados fiscais, dívida, operações de crédito, LRF); Planejamento, Orçamento e Finanças Públicas do Maranhão (SEPLAN, Plano Maranhão 2050, PPA 2024-2027, LDO e LOA estaduais, SIGEF/MA, emendas impositivas estaduais); Legislação (LRF, LC nº 131/2009, LAI e Constituição do Maranhão); e Gestão de Projetos, Processos e Inovação. Traz o método da Redação da FCC com redações-modelo, o caderno de lei seca (CF arts. 165 a 169, LRF, Lei nº 4.320/1964, LAI e Constituição do Maranhão, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
       "PDF único com 1.594 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 29",
       "1.991 questões comentadas com cinco alternativas, no estilo FCC",
@@ -1183,7 +1183,7 @@
       "Maranhão: SEPLAN, Plano Maranhão 2050, PPA 2024-2027, LDO, LOA e SIGEF",
       "Constituição do Maranhão: fiscalização, TCE e orçamentos",
       "Método da Redação da FCC com redações-modelo",
-      "Lei seca da CF (arts. 165 a 169), LRF, Lei nº 4.320/1964, LAI e Constituição do Maranhão, e audiobook em 9 capítulos + resumo",
+      "Lei seca da CF (arts. 165 a 169), LRF, Lei nº 4.320/1964, LAI e Constituição do Maranhão, e audiobook em 8 capítulos + resumo",
       "Pagamento único — sem assinatura"
     ],
     "assets": {
@@ -1223,30 +1223,24 @@
         },
         {
           "id": "c5",
-          "title": "Administração Financeira e Orçamentária",
-          "key": "seplan-ma-analista-planejamento-orcamento-2027/audio/pt-br-v1/05-orcamento-publico.mp3",
-          "downloadName": "05-orcamento-publico.mp3"
+          "title": "Orçamento Público, Finanças Públicas e Lei de Responsabilidade Fiscal",
+          "key": "seplan-ma-analista-planejamento-orcamento-2027/audio/pt-br-v1/05-orcamento-financas-publicas-e-lrf.mp3",
+          "downloadName": "05-orcamento-financas-publicas-e-lrf.mp3"
         },
         {
           "id": "c6",
-          "title": "Finanças Públicas e Lei de Responsabilidade Fiscal",
-          "key": "seplan-ma-analista-planejamento-orcamento-2027/audio/pt-br-v1/06-financas-publicas-e-lrf.mp3",
-          "downloadName": "06-financas-publicas-e-lrf.mp3"
-        },
-        {
-          "id": "c7",
           "title": "Planejamento e Orçamento do Maranhão e Legislação",
           "key": "seplan-ma-analista-planejamento-orcamento-2027/audio/pt-br-v1/07-maranhao-e-legislacao.mp3",
           "downloadName": "07-maranhao-e-legislacao.mp3"
         },
         {
-          "id": "c8",
+          "id": "c7",
           "title": "Gestão de Projetos, Processos e Inovação",
           "key": "seplan-ma-analista-planejamento-orcamento-2027/audio/pt-br-v1/08-projetos-processos-e-inovacao.mp3",
           "downloadName": "08-projetos-processos-e-inovacao.mp3"
         },
         {
-          "id": "c9",
+          "id": "c8",
           "title": "A Redação da FCC: texto dissertativo-argumentativo",
           "key": "seplan-ma-analista-planejamento-orcamento-2027/audio/pt-br-v1/09-redacao.mp3",
           "downloadName": "09-redacao.mp3"
@@ -1262,7 +1256,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Analista de Planejamento e Orçamento da SEPLAN-MA?",
-        "a": "R$ 49,90 em pagamento único, com PDF de 1.594 páginas, 1.991 questões comentadas, 2 simulados de 50 questões, método da Redação, lei seca (CF arts. 165 a 169, LRF, Lei nº 4.320/1964, LAI e Constituição do Maranhão) e audiobook em 9 capítulos + resumo."
+        "a": "R$ 49,90 em pagamento único, com PDF de 1.594 páginas, 1.991 questões comentadas, 2 simulados de 50 questões, método da Redação, lei seca (CF arts. 165 a 169, LRF, Lei nº 4.320/1964, LAI e Constituição do Maranhão) e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Analista de Planejamento e Orçamento da SEPLAN-MA?",
