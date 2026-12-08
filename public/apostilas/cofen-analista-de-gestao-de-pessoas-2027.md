@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.354 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)
+- PDF único com 1.346 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)
 - 2.568 itens Certo ou Errado comentados, no formato da prova
 - 2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)
 - Jornada já com a EC 141/2026 (42 h em 16/12/2026, 40 h em 16/12/2027) e licença-paternidade da Lei 15.371/2026
