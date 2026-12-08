@@ -447,6 +447,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 616,
         'topics': ['informática', 'excel', 'gabarito', 'simulado'],
     },
+    'seplan-ma-analista-planejamento-orcamento-2027': {
+        'pages': 1594,
+        'topics': ['seplan-ma', 'plano plurianual', 'gabarito', 'simulado', 'responsabilidade fiscal', 'redação'],
+    },
     'seplan-ma-especialista-em-gestao-publica-2027': {
         'pages': 1401,
         'topics': ['seplan-ma', 'políticas públicas', 'gabarito', 'simulado', 'responsabilidade fiscal', 'redação'],
