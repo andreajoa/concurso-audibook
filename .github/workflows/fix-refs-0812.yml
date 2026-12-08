@@ -1,0 +1,172 @@
+name: Referencias entre modulos (8 PDFs e 12 faixas)
+on:
+  push:
+    branches: [claude/fix-refs-0812]
+    paths: ['.github/workflows/fix-refs-0812.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fix-refs-0812
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        include: [{"slug": "seplan-ma-especialista-em-gestao-publica-2027", "asset": "850783820", "size": "1958898"}, {"slug": "seplan-ma-analista-planejamento-orcamento-2027", "asset": "850783826", "size": "2030429"}, {"slug": "seplan-ma-analista-financas-controle-2027", "asset": "850783819", "size": "2177629"}, {"slug": "stc-ma-auditor-area-geral-2027", "asset": "850783821", "size": "2198904"}, {"slug": "policia-penal-pe-2026", "asset": "850783818", "size": "2184751"}, {"slug": "seduc-ma-professor-lingua-portuguesa-2026", "asset": "850783934", "size": "1827329"}, {"slug": "seduc-ma-professor-matematica-2026", "asset": "850783944", "size": "1763219"}, {"slug": "seduc-ma-especialista-supervisao-escolar-2026", "asset": "850783970", "size": "1847335"}]
+    env:
+      SLUG: ${{ matrix.slug }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF (Chrome headless)
+        run: cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py
+      - name: Conferir PDF novo contra o PDF atual do R2
+        run: |
+          python - <<'PY'
+          import os, re, collections, boto3
+          import pymupdf as fitz
+          slug = os.environ['SLUG']; key = f'{slug}/docs/apostila-{slug}.pdf'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'velho.pdf')
+          def txt(f):
+              d = fitz.open(f); return len(d), ' '.join(' '.join(p.get_text().split()) for p in d), d
+          n1, t1, _ = txt('velho.pdf'); n2, t2, d = txt('v1/apostila.pdf')
+          print('PAGINAS velho', n1, 'novo', n2, flush=True)
+          assert abs(n1 - n2) <= 2, 'número de páginas mudou demais'
+          for velho in ['detalhados no Módulo 14 (redação oficial)', 'correspondência formal (Módulo 14)', 'duas ou mais (Módulo 9)', 'banco do Módulo 11', 'está no Módulo 16 (Lei Seca)', 'custos (Módulo 11)', '(CPC 01), estudado no Módulo 10']:
+              assert velho not in t2, ('sobrou referência errada', velho)
+          for m in re.finditer(r'(?<![A-Za-z])([a-z])\) (?:\(VETADO\) )?([a-z])\) ', t2):
+              assert ord(m.group(2)) != ord(m.group(1)) + 1, ('rótulo colado', t2[m.start()-40:m.end()+40])
+          a, b = collections.Counter(t1.split()), collections.Counter(t2.split())
+          sai, entra = a - b, b - a
+          print('SAIU', sum(sai.values()), dict(sai.most_common(40)), flush=True)
+          print('ENTROU', sum(entra.values()), dict(entra.most_common(40)), flush=True)
+          assert sum(sai.values()) <= 60 and sum(entra.values()) <= 60, 'diferença maior que a correção'
+          c = collections.Counter()
+          for p in list(d)[20:60]:
+              for bl in p.get_text('dict')['blocks']:
+                  for l in bl.get('lines', []):
+                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
+          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, flush=True); assert corpo >= 10.5
+          print('PDF_OK', slug, n2, flush=True)
+          PY
+      - name: Guardar PDF no rascunho
+        run: cp v1/apostila.pdf pdf_${SLUG}-refs0812.pdf && gh release upload untagged-178c210d37c1b32d5982 pdf_${SLUG}-refs0812.pdf --clobber -R ${{ github.repository }}
+      - name: Enviar PDF ao R2 (privado)
+        run: |
+          python - <<'PY'
+          import boto3, os
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = f'{slug}/docs/apostila-{slug}.pdf'
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
+  espera-traco:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Esperar a rodada do traço terminar (4 faixas em comum)
+        run: |
+          until [ "$(gh run view 48077498522 -R ${{ github.repository }} --json status -q .status)" = completed ]; do sleep 120; done
+          echo TRACO_TERMINOU
+  tts:
+    needs: espera-traco
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        include:
+          - {slug: seplan-ma-especialista-em-gestao-publica-2027, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seplan-ma-analista-planejamento-orcamento-2027, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seplan-ma-analista-financas-controle-2027, nome: 02-portugues-matematica-e-informatica}
+          - {slug: seplan-ma-analista-financas-controle-2027, nome: 05-orcamento-financas-publicas-e-lrf}
+          - {slug: seplan-ma-analista-financas-controle-2027, nome: 06-contabilidade-geral-e-publica}
+          - {slug: stc-ma-auditor-area-geral-2027, nome: 02-portugues-matematica-e-informatica}
+          - {slug: stc-ma-auditor-area-geral-2027, nome: 05-contabilidade-publica}
+          - {slug: policia-penal-pe-2026, nome: 02-etica-e-legislacao-estadual}
+          - {slug: seduc-ma-professor-lingua-portuguesa-2026, nome: 08-redacao-fcc}
+          - {slug: seduc-ma-professor-matematica-2026, nome: 08-redacao-fcc}
+          - {slug: seduc-ma-especialista-supervisao-escolar-2026, nome: 08-redacao-fcc}
+          - {slug: pc-ac-oficial-investigador-2026, nome: 08-raciocinio-logico-e-informatica}
+    env:
+      SLUG: ${{ matrix.slug }}
+      N: ${{ matrix.nome }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3
+      - name: Voz aprovada e roteiro corrigido
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671778 > v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
+          sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/850783983 > t.zip
+          test "$(stat -c%s t.zip)" -eq 433647 && unzip -q t.zip -d src && mkdir -p tts && cp "src/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None
+          for txt, pausa in partes:
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+          w.close()
+          PY
+          for f in b/*.txt; do i=$(basename $f .txt); timeout 900 python s.py $f b/$i.wav || { echo "FALHOU $i: $(head -c 400 $f)"; exit 1; }; done
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
