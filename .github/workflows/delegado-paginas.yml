@@ -1,0 +1,37 @@
+name: PC-PE Delegado - conferir páginas do PDF
+on:
+  push:
+    branches: [claude/delegado-media]
+    paths: ['.github/workflows/delegado-paginas.yml']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  paginas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf
+      - run: gh release download untagged-178c210d37c1b32d5982 -R ${{ github.repository }} -p 'pdf_pc-pe-delegado-de-policia-2026-del.pdf' -O a.pdf
+      - name: Renderizar páginas-chave
+        run: |
+          python - <<'PY'
+          import pymupdf as fitz, zipfile
+          d = fitz.open('a.pdf'); alvo = [0, 1, 2]
+          def acha(s, depois=0):
+              for i in range(depois, len(d)):
+                  if s in ' '.join(d[i].get_text().split()): return i
+          for s in ['MÓDULO 7', 'MÓDULO 14', 'Modelo de representação', 'Simulado 1 — 100 questões', 'Gabarito comentado — Simulado 2', 'Lei nº 9.296/1996 – Interceptação', 'Lei Complementar nº 105/2001 – Sigilo']:
+              i = acha(s, 3)
+              print(s, i)
+              if i is not None: alvo.append(i)
+          alvo += [1388, 1389, len(d) - 1]
+          z = zipfile.ZipFile('paginas.zip', 'w')
+          for i in sorted(set(alvo)):
+              p = d[i].get_pixmap(dpi=70); n = f'p{i+1:04d}.png'; p.save(n); z.write(n)
+          z.close()
+          PY
+          gh release upload untagged-178c210d37c1b32d5982 paginas.zip --clobber -R ${{ github.repository }}
