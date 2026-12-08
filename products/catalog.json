@@ -1822,6 +1822,171 @@
       "downsell": []
     }
   },
+  "sead-ma-tecnico-em-contabilidade-2027": {
+    "slug": "sead-ma-tecnico-em-contabilidade-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado da Administração do Maranhão (SEAD), Edital nº 01/2026 (FCC), cargo 42: Assistente Técnico – Técnico em Contabilidade",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEAD-MA 2027 Técnico em Contabilidade · Concurso Unificado MA (FCC) + audiobook",
+    "shortName": "SEAD-MA Técnico em Contabilidade — Concurso Unificado MA",
+    "edition": "Pós-edital · edição de 08/12/2026 · Edital nº 01/2026 (FCC), assinado em 17/11/2026",
+    "author": "Trilha Aprova",
+    "audience": "Assistente Técnico – Técnico em Contabilidade da Secretaria de Estado da Administração do Maranhão (SEAD), cargo 42 do Concurso Unificado MA, nível médio",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_SEAD_MA_TECNICO_CONTABILIDADE_2027",
+    "description": "Apostila digital para Assistente Técnico – Técnico em Contabilidade (cargo 42) da Secretaria de Estado da Administração (SEAD) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas). PDF de 1.450 páginas com 2.034 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Contabilidade Geral (NBC TG, Lei nº 6.404/1976, Estrutura Conceitual, escrituração, operações com mercadorias, estoques, BP, DRE, DRA, DLPA, DMPL, DFC, DVA e notas explicativas); Contabilidade Aplicada ao Setor Público (NBC TSP do edital, inclusive a NBC TSP 37, MCASP 10ª edição, PCASP, SIAFI, Lei nº 4.320/1964 e Lei nº 10.180/2001); Orçamento Público (princípios, PPA, LDO e LOA, receita e despesa, LRF, Manual de Demonstrativos Fiscais e Ementário da receita); e Administração Financeira e Orçamentária (créditos adicionais, execução, restos a pagar, dívida, emendas e orçamento impositivo, e jurisprudência do STF). Traz o caderno de lei seca (CF arts. 163 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.450 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 42",
+      "2.034 questões comentadas com cinco alternativas, no estilo FCC",
+      "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
+      "Contabilidade geral: lançamentos, mercadorias, CMV, estoques e as demonstrações da Lei nº 6.404/1976",
+      "Contabilidade pública: NBC TSP do edital, NBC TSP 37, MCASP 10ª edição, PCASP e SIAFI",
+      "Orçamento público, LRF, RREO e RGF (Manual de Demonstrativos Fiscais) e Ementário da receita",
+      "AFO: créditos adicionais, execução, restos a pagar, emendas impositivas e STF",
+      "Português, Matemática e Raciocínio Lógico, Informática e Maranhão",
+      "Lei seca da CF (arts. 163 a 169), LRF, Lei nº 4.320/1964 e Constituição do Maranhão, e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "sead-ma-tecnico-em-contabilidade-2027/images/capa.png",
+      "pdfKey": "sead-ma-tecnico-em-contabilidade-2027/docs/apostila-sead-ma-tecnico-em-contabilidade-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEAD_MA_Tecnico_em_Contabilidade.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEAD-MA Técnico em Contabilidade",
+        "key": "sead-ma-tecnico-em-contabilidade-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEAD_MA_Tecnico_em_Contabilidade.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da FCC e a Geografia e a História do Maranhão",
+          "key": "sead-ma-tecnico-em-contabilidade-2027/audio/pt-br-v1/01-a-prova-e-o-maranhao.mp3",
+          "downloadName": "01-a-prova-e-o-maranhao.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Língua Portuguesa",
+          "key": "sead-ma-tecnico-em-contabilidade-2027/audio/pt-br-v1/02-portugues.mp3",
+          "downloadName": "02-portugues.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Matemática e Raciocínio Lógico e Noções de Informática",
+          "key": "sead-ma-tecnico-em-contabilidade-2027/audio/pt-br-v1/03-matematica-e-informatica.mp3",
+          "downloadName": "03-matematica-e-informatica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Contabilidade Geral, parte 1: patrimônio, escrituração, estoques e demonstrações",
+          "key": "sead-ma-tecnico-em-contabilidade-2027/audio/pt-br-v1/04-contabilidade-geral-parte-1.mp3",
+          "downloadName": "04-contabilidade-geral-parte-1.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Contabilidade Geral, parte 2: lançamentos, mercadorias, custeio por absorção e normas do CPC",
+          "key": "sead-ma-tecnico-em-contabilidade-2027/audio/pt-br-v1/05-contabilidade-geral-parte-2.mp3",
+          "downloadName": "05-contabilidade-geral-parte-2.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Contabilidade Aplicada ao Setor Público: NBC TSP, MCASP, PCASP e SIAFI",
+          "key": "sead-ma-tecnico-em-contabilidade-2027/audio/pt-br-v1/06-contabilidade-publica.mp3",
+          "downloadName": "06-contabilidade-publica.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Orçamento Público, Lei nº 4.320, LRF e demonstrativos fiscais",
+          "key": "sead-ma-tecnico-em-contabilidade-2027/audio/pt-br-v1/07-orcamento-publico.mp3",
+          "downloadName": "07-orcamento-publico.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Administração Financeira e Orçamentária: execução, créditos, restos a pagar, emendas e STF",
+          "key": "sead-ma-tecnico-em-contabilidade-2027/audio/pt-br-v1/08-administracao-financeira-e-orcamentaria.mp3",
+          "downloadName": "08-administracao-financeira-e-orcamentaria.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-04",
+      "confirmed": false,
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas do nível médio previstas para 04/04/2027, à tarde (cronograma sujeito a alterações)",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Técnico em Contabilidade da SEAD-MA?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.450 páginas, 2.034 questões comentadas, 2 simulados de 50 questões, lei seca (CF arts. 163 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão) e audiobook em 8 capítulos + resumo."
+      },
+      {
+        "q": "O que cai na prova de Técnico em Contabilidade da SEAD-MA?",
+        "a": "Pelo Edital nº 01/2026 (FCC), cargo 42: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: contabilidade geral, contabilidade aplicada ao setor público, orçamento público e administração financeira e orçamentária. Não há redação para o nível médio."
+      },
+      {
+        "q": "Quantas vagas há para Técnico em Contabilidade na SEAD-MA e qual é o salário?",
+        "a": "São 13 vagas (9 de ampla concorrência, 1 para pessoas com deficiência e 3 para candidatos negros), além de cadastro de reserva. O vencimento inicial é de R$ 1.631,76 para 30 horas semanais. O requisito é o certificado de conclusão de curso de formação profissional técnica de nível médio e a habilitação legal específica, nos termos da especialidade do cargo."
+      },
+      {
+        "q": "Quando é a prova da SEAD-MA para Técnico em Contabilidade?",
+        "a": "As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 04/04/2027, à tarde (3 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+      },
+      {
+        "q": "Onde comprar a apostila de Técnico em Contabilidade da SEAD-MA em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ],
+    "seoTitle": "Apostila SEAD-MA Técnico em Contabilidade PDF | Trilha Aprova",
+    "seoDescription": "Apostila SEAD-MA Técnico em Contabilidade em PDF (FCC, Unificado MA): contabilidade geral e pública, orçamento, AFO, 2.034 questões e audiobook.",
+    "storefront": {
+      "badge": "CONCURSO UNIFICADO MA • SEAD-MA • TÉCNICO EM CONTABILIDADE • FCC",
+      "cover3d": "/assets/capa-sead-ma-tecnico-em-contabilidade-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEAD-MA: 13 vagas para Técnico em Contabilidade. Contabilidade geral e pública, orçamento, AFO e 2.034 questões",
+      "shortTag": "SEAD-MA · Técnico em Contabilidade",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.450 páginas: Gerais + todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 1.934 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "CF arts. 163 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão"
+        }
+      ],
+      "subheadline": "Assistente Técnico – Técnico em Contabilidade · Cargo 42 · Nível médio · Banca FCC · Prova prevista para 04/04/2027",
+      "comboCovers": [
+        "/assets/capa-sead-ma-tecnico-em-contabilidade-2027-simulados-3d.webp",
+        "/assets/capa-sead-ma-tecnico-em-contabilidade-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado da Administração do Maranhão (SEAD)",
+        "cargo": "Assistente Técnico – Técnico em Contabilidade",
+        "salario": "R$ 1.631,76 (30h)",
+        "vagas": "13",
+        "taxa": "R$ 60,00",
+        "inscricoes": "14/12/2026 a 29/01/2027",
+        "requisito": "Certificado de conclusão de curso de formação profissional técnica de nível médio e habilitação legal específica, nos termos da especialidade do cargo",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 1450,
+        "questoes": 2034
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "sead-ma-assistente-de-administracao-2027": {
     "slug": "sead-ma-assistente-de-administracao-2027",
     "active": true,
