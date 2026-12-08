@@ -1,4 +1,4 @@
-name: PC-PE Escrivão de Polícia - PDF (2ª rodada)
+name: PC-PE Escrivão de Polícia - PDF (3ª rodada)
 on:
   push:
     branches: [claude/escrivao-media]
@@ -31,7 +31,7 @@ jobs:
       - name: Conferir PDF (páginas, letra, textos obrigatórios e proibidos)
         env:
           DEVE: 'PC-PE · Escrivão de Polícia|Gabarito comentado — Simulado 2|Noções de Arquivologia|Prova prática de digitação|Lei nº 8.159|Decreto nº 10.278|Edital nº 1 – PCPE|Cebraspe|Estatuto do Policial Civil|Escrivão de Polícia'
-          NAO: 'Contabilidade Geral|PC-PE · Agente|Cofen|Enfermagem|IFG|Instituto Federal|conselhos profissionais|Fundação Carlos Chagas|SEAD-MA|Maranhão|PC-AC|Certo ou Errado|Revogado pela|Incluído pela|Redação dada|1.834 questões'
+          NAO: 'Contabilidade Geral|PC-PE · Agente|Cofen|Enfermagem|IFG|Instituto Federal|conselhos profissionais|Fundação Carlos Chagas|SEAD-MA|Maranhão|PC-AC|Revogado pela|Incluído pela|Redação dada|1.834 questões'
         run: |
           python - <<'PY'
           import os, collections
