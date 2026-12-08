@@ -447,6 +447,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 616,
         'topics': ['informática', 'excel', 'gabarito', 'simulado'],
     },
+    'seplan-ma-analista-financas-controle-2027': {
+        'pages': 2167,
+        'topics': ['seplan-ma', 'auditoria', 'gabarito', 'simulado', 'controle interno', 'redação'],
+    },
     'seplan-ma-analista-planejamento-orcamento-2027': {
         'pages': 1594,
         'topics': ['seplan-ma', 'plano plurianual', 'gabarito', 'simulado', 'responsabilidade fiscal', 'redação'],
