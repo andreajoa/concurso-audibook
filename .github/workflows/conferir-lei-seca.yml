@@ -21,7 +21,8 @@ jobs:
       - name: Constituição do Maranhão (texto oficial da ALEMA, edição nov/2025)
         run: |
           sudo apt-get install -y -q poppler-utils >/dev/null
-          curl -fsSL -o cema.pdf https://www.al.ma.leg.br/sitealema/wp-content/uploads/2025/11/Constituicao-MA-nov25.pdf
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/853068828 > cema.pdf   # baixado de al.ma.leg.br (Constituicao-MA-nov25.pdf, 2612475 bytes)
+          test "$(stat -c%s cema.pdf)" -eq 2612475
           head -c 4 cema.pdf | grep -q '%PDF'
           pdftotext -enc UTF-8 cema.pdf w/_Operação/planalto_cache/ce_ma_alema_nov25.txt
           grep -c "Art. 19" w/_Operação/planalto_cache/ce_ma_alema_nov25.txt; wc -w w/_Operação/planalto_cache/ce_ma_alema_nov25.txt
