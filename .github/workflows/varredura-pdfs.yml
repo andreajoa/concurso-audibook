@@ -26,11 +26,12 @@ jobs:
           s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
                             aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
           R = {
-            'coeficiente 1/0': r'(?<![\d,.])1x²|(?<![\d,.])1x\s*[+−-]|=\s*1x\b|[+−-] 0x\b|\(-?\d+\)x|[+] -\d*[xyz]\b|sen\(1x\)|(?<![\d,.])1π',
+            'coeficiente 1/0': r'(?<![\d,.])1x²|(?<![\d,.])1x\s*[+−-]|=\s*1x\b|[+−-] 0x\b|\(-?\d+\)x|[+] -\d*[xyz]\b|sen\(1x\)|(?<![\d,.σ+ ])1π(?!\s*;)',
             'potência com ^': r'\bx\^\d',
             'concordância': r'\bDois (?:lâmpadas|equipes|pessoas|caixas|torneiras|máquinas|turmas|salas)\b|\bUma (?:prêmio|valor|capital|montante|salário)\b',
             'ordinal solto': r'(?:§|Art\.)\s*\d+\s+[ºª°]\s',
-            'parágrafos colados': r'§ \d+º\s+§ \d+º',
+            'parágrafos colados': r'§ \d+º\s+§ (?:\d+º)?',
+            'nota de rodapé de lei': r'\((?:Revogado|Incluído|Redação dada) pel[ao]',
           }
           rel = {}
           for slug, p in sorted(prods.items()):
