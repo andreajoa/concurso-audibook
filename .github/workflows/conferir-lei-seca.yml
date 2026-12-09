@@ -16,8 +16,8 @@ jobs:
         with: { python-version: '3.12' }
       - name: Baixar pacote
         run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/852951483 > c.zip
-          test "$(stat -c%s c.zip)" -eq 37200543 && mkdir w && unzip -q c.zip -d w
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/852967192 > c.zip
+          test "$(stat -c%s c.zip)" -eq 37200685 && mkdir w && unzip -q c.zip -d w
       - name: Conferir cada parágrafo
         run: |
           cd w
