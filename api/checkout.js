@@ -55,8 +55,9 @@ module.exports=async(req,res)=>{
     return res.status(405).json({error:'Método não permitido.'});
   }
   try{
-    if(!/^pk_(live|test)_/.test(pk)) return res.status(503).json({error:'O ambiente de pagamento está temporariamente indisponível.'});
     const body=await getJsonBody(req);
+    const useEmbedded=body.fallback!==true;
+    if(useEmbedded&&!/^pk_(live|test)_/.test(pk)) return res.status(503).json({error:'O ambiente de pagamento está temporariamente indisponível.'});
     const slug=clean(body.slug||'autores-ibam-2026',120);
 
     /* A assinatura do caderno não passa pelo catálogo de apostilas: não tem
@@ -95,7 +96,9 @@ module.exports=async(req,res)=>{
     }
     await rpc('crm_upsert_lead',{payload:{email,name,whatsapp,product_slug:slug,marketing_consent:marketingConsent,visitor_id:clean(analytics.visitorId,120),session_id:clean(analytics.sessionId,120)}}).catch(error=>console.error('crm_upsert_lead',error));
     const desconto=await require('../lib/member').discountFor(req,email).catch(()=>null);
-    const opts={name,email,analytics,marketingConsent,embedded:true,bump:body.bump===true};
+    const opts=useEmbedded
+      ? {name,email,analytics,marketingConsent,embedded:true,bump:body.bump===true}
+      : {name,email,analytics,marketingConsent,embedded:false,bump:body.bump===true};
     if(desconto&&(!cupom||desconto.off>=cupom.off)){
       opts.priceCents=Math.round(product.priceCents*(1-desconto.off));
       opts.offer=`membro${desconto.percent}`;
@@ -106,6 +109,10 @@ module.exports=async(req,res)=>{
     }
     const session=await createCheckout(req,slug,opts);
     await rpc('crm_mark_checkout',{payload:{email,name,whatsapp,product_slug:slug,marketing_consent:marketingConsent,visitor_id:clean(analytics.visitorId,120),session_id:clean(analytics.sessionId,120),source:clean(analytics.source,120),medium:clean(analytics.medium,80),campaign:clean(analytics.campaign,240),stripe_session_id:session.id,amount_total_cents:opts.priceCents||product.priceCents,currency:product.currency}}).catch(error=>console.error('crm_mark_checkout',error));
+    if(!useEmbedded){
+      if(!session.url)throw new Error('Direct payment session did not return a URL.');
+      return res.status(200).json({mode:'redirect',url:session.url,sessionId:session.id});
+    }
     if(!session.client_secret)throw new Error('Embedded payment session did not return a client secret.');
     return res.status(200).json({mode:'embedded',clientSecret:session.client_secret,sessionId:session.id});
   }catch(error){
