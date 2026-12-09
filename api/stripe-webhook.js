@@ -138,7 +138,7 @@ module.exports = async (req,res) => {
       if (session.metadata?.marketing_consent==='true') {
         const product=getProduct(session.metadata.product_slug),email=session.customer_details?.email||session.customer_email;
         // 17/11/2026: 1º passo da sequência por apostila; o link nativo da Stripe recria o mesmo checkout (vale 30 dias).
-        const ctaUrl=session.after_expiration?.recovery?.url||`${baseUrl(req)}/comprar.html?produto=${encodeURIComponent(product?.slug||'')}&utm_source=email&utm_medium=automation&utm_campaign=recovery_r1`;
+        const ctaUrl=session.after_expiration?.recovery?.url||`${baseUrl(req)}/comprar.html?produto=${encodeURIComponent(product?.slug||'')}&email=${encodeURIComponent(email||'')}&direto=1&utm_source=email&utm_medium=automation&utm_campaign=recovery_r1`;
         if (product&&email) await sendRecoveryEmail({to:email,step:'r1',product,origin:baseUrl(req),ctaUrl,idempotencyKey:`recovery-r1-${session.id}`}).catch(error=>console.error('abandon_email',error));
       }
       return res.status(200).json({received:true,expired:true});
@@ -149,7 +149,7 @@ module.exports = async (req,res) => {
       if (!session?.id || !belongs(session.metadata||{})) return res.status(200).json({received:true,ignored:true});
       if (session.metadata?.marketing_consent==='true') {
         const product=getProduct(session.metadata.product_slug),email=session.customer_details?.email||session.customer_email;
-        if (product&&email) await sendRecoveryEmail({to:email,step:'r1',product,origin:baseUrl(req),ctaUrl:`${baseUrl(req)}/comprar.html?produto=${encodeURIComponent(product.slug)}&utm_source=email&utm_medium=automation&utm_campaign=pix_expired`,idempotencyKey:`recovery-pixexp-${session.id}`}).catch(error=>console.error('pix_expired_email',error));
+        if (product&&email) await sendRecoveryEmail({to:email,step:'r1',product,origin:baseUrl(req),ctaUrl:`${baseUrl(req)}/comprar.html?produto=${encodeURIComponent(product.slug)}&email=${encodeURIComponent(email)}&direto=1&utm_source=email&utm_medium=automation&utm_campaign=pix_expired`,idempotencyKey:`recovery-pixexp-${session.id}`}).catch(error=>console.error('pix_expired_email',error));
       }
       return res.status(200).json({received:true,pixExpired:true});
     }
@@ -164,7 +164,7 @@ module.exports = async (req,res) => {
       const email=pi.receipt_email||sessionEmail(session);
       if (product&&email) {
         const key=`pix-pending-${session?.id||pi.id}`;
-        await sendRecoveryEmail({to:email,step:'pix',product,origin:baseUrl(req),ctaUrl:`${baseUrl(req)}/comprar.html?produto=${encodeURIComponent(product.slug)}&utm_source=email&utm_medium=transactional&utm_campaign=pix_pending`,pix:{code:qr.data,url:qr.hosted_instructions_url,expiresAt:qr.expires_at},idempotencyKey:key}).catch(error=>console.error('pix_email',error));
+        await sendRecoveryEmail({to:email,step:'pix',product,origin:baseUrl(req),ctaUrl:`${baseUrl(req)}/comprar.html?produto=${encodeURIComponent(product.slug)}&email=${encodeURIComponent(email)}&direto=1&utm_source=email&utm_medium=transactional&utm_campaign=pix_pending`,pix:{code:qr.data,url:qr.hosted_instructions_url,expiresAt:qr.expires_at},idempotencyKey:key}).catch(error=>console.error('pix_email',error));
       }
       return res.status(200).json({received:true,pixPending:true});
     }
@@ -174,8 +174,9 @@ module.exports = async (req,res) => {
       if (!pi?.id || !belongs(pi.metadata||{})) return res.status(200).json({received:true,ignored:true});
       const session=await sessionForPaymentIntent(pi.id).catch(()=>null);
       if (session?.id) await rpc('crm_order_failed',{p_session:session.id}).catch(()=>null);
-      const product=getProduct(pi.metadata.product_slug),email=pi.receipt_email;
-      if (product&&email) await sendPaymentFailedEmail({to:email,productName:product.name,returnUrl:`${baseUrl(req)}/comprar.html?produto=${encodeURIComponent(product.slug)}&utm_source=email&utm_medium=transactional&utm_campaign=payment_failed`}).catch(error=>console.error('failed_email',error));
+      const product=getProduct(pi.metadata.product_slug),email=pi.receipt_email||sessionEmail(session);
+      const reason=pi.last_payment_error?.decline_code||pi.last_payment_error?.code||'';
+      if (product&&email) await sendPaymentFailedEmail({to:email,productName:product.name,reason,returnUrl:`${baseUrl(req)}/comprar.html?produto=${encodeURIComponent(product.slug)}&email=${encodeURIComponent(email)}&direto=1&utm_source=email&utm_medium=transactional&utm_campaign=payment_failed`}).catch(error=>console.error('failed_email',error));
       return res.status(200).json({received:true,failed:true});
     }
 
