@@ -16,8 +16,16 @@ jobs:
         with: { python-version: '3.12' }
       - name: Baixar pacote
         run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/852980239 > c.zip
-          test "$(stat -c%s c.zip)" -eq 37200724 && mkdir w && unzip -q c.zip -d w
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/853051698 > c.zip
+          test "$(stat -c%s c.zip)" -eq 40346480 && mkdir w && unzip -q c.zip -d w
+      - name: Constituição do Maranhão (texto oficial da ALEMA, edição nov/2025)
+        run: |
+          sudo apt-get install -y -q poppler-utils >/dev/null
+          curl -fsSL -o cema.pdf https://www.al.ma.leg.br/sitealema/wp-content/uploads/2025/11/Constituicao-MA-nov25.pdf
+          head -c 4 cema.pdf | grep -q '%PDF'
+          pdftotext -enc UTF-8 cema.pdf w/_Operação/planalto_cache/ce_ma_alema_nov25.txt
+          grep -c "Art. 19" w/_Operação/planalto_cache/ce_ma_alema_nov25.txt; wc -w w/_Operação/planalto_cache/ce_ma_alema_nov25.txt
+          cp w/_Operação/planalto_cache/ce_ma_alema_nov25.txt .
       - name: Conferir cada parágrafo
         run: |
           cd w
@@ -26,4 +34,4 @@ jobs:
           grep -E "^(PASS|FAIL|--)" ../relatorio_lei_seca.txt
       - name: Guardar relatório
         if: always()
-        run: gh release upload untagged-178c210d37c1b32d5982 relatorio_lei_seca.txt --clobber -R ${{ github.repository }}
+        run: gh release upload untagged-178c210d37c1b32d5982 relatorio_lei_seca.txt ce_ma_alema_nov25.txt --clobber -R ${{ github.repository }}
