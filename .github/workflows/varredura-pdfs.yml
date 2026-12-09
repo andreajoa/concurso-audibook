@@ -1,0 +1,55 @@
+name: Varredura dos PDFs publicados (defeitos de digitação e lei seca)
+on:
+  push:
+    branches: [claude/varredura-pdfs]
+    paths: ['.github/workflows/varredura-pdfs.yml']
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar cada PDF do R2 e procurar defeitos
+        run: |
+          python - <<'PY'
+          import json, os, re, boto3, fitz
+          cat = json.load(open('products/catalog.json')); prods = cat.get('products', cat)
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          R = {
+            'coeficiente 1/0': r'(?<![\d,.])1x²|(?<![\d,.])1x\s*[+−-]|=\s*1x\b|[+−-] 0x\b|\(-?\d+\)x|[+] -\d*[xyz]\b|sen\(1x\)|(?<![\d,.])1π',
+            'potência com ^': r'\bx\^\d',
+            'concordância': r'\bDois (?:lâmpadas|equipes|pessoas|caixas|torneiras|máquinas|turmas|salas)\b|\bUma (?:prêmio|valor|capital|montante|salário)\b',
+            'ordinal solto': r'(?:§|Art\.)\s*\d+\s+[ºª°]\s',
+            'parágrafos colados': r'§ \d+º\s+§ \d+º',
+          }
+          rel = {}
+          for slug, p in sorted(prods.items()):
+              key = (p.get('assets') or {}).get('pdfKey')
+              if not p.get('active', True) or not key: continue
+              try: s3.download_file('apostila', key, 'x.pdf')
+              except Exception as e: rel[slug] = {'erro': str(e)[:120]}; print('ERRO', slug, e, flush=True); continue
+              d = fitz.open('x.pdf'); t = '\n'.join(pg.get_text() for pg in d); t = re.sub(r'[ \t]+', ' ', t)
+              achados = {}
+              for nome, rx in R.items():
+                  m = [t[max(0, x.start()-50):x.end()+50].replace('\n', ' ') for x in re.finditer(rx, t)]
+                  if m: achados[nome] = {'n': len(m), 'ex': m[:4]}
+              rel[slug] = {'paginas': len(d), 'achados': achados}
+              print('OK' if not achados else 'DEFEITO', slug, len(d), {k: v['n'] for k, v in achados.items()}, flush=True)
+              d.close(); os.remove('x.pdf')
+          json.dump(rel, open('varredura.json', 'w'), ensure_ascii=False, indent=1)
+          print('TOTAL', len(rel), 'COM_DEFEITO', sum(1 for v in rel.values() if v.get('achados')), 'ERROS', sum(1 for v in rel.values() if 'erro' in v))
+          PY
+      - name: Guardar relatório no rascunho
+        if: always()
+        run: |
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=varredura-$(date +%H%M%S).json" -H 'Content-Type: application/json' --input varredura.json --jq .id
