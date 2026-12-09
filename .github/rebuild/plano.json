@@ -1,51 +1,27 @@
 {
  "itens": [
   {
-   "slug": "cofen-analista-tecnico-2027",
-   "pasta": "Cofen Analista Técnico 2027",
-   "key": "cofen-analista-tecnico-2027/docs/apostila-cofen-analista-tecnico-2027.pdf",
-   "topo": "",
-   "asset": 854333673,
-   "size": 5040880
-  },
-  {
-   "slug": "coren-sp-analista-suporte-gestao-2027",
-   "pasta": "Coren-SP Analista Suporte à Gestão 2027",
-   "key": "coren-sp-analista-suporte-gestao-2027/docs/apostila-coren-sp-analista-suporte-gestao-2027.pdf",
-   "topo": "",
-   "asset": 854333797,
-   "size": 2374881
-  },
-  {
    "slug": "coren-sp-assistente-administrativo-2027",
    "pasta": "Coren-SP Assistente Administrativo 2027",
    "key": "coren-sp-assistente-administrativo-2027/docs/apostila-coren-sp-assistente-administrativo-2027.pdf",
    "topo": "",
-   "asset": 854333916,
-   "size": 2315893
+   "asset": 854346613,
+   "size": 2315929
   },
   {
    "slug": "pc-pe-escrivao-de-policia-2026",
    "pasta": "PC-PE Escrivão de Polícia 2027",
    "key": "pc-pe-escrivao-de-policia-2026/docs/apostila-pc-pe-escrivao-de-policia-2026.pdf",
    "topo": "",
-   "asset": 854333969,
-   "size": 3488665
-  },
-  {
-   "slug": "pm-sp-aluno-soldado-2027",
-   "pasta": "PM-SP Soldado 2027",
-   "key": "pm-sp-aluno-soldado-2027/docs/apostila-pm-sp-aluno-soldado-2027.pdf",
-   "topo": "",
-   "asset": 854334099,
-   "size": 2092552
+   "asset": 854346670,
+   "size": 3488904
   },
   {
    "slug": "sp-aguas-especialista-gestao-ambiental-2026",
    "pasta": "SP Águas Especialista Gestão Ambiental e Recursos Hídricos 2027",
    "key": "sp-aguas-especialista-gestao-ambiental-2026/docs/apostila-sp-aguas-especialista-gestao-ambiental-2026.pdf",
    "topo": "",
-   "asset": 854299779,
+   "asset": 854343898,
    "size": 3088986
   },
   {
@@ -53,7 +29,7 @@
    "pasta": "SP Águas Especialista Gestão de Recursos Hídricos 2027",
    "key": "sp-aguas-especialista-gestao-recursos-hidricos-2026/docs/apostila-sp-aguas-especialista-gestao-recursos-hidricos-2026.pdf",
    "topo": "",
-   "asset": 854299800,
+   "asset": 854343982,
    "size": 2574227
   }
  ],
