@@ -1,11 +1,11 @@
 # Apostila SEAD-MA Técnico em Contabilidade — Concurso Unificado MA (FCC) — PDF + Audiobook
 
-> Apostila SEAD-MA 2027 Técnico em Contabilidade · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.450 páginas e 2.034 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para assistente técnico – técnico em contabilidade da secretaria de estado da administração do maranhão (sead), cargo 42 do concurso unificado ma, nível médio, tendo como referência Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado da Administração do Maranhão (SEAD), Edital nº 01/2026 (FCC), cargo 42: Assistente Técnico – Técnico em Contabilidade e a banca FCC (Fundação Carlos Chagas).
+> Apostila SEAD-MA 2027 Técnico em Contabilidade · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.449 páginas e 2.034 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para assistente técnico – técnico em contabilidade da secretaria de estado da administração do maranhão (sead), cargo 42 do concurso unificado ma, nível médio, tendo como referência Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado da Administração do Maranhão (SEAD), Edital nº 01/2026 (FCC), cargo 42: Assistente Técnico – Técnico em Contabilidade e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/sead-ma-tecnico-em-contabilidade-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/sead-ma-tecnico-em-contabilidade-2027.md
 - **Preço:** R$ 40,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.450 páginas e 2.034 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.449 páginas e 2.034 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Assistente Técnico – Técnico em Contabilidade da Secretaria de Estado da Administração do Maranhão (SEAD), cargo 42 do Concurso Unificado MA, nível médio
 - **Concurso / referência:** Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado da Administração do Maranhão (SEAD), Edital nº 01/2026 (FCC), cargo 42: Assistente Técnico – Técnico em Contabilidade · Banca FCC (Fundação Carlos Chagas) · Pós-edital · edição de 08/12/2026 · Edital nº 01/2026 (FCC), assinado em 17/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 50 + 1.934 questões comentadas
-2. **Apostila Completa** — 1.450 páginas: Gerais + todos os Específicos
+2. **Apostila Completa** — 1.449 páginas: Gerais + todos os Específicos
 3. **Lei Seca** — CF arts. 163 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.450 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 42
+- PDF único com 1.449 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 42
 - 2.034 questões comentadas com cinco alternativas, no estilo FCC
 - 2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2
 - Contabilidade geral: lançamentos, mercadorias, CMV, estoques e as demonstrações da Lei nº 6.404/1976
@@ -69,7 +69,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Técnico em Contabilidade da SEAD-MA?
-R$ 40,90 em pagamento único, com PDF de 1.450 páginas, 2.034 questões comentadas, 2 simulados de 50 questões, lei seca (CF arts. 163 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão) e audiobook em 8 capítulos + resumo.
+R$ 40,90 em pagamento único, com PDF de 1.449 páginas, 2.034 questões comentadas, 2 simulados de 50 questões, lei seca (CF arts. 163 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão) e audiobook em 8 capítulos + resumo.
 
 ### O que cai na prova de Técnico em Contabilidade da SEAD-MA?
 Pelo Edital nº 01/2026 (FCC), cargo 42: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: contabilidade geral, contabilidade aplicada ao setor público, orçamento público e administração financeira e orçamentária. Não há redação para o nível médio.

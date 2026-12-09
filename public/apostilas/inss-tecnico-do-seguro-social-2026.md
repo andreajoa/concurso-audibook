@@ -1,11 +1,11 @@
 # Apostila INSS Técnico do Seguro Social — Pré-edital 2026 (Cebraspe) — PDF + Audiobook
 
-> Comece antes do edital do INSS: 1.257 páginas, 2.484 questões comentadas no formato Certo ou Errado do Cebraspe, 2 simulados de 120 itens, lei seca atualizada e audiobook em 8 capítulos, por R$ 49,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2022 e na legislação de novembro de 2026: confirme a banca e o programa quando o novo edital for publicado.
+> Comece antes do edital do INSS: 1.254 páginas, 2.484 questões comentadas no formato Certo ou Errado do Cebraspe, 2 simulados de 120 itens, lei seca atualizada e audiobook em 8 capítulos, por R$ 49,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2022 e na legislação de novembro de 2026: confirme a banca e o programa quando o novo edital for publicado.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/inss-tecnico-do-seguro-social-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/inss-tecnico-do-seguro-social-2026.md
 - **Preço:** R$ 49,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.257 páginas e 2.484 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.254 páginas e 2.484 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Técnico do Seguro Social (nível médio), Instituto Nacional do Seguro Social — INSS
 - **Concurso / referência:** INSS — Técnico do Seguro Social (pré-edital; base: Edital nº 1/2022, Cebraspe) · Pré-edital · edição de 23/11/2026 · legislação atualizada até novembro de 2026 · Banca a confirmar no futuro edital
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 120 itens + 2.244 questões comentadas
-2. **Apostila Completa** — 1.257 páginas: Básicos + todos os Específicos
+2. **Apostila Completa** — 1.254 páginas: Básicos + todos os Específicos
 3. **Caderno de Legislação** — Leis 8.212 e 8.213, EC 103, LC 142, LOAS e Código de Ética
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.257 páginas
+- PDF único com 1.254 páginas
 - 2.484 questões comentadas, a maioria Certo ou Errado (modelo Cebraspe)
 - 2 simulados de 120 itens: 50 básicos + 70 específicos, como na prova de 2022
 - Seguridade, RGPS, custeio, benefícios e EC 103/2019 com regras de transição de 2026

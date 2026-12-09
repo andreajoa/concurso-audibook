@@ -1,11 +1,11 @@
 # Apostila Soldado PM-SP 2027 (VUNESP) — PDF + Audiobook
 
-> Soldado PM-SP 2027 (Aluno-Soldado) + audiobook é um material digital de R$ 29,90, em pagamento único, que reúne 882 páginas e 1.530 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para aluno-soldado pm (ensino médio), polícia militar do estado de são paulo, tendo como referência Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26 e a banca Fundação VUNESP.
+> Soldado PM-SP 2027 (Aluno-Soldado) + audiobook é um material digital de R$ 29,90, em pagamento único, que reúne 874 páginas e 1.530 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para aluno-soldado pm (ensino médio), polícia militar do estado de são paulo, tendo como referência Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26 e a banca Fundação VUNESP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pm-sp-aluno-soldado-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pm-sp-aluno-soldado-2027.md
 - **Preço:** R$ 29,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 882 páginas e 1.530 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 874 páginas e 1.530 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Aluno-Soldado PM (ensino médio), Polícia Militar do Estado de São Paulo
 - **Concurso / referência:** Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26 · Banca Fundação VUNESP · Pós-edital DP-4/321/26 (publicado em 05/11/2026), edição de 17/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 882 páginas
+- PDF único com 874 páginas
 - 1.530 questões comentadas, 5 alternativas como na VUNESP
 - 2 simulados de 60 questões na ordem e proporção da prova
 - Redação: os 4 critérios oficiais, as 11 causas de nota zero e redações-modelo

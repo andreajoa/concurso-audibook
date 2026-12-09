@@ -1,11 +1,11 @@
 # Apostila PC-PE Escrivão de Polícia 2026 (Cebraspe) — PDF + Audiobook
 
-> Apostila PC-PE Escrivão de Polícia 2026 (Cebraspe) + audiobook é um material digital de R$ 59,90, em pagamento único, que reúne 1.619 páginas e 1.819 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a escrivão de polícia da polícia civil de pernambuco, nível superior em qualquer área, tendo como referência Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 3: Escrivão de Polícia e a banca Cebraspe.
+> Apostila PC-PE Escrivão de Polícia 2026 (Cebraspe) + audiobook é um material digital de R$ 59,90, em pagamento único, que reúne 1.610 páginas e 1.819 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a escrivão de polícia da polícia civil de pernambuco, nível superior em qualquer área, tendo como referência Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 3: Escrivão de Polícia e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pc-pe-escrivao-de-policia-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pc-pe-escrivao-de-policia-2026.md
 - **Preço:** R$ 59,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.619 páginas e 1.819 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.610 páginas e 1.819 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos a Escrivão de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área
 - **Concurso / referência:** Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 3: Escrivão de Polícia · Banca Cebraspe · Pós-edital · edição de 08/12/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 60 + 1.699 questões comentadas
-2. **Apostila Completa** — 1.619 páginas: Noções de Direito + todos os Específicos
+2. **Apostila Completa** — 1.610 páginas: Noções de Direito + todos os Específicos
 3. **Lei Seca** — CE-PE, Leis 6.425 e 6.123, LCs 137 e 317, CP, CPP e leis especiais
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.619 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Escrivão
+- PDF único com 1.610 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Escrivão
 - 1.819 questões comentadas com cinco alternativas, no formato da prova da PC-PE
 - 2 simulados de 60 questões no formato exato da prova (20 de Direito + 40 Específicos)
 - Noções de Arquivologia completa: os 13 itens do edital, com exemplos do cartório da delegacia

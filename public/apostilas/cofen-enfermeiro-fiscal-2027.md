@@ -1,11 +1,11 @@
 # Apostila Cofen Enfermeiro Fiscal (Quadrix) — PDF + Audiobook
 
-> Apostila Cofen 2027 Enfermeiro Fiscal (Quadrix) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.432 páginas e 3.103 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para enfermeiros candidatos ao cargo de enfermeiro fiscal do conselho federal de enfermagem, nível superior, lotação em brasília/df, tendo como referência Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 1/2026 (Instituto Quadrix), cargo 412: Enfermeiro Fiscal e a banca Instituto Quadrix.
+> Apostila Cofen 2027 Enfermeiro Fiscal (Quadrix) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.429 páginas e 3.103 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para enfermeiros candidatos ao cargo de enfermeiro fiscal do conselho federal de enfermagem, nível superior, lotação em brasília/df, tendo como referência Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 1/2026 (Instituto Quadrix), cargo 412: Enfermeiro Fiscal e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cofen-enfermeiro-fiscal-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cofen-enfermeiro-fiscal-2027.md
 - **Preço:** R$ 34,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.432 páginas e 3.103 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.429 páginas e 3.103 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Enfermeiros candidatos ao cargo de Enfermeiro Fiscal do Conselho Federal de Enfermagem, nível superior, lotação em Brasília/DF
 - **Concurso / referência:** Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 1/2026 (Instituto Quadrix), cargo 412: Enfermeiro Fiscal · Banca Instituto Quadrix · Pós-edital · edição de 30/11/2026 · Concurso Público nº 1/2026 do Cofen (Instituto Quadrix)
 - **Autoria editorial:** Trilha Aprova
@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.432 páginas, feito pelo Concurso Público nº 1/2026 do Cofen (Instituto Quadrix), cargo 412
+- PDF único com 1.429 páginas, feito pelo Concurso Público nº 1/2026 do Cofen (Instituto Quadrix), cargo 412
 - 3.103 itens Certo ou Errado comentados, no formato da prova
 - 2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)
 - Complementares completos: Direito Constitucional, Direito Administrativo e legislação específica do edital

@@ -1,11 +1,11 @@
 # Apostila Coren-SP Analista Suporte à Gestão (Quadrix) — PDF + Audiobook
 
-> Apostila Coren-SP 2027 Analista Suporte à Gestão (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 828 páginas e 2.167 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de analista suporte à gestão do conselho regional de enfermagem de são paulo, nível superior, tendo como referência Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista Suporte à Gestão e a banca Instituto Quadrix.
+> Apostila Coren-SP 2027 Analista Suporte à Gestão (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 826 páginas e 2.167 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de analista suporte à gestão do conselho regional de enfermagem de são paulo, nível superior, tendo como referência Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista Suporte à Gestão e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-analista-suporte-gestao-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-analista-suporte-gestao-2027.md
 - **Preço:** R$ 39,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 828 páginas e 2.167 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 826 páginas e 2.167 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos ao cargo de Analista Suporte à Gestão do Conselho Regional de Enfermagem de São Paulo, nível superior
 - **Concurso / referência:** Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista Suporte à Gestão · Banca Instituto Quadrix · Pós-edital · edição de 02/12/2026 · Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix)
 - **Autoria editorial:** Trilha Aprova
@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 828 páginas, feito pelo Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix)
+- PDF único com 826 páginas, feito pelo Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix)
 - 2.167 itens Certo ou Errado comentados, no formato da prova
 - 2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)
 - Planejamento, governança, controles internos e gestão de riscos

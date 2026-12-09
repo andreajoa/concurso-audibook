@@ -1,11 +1,11 @@
 # Apostila São João de Meriti — Professor II (IBAM) — PDF + Audiobook
 
-> Apostila Prefeitura de São João de Meriti 2026 Professor II (IBAM) em PDF + audiobook é um material digital de R$ 27,90, em pagamento único, que reúne 1.743 páginas e 2.289 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a professor ii da prefeitura de são joão de meriti (rj): 400 vagas na educação infantil e nos anos iniciais do ensino fundamental, com formação normal de nível médio, pedagogia ou normal superior, tendo como referência Concurso Público da Prefeitura Municipal de São João de Meriti (RJ) — Edital nº 01/2026 (IBAM): Professor II, Educação Infantil e anos iniciais do Ensino Fundamental e a banca IBAM (Instituto Brasileiro de Administração Municipal).
+> Apostila Prefeitura de São João de Meriti 2026 Professor II (IBAM) em PDF + audiobook é um material digital de R$ 27,90, em pagamento único, que reúne 1.742 páginas e 2.289 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a professor ii da prefeitura de são joão de meriti (rj): 400 vagas na educação infantil e nos anos iniciais do ensino fundamental, com formação normal de nível médio, pedagogia ou normal superior, tendo como referência Concurso Público da Prefeitura Municipal de São João de Meriti (RJ) — Edital nº 01/2026 (IBAM): Professor II, Educação Infantil e anos iniciais do Ensino Fundamental e a banca IBAM (Instituto Brasileiro de Administração Municipal).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/sme-sao-joao-de-meriti-professor-ii-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/sme-sao-joao-de-meriti-professor-ii-2026.md
 - **Preço:** R$ 27,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.743 páginas e 2.289 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.742 páginas e 2.289 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos a Professor II da Prefeitura de São João de Meriti (RJ): 400 vagas na Educação Infantil e nos anos iniciais do Ensino Fundamental, com formação Normal de nível médio, Pedagogia ou Normal Superior
 - **Concurso / referência:** Concurso Público da Prefeitura Municipal de São João de Meriti (RJ) — Edital nº 01/2026 (IBAM): Professor II, Educação Infantil e anos iniciais do Ensino Fundamental · Banca IBAM (Instituto Brasileiro de Administração Municipal) · Pós-edital · edição de 28/11/2026 · Edital nº 01/2026 (IBAM), publicado em 16/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 40 + 2.209 questões comentadas
-2. **Apostila Completa** — 1.743 páginas: Específicos, Português, Legislação e Município
+2. **Apostila Completa** — 1.742 páginas: Específicos, Português, Legislação e Município
 3. **Redação IBAM e Lei Seca** — Critérios do edital, redações-modelo e as leis do edital
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.743 páginas, feito pelo Edital nº 01/2026 da Prefeitura de São João de Meriti (IBAM)
+- PDF único com 1.742 páginas, feito pelo Edital nº 01/2026 da Prefeitura de São João de Meriti (IBAM)
 - 2.289 questões comentadas com quatro alternativas (A a D), no formato do IBAM
 - 2 simulados de 40 questões na proporção da prova: 20 Específicos, 10 Português e 10 Legislação e Município
 - Conhecimentos Específicos completos, com 60 dos 90 pontos da objetiva
@@ -68,7 +68,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Professor II da Prefeitura de São João de Meriti?
-R$ 27,90 em pagamento único, com PDF de 1.743 páginas, 2.289 questões comentadas de quatro alternativas, 2 simulados de 40 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos.
+R$ 27,90 em pagamento único, com PDF de 1.742 páginas, 2.289 questões comentadas de quatro alternativas, 2 simulados de 40 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos.
 
 ### Como é a prova de Professor II de São João de Meriti?
 São 40 questões de quatro alternativas (A a D): 20 de Conhecimentos Específicos (3 pontos cada), 10 de Português (2 pontos cada) e 10 de Legislação Educacional e Conhecimentos Gerais do Município (1 ponto cada), num total de 90 pontos. É preciso fazer 30 pontos em Específicos, 8 em Português, 4 em Legislação e Município e 45 no total. Há ainda redação dissertativo-argumentativa de 25 a 30 linhas, valendo 30 pontos (mínimo de 15), e avaliação de títulos.

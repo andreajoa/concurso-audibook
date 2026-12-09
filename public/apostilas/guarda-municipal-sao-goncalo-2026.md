@@ -1,11 +1,11 @@
 # Apostila São Gonçalo — Guarda Municipal — PDF + Audiobook
 
-> Apostila Guarda Municipal de São Gonçalo 2026 (GCM, Selecon) em PDF + audiobook é um material digital de R$ 48,90, em pagamento único, que reúne 1.756 páginas e 2.359 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a guarda municipal nível ii da prefeitura de são gonçalo (rj): 100 vagas e cadastro de reserva de até 500, nível médio com cnh categoria ab ou superior, tendo como referência Concurso Público da Prefeitura Municipal de São Gonçalo (RJ) — Edital nº 001/PMSG/2026 (Instituto Selecon): Guarda Municipal Nível II e a banca Instituto Selecon (Instituto Nacional de Seleções e Concursos).
+> Apostila Guarda Municipal de São Gonçalo 2026 (GCM, Selecon) em PDF + audiobook é um material digital de R$ 48,90, em pagamento único, que reúne 1.754 páginas e 2.359 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a guarda municipal nível ii da prefeitura de são gonçalo (rj): 100 vagas e cadastro de reserva de até 500, nível médio com cnh categoria ab ou superior, tendo como referência Concurso Público da Prefeitura Municipal de São Gonçalo (RJ) — Edital nº 001/PMSG/2026 (Instituto Selecon): Guarda Municipal Nível II e a banca Instituto Selecon (Instituto Nacional de Seleções e Concursos).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/guarda-municipal-sao-goncalo-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/guarda-municipal-sao-goncalo-2026.md
 - **Preço:** R$ 48,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.756 páginas e 2.359 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.754 páginas e 2.359 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos a Guarda Municipal Nível II da Prefeitura de São Gonçalo (RJ): 100 vagas e cadastro de reserva de até 500, nível médio com CNH categoria AB ou superior
 - **Concurso / referência:** Concurso Público da Prefeitura Municipal de São Gonçalo (RJ) — Edital nº 001/PMSG/2026 (Instituto Selecon): Guarda Municipal Nível II · Banca Instituto Selecon (Instituto Nacional de Seleções e Concursos) · Pós-edital · edição de 28/11/2026 · Edital nº 001/PMSG/2026 (Instituto Selecon), consolidado em 18/11/2026, com o comunicado de 23/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 80 + 2.199 questões comentadas
-2. **Apostila Completa** — 1.756 páginas: Específicos, Direito, Legislação Extravagante, Português e Informática
+2. **Apostila Completa** — 1.754 páginas: Específicos, Direito, Legislação Extravagante, Português e Informática
 3. **Lei Seca** — Leis 1.625/2026 e 1.416/2022 na íntegra e as leis do edital
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.756 páginas, feito pelo Edital nº 001/PMSG/2026 da Prefeitura de São Gonçalo (Instituto Selecon)
+- PDF único com 1.754 páginas, feito pelo Edital nº 001/PMSG/2026 da Prefeitura de São Gonçalo (Instituto Selecon)
 - 2.359 questões comentadas com quatro alternativas (A a D), no formato do Selecon
 - 2 simulados de 80 questões na proporção da prova: Português, Direito, Legislação Extravagante, Específicos e Informática
 - Leis Municipais nº 1.625/2026 (Estatuto da Guarda) e nº 1.416/2022 (Estatuto dos Servidores) explicadas e na íntegra
@@ -67,7 +67,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila da Guarda Municipal de São Gonçalo?
-R$ 48,90 em pagamento único, com PDF de 1.756 páginas, 2.359 questões comentadas de quatro alternativas, 2 simulados de 80 questões, lei seca e audiobook incluso em 8 capítulos.
+R$ 48,90 em pagamento único, com PDF de 1.754 páginas, 2.359 questões comentadas de quatro alternativas, 2 simulados de 80 questões, lei seca e audiobook incluso em 8 capítulos.
 
 ### Como é a prova do Selecon para Guarda Municipal de São Gonçalo?
 São 80 questões de quatro alternativas (A a D), em 4 horas: 15 de Língua Portuguesa, 20 de Noções de Direito, 15 de Legislação Extravagante, 20 de Conhecimentos Específicos (peso 2) e 10 de Informática, num total de 100 pontos. É preciso fazer pelo menos 50 pontos e não zerar nenhuma disciplina. Não há redação.

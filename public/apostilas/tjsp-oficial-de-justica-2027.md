@@ -1,11 +1,11 @@
 # Apostila Oficial de Justiça TJ-SP 2026 (VUNESP) — PDF + Audiobook
 
-> Apostila Oficial de Justiça TJ-SP 2026 + audiobook é um material digital de R$ 41,90, em pagamento único, que reúne 1.947 páginas e 2.465 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para oficial de justiça, capital e 1ª à 10ª região administrativa judiciária, tj-sp, tendo como referência Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça) e a banca VUNESP.
+> Apostila Oficial de Justiça TJ-SP 2026 + audiobook é um material digital de R$ 41,90, em pagamento único, que reúne 1.943 páginas e 2.465 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para oficial de justiça, capital e 1ª à 10ª região administrativa judiciária, tj-sp, tendo como referência Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça) e a banca VUNESP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/tjsp-oficial-de-justica-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/tjsp-oficial-de-justica-2027.md
 - **Preço:** R$ 41,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.947 páginas e 2.465 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.943 páginas e 2.465 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Oficial de Justiça, Capital e 1ª à 10ª Região Administrativa Judiciária, TJ-SP
 - **Concurso / referência:** Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça) · Banca VUNESP · Edição pós-edital 01/2026, de 27/11/2026, com a legislação vigente
 - **Autoria editorial:** Trilha Aprova
@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.947 páginas
+- PDF único com 1.943 páginas
 - 2.465 questões comentadas de 5 alternativas, modelo Vunesp
 - 2 simulados de 70 questões: 15 Português + 40 Específicos + 15 Gerais
 - O Oficial no CPC: citação, hora certa, penhora, arrombamento e avaliação
@@ -68,7 +68,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila do Oficial de Justiça TJ-SP 2026?
-R$ 41,90 em pagamento único, com PDF de 1.947 páginas, 2.465 questões comentadas, 2 simulados de 70 questões, discursiva, lei seca do edital e audiobook em 8 capítulos.
+R$ 41,90 em pagamento único, com PDF de 1.943 páginas, 2.465 questões comentadas, 2 simulados de 70 questões, discursiva, lei seca do edital e audiobook em 8 capítulos.
 
 ### O que cai na prova de Oficial de Justiça do TJ-SP?
 Pelo Edital nº 01/2026 (Vunesp), são 70 questões: 15 de Língua Portuguesa, 40 de Conhecimentos Específicos (Direito Penal, Processual Penal, Processual Civil, Constitucional, Administrativo, Civil e Legislação Especial com as Normas da Corregedoria) e 15 de Conhecimentos Gerais (Atualidades e Estatuto da Pessoa com Deficiência, Matemática e Raciocínio Lógico e Informática), além de 2 questões discursivas.

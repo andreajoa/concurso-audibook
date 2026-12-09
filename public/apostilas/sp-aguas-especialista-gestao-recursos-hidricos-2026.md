@@ -1,11 +1,11 @@
 # Apostila SP Águas — Especialista · Gestão de Recursos Hídricos (FGV) — PDF + Audiobook
 
-> Apostila SP Águas 2026 Especialista em Regulação e Fiscalização de Recursos Hídricos I · Gestão de Recursos Hídricos (FGV) em PDF + audiobook é um material digital de R$ 31,90, em pagamento único, que reúne 1.695 páginas e 2.430 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao emprego de especialista em regulação e fiscalização de recursos hídricos i, ênfase gestão de recursos hídricos, da sp águas (77 vagas, nível superior em qualquer área), tendo como referência Concurso da Agência de Águas do Estado de São Paulo (SP Águas) — Edital nº 01/2026, FGV: Especialista em Regulação e Fiscalização de Recursos Hídricos I, ênfase Gestão de Recursos Hídricos e a banca FGV.
+> Apostila SP Águas 2026 Especialista em Regulação e Fiscalização de Recursos Hídricos I · Gestão de Recursos Hídricos (FGV) em PDF + audiobook é um material digital de R$ 31,90, em pagamento único, que reúne 1.696 páginas e 2.430 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao emprego de especialista em regulação e fiscalização de recursos hídricos i, ênfase gestão de recursos hídricos, da sp águas (77 vagas, nível superior em qualquer área), tendo como referência Concurso da Agência de Águas do Estado de São Paulo (SP Águas) — Edital nº 01/2026, FGV: Especialista em Regulação e Fiscalização de Recursos Hídricos I, ênfase Gestão de Recursos Hídricos e a banca FGV.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/sp-aguas-especialista-gestao-recursos-hidricos-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/sp-aguas-especialista-gestao-recursos-hidricos-2026.md
 - **Preço:** R$ 31,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.695 páginas e 2.430 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.696 páginas e 2.430 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos ao emprego de Especialista em Regulação e Fiscalização de Recursos Hídricos I, ênfase Gestão de Recursos Hídricos, da SP Águas (77 vagas, nível superior em qualquer área)
 - **Concurso / referência:** Concurso da Agência de Águas do Estado de São Paulo (SP Águas) — Edital nº 01/2026, FGV: Especialista em Regulação e Fiscalização de Recursos Hídricos I, ênfase Gestão de Recursos Hídricos · Banca FGV · Pós-edital · edição de 28/11/2026 · Edital nº 01/2026 (FGV), publicado em 10/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 70 + 2.290 questões comentadas
-2. **Apostila Completa** — 1.695 páginas: Gerais e todos os Específicos
+2. **Apostila Completa** — 1.696 páginas: Gerais e todos os Específicos
 3. **Discursiva Comentada** — Método e 6 respostas-modelo de 40 linhas
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.695 páginas, feito pelo Edital nº 01/2026 da SP Águas (FGV)
+- PDF único com 1.696 páginas, feito pelo Edital nº 01/2026 da SP Águas (FGV)
 - 2.430 questões comentadas com cinco alternativas, no formato da FGV
 - 2 simulados de 70 questões na ordem do edital (20 Gerais + 50 Específicos)
 - Todos os Específicos: Hidrologia, Hidráulica, Hidrogeologia e Barragens, Gestão Integrada, Meio Ambiente e Geoprocessamento
@@ -68,7 +68,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila da SP Águas 2026 para Especialista em Gestão de Recursos Hídricos?
-R$ 31,90 em pagamento único, com PDF de 1.695 páginas, 2.430 questões comentadas, 2 simulados de 70 questões, lei seca, guia da prova discursiva e audiobook em 8 capítulos.
+R$ 31,90 em pagamento único, com PDF de 1.696 páginas, 2.430 questões comentadas, 2 simulados de 70 questões, lei seca, guia da prova discursiva e audiobook em 8 capítulos.
 
 ### O que cai na prova da SP Águas para Especialista em Gestão de Recursos Hídricos?
 São 70 questões de cinco alternativas: 20 de Conhecimentos Gerais (Pensamento Analítico e Ciência de Dados; Gestão, Regulação e Legislação de Recursos Hídricos; Estado, Direito Administrativo e Ética; Transformação e Mentalidade Digital) e 50 de Conhecimentos Específicos (Hidrologia e Hidrometeorologia, Hidráulica e Infraestrutura Hídrica, Hidrogeologia e Segurança de Barragens, Gestão Integrada de Recursos Hídricos, Meio Ambiente e Sustentabilidade e Geoprocessamento). Há ainda uma prova discursiva com 2 questões de até 40 linhas, valendo 40 pontos, e avaliação de títulos.

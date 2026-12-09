@@ -1,11 +1,11 @@
 # Apostila GCM Campinas Guarda Municipal 2026 (VUNESP) — PDF + Audiobook
 
-> Apostila Guarda Municipal de Campinas 2026 (GCM, VUNESP) + audiobook é um material digital de R$ 29,90, em pagamento único, que reúne 1.423 páginas e 1.594 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a guarda municipal – 3ª classe da prefeitura de campinas (sp), nível médio, tendo como referência Prefeitura Municipal de Campinas (SP) — Concurso Público 2026 da Guarda Municipal, Edital nº 02/2026 (VUNESP), cargo 91952: Guarda Municipal – 3ª Classe e a banca Fundação VUNESP.
+> Apostila Guarda Municipal de Campinas 2026 (GCM, VUNESP) + audiobook é um material digital de R$ 29,90, em pagamento único, que reúne 1.420 páginas e 1.594 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a guarda municipal – 3ª classe da prefeitura de campinas (sp), nível médio, tendo como referência Prefeitura Municipal de Campinas (SP) — Concurso Público 2026 da Guarda Municipal, Edital nº 02/2026 (VUNESP), cargo 91952: Guarda Municipal – 3ª Classe e a banca Fundação VUNESP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/guarda-municipal-campinas-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/guarda-municipal-campinas-2026.md
 - **Preço:** R$ 29,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.423 páginas e 1.594 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.420 páginas e 1.594 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos a Guarda Municipal – 3ª Classe da Prefeitura de Campinas (SP), nível médio
 - **Concurso / referência:** Prefeitura Municipal de Campinas (SP) — Concurso Público 2026 da Guarda Municipal, Edital nº 02/2026 (VUNESP), cargo 91952: Guarda Municipal – 3ª Classe · Banca Fundação VUNESP · Pós-edital · edição de 26/11/2026 · Edital nº 02/2026 (VUNESP)
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 50 + 1.494 questões comentadas
-2. **Apostila Completa** — 1.423 páginas: Gerais + todos os Específicos
+2. **Apostila Completa** — 1.420 páginas: Gerais + todos os Específicos
 3. **Lei Seca Completa** — Toda a legislação do edital em texto oficial
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.423 páginas, feito pelo Edital nº 02/2026 (VUNESP)
+- PDF único com 1.420 páginas, feito pelo Edital nº 02/2026 (VUNESP)
 - 1.594 questões comentadas com cinco alternativas, no estilo VUNESP
 - 2 simulados de 50 questões no formato exato da prova (12 + 6 + 2 + 30)
 - Estatuto Geral das Guardas Municipais, Susp, uso da força e porte de arma explicados
