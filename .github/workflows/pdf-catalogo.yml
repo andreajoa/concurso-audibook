@@ -1,0 +1,88 @@
+name: Reconstruir PDFs do catálogo (portões + texto oficial + comparação + R2)
+on:
+  push:
+    branches: [claude/leiseca-pcpe]
+    paths: ['.github/rebuild/plano.json']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  plano:
+    runs-on: ubuntu-latest
+    outputs:
+      m: ${{ steps.m.outputs.m }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .github/rebuild }
+      - id: m
+        run: echo "m=$(jq -c '.itens' .github/rebuild/plano.json)" >> "$GITHUB_OUTPUT"
+  pdf:
+    needs: plano
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: ${{ fromJSON(needs.plano.outputs.m) }}
+    env:
+      SLUG: ${{ matrix.slug }}
+      PASTA: ${{ matrix.pasta }}
+      KEY: ${{ matrix.key }}
+      TOPO: ${{ matrix.topo }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .github/rebuild }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacotes (apostila + portões)
+        run: |
+          P=$(jq -r '.portoes.id' .github/rebuild/plano.json); PS=$(jq -r '.portoes.size' .github/rebuild/plano.json)
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$P > portoes.zip
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > ap.zip
+          test "$(stat -c%s portoes.zip)" -eq "$PS" && test "$(stat -c%s ap.zip)" -eq ${{ matrix.size }}
+          python -I -c "import zipfile; [zipfile.ZipFile(z).extractall('w') for z in ('portoes.zip','ap.zip')]"
+          test -f "w/$PASTA/v1/build_cloud.py"
+      - name: Portão de conteúdo (auditar_conteudo.py)
+        run: cd w && python -u _Operação/auditar_conteudo.py "$PASTA"
+      - name: Conferência da lei seca contra o texto oficial (conferir_lei_seca.py)
+        run: cd w && python -u _Operação/conferir_lei_seca.py "$PASTA" --detalhe
+      - name: Montar PDF (Chrome headless)
+        run: cd "w/$PASTA/v1" && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py
+      - name: Comparar com o PDF que está à venda e enviar ao R2
+        run: |
+          python - <<'PY'
+          import os, re, collections, boto3, json
+          import pymupdf as fitz
+          slug, key, pasta, topo = (os.environ[k] for k in ("SLUG", "KEY", "PASTA", "TOPO"))
+          novo = f"w/{pasta}/v1/apostila.pdf"; assert os.path.exists(novo), "apostila.pdf não gerado"
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'antigo.pdf')
+          a, d = fitz.open('antigo.pdf'), fitz.open(novo)
+          txt = lambda p: ' '.join(p.get_text().split())
+          t = ' '.join(txt(p) for p in d)
+          print('PAGINAS antigo', len(a), 'novo', len(d), flush=True)
+          assert len(d) >= 0.85 * len(a) and len(d) <= 1.10 * len(a), 'número de páginas mudou demais'
+          assert txt(d[0]) == txt(a[0]), ('capa diferente', txt(a[0])[:300], txt(d[0])[:300])
+          if topo: assert topo in t, ('cabeçalho do produto ausente', topo)
+          for s in ('cArt.', 'repArt.', 'Departame Departamento', 'pa r c e l a m e n to'): assert s not in t, ('sobrou', s)
+          c = collections.Counter()
+          for p in list(d)[20:60]:
+              for b in p.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
+          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, flush=True)
+          assert corpo >= 10.5, 'letra pequena demais'
+          bk = key.replace('/docs/', f"/docs/_antes_20261209_{os.environ['GITHUB_RUN_ID']}/")
+          s3.upload_file('antigo.pdf', 'apostila', bk, ExtraArgs={'ContentType': 'application/pdf'})
+          s3.upload_file(novo, 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(novo)
+          json.dump({"slug": slug, "antigo": len(a), "novo": len(d), "bytes": h['ContentLength'], "palavras": len(t.split())}, open(f"res_{slug}.json", "w"))
+          print('R2_OK', key, len(d), 'páginas', flush=True)
+          PY
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=res_${SLUG}.json" -H 'Content-Type: application/json' --input "res_${SLUG}.json" --jq .id

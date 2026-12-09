@@ -1,0 +1,688 @@
+{
+ "itens": [
+  {
+   "slug": "aparecida-de-goiania-agente-educativo-2026",
+   "pasta": "Aparecida Agente Educativo",
+   "key": "aparecida-de-goiania-agente-educativo-2026/docs/apostila-aparecida-agente-educativo-2026.pdf",
+   "topo": "",
+   "asset": 854297428,
+   "size": 1692578
+  },
+  {
+   "slug": "aparecida-de-goiania-auxiliar-de-secretaria-2026",
+   "pasta": "Aparecida Auxiliar de Secretaria",
+   "key": "aparecida-de-goiania-auxiliar-de-secretaria-2026/docs/apostila-aparecida-de-goiania-auxiliar-de-secretaria-2026.pdf",
+   "topo": "",
+   "asset": 854297433,
+   "size": 1936064
+  },
+  {
+   "slug": "aparecida-de-goiania-pe1-ingles-2026",
+   "pasta": "Aparecida PE-I Inglês",
+   "key": "aparecida-de-goiania-pe1-ingles-2026/docs/apostila-aparecida-de-goiania-pe1-ingles-2026.pdf",
+   "topo": "",
+   "asset": 854297439,
+   "size": 1839650
+  },
+  {
+   "slug": "aparecida-de-goiania-pe1-lingua-portuguesa-2026",
+   "pasta": "Aparecida PE-I Língua Portuguesa",
+   "key": "aparecida-de-goiania-pe1-lingua-portuguesa-2026/docs/apostila-aparecida-de-goiania-pe1-lingua-portuguesa-2026.pdf",
+   "topo": "",
+   "asset": 854297430,
+   "size": 1825552
+  },
+  {
+   "slug": "banco-do-brasil-escriturario-agente-comercial-2027",
+   "pasta": "Banco do Brasil Escriturário 2027",
+   "key": "banco-do-brasil-escriturario-agente-comercial-2027/docs/apostila-banco-do-brasil-escriturario-agente-comercial-2027.pdf",
+   "topo": "",
+   "asset": 854297685,
+   "size": 3146524
+  },
+  {
+   "slug": "cetesb-tecnico-administrativo-2026",
+   "pasta": "CETESB Técnico Administrativo",
+   "key": "cetesb-tecnico-administrativo-2026/docs/apostila-cetesb-tecnico-administrativo-2026.pdf",
+   "topo": "",
+   "asset": 854297829,
+   "size": 1896217
+  },
+  {
+   "slug": "cadernos-questoes-por-banca",
+   "pasta": "Cadernos por Banca",
+   "key": "cadernos-questoes-por-banca/docs/apostila-cadernos-questoes-por-banca.pdf",
+   "topo": "",
+   "asset": 854297694,
+   "size": 1702536
+  },
+  {
+   "slug": "caixa-tecnico-bancario-novo-2027",
+   "pasta": "Caixa Técnico Bancário 2027",
+   "key": "caixa-tecnico-bancario-novo-2027/docs/apostila-caixa-tecnico-bancario-novo-2027.pdf",
+   "topo": "",
+   "asset": 854297690,
+   "size": 3261266
+  },
+  {
+   "slug": "cofen-advogado-2027",
+   "pasta": "Cofen Advogado 2027",
+   "key": "cofen-advogado-2027/docs/apostila-cofen-advogado-2027.pdf",
+   "topo": "",
+   "asset": 854297851,
+   "size": 5245322
+  },
+  {
+   "slug": "cofen-analista-tecnico-2027",
+   "pasta": "Cofen Analista Técnico 2027",
+   "key": "cofen-analista-tecnico-2027/docs/apostila-cofen-analista-tecnico-2027.pdf",
+   "topo": "",
+   "asset": 854298186,
+   "size": 5040591
+  },
+  {
+   "slug": "cofen-analista-de-comunicacao-2027",
+   "pasta": "Cofen Analista de Comunicação 2027",
+   "key": "cofen-analista-de-comunicacao-2027/docs/apostila-cofen-analista-de-comunicacao-2027.pdf",
+   "topo": "",
+   "asset": 854297857,
+   "size": 5000071
+  },
+  {
+   "slug": "cofen-analista-de-gestao-de-pessoas-2027",
+   "pasta": "Cofen Analista de Gestão de Pessoas 2027",
+   "key": "cofen-analista-de-gestao-de-pessoas-2027/docs/apostila-cofen-analista-de-gestao-de-pessoas-2027.pdf",
+   "topo": "",
+   "asset": 854297871,
+   "size": 5115153
+  },
+  {
+   "slug": "cofen-analista-de-pessoal-2027",
+   "pasta": "Cofen Analista de Pessoal 2027",
+   "key": "cofen-analista-de-pessoal-2027/docs/apostila-cofen-analista-de-pessoal-2027.pdf",
+   "topo": "",
+   "asset": 854297881,
+   "size": 5140875
+  },
+  {
+   "slug": "cofen-analista-de-sistemas-2027",
+   "pasta": "Cofen Analista de Sistemas 2027",
+   "key": "cofen-analista-de-sistemas-2027/docs/apostila-cofen-analista-de-sistemas-2027.pdf",
+   "topo": "",
+   "asset": 854297900,
+   "size": 5062081
+  },
+  {
+   "slug": "cofen-analista-de-suporte-tecnico-2027",
+   "pasta": "Cofen Analista de Suporte Técnico 2027",
+   "key": "cofen-analista-de-suporte-tecnico-2027/docs/apostila-cofen-analista-de-suporte-tecnico-2027.pdf",
+   "topo": "",
+   "asset": 854298120,
+   "size": 5058905
+  },
+  {
+   "slug": "cofen-analista-de-tic-2027",
+   "pasta": "Cofen Analista de TIC 2027",
+   "key": "cofen-analista-de-tic-2027/docs/apostila-cofen-analista-de-tic-2027.pdf",
+   "topo": "",
+   "asset": 854298118,
+   "size": 5037537
+  },
+  {
+   "slug": "cofen-arquivista-2027",
+   "pasta": "Cofen Arquivista 2027",
+   "key": "cofen-arquivista-2027/docs/apostila-cofen-arquivista-2027.pdf",
+   "topo": "",
+   "asset": 854298188,
+   "size": 5060993
+  },
+  {
+   "slug": "cofen-bibliotecario-2027",
+   "pasta": "Cofen Bibliotecário 2027",
+   "key": "cofen-bibliotecario-2027/docs/apostila-cofen-bibliotecario-2027.pdf",
+   "topo": "",
+   "asset": 854298193,
+   "size": 5026688
+  },
+  {
+   "slug": "cofen-contador-2027",
+   "pasta": "Cofen Contador 2027",
+   "key": "cofen-contador-2027/docs/apostila-cofen-contador-2027.pdf",
+   "topo": "",
+   "asset": 854298313,
+   "size": 5157642
+  },
+  {
+   "slug": "cofen-enfermeiro-2027",
+   "pasta": "Cofen Enfermeiro 2027",
+   "key": "cofen-enfermeiro-2027/docs/apostila-cofen-enfermeiro-2027.pdf",
+   "topo": "",
+   "asset": 854298322,
+   "size": 5213911
+  },
+  {
+   "slug": "cofen-enfermeiro-fiscal-2027",
+   "pasta": "Cofen Enfermeiro Fiscal 2027",
+   "key": "cofen-enfermeiro-fiscal-2027/docs/apostila-cofen-enfermeiro-fiscal-2027.pdf",
+   "topo": "",
+   "asset": 854298354,
+   "size": 5244917
+  },
+  {
+   "slug": "conhecimentos-pedagogicos-professor",
+   "pasta": "Conhecimentos Pedagógicos",
+   "key": "conhecimentos-pedagogicos-professor/docs/apostila-conhecimentos-pedagogicos-professor.pdf",
+   "topo": "",
+   "asset": 854298358,
+   "size": 2046773
+  },
+  {
+   "slug": "coren-sp-analista-suporte-gestao-2027",
+   "pasta": "Coren-SP Analista Suporte à Gestão 2027",
+   "key": "coren-sp-analista-suporte-gestao-2027/docs/apostila-coren-sp-analista-suporte-gestao-2027.pdf",
+   "topo": "",
+   "asset": 854298403,
+   "size": 2374592
+  },
+  {
+   "slug": "coren-sp-assistente-administrativo-2027",
+   "pasta": "Coren-SP Assistente Administrativo 2027",
+   "key": "coren-sp-assistente-administrativo-2027/docs/apostila-coren-sp-assistente-administrativo-2027.pdf",
+   "topo": "",
+   "asset": 854298445,
+   "size": 2315605
+  },
+  {
+   "slug": "coren-sp-enfermeiro-apoio-2027",
+   "pasta": "Coren-SP Enfermeiro Apoio 2027",
+   "key": "coren-sp-enfermeiro-apoio-2027/docs/apostila-coren-sp-enfermeiro-apoio-2027.pdf",
+   "topo": "",
+   "asset": 854298465,
+   "size": 4961470
+  },
+  {
+   "slug": "coren-sp-enfermeiro-fiscal-2027",
+   "pasta": "Coren-SP Enfermeiro Fiscal 2027",
+   "key": "coren-sp-enfermeiro-fiscal-2027/docs/apostila-coren-sp-enfermeiro-fiscal-2027.pdf",
+   "topo": "",
+   "asset": 854298469,
+   "size": 2922734
+  },
+  {
+   "slug": "camara-santa-helena-de-goias-analista-legislativo-2027",
+   "pasta": "Câmara de Santa Helena de Goiás 2027 - Analista Legislativo",
+   "key": "camara-santa-helena-de-goias-analista-legislativo-2027/docs/apostila-camara-santa-helena-de-goias-analista-legislativo-2027.pdf",
+   "topo": "",
+   "asset": 854297696,
+   "size": 2543751
+  },
+  {
+   "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027",
+   "pasta": "DPDF Analista Contabilidade 2027",
+   "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027.pdf",
+   "topo": "",
+   "asset": 854298587,
+   "size": 6124191
+  },
+  {
+   "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027",
+   "pasta": "DPDF Analista Informática Banco de Dados 2027",
+   "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027.pdf",
+   "topo": "",
+   "asset": 854298616,
+   "size": 6423536
+  },
+  {
+   "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027",
+   "pasta": "DPDF Analista Informática Desenvolvimento de Sistemas 2027",
+   "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027.pdf",
+   "topo": "",
+   "asset": 854298636,
+   "size": 6465699
+  },
+  {
+   "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027",
+   "pasta": "DPDF Analista Informática Redes 2027",
+   "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027.pdf",
+   "topo": "",
+   "asset": 854298645,
+   "size": 6506166
+  },
+  {
+   "slug": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027",
+   "pasta": "DPDF Analista de Apoio à Assistência Judiciária 2027",
+   "key": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-2027.pdf",
+   "topo": "",
+   "asset": 854298574,
+   "size": 6723294
+  },
+  {
+   "slug": "detran-ma-analista-de-transito-2027",
+   "pasta": "Detran-MA Analista de Trânsito 2027",
+   "key": "detran-ma-analista-de-transito-2027/docs/apostila-detran-ma-analista-de-transito-2027.pdf",
+   "topo": "",
+   "asset": 854298528,
+   "size": 2767937
+  },
+  {
+   "slug": "detran-ma-assistente-de-transito-2027",
+   "pasta": "Detran-MA Assistente de Trânsito 2027",
+   "key": "detran-ma-assistente-de-transito-2027/docs/apostila-detran-ma-assistente-de-transito-2027.pdf",
+   "topo": "",
+   "asset": 854298535,
+   "size": 2357727
+  },
+  {
+   "slug": "direito-constitucional-administrativo-concursos",
+   "pasta": "Direito Constitucional e Administrativo",
+   "key": "direito-constitucional-administrativo-concursos/docs/apostila-direito-constitucional-administrativo-concursos.pdf",
+   "topo": "",
+   "asset": 854298540,
+   "size": 2282587
+  },
+  {
+   "slug": "faina-professor-pedagogo-2027",
+   "pasta": "Faina 2027",
+   "key": "faina-professor-pedagogo-2027/docs/apostila-faina-professor-pedagogo-2027.pdf",
+   "topo": "",
+   "asset": 854298759,
+   "size": 2078523
+  },
+  {
+   "slug": "guarda-civil-municipal-angra-dos-reis-2026",
+   "pasta": "GCM Angra dos Reis Guarda Civil Municipal 2027",
+   "key": "guarda-civil-municipal-angra-dos-reis-2026/docs/apostila-guarda-civil-municipal-angra-dos-reis-2026.pdf",
+   "topo": "",
+   "asset": 854298796,
+   "size": 4170155
+  },
+  {
+   "slug": "guarda-municipal-campinas-2026",
+   "pasta": "GCM Campinas Guarda Municipal 2027",
+   "key": "guarda-municipal-campinas-2026/docs/apostila-guarda-municipal-campinas-2026.pdf",
+   "topo": "",
+   "asset": 854298865,
+   "size": 3052410
+  },
+  {
+   "slug": "guarda-municipal-sao-goncalo-2026",
+   "pasta": "GCM São Gonçalo Guarda Municipal 2027",
+   "key": "guarda-municipal-sao-goncalo-2026/docs/apostila-guarda-municipal-sao-goncalo-2026.pdf",
+   "topo": "",
+   "asset": 854298882,
+   "size": 3885625
+  },
+  {
+   "slug": "ifg-assistente-administracao-2027",
+   "pasta": "IFG Assistente em Administração",
+   "key": "ifg-assistente-administracao-2027/docs/apostila-ifg-assistente-administracao-2027.pdf",
+   "topo": "",
+   "asset": 854298885,
+   "size": 1916357
+  },
+  {
+   "slug": "inss-tecnico-do-seguro-social-2026",
+   "pasta": "INSS Técnico do Seguro Social",
+   "key": "inss-tecnico-do-seguro-social-2026/docs/apostila-inss-tecnico-do-seguro-social-2026.pdf",
+   "topo": "",
+   "asset": 854298890,
+   "size": 3219067
+  },
+  {
+   "slug": "ministerio-saude-gestor-2026",
+   "pasta": "Ministério da Saúde FNS Gestor 2027",
+   "key": "ministerio-saude-gestor-2026/docs/apostila-ministerio-saude-gestor-2026.pdf",
+   "topo": "",
+   "asset": 854298917,
+   "size": 2857923
+  },
+  {
+   "slug": "ministerio-saude-tecnico-analista-2026",
+   "pasta": "Ministério da Saúde FNS Técnico e Analista 2027",
+   "key": "ministerio-saude-tecnico-analista-2026/docs/apostila-ministerio-saude-tecnico-analista-2026.pdf",
+   "topo": "",
+   "asset": 854298939,
+   "size": 2629242
+  },
+  {
+   "slug": "pc-ac-oficial-investigador-2026",
+   "pasta": "PC-AC Oficial Investigador 2027",
+   "key": "pc-ac-oficial-investigador-2026/docs/apostila-pc-ac-oficial-investigador-2026.pdf",
+   "topo": "",
+   "asset": 854298984,
+   "size": 3069535
+  },
+  {
+   "slug": "pc-pe-agente-de-policia-2026",
+   "pasta": "PC-PE Agente de Polícia 2027",
+   "key": "pc-pe-agente-de-policia-2026/docs/apostila-pc-pe-agente-de-policia-2026.pdf",
+   "topo": "",
+   "asset": 854298986,
+   "size": 3464973
+  },
+  {
+   "slug": "pc-pe-delegado-de-policia-2026",
+   "pasta": "PC-PE Delegado de Polícia 2027",
+   "key": "pc-pe-delegado-de-policia-2026/docs/apostila-pc-pe-delegado-de-policia-2026.pdf",
+   "topo": "",
+   "asset": 854298999,
+   "size": 3773990
+  },
+  {
+   "slug": "pc-pe-escrivao-de-policia-2026",
+   "pasta": "PC-PE Escrivão de Polícia 2027",
+   "key": "pc-pe-escrivao-de-policia-2026/docs/apostila-pc-pe-escrivao-de-policia-2026.pdf",
+   "topo": "",
+   "asset": 854299012,
+   "size": 3488531
+  },
+  {
+   "slug": "pm-sp-aluno-soldado-2027",
+   "pasta": "PM-SP Soldado 2027",
+   "key": "pm-sp-aluno-soldado-2027/docs/apostila-pm-sp-aluno-soldado-2027.pdf",
+   "topo": "",
+   "asset": 854299083,
+   "size": 2092259
+  },
+  {
+   "slug": "prf-policial-rodoviario-federal-2027",
+   "pasta": "PRF Policial Rodoviário Federal 2027",
+   "key": "prf-policial-rodoviario-federal-2027/docs/apostila-prf-policial-rodoviario-federal-2027.pdf",
+   "topo": "",
+   "asset": 854299160,
+   "size": 4264744
+  },
+  {
+   "slug": "petrolina-de-goias-professor-pedagogo-2027",
+   "pasta": "Petrolina de Goiás 2027",
+   "key": "petrolina-de-goias-professor-pedagogo-2027/docs/apostila-petrolina-de-goias-professor-pedagogo-2027.pdf",
+   "topo": "",
+   "asset": 854299018,
+   "size": 1909571
+  },
+  {
+   "slug": "policia-penal-pe-2026",
+   "pasta": "Polícia Penal PE 2027",
+   "key": "policia-penal-pe-2026/docs/apostila-policia-penal-pe-2026.pdf",
+   "topo": "",
+   "asset": 854299096,
+   "size": 4307779
+  },
+  {
+   "slug": "portugues-completo-concursos",
+   "pasta": "Português Completo",
+   "key": "portugues-completo-concursos/docs/apostila-portugues-completo-concursos.pdf",
+   "topo": "",
+   "asset": 854299123,
+   "size": 1661839
+  },
+  {
+   "slug": "receita-federal-analista-tributario-2027",
+   "pasta": "Receita Federal Analista-Tributário 2027",
+   "key": "receita-federal-analista-tributario-2027/docs/apostila-receita-federal-analista-tributario-2027.pdf",
+   "topo": "",
+   "asset": 854299168,
+   "size": 6160027
+  },
+  {
+   "slug": "receita-federal-auditor-fiscal-2027",
+   "pasta": "Receita Federal Auditor-Fiscal 2027",
+   "key": "receita-federal-auditor-fiscal-2027/docs/apostila-receita-federal-auditor-fiscal-2027.pdf",
+   "topo": "",
+   "asset": 854299186,
+   "size": 8922913
+  },
+  {
+   "slug": "sead-ma-assistente-de-administracao-2027",
+   "pasta": "SEAD-MA Assistente de Administração 2027",
+   "key": "sead-ma-assistente-de-administracao-2027/docs/apostila-sead-ma-assistente-de-administracao-2027.pdf",
+   "topo": "",
+   "asset": 854299288,
+   "size": 2344868
+  },
+  {
+   "slug": "sead-ma-tecnico-em-contabilidade-2027",
+   "pasta": "SEAD-MA Técnico em Contabilidade 2027",
+   "key": "sead-ma-tecnico-em-contabilidade-2027/docs/apostila-sead-ma-tecnico-em-contabilidade-2027.pdf",
+   "topo": "",
+   "asset": 854299330,
+   "size": 2139830
+  },
+  {
+   "slug": "seduc-ma-professor-aee-2026",
+   "pasta": "SEDUC-MA Professor AEE (Unificado MA)",
+   "key": "seduc-ma-professor-aee-2026/docs/apostila-seduc-ma-professor-aee-2026.pdf",
+   "topo": "",
+   "asset": 854299353,
+   "size": 2729486
+  },
+  {
+   "slug": "seduc-ma-professor-arte-2026",
+   "pasta": "SEDUC-MA Professor Arte (Unificado MA)",
+   "key": "seduc-ma-professor-arte-2026/docs/apostila-seduc-ma-professor-arte-2026.pdf",
+   "topo": "",
+   "asset": 854299411,
+   "size": 1982883
+  },
+  {
+   "slug": "seduc-ma-professor-biologia-2026",
+   "pasta": "SEDUC-MA Professor Biologia (Unificado MA)",
+   "key": "seduc-ma-professor-biologia-2026/docs/apostila-seduc-ma-professor-biologia-2026.pdf",
+   "topo": "",
+   "asset": 854299434,
+   "size": 1971960
+  },
+  {
+   "slug": "seduc-ma-professor-educacao-fisica-2026",
+   "pasta": "SEDUC-MA Professor Educação Física (Unificado MA)",
+   "key": "seduc-ma-professor-educacao-fisica-2026/docs/apostila-seduc-ma-professor-educacao-fisica-2026.pdf",
+   "topo": "",
+   "asset": 854299460,
+   "size": 2023701
+  },
+  {
+   "slug": "seduc-ma-professor-filosofia-2026",
+   "pasta": "SEDUC-MA Professor Filosofia (Unificado MA)",
+   "key": "seduc-ma-professor-filosofia-2026/docs/apostila-seduc-ma-professor-filosofia-2026.pdf",
+   "topo": "",
+   "asset": 854299481,
+   "size": 2054994
+  },
+  {
+   "slug": "seduc-ma-professor-fisica-2026",
+   "pasta": "SEDUC-MA Professor Física (Unificado MA)",
+   "key": "seduc-ma-professor-fisica-2026/docs/apostila-seduc-ma-professor-fisica-2026.pdf",
+   "topo": "",
+   "asset": 854299477,
+   "size": 2025370
+  },
+  {
+   "slug": "seduc-ma-professor-geografia-2026",
+   "pasta": "SEDUC-MA Professor Geografia (Unificado MA)",
+   "key": "seduc-ma-professor-geografia-2026/docs/apostila-seduc-ma-professor-geografia-2026.pdf",
+   "topo": "",
+   "asset": 854299507,
+   "size": 1985631
+  },
+  {
+   "slug": "seduc-ma-professor-historia-2026",
+   "pasta": "SEDUC-MA Professor História (Unificado MA)",
+   "key": "seduc-ma-professor-historia-2026/docs/apostila-seduc-ma-professor-historia-2026.pdf",
+   "topo": "",
+   "asset": 854299509,
+   "size": 1929053
+  },
+  {
+   "slug": "seduc-ma-professor-ingles-2026",
+   "pasta": "SEDUC-MA Professor Inglês (Unificado MA)",
+   "key": "seduc-ma-professor-ingles-2026/docs/apostila-seduc-ma-professor-ingles-2026.pdf",
+   "topo": "",
+   "asset": 854299545,
+   "size": 2040720
+  },
+  {
+   "slug": "seduc-ma-professor-lingua-portuguesa-2026",
+   "pasta": "SEDUC-MA Professor Língua Portuguesa (Unificado MA)",
+   "key": "seduc-ma-professor-lingua-portuguesa-2026/docs/apostila-seduc-ma-professor-lingua-portuguesa-2026.pdf",
+   "topo": "",
+   "asset": 854299561,
+   "size": 1971533
+  },
+  {
+   "slug": "seduc-ma-professor-matematica-2026",
+   "pasta": "SEDUC-MA Professor Matemática (Unificado MA)",
+   "key": "seduc-ma-professor-matematica-2026/docs/apostila-seduc-ma-professor-matematica-2026.pdf",
+   "topo": "",
+   "asset": 854299574,
+   "size": 1907169
+  },
+  {
+   "slug": "seduc-ma-professor-quimica-2026",
+   "pasta": "SEDUC-MA Professor Química (Unificado MA)",
+   "key": "seduc-ma-professor-quimica-2026/docs/apostila-seduc-ma-professor-quimica-2026.pdf",
+   "topo": "",
+   "asset": 854299602,
+   "size": 1946066
+  },
+  {
+   "slug": "seduc-ma-professor-sociologia-2026",
+   "pasta": "SEDUC-MA Professor Sociologia (Unificado MA)",
+   "key": "seduc-ma-professor-sociologia-2026/docs/apostila-seduc-ma-professor-sociologia-2026.pdf",
+   "topo": "",
+   "asset": 854299609,
+   "size": 1971365
+  },
+  {
+   "slug": "seduc-ma-especialista-supervisao-escolar-2026",
+   "pasta": "SEDUC-MA Supervisão Escolar (Unificado MA)",
+   "key": "seduc-ma-especialista-supervisao-escolar-2026/docs/apostila-seduc-ma-especialista-supervisao-escolar-2026.pdf",
+   "topo": "",
+   "asset": 854299332,
+   "size": 2734638
+  },
+  {
+   "slug": "see-sp-professor-ingles-2027",
+   "pasta": "SEE-SP Inglês 2027",
+   "key": "see-sp-professor-ingles-2027/docs/apostila-see-sp-professor-ingles-2027.pdf",
+   "topo": "",
+   "asset": 854299631,
+   "size": 1686845
+  },
+  {
+   "slug": "see-sp-professor-lingua-portuguesa-2027",
+   "pasta": "SEE-SP Professor PEFM 2027",
+   "key": "see-sp-professor-lingua-portuguesa-2027/docs/apostila-see-sp-professor-lingua-portuguesa-2027.pdf",
+   "topo": "",
+   "asset": 854299653,
+   "size": 1845678
+  },
+  {
+   "slug": "seplan-ma-analista-financas-controle-2027",
+   "pasta": "SEPLAN-MA Analista Finanças e Controle 2027",
+   "key": "seplan-ma-analista-financas-controle-2027/docs/apostila-seplan-ma-analista-financas-controle-2027.pdf",
+   "topo": "",
+   "asset": 854299686,
+   "size": 2382592
+  },
+  {
+   "slug": "seplan-ma-analista-planejamento-orcamento-2027",
+   "pasta": "SEPLAN-MA Analista Planejamento e Orçamento 2027",
+   "key": "seplan-ma-analista-planejamento-orcamento-2027/docs/apostila-seplan-ma-analista-planejamento-orcamento-2027.pdf",
+   "topo": "",
+   "asset": 854299697,
+   "size": 2239257
+  },
+  {
+   "slug": "seplan-ma-especialista-em-gestao-publica-2027",
+   "pasta": "SEPLAN-MA Especialista em Gestão Pública 2027",
+   "key": "seplan-ma-especialista-em-gestao-publica-2027/docs/apostila-seplan-ma-especialista-em-gestao-publica-2027.pdf",
+   "topo": "",
+   "asset": 854299717,
+   "size": 2156215
+  },
+  {
+   "slug": "sme-sao-joao-de-meriti-professor-ii-2026",
+   "pasta": "SME São João de Meriti Professor II 2027",
+   "key": "sme-sao-joao-de-meriti-professor-ii-2026/docs/apostila-sme-sao-joao-de-meriti-professor-ii-2026.pdf",
+   "topo": "",
+   "asset": 854299745,
+   "size": 3172152
+  },
+  {
+   "slug": "sme-sao-joao-de-meriti-professor-ii-mediador-2026",
+   "pasta": "SME São João de Meriti Professor II Mediador 2027",
+   "key": "sme-sao-joao-de-meriti-professor-ii-mediador-2026/docs/apostila-sme-sao-joao-de-meriti-professor-ii-mediador-2026.pdf",
+   "topo": "",
+   "asset": 854299772,
+   "size": 3200177
+  },
+  {
+   "slug": "sp-aguas-especialista-gestao-ambiental-2026",
+   "pasta": "SP Águas Especialista Gestão Ambiental e Recursos Hídricos 2027",
+   "key": "sp-aguas-especialista-gestao-ambiental-2026/docs/apostila-sp-aguas-especialista-gestao-ambiental-2026.pdf",
+   "topo": "",
+   "asset": 854299779,
+   "size": 3088986
+  },
+  {
+   "slug": "sp-aguas-especialista-gestao-recursos-hidricos-2026",
+   "pasta": "SP Águas Especialista Gestão de Recursos Hídricos 2027",
+   "key": "sp-aguas-especialista-gestao-recursos-hidricos-2026/docs/apostila-sp-aguas-especialista-gestao-recursos-hidricos-2026.pdf",
+   "topo": "",
+   "asset": 854299800,
+   "size": 2574227
+  },
+  {
+   "slug": "stc-ma-auditor-area-geral-2027",
+   "pasta": "STC-MA Auditor Área Geral 2027",
+   "key": "stc-ma-auditor-area-geral-2027/docs/apostila-stc-ma-auditor-area-geral-2027.pdf",
+   "topo": "",
+   "asset": 854301369,
+   "size": 2505484
+  },
+  {
+   "slug": "santana-de-parnaiba-alfabetizado-2027",
+   "pasta": "Santana de Parnaíba 2027",
+   "key": "santana-de-parnaiba-alfabetizado-2027/docs/apostila-santana-de-parnaiba-alfabetizado-2027.pdf",
+   "topo": "",
+   "asset": 854299209,
+   "size": 1706426
+  },
+  {
+   "slug": "sao-luis-montes-belos-professor-pedagogia-2027",
+   "pasta": "São Luís de Montes Belos 2027",
+   "key": "sao-luis-montes-belos-professor-pedagogia-2027/docs/apostila-sao-luis-montes-belos-professor-pedagogia-2027.pdf",
+   "topo": "",
+   "asset": 854299227,
+   "size": 1972454
+  },
+  {
+   "slug": "tce-go-tecnico-controle-externo-2027",
+   "pasta": "TCE-GO Técnico de Controle Externo",
+   "key": "tce-go-tecnico-controle-externo-2027/docs/apostila-tce-go-tecnico-controle-externo-2027.pdf",
+   "topo": "",
+   "asset": 854301458,
+   "size": 2406730
+  },
+  {
+   "slug": "tjsp-oficial-de-justica-2027",
+   "pasta": "TJ-SP Oficial de Justiça 2027",
+   "key": "tjsp-oficial-de-justica-2027/docs/apostila-tjsp-oficial-de-justica-2027.pdf",
+   "topo": "",
+   "asset": 854301544,
+   "size": 4357656
+  },
+  {
+   "slug": "uirapuru-professor-pedagogo-2027",
+   "pasta": "Uirapuru 2027",
+   "key": "uirapuru-professor-pedagogo-2027/docs/apostila-uirapuru-professor-pedagogo-2027.pdf",
+   "topo": "",
+   "asset": 854301672,
+   "size": 1846011
+  }
+ ],
+ "portoes": {
+  "id": 854297427,
+  "size": 5060644
+ }
+}
