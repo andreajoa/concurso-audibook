@@ -16,8 +16,8 @@ jobs:
         with: { python-version: '3.12' }
       - name: Baixar pacote
         run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/853921125 > c.zip
-          test "$(stat -c%s c.zip)" -eq 117854353 && mkdir w && unzip -q c.zip -d w
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/854054258 117910176 > c.zip
+          test "$(stat -c%s c.zip)" -eq  && mkdir w && unzip -q c.zip -d w
       - name: Constituição do Maranhão (texto oficial da ALEMA, edição nov/2025)
         run: |
           sudo apt-get install -y -q poppler-utils >/dev/null
@@ -32,6 +32,7 @@ jobs:
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/853784478 > lom.pdf
           test "$(stat -c%s lom.pdf)" -eq 333892 && head -c 4 lom.pdf | grep -q '%PDF'
           pdftotext -enc UTF-8 lom.pdf w/_Operação/planalto_cache/lom_aparecida_go.txt
+          sed -i -E 's/\f//g; /^[[:space:]]*[0-9]{1,3}[[:space:]]*$/d' w/_Operação/planalto_cache/lom_aparecida_go.txt   # números de página do PDF
           grep -c "Art" w/_Operação/planalto_cache/lom_aparecida_go.txt; grep -o "Plano Municipal de Educação.\{0,160\}" w/_Operação/planalto_cache/lom_aparecida_go.txt | head -3
           cp w/_Operação/planalto_cache/lom_aparecida_go.txt .
       - name: Conferir cada parágrafo
