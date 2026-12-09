@@ -85,4 +85,4 @@ jobs:
           json.dump({"slug": slug, "antigo": len(a), "novo": len(d), "bytes": h['ContentLength'], "palavras": len(t.split())}, open(f"res_{slug}.json", "w"))
           print('R2_OK', key, len(d), 'páginas', flush=True)
           PY
-          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=res_${SLUG}.json" -H 'Content-Type: application/json' --input "res_${SLUG}.json" --jq .id
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=res_${SLUG}-$(date +%H%M%S).json" -H 'Content-Type: application/json' --input "res_${SLUG}.json" --jq .id
