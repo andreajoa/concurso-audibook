@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="x-apple-disable-message-reformatting">
+<title>{{subject}}</title>
+<meta name="color-scheme" content="light">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;padding:0;background:#FBF8F1}
+  a{text-decoration:none}
+  @media (max-width:620px){
+    .w{width:100%!important}
+    .px{padding-left:20px!important;padding-right:20px!important}
+    .hero{font-size:64px!important;line-height:60px!important}
+    .stack{display:block!important;width:100%!important;border:0!important;padding:10px 0!important}
+    .pill{width:46%!important}
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#FBF8F1">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0">{{pre}}</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#FBF8F1">
+<tr><td align="center" style="padding:24px 0">
+<table role="presentation" class="w" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:600px">
+
+<!-- 1. Offer bar -->
+<tr><td style="background:#08284F;padding:18px 22px">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+    <td width="130" valign="middle">
+      <!-- "gift card": NovaMail price card drawn in HTML -->
+      <table role="presentation" cellpadding="0" cellspacing="0" style="transform:rotate(-6deg)"><tr><td style="background:#E2C887;background-image:linear-gradient(135deg,#E2C887,#287054);border-radius:10px;width:118px;height:74px;text-align:center;vertical-align:middle;border:3px solid #10243D">
+        <span style="font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:38px;line-height:38px;color:#ffffff;text-shadow:0 2px 0 rgba(20,24,31,.35)">TA</span>
+      </td></tr></table>
+    </td>
+    <td valign="middle" align="right" style="font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-weight:800;font-size:17px;line-height:24px;color:#ffffff;letter-spacing:.3px;text-transform:uppercase">
+      Trilha Aprova<br><span style="color:#E2C887">{{label}}</span>
+    </td>
+  </tr></table>
+</td></tr>
+
+<!-- 2. Hero -->
+<tr><td class="px" align="center" style="background:#FBF8F1;padding:34px 30px 10px">
+  <div style="font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:700;font-size:34px;line-height:40px;color:#08284F">Trilha Aprova</div>
+  <div class="hero" style="font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:clamp(46px,8vw,76px);line-height:1.04;color:#08284F;letter-spacing:-1px;padding-top:12px">{{title}}</div>
+  <div style="font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-size:18px;line-height:27px;color:#10243D;padding:18px 10px 6px">{{intro}}</div>
+</td></tr>
+
+<!-- 3. Offer card -->
+<tr><td class="px" align="center" style="background:#FBF8F1;padding:22px 40px 8px">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#08284F;border-radius:16px;border:4px solid #ffffff"><tr>
+    <td class="stack" width="46%" valign="middle" style="padding:26px 10px 26px 26px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;color:#ffffff">
+      <div style="font-weight:800;font-size:20px;line-height:24px">LEIA EM</div>
+      <div style="font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:62px;line-height:58px;color:#E2C887">PDF</div>
+      <div style="font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:34px;line-height:36px;color:#E2C887">APOSTILAS</div>
+    </td>
+    <td class="stack" width="8%" align="center" valign="middle" style="border-left:2px solid rgba(255,255,255,.75)">
+      <div style="width:36px;height:36px;border-radius:50%;background:#ffffff;color:#08284F;font:800 26px/36px Arial,sans-serif;text-align:center;margin-left:-19px">+</div>
+    </td>
+    <td class="stack" width="46%" valign="middle" style="padding:26px 22px 26px 6px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;color:#ffffff">
+      <div style="font-weight:800;font-size:20px;line-height:24px">REVISE COM</div>
+      <div style="font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:46px;line-height:46px;color:#E2C887">ÁUDIO</div>
+      <div style="font-weight:800;font-size:16px;line-height:21px">NOS MATERIAIS COM<br>AUDIOBOOK</div>
+    </td>
+  </tr></table>
+</td></tr>
+
+<!-- 4. Dashed note -->
+<tr><td class="px" align="center" style="background:#FBF8F1;padding:16px 70px 6px">
+  <div style="border:3px dashed #08284F;border-radius:12px;padding:16px 10px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-weight:800;font-size:20px;line-height:26px;color:#08284F">Confira o edital, o cargo e a edição antes de escolher sua apostila.</div>
+</td></tr>
+
+<!-- 5. Big CTA -->
+<tr><td class="px" align="center" style="background:#FBF8F1;padding:26px 40px 36px">
+  <a href="{{url}}" style="display:block;background:#E2C887;border:3px solid #10243D;border-radius:8px;box-shadow:6px 6px 0 #10243D;padding:18px 10px;font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:30px;line-height:34px;color:#10243D;text-align:center;text-transform:uppercase">{{cta}}</a>
+</td></tr>
+
+<!-- wave: light -> blue -->
+<tr><td style="background:#FBF8F1;line-height:0;font-size:0"><div style="height:44px;background:#08284F;border-radius:55% 45% 0 0 / 100% 100% 0 0"></div></td></tr>
+
+<!-- 6. Facts bar -->
+<tr><td class="px" align="center" style="background:#08284F;padding:18px 30px 6px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;color:#ffffff">
+  <div style="font-family:'JetBrains Mono',Menlo,monospace;font-weight:600;font-size:13px;letter-spacing:1.5px;color:#DFE6F0">PREPARAÇÃO PARA CONCURSOS</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:14px"><tr>
+    <td width="50%" align="center" style="border-right:1px solid rgba(255,255,255,.45);padding:6px 0 14px">
+      <div style="font-size:26px;line-height:30px;color:#E2C887">01</div>
+      <div style="font-weight:800;font-size:24px;line-height:30px">ESCOLHA O CARGO</div>
+    </td>
+    <td width="50%" align="center" style="padding:6px 0 14px">
+      <div style="font-weight:800;font-size:34px;line-height:34px">02</div>
+      <div style="font-weight:800;font-size:24px;line-height:30px">CONFIRA O EDITAL</div>
+    </td>
+  </tr></table>
+</td></tr>
+
+<!-- 7. All-in-one + icons -->
+<tr><td class="px" align="center" style="background:#08284F;padding:6px 30px 10px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;color:#ffffff">
+  <div style="border-top:1px solid rgba(255,255,255,.45);padding-top:26px;font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:700;font-size:38px;line-height:44px">Seu plano de estudo</div>
+  <div style="font-size:17px;line-height:24px;color:#DFE6F0;padding-top:6px">Comece pelo conteúdo que a banca vai cobrar.</div>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-top:22px"><tr>
+    <td class="stack" width="33%" align="center" valign="top" style="padding:0 8px">
+      <div style="width:56px;height:56px;border-radius:14px;background:#F7F1E5;color:#287054;font:800 30px/56px Arial,sans-serif;text-align:center">✉</div>
+      <div style="font-weight:800;font-size:17px;line-height:22px;padding-top:12px">Leia o edital</div>
+      <div style="font-size:14px;line-height:19px;color:#DFE6F0;padding-top:6px">Liste as matérias do seu cargo.</div>
+    </td>
+    <td class="stack" width="33%" align="center" valign="top" style="padding:0 8px">
+      <div style="width:56px;height:56px;border-radius:14px;background:#F7F1E5;color:#287054;font:800 30px/56px Arial,sans-serif;text-align:center">↗</div>
+      <div style="font-weight:800;font-size:17px;line-height:22px;padding-top:12px">Escolha uma matéria</div>
+      <div style="font-size:14px;line-height:19px;color:#DFE6F0;padding-top:6px">Reserve um horário para o primeiro capítulo.</div>
+    </td>
+    <td class="stack" width="33%" align="center" valign="top" style="padding:0 8px">
+      <div style="width:56px;height:56px;border-radius:14px;background:#F7F1E5;color:#287054;font:800 28px/56px Arial,sans-serif;text-align:center">$</div>
+      <div style="font-weight:800;font-size:17px;line-height:22px;padding-top:12px">Revise os erros</div>
+      <div style="font-size:14px;line-height:19px;color:#DFE6F0;padding-top:6px">Anote o que precisa praticar de novo.</div>
+    </td>
+  </tr></table>
+</td></tr>
+
+<!-- 8. Pills -->
+<tr><td class="px" align="center" style="background:#08284F;padding:24px 30px 8px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif">
+  <div style="border-top:1px solid rgba(255,255,255,.45);padding-top:24px;font-family:'JetBrains Mono',Menlo,monospace;font-weight:600;font-size:13px;letter-spacing:1.5px;color:#DFE6F0">EXPLORE A TRILHA</div>
+  <table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px"><tr>
+    <td class="pill" style="padding:6px"><a href="https://www.concursotrilhaaprova.online/apostilas-para-concurso.html" style="display:block;width:190px;background:#287054;border-radius:999px;padding:12px 0;text-align:center;font-weight:800;font-size:17px;color:#ffffff">APOSTILAS</a></td>
+    <td class="pill" style="padding:6px"><a href="https://www.concursotrilhaaprova.online/concursos.html" style="display:block;width:190px;background:#287054;border-radius:999px;padding:12px 0;text-align:center;font-weight:800;font-size:17px;color:#ffffff">CONCURSOS</a></td>
+  </tr><tr>
+    <td class="pill" style="padding:6px"><a href="https://www.concursotrilhaaprova.online/materias.html" style="display:block;width:190px;background:#287054;border-radius:999px;padding:12px 0;text-align:center;font-weight:800;font-size:17px;color:#ffffff">MATÉRIAS</a></td>
+    <td class="pill" style="padding:6px"><a href="https://www.concursotrilhaaprova.online/perguntas-frequentes.html" style="display:block;width:190px;background:#287054;border-radius:999px;padding:12px 0;text-align:center;font-weight:800;font-size:17px;color:#ffffff">AJUDA</a></td>
+  </tr></table>
+</td></tr>
+
+<!-- 9. Promise card -->
+<tr><td class="px" align="center" style="background:#08284F;padding:30px 40px 10px">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#FFFFFF;border:5px solid #287054;border-radius:22px"><tr>
+    <td class="stack" width="42%" valign="middle" style="padding:22px 6px 22px 20px">
+      <!-- drawn newsletter preview instead of a product photo -->
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:12px;transform:rotate(-4deg);box-shadow:0 10px 24px rgba(20,24,31,.25)"><tr><td style="padding:12px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif">
+        <div style="font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:17px;color:#10243D">Trilha Aprova</div>
+        <div style="height:56px;border-radius:8px;background:#E2C887;background-image:linear-gradient(135deg,#E2C887,#287054);margin:8px 0"></div>
+        <div style="height:7px;border-radius:4px;background:#E2E5E0;margin:6px 0"></div>
+        <div style="height:7px;width:70%;border-radius:4px;background:#E2E5E0;margin:6px 0"></div>
+        <div style="display:inline-block;margin-top:8px;background:#08284F;color:#fff;border-radius:6px;padding:5px 10px;font-size:11px;font-weight:800">ESTUDAR</div>
+        <div style="float:right;margin-top:10px;font-size:11px;font-weight:800;color:#287054">REVISÃO</div>
+      </td></tr></table>
+    </td>
+    <td class="stack" width="58%" valign="middle" style="padding:22px 20px 22px 14px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;color:#08284F">
+      <div style="font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:32px;line-height:36px">Antes de começar</div>
+      <div style="font-size:18px;line-height:31px;padding-top:10px;color:#08284F">
+        <span style="color:#287054">✔</span> Nome do concurso<br>
+        <span style="color:#287054">✔</span> Cargo escolhido<br>
+        <span style="color:#287054">✔</span> Banca organizadora<br>
+        <span style="color:#287054">✔</span> Conteúdo programático<br>
+        <span style="color:#287054">✔</span> Data da prova
+      </div>
+    </td>
+  </tr></table>
+</td></tr>
+
+<tr><td class="px" align="center" style="background:#08284F;padding:28px 40px 34px">
+  <a href="https://www.concursotrilhaaprova.online/apostilas-para-concurso.html" style="display:block;background:#E2C887;border:3px solid #10243D;border-radius:8px;box-shadow:6px 6px 0 #10243D;padding:16px 10px;font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:30px;line-height:34px;color:#10243D;text-align:center;text-transform:uppercase">Ver apostilas</a>
+</td></tr>
+
+<!-- wave: blue -> light -->
+<tr><td style="background:#08284F;line-height:0;font-size:0"><div style="height:44px;background:#FBF8F1;border-radius:45% 55% 0 0 / 100% 100% 0 0"></div></td></tr>
+
+<!-- 10. Taped note -->
+<tr><td class="px" align="center" style="background:#FBF8F1;padding:10px 50px 8px">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="transform:rotate(-1.5deg)"><tr><td style="position:relative;background:#08284F;border-radius:10px;padding:26px 24px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-size:21px;line-height:30px;color:#ffffff;text-align:center">
+    <div style="position:absolute;left:-14px;top:-12px;width:70px;height:22px;background:rgba(242,201,76,.75);transform:rotate(-35deg)"></div>
+    {{note}}
+  </td></tr></table>
+</td></tr>
+
+<!-- 11. Gift card -->
+<tr><td class="px" align="center" style="background:#FBF8F1;padding:26px 40px 0">
+  <div style="font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:40px;line-height:44px;color:#08284F">Seu próximo passo</div>
+  <table role="presentation" cellpadding="0" cellspacing="0" style="margin:22px auto 0;transform:rotate(-5deg)"><tr><td style="position:relative;width:300px;height:170px;border-radius:18px;background:#E2C887;background-image:linear-gradient(160deg,#287054,#E2C887);text-align:center;vertical-align:middle;box-shadow:0 14px 30px rgba(20,24,31,.25)">
+    <div style="position:absolute;left:70px;top:0;bottom:0;width:22px;background:#08284F"></div>
+    <div style="position:absolute;left:0;right:0;top:44px;height:22px;background:#08284F"></div>
+    <div style="position:relative;font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:84px;line-height:84px;color:#ffffff;text-shadow:0 3px 0 rgba(20,24,31,.3);padding-left:60px">TA</div>
+    <div style="position:relative;font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:30px;line-height:32px;color:#ffffff;padding-left:60px">ESTUDE</div>
+  </td></tr></table>
+</td></tr>
+
+<tr><td class="px" align="center" style="background:#FBF8F1;padding:34px 40px 10px">
+  <a href="{{url}}" style="display:block;background:#287054;border:3px solid #10243D;border-radius:8px;box-shadow:6px 6px 0 #10243D;padding:16px 10px;font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:30px;line-height:34px;color:#FFFFFF;text-align:center;text-transform:uppercase">{{cta}}</a>
+</td></tr>
+<tr><td class="px" align="center" style="background:#FBF8F1;padding:18px 40px 36px;font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:800;font-size:30px;line-height:36px;color:#08284F">Uma matéria de cada vez.</td></tr>
+
+<!-- 12. Footer -->
+<tr><td class="px" align="center" style="background:#08284F;padding:34px 30px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;color:#ffffff">
+  <div style="font-family:'Bricolage Grotesque',Arial,Helvetica,sans-serif;font-weight:700;font-size:36px;line-height:40px">Trilha Aprova</div>
+  <div style="font-size:17px;line-height:24px;color:#DFE6F0;padding-top:6px">Materiais digitais para concursos públicos.</div>
+  <table role="presentation" cellpadding="0" cellspacing="0" style="margin:20px auto 0"><tr>
+    <td style="padding:0 7px"><a href="https://www.concursotrilhaaprova.online/" style="display:block;width:44px;height:44px;border-radius:50%;background:#ffffff;color:#08284F;font:800 20px/44px Arial,sans-serif;text-align:center">✉</a></td>
+    <td style="padding:0 7px"><a href="https://www.concursotrilhaaprova.online/contato.html" style="display:block;width:44px;height:44px;border-radius:50%;background:#ffffff;color:#08284F;font:800 20px/44px Arial,sans-serif;text-align:center">?</a></td>
+    <td style="padding:0 7px"><a href="https://www.concursotrilhaaprova.online/materias.html" style="display:block;width:44px;height:44px;border-radius:50%;background:#ffffff;color:#08284F;font:800 20px/44px Arial,sans-serif;text-align:center">★</a></td>
+  </tr></table>
+  <div style="font-size:12px;line-height:20px;padding-top:22px">Trilha Aprova · <a style="color:white" href="mailto:suporte@concursotrilhaaprova.online">Suporte</a><br>{{footer}}</div>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>
