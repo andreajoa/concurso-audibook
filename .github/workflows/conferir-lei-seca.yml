@@ -16,8 +16,8 @@ jobs:
         with: { python-version: '3.12' }
       - name: Baixar pacote
         run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/854054258 117910176 > c.zip
-          test "$(stat -c%s c.zip)" -eq  && mkdir w && unzip -q c.zip -d w
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/854054258 > c.zip
+          test "$(stat -c%s c.zip)" -eq 117910176 && mkdir w && unzip -q c.zip -d w
       - name: Constituição do Maranhão (texto oficial da ALEMA, edição nov/2025)
         run: |
           sudo apt-get install -y -q poppler-utils >/dev/null
