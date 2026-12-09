@@ -1,0 +1,29 @@
+name: Conferir lei seca contra o texto oficial (todas as apostilas)
+on:
+  push:
+    branches: [claude/leiseca-pcpe]
+    paths: ['.github/workflows/conferir-lei-seca.yml']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/852951483 > c.zip
+          test "$(stat -c%s c.zip)" -eq 37200543 && mkdir w && unzip -q c.zip -d w
+      - name: Conferir cada parágrafo
+        run: |
+          cd w
+          ls -d */ | grep -v _Operação | sed 's#/$##' > pastas.txt; wc -l pastas.txt
+          while read -r p; do python3 -u _Operação/conferir_lei_seca.py "$p" --detalhe || true; done < pastas.txt > ../relatorio_lei_seca.txt 2>&1
+          grep -E "^(PASS|FAIL|--)" ../relatorio_lei_seca.txt
+      - name: Guardar relatório
+        if: always()
+        run: gh release upload untagged-178c210d37c1b32d5982 relatorio_lei_seca.txt --clobber -R ${{ github.repository }}
