@@ -1,11 +1,11 @@
 # Apostila Auxiliar de Secretaria Aparecida 2026 (Verbena/UFG) — PDF + Audiobook
 
-> Auxiliar de Secretaria - Aparecida de Goiânia 2026 + audiobook é um material digital de R$ 27,90, em pagamento único, que reúne 656 páginas e 1.302 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para auxiliar de secretaria (nível médio), secretaria municipal de educação de aparecida de goiânia/go, tendo como referência Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026 e a banca Instituto Verbena/UFG.
+> Auxiliar de Secretaria - Aparecida de Goiânia 2026 + audiobook é um material digital de R$ 27,90, em pagamento único, que reúne 653 páginas e 1.302 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para auxiliar de secretaria (nível médio), secretaria municipal de educação de aparecida de goiânia/go, tendo como referência Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026 e a banca Instituto Verbena/UFG.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-auxiliar-de-secretaria-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-auxiliar-de-secretaria-2026.md
 - **Preço:** R$ 27,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 656 páginas e 1.302 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 653 páginas e 1.302 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Auxiliar de Secretaria (nível médio), Secretaria Municipal de Educação de Aparecida de Goiânia/GO
 - **Concurso / referência:** Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026 · Banca Instituto Verbena/UFG · Pós-edital 01/2026 (consolidado pelo Complementar 01/2026), edição de 19/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 40 + 1.222 questões comentadas
-2. **Apostila Completa** — 656 páginas: todo o edital
+2. **Apostila Completa** — 653 páginas: todo o edital
 3. **Caderno de Legislação** — Constituição (arts. 205 a 214), LDB, ECA e Lei Orgânica
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 656 páginas
+- PDF único com 653 páginas
 - 1.302 questões comentadas, 4 alternativas como na prova
 - 2 simulados de 40 questões com a distribuição e os pesos do edital
 - Rotinas de secretaria, documentos escolares, arquivo, LAI e LGPD

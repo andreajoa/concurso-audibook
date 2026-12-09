@@ -1,11 +1,11 @@
 # Apostila Conhecimentos Pedagógicos para Professor — PDF + Audiobook
 
-> Conhecimentos Pedagógicos para Professor + audiobook é um material digital transversal de R$ 19,90, em pagamento único, que reúne 702 páginas e 1.519 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Escrito por Trilha Aprova para candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor, com foco nas principais bancas organizadoras do país.
+> Conhecimentos Pedagógicos para Professor + audiobook é um material digital transversal de R$ 19,90, em pagamento único, que reúne 692 páginas e 1.519 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Escrito por Trilha Aprova para candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor, com foco nas principais bancas organizadoras do país.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/conhecimentos-pedagogicos-professor
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/conhecimentos-pedagogicos-professor.md
 - **Preço:** R$ 19,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 702 páginas e 1.519 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 692 páginas e 1.519 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor
 - **Concurso / referência:** Concursos de professor e pedagogo · Principais bancas organizadoras (Edição 2026/2027, com LDB, ECA e Constituição na redação vigente e o novo PNE (Lei nº 15.388/2026), atualizada em 18/11/2026)
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 1.519 questões comentadas + 2 simulados
-2. **Apostila Completa** — 16 módulos · 702 páginas: da LDB aos estudos de caso
+2. **Apostila Completa** — 16 módulos · 692 páginas: da LDB aos estudos de caso
 3. **Caderno de Legislação** — LDB, CF, ECA, LBI e Lei do Bullying na íntegra
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- 702 páginas em 16 módulos, com leitura confortável
+- 692 páginas em 16 módulos, com leitura confortável
 - 1.519 questões comentadas no estilo das bancas de concursos de professor
 - Itens de Certo ou Errado no estilo Cebraspe
 - 2 simulados de 40 questões com gabarito comentado

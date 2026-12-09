@@ -1,11 +1,11 @@
 # Apostila Receita Federal Analista-Tributário — Pré-edital 2027 (FGV) — PDF + Audiobook
 
-> Comece antes do edital da Receita Federal: 3.648 páginas no programa provisório de 27/11/2026, 4.028 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 110,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, com atualização gratuita quando o novo edital for publicado.
+> Comece antes do edital da Receita Federal: 3.647 páginas no programa provisório de 27/11/2026, 4.028 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 110,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, com atualização gratuita quando o novo edital for publicado.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027.md
 - **Preço:** R$ 110,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 3.648 páginas e 4.028 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 3.647 páginas e 4.028 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Analista-Tributário da Receita Federal do Brasil (nível superior)
 - **Concurso / referência:** Receita Federal — Analista-Tributário (pré-edital; programa provisório de 27/11/2026) · Referência: FGV (contratada para o novo concurso; também banca do edital de 2022) · Pré-edital · edição de 2/12/2026 · programa provisório de 27/11/2026 · legislação vigente em dezembro de 2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 140 questões + 3.748 questões comentadas
-2. **Apostila Completa** — 3.648 páginas: básicos + todos os específicos do programa de 2026
+2. **Apostila Completa** — 3.647 páginas: básicos + todos os específicos do programa de 2026
 3. **Discursiva e Lei Seca** — discursiva de 30 pontos, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 3.648 páginas
+- PDF único com 3.647 páginas
 - 4.028 questões comentadas de múltipla escolha (A a E, modelo FGV)
 - Segue o programa provisório de Analista-Tributário de 27/11/2026
 - 2 simulados de 140 questões: a distribuição de 2022 (70 + 70) aplicada à divisão de 2026
@@ -85,7 +85,7 @@ No edital de 2022, o cargo exigia curso superior completo em qualquer área e a 
 Quem comprar recebe sem custo a versão atualizada, conferida item por item com o novo edital.
 
 ### Quanto custa a apostila da Receita Federal Analista-Tributário?
-R$ 110,90 em pagamento único, com PDF de 3.648 páginas, 4.028 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital.
+R$ 110,90 em pagamento único, com PDF de 3.647 páginas, 4.028 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital.
 
 ### Onde comprar a apostila em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.

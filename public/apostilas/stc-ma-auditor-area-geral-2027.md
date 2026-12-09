@@ -1,11 +1,11 @@
 # Apostila STC-MA Auditor – Área Geral — Concurso Unificado MA (FCC) — PDF + Audiobook
 
-> Apostila STC-MA 2027 Auditor – Área Geral · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 2.311 páginas e 2.549 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para auditor – área geral da secretaria de estado de transparência e controle do maranhão (stc), cargo 31 do concurso unificado ma, nível superior, tendo como referência Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado de Transparência e Controle do Maranhão (STC), Edital nº 01/2026 (FCC), cargo 31: Auditor – Área Geral e a banca FCC (Fundação Carlos Chagas).
+> Apostila STC-MA 2027 Auditor – Área Geral · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 2.309 páginas e 2.549 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para auditor – área geral da secretaria de estado de transparência e controle do maranhão (stc), cargo 31 do concurso unificado ma, nível superior, tendo como referência Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado de Transparência e Controle do Maranhão (STC), Edital nº 01/2026 (FCC), cargo 31: Auditor – Área Geral e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/stc-ma-auditor-area-geral-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/stc-ma-auditor-area-geral-2027.md
 - **Preço:** R$ 42,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 2.311 páginas e 2.549 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 2.309 páginas e 2.549 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Auditor – Área Geral da Secretaria de Estado de Transparência e Controle do Maranhão (STC), cargo 31 do Concurso Unificado MA, nível superior
 - **Concurso / referência:** Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado de Transparência e Controle do Maranhão (STC), Edital nº 01/2026 (FCC), cargo 31: Auditor – Área Geral · Banca FCC (Fundação Carlos Chagas) · Pós-edital · edição de 07/12/2026 · Edital nº 01/2026 (FCC), assinado em 17/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 80 + 2.389 questões comentadas
-2. **Apostila Completa** — 2.311 páginas: Gerais + todos os Específicos + Estudo de Caso
+2. **Apostila Completa** — 2.309 páginas: Gerais + todos os Específicos + Estudo de Caso
 3. **Lei Seca** — LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 2.311 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 31
+- PDF único com 2.309 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 31
 - 2.549 questões comentadas com cinco alternativas, no estilo FCC
 - 2 simulados de 80 questões: 30 Gerais + 50 Específicos, com o cálculo da nota pelos pesos 1 e 2
 - Auditoria completa: normas, planejamento, riscos, COSO, evidências, achados e fraudes
@@ -70,7 +70,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Auditor – Área Geral da STC-MA?
-R$ 42,90 em pagamento único, com PDF de 2.311 páginas, 2.549 questões comentadas, 2 simulados de 80 questões, método do Estudo de Caso, lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI) e audiobook em 8 capítulos + resumo.
+R$ 42,90 em pagamento único, com PDF de 2.309 páginas, 2.549 questões comentadas, 2 simulados de 80 questões, método do Estudo de Caso, lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI) e audiobook em 8 capítulos + resumo.
 
 ### O que cai na prova de Auditor – Área Geral da STC-MA?
 Pelo Edital nº 01/2026 (FCC), cargo 31: 30 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 50 de Conhecimentos Específicos, com peso 2: Auditoria, Administração Pública, Contabilidade Aplicada ao Setor Público, Orçamento e Finanças Públicas, Licitações e Contratos, Responsabilidade Fiscal, Transparência e Integridade e Avaliação de Políticas Públicas. À tarde há a Prova Discursiva – Estudo de Caso, com 2 questões práticas.

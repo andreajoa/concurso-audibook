@@ -1,11 +1,11 @@
 # Apostila Detran-MA Analista de Trânsito — Concurso Unificado MA (FCC) — PDF + Audiobook
 
-> Apostila Detran-MA 2027 Analista de Trânsito · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 2.359 páginas e 2.403 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para analista de trânsito do departamento estadual de trânsito do maranhão (detran-ma), cargo 4 do concurso unificado ma, com graduação em qualquer área, tendo como referência Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 4: Analista de Trânsito e a banca FCC (Fundação Carlos Chagas).
+> Apostila Detran-MA 2027 Analista de Trânsito · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 2.360 páginas e 2.403 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para analista de trânsito do departamento estadual de trânsito do maranhão (detran-ma), cargo 4 do concurso unificado ma, com graduação em qualquer área, tendo como referência Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 4: Analista de Trânsito e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/detran-ma-analista-de-transito-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/detran-ma-analista-de-transito-2027.md
 - **Preço:** R$ 42,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 2.359 páginas e 2.403 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 2.360 páginas e 2.403 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Analista de Trânsito do Departamento Estadual de Trânsito do Maranhão (Detran-MA), cargo 4 do Concurso Unificado MA, com graduação em qualquer área
 - **Concurso / referência:** Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 4: Analista de Trânsito · Banca FCC (Fundação Carlos Chagas) · Pós-edital · edição de 07/12/2026 · Edital nº 02/2026 (FCC), publicado em 01/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 50 + 2.303 questões comentadas
-2. **Apostila Completa** — 2.359 páginas: Gerais + todos os Específicos + Redação
+2. **Apostila Completa** — 2.360 páginas: Gerais + todos os Específicos + Redação
 3. **Lei Seca** — CTB com Anexo I, Lei nº 14.133/2021 e LGPD em texto vigente
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 2.359 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 4
+- PDF único com 2.360 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 4
 - 2.403 questões comentadas com cinco alternativas, no estilo FCC
 - 2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2
 - Código de Trânsito Brasileiro em texto vigente, com a tabela completa de infrações
@@ -71,7 +71,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Analista de Trânsito do Detran-MA?
-R$ 42,90 em pagamento único, com PDF de 2.359 páginas, 2.403 questões comentadas, 2 simulados de 50 questões, curso de redação, lei seca (CTB, Lei nº 14.133/2021 e LGPD) e audiobook em 8 capítulos + resumo.
+R$ 42,90 em pagamento único, com PDF de 2.360 páginas, 2.403 questões comentadas, 2 simulados de 50 questões, curso de redação, lei seca (CTB, Lei nº 14.133/2021 e LGPD) e audiobook em 8 capítulos + resumo.
 
 ### O que cai na prova de Analista de Trânsito do Detran-MA?
 Pelo Edital nº 02/2026 (FCC), cargo 4: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: Legislação de Trânsito (CTB), Normas e Regulamentação de Trânsito (resoluções do CONTRAN), Direito Constitucional e Administrativo e Lei de Licitações e Contratos (Lei nº 14.133/2021). Há ainda prova discursiva (redação) e prova de títulos.

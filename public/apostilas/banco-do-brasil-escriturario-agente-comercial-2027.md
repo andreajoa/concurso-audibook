@@ -1,11 +1,11 @@
 # Apostila Banco do Brasil Escriturário — Pré-edital 2027 (Cesgranrio) — PDF + Audiobook
 
-> Comece antes do edital do Banco do Brasil: 1.300 páginas, 1.817 questões comentadas no modelo Cesgranrio, 2 simulados de 70 questões, Vendas e Negociação, Informática e Conhecimentos Bancários em profundidade e audiobook em 8 capítulos, por R$ 40,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 01 – 2022/001 BB e nas normas de 1º/12/2026: confirme a banca e o programa quando o novo edital for publicado.
+> Comece antes do edital do Banco do Brasil: 1.299 páginas, 1.817 questões comentadas no modelo Cesgranrio, 2 simulados de 70 questões, Vendas e Negociação, Informática e Conhecimentos Bancários em profundidade e audiobook em 8 capítulos, por R$ 40,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 01 – 2022/001 BB e nas normas de 1º/12/2026: confirme a banca e o programa quando o novo edital for publicado.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/banco-do-brasil-escriturario-agente-comercial-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/banco-do-brasil-escriturario-agente-comercial-2027.md
 - **Preço:** R$ 40,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.300 páginas e 1.817 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.299 páginas e 1.817 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos ao cargo de Escriturário – Agente Comercial do Banco do Brasil (nível médio)
 - **Concurso / referência:** Banco do Brasil — Escriturário, Agente Comercial (pré-edital; base: Edital nº 01 – 2022/001 BB, de 22/12/2022, Cesgranrio) · Pré-edital · edição de 01/12/2026 · legislação e normas atualizadas até 1º/12/2026 · Banca a confirmar no futuro edital
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 70 questões com gabarito comentado
-2. **Apostila Completa** — 1.300 páginas: Básicos e Específicos
+2. **Apostila Completa** — 1.299 páginas: Básicos e Específicos
 3. **Lei Seca e Redação** — Leis do edital, normas bancárias e redações-modelo
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.300 páginas
+- PDF único com 1.299 páginas
 - 1.817 questões de múltipla escolha comentadas (5 alternativas, modelo Cesgranrio)
 - 2 simulados de 70 questões: 25 Básicos + 45 Específicos, como na prova de 2023
 - Vendas e Negociação e Informática, as matérias de maior peso, em profundidade

@@ -1,11 +1,11 @@
 # Apostila Coren-SP Enfermeiro Fiscal (Quadrix) — PDF + Audiobook
 
-> Apostila Coren-SP 2027 Enfermeiro Fiscal (Quadrix) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.039 páginas e 2.341 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para enfermeiros candidatos ao cargo de enfermeiro fiscal do conselho regional de enfermagem de são paulo, nível superior, tendo como referência Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 407: Enfermeiro Fiscal e a banca Instituto Quadrix.
+> Apostila Coren-SP 2027 Enfermeiro Fiscal (Quadrix) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.038 páginas e 2.341 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para enfermeiros candidatos ao cargo de enfermeiro fiscal do conselho regional de enfermagem de são paulo, nível superior, tendo como referência Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 407: Enfermeiro Fiscal e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-enfermeiro-fiscal-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-enfermeiro-fiscal-2027.md
 - **Preço:** R$ 34,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.039 páginas e 2.341 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.038 páginas e 2.341 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Enfermeiros candidatos ao cargo de Enfermeiro Fiscal do Conselho Regional de Enfermagem de São Paulo, nível superior
 - **Concurso / referência:** Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 407: Enfermeiro Fiscal · Banca Instituto Quadrix · Pós-edital · edição de 26/11/2026 · Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix)
 - **Autoria editorial:** Trilha Aprova
@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.039 páginas, feito pelo Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix), cargo 407
+- PDF único com 1.038 páginas, feito pelo Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix), cargo 407
 - 2.341 itens Certo ou Errado comentados, no formato da prova
 - 2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)
 - Lei 7.498/1986, Decreto 94.406/1987, Código de Ética (Res. 564/2017) e Processo de Enfermagem (Res. 736/2024)

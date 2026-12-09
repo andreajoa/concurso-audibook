@@ -1,11 +1,11 @@
 # Apostila Receita Federal Auditor-Fiscal — Pré-edital 2027 (FGV) — PDF + Audiobook
 
-> Comece antes do edital da Receita Federal: 3.958 páginas, 4.315 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 118,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, feita pelo programa provisório de 2026 e pela legislação de dezembro de 2026, com atualização gratuita quando o novo edital for publicado.
+> Comece antes do edital da Receita Federal: 3.957 páginas, 4.315 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 118,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, feita pelo programa provisório de 2026 e pela legislação de dezembro de 2026, com atualização gratuita quando o novo edital for publicado.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/receita-federal-auditor-fiscal-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/receita-federal-auditor-fiscal-2027.md
 - **Preço:** R$ 118,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 3.958 páginas e 4.315 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 3.957 páginas e 4.315 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Auditor-Fiscal da Receita Federal do Brasil (nível superior)
 - **Concurso / referência:** Receita Federal — Auditor-Fiscal (pré-edital; programa provisório de 27/11/2026, retificado em 30/11/2026; estrutura da prova do Edital nº 1/2022, FGV) · Referência: FGV (contratada para o novo concurso; também banca do edital de 2022) · Pré-edital · edição de 01/12/2026 · programa provisório retificado em 30/11/2026 e legislação vigente em dezembro de 2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 140 questões + 4.035 questões comentadas
-2. **Apostila Completa** — 3.958 páginas: básicos + todos os específicos
+2. **Apostila Completa** — 3.957 páginas: básicos + todos os específicos
 3. **Discursiva e Lei Seca** — discursiva de 2 questões, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 3.958 páginas
+- PDF único com 3.957 páginas
 - 4.315 questões comentadas de múltipla escolha (A a E, modelo FGV)
 - 2 simulados de 140 questões: 80 básicas + 60 específicas, na divisão do programa de 2026
 - Segue o programa provisório de 27/11/2026, retificado em 30/11/2026
@@ -88,7 +88,7 @@ No edital de 2022, o cargo exigia curso superior completo em qualquer área e a 
 Quem comprar recebe sem custo a versão atualizada, conferida item por item com o novo edital.
 
 ### Quanto custa a apostila da Receita Federal Auditor-Fiscal?
-R$ 118,90 em pagamento único, com PDF de 3.958 páginas, 4.315 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital.
+R$ 118,90 em pagamento único, com PDF de 3.957 páginas, 4.315 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital.
 
 ### Onde comprar a apostila em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.

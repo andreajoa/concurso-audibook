@@ -1,11 +1,11 @@
 # Apostila Cofen Advogado (Quadrix) — PDF + Audiobook
 
-> Apostila Cofen 2027 Advogado (Quadrix) + audiobook é um material digital de R$ 45,90, em pagamento único, que reúne 1.665 páginas e 3.504 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de advogado do conselho federal de enfermagem, nível superior, em brasília/df, tendo como referência Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 400: Advogado e a banca Instituto Quadrix.
+> Apostila Cofen 2027 Advogado (Quadrix) + audiobook é um material digital de R$ 45,90, em pagamento único, que reúne 1.664 páginas e 3.504 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de advogado do conselho federal de enfermagem, nível superior, em brasília/df, tendo como referência Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 400: Advogado e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cofen-advogado-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cofen-advogado-2027.md
 - **Preço:** R$ 45,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.665 páginas e 3.504 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.664 páginas e 3.504 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos ao cargo de Advogado do Conselho Federal de Enfermagem, nível superior, em Brasília/DF
 - **Concurso / referência:** Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 400: Advogado · Banca Instituto Quadrix · Pós-edital · edição de 02/12/2026 · Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)
 - **Autoria editorial:** Trilha Aprova
@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.665 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)
+- PDF único com 1.664 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)
 - 3.504 itens Certo ou Errado comentados, no formato da prova
 - 2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)
 - Direito Constitucional e controle de constitucionalidade (ADI, ADC, ADO e ADPF)

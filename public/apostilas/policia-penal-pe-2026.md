@@ -1,11 +1,11 @@
 # Apostila Polícia Penal PE – Policial Penal 2026 (Cebraspe) — PDF + Audiobook
 
-> Apostila Polícia Penal PE 2026 – Policial Penal (Cebraspe) + audiobook é um material digital de R$ 47,90, em pagamento único, que reúne 1.786 páginas e 1.563 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a policial penal de pernambuco, nível superior em qualquer área, tendo como referência Polícia Penal de Pernambuco (SEAP-PE) — Concurso Público 2026, Edital nº 1 – SAD/SEAP-PE (Portaria Conjunta SAD/SEAP nº 320, de 3 de novembro de 2026), Cebraspe, cargo de Policial Penal e a banca Cebraspe.
+> Apostila Polícia Penal PE 2026 – Policial Penal (Cebraspe) + audiobook é um material digital de R$ 47,90, em pagamento único, que reúne 1.783 páginas e 1.563 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a policial penal de pernambuco, nível superior em qualquer área, tendo como referência Polícia Penal de Pernambuco (SEAP-PE) — Concurso Público 2026, Edital nº 1 – SAD/SEAP-PE (Portaria Conjunta SAD/SEAP nº 320, de 3 de novembro de 2026), Cebraspe, cargo de Policial Penal e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/policia-penal-pe-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/policia-penal-pe-2026.md
 - **Preço:** R$ 47,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.786 páginas e 1.563 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.783 páginas e 1.563 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos a Policial Penal de Pernambuco, nível superior em qualquer área
 - **Concurso / referência:** Polícia Penal de Pernambuco (SEAP-PE) — Concurso Público 2026, Edital nº 1 – SAD/SEAP-PE (Portaria Conjunta SAD/SEAP nº 320, de 3 de novembro de 2026), Cebraspe, cargo de Policial Penal · Banca Cebraspe · Pós-edital · edição de 26/11/2026 · Edital nº 1 – SAD/SEAP-PE/2026 (Cebraspe)
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 60 + 1.443 questões comentadas
-2. **Apostila Completa** — 1.786 páginas: Conhecimentos Gerais + Específicos
+2. **Apostila Completa** — 1.783 páginas: Conhecimentos Gerais + Específicos
 3. **Lei Seca Completa** — Toda a legislação do edital em texto oficial
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.786 páginas, feito pelo Edital nº 1 – SAD/SEAP-PE/2026 (Cebraspe)
+- PDF único com 1.783 páginas, feito pelo Edital nº 1 – SAD/SEAP-PE/2026 (Cebraspe)
 - 1.563 questões comentadas com cinco alternativas, no formato da prova
 - 2 simulados de 60 questões no formato exato da prova (20 Gerais + 40 Específicos)
 - Execução Penal completa: LEP atualizada, RDD, remição, progressão e presídios federais

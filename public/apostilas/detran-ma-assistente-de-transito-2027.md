@@ -1,11 +1,11 @@
 # Apostila Detran-MA Assistente de Trânsito — Concurso Unificado MA (FCC) — PDF + Audiobook
 
-> Apostila Detran-MA 2027 Assistente de Trânsito · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.983 páginas e 2.310 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para assistente de trânsito do departamento estadual de trânsito do maranhão (detran-ma), cargo 37 do concurso unificado ma, com certificado de conclusão do ensino médio, tendo como referência Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 37: Assistente de Trânsito e a banca FCC (Fundação Carlos Chagas).
+> Apostila Detran-MA 2027 Assistente de Trânsito · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.984 páginas e 2.310 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para assistente de trânsito do departamento estadual de trânsito do maranhão (detran-ma), cargo 37 do concurso unificado ma, com certificado de conclusão do ensino médio, tendo como referência Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 37: Assistente de Trânsito e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/detran-ma-assistente-de-transito-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/detran-ma-assistente-de-transito-2027.md
 - **Preço:** R$ 40,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.983 páginas e 2.310 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.984 páginas e 2.310 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Assistente de Trânsito do Departamento Estadual de Trânsito do Maranhão (Detran-MA), cargo 37 do Concurso Unificado MA, com certificado de conclusão do ensino médio
 - **Concurso / referência:** Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 37: Assistente de Trânsito · Banca FCC (Fundação Carlos Chagas) · Pós-edital · edição de 07/12/2026 · Edital nº 02/2026 (FCC), publicado em 01/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 50 + 2.210 questões comentadas
-2. **Apostila Completa** — 1.983 páginas: Gerais + todos os Específicos
+2. **Apostila Completa** — 1.984 páginas: Gerais + todos os Específicos
 3. **Lei Seca do CTB** — CTB completo, Anexo I e LGPD em texto vigente
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.983 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 37
+- PDF único com 1.984 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 37
 - 2.310 questões comentadas com cinco alternativas, no estilo FCC
 - 2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2
 - Código de Trânsito Brasileiro em texto vigente, das competências do Detran aos recursos
@@ -71,7 +71,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Assistente de Trânsito do Detran-MA?
-R$ 40,90 em pagamento único, com PDF de 1.983 páginas, 2.310 questões comentadas, 2 simulados de 50 questões, lei seca do CTB e da LGPD e audiobook em 8 capítulos + resumo.
+R$ 40,90 em pagamento único, com PDF de 1.984 páginas, 2.310 questões comentadas, 2 simulados de 50 questões, lei seca do CTB e da LGPD e audiobook em 8 capítulos + resumo.
 
 ### O que cai na prova de Assistente de Trânsito do Detran-MA?
 Pelo Edital nº 02/2026 (FCC), cargo 37: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: Noções de Direito Constitucional e Administrativo (com LGPD e conflito de interesses), Legislação de Trânsito e Código de Trânsito Brasileiro, Educação para o Trânsito, Atendimento ao Público e Comunicação Institucional e Noções de Administração Pública e Gestão de Documentos. O cargo não tem redação.

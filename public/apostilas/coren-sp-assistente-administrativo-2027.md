@@ -1,11 +1,11 @@
 # Apostila Coren-SP Assistente Administrativo (Quadrix) — PDF + Audiobook
 
-> Apostila Coren-SP 2027 Assistente Administrativo (Quadrix) + audiobook é um material digital de R$ 32,90, em pagamento único, que reúne 795 páginas e 1.892 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de assistente administrativo do conselho regional de enfermagem de são paulo, nível médio, tendo como referência Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo e a banca Instituto Quadrix.
+> Apostila Coren-SP 2027 Assistente Administrativo (Quadrix) + audiobook é um material digital de R$ 32,90, em pagamento único, que reúne 794 páginas e 1.892 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de assistente administrativo do conselho regional de enfermagem de são paulo, nível médio, tendo como referência Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-assistente-administrativo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-assistente-administrativo-2027.md
 - **Preço:** R$ 32,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 795 páginas e 1.892 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 794 páginas e 1.892 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos ao cargo de Assistente Administrativo do Conselho Regional de Enfermagem de São Paulo, nível médio
 - **Concurso / referência:** Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo · Banca Instituto Quadrix · Pós-edital · edição de 26/11/2026 · Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix)
 - **Autoria editorial:** Trilha Aprova
@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 795 páginas, feito pelo Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix)
+- PDF único com 794 páginas, feito pelo Concurso Público nº 01/2026 do Coren-SP (Instituto Quadrix)
 - 1.892 itens Certo ou Errado comentados, no formato da prova
 - 2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)
 - Sistema Cofen/Coren: Lei 5.905/1973 e Resoluções 769/2024, 721/2023, 782/2025 e 784/2025
