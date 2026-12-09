@@ -302,6 +302,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1694,
         'topics': ['angra dos reis', 'guarda civil municipal', 'gcmar', 'gabarito', 'simulado'],
     },
+    'jandira-professor-peb-i-2027': {
+        'pages': 650,
+        'topics': ['jandira', 'peb i', 'vunesp', 'magda soares', 'gabarito', 'simulado'],
+    },
     'sme-sao-joao-de-meriti-professor-ii-2026': {
         'pages': 1742,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],
