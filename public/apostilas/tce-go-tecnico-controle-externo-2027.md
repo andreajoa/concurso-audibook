@@ -1,11 +1,11 @@
 # Apostila TCE-GO Técnico de Controle Externo (FCC) — PDF + Audiobook
 
-> Técnico de Controle Externo (Técnico Administrativo) - TCE-GO + audiobook é um material digital de R$ 53,90, em pagamento único, que reúne 1.233 páginas e 2.010 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para técnico de controle externo, especialidade técnico administrativo, tce-go, tendo como referência Tribunal de Contas do Estado de Goiás - Edital 01/2026 e a banca FCC.
+> Técnico de Controle Externo (Técnico Administrativo) - TCE-GO + audiobook é um material digital de R$ 53,90, em pagamento único, que reúne 1.235 páginas e 2.010 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para técnico de controle externo, especialidade técnico administrativo, tce-go, tendo como referência Tribunal de Contas do Estado de Goiás - Edital 01/2026 e a banca FCC.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/tce-go-tecnico-controle-externo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/tce-go-tecnico-controle-externo-2027.md
 - **Preço:** R$ 53,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.233 páginas e 2.010 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.235 páginas e 2.010 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Técnico de Controle Externo, Especialidade Técnico Administrativo, TCE-GO
 - **Concurso / referência:** Tribunal de Contas do Estado de Goiás - Edital 01/2026 · Banca FCC · Edição 2026/2027, pós-edital 01/2026, atualizada em 19/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 70 + 1.870 questões de fixação comentadas
-2. **Apostila Completa** — 1.233 páginas: todo o edital + Redação FCC
+2. **Apostila Completa** — 1.235 páginas: todo o edital + Redação FCC
 3. **Caderno de Legislação** — Constituição de Goiás, Lei Orgânica, Regimento, Lei 15.122 e Estatuto
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF com 1.233 páginas, todo o edital do Técnico Administrativo
+- PDF com 1.235 páginas, todo o edital do Técnico Administrativo
 - 2.010 questões com gabarito comentado
 - Leis de Goiás no texto oficial vigente (Casa Civil)
 - 2 simulados de 70 questões no formato FCC (25 gerais + 45 específicas)
