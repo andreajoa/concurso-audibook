@@ -31,11 +31,14 @@ jobs:
             'coeficiente 1/0': r'(?<![\d,.])1x²|(?<![\d,.])1x\s*[+−-]|=\s*1x\b|[+−-] 0x\b|\(-?\d+\)x|[+] -\d*[xyz]\b|sen\(1x\)|(?<![\d,.σ+ ])1π(?!\s*;)',
             'potência com ^': r'\bx\^\d',
             'concordância': r'\bDois (?:lâmpadas|equipes|pessoas|caixas|torneiras|máquinas|turmas|salas)\b|\bUma (?:prêmio|valor|capital|montante|salário)\b',
-            'ordinal solto': r'(?:§|Art\.)\s*\d+\s+[ºª°]\s',
+            'ordinal solto': r'(?:§|Art\.)\s*\d+\s+[ºª°]\s|(?:§|Art\.)\s*\d+[ºª°] [,.;:](?!\d)',
             'parágrafos colados': r'§ \d+º\s+§ (?:\d+º)?',
             'nota de rodapé de lei': r'\((?:Revogado|Incluído|Redação dada) pel[ao]|\bRedação dada pel[ao]\b|\bIncluíd[oa] pel[oa] (?:Lei|Emenda|Decreto|Medida)',
             'cabeçalho de notas inexistentes': r'fazem parte da compilação oficial',
           }
+          # 10/12: nota de alteração só é defeito quando o PDF NÃO declara que reproduz/mantém as notas oficiais
+          DECL = r'notas de altera[çc][ãa]o[^.]{0,120}(?:preservad|presentes nos próprios textos)|Reprodução dos textos oficiais atualizados|notas de emenda fazem parte da compilação oficial'
+          ACEITA = r'Redação dada pela EC nº 141/2026'   # nota explicativa nossa da jornada (EC 141/2026, conferida em 03/12)
           rel = {}
           for slug, p in sorted(prods.items()):
               key = (p.get('assets') or {}).get('pdfKey')
@@ -44,9 +47,12 @@ jobs:
               except Exception as e: rel[slug] = {'erro': str(e)[:120]}; print('ERRO', slug, e, flush=True); continue
               d = fitz.open('x.pdf'); t = '\n'.join(pg.get_text() for pg in d); t = re.sub(r'[ \t]+', ' ', t)
               achados = {}
+              declara = bool(re.search(DECL, re.sub(r'\s+', ' ', t)))
               for nome, rx in R.items():
-                  m = [t[max(0, x.start()-50):x.end()+50].replace('\n', ' ') for x in re.finditer(rx, t)]
+                  m = [t[max(0, x.start()-50):x.end()+50].replace('\n', ' ') for x in re.finditer(rx, t)
+                       if not (nome == 'nota de rodapé de lei' and (declara or re.match(ACEITA, t[x.start():x.start()+40].lstrip('(('))))]
                   if m: achados[nome] = {'n': len(m), 'ex': m[:4]}
+              if 'cabeçalho de notas inexistentes' in achados and re.search(R['nota de rodapé de lei'], t): del achados['cabeçalho de notas inexistentes']
               rel[slug] = {'paginas': len(d), 'achados': achados}
               print('OK' if not achados else 'DEFEITO', slug, len(d), {k: v['n'] for k, v in achados.items()}, flush=True)
               d.close(); os.remove('x.pdf')
