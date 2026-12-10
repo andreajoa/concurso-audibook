@@ -1,0 +1,209 @@
+name: Audiobooks - rodada 3 de leitura (fatorial, barra de fórmula, fonemas) 10/12
+on:
+  push:
+    branches: [claude/fix1012c-media]
+    paths: ['.github/workflows/fix1012c-audio.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fix1012c-audio
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - {slug: aparecida-de-goiania-agente-educativo-2026, nome: 03-logica-goias-e-aparecida, palavras: 4729, key: aparecida-de-goiania-agente-educativo-2026/audio/pt-br-v1/03-logica-goias-e-aparecida.mp3}
+          - {slug: aparecida-de-goiania-agente-educativo-2026, nome: 04-etica-sigilo-e-ldb, palavras: 3011, key: aparecida-de-goiania-agente-educativo-2026/audio/pt-br-v1/04-etica-sigilo-e-ldb.mp3}
+          - {slug: aparecida-de-goiania-agente-educativo-2026, nome: resumo, palavras: 976, key: aparecida-de-goiania-agente-educativo-2026/audio/resumo.mp3}
+          - {slug: aparecida-de-goiania-auxiliar-de-secretaria-2026, nome: 07-redacao-oficial-informatica, palavras: 7094, key: aparecida-de-goiania-auxiliar-de-secretaria-2026/audio/pt-br-v1/07-redacao-oficial-informatica.mp3}
+          - {slug: aparecida-de-goiania-pe1-educacao-fisica-2026, nome: 02-redacao-raciocinio-goias, palavras: 5847, key: aparecida-de-goiania-pe1-educacao-fisica-2026/audio/pt-br-v1/02-redacao-raciocinio-goias.mp3}
+          - {slug: banco-do-brasil-escriturario-agente-comercial-2027, nome: 02-matematica, palavras: 9404, key: banco-do-brasil-escriturario-agente-comercial-2027/audio/pt-br-v1/02-matematica.mp3}
+          - {slug: banco-do-brasil-escriturario-agente-comercial-2027, nome: resumo, palavras: 5297, key: banco-do-brasil-escriturario-agente-comercial-2027/audio/resumo.mp3}
+          - {slug: cetesb-tecnico-administrativo-2026, nome: 03-matematica-e-informatica, palavras: 13409, key: cetesb-tecnico-administrativo-2026/audio/pt-br-v1/03-matematica-e-informatica.mp3}
+          - {slug: caixa-tecnico-bancario-novo-2027, nome: 02-matematica-financeira-e-estatistica, palavras: 7962, key: caixa-tecnico-bancario-novo-2027/audio/pt-br-v1/02-matematica-financeira-e-estatistica.mp3}
+          - {slug: caixa-tecnico-bancario-novo-2027, nome: resumo, palavras: 5306, key: caixa-tecnico-bancario-novo-2027/audio/resumo.mp3}
+          - {slug: campo-limpo-de-goias-professor-2027, nome: 04-conhecimentos-gerais-informatica, palavras: 8951, key: campo-limpo-de-goias-professor-2027/audio/pt-br-v1/04-conhecimentos-gerais-informatica.mp3}
+          - {slug: cofen-advogado-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12898, key: cofen-advogado-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3}
+          - {slug: cofen-analista-tecnico-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12759, key: cofen-analista-tecnico-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3}
+          - {slug: cofen-analista-de-comunicacao-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12760, key: cofen-analista-de-comunicacao-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3}
+          - {slug: cofen-analista-de-gestao-de-pessoas-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12744, key: cofen-analista-de-gestao-de-pessoas-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3}
+          - {slug: cofen-analista-de-pessoal-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12742, key: cofen-analista-de-pessoal-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3}
+          - {slug: cofen-analista-de-sistemas-2027, nome: 02-raciocinio-logico-e-lingua-inglesa, palavras: 16086, key: cofen-analista-de-sistemas-2027/audio/pt-br-v1/02-raciocinio-logico-e-lingua-inglesa.mp3}
+          - {slug: cofen-analista-de-suporte-tecnico-2027, nome: 02-raciocinio-logico-e-lingua-inglesa, palavras: 16087, key: cofen-analista-de-suporte-tecnico-2027/audio/pt-br-v1/02-raciocinio-logico-e-lingua-inglesa.mp3}
+          - {slug: cofen-analista-de-tic-2027, nome: 02-raciocinio-logico-e-lingua-inglesa, palavras: 16090, key: cofen-analista-de-tic-2027/audio/pt-br-v1/02-raciocinio-logico-e-lingua-inglesa.mp3}
+          - {slug: cofen-arquivista-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12740, key: cofen-arquivista-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3}
+          - {slug: cofen-bibliotecario-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12740, key: cofen-bibliotecario-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3}
+          - {slug: cofen-contador-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12767, key: cofen-contador-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3}
+          - {slug: cofen-enfermeiro-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12898, key: cofen-enfermeiro-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3}
+          - {slug: cofen-enfermeiro-fiscal-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12899, key: cofen-enfermeiro-fiscal-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3}
+          - {slug: coren-sp-analista-suporte-gestao-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12876, key: coren-sp-analista-suporte-gestao-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3}
+          - {slug: coren-sp-assistente-administrativo-2027, nome: 02-raciocinio-logico-e-matematica, palavras: 4303, key: coren-sp-assistente-administrativo-2027/audio/pt-br-v1/02-raciocinio-logico-e-matematica.mp3}
+          - {slug: coren-sp-assistente-administrativo-2027, nome: 03-informatica-office-e-ia, palavras: 8650, key: coren-sp-assistente-administrativo-2027/audio/pt-br-v1/03-informatica-office-e-ia.mp3}
+          - {slug: coren-sp-enfermeiro-apoio-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12763, key: coren-sp-enfermeiro-apoio-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3}
+          - {slug: coren-sp-enfermeiro-fiscal-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12901, key: coren-sp-enfermeiro-fiscal-2027/audio/pt-br-v1/02-raciocinio-logico-informatica-e-ia.mp3}
+          - {slug: camara-santa-helena-de-goias-analista-legislativo-2027, nome: 02-matematica, palavras: 4392, key: camara-santa-helena-de-goias-analista-legislativo-2027/audio/pt-br-v1/02-matematica.mp3}
+          - {slug: camara-santa-helena-de-goias-analista-legislativo-2027, nome: 03-gerais-e-informatica, palavras: 10772, key: camara-santa-helena-de-goias-analista-legislativo-2027/audio/pt-br-v1/03-gerais-e-informatica.mp3}
+          - {slug: camara-santa-helena-de-goias-tecnico-legislativo-2027, nome: 02-matematica, palavras: 4392, key: camara-santa-helena-de-goias-tecnico-legislativo-2027/audio/pt-br-v1/02-matematica.mp3}
+          - {slug: camara-santa-helena-de-goias-tecnico-legislativo-2027, nome: 03-gerais-e-informatica, palavras: 9794, key: camara-santa-helena-de-goias-tecnico-legislativo-2027/audio/pt-br-v1/03-gerais-e-informatica.mp3}
+          - {slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027, nome: 04-fundamentos-e-administracao, palavras: 9457, key: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/pt-br-v1/04-fundamentos-e-administracao.mp3}
+          - {slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027, nome: 06-arquitetura-e-governanca, palavras: 14188, key: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027/audio/pt-br-v1/06-arquitetura-e-governanca.mp3}
+          - {slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027, nome: 04-engenharia-e-desenvolvimento, palavras: 9914, key: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/04-engenharia-e-desenvolvimento.mp3}
+          - {slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027, nome: 05-qualidade-devops-dados-e-seguranca, palavras: 16319, key: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/05-qualidade-devops-dados-e-seguranca.mp3}
+          - {slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027, nome: 06-arquitetura-e-governanca, palavras: 14188, key: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027/audio/pt-br-v1/06-arquitetura-e-governanca.mp3}
+          - {slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 19976, key: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/audio/pt-br-v1/03-maria-penha-informatica-e-socorros.mp3}
+          - {slug: detran-ma-analista-de-transito-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25212, key: detran-ma-analista-de-transito-2027/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3}
+          - {slug: detran-ma-assistente-de-transito-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25206, key: detran-ma-assistente-de-transito-2027/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3}
+          - {slug: faina-professor-pedagogo-2027, nome: 03-matematica, palavras: 4976, key: faina-professor-pedagogo-2027/audio/pt-br-v1/03-matematica.mp3}
+          - {slug: faina-professor-pedagogo-2027, nome: 04-conhecimentos-gerais-informatica, palavras: 8783, key: faina-professor-pedagogo-2027/audio/pt-br-v1/04-conhecimentos-gerais-informatica.mp3}
+          - {slug: faina-professor-pedagogo-2027, nome: resumo, palavras: 1059, key: faina-professor-pedagogo-2027/audio/resumo.mp3}
+          - {slug: guarda-civil-municipal-angra-dos-reis-2026, nome: 06-direito-administrativo-e-informatica, palavras: 13080, key: guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/06-direito-administrativo-e-informatica.mp3}
+          - {slug: guarda-civil-municipal-angra-dos-reis-2026, nome: 08-gramatica-e-raciocinio-logico, palavras: 10430, key: guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/08-gramatica-e-raciocinio-logico.mp3}
+          - {slug: guarda-civil-municipal-angra-dos-reis-2026, nome: resumo, palavras: 3708, key: guarda-civil-municipal-angra-dos-reis-2026/audio/resumo.mp3}
+          - {slug: guarda-municipal-campinas-2026, nome: 03-matematica-e-legislacao-municipal, palavras: 7914, key: guarda-municipal-campinas-2026/audio/pt-br-v1/03-matematica-e-legislacao-municipal.mp3}
+          - {slug: guarda-municipal-campinas-2026, nome: resumo, palavras: 2253, key: guarda-municipal-campinas-2026/audio/resumo.mp3}
+          - {slug: guarda-municipal-sao-goncalo-2026, nome: 08-informatica, palavras: 9500, key: guarda-municipal-sao-goncalo-2026/audio/pt-br-v1/08-informatica.mp3}
+          - {slug: ifg-assistente-administracao-2027, nome: 05-rlm-e-informatica, palavras: 8906, key: ifg-assistente-administracao-2027/audio/pt-br-v1/05-rlm-e-informatica.mp3}
+          - {slug: inss-tecnico-do-seguro-social-2026, nome: 03-informatica-e-logica, palavras: 8076, key: inss-tecnico-do-seguro-social-2026/audio/pt-br-v1/03-informatica-e-logica.mp3}
+          - {slug: informatica-para-concursos, nome: 05-planilhas-e-apresentacoes, palavras: 1692, key: informatica-para-concursos/audio/pt-br-v1/05-planilhas-e-apresentacoes.mp3}
+          - {slug: matematica-raciocinio-logico-concursos, nome: 01-numeros-e-operacoes, palavras: 1195, key: matematica-raciocinio-logico-concursos/audio/pt-br-v1/01-numeros-e-operacoes.mp3}
+          - {slug: matematica-raciocinio-logico-concursos, nome: 05-funcoes-progressoes-geometria, palavras: 948, key: matematica-raciocinio-logico-concursos/audio/pt-br-v1/05-funcoes-progressoes-geometria.mp3}
+          - {slug: matematica-raciocinio-logico-concursos, nome: 06-estatistica-probabilidade-contagem, palavras: 756, key: matematica-raciocinio-logico-concursos/audio/pt-br-v1/06-estatistica-probabilidade-contagem.mp3}
+          - {slug: matematica-raciocinio-logico-concursos, nome: resumo, palavras: 800, key: matematica-raciocinio-logico-concursos/audio/resumo.mp3}
+          - {slug: ministerio-saude-gestor-2026, nome: 07-lingua-portuguesa, palavras: 11598, key: ministerio-saude-gestor-2026/audio/pt-br-v1/07-lingua-portuguesa.mp3}
+          - {slug: ministerio-saude-gestor-2026, nome: 08-raciocinio-logico, palavras: 3959, key: ministerio-saude-gestor-2026/audio/pt-br-v1/08-raciocinio-logico.mp3}
+          - {slug: ministerio-saude-gestor-2026, nome: resumo, palavras: 2673, key: ministerio-saude-gestor-2026/audio/resumo.mp3}
+          - {slug: ministerio-saude-tecnico-analista-2026, nome: 07-lingua-portuguesa, palavras: 11601, key: ministerio-saude-tecnico-analista-2026/audio/pt-br-v1/07-lingua-portuguesa.mp3}
+          - {slug: ministerio-saude-tecnico-analista-2026, nome: 08-raciocinio-logico, palavras: 3962, key: ministerio-saude-tecnico-analista-2026/audio/pt-br-v1/08-raciocinio-logico.mp3}
+          - {slug: ministerio-saude-tecnico-analista-2026, nome: resumo, palavras: 2494, key: ministerio-saude-tecnico-analista-2026/audio/resumo.mp3}
+          - {slug: pc-ac-oficial-investigador-2026, nome: 03-contabilidade-e-analise-financeira, palavras: 5501, key: pc-ac-oficial-investigador-2026/audio/pt-br-v1/03-contabilidade-e-analise-financeira.mp3}
+          - {slug: pc-ac-oficial-investigador-2026, nome: 08-raciocinio-logico-e-informatica, palavras: 12185, key: pc-ac-oficial-investigador-2026/audio/pt-br-v1/08-raciocinio-logico-e-informatica.mp3}
+          - {slug: pc-ac-oficial-investigador-2026, nome: resumo, palavras: 3551, key: pc-ac-oficial-investigador-2026/audio/resumo.mp3}
+          - {slug: pc-pe-agente-de-policia-2026, nome: 03-informatica, palavras: 7316, key: pc-pe-agente-de-policia-2026/audio/pt-br-v1/03-informatica.mp3}
+          - {slug: pc-pe-agente-de-policia-2026, nome: 04-raciocinio-logico-e-estatistica, palavras: 7072, key: pc-pe-agente-de-policia-2026/audio/pt-br-v1/04-raciocinio-logico-e-estatistica.mp3}
+          - {slug: pc-pe-escrivao-de-policia-2026, nome: 03-informatica, palavras: 7310, key: pc-pe-escrivao-de-policia-2026/audio/pt-br-v1/03-informatica.mp3}
+          - {slug: pc-pe-escrivao-de-policia-2026, nome: 04-raciocinio-logico-e-estatistica, palavras: 6901, key: pc-pe-escrivao-de-policia-2026/audio/pt-br-v1/04-raciocinio-logico-e-estatistica.mp3}
+          - {slug: pm-sp-aluno-soldado-2027, nome: 03-matematica, palavras: 2851, key: pm-sp-aluno-soldado-2027/audio/pt-br-v1/03-matematica.mp3}
+          - {slug: pm-sp-aluno-soldado-2027, nome: 06-informatica, palavras: 2072, key: pm-sp-aluno-soldado-2027/audio/pt-br-v1/06-informatica.mp3}
+          - {slug: prf-policial-rodoviario-federal-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 9503, key: prf-policial-rodoviario-federal-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3}
+          - {slug: prf-policial-rodoviario-federal-2027, nome: 03-fisica-e-etica, palavras: 13417, key: prf-policial-rodoviario-federal-2027/audio/pt-br-v1/03-fisica-e-etica.mp3}
+          - {slug: prf-policial-rodoviario-federal-2027, nome: resumo, palavras: 6217, key: prf-policial-rodoviario-federal-2027/audio/resumo.mp3}
+          - {slug: petrolina-de-goias-professor-pedagogo-2027, nome: 03-matematica-conhecimentos-gerais, palavras: 5068, key: petrolina-de-goias-professor-pedagogo-2027/audio/pt-br-v1/03-matematica-conhecimentos-gerais.mp3}
+          - {slug: policia-penal-pe-2026, nome: 03-informatica, palavras: 7564, key: policia-penal-pe-2026/audio/pt-br-v1/03-informatica.mp3}
+          - {slug: portugues-completo-concursos, nome: 02-coesao-e-semantica, palavras: 2012, key: portugues-completo-concursos/audio/pt-br-v1/02-coesao-e-semantica.mp3}
+          - {slug: portugues-completo-concursos, nome: 03-ortografia-e-acentuacao, palavras: 1267, key: portugues-completo-concursos/audio/pt-br-v1/03-ortografia-e-acentuacao.mp3}
+          - {slug: portugues-completo-concursos, nome: 05-sintaxe, palavras: 1524, key: portugues-completo-concursos/audio/pt-br-v1/05-sintaxe.mp3}
+          - {slug: receita-federal-analista-tributario-2027, nome: 02-logica-estatistica-e-fluencia-em-dados, palavras: 15899, key: receita-federal-analista-tributario-2027/audio/pt-br-v1/02-logica-estatistica-e-fluencia-em-dados.mp3}
+          - {slug: receita-federal-analista-tributario-2027, nome: resumo, palavras: 5809, key: receita-federal-analista-tributario-2027/audio/resumo.mp3}
+          - {slug: receita-federal-auditor-fiscal-2027, nome: 02-logica-estatistica-e-economia, palavras: 11930, key: receita-federal-auditor-fiscal-2027/audio/pt-br-v1/02-logica-estatistica-e-economia.mp3}
+          - {slug: receita-federal-auditor-fiscal-2027, nome: 04-administracao-e-fluencia-em-dados, palavras: 19596, key: receita-federal-auditor-fiscal-2027/audio/pt-br-v1/04-administracao-e-fluencia-em-dados.mp3}
+          - {slug: receita-federal-auditor-fiscal-2027, nome: resumo, palavras: 7071, key: receita-federal-auditor-fiscal-2027/audio/resumo.mp3}
+          - {slug: redacao-nivel-fundamental-2026, nome: 04-carta-email-e-textos-funcionais, palavras: 1348, key: redacao-nivel-fundamental-2026/audio/pt-br-v3/04-carta-email-e-textos-funcionais.mp3}
+          - {slug: sead-ma-assistente-de-administracao-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25218, key: sead-ma-assistente-de-administracao-2027/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3}
+          - {slug: seduc-ma-professor-aee-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25164, key: seduc-ma-professor-aee-2026/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3}
+          - {slug: seduc-ma-professor-biologia-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25162, key: seduc-ma-professor-biologia-2026/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3}
+          - {slug: seduc-ma-professor-geografia-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25156, key: seduc-ma-professor-geografia-2026/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3}
+          - {slug: seduc-ma-professor-historia-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25162, key: seduc-ma-professor-historia-2026/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3}
+          - {slug: seduc-ma-professor-lingua-portuguesa-2026, nome: 02-matematica-e-informatica, palavras: 13571, key: seduc-ma-professor-lingua-portuguesa-2026/audio/pt-br-v1/02-matematica-e-informatica.mp3}
+          - {slug: seduc-ma-professor-lingua-portuguesa-2026, nome: 06-variedades-e-morfologia, palavras: 4724, key: seduc-ma-professor-lingua-portuguesa-2026/audio/pt-br-v1/06-variedades-e-morfologia.mp3}
+          - {slug: seduc-ma-professor-matematica-2026, nome: 02-portugues-e-informatica, palavras: 20962, key: seduc-ma-professor-matematica-2026/audio/pt-br-v1/02-portugues-e-informatica.mp3}
+          - {slug: seduc-ma-professor-matematica-2026, nome: 03-numeros-e-financeira, palavras: 4142, key: seduc-ma-professor-matematica-2026/audio/pt-br-v1/03-numeros-e-financeira.mp3}
+          - {slug: seduc-ma-professor-matematica-2026, nome: 04-funcoes-e-polinomios, palavras: 3973, key: seduc-ma-professor-matematica-2026/audio/pt-br-v1/04-funcoes-e-polinomios.mp3}
+          - {slug: seduc-ma-professor-matematica-2026, nome: 05-geometria, palavras: 3044, key: seduc-ma-professor-matematica-2026/audio/pt-br-v1/05-geometria.mp3}
+          - {slug: seduc-ma-professor-matematica-2026, nome: 06-contagem-probabilidade-estatistica, palavras: 2244, key: seduc-ma-professor-matematica-2026/audio/pt-br-v1/06-contagem-probabilidade-estatistica.mp3}
+          - {slug: seduc-ma-professor-matematica-2026, nome: resumo, palavras: 3315, key: seduc-ma-professor-matematica-2026/audio/resumo.mp3}
+          - {slug: seduc-ma-professor-quimica-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25157, key: seduc-ma-professor-quimica-2026/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3}
+          - {slug: seduc-ma-especialista-supervisao-escolar-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25164, key: seduc-ma-especialista-supervisao-escolar-2026/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3}
+          - {slug: see-sp-professor-fisica-2027, nome: 07-eletricidade, palavras: 2008, key: see-sp-professor-fisica-2027/audio/pt-br-v1/07-eletricidade.mp3}
+          - {slug: see-sp-professor-matematica-2027, nome: 03-numeros, palavras: 3381, key: see-sp-professor-matematica-2027/audio/pt-br-v1/03-numeros.mp3}
+          - {slug: see-sp-professor-matematica-2027, nome: 05-funcoes, palavras: 1632, key: see-sp-professor-matematica-2027/audio/pt-br-v1/05-funcoes.mp3}
+          - {slug: see-sp-professor-matematica-2027, nome: 06-geometria, palavras: 2113, key: see-sp-professor-matematica-2027/audio/pt-br-v1/06-geometria.mp3}
+          - {slug: see-sp-professor-matematica-2027, nome: 07-combinatoria-probabilidade-estatistica, palavras: 1723, key: see-sp-professor-matematica-2027/audio/pt-br-v1/07-combinatoria-probabilidade-estatistica.mp3}
+          - {slug: see-sp-professor-matematica-2027, nome: 08-discursiva-e-aula, palavras: 1522, key: see-sp-professor-matematica-2027/audio/pt-br-v1/08-discursiva-e-aula.mp3}
+          - {slug: see-sp-professor-matematica-2027, nome: resumo, palavras: 897, key: see-sp-professor-matematica-2027/audio/resumo.mp3}
+          - {slug: see-sp-professor-lingua-portuguesa-2027, nome: 05-analise-linguistica-1, palavras: 5886, key: see-sp-professor-lingua-portuguesa-2027/audio/pt-br-v1/05-analise-linguistica-1.mp3}
+          - {slug: santana-de-parnaiba-alfabetizado-2027, nome: 07-contagem-e-probabilidade, palavras: 445, key: santana-de-parnaiba-alfabetizado-2027/audio/pt-br-v1/07-contagem-e-probabilidade.mp3}
+          - {slug: santana-de-parnaiba-alfabetizado-2027, nome: resumo, palavras: 674, key: santana-de-parnaiba-alfabetizado-2027/audio/resumo.mp3}
+          - {slug: sao-francisco-de-goias-professor-2027, nome: 03-matematica-desenho, palavras: 3823, key: sao-francisco-de-goias-professor-2027/audio/pt-br-v1/03-matematica-desenho.mp3}
+          - {slug: sao-francisco-de-goias-professor-2027, nome: 04-gerais-sao-francisco-informatica, palavras: 10612, key: sao-francisco-de-goias-professor-2027/audio/pt-br-v1/04-gerais-sao-francisco-informatica.mp3}
+          - {slug: sao-luis-montes-belos-professor-pedagogia-2027, nome: 03-rlm-goias-informatica, palavras: 11371, key: sao-luis-montes-belos-professor-pedagogia-2027/audio/pt-br-v1/03-rlm-goias-informatica.mp3}
+          - {slug: tjsp-oficial-de-justica-2027, nome: 08-gerais-e-discursiva, palavras: 8835, key: tjsp-oficial-de-justica-2027/audio/pt-br-v1/08-gerais-e-discursiva.mp3}
+          - {slug: uirapuru-professor-pedagogo-2027, nome: 03-matematica-conhecimentos-gerais, palavras: 4887, key: uirapuru-professor-pedagogo-2027/audio/pt-br-v1/03-matematica-conhecimentos-gerais.mp3}
+    env:
+      SLUG: ${{ matrix.slug }}
+      N: ${{ matrix.nome }}
+      PALAVRAS: ${{ matrix.palavras }}
+      KEY: ${{ matrix.key }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3
+      - name: Voz aprovada e roteiro corrigido
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671778 > v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/767671783 > v.onnx.json
+          sha256sum v.onnx | grep -q '^765f0809' || { echo 'hash da voz diferente'; exit 1; }
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/862758610 > t.zip
+          test "$(stat -c%s t.zip)" -eq 2392569 && unzip -q t.zip -d src && mkdir -p tts && cp "src/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+          python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo, backup e envio ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None
+          for txt, pausa in partes:
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+          w.close()
+          PY
+          for f in b/*.txt; do i=$(basename $f .txt); timeout 900 python s.py $f b/$i.wav || { echo "FALHOU $i: $(head -c 400 $f)"; exit 1; }; done
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = os.environ['KEY']; assert key.startswith(slug + '/audio/') and key.endswith('.mp3')
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          bk = 'audio/backup-1012c/' + key
+          try: s3.head_object(Bucket='apostila', Key=bk)
+          except Exception: s3.copy_object(Bucket='apostila', Key=bk, CopySource={'Bucket': 'apostila', 'Key': key})
+          s3.head_object(Bucket='apostila', Key=bk)
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
