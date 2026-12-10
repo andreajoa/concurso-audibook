@@ -31,14 +31,14 @@ jobs:
             'coeficiente 1/0': r'(?<![\d,.])1x²|(?<![\d,.])1x\s*[+−-]|=\s*1x\b|[+−-] 0x\b|\(-?\d+\)x|[+] -\d*[xyz]\b|sen\(1x\)|(?<![\d,.σ+ ])1π(?!\s*;)',
             'potência com ^': r'\bx\^\d',
             'concordância': r'\bDois (?:lâmpadas|equipes|pessoas|caixas|torneiras|máquinas|turmas|salas)\b|\bUma (?:prêmio|valor|capital|montante|salário)\b',
-            'ordinal solto': r'(?:§|Art\.)\s*\d+\s+[ºª°]\s|(?:§|Art\.)\s*\d+[ºª°] [,.;:](?!\d)',
-            'parágrafos colados': r'§ \d+º\s+§ (?:\d+º)?',
+            'ordinal solto': r'(?:§|Art\.)\s*\d+\s+[ºª°]\s|(?:§|Art\.)\s*\d+[ºª°] (?:[,;:]|\.(?![.\d]))',   # 'Art. 6º ......' (pontilhado de lei alteradora) não conta
+            'parágrafos colados': r'§ \d+º +§ (?:\d+º)?',   # na mesma linha ('… do § 3º' + quebra + '§ 4º …' é legítimo)
             'nota de rodapé de lei': r'\((?:Revogado|Incluído|Redação dada) pel[ao]|\bRedação dada pel[ao]\b|\bIncluíd[oa] pel[oa] (?:Lei|Emenda|Decreto|Medida)',
             'cabeçalho de notas inexistentes': r'fazem parte da compilação oficial',
           }
           # 10/12: nota de alteração só é defeito quando o PDF NÃO declara que reproduz/mantém as notas oficiais
           DECL = r'notas de altera[çc][ãa]o[^.]{0,120}(?:preservad|presentes nos próprios textos)|Reprodução dos textos oficiais atualizados|notas de emenda fazem parte da compilação oficial'
-          ACEITA = r'Redação dada pela EC nº 141/2026'   # nota explicativa nossa da jornada (EC 141/2026, conferida em 03/12)
+          ACEITA = r'Redação dada pela EC nº\s*141/2026'   # nota explicativa nossa da jornada (EC 141/2026, conferida em 03/12)
           rel = {}
           for slug, p in sorted(prods.items()):
               key = (p.get('assets') or {}).get('pdfKey')
