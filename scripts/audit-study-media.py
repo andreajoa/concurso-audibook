@@ -456,7 +456,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['ifg', 'arquivologia', 'aocp', 'gabarito', 'simulado'],
     },
     'tce-go-tecnico-controle-externo-2027': {
-        'pages': 1233,
+        'pages': 1235,
         'topics': ['tce-go', 'controle externo', 'fcc', 'gabarito', 'simulado'],
     },
     'informatica-para-concursos': {

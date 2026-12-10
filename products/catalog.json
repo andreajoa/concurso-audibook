@@ -10135,9 +10135,9 @@
     "currency": "brl",
     "priceCents": 5390,
     "stripePriceEnv": "STRIPE_PRICE_TCE_GO_TECNICO_CONTROLE_EXTERNO_2027",
-    "description": "Apostila digital para Técnico de Controle Externo, Especialidade Técnico Administrativo, do Tribunal de Contas do Estado de Goiás (Edital 01/2026, banca FCC, prova em 17/01/2027). PDF de 1.233 páginas com todo o conteúdo do edital: Língua Portuguesa, Matemática e Raciocínio Lógico, Legislação Institucional (CF, Constituição de Goiás, Lei Orgânica e Regimento do TCE-GO, Lei 15.122/2005, Estatuto dos servidores de Goiás), Direito Administrativo e Constitucional, Licitações (Lei 14.133/2021), Controle Externo e auditoria (NBASP), AFO, Lei 4.320 e LRF, Contabilidade Pública (NBC TSP e MCASP), Administração Pública e Geral, Estratégia, Comportamento Organizacional, Gestão de Pessoas e Redação FCC. 2.010 questões comentadas, com letra da lei montada do texto oficial e vigente de Goiás, 2 simulados de 70 questões no formato da prova e audiobook em 8 capítulos.",
+    "description": "Apostila digital para Técnico de Controle Externo, Especialidade Técnico Administrativo, do Tribunal de Contas do Estado de Goiás (Edital 01/2026, banca FCC, prova em 17/01/2027). PDF de 1.235 páginas com todo o conteúdo do edital: Língua Portuguesa, Matemática e Raciocínio Lógico, Legislação Institucional (CF, Constituição de Goiás, Lei Orgânica e Regimento do TCE-GO, Lei 15.122/2005, Estatuto dos servidores de Goiás), Direito Administrativo e Constitucional, Licitações (Lei 14.133/2021), Controle Externo e auditoria (NBASP), AFO, Lei 4.320 e LRF, Contabilidade Pública (NBC TSP e MCASP), Administração Pública e Geral, Estratégia, Comportamento Organizacional, Gestão de Pessoas e Redação FCC. 2.010 questões comentadas, com letra da lei montada do texto oficial e vigente de Goiás, 2 simulados de 70 questões no formato da prova e audiobook em 8 capítulos.",
     "proofPoints": [
-      "PDF com 1.233 páginas, todo o edital do Técnico Administrativo",
+      "PDF com 1.235 páginas, todo o edital do Técnico Administrativo",
       "2.010 questões com gabarito comentado",
       "Leis de Goiás no texto oficial vigente (Casa Civil)",
       "2 simulados de 70 questões no formato FCC (25 gerais + 45 específicas)",
@@ -10213,7 +10213,7 @@
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila TCE-GO Técnico de Controle Externo | Trilha Aprova",
-    "seoDescription": "Apostila TCE-GO 2026 Técnico Administrativo (FCC): 1.233 páginas, 2.010 questões comentadas, 2 simulados de 70 e audiobook.",
+    "seoDescription": "Apostila TCE-GO 2026 Técnico Administrativo (FCC): 1.235 páginas, 2.010 questões comentadas, 2 simulados de 70 e audiobook.",
     "storefront": {
       "badge": "TCE-GO 2026 • TÉCNICO DE CONTROLE EXTERNO • FCC",
       "cover3d": "/assets/capa-tce-go-tecnico-controle-externo-2027-completa-3d.webp",
@@ -10223,7 +10223,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.233 páginas: todo o edital + Redação FCC"
+          "detalhe": "1.235 páginas: todo o edital + Redação FCC"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -10248,7 +10248,7 @@
         "inscricoes": "encerradas em 06/11/2026",
         "requisito": "Ensino médio",
         "url": "https://www.concursosfcc.com.br",
-        "paginas": 1233,
+        "paginas": 1235,
         "questoes": 2010
       },
       "area": "administrativo"
