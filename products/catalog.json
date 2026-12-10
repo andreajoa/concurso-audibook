@@ -16894,6 +16894,170 @@
       "downsell": []
     }
   },
+  "jandira-atendente-desenvolvimento-educacional-2027": {
+    "slug": "jandira-atendente-desenvolvimento-educacional-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Atendente de Desenvolvimento Educacional",
+    "examBoard": "VUNESP",
+    "category": "Concursos públicos",
+    "name": "Apostila Prefeitura de Jandira 2026 Atendente de Desenvolvimento Educacional (VUNESP) em PDF + audiobook",
+    "shortName": "Jandira — Atendente de Desenvolvimento Educacional",
+    "edition": "Pós-edital · edição de 10/12/2026 · Edital nº 4/2026 da Prefeitura de Jandira (Fundação VUNESP), com a Retificação nº 1",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos a Atendente de Desenvolvimento Educacional da Prefeitura de Jandira (SP): 100 vagas de nível médio para apoiar crianças e estudantes com deficiência na Educação Especial Inclusiva",
+    "currency": "brl",
+    "priceCents": 2890,
+    "stripePriceEnv": "STRIPE_PRICE_JANDIRA_ATENDENTE_DESENVOLVIMENTO_EDUCACIONAL_2027",
+    "description": "Apostila digital para Atendente de Desenvolvimento Educacional da Prefeitura de Jandira (SP), feita pelo Edital nº 4/2026 da Fundação VUNESP, já com a Retificação nº 1, item por item do Anexo II do cargo. PDF único de 619 páginas com 969 questões comentadas de cinco alternativas (A a E), no padrão VUNESP, e 2 simulados de 40 questões na proporção exata da prova retificada: 10 de Língua Portuguesa, 5 de Matemática, 5 de Relações Étnico-Raciais e Diversidade e 20 de Conhecimentos Específicos. Cobre todo o programa de Específicos: organização de creches e escolas de educação infantil, controle da frequência, entrada e saída, atendimento aos pais, prédio e materiais, ordens de serviço, pequenos curativos, desenvolvimento infantil e psicomotor, disciplina, postura do educador e tom de voz, higiene, assepsia, desinfecção e esterilização, nutrição e auxílio na alimentação, brincadeiras, recreação e atividades esportivas, noções de deficiências e atuação do profissional de apoio escolar (Decreto nº 12.686/2025 e Lei Brasileira de Inclusão), combate à discriminação de gênero, de credo, étnica e econômica, relações humanas, ética e cidadania, além da bibliografia de relações étnico-raciais e temática indígena (Munanga, Cavalleiro, Nilma Lino Gomes, Krenak). Audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 619 páginas, feito pelo Edital nº 4/2026 de Jandira (VUNESP), com a Retificação nº 1",
+      "969 questões comentadas de cinco alternativas, no padrão VUNESP",
+      "2 simulados de 40 questões na proporção exata da prova retificada (10 + 5 + 5 + 20)",
+      "Organização da creche, rotina, entrada e saída, atendimento aos pais e pequenos curativos",
+      "Higiene, assepsia, desinfecção e esterilização, nutrição e auxílio na alimentação",
+      "Profissional de apoio escolar: Decreto nº 12.686/2025, LBI e noções de deficiências",
+      "Brincadeiras, recreação, desenvolvimento infantil e postura do educador",
+      "Audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "jandira-atendente-desenvolvimento-educacional-2027/images/capa.png",
+      "pdfKey": "jandira-atendente-desenvolvimento-educacional-2027/docs/apostila-jandira-atendente-desenvolvimento-educacional-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Jandira_Atendente_Desenvolvimento_Educacional.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Jandira Atendente de Desenvolvimento Educacional (revisão da véspera)",
+        "key": "jandira-atendente-desenvolvimento-educacional-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Jandira_Atendente_Desenvolvimento_Educacional.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso de Atendente de Jandira e Língua Portuguesa",
+          "key": "jandira-atendente-desenvolvimento-educacional-2027/audio/pt-br-v1/01-o-concurso-e-lingua-portuguesa.mp3",
+          "downloadName": "01-o-concurso-e-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática",
+          "key": "jandira-atendente-desenvolvimento-educacional-2027/audio/pt-br-v1/02-matematica.mp3",
+          "downloadName": "02-matematica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Relações étnico-raciais, temática indígena e diversidade",
+          "key": "jandira-atendente-desenvolvimento-educacional-2027/audio/pt-br-v1/03-relacoes-etnico-raciais-e-diversidade.mp3",
+          "downloadName": "03-relacoes-etnico-raciais-e-diversidade.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Organização da creche e da escola, rotina, atendimento aos pais e pequenos curativos",
+          "key": "jandira-atendente-desenvolvimento-educacional-2027/audio/pt-br-v1/04-organizacao-da-creche-e-rotina.mp3",
+          "downloadName": "04-organizacao-da-creche-e-rotina.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Desenvolvimento infantil, disciplina, postura do educador e tom de voz",
+          "key": "jandira-atendente-desenvolvimento-educacional-2027/audio/pt-br-v1/05-desenvolvimento-e-postura-do-educador.mp3",
+          "downloadName": "05-desenvolvimento-e-postura-do-educador.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Higiene, assepsia, desinfecção, esterilização e nutrição",
+          "key": "jandira-atendente-desenvolvimento-educacional-2027/audio/pt-br-v1/06-higiene-assepsia-e-nutricao.mp3",
+          "downloadName": "06-higiene-assepsia-e-nutricao.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Recreação, deficiências, educação inclusiva e combate à discriminação",
+          "key": "jandira-atendente-desenvolvimento-educacional-2027/audio/pt-br-v1/07-recreacao-e-educacao-inclusiva.mp3",
+          "downloadName": "07-recreacao-e-educacao-inclusiva.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Trabalho em equipe, relações humanas, ética e cidadania",
+          "key": "jandira-atendente-desenvolvimento-educacional-2027/audio/pt-br-v1/08-relacoes-humanas-e-etica.mp3",
+          "downloadName": "08-relacoes-humanas-e-etica.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-28",
+      "confirmed": false,
+      "source": "Fundação VUNESP, Edital nº 4/2026 da Prefeitura de Jandira (item 7.14 e Anexo IV, cronograma) — inscrições das 10h de 16/11/2026 às 23h59 de 04/01/2027; prova objetiva dos cargos de nível médio prevista para 28/02/2027, à tarde",
+      "sourceUrl": "https://www.vunesp.com.br/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Atendente de Desenvolvimento Educacional da Prefeitura de Jandira?",
+        "a": "R$ 28,90 em pagamento único, com PDF de 619 páginas, 969 questões comentadas de cinco alternativas, 2 simulados de 40 questões e audiobook incluso em 8 capítulos."
+      },
+      {
+        "q": "Quantas vagas há para Atendente de Desenvolvimento Educacional em Jandira e qual é o salário?",
+        "a": "O Edital nº 4/2026 oferece 100 vagas de Atendente de Desenvolvimento Educacional (95 de ampla concorrência e 5 para pessoas com deficiência), com jornada de 8 horas diárias e 40 horas semanais e remuneração inicial de R$ 1.866,07."
+      },
+      {
+        "q": "O que faz o Atendente de Desenvolvimento Educacional de Jandira e qual é o requisito?",
+        "a": "Exige ensino médio completo. O cargo é o profissional de apoio da Educação Especial Inclusiva: cuida da higiene, da alimentação, da locomoção, da recreação e da segurança de crianças e estudantes com deficiência e apoia as atividades planejadas pela equipe pedagógica."
+      },
+      {
+        "q": "Como é a prova de Atendente de Desenvolvimento Educacional de Jandira?",
+        "a": "Pela Retificação nº 1, a prova objetiva tem 40 questões de cinco alternativas e 3 horas de duração: 10 de Língua Portuguesa, 5 de Matemática, 5 de Relações Étnico-Raciais e Diversidade e 20 de Conhecimentos Específicos. A nota é acertos × 100 ÷ 40, e é habilitado quem faz 50 pontos ou mais (20 acertos). Não há prova prática nem de títulos para o cargo."
+      },
+      {
+        "q": "Quando é a prova de Atendente de Jandira e quanto custa a inscrição?",
+        "a": "As inscrições vão das 10h de 16/11/2026 às 23h59 de 04/01/2027, no site da VUNESP, com taxa de R$ 80,00 (boleto pagável até 05/01/2027). A prova objetiva dos cargos de nível médio está prevista para 28/02/2027, no período da tarde."
+      }
+    ],
+    "seoTitle": "Apostila Atendente Desenvolvimento Educacional Jandira PDF",
+    "seoDescription": "Apostila Prefeitura de Jandira 2026 Atendente de Desenvolvimento Educacional (VUNESP) em PDF, com a Retificação nº 1: 969 questões, 2 simulados e audiobook.",
+    "storefront": {
+      "badge": "JANDIRA 2026 • ATENDENTE • VUNESP",
+      "cover3d": "/assets/capa-jandira-atendente-desenvolvimento-educacional-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Jandira: 100 vagas de Atendente de Desenvolvimento Educacional (nível médio, R$ 1.866,07). Programa completo e 969 questões",
+      "shortTag": "Jandira · Atendente de Desenvolvimento Educacional",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "619 páginas: Específicos, Português, Matemática e Relações Étnico-Raciais"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 40 + 889 questões comentadas"
+        },
+        {
+          "titulo": "Revisão",
+          "detalhe": "Revisão rápida de cada módulo, plano de 8 semanas e audiobook"
+        }
+      ],
+      "subheadline": "Atendente de Desenvolvimento Educacional · Ensino médio · Banca VUNESP · Prova em 28/02/2027",
+      "comboCovers": [
+        "/assets/capa-jandira-atendente-desenvolvimento-educacional-2027-simulados-3d.webp",
+        "/assets/capa-jandira-atendente-desenvolvimento-educacional-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura Municipal de Jandira (SP)",
+        "cargo": "Atendente de Desenvolvimento Educacional",
+        "salario": "R$ 1.866,07 (40h)",
+        "vagas": 100,
+        "taxa": "R$ 80,00",
+        "inscricoes": "16/11/2026 a 04/01/2027",
+        "requisito": "Ensino médio completo",
+        "url": "https://www.vunesp.com.br/",
+        "paginas": 619,
+        "questoes": 969
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "sme-sao-joao-de-meriti-professor-ii-2026": {
     "slug": "sme-sao-joao-de-meriti-professor-ii-2026",
     "active": true,
