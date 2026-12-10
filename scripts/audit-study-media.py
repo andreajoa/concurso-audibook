@@ -383,7 +383,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['analista legislativo', 'santa helena', 'técnica legislativa', 'gabarito', 'simulado'],
     },
     'aparecida-de-goiania-agente-educativo-2026': {
-        'pages': 652,
+        'pages': 651,
         'topics': ['agente educativo', 'aparecida', 'gabarito', 'simulado'],
     },
     'simulados-aparecida-de-goiania-pe1-pedagogia-2026': {

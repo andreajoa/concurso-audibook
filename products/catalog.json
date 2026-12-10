@@ -9990,9 +9990,9 @@
     "currency": "brl",
     "priceCents": 2690,
     "stripePriceEnv": "STRIPE_PRICE_APARECIDA_AGENTE_EDUCATIVO_2026",
-    "description": "Apostila digital para Agente Educativo da Prefeitura de Aparecida de Goiânia/GO, edital 01/2026, banca Instituto Verbena/UFG. PDF único de 652 páginas com 1.512 questões comentadas de 4 alternativas, no formato da prova: Língua Portuguesa (peso 4), Raciocínio Lógico, Goiás e Aparecida e todos os Conhecimentos Específicos do edital (ética e sigilo, LDB, ECA, desenvolvimento infantil, rotinas, primeiros socorros, inclusão, Lei Orgânica). Dois simulados de 40 questões, legislação na íntegra, oito capítulos de audiobook e resumo narrado.",
+    "description": "Apostila digital para Agente Educativo da Prefeitura de Aparecida de Goiânia/GO, edital 01/2026, banca Instituto Verbena/UFG. PDF único de 651 páginas com 1.512 questões comentadas de 4 alternativas, no formato da prova: Língua Portuguesa (peso 4), Raciocínio Lógico, Goiás e Aparecida e todos os Conhecimentos Específicos do edital (ética e sigilo, LDB, ECA, desenvolvimento infantil, rotinas, primeiros socorros, inclusão, Lei Orgânica). Dois simulados de 40 questões, legislação na íntegra, oito capítulos de audiobook e resumo narrado.",
     "proofPoints": [
-      "PDF único com 652 páginas",
+      "PDF único com 651 páginas",
       "1.512 questões comentadas, 4 alternativas como na prova",
       "2 simulados de 40 questões com a distribuição e os pesos do edital",
       "Conhecimentos Específicos completos: ética, LDB, ECA, desenvolvimento, rotinas, primeiros socorros e inclusão",
@@ -10067,7 +10067,7 @@
       "sourceUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/"
     },
     "seoTitle": "Apostila Agente Educativo Aparecida de Goiânia 2026 | Trilha Aprova",
-    "seoDescription": "Apostila Agente Educativo Aparecida de Goiânia 2026 (Instituto Verbena/UFG): 652 páginas, 1.512 questões comentadas, 2 simulados, legislação e audiobook.",
+    "seoDescription": "Apostila Agente Educativo Aparecida de Goiânia 2026 (Instituto Verbena/UFG): 651 páginas, 1.512 questões comentadas, 2 simulados, legislação e audiobook.",
     "storefront": {
       "badge": "APARECIDA DE GOIÂNIA 2026 • AGENTE EDUCATIVO • VERBENA/UFG",
       "cover3d": "/assets/capa-aparecida-de-goiania-agente-educativo-2026-completa-3d.webp",
@@ -10108,7 +10108,7 @@
         "inscricoes": "09/11 a 09/12/2026",
         "requisito": "Ensino médio (Magistério ou com extensão em educação)",
         "url": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
-        "paginas": 652,
+        "paginas": 651,
         "questoes": 1512
       },
       "area": "educacao"
