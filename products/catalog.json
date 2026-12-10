@@ -7576,9 +7576,9 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ANALISTA_GESTAO_PESSOAS_2027",
-    "description": "Apostila digital para Analista de Gestão de Pessoas (código 402) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.346 páginas com 2.568 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: Administração Geral (planejamento, projetos, processos, qualidade e indicadores) e Administração Pública, fundamentos e gestão estratégica de pessoas (modelos, indicadores de turnover e absenteísmo, competências), recrutamento e seleção, cargos e salários, avaliação de desempenho, treinamento e desenvolvimento (Kirkpatrick, andragogia, educação corporativa), desenvolvimento organizacional, cultura, clima, motivação e liderança, administração de pessoal (contrato de trabalho, eSocial, folha de pagamento, férias, 13º, jornada com a EC 141/2026, ponto eletrônico, licenças e a nova licença-paternidade da Lei 15.371/2026), sistemas de informação em RH, qualidade de vida no trabalho, NRs e riscos psicossociais (NR-1), relações sindicais e negociação coletiva, Reforma Trabalhista, terceirização e trabalho temporário (Lei 6.019/1974), teletrabalho, inclusão da pessoa com deficiência (Lei 8.213/1991 e LBI), igualdade salarial (Lei 14.611/2023), Emprega + Mulheres (Lei 14.457/2022), estágio (Lei 11.788/2008), LGPD no RH e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Gestão de Pessoas (código 402) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.349 páginas com 2.568 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: Administração Geral (planejamento, projetos, processos, qualidade e indicadores) e Administração Pública, fundamentos e gestão estratégica de pessoas (modelos, indicadores de turnover e absenteísmo, competências), recrutamento e seleção, cargos e salários, avaliação de desempenho, treinamento e desenvolvimento (Kirkpatrick, andragogia, educação corporativa), desenvolvimento organizacional, cultura, clima, motivação e liderança, administração de pessoal (contrato de trabalho, eSocial, folha de pagamento, férias, 13º, jornada com a EC 141/2026, ponto eletrônico, licenças e a nova licença-paternidade da Lei 15.371/2026), sistemas de informação em RH, qualidade de vida no trabalho, NRs e riscos psicossociais (NR-1), relações sindicais e negociação coletiva, Reforma Trabalhista, terceirização e trabalho temporário (Lei 6.019/1974), teletrabalho, inclusão da pessoa com deficiência (Lei 8.213/1991 e LBI), igualdade salarial (Lei 14.611/2023), Emprega + Mulheres (Lei 14.457/2022), estágio (Lei 11.788/2008), LGPD no RH e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.346 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.349 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.568 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Jornada já com a EC 141/2026 (42 h em 16/12/2026, 40 h em 16/12/2027) e licença-paternidade da Lei 15.371/2026",
@@ -7714,7 +7714,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em Administração, Pedagogia, Psicologia ou RH + CRA/CRP",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1346,
+        "paginas": 1349,
         "questoes": 2568
       },
       "area": "administrativo"
@@ -10135,9 +10135,9 @@
     "currency": "brl",
     "priceCents": 5390,
     "stripePriceEnv": "STRIPE_PRICE_TCE_GO_TECNICO_CONTROLE_EXTERNO_2027",
-    "description": "Apostila digital para Técnico de Controle Externo, Especialidade Técnico Administrativo, do Tribunal de Contas do Estado de Goiás (Edital 01/2026, banca FCC, prova em 17/01/2027). PDF de 1.233 páginas com todo o conteúdo do edital: Língua Portuguesa, Matemática e Raciocínio Lógico, Legislação Institucional (CF, Constituição de Goiás, Lei Orgânica e Regimento do TCE-GO, Lei 15.122/2005, Estatuto dos servidores de Goiás), Direito Administrativo e Constitucional, Licitações (Lei 14.133/2021), Controle Externo e auditoria (NBASP), AFO, Lei 4.320 e LRF, Contabilidade Pública (NBC TSP e MCASP), Administração Pública e Geral, Estratégia, Comportamento Organizacional, Gestão de Pessoas e Redação FCC. 2.010 questões comentadas, com letra da lei montada do texto oficial e vigente de Goiás, 2 simulados de 70 questões no formato da prova e audiobook em 8 capítulos.",
+    "description": "Apostila digital para Técnico de Controle Externo, Especialidade Técnico Administrativo, do Tribunal de Contas do Estado de Goiás (Edital 01/2026, banca FCC, prova em 17/01/2027). PDF de 1.235 páginas com todo o conteúdo do edital: Língua Portuguesa, Matemática e Raciocínio Lógico, Legislação Institucional (CF, Constituição de Goiás, Lei Orgânica e Regimento do TCE-GO, Lei 15.122/2005, Estatuto dos servidores de Goiás), Direito Administrativo e Constitucional, Licitações (Lei 14.133/2021), Controle Externo e auditoria (NBASP), AFO, Lei 4.320 e LRF, Contabilidade Pública (NBC TSP e MCASP), Administração Pública e Geral, Estratégia, Comportamento Organizacional, Gestão de Pessoas e Redação FCC. 2.010 questões comentadas, com letra da lei montada do texto oficial e vigente de Goiás, 2 simulados de 70 questões no formato da prova e audiobook em 8 capítulos.",
     "proofPoints": [
-      "PDF com 1.233 páginas, todo o edital do Técnico Administrativo",
+      "PDF com 1.235 páginas, todo o edital do Técnico Administrativo",
       "2.010 questões com gabarito comentado",
       "Leis de Goiás no texto oficial vigente (Casa Civil)",
       "2 simulados de 70 questões no formato FCC (25 gerais + 45 específicas)",
@@ -10213,7 +10213,7 @@
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila TCE-GO Técnico de Controle Externo | Trilha Aprova",
-    "seoDescription": "Apostila TCE-GO 2026 Técnico Administrativo (FCC): 1.233 páginas, 2.010 questões comentadas, 2 simulados de 70 e audiobook.",
+    "seoDescription": "Apostila TCE-GO 2026 Técnico Administrativo (FCC): 1.235 páginas, 2.010 questões comentadas, 2 simulados de 70 e audiobook.",
     "storefront": {
       "badge": "TCE-GO 2026 • TÉCNICO DE CONTROLE EXTERNO • FCC",
       "cover3d": "/assets/capa-tce-go-tecnico-controle-externo-2027-completa-3d.webp",
@@ -10223,7 +10223,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.233 páginas: todo o edital + Redação FCC"
+          "detalhe": "1.235 páginas: todo o edital + Redação FCC"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -10248,7 +10248,7 @@
         "inscricoes": "encerradas em 06/11/2026",
         "requisito": "Ensino médio",
         "url": "https://www.concursosfcc.com.br",
-        "paginas": 1233,
+        "paginas": 1235,
         "questoes": 2010
       },
       "area": "administrativo"
