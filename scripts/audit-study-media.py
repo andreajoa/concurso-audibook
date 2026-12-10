@@ -314,6 +314,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 619,
         'topics': ['jandira', 'atendente de desenvolvimento educacional', 'vunesp', 'assepsia', 'gabarito', 'simulado'],
     },
+    'santa-luzia-mg-professor-peb-ii-2027': {
+        'pages': 960,
+        'topics': ['santa luzia', 'peb ii', 'cotec', 'fadenor', 'gabarito', 'simulado'],
+    },
     'sme-sao-joao-de-meriti-professor-ii-2026': {
         'pages': 1742,
         'topics': ['são joão de meriti', 'professor ii', 'lei orgânica', 'gabarito', 'simulado'],

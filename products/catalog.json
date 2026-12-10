@@ -17058,6 +17058,171 @@
       "downsell": []
     }
   },
+  "santa-luzia-mg-professor-peb-ii-2027": {
+    "slug": "santa-luzia-mg-professor-peb-ii-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Prefeitura Municipal de Santa Luzia (MG) — Concurso Público, Edital nº 01/2026 (Cotec/Fadenor): Professor de Educação Básica – PEB II",
+    "examBoard": "Cotec/Fadenor",
+    "category": "Concursos públicos",
+    "name": "Apostila Prefeitura de Santa Luzia (MG) 2026 Professor de Educação Básica PEB II (Cotec/Fadenor) em PDF + audiobook",
+    "shortName": "Santa Luzia (MG) — Professor PEB II",
+    "edition": "Pós-edital · edição de 10/12/2026 · Edital nº 01/2026 da Prefeitura de Santa Luzia (Cotec/Fadenor), com a 1ª Retificação",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos a Professor de Educação Básica – PEB II da Prefeitura de Santa Luzia (MG): 156 vagas para licenciados em Pedagogia ou Normal Superior, na Educação Infantil e nos anos iniciais do Ensino Fundamental",
+    "currency": "brl",
+    "priceCents": 4290,
+    "stripePriceEnv": "STRIPE_PRICE_SANTA_LUZIA_MG_PROFESSOR_PEB_II_2027",
+    "description": "Apostila digital para Professor de Educação Básica – PEB II da Prefeitura de Santa Luzia (MG), feita pelo Edital nº 01/2026 da Cotec/Fadenor, já com a 1ª Retificação, item por item do Anexo IV. PDF único de 960 páginas com 1.093 questões comentadas de cinco alternativas (A a E) e 2 simulados de 40 questões na ordem e no peso da prova: 20 de Conhecimentos Específicos (peso 4), 5 de Língua Portuguesa (peso 4), 5 de Raciocínio Lógico (peso 2), 5 de Noções de Informática e 5 de Legislação (peso 1). Cobre os fundamentos e a prática pedagógica (Piaget, Vygotsky e Wallon, planejamento, avaliação e o Currículo Referência de Minas Gerais), a Educação Infantil (DCNEI e BNCC), a alfabetização (psicogênese, consciência fonológica e Compromisso Nacional Criança Alfabetizada), a educação especial e o AEE, a EJA e a educação do campo, indígena e quilombola, a legislação educacional (CF, arts. 205 a 214, LDB, PNE 2014 e PNE 2026–2036, BNCC, ECA e Leis nº 10.639/2003 e nº 11.645/2008) e as leis de Santa Luzia pedidas no edital: Lei Orgânica, Estatuto dos Servidores (Lei nº 1.474/1991), Plano de Carreira (LC nº 4.737/2024), Organização Administrativa (LC nº 4.570/2023), Processo Administrativo (LC nº 4.055/2019), Conselhos Escolares (Lei nº 3.477/2014) e consulta pública para diretor (LC nº 4.911/2025). Inclui o módulo de Redação com a grade de correção do edital. Audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 960 páginas, feito pelo Edital nº 01/2026 de Santa Luzia (Cotec/Fadenor), com a 1ª Retificação",
+      "1.093 questões comentadas de cinco alternativas (A a E)",
+      "2 simulados de 40 questões na ordem e no peso da prova (20 + 5 + 5 + 5 + 5)",
+      "Educação Infantil (DCNEI e BNCC), alfabetização e Compromisso Nacional Criança Alfabetizada",
+      "Educação especial e AEE, EJA e educação do campo, indígena e quilombola",
+      "Legislação educacional: CF, LDB, PNE 2014 e PNE 2026–2036, BNCC e ECA",
+      "Leis de Santa Luzia: Lei Orgânica, Estatuto, Plano de Carreira, Organização e Processo Administrativo",
+      "Redação dissertativo-argumentativa com a grade de correção do edital",
+      "Audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "santa-luzia-mg-professor-peb-ii-2027/images/capa.png",
+      "pdfKey": "santa-luzia-mg-professor-peb-ii-2027/docs/apostila-santa-luzia-mg-professor-peb-ii-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Santa_Luzia_Professor_PEB_II.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Santa Luzia Professor PEB II (revisão da véspera)",
+        "key": "santa-luzia-mg-professor-peb-ii-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Santa_Luzia_Professor_PEB_II.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso de PEB II de Santa Luzia e Língua Portuguesa",
+          "key": "santa-luzia-mg-professor-peb-ii-2027/audio/pt-br-v1/01-o-concurso-e-lingua-portuguesa.mp3",
+          "downloadName": "01-o-concurso-e-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio Lógico e Noções de Informática",
+          "key": "santa-luzia-mg-professor-peb-ii-2027/audio/pt-br-v1/02-raciocinio-logico-e-informatica.mp3",
+          "downloadName": "02-raciocinio-logico-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Constituição Federal e legislação de Santa Luzia",
+          "key": "santa-luzia-mg-professor-peb-ii-2027/audio/pt-br-v1/03-constituicao-e-legislacao-de-santa-luzia.mp3",
+          "downloadName": "03-constituicao-e-legislacao-de-santa-luzia.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Fundamentos e prática pedagógica",
+          "key": "santa-luzia-mg-professor-peb-ii-2027/audio/pt-br-v1/04-fundamentos-e-pratica-pedagogica.mp3",
+          "downloadName": "04-fundamentos-e-pratica-pedagogica.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Educação Infantil, alfabetização e anos iniciais",
+          "key": "santa-luzia-mg-professor-peb-ii-2027/audio/pt-br-v1/05-educacao-infantil-e-alfabetizacao.mp3",
+          "downloadName": "05-educacao-infantil-e-alfabetizacao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Educação especial, inclusão, EJA e modalidades",
+          "key": "santa-luzia-mg-professor-peb-ii-2027/audio/pt-br-v1/06-inclusao-diversidade-e-modalidades.mp3",
+          "downloadName": "06-inclusao-diversidade-e-modalidades.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Legislação educacional: CF, LDB, PNE, BNCC, ECA e leis de Santa Luzia",
+          "key": "santa-luzia-mg-professor-peb-ii-2027/audio/pt-br-v1/07-legislacao-educacional.mp3",
+          "downloadName": "07-legislacao-educacional.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Redação",
+          "key": "santa-luzia-mg-professor-peb-ii-2027/audio/pt-br-v1/08-redacao.mp3",
+          "downloadName": "08-redacao.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-03-14",
+      "confirmed": true,
+      "source": "Cotec/Fadenor, Edital nº 01/2026 da Prefeitura de Santa Luzia (cronograma e Anexo II) — inscrições das 8h de 17/12/2026 às 17h de 15/01/2027; provas objetiva e discursiva em 14/03/2027, das 13h40 às 17h40",
+      "sourceUrl": "https://cotec.fadenor.com.br/informacoes/36/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Professor PEB II da Prefeitura de Santa Luzia (MG)?",
+        "a": "R$ 42,90 em pagamento único, com PDF de 960 páginas, 1.093 questões comentadas de cinco alternativas, 2 simulados de 40 questões e audiobook incluso em 8 capítulos."
+      },
+      {
+        "q": "Quantas vagas há para Professor PEB II em Santa Luzia e qual é o salário?",
+        "a": "O Edital nº 01/2026 oferece 156 vagas de Professor de Educação Básica – PEB II (117 de ampla concorrência, 31 para candidatos negros e 8 para pessoas com deficiência), com jornada de 24 horas semanais e vencimento de R$ 4.578,84, mais auxílio-alimentação."
+      },
+      {
+        "q": "Qual é o requisito para Professor PEB II em Santa Luzia e onde ele atua?",
+        "a": "Exige licenciatura plena em Pedagogia ou Normal Superior, com habilitação para a Educação Infantil e do 1º ao 5º ano. O PEB II atua na Educação Infantil e nos anos iniciais do Ensino Fundamental, em todas as modalidades, inclusive a EJA."
+      },
+      {
+        "q": "Como é a prova de Professor PEB II de Santa Luzia?",
+        "a": "A prova objetiva tem 40 questões de cinco alternativas: 20 de Conhecimentos Específicos (peso 4), 5 de Língua Portuguesa (peso 4), 5 de Raciocínio Lógico (peso 2), 5 de Noções de Informática (peso 1) e 5 de Legislação (peso 1), num total de 120 pontos. É eliminado quem faz menos de 60 pontos. Há ainda redação de 20 pontos, eliminatória abaixo de 4, e títulos de até 8 pontos."
+      },
+      {
+        "q": "Quando é a prova de Professor PEB II de Santa Luzia e quanto custa a inscrição?",
+        "a": "As inscrições vão das 8h de 17/12/2026 às 17h de 15/01/2027, no site da Cotec/Fadenor, com taxa de R$ 125,00; os pedidos de isenção são de 14 a 16/12/2026. As provas objetiva e de redação estão marcadas para 14/03/2027, das 13h40 às 17h40."
+      }
+    ],
+    "seoTitle": "Apostila Professor PEB II Santa Luzia MG PDF",
+    "seoDescription": "Apostila Prefeitura de Santa Luzia (MG) 2026 Professor PEB II (Cotec/Fadenor) em PDF, com a 1ª Retificação: 1.093 questões, 2 simulados e audiobook.",
+    "storefront": {
+      "badge": "SANTA LUZIA 2026 • PEB II • COTEC/FADENOR",
+      "cover3d": "/assets/capa-santa-luzia-mg-professor-peb-ii-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Santa Luzia (MG): 156 vagas de Professor PEB II (R$ 4.578,84, 24h). Programa completo e 1.093 questões",
+      "shortTag": "Santa Luzia · Professor PEB II",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "960 páginas: Específicos, Português, Raciocínio Lógico, Informática e Legislação"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 40 + 1.013 questões comentadas"
+        },
+        {
+          "titulo": "Revisão",
+          "detalhe": "Revisão rápida de cada módulo, roteiro de estudos e audiobook"
+        }
+      ],
+      "subheadline": "Professor de Educação Básica – PEB II · Pedagogia ou Normal Superior · Banca Cotec/Fadenor · Prova em 14/03/2027",
+      "comboCovers": [
+        "/assets/capa-santa-luzia-mg-professor-peb-ii-2027-simulados-3d.webp",
+        "/assets/capa-santa-luzia-mg-professor-peb-ii-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura Municipal de Santa Luzia (MG)",
+        "cargo": "Professor de Educação Básica – PEB II",
+        "salario": "R$ 4.578,84 (24h)",
+        "vagas": 156,
+        "taxa": "R$ 125,00",
+        "inscricoes": "17/12/2026 a 15/01/2027",
+        "requisito": "Licenciatura em Pedagogia ou Normal Superior",
+        "url": "https://cotec.fadenor.com.br/informacoes/36/",
+        "paginas": 960,
+        "questoes": 1093
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "sme-sao-joao-de-meriti-professor-ii-2026": {
     "slug": "sme-sao-joao-de-meriti-professor-ii-2026",
     "active": true,
