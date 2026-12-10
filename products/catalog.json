@@ -16575,17 +16575,17 @@
     "category": "Concursos públicos",
     "name": "Apostila Prefeitura de Jandira 2026 Professor PEB I (VUNESP) em PDF + audiobook",
     "shortName": "Jandira — Professor PEB I",
-    "edition": "Pós-edital · edição de 09/12/2026 · Edital nº 4/2026 da Prefeitura de Jandira (Fundação VUNESP)",
+    "edition": "Pós-edital · edição de 10/12/2026 · Edital nº 4/2026 da Prefeitura de Jandira (Fundação VUNESP), com a Retificação nº 1",
     "author": "Trilha Aprova",
     "audience": "Candidatos a Professor de Educação Básica I da Prefeitura de Jandira (SP): 175 vagas para licenciados em Pedagogia, na Educação Infantil, nos anos iniciais do Ensino Fundamental e na EJA",
     "currency": "brl",
     "priceCents": 2490,
     "stripePriceEnv": "STRIPE_PRICE_JANDIRA_PROFESSOR_PEB_I_2027",
-    "description": "Apostila digital para Professor de Educação Básica I (PEB I) da Prefeitura de Jandira (SP), feita pelo Edital nº 4/2026 da Fundação VUNESP, item por item do Anexo II do cargo. PDF único de 650 páginas com 914 questões comentadas de cinco alternativas (A a E), no padrão VUNESP, e 2 simulados de 45 questões na proporção exata da prova: 10 de Língua Portuguesa, 10 de Conhecimentos Pedagógicos e Legislação e 25 de Conhecimentos Específicos. Cobre a bibliografia do edital: relações étnico-raciais (Bento, Cavalleiro, Nilma Lino Gomes, Munanga), temática indígena (Funari e Piñón, Krenak, línguas indígenas), alfabetização e letramento (Magda Soares, Emilia Ferreiro), educação matemática, alfabetização científica, BNCC, ODS da UNESCO, avaliação, planejamento, inclusão, EJA e Paulo Freire. Traz Matemática do programa, a legislação educacional comentada e a lei seca vigente (CF arts. 205 a 214, ECA, LDB, Res. CNE/CEB nº 7/2010 e Res. CNE/CP nº 1/2004), com audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Professor de Educação Básica I (PEB I) da Prefeitura de Jandira (SP), feita pelo Edital nº 4/2026 da Fundação VUNESP, já com a Retificação nº 1, item por item do Anexo II do cargo. PDF único de 657 páginas com 914 questões comentadas de cinco alternativas (A a E), no padrão VUNESP, e 2 simulados de 50 questões na proporção exata da prova retificada: 10 de Língua Portuguesa, 10 de Matemática, 5 de Relações Étnico-Raciais e Diversidade e 25 de Conhecimentos Pedagógicos e Legislação. Cobre a bibliografia do edital: relações étnico-raciais (Bento, Cavalleiro, Nilma Lino Gomes, Munanga), temática indígena (Funari e Piñón, Krenak, línguas indígenas), alfabetização e letramento (Magda Soares, Emilia Ferreiro), educação matemática, alfabetização científica, BNCC, ODS da UNESCO, avaliação, planejamento, inclusão, EJA e Paulo Freire. Traz Matemática do programa, a legislação educacional comentada e a lei seca vigente (CF arts. 205 a 214, ECA, LDB, Res. CNE/CEB nº 7/2010 e Res. CNE/CP nº 1/2004), com audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 650 páginas, feito pelo Edital nº 4/2026 de Jandira (VUNESP)",
+      "PDF único com 657 páginas, feito pelo Edital nº 4/2026 de Jandira (VUNESP), com a Retificação nº 1",
       "914 questões comentadas de cinco alternativas, no padrão VUNESP",
-      "2 simulados de 45 questões na proporção exata da prova (10 + 10 + 25)",
+      "2 simulados de 50 questões na proporção exata da prova retificada (10 + 10 + 5 + 25)",
       "Bibliografia do edital: Magda Soares, Ferreiro, Munanga, Krenak, Freire e mais",
       "Relações étnico-raciais e temática indígena (Leis 10.639 e 11.645)",
       "BNCC, ODS da UNESCO, alfabetização científica e educação matemática",
@@ -16663,7 +16663,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Professor PEB I da Prefeitura de Jandira?",
-        "a": "R$ 24,90 em pagamento único, com PDF de 650 páginas, 914 questões comentadas de cinco alternativas, 2 simulados de 45 questões, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 24,90 em pagamento único, com PDF de 657 páginas, 914 questões comentadas de cinco alternativas, 2 simulados de 50 questões, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "q": "Quantas vagas há para PEB I em Jandira e qual é o salário?",
@@ -16671,11 +16671,11 @@
       },
       {
         "q": "Qual é o requisito para PEB I em Jandira?",
-        "a": "Ensino superior completo em Licenciatura em Pedagogia, com habilitação para a Educação Infantil e para os anos iniciais do Ensino Fundamental."
+        "a": "Pela Retificação nº 1: Licenciatura plena em Pedagogia com habilitação específica para a Educação Infantil e/ou as séries iniciais do Ensino Fundamental, ou curso Normal Superior."
       },
       {
         "q": "Como é a prova de PEB I de Jandira?",
-        "a": "A prova objetiva tem 45 questões de cinco alternativas e 3 horas de duração: 10 de Língua Portuguesa, 10 de Conhecimentos Pedagógicos e Legislação e 25 de Conhecimentos Específicos. A nota é acertos × 100 ÷ 45, e é habilitado quem faz 50 pontos ou mais (23 acertos). Há também prova de títulos (doutorado e mestrado), enviada por upload."
+        "a": "Pela Retificação nº 1, a prova objetiva tem 50 questões de cinco alternativas e 3 horas de duração: 10 de Língua Portuguesa, 10 de Matemática, 5 de Relações Étnico-Raciais e Diversidade e 25 de Conhecimentos Pedagógicos e Legislação. A nota é acertos × 100 ÷ 50 (cada acerto vale 2 pontos), e é habilitado quem faz 50 pontos ou mais (25 acertos). Há também prova de títulos (doutorado e mestrado), enviada por upload."
       },
       {
         "q": "Quando é a prova de PEB I de Jandira e quanto custa a inscrição?",
@@ -16683,7 +16683,7 @@
       }
     ],
     "seoTitle": "Apostila Jandira 2026 Professor PEB I VUNESP PDF | Trilha Aprova",
-    "seoDescription": "Apostila Prefeitura de Jandira 2026 Professor PEB I (VUNESP) em PDF: bibliografia do edital, 914 questões, 2 simulados de 45, lei seca e audiobook.",
+    "seoDescription": "Apostila Prefeitura de Jandira 2026 Professor PEB I (VUNESP) em PDF, com a Retificação nº 1: 914 questões, 2 simulados de 50, lei seca e audiobook.",
     "storefront": {
       "badge": "JANDIRA 2026 • PROFESSOR PEB I • VUNESP",
       "cover3d": "/assets/capa-jandira-professor-peb-i-2027-completa-3d.webp",
@@ -16693,11 +16693,11 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "650 páginas: Específicos, Pedagógicos, Português e Matemática"
+          "detalhe": "657 páginas: Português, Matemática, Relações Étnico-Raciais e Pedagógicos e Legislação"
         },
         {
           "titulo": "Caderno de Simulados",
-          "detalhe": "2 simulados de 45 + 824 questões comentadas"
+          "detalhe": "2 simulados de 50 + 814 questões comentadas"
         },
         {
           "titulo": "Lei Seca",
@@ -16716,10 +16716,174 @@
         "vagas": 175,
         "taxa": "R$ 115,00",
         "inscricoes": "16/11/2026 a 04/01/2027",
-        "requisito": "Licenciatura em Pedagogia (Educação Infantil e anos iniciais)",
+        "requisito": "Licenciatura plena em Pedagogia (Educação Infantil e/ou séries iniciais) ou Normal Superior",
         "url": "https://www.vunesp.com.br/",
-        "paginas": 650,
+        "paginas": 657,
         "questoes": 914
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
+  "jandira-monitor-educacao-basica-2027": {
+    "slug": "jandira-monitor-educacao-basica-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Monitor de Educação Básica",
+    "examBoard": "VUNESP",
+    "category": "Concursos públicos",
+    "name": "Apostila Prefeitura de Jandira 2026 Monitor de Educação Básica (VUNESP) em PDF + audiobook",
+    "shortName": "Jandira — Monitor de Educação Básica",
+    "edition": "Pós-edital · edição de 10/12/2026 · Edital nº 4/2026 da Prefeitura de Jandira (Fundação VUNESP), com a Retificação nº 1",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos a Monitor de Educação Básica da Prefeitura de Jandira (SP): 200 vagas de nível médio para cuidar e acompanhar as crianças da rede municipal",
+    "currency": "brl",
+    "priceCents": 2890,
+    "stripePriceEnv": "STRIPE_PRICE_JANDIRA_MONITOR_EDUCACAO_BASICA_2027",
+    "description": "Apostila digital para Monitor de Educação Básica da Prefeitura de Jandira (SP), feita pelo Edital nº 4/2026 da Fundação VUNESP, já com a Retificação nº 1, item por item do Anexo II do cargo. PDF único de 629 páginas com 938 questões comentadas de cinco alternativas (A a E), no padrão VUNESP, e 2 simulados de 40 questões na proporção exata da prova retificada: 10 de Língua Portuguesa, 5 de Matemática, 5 de Relações Étnico-Raciais e Diversidade e 20 de Conhecimentos Específicos. Cobre todo o programa: entrada e saída dos alunos, segurança no trânsito e transporte escolar, primeiros socorros, desenvolvimento infantil, disciplina e autonomia, higiene, recreação, alimentação e nutrição, educação inclusiva (Ropoli et al., A Escola Comum Inclusiva), combate ao bullying, relações humanas e ética no serviço público, além da bibliografia de relações étnico-raciais e temática indígena (Munanga, Cavalleiro, Nilma Lino Gomes, Krenak). Traz a legislação educacional comentada e a lei seca vigente (CF arts. 205 a 214 e 227, ECA, LDB, Estatuto da Pessoa com Deficiência, Lei do Bullying e CTB no transporte de escolares), com audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 629 páginas, feito pelo Edital nº 4/2026 de Jandira (VUNESP), com a Retificação nº 1",
+      "938 questões comentadas de cinco alternativas, no padrão VUNESP",
+      "2 simulados de 40 questões na proporção exata da prova retificada (10 + 5 + 5 + 20)",
+      "Rotina e segurança: entrada e saída, transporte escolar e primeiros socorros",
+      "Desenvolvimento infantil, higiene, recreação, alimentação e nutrição",
+      "Educação inclusiva, deficiências e combate ao bullying (Lei 13.185/2015)",
+      "Lei seca vigente: CF, ECA, LDB, Estatuto da Pessoa com Deficiência e CTB",
+      "Audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "jandira-monitor-educacao-basica-2027/images/capa.png",
+      "pdfKey": "jandira-monitor-educacao-basica-2027/docs/apostila-jandira-monitor-educacao-basica-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Jandira_Monitor_Educacao_Basica.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Jandira Monitor de Educação Básica (revisão da véspera)",
+        "key": "jandira-monitor-educacao-basica-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Jandira_Monitor_Educacao_Basica.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso de Monitor de Jandira e Língua Portuguesa",
+          "key": "jandira-monitor-educacao-basica-2027/audio/pt-br-v1/01-o-concurso-e-lingua-portuguesa.mp3",
+          "downloadName": "01-o-concurso-e-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática",
+          "key": "jandira-monitor-educacao-basica-2027/audio/pt-br-v1/02-matematica.mp3",
+          "downloadName": "02-matematica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Relações étnico-raciais, temática indígena e diversidade",
+          "key": "jandira-monitor-educacao-basica-2027/audio/pt-br-v1/03-relacoes-etnico-raciais-e-diversidade.mp3",
+          "downloadName": "03-relacoes-etnico-raciais-e-diversidade.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Rotina, segurança, transporte escolar e primeiros socorros",
+          "key": "jandira-monitor-educacao-basica-2027/audio/pt-br-v1/04-rotina-seguranca-e-primeiros-socorros.mp3",
+          "downloadName": "04-rotina-seguranca-e-primeiros-socorros.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Desenvolvimento, disciplina, higiene, recreação e alimentação",
+          "key": "jandira-monitor-educacao-basica-2027/audio/pt-br-v1/05-desenvolvimento-e-cuidados.mp3",
+          "downloadName": "05-desenvolvimento-e-cuidados.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Educação inclusiva, deficiências e combate ao bullying",
+          "key": "jandira-monitor-educacao-basica-2027/audio/pt-br-v1/06-educacao-inclusiva-e-bullying.mp3",
+          "downloadName": "06-educacao-inclusiva-e-bullying.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Legislação educacional comentada: CF, ECA, LDB e Estatuto da Pessoa com Deficiência",
+          "key": "jandira-monitor-educacao-basica-2027/audio/pt-br-v1/07-legislacao-educacional.mp3",
+          "downloadName": "07-legislacao-educacional.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Trabalho em equipe, relações humanas e ética no serviço público",
+          "key": "jandira-monitor-educacao-basica-2027/audio/pt-br-v1/08-relacoes-humanas-e-etica.mp3",
+          "downloadName": "08-relacoes-humanas-e-etica.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-02-28",
+      "confirmed": false,
+      "source": "Fundação VUNESP, Edital nº 4/2026 da Prefeitura de Jandira (item 7.14 e Anexo IV, cronograma) — inscrições das 10h de 16/11/2026 às 23h59 de 04/01/2027; prova objetiva dos cargos de nível médio prevista para 28/02/2027, à tarde",
+      "sourceUrl": "https://www.vunesp.com.br/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Monitor de Educação Básica da Prefeitura de Jandira?",
+        "a": "R$ 28,90 em pagamento único, com PDF de 629 páginas, 938 questões comentadas de cinco alternativas, 2 simulados de 40 questões, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "q": "Quantas vagas há para Monitor de Educação Básica em Jandira e qual é o salário?",
+        "a": "O Edital nº 4/2026 oferece 200 vagas de Monitor de Educação Básica (190 de ampla concorrência e 10 para pessoas com deficiência), com jornada de 30 horas semanais e remuneração inicial de R$ 1.621,00."
+      },
+      {
+        "q": "Qual é o requisito para Monitor de Educação Básica em Jandira?",
+        "a": "Ensino médio completo."
+      },
+      {
+        "q": "Como é a prova de Monitor de Educação Básica de Jandira?",
+        "a": "Pela Retificação nº 1, a prova objetiva tem 40 questões de cinco alternativas e 3 horas de duração: 10 de Língua Portuguesa, 5 de Matemática, 5 de Relações Étnico-Raciais e Diversidade e 20 de Conhecimentos Específicos. A nota é acertos × 100 ÷ 40, e é habilitado quem faz 50 pontos ou mais (20 acertos). Não há prova de títulos para o cargo."
+      },
+      {
+        "q": "Quando é a prova de Monitor de Jandira e quanto custa a inscrição?",
+        "a": "As inscrições vão das 10h de 16/11/2026 às 23h59 de 04/01/2027, no site da VUNESP, com taxa de R$ 80,00 (boleto pagável até 05/01/2027). A prova objetiva dos cargos de nível médio está prevista para 28/02/2027, no período da tarde."
+      }
+    ],
+    "seoTitle": "Apostila Monitor de Educação Básica Jandira 2026 PDF | Trilha Aprova",
+    "seoDescription": "Apostila Prefeitura de Jandira 2026 Monitor de Educação Básica (VUNESP) em PDF, com a Retificação nº 1: 938 questões, 2 simulados de 40, lei seca e audiobook.",
+    "storefront": {
+      "badge": "JANDIRA 2026 • MONITOR • VUNESP",
+      "cover3d": "/assets/capa-jandira-monitor-educacao-basica-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Jandira: 200 vagas de Monitor de Educação Básica (nível médio, R$ 1.621,00). Programa completo, lei seca e 938 questões",
+      "shortTag": "Jandira · Monitor de Educação Básica",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "629 páginas: Específicos, Português, Matemática e Relações Étnico-Raciais"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 40 + 858 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "CF, ECA, LDB, Estatuto da Pessoa com Deficiência, Lei do Bullying e CTB"
+        }
+      ],
+      "subheadline": "Monitor de Educação Básica · Ensino médio · Banca VUNESP · Prova em 28/02/2027",
+      "comboCovers": [
+        "/assets/capa-jandira-monitor-educacao-basica-2027-simulados-3d.webp",
+        "/assets/capa-jandira-monitor-educacao-basica-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura Municipal de Jandira (SP)",
+        "cargo": "Monitor de Educação Básica",
+        "salario": "R$ 1.621,00 (30h)",
+        "vagas": 200,
+        "taxa": "R$ 80,00",
+        "inscricoes": "16/11/2026 a 04/01/2027",
+        "requisito": "Ensino médio completo",
+        "url": "https://www.vunesp.com.br/",
+        "paginas": 629,
+        "questoes": 938
       },
       "area": "educacao"
     },

@@ -303,8 +303,12 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['angra dos reis', 'guarda civil municipal', 'gcmar', 'gabarito', 'simulado'],
     },
     'jandira-professor-peb-i-2027': {
-        'pages': 650,
+        'pages': 657,
         'topics': ['jandira', 'peb i', 'vunesp', 'magda soares', 'gabarito', 'simulado'],
+    },
+    'jandira-monitor-educacao-basica-2027': {
+        'pages': 629,
+        'topics': ['jandira', 'monitor de educação básica', 'vunesp', 'primeiros socorros', 'gabarito', 'simulado'],
     },
     'sme-sao-joao-de-meriti-professor-ii-2026': {
         'pages': 1742,
