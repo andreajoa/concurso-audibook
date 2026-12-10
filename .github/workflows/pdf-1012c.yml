@@ -1,0 +1,94 @@
+name: PDF 10/12c - TCE-GO (CE-GO art. 27) e PM-SP (ordinal) - portões e PDF na nuvem
+on:
+  push:
+    branches: [claude/pdf-1012c]
+    paths: ['.github/workflows/pdf-1012c.yml']
+permissions:
+  contents: write
+concurrency:
+  group: pdf-1012c
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - slug: tce-go-tecnico-controle-externo-2027
+            pasta: TCE-GO Técnico de Controle Externo
+            minpag: 1150
+            deve: 'Técnico de Controle Externo|A Comissão permanente a que se refere o art. 111, § 1º, diante|subsídios não aprovados, ou de irregularidades'
+            nao: '§ 1º , diante|aprovad os|Revogado pela|Incluído pela|Redação dada|__NQ__|Uma prêmio|Dois lâmpadas|= 1x|(VETADO)'
+          - slug: pm-sp-aluno-soldado-2027
+            pasta: PM-SP Soldado 2027
+            minpag: 800
+            deve: 'Soldado|a que se refere o § 2º, mantida a obrigatoriedade|previstos no § 1º, poderá ser estabelecida'
+            nao: '§ 2º , mantida|§ 1º , poderá|__NQ__|Uma prêmio|Dois lâmpadas|= 1x'
+    env:
+      SLUG: ${{ matrix.slug }}
+      PASTA: ${{ matrix.pasta }}
+      MINPAG: ${{ matrix.minpag }}
+      DEVE: ${{ matrix.deve }}
+      NAO: ${{ matrix.nao }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacotes (apostilas + portões)
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/859516929 > pac.zip
+          test "$(stat -c%s pac.zip)" -eq 9629457
+          python -I -c "import zipfile; zipfile.ZipFile('pac.zip').extractall('w')"
+          ln -s "w/$PASTA/v1" v1 && test -f v1/build_cloud.py
+      - name: Portão de conteúdo
+        run: cd w && python -u _Operação/auditar_conteudo.py "$PASTA"
+      - name: Lei seca contra o texto oficial
+        run: cd w && python -u _Operação/conferir_lei_seca.py "$PASTA" --detalhe
+      - name: Alternativas (a correta não pode ser sempre a mais longa)
+        run: cd w && python -u _Operação/conferir_alternativas.py "$PASTA" --detalhe
+      - name: Montar PDF (Chrome headless)
+        run: cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py
+      - name: Conferir PDF (páginas, letra, textos obrigatórios e proibidos)
+        run: |
+          python - <<'PY'
+          import os, collections
+          import pymupdf as fitz
+          d = fitz.open('v1/apostila.pdf'); n = len(d); print('PAGINAS', n, flush=True)
+          assert n >= int(os.environ['MINPAG']), 'poucas páginas'
+          t = ' '.join(' '.join(p.get_text().split()) for p in d)
+          for s in os.environ['DEVE'].split('|'): assert s in t, ('faltou', s)
+          for s in os.environ['NAO'].split('|'): assert s not in t, ('sobrou', s)
+          c = collections.Counter()
+          for p in list(d)[20:60]:
+              for b in p.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
+          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, 'pt', flush=True)
+          assert corpo >= 10.5, 'letra pequena demais'
+          print('PDF_OK', n, 'páginas', len(t.split()), 'palavras', flush=True)
+          PY
+      - name: Guardar PDF no rascunho
+        run: |
+          cp v1/apostila.pdf pdf_${SLUG}.pdf
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=pdf_${SLUG}-1012-$(date +%H%M%S).pdf" -H 'Content-Type: application/pdf' --input pdf_${SLUG}.pdf --jq .id
+      - name: Enviar PDF ao R2 (privado, com backup do anterior)
+        run: |
+          python - <<'PY'
+          import boto3, os
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          import json; key = json.load(open('products/catalog.json'))[slug]['assets']['pdfKey']; bk = f'docs/backup-1012/{key}'
+          try: s3.head_object(Bucket='apostila', Key=bk); print('backup já existia', bk)
+          except Exception: s3.copy_object(Bucket='apostila', Key=bk, CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', bk)
+          s3.head_object(Bucket='apostila', Key=bk)
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
