@@ -1,11 +1,11 @@
 # Apostila Agente Educativo Aparecida 2026 (Verbena/UFG) — PDF + Audiobook
 
-> Agente Educativo - Aparecida de Goiânia 2026 + audiobook é um material digital de R$ 26,90, em pagamento único, que reúne 652 páginas e 1.512 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para agente educativo (nível médio), secretaria municipal de educação de aparecida de goiânia/go, tendo como referência Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026 e a banca Instituto Verbena/UFG.
+> Agente Educativo - Aparecida de Goiânia 2026 + audiobook é um material digital de R$ 26,90, em pagamento único, que reúne 651 páginas e 1.512 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para agente educativo (nível médio), secretaria municipal de educação de aparecida de goiânia/go, tendo como referência Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026 e a banca Instituto Verbena/UFG.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-agente-educativo-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-agente-educativo-2026.md
 - **Preço:** R$ 26,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 652 páginas e 1.512 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 651 páginas e 1.512 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Agente Educativo (nível médio), Secretaria Municipal de Educação de Aparecida de Goiânia/GO
 - **Concurso / referência:** Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026 · Banca Instituto Verbena/UFG · Pós-edital 01/2026 (consolidado pelo Complementar 01/2026), edição de 15/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 652 páginas
+- PDF único com 651 páginas
 - 1.512 questões comentadas, 4 alternativas como na prova
 - 2 simulados de 40 questões com a distribuição e os pesos do edital
 - Conhecimentos Específicos completos: ética, LDB, ECA, desenvolvimento, rotinas, primeiros socorros e inclusão
