@@ -18,6 +18,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: python -m pip install -q pymupdf boto3
+      - name: Catálogo atual do main
+        run: git fetch -q --depth 1 origin main && git show origin/main:products/catalog.json > products/catalog.json
       - name: Baixar cada PDF do R2 e procurar defeitos
         run: |
           python - <<'PY'
@@ -31,7 +33,8 @@ jobs:
             'concordância': r'\bDois (?:lâmpadas|equipes|pessoas|caixas|torneiras|máquinas|turmas|salas)\b|\bUma (?:prêmio|valor|capital|montante|salário)\b',
             'ordinal solto': r'(?:§|Art\.)\s*\d+\s+[ºª°]\s',
             'parágrafos colados': r'§ \d+º\s+§ (?:\d+º)?',
-            'nota de rodapé de lei': r'\((?:Revogado|Incluído|Redação dada) pel[ao]',
+            'nota de rodapé de lei': r'\((?:Revogado|Incluído|Redação dada) pel[ao]|\bRedação dada pel[ao]\b|\bIncluíd[oa] pel[oa] (?:Lei|Emenda|Decreto|Medida)',
+            'cabeçalho de notas inexistentes': r'fazem parte da compilação oficial',
           }
           rel = {}
           for slug, p in sorted(prods.items()):
