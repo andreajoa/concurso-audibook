@@ -38,7 +38,7 @@ jobs:
           }
           # 10/12: nota de alteração só é defeito quando o PDF NÃO declara que reproduz/mantém as notas oficiais
           DECL = r'notas de altera[çc][ãa]o[^.]{0,120}(?:preservad|presentes nos próprios textos)|Reprodução dos textos oficiais atualizados|notas de emenda fazem parte da compilação oficial'
-          ACEITA = r'Redação dada pela EC nº\s*141/2026'   # nota explicativa nossa da jornada (EC 141/2026, conferida em 03/12)
+          ACEITA = r'Redação\s+dada\s+pela\s+EC\s+n[º°o]\s*141/2026'   # nota explicativa nossa da jornada (EC 141/2026, conferida em 03/12)
           rel = {}
           for slug, p in sorted(prods.items()):
               key = (p.get('assets') or {}).get('pdfKey')
