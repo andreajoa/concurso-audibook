@@ -1,4 +1,4 @@
-name: Jandira Monitor (novo) e PEB I (Retificação nº 1) - capas, amostra e páginas do site na nuvem
+name: Jandira Monitor (novo) e PEB I (Retificação nº 1) - capas, amostra e páginas do site na nuvem (2ª rodada)
 on:
   push:
     branches: [claude/jandira-monitor-site]
