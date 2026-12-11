@@ -1,4 +1,5 @@
 name: AGED-MA Técnico de Fiscalização Agropecuária - capas, amostra e páginas do site na nuvem
+# 2ª rodada: meta description com 159 caracteres
 on:
   push:
     branches: [claude/aged-tec-site]
