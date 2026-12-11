@@ -1,4 +1,5 @@
 name: AGED-MA Auxiliar de Fiscalização Agropecuária - capas, amostra e páginas do site na nuvem
+# 2ª rodada: title de 70 caracteres
 on:
   push:
     branches: [claude/aged-site]
