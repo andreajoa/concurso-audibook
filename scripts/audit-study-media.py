@@ -499,6 +499,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 2360,
         'topics': ['detran-ma', 'código de trânsito', 'gabarito', 'simulado', 'contran', 'lei nº 14.133'],
     },
+    'aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027': {
+        'pages': 1525,
+        'topics': ['aged-ma', 'fiscalização agropecuária', 'fcc', 'defesa sanitária', 'gabarito', 'simulado'],
+    },
     'detran-ma-assistente-de-transito-2027': {
         'pages': 1984,
         'topics': ['detran-ma', 'código de trânsito', 'gabarito', 'simulado', 'lei nº 13.709'],

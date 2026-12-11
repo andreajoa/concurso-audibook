@@ -2487,6 +2487,172 @@
       "downsell": []
     }
   },
+  "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027": {
+    "slug": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público Unificado do Estado do Maranhão — Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), Edital nº 02/2026 (FCC), cargo 36: Auxiliar de Fiscalização Agropecuária",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila AGED-MA 2027 Auxiliar de Fiscalização Agropecuária · Concurso Unificado MA (FCC) + audiobook",
+    "shortName": "AGED-MA Auxiliar de Fiscalização Agropecuária — Concurso Unificado MA",
+    "edition": "Pós-edital · edição de 11/12/2026 · Edital nº 02/2026 (FCC), publicado em 01/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Auxiliar de Fiscalização Agropecuária da Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), cargo 36 do Concurso Unificado MA, com certificado de conclusão do ensino médio",
+    "currency": "brl",
+    "priceCents": 4290,
+    "stripePriceEnv": "STRIPE_PRICE_AGED_MA_AUXILIAR_FISCALIZACAO_AGROPECUARIA_2027",
+    "description": "Apostila digital para Auxiliar de Fiscalização Agropecuária (cargo 36) da AGED-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 1.525 páginas com 1.973 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Gestão Ambiental (Política Nacional do Meio Ambiente, avaliação de impactos, EIA/RIMA, audiência pública, licenciamento pelas Resoluções CONAMA, pela LC nº 140/2011 e pela Lei Geral do Licenciamento, Lei nº 15.190/2025, e compensação ambiental); Noções de Direito Administrativo (princípios, organização administrativa, órgãos, poderes, poder de polícia, atos, serviços públicos e delegação e controle); Estatuto dos Servidores do Maranhão (Lei nº 6.107/1994, em texto vigente); Defesa Sanitária Animal (Lei nº 7.386/1999, Decreto nº 30.608/2014, trânsito animal com GTA pela IN MAPA nº 9/2021 e e-GTS pela Portaria AGED nº 2.182/2025, biossegurança, bem-estar animal e educação sanitária); Defesa Sanitária Vegetal (Lei nº 8.182/2004, Decreto nº 22.806/2006 e Permissão de Trânsito de Vegetais pela IN MAPA nº 28/2016); e Noções de Arquivologia, correspondência e gestão de documentos. Inclui o caderno de lei seca com as 8 normas do Anexo V em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.525 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 36",
+      "1.973 questões comentadas com cinco alternativas, no estilo FCC",
+      "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
+      "Defesa sanitária animal: Lei nº 7.386/1999, Decreto nº 30.608/2014, GTA e e-GTS",
+      "Defesa sanitária vegetal: Lei nº 8.182/2004, Decreto nº 22.806/2006 e PTV (IN MAPA nº 28/2016)",
+      "Gestão ambiental e licenciamento, com a Lei Geral do Licenciamento (Lei nº 15.190/2025)",
+      "Estatuto dos Servidores do Maranhão (Lei nº 6.107/1994) em texto vigente",
+      "Noções de Direito Administrativo, Arquivologia e correspondência oficial",
+      "Geografia e História do Maranhão e Noções de Informática",
+      "Lei seca das 8 normas do Anexo V e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/images/capa.png",
+      "pdfKey": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/docs/apostila-aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_AGED_MA_Auxiliar_de_Fiscalizacao_Agropecuaria.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - AGED-MA Auxiliar de Fiscalização Agropecuária",
+        "key": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_AGED_MA_Auxiliar_de_Fiscalizacao_Agropecuaria.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da FCC e a Geografia e a História do Maranhão",
+          "key": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/audio/pt-br-v1/01-a-prova-e-o-maranhao.mp3",
+          "downloadName": "01-a-prova-e-o-maranhao.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Língua Portuguesa, Matemática e Raciocínio Lógico e Noções de Informática",
+          "key": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3",
+          "downloadName": "02-portugues-matematica-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Gestão ambiental, avaliação de impactos e licenciamento ambiental",
+          "key": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/audio/pt-br-v1/03-gestao-ambiental-e-licenciamento.mp3",
+          "downloadName": "03-gestao-ambiental-e-licenciamento.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Noções de Direito Administrativo",
+          "key": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/audio/pt-br-v1/04-direito-administrativo.mp3",
+          "downloadName": "04-direito-administrativo.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Estatuto dos Servidores Públicos Civis do Maranhão (Lei nº 6.107/1994)",
+          "key": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/audio/pt-br-v1/05-estatuto-dos-servidores-do-maranhao.mp3",
+          "downloadName": "05-estatuto-dos-servidores-do-maranhao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Defesa sanitária animal, trânsito animal (GTA e e-GTS), biossegurança e bem-estar",
+          "key": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/audio/pt-br-v1/06-defesa-sanitaria-animal.mp3",
+          "downloadName": "06-defesa-sanitaria-animal.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Defesa sanitária vegetal e Permissão de Trânsito de Vegetais (PTV)",
+          "key": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/audio/pt-br-v1/07-defesa-sanitaria-vegetal.mp3",
+          "downloadName": "07-defesa-sanitaria-vegetal.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Noções de arquivologia, correspondência oficial e gestão de documentos",
+          "key": "aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/audio/pt-br-v1/08-arquivologia-e-correspondencia.mp3",
+          "downloadName": "08-arquivologia-e-correspondencia.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": false,
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Auxiliar de Fiscalização Agropecuária da AGED-MA?",
+        "a": "R$ 42,90 em pagamento único, com PDF de 1.525 páginas, 1.973 questões comentadas, 2 simulados de 50 questões, lei seca das normas do Anexo V e audiobook em 8 capítulos + resumo."
+      },
+      {
+        "q": "O que cai na prova de Auxiliar de Fiscalização Agropecuária da AGED-MA?",
+        "a": "Pelo Edital nº 02/2026 (FCC), cargo 36: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: Gestão Ambiental e licenciamento, Noções de Direito Administrativo, Estatuto dos Servidores do Maranhão (Lei nº 6.107/1994), defesa sanitária animal e trânsito animal, defesa sanitária vegetal e PTV, e Noções de Arquivologia e correspondência. O cargo não tem redação."
+      },
+      {
+        "q": "Quantas vagas há para Auxiliar de Fiscalização Agropecuária na AGED-MA e qual é o salário?",
+        "a": "São 37 vagas (26 de ampla concorrência, 4 para pessoas com deficiência e 7 para candidatos negros). O vencimento inicial é de R$ 2.132,33 para 40 horas semanais, mais as gratificações previstas no Anexo VI do edital. O requisito é o certificado de conclusão do ensino médio."
+      },
+      {
+        "q": "Quando é a prova da AGED-MA no Concurso Unificado do Maranhão?",
+        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração."
+      },
+      {
+        "q": "Onde comprar a apostila da AGED-MA em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ],
+    "seoTitle": "Apostila AGED-MA Auxiliar de Fiscalização Agropecuária PDF | Trilha Aprova",
+    "seoDescription": "Apostila AGED-MA 2027 Auxiliar de Fiscalização Agropecuária em PDF (FCC, Unificado MA): defesa animal e vegetal, GTA, PTV, 1.973 questões e audiobook.",
+    "storefront": {
+      "badge": "CONCURSO UNIFICADO MA • AGED-MA • AUXILIAR DE FISCALIZAÇÃO AGROPECUÁRIA • FCC",
+      "cover3d": "/assets/capa-aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "AGED-MA: 37 vagas para Auxiliar de Fiscalização Agropecuária, nível médio. Defesa sanitária animal e vegetal, GTA, e-GTS, PTV, gestão ambiental, Estatuto 6.107 e 1.973 questões no estilo FCC",
+      "shortTag": "AGED-MA · Auxiliar de Fiscalização Agropecuária",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.525 páginas: Gerais + todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 1.873 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca do Anexo V",
+          "detalhe": "8 normas da defesa agropecuária e o Estatuto em texto vigente"
+        }
+      ],
+      "subheadline": "Auxiliar de Fiscalização Agropecuária · Cargo 36 · Banca FCC · Prova prevista para 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027-simulados-3d.webp",
+        "/assets/capa-aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA)",
+        "cargo": "Auxiliar de Fiscalização Agropecuária",
+        "salario": "R$ 2.132,33 (40h) + gratificações do Anexo VI",
+        "vagas": "37",
+        "taxa": "R$ 60,00",
+        "inscricoes": "05/01/2027 a 04/02/2027",
+        "requisito": "Certificado de conclusão do ensino médio",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 1525,
+        "questoes": 1973
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "detran-sp-agente-de-transito-2026": {
     "slug": "detran-sp-agente-de-transito-2026",
     "active": false,
