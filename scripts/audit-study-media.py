@@ -499,6 +499,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 2360,
         'topics': ['detran-ma', 'código de trânsito', 'gabarito', 'simulado', 'contran', 'lei nº 14.133'],
     },
+    'sema-ma-tecnico-ambiental-2027': {
+        'pages': 1742,
+        'topics': ['sema-ma', 'técnico ambiental', 'fcc', 'licenciamento', 'gabarito', 'simulado', 'lei seca'],
+    },
     'aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027': {
         'pages': 1631,
         'topics': ['aged-ma', 'fiscalização agropecuária', 'fcc', 'agrotóxicos', 'gabarito', 'simulado'],
