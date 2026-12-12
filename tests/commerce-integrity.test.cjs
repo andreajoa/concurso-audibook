@@ -7,15 +7,15 @@ const {createCheckout}=require('../lib/checkout-hosted');
 process.env.STRIPE_SECRET_KEY='test-only-not-a-real-key';
 process.env.R2_ACCESS_KEY_ID='test-only';process.env.R2_SECRET_ACCESS_KEY='test-only';
 const originalFetch=global.fetch;
-test('each product owns exactly its PDF, cover, summary and eight chapter files (simulados: PDF and cover)',async()=>{
+test('each product owns exactly its PDF, cover, summary and chapter files (8 or more; simulados: PDF and cover)',async()=>{
   const allKeys=new Set();
   for(const product of Object.values(catalog)){
     validateProductAssets(product);
     const signed=await signedProductAssets(product);
-    // caderno de simulados avulso é só PDF (sem áudio); as apostilas têm resumo + 8 capítulos
+    // caderno de simulados avulso é só PDF (sem áudio); as apostilas têm resumo + 8 ou mais capítulos
     if(product.kind==='simulados'){assert.equal(signed.tracks.length,0);}
     else if(product.kind==='curso'){assert.equal(signed.tracks.length,1+product.assets.chapters.length);assert.ok(signed.tracks.length>=9);assert.equal(signed.tracks[0].id,'summary');}
-    else{assert.equal(signed.tracks.length,9);assert.equal(signed.tracks[0].id,'summary');}
+    else{assert.equal(signed.tracks.length,1+product.assets.chapters.length);assert.ok(signed.tracks.length>=9);assert.equal(signed.tracks[0].id,'summary');}
     for(const url of [signed.pdf,signed.cover,...signed.tracks.map(t=>t.streamUrl)]){
       const path=decodeURIComponent(new URL(url).pathname);assert.ok(path.includes('/'+product.slug+'/'));
       assert.ok(!allKeys.has(path));allKeys.add(path);
@@ -25,6 +25,8 @@ test('each product owns exactly its PDF, cover, summary and eight chapter files 
   assert.throws(()=>validateProductAssets(mixed),/purchased product/);
   const curso=structuredClone(catalog['curso-redacao-concursos-2026']);curso.assets.chapters[3].key=catalog['redacao-nivel-fundamental-2026'].assets.chapters[0].key;
   assert.throws(()=>validateProductAssets(curso),/purchased product/);
+  const curta=structuredClone(catalog['redacao-nivel-fundamental-2026']);curta.assets.chapters.pop();
+  assert.throws(()=>validateProductAssets(curta),/purchased product/);
 });
 test('checkout creates and delivery validates the selected product, site and payment',async()=>{
   try{

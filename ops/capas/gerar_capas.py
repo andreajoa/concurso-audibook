@@ -174,7 +174,7 @@ SPEC = {
    simulados=['simulado diagnóstico de 60 questões', 'simulados finais em cada apostila', 'fichas de controle para imprimir'],
    terceiro=('PLANO DE ESTUDOS', ['planos de 30, 60 e 90 dias', 'ciclo de estudos e revisões 24h, 7d, 30d', 'técnicas com base científica e reta final'])),
  'tce-go-tecnico-controle-externo-2027': dict(sim_t1='SIMULADOS', sigla='TCE-GO', cobre='TRIBUNAL DE CONTAS DO ESTADO DE GOIÁS • 2026/2027', ed='EDITAL Nº 01/2026 • FCC', lomb=['TCE-GO', 'TÉCNICO', 'FCC • 2027'],
-   completa=('TCE-GO', 'CONTROLE EXTERNO', ['Fundação Carlos Chagas • 1.233 páginas • 2.010 questões comentadas', 'Português • Matemática e RLM • Legislação do TCE-GO e de Goiás', 'Controle Externo • AFO e LRF • Contabilidade Pública • Administração']),
+   completa=('TCE-GO', 'CONTROLE EXTERNO', ['Fundação Carlos Chagas • 2.106 páginas • 2.010 questões comentadas', 'Português • Matemática e RLM • Legislação do TCE-GO e de Goiás', 'Controle Externo • AFO e LRF • Contabilidade Pública • Administração']),
    simulados=['2 simulados de 70 questões • 5 alternativas • formato FCC', '25 gerais (peso 1) + 45 específicas (peso 2)', 'gabarito comentado questão a questão'],
    terceiro=('LEGISLAÇÃO', ['Constituição de Goiás e Lei Orgânica do TCE-GO (16.168/2007)', 'Regimento Interno • Lei 15.122/2005 • Estatuto (Lei 20.756/2020)', 'Leis estaduais 13.800/2001 e 18.025/2013, texto vigente'])),
  'ifg-assistente-administracao-2027': dict(sim_t1='SIMULADOS', sigla='IFG', cobre='INSTITUTO FEDERAL DE GOIÁS • 2026/2027', ed='EDITAL Nº 001/2026 • INSTITUTO AOCP', lomb=['IFG', 'ASSISTENTE', 'AOCP • 2027'],
