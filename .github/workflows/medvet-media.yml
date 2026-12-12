@@ -1,5 +1,5 @@
 name: AGED-MA Médico Veterinário + PDFs corrigidos (AGED Técnico, GCM Campinas, PC-PE ×3, Polícia Penal PE) - portões, PDF e audiobook Faber na nuvem
-# 2ª rodada: pacote com os roteiros do audiobook (o portão de leitura precisa deles); só os 7 PDFs
+# 3ª rodada: só o PDF do AGED Técnico (Módulo 0 enxugado: página 9 tinha 1 linha da tabela)
 on:
   push:
     branches: [claude/medvet-media]
@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: medvet-media-2
+  group: medvet-media-3
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -22,13 +22,7 @@ jobs:
       max-parallel: 7
       matrix:
         include:
-          - {SLUG: aged-ma-medico-veterinario-2027, PASTA: 'AGED-MA Médico Veterinário 2027', MINPAG: 1200, DEVE: 'AGED-MA|Médico Veterinário|Gabarito comentado — Simulado 2|Decreto nº 9.013|Portaria SDA/MAPA nº 365|Revisão rápida do Módulo 10', NAO: 'SEMA-MA|Técnico Ambiental|Técnico de Fiscalização Agropecuária|TCE-GO|Detran|Cebraspe|VUNESP|Vunesp|__NQ__|(Revogad|(Acrescentad|(VETADO|(NR)|Redação dada|REDAÇÃO DADA'}
           - {SLUG: aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027, PASTA: 'AGED-MA Técnico de Fiscalização Agropecuária 2027', MINPAG: 1600, DEVE: 'AGED-MA|Técnico de Fiscalização Agropecuária|Gabarito comentado — Simulado 2|14 de julho de 2020', NAO: 'TCE-GO|Detran|Cebraspe|VUNESP|__NQ__|(VETADO|Redação dada|REDAÇÃO DADA|9 de julho de 2020|raio de até 12 km'}
-          - {SLUG: guarda-municipal-campinas-2026, PASTA: 'GCM Campinas Guarda Municipal 2027', MINPAG: 1390, DEVE: 'Gabarito comentado', NAO: '__NQ__|(VETADO|Redação dada|REDAÇÃO DADA'}
-          - {SLUG: pc-pe-escrivao-de-policia-2026, PASTA: 'PC-PE Escrivão de Polícia 2027', MINPAG: 1580, DEVE: 'Gabarito comentado', NAO: '__NQ__|(VETADO|Redação dada|REDAÇÃO DADA'}
-          - {SLUG: pc-pe-delegado-de-policia-2026, PASTA: 'PC-PE Delegado de Polícia 2027', MINPAG: 1740, DEVE: 'Gabarito comentado', NAO: '__NQ__|(VETADO|Redação dada|REDAÇÃO DADA'}
-          - {SLUG: pc-pe-agente-de-policia-2026, PASTA: 'PC-PE Agente de Polícia 2027', MINPAG: 1630, DEVE: 'Gabarito comentado', NAO: '__NQ__|(VETADO|Redação dada|REDAÇÃO DADA'}
-          - {SLUG: policia-penal-pe-2026, PASTA: 'Polícia Penal PE 2027', MINPAG: 1750, DEVE: 'Gabarito comentado', NAO: '__NQ__|(VETADO|Redação dada|REDAÇÃO DADA'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -41,9 +35,9 @@ jobs:
       - run: python -m pip install -q pymupdf boto3
       - name: Baixar pacotes (apostila + portões)
         run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/869728279 > ap.zip
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/869741037 > ap.zip
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/869715132 > portoes.zip
-          test "$(stat -c%s ap.zip)" -eq 36838583 && test "$(stat -c%s portoes.zip)" -eq 13004016
+          test "$(stat -c%s ap.zip)" -eq 4132036 && test "$(stat -c%s portoes.zip)" -eq 13004016
           # os zips saem do Mac com nomes em NFD ("Te´cnico"); normalizar para NFC (2ª rodada, 11/12/2026)
           python -I -c "import zipfile, unicodedata as u; fx = lambda m: u.normalize('NFC', m.filename if m.flag_bits & 0x800 else m.filename.encode('cp437').decode('utf-8')); [[(setattr(m, 'filename', fx(m)), zf.extract(m, 'w')) for m in zf.infolist()] for zf in map(zipfile.ZipFile, ('portoes.zip', 'ap.zip'))]"
           ls w
