@@ -1,26 +1,26 @@
 # Apostila AGED-MA Técnico de Fiscalização Agropecuária — Concurso Unificado MA (FCC) — PDF + Audiobook
 
-> Apostila AGED-MA 2027 Técnico de Fiscalização Agropecuária · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 45,90, em pagamento único, que reúne 1.631 páginas e 1.839 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para técnico de fiscalização agropecuária da agência estadual de defesa agropecuária do maranhão (aged-ma), cargo 35 do concurso unificado ma, com curso de nível médio profissionalizante em agropecuária e agronegócios, tendo como referência Concurso Público Unificado do Estado do Maranhão — Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), Edital nº 02/2026 (FCC), cargo 35: Técnico de Fiscalização Agropecuária e a banca FCC (Fundação Carlos Chagas).
+> Apostila AGED-MA 2027 Técnico de Fiscalização Agropecuária · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 45,90, em pagamento único, que reúne 1.629 páginas e 1.840 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para técnico de fiscalização agropecuária da agência estadual de defesa agropecuária do maranhão (aged-ma), cargo 35 do concurso unificado ma, com curso de nível médio profissionalizante em agropecuária e agronegócios, tendo como referência Concurso Público Unificado do Estado do Maranhão — Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), Edital nº 02/2026 (FCC), cargo 35: Técnico de Fiscalização Agropecuária e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027.md
 - **Preço:** R$ 45,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.631 páginas e 1.839 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.629 páginas e 1.840 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Técnico de Fiscalização Agropecuária da Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), cargo 35 do Concurso Unificado MA, com curso de nível médio profissionalizante em Agropecuária e Agronegócios
 - **Concurso / referência:** Concurso Público Unificado do Estado do Maranhão — Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), Edital nº 02/2026 (FCC), cargo 35: Técnico de Fiscalização Agropecuária · Banca FCC (Fundação Carlos Chagas) · Pós-edital · edição de 11/12/2026 · Edital nº 02/2026 (FCC), publicado em 01/12/2026
 - **Autoria editorial:** Trilha Aprova
 - **Entrega e garantia:** Acesso digital imediato em todo o Brasil · 7 dias de arrependimento (CDC art. 49)
 
 ## O que está incluído no combo
-1. **Caderno de Simulados** — 2 simulados de 50 + 1.739 questões comentadas
-2. **Apostila Completa** — 1.631 páginas: Gerais + todos os Específicos
+1. **Caderno de Simulados** — 2 simulados de 50 + 1.740 questões comentadas
+2. **Apostila Completa** — 1.629 páginas: Gerais + todos os Específicos
 3. **Lei Seca do Anexo V** — 33 normas de defesa agropecuária e agrotóxicos em texto vigente
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.631 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 35
-- 1.839 questões comentadas com cinco alternativas, no estilo FCC
+- PDF único com 1.629 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 35
+- 1.840 questões comentadas com cinco alternativas, no estilo FCC
 - 2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2
 - Defesa sanitária animal: GTA, e-GTS, PNEFA, PNCEBT, raiva, peste suína e inspeção de POA (SIE/MA)
 - Defesa sanitária vegetal: PTV, CFO/CFOC, cancro cítrico, HLB, moscas-das-frutas, Sigatoka e sementes e mudas
@@ -44,7 +44,7 @@
 | Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
 | --- | --- | --- |
 | Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.839 questões comentadas | Frequentemente traz apenas gabarito simples |
+| Prática comentada | 1.840 questões comentadas | Frequentemente traz apenas gabarito simples |
 | Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
 | Preço e acesso | R$ 45,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
 | Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
@@ -69,7 +69,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Técnico de Fiscalização Agropecuária da AGED-MA?
-R$ 45,90 em pagamento único, com PDF de 1.631 páginas, 1.839 questões comentadas (incluindo 2 simulados de 50 questões), lei seca das normas do Anexo V e audiobook em 8 capítulos + resumo.
+R$ 45,90 em pagamento único, com PDF de 1.629 páginas, 1.840 questões comentadas (incluindo 2 simulados de 50 questões), lei seca das normas do Anexo V e audiobook em 8 capítulos + resumo.
 
 ### O que cai na prova de Técnico de Fiscalização Agropecuária da AGED-MA?
 Pelo Edital nº 02/2026 (FCC), cargo 35: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: fundamentos de agropecuária, produção vegetal, produção animal e Manual da GTA, defesa e fiscalização agropecuária (animal e vegetal, com agrotóxicos e aviação agrícola), extensão rural, agroecologia e agricultura familiar. O cargo não tem redação.
