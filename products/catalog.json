@@ -2818,6 +2818,171 @@
       "downsell": []
     }
   },
+  "sema-ma-tecnico-ambiental-2027": {
+    "slug": "sema-ma-tecnico-ambiental-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado de Meio Ambiente e Recursos Naturais do Maranhão (SEMA-MA), Edital nº 02/2026 (FCC), cargo 39: Técnico Ambiental",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEMA-MA 2027 Técnico Ambiental · Concurso Unificado MA (FCC) + audiobook",
+    "shortName": "SEMA-MA Técnico Ambiental — Concurso Unificado MA",
+    "edition": "Pós-edital · edição de 12/12/2026 · Edital nº 02/2026 (FCC), publicado em 01/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Técnico Ambiental da Secretaria de Estado de Meio Ambiente e Recursos Naturais do Maranhão (SEMA-MA), cargo 39 do Concurso Unificado MA, com curso de nível médio profissionalizante em Contabilidade, Química, Saneamento, Agrimensura e Agropecuária ou Laboratório",
+    "currency": "brl",
+    "priceCents": 3890,
+    "stripePriceEnv": "STRIPE_PRICE_SEMA_MA_TECNICO_AMBIENTAL_2027",
+    "description": "Apostila digital para Técnico Ambiental (cargo 39) da SEMA-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 1.742 páginas com 1.902 questões comentadas de múltipla escolha (A a E, no estilo da FCC), incluindo 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: gestão ambiental, Política Nacional do Meio Ambiente, Sisnama e Lei Complementar nº 140/2011, licenciamento pela Lei Geral do Licenciamento Ambiental (Lei nº 15.190/2025) e pela Resolução Conama nº 237/1997, impactos e medidas mitigadoras, fiscalização (Lei nº 9.605/1998 e Decreto nº 6.514/2008) e audiência pública; ecologia, ecossistemas, ciclos biogeoquímicos, dinâmica das populações, SNUC (Lei nº 9.985/2000) e Código Florestal (Lei nº 12.651/2012); recursos hídricos, bacias hidrográficas, Lei nº 9.433/1997, Resolução Conama nº 357/2005, parâmetros e IQA; saneamento, Lei nº 11.445/2007, efluentes pela Resolução Conama nº 430/2011, drenagem, resíduos sólidos e PNRS (Lei nº 12.305/2010); poluição atmosférica, Resolução Conama nº 506/2024, Lei nº 14.850/2024, Pronar e poluição sonora; uso sustentável da água e da energia, fontes renováveis, A3P e ODS; e estudos e monitoramento ambiental (AIA, EIA/Rima, coleta e preservação de amostras, formulários, georreferenciamento e segurança em campo). Inclui o caderno de lei seca com 20 normas ambientais em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.742 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 39",
+      "1.902 questões comentadas com cinco alternativas, no estilo FCC",
+      "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
+      "Licenciamento pela Lei nº 15.190/2025 e Conama nº 237/1997, fiscalização pela Lei nº 9.605/1998 e Decreto nº 6.514/2008",
+      "Recursos hídricos: Lei nº 9.433/1997, classes da Conama nº 357/2005, parâmetros e IQA",
+      "Saneamento, efluentes (Conama nº 430/2011) e resíduos sólidos (PNRS)",
+      "Qualidade do ar: Conama nº 506/2024, Lei nº 14.850/2024, Pronar e ruído",
+      "Estudos e monitoramento: EIA/Rima, amostragem, preservação de amostras e georreferenciamento",
+      "Lei seca de 20 normas ambientais e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "sema-ma-tecnico-ambiental-2027/images/capa.png",
+      "pdfKey": "sema-ma-tecnico-ambiental-2027/docs/apostila-sema-ma-tecnico-ambiental-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEMA_MA_Tecnico_Ambiental.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEMA-MA Técnico Ambiental",
+        "key": "sema-ma-tecnico-ambiental-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEMA_MA_Tecnico_Ambiental.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da FCC e a Geografia e a História do Maranhão",
+          "key": "sema-ma-tecnico-ambiental-2027/audio/pt-br-v1/01-a-prova-e-o-maranhao.mp3",
+          "downloadName": "01-a-prova-e-o-maranhao.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Língua Portuguesa, Matemática e Raciocínio Lógico e Noções de Informática",
+          "key": "sema-ma-tecnico-ambiental-2027/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3",
+          "downloadName": "02-portugues-matematica-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Gestão ambiental, licenciamento e fiscalização",
+          "key": "sema-ma-tecnico-ambiental-2027/audio/pt-br-v1/03-gestao-licenciamento-e-fiscalizacao.mp3",
+          "downloadName": "03-gestao-licenciamento-e-fiscalizacao.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Ecologia e conservação: SNUC e Código Florestal",
+          "key": "sema-ma-tecnico-ambiental-2027/audio/pt-br-v1/04-ecologia-e-conservacao.mp3",
+          "downloadName": "04-ecologia-e-conservacao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Recursos hídricos e qualidade da água",
+          "key": "sema-ma-tecnico-ambiental-2027/audio/pt-br-v1/05-recursos-hidricos.mp3",
+          "downloadName": "05-recursos-hidricos.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Saneamento ambiental e resíduos sólidos",
+          "key": "sema-ma-tecnico-ambiental-2027/audio/pt-br-v1/06-saneamento-ambiental.mp3",
+          "downloadName": "06-saneamento-ambiental.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Poluição e controle ambiental e uso sustentável dos recursos naturais",
+          "key": "sema-ma-tecnico-ambiental-2027/audio/pt-br-v1/07-poluicao-e-uso-sustentavel.mp3",
+          "downloadName": "07-poluicao-e-uso-sustentavel.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Estudos e monitoramento ambiental, amostragem e georreferenciamento",
+          "key": "sema-ma-tecnico-ambiental-2027/audio/pt-br-v1/08-estudos-e-monitoramento.mp3",
+          "downloadName": "08-estudos-e-monitoramento.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": false,
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Técnico Ambiental da SEMA-MA?",
+        "a": "R$ 38,90 em pagamento único, com PDF de 1.742 páginas, 1.902 questões comentadas (incluindo 2 simulados de 50 questões), lei seca das normas ambientais do Anexo V e audiobook em 8 capítulos + resumo."
+      },
+      {
+        "q": "O que cai na prova de Técnico Ambiental da SEMA-MA?",
+        "a": "Pelo Edital nº 02/2026 (FCC), cargo 39: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: gestão ambiental, ecologia e conservação, recursos hídricos, saneamento ambiental, poluição e controle ambiental, uso sustentável dos recursos naturais e estudos e monitoramento ambiental. O cargo não tem redação."
+      },
+      {
+        "q": "Quantas vagas há para Técnico Ambiental na SEMA-MA e qual é o salário?",
+        "a": "São 35 vagas (24 de ampla concorrência, 4 para pessoas com deficiência e 7 para candidatos negros). O vencimento inicial é de R$ 3.160,70 para 40 horas semanais. O requisito é curso de nível médio profissionalizante em Contabilidade, Química, Saneamento, Agrimensura e Agropecuária ou Laboratório."
+      },
+      {
+        "q": "Quando é a prova da SEMA-MA no Concurso Unificado do Maranhão?",
+        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração."
+      },
+      {
+        "q": "Onde comprar a apostila de Técnico Ambiental da SEMA-MA em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ],
+    "seoTitle": "Apostila SEMA-MA Técnico Ambiental 2027 (FCC) | Trilha Aprova",
+    "seoDescription": "Apostila SEMA-MA 2027 Técnico Ambiental em PDF (FCC, Unificado MA): licenciamento, recursos hídricos, saneamento, ar, 1.902 questões e áudio.",
+    "storefront": {
+      "badge": "CONCURSO UNIFICADO MA • SEMA-MA • TÉCNICO AMBIENTAL • FCC",
+      "cover3d": "/assets/capa-sema-ma-tecnico-ambiental-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEMA-MA: 35 vagas para Técnico Ambiental. Licenciamento, fiscalização, água, saneamento, qualidade do ar, monitoramento e 1.902 questões no estilo FCC",
+      "shortTag": "SEMA-MA · Técnico Ambiental",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.742 páginas: Gerais + todos os Específicos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 1.802 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca Ambiental",
+          "detalhe": "20 normas ambientais em texto vigente"
+        }
+      ],
+      "subheadline": "Técnico Ambiental · Cargo 39 · Banca FCC · Prova prevista para 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-sema-ma-tecnico-ambiental-2027-simulados-3d.webp",
+        "/assets/capa-sema-ma-tecnico-ambiental-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Meio Ambiente e Recursos Naturais do Maranhão (SEMA-MA)",
+        "cargo": "Técnico Ambiental",
+        "salario": "R$ 3.160,70 (40h)",
+        "vagas": "35",
+        "taxa": "R$ 60,00",
+        "inscricoes": "05/01/2027 a 04/02/2027",
+        "requisito": "Nível médio profissionalizante em Contabilidade, Química, Saneamento, Agrimensura e Agropecuária ou Laboratório",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 1742,
+        "questoes": 1902
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "detran-sp-agente-de-transito-2026": {
     "slug": "detran-sp-agente-de-transito-2026",
     "active": false,
