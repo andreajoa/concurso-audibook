@@ -1,4 +1,5 @@
 name: AGED-MA Médico Veterinário + PDFs corrigidos (AGED Técnico, GCM Campinas, PC-PE ×3, Polícia Penal PE) - portões, PDF e audiobook Faber na nuvem
+# 2ª rodada: pacote com os roteiros do audiobook (o portão de leitura precisa deles); só os 7 PDFs
 on:
   push:
     branches: [claude/medvet-media]
@@ -6,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: medvet-media-1
+  group: medvet-media-2
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -40,9 +41,9 @@ jobs:
       - run: python -m pip install -q pymupdf boto3
       - name: Baixar pacotes (apostila + portões)
         run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/869714947 > ap.zip
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/869728279 > ap.zip
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/869715132 > portoes.zip
-          test "$(stat -c%s ap.zip)" -eq 35388870 && test "$(stat -c%s portoes.zip)" -eq 13004016
+          test "$(stat -c%s ap.zip)" -eq 36838583 && test "$(stat -c%s portoes.zip)" -eq 13004016
           # os zips saem do Mac com nomes em NFD ("Te´cnico"); normalizar para NFC (2ª rodada, 11/12/2026)
           python -I -c "import zipfile, unicodedata as u; fx = lambda m: u.normalize('NFC', m.filename if m.flag_bits & 0x800 else m.filename.encode('cp437').decode('utf-8')); [[(setattr(m, 'filename', fx(m)), zf.extract(m, 'w')) for m in zf.infolist()] for zf in map(zipfile.ZipFile, ('portoes.zip', 'ap.zip'))]"
           ls w
@@ -105,6 +106,7 @@ jobs:
           h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
           PY
   tts:
+    if: false  # 12 faixas no run 48965941052
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
