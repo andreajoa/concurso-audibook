@@ -562,7 +562,7 @@ def main():
             elif product.get('kind') == 'curso':  # curso em aulas: resumo + pelo menos 8 aulas
                 require(len(tracks) >= 9, f'{slug}: expected summary and at least eight lessons')
             else:
-                require(len(tracks) == 9, f'{slug}: expected summary and eight chapters')
+                require(len(tracks) >= 9, f'{slug}: expected summary and at least eight chapters')  # TCE-GO Técnico: 9 capítulos (11/12/2026)
             require(len({t['key'] for t in tracks}) == len(tracks), f'{slug}: repeated audio keys')
             pdf = work / 'source.pdf'
             s3.download_file(bucket, assets['pdfKey'], str(pdf))
