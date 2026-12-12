@@ -34,8 +34,8 @@ SUMMARY_KEY = "autores-ibam-2026/audio/resumo.mp3"
 MANIFEST_KEY = "autores-ibam-2026/audiobook-manifest-pt-br-v2.json"
 AUDIO_PREFIX = "autores-ibam-2026/audio/pt-br-v2"
 
-VOICE_NAME = "pt_BR-cadu-medium"
-VOICE_BASE = "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/cadu/medium"
+VOICE_NAME = "pt_BR-faber-medium"
+VOICE_BASE = "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium"
 VOICE_MODEL_URL = f"{VOICE_BASE}/{VOICE_NAME}.onnx?download=true"
 VOICE_CONFIG_URL = f"{VOICE_BASE}/{VOICE_NAME}.onnx.json?download=true"
 
