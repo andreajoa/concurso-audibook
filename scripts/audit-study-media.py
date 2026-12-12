@@ -503,6 +503,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1742,
         'topics': ['sema-ma', 'técnico ambiental', 'fcc', 'licenciamento', 'gabarito', 'simulado', 'lei seca'],
     },
+    'aged-ma-medico-veterinario-2027': {
+        'pages': 1928,
+        'topics': ['aged-ma', 'médico veterinário', 'fcc', 'riispoa', 'brucelose', 'gabarito', 'simulado'],
+    },
     'aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027': {
         'pages': 1631,
         'topics': ['aged-ma', 'fiscalização agropecuária', 'fcc', 'agrotóxicos', 'gabarito', 'simulado'],
