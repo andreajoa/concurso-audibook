@@ -503,6 +503,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1742,
         'topics': ['sema-ma', 'técnico ambiental', 'fcc', 'licenciamento', 'gabarito', 'simulado', 'lei seca'],
     },
+    'fase-ma-especialista-socioeducativo-psicologia-2027': {
+        'pages': 1586,
+        'topics': ['fase-ma', 'psicologia', 'fcc', 'sinase', 'gabarito', 'simulado', 'lei seca'],
+    },
     'aged-ma-medico-veterinario-2027': {
         'pages': 1928,
         'topics': ['aged-ma', 'médico veterinário', 'fcc', 'riispoa', 'brucelose', 'gabarito', 'simulado'],
