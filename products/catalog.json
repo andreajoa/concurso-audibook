@@ -2818,6 +2818,171 @@
       "downsell": []
     }
   },
+  "aged-ma-medico-veterinario-2027": {
+    "slug": "aged-ma-medico-veterinario-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público Unificado do Estado do Maranhão — Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), Edital nº 02/2026 (FCC), cargo 1: Fiscal Estadual Agropecuário – Médico Veterinário",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila AGED-MA 2027 Fiscal Estadual Agropecuário Médico Veterinário · Concurso Unificado MA (FCC) + audiobook",
+    "shortName": "AGED-MA Médico Veterinário — Concurso Unificado MA",
+    "edition": "Pós-edital · edição de 12/12/2026 · Edital nº 02/2026 (FCC), publicado em 01/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Fiscal Estadual Agropecuário – Médico Veterinário da Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), cargo 1 do Concurso Unificado MA, com graduação em Medicina Veterinária",
+    "currency": "brl",
+    "priceCents": 4590,
+    "stripePriceEnv": "STRIPE_PRICE_AGED_MA_MEDICO_VETERINARIO_2027",
+    "description": "Apostila digital para Fiscal Estadual Agropecuário – Médico Veterinário (cargo 1) da AGED-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 1.928 páginas com 2.024 questões comentadas de múltipla escolha (A a E, no estilo da FCC), incluindo 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: defesa sanitária animal (Lei estadual nº 7.386/1999 e Decreto nº 30.608/2014), Sistema Nacional de Informação Zoossanitária e doenças de notificação obrigatória (IN nº 50/2013), trânsito animal, biossegurança, bem-estar, Saúde Única e autocontrole (Lei nº 14.515/2022); programas sanitários e fichas técnicas das doenças: febre aftosa (PNEFA), brucelose e tuberculose (PNCEBT), raiva dos herbívoros e EEB, sanidade dos equídeos (anemia infecciosa e mormo), das aves (Newcastle e influenza aviária), dos suínos, das abelhas e dos animais aquáticos; inspeção de produtos de origem animal pelas Leis nº 1.283/1950 e 7.889/1989, pelo RIISPOA (Decreto nº 9.013/2017), pelo SIE/MA (Lei nº 8.761/2008), pelo selo Arte (Decreto nº 11.099/2022) e pelas boas práticas de fabricação (Portaria nº 368/1997); abate humanitário (Portaria SDA nº 365/2021), inspeção ante mortem e post mortem, julgamentos e tratamentos condicionais, e tecnologia de carnes, pescado, ovos, leite e mel; e saúde pública: doenças transmitidas por alimentos, zoonoses, resíduos e contaminantes (PNCRC) e manejo de resíduos de origem animal. Inclui o curso de redação no modelo FCC, o caderno de lei seca com 21 normas em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.928 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 1",
+      "2.024 questões comentadas com cinco alternativas, no estilo FCC",
+      "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
+      "Defesa sanitária animal: Lei nº 7.386/1999, Decreto nº 30.608/2014, IN nº 50/2013 e Lei nº 14.515/2022",
+      "Programas sanitários com fichas técnicas: PNEFA, PNCEBT, raiva, EEB, PNSE, PNSA, suínos, abelhas e aquáticos",
+      "Inspeção de produtos de origem animal: RIISPOA (Decreto nº 9.013/2017), SIE/MA e selo Arte",
+      "Abate humanitário (Portaria nº 365/2021), ante e post mortem e tecnologia de carnes, pescado, ovos, leite e mel",
+      "Saúde pública: surtos alimentares, zoonoses, resíduos e contaminantes (PNCRC)",
+      "Redação no modelo FCC, lei seca de 21 normas e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "aged-ma-medico-veterinario-2027/images/capa.png",
+      "pdfKey": "aged-ma-medico-veterinario-2027/docs/apostila-aged-ma-medico-veterinario-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_AGED_MA_Medico_Veterinario.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - AGED-MA Médico Veterinário",
+        "key": "aged-ma-medico-veterinario-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_AGED_MA_Medico_Veterinario.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da FCC e a Geografia e a História do Maranhão",
+          "key": "aged-ma-medico-veterinario-2027/audio/pt-br-v1/01-a-prova-e-o-maranhao.mp3",
+          "downloadName": "01-a-prova-e-o-maranhao.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Língua Portuguesa, Matemática e Raciocínio Lógico e Noções de Informática",
+          "key": "aged-ma-medico-veterinario-2027/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3",
+          "downloadName": "02-portugues-matematica-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Defesa sanitária animal, vigilância, trânsito, biossegurança, bem-estar e Saúde Única",
+          "key": "aged-ma-medico-veterinario-2027/audio/pt-br-v1/03-defesa-sanitaria-animal.mp3",
+          "downloadName": "03-defesa-sanitaria-animal.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Programas sanitários: febre aftosa, brucelose e tuberculose, raiva e EEB",
+          "key": "aged-ma-medico-veterinario-2027/audio/pt-br-v1/04-programas-sanitarios-herbivoros.mp3",
+          "downloadName": "04-programas-sanitarios-herbivoros.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Programas sanitários: equídeos, aves, suínos, abelhas e animais aquáticos",
+          "key": "aged-ma-medico-veterinario-2027/audio/pt-br-v1/05-programas-sanitarios-equideos-aves-e-outros.mp3",
+          "downloadName": "05-programas-sanitarios-equideos-aves-e-outros.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Inspeção de produtos de origem animal: RIISPOA, registro, carimbos e penalidades",
+          "key": "aged-ma-medico-veterinario-2027/audio/pt-br-v1/06-inspecao-de-produtos-de-origem-animal.mp3",
+          "downloadName": "06-inspecao-de-produtos-de-origem-animal.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Abate humanitário, ante e post mortem e tecnologia de carnes, pescado, ovos, leite e mel",
+          "key": "aged-ma-medico-veterinario-2027/audio/pt-br-v1/07-abate-e-tecnologia-de-produtos.mp3",
+          "downloadName": "07-abate-e-tecnologia-de-produtos.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Saúde pública veterinária, resíduos e contaminantes e a redação da FCC",
+          "key": "aged-ma-medico-veterinario-2027/audio/pt-br-v1/08-saude-publica-e-redacao.mp3",
+          "downloadName": "08-saude-publica-e-redacao.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": false,
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Médico Veterinário da AGED-MA?",
+        "a": "R$ 45,90 em pagamento único, com PDF de 1.928 páginas, 2.024 questões comentadas (incluindo 2 simulados de 50 questões), curso de redação no modelo FCC, lei seca das normas do Anexo V e audiobook em 8 capítulos + resumo."
+      },
+      {
+        "q": "O que cai na prova de Fiscal Estadual Agropecuário – Médico Veterinário da AGED-MA?",
+        "a": "Pelo Edital nº 02/2026 (FCC), cargo 1: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: defesa sanitária animal, programas sanitários nacionais e fichas técnicas das doenças, inspeção de produtos de origem animal, abate e tecnologia de produtos, e saúde pública, resíduos e contaminantes. Há ainda uma redação (prova discursiva) e prova de títulos."
+      },
+      {
+        "q": "Quantas vagas há para Médico Veterinário na AGED-MA e qual é o salário?",
+        "a": "São 32 vagas (23 de ampla concorrência, 3 para pessoas com deficiência e 6 para candidatos negros), mais cadastro de reserva. O vencimento inicial é de R$ 5.794,62 para 40 horas semanais, mais gratificações. O requisito é graduação em Medicina Veterinária."
+      },
+      {
+        "q": "Quando é a prova de Médico Veterinário da AGED-MA no Concurso Unificado do Maranhão?",
+        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+      },
+      {
+        "q": "Onde comprar a apostila de Médico Veterinário da AGED-MA em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ],
+    "seoTitle": "Apostila AGED-MA Médico Veterinário 2027 (FCC) | Trilha Aprova",
+    "seoDescription": "Apostila AGED-MA 2027 Médico Veterinário em PDF (FCC, Unificado MA): defesa sanitária, RIISPOA, abate, programas, 2.024 questões e áudio.",
+    "storefront": {
+      "badge": "CONCURSO UNIFICADO MA • AGED-MA • MÉDICO VETERINÁRIO • FCC",
+      "cover3d": "/assets/capa-aged-ma-medico-veterinario-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "AGED-MA: 32 vagas para Médico Veterinário. Defesa sanitária, programas sanitários, inspeção de produtos de origem animal, abate, saúde pública e 2.024 questões no estilo FCC",
+      "shortTag": "AGED-MA · Médico Veterinário",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.928 páginas: Gerais, Específicos e redação"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 1.924 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca Veterinária",
+          "detalhe": "21 normas em texto vigente, RIISPOA completo"
+        }
+      ],
+      "subheadline": "Fiscal Estadual Agropecuário · Médico Veterinário · Cargo 1 · Banca FCC · Prova prevista para 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-aged-ma-medico-veterinario-2027-simulados-3d.webp",
+        "/assets/capa-aged-ma-medico-veterinario-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA)",
+        "cargo": "Fiscal Estadual Agropecuário – Médico Veterinário",
+        "salario": "R$ 5.794,62 (40h)",
+        "vagas": "32",
+        "taxa": "R$ 120,00",
+        "inscricoes": "05/01/2027 a 04/02/2027",
+        "requisito": "Graduação em Medicina Veterinária",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 1928,
+        "questoes": 2024
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "sema-ma-tecnico-ambiental-2027": {
     "slug": "sema-ma-tecnico-ambiental-2027",
     "active": true,
