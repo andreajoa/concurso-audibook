@@ -1,0 +1,194 @@
+name: AGED-MA Médico Veterinário + PDFs corrigidos (AGED Técnico, GCM Campinas, PC-PE ×3, Polícia Penal PE) - portões, PDF e audiobook Faber na nuvem
+on:
+  push:
+    branches: [claude/medvet-media]
+    paths: ['.github/workflows/medvet-media.yml']
+permissions:
+  contents: write
+concurrency:
+  group: medvet-media-1
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        include:
+          - {SLUG: aged-ma-medico-veterinario-2027, PASTA: 'AGED-MA Médico Veterinário 2027', MINPAG: 1200, DEVE: 'AGED-MA|Médico Veterinário|Gabarito comentado — Simulado 2|Decreto nº 9.013|Portaria SDA/MAPA nº 365|Revisão rápida do Módulo 10', NAO: 'SEMA-MA|Técnico Ambiental|Técnico de Fiscalização Agropecuária|TCE-GO|Detran|Cebraspe|VUNESP|Vunesp|__NQ__|(Revogad|(Acrescentad|(VETADO|(NR)|Redação dada|REDAÇÃO DADA'}
+          - {SLUG: aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027, PASTA: 'AGED-MA Técnico de Fiscalização Agropecuária 2027', MINPAG: 1600, DEVE: 'AGED-MA|Técnico de Fiscalização Agropecuária|Gabarito comentado — Simulado 2|14 de julho de 2020', NAO: 'TCE-GO|Detran|Cebraspe|VUNESP|__NQ__|(VETADO|Redação dada|REDAÇÃO DADA|9 de julho de 2020|raio de até 12 km'}
+          - {SLUG: guarda-municipal-campinas-2026, PASTA: 'GCM Campinas Guarda Municipal 2027', MINPAG: 1390, DEVE: 'Gabarito comentado', NAO: '__NQ__|(VETADO|Redação dada|REDAÇÃO DADA'}
+          - {SLUG: pc-pe-escrivao-de-policia-2026, PASTA: 'PC-PE Escrivão de Polícia 2027', MINPAG: 1580, DEVE: 'Gabarito comentado', NAO: '__NQ__|(VETADO|Redação dada|REDAÇÃO DADA'}
+          - {SLUG: pc-pe-delegado-de-policia-2026, PASTA: 'PC-PE Delegado de Polícia 2027', MINPAG: 1740, DEVE: 'Gabarito comentado', NAO: '__NQ__|(VETADO|Redação dada|REDAÇÃO DADA'}
+          - {SLUG: pc-pe-agente-de-policia-2026, PASTA: 'PC-PE Agente de Polícia 2027', MINPAG: 1630, DEVE: 'Gabarito comentado', NAO: '__NQ__|(VETADO|Redação dada|REDAÇÃO DADA'}
+          - {SLUG: policia-penal-pe-2026, PASTA: 'Polícia Penal PE 2027', MINPAG: 1750, DEVE: 'Gabarito comentado', NAO: '__NQ__|(VETADO|Redação dada|REDAÇÃO DADA'}
+    env:
+      SLUG: ${{ matrix.SLUG }}
+      PASTA: ${{ matrix.PASTA }}
+      MINPAG: ${{ matrix.MINPAG }}
+      DEVE: ${{ matrix.DEVE }}
+      NAO: ${{ matrix.NAO }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacotes (apostila + portões)
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/869714947 > ap.zip
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/869715132 > portoes.zip
+          test "$(stat -c%s ap.zip)" -eq 35388870 && test "$(stat -c%s portoes.zip)" -eq 13004016
+          # os zips saem do Mac com nomes em NFD ("Te´cnico"); normalizar para NFC (2ª rodada, 11/12/2026)
+          python -I -c "import zipfile, unicodedata as u; fx = lambda m: u.normalize('NFC', m.filename if m.flag_bits & 0x800 else m.filename.encode('cp437').decode('utf-8')); [[(setattr(m, 'filename', fx(m)), zf.extract(m, 'w')) for m in zf.infolist()] for zf in map(zipfile.ZipFile, ('portoes.zip', 'ap.zip'))]"
+          ls w
+          ln -s "w/$PASTA/v1" v1 && test -f v1/build_cloud.py
+      - name: Portão de conteúdo
+        run: cd w && python -u _Operação/auditar_conteudo.py "$PASTA"
+      - name: Alternativas (a correta não pode ser sempre a mais longa)
+        run: cd w && python -u _Operação/conferir_alternativas.py "$PASTA" --detalhe
+      - name: Lei seca contra o texto oficial
+        run: cd w && python -u _Operação/conferir_lei_seca.py "$PASTA"
+      - name: Leitura do roteiro do audiobook
+        run: cd w && python -u _Operação/auditar_leitura.py "$PASTA"
+      - name: Montar PDF (Chrome headless)
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || {
+          python - <<'PY'
+          import pymupdf as fitz
+          d = fitz.open('apostila.pdf')
+          for i, p in enumerate(d):
+              t = p.get_text().split()
+              if len(t) < 40:
+                  for j in range(max(0, i - 1), min(len(d), i + 2)):
+                      print('=== PAGINA', j + 1, len(d[j].get_text().split()), 'palavras:', ' '.join(d[j].get_text().split())[:1500], flush=True)
+          PY
+          exit 1; }
+      - name: Conferir PDF (páginas, letra, textos obrigatórios e proibidos)
+        run: |
+          python - <<'PY'
+          import os, collections
+          import pymupdf as fitz
+          d = fitz.open('v1/apostila.pdf'); n = len(d); print('PAGINAS', n, flush=True)
+          assert n >= int(os.environ['MINPAG']), 'poucas páginas'
+          t = ' '.join(' '.join(p.get_text().split()) for p in d)
+          for s in os.environ['DEVE'].split('|'): assert s in t, ('faltou', s)
+          for s in os.environ['NAO'].split('|'): assert s not in t, ('sobrou', s)
+          print('CAPA', ' '.join(d[0].get_text().split())[:600], flush=True)
+          print('PAG2', ' '.join(d[1].get_text().split())[:300], flush=True)
+          c = collections.Counter()
+          for p in list(d)[20:60]:
+              for b in p.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
+          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, 'pt', flush=True)
+          assert corpo >= 10.5, 'letra pequena demais'
+          print('PDF_OK', os.environ['SLUG'], n, 'páginas', len(t.split()), 'palavras', flush=True)
+          PY
+      - name: Guardar PDF no rascunho
+        run: |
+          cp v1/apostila.pdf pdf_${SLUG}.pdf
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=pdf_${SLUG}-$(date +%H%M%S).pdf" -H 'Content-Type: application/pdf' --input pdf_${SLUG}.pdf --jq .id
+      - name: Enviar PDF ao R2 (privado)
+        run: |
+          python - <<'PY'
+          import boto3, os
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = f'{slug}/docs/apostila-{slug}.pdf'
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        include:
+          - {dir: mv, nome: 01-a-prova-e-o-maranhao, palavras: 4104}
+          - {dir: mv, nome: 02-portugues-matematica-e-informatica, palavras: 25251}
+          - {dir: mv, nome: 03-defesa-sanitaria-animal, palavras: 9434}
+          - {dir: mv, nome: 04-programas-sanitarios-herbivoros, palavras: 6530}
+          - {dir: mv, nome: 05-programas-sanitarios-equideos-aves-e-outros, palavras: 5000}
+          - {dir: mv, nome: 06-inspecao-de-produtos-de-origem-animal, palavras: 3580}
+          - {dir: mv, nome: 07-abate-e-tecnologia-de-produtos, palavras: 3975}
+          - {dir: mv, nome: 08-saude-publica-e-redacao, palavras: 12005}
+          - {dir: mv, nome: resumo, palavras: 2413}
+          - {dir: tec, nome: 01-a-prova-e-o-maranhao, palavras: 3994}
+          - {dir: tec, nome: 06-defesa-sanitaria-animal, palavras: 10091}
+          - {dir: tec, nome: resumo, palavras: 5888}
+    env:
+      N: ${{ matrix.nome }}
+      D: ${{ matrix.dir }}
+      PALAVRAS: ${{ matrix.palavras }}
+      SLUG: ${{ matrix.dir == 'mv' && 'aged-ma-medico-veterinario-2027' || 'aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027' }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3
+      - name: Voz aprovada e roteiro
+        run: |
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx "$B/pt_BR-faber-medium.onnx"
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
+          python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
+          sha256sum v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/869715247 > t.zip
+          test "$(stat -c%s t.zip)" -eq 219640 && unzip -q t.zip && mkdir -p tts && cp "$D/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+          python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None
+          for txt, pausa in partes:
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+          w.close()
+          PY
+          for f in b/*.txt; do i=$(basename $f .txt); timeout 900 python s.py $f b/$i.wav || { echo "FALHOU $i: $(head -c 400 $f)"; exit 1; }; done
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
