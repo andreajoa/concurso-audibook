@@ -1,7 +1,7 @@
 name: FASE-MA Direito - capas, amostra e páginas do site (2.462 páginas)
 on:
   push:
-    branches: [claude/fasess-site]
+    branches: [claude/fasedir-site]
     paths: ['.github/workflows/fasedir-site.yml']
 permissions:
   contents: write
@@ -69,4 +69,4 @@ jobs:
           git add -A public content products
           git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
           git commit -q -m "FASE-MA Direito: capas 3D, imagem social, amostra e páginas do site (build-seo)"
-          git push -q origin HEAD:claude/fasess-site
+          git push -q origin HEAD:claude/fasedir-site
