@@ -31,3 +31,8 @@ test('cidade vem dos cabeçalhos da borda, sem IP, e a lista não repete',()=>{
  assert.equal(somarLocal('Goiânia/GO','Goiânia/GO'),null);
  assert.equal(somarLocal('Goiânia/GO','Anápolis/GO'),'Goiânia/GO; Anápolis/GO');
 });
+
+test('checkout de teste da auditoria pré-live não aparece no painel',()=>{
+ const data=commercialData([row('1'),row('9',{payment_status:'unpaid',status:'expired',customer_email:'auditoria@concursotrilhaaprova.online'}),row('10',{payment_status:'unpaid',status:'expired',customer_email:null,customer_details:{email:'Auditoria@ConcursoTrilhaAprova.online'}})],[],false);
+ assert.equal(data.checkout_count,1); assert.equal(data.expired,0); assert.equal(data.rows.length,1);
+});
