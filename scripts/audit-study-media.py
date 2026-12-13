@@ -503,6 +503,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1742,
         'topics': ['sema-ma', 'técnico ambiental', 'fcc', 'licenciamento', 'gabarito', 'simulado', 'lei seca'],
     },
+    'fase-ma-especialista-socioeducativo-enfermagem-2027': {
+        'pages': 1795,
+        'topics': ['fase-ma', 'enfermagem', 'fcc', 'sinase', 'gabarito', 'simulado', 'lei seca'],
+    },
     'fase-ma-especialista-socioeducativo-direito-2027': {
         'pages': 2462,
         'topics': ['fase-ma', 'direito', 'fcc', 'sinase', 'gabarito', 'simulado', 'lei seca'],
