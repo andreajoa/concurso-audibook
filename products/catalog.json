@@ -3314,6 +3314,172 @@
       "downsell": []
     }
   },
+  "fase-ma-especialista-socioeducativo-direito-2027": {
+    "slug": "fase-ma-especialista-socioeducativo-direito-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 25: Especialista Socioeducativo – Direito",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila FASE-MA 2027 Especialista Socioeducativo Direito · Concurso Unificado MA (FCC) + audiobook",
+    "shortName": "FASE-MA Direito — Concurso Unificado MA",
+    "edition": "Pós-edital · edição de 12/12/2026 · Edital nº 02/2026 (FCC), publicado em 01/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Especialista Socioeducativo – Direito da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 25 do Concurso Unificado MA, com graduação em Direito",
+    "currency": "brl",
+    "priceCents": 5590,
+    "stripePriceEnv": "STRIPE_PRICE_FASE_MA_ESPECIALISTA_SOCIOEDUCATIVO_DIREITO_2027",
+    "description": "Apostila digital para Especialista Socioeducativo – Direito (cargo 25) da FASE-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.462 páginas com 2.448 questões comentadas de múltipla escolha (A a E, no estilo da FCC), incluindo 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: doutrina da proteção integral e Sistema de Garantia de Direitos (Resolução CONANDA nº 113/2006); ECA (Lei nº 8.069/1990) — direitos fundamentais, política e entidades de atendimento, medidas de proteção, ato infracional, medidas socioeducativas, apuração, crimes e infrações administrativas, com as súmulas do STJ e as Regras de Beijing, Riad e Havana; Lei nº 13.431/2017 (escuta especializada e depoimento especial); SINASE (Lei nº 12.594/2012), PIA, Resoluções CONANDA nº 119/2006, 160/2013 e 252/2024, Central de Vagas (Resolução CNJ nº 367/2021) e HC nº 143.988, Lei de Tortura (nº 9.455/1997) e Lei nº 12.847/2013, e a Lei estadual nº 12.900/2026 (FASE-MA); Direito Constitucional — aplicabilidade das normas, controle de constitucionalidade, direitos e garantias, organização do Estado, Administração Pública e servidores, Poderes, processo legislativo, Judiciário, funções essenciais à Justiça, ordem social (arts. 226 a 230) e a Constituição do Estado do Maranhão; Direito Administrativo — princípios, LINDB, poderes e abuso de autoridade (Lei nº 13.869/2019), organização administrativa, atos, processo administrativo (Lei nº 11.781/2000 e Lei maranhense nº 8.959/2009), controle, improbidade (Lei nº 8.429/1992 com a Lei nº 14.230/2021), licitações e contratos (Lei nº 14.133/2021), convênios, consórcios, concessões e PPP, agentes públicos, Estatuto dos Servidores Públicos Civis do Maranhão (Lei nº 6.107/1994), responsabilidade do Estado e bens públicos; Direito Civil e Processual Civil — pessoas, bens, negócios jurídicos, prescrição, posse, propriedade, responsabilidade civil, CPC (competência, tutela provisória, procedimento comum, provas, sentença, cumprimento, execução, recursos e ação rescisória), mandado de segurança, ação civil pública, ação popular, Juizados Especiais Cíveis, Criminais e da Fazenda Pública e a Fazenda Pública em juízo (remessa necessária, precatórios e RPV, Leis nº 8.437/1992 e 9.494/1997). Inclui o curso de redação no modelo FCC, o caderno de lei seca com 25 normas em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.462 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 25",
+      "2.448 questões comentadas com cinco alternativas, no estilo FCC",
+      "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
+      "ECA comentado, Lei nº 13.431/2017, SINASE, PIA e Resoluções CONANDA nº 113, 119, 160 e 252",
+      "Central de Vagas (CNJ nº 367/2021), HC nº 143.988, tortura e a Lei estadual nº 12.900/2026 (FASE-MA)",
+      "Direito Constitucional com a Constituição do Estado do Maranhão",
+      "Direito Administrativo: improbidade, Lei nº 14.133/2021, concessões, PPP, consórcios, abuso de autoridade e processo administrativo",
+      "Estatuto dos Servidores Públicos Civis do Maranhão (Lei nº 6.107/1994)",
+      "Direito Civil e Processo Civil: CPC, mandado de segurança, ação civil pública, ação popular, Juizados e Fazenda Pública em juízo",
+      "Redação no modelo FCC, lei seca de 25 normas e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "fase-ma-especialista-socioeducativo-direito-2027/images/capa.png",
+      "pdfKey": "fase-ma-especialista-socioeducativo-direito-2027/docs/apostila-fase-ma-especialista-socioeducativo-direito-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_FASE_MA_Direito.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - FASE-MA Direito",
+        "key": "fase-ma-especialista-socioeducativo-direito-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_FASE_MA_Direito.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da FCC e a Geografia e a História do Maranhão",
+          "key": "fase-ma-especialista-socioeducativo-direito-2027/audio/pt-br-v1/01-a-prova-e-o-maranhao.mp3",
+          "downloadName": "01-a-prova-e-o-maranhao.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Língua Portuguesa, Matemática e Raciocínio Lógico e Noções de Informática",
+          "key": "fase-ma-especialista-socioeducativo-direito-2027/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3",
+          "downloadName": "02-portugues-matematica-e-informatica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Proteção integral, Sistema de Garantia de Direitos, o ECA e a Lei nº 13.431/2017",
+          "key": "fase-ma-especialista-socioeducativo-direito-2027/audio/pt-br-v1/03-protecao-integral-e-eca.mp3",
+          "downloadName": "03-protecao-integral-e-eca.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Ato infracional, medidas socioeducativas e apuração",
+          "key": "fase-ma-especialista-socioeducativo-direito-2027/audio/pt-br-v1/04-ato-infracional-e-medidas-socioeducativas.mp3",
+          "downloadName": "04-ato-infracional-e-medidas-socioeducativas.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "SINASE, resoluções do CONANDA, Central de Vagas, tortura e a FASE-MA",
+          "key": "fase-ma-especialista-socioeducativo-direito-2027/audio/pt-br-v1/05-sinase-e-seguranca-socioeducativa.mp3",
+          "downloadName": "05-sinase-e-seguranca-socioeducativa.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Direito Constitucional e a Constituição do Maranhão",
+          "key": "fase-ma-especialista-socioeducativo-direito-2027/audio/pt-br-v1/06-direito-constitucional.mp3",
+          "downloadName": "06-direito-constitucional.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Direito Administrativo, processo administrativo, improbidade, licitações e o Estatuto do servidor do Maranhão",
+          "key": "fase-ma-especialista-socioeducativo-direito-2027/audio/pt-br-v1/07-direito-administrativo.mp3",
+          "downloadName": "07-direito-administrativo.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Direito Civil, Processo Civil, Fazenda Pública em juízo, Juizados, ações coletivas e a redação da FCC",
+          "key": "fase-ma-especialista-socioeducativo-direito-2027/audio/pt-br-v1/08-direito-civil-processo-civil-e-redacao.mp3",
+          "downloadName": "08-direito-civil-processo-civil-e-redacao.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": false,
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quanto custa a apostila de Direito da FASE-MA?",
+        "a": "R$ 55,90 em pagamento único, com PDF de 2.462 páginas, 2.448 questões comentadas (incluindo 2 simulados de 50 questões), curso de redação no modelo FCC, lei seca das 25 normas do Anexo V e audiobook em 8 capítulos + resumo."
+      },
+      {
+        "q": "O que cai na prova de Especialista Socioeducativo – Direito da FASE-MA?",
+        "a": "Pelo Edital nº 02/2026 (FCC), cargo 25: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: ECA, Lei nº 13.431/2017, SINASE e resoluções do CONANDA e do CNJ, Lei de Tortura, Lei estadual nº 12.900/2026, Direito Constitucional com a Constituição do Maranhão, Direito Administrativo com o Estatuto dos servidores (Lei nº 6.107/1994) e Direito Civil e Processual Civil, com Juizados e Fazenda Pública em juízo. Há ainda uma redação dissertativo-argumentativa."
+      },
+      {
+        "q": "Quantas vagas há para Direito na FASE-MA e qual é o salário?",
+        "a": "São 15 vagas (10 de ampla concorrência, 2 para pessoas com deficiência e 3 para candidatos negros), mais cadastro de reserva. O vencimento inicial é de R$ 4.787,58 para 30 horas semanais, mais o adicional de qualificação. O requisito é graduação em Direito; o edital não exige inscrição na OAB para este cargo."
+      },
+      {
+        "q": "Quando é a prova de Direito da FASE-MA no Concurso Unificado do Maranhão?",
+        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+      },
+      {
+        "q": "Onde comprar a apostila de Direito da FASE-MA em PDF?",
+        "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+      }
+    ],
+    "seoTitle": "Apostila FASE-MA Direito 2027 (FCC) | Trilha Aprova",
+    "seoDescription": "Apostila FASE-MA 2027 Direito em PDF (FCC): ECA, SINASE, Constitucional, Administrativo, Processo Civil, 2.448 questões e áudio.",
+    "storefront": {
+      "badge": "CONCURSO UNIFICADO MA • FASE-MA • DIREITO • FCC",
+      "cover3d": "/assets/capa-fase-ma-especialista-socioeducativo-direito-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "FASE-MA: 15 vagas para Direito. ECA, SINASE, Constitucional, Administrativo, Processo Civil e 2.448 questões no estilo FCC",
+      "shortTag": "FASE-MA · Direito",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "2.462 páginas: Gerais, Específicos e redação"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 50 + 2.348 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca Socioeducativa e Jurídica",
+          "detalhe": "25 normas: ECA, SINASE, Estatuto MA, Juizados, MS, ACP"
+        }
+      ],
+      "subheadline": "Especialista Socioeducativo · Direito · Cargo 25 · Banca FCC · Prova prevista para 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-fase-ma-especialista-socioeducativo-direito-2027-simulados-3d.webp",
+        "/assets/capa-fase-ma-especialista-socioeducativo-direito-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA)",
+        "cargo": "Especialista Socioeducativo – Direito",
+        "salario": "R$ 4.787,58 (30h)",
+        "vagas": "15",
+        "taxa": "R$ 120,00",
+        "inscricoes": "05/01/2027 a 04/02/2027",
+        "requisito": "Graduação em Direito (sem exigência de OAB)",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 2462,
+        "questoes": 2448
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "sema-ma-tecnico-ambiental-2027": {
     "slug": "sema-ma-tecnico-ambiental-2027",
     "active": true,
