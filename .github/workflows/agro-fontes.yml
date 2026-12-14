@@ -16,7 +16,7 @@ jobs:
       - name: Baixar e extrair
         run: |
           mkdir out && cd out
-          baixa() { for i in 1 2 3; do curl -sSL --http1.1 --max-time 90 -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/120" -o "$1.pdf" "$2" && file "$1.pdf" | grep -q PDF && break; sleep 5; done; file "$1.pdf"; pdftotext -layout "$1.pdf" "$1.txt"; pdftotext "$1.pdf" "$1_raw.txt"; wc -w "$1.txt"; }
+          baixa() { for i in 1 2 3; do curl -sSL --http1.1 --max-time 90 -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/120" -o "$1.pdf" "$2" && file "$1.pdf" | grep -q PDF && break; sleep 5; done; file "$1.pdf"; pdftotext -layout "$1.pdf" "$1.txt" || true; pdftotext "$1.pdf" "$1_raw.txt" || true; wc -w "$1.txt" || true; }
           baixa in38_2018 "https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/sanidade-vegetal/arquivos-prevencao/INSTRUONORMATIVAN38DE1DEOUTUBRODE2018.pdf"
           baixa in38_2018_alt "https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/sanidade-vegetal/copy2_of_IN382018esuasalteraes.pdf"
           baixa p1291_2025 "https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/sanidade-vegetal/planos-de-contingencia-pragas-ausentes/PORTARIASDA_MAPAN1.291DE22DEMAIODE2025PORTARIASDA_MAPAN1.291DE22DEMAIODE2025DOUImprensaNacional.pdf"
