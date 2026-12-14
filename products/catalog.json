@@ -2983,6 +2983,177 @@
       "downsell": []
     }
   },
+ "aged-ma-engenheiro-florestal-2027": {
+  "slug": "aged-ma-engenheiro-florestal-2027",
+  "active": true,
+  "brand": "Trilha Aprova",
+  "contest": "Concurso Público Unificado do Estado do Maranhão — Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), Edital nº 02/2026 (FCC), cargo 3: Fiscal Estadual Agropecuário – Engenheiro Florestal",
+  "examBoard": "FCC (Fundação Carlos Chagas)",
+  "category": "Concursos públicos",
+  "name": "Apostila AGED-MA 2027 Fiscal Estadual Agropecuário Engenheiro Florestal · Concurso Unificado MA (FCC) + audiobook",
+  "shortName": "AGED-MA Engenheiro Florestal — Concurso Unificado MA",
+  "edition": "Pós-edital · edição de 14/12/2026 · Edital nº 02/2026 (FCC), publicado em 01/12/2026",
+  "author": "Trilha Aprova",
+  "audience": "Fiscal Estadual Agropecuário – Engenheiro Florestal da Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), cargo 3 do Concurso Unificado MA, com graduação em Engenharia Florestal",
+  "currency": "brl",
+  "priceCents": 4590,
+  "stripePriceEnv": "STRIPE_PRICE_AGED_MA_ENGENHEIRO_FLORESTAL_2027",
+  "description": "Apostila digital para Fiscal Estadual Agropecuário – Engenheiro Florestal (cargo 3) da AGED-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.290 páginas com 2.241 questões comentadas de múltipla escolha (A a E, no estilo da FCC), incluindo 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: gestão ambiental (licenciamento, AIA, EIA/Rima, medidas mitigadoras e compensatórias, fiscalização e monitoramento); defesa sanitária vegetal com a CIPV e as NIMFs nº 15 (embalagens de madeira: tratamentos HT, DH, MB e SF e a marca IPPC) e nº 16, pragas quarentenárias, quarentena, Decreto nº 24.114/1934, SUASA, CFO, CFOC e PTV; pragas e manejo integrado, entomologia florestal (formigas cortadeiras, cupins, pragas exóticas do eucalipto, vespa-da-madeira, broca-das-meliáceas), patologia florestal (ferrugem e cancro do eucalipto, doenças de viveiro, deterioração e preservação da madeira) e incêndios florestais (Lei nº 14.944/2024); sementes e viveiros florestais (Lei nº 10.711/2003, Decreto nº 10.586/2020, análise de sementes, dormência, produção clonal de mudas); agrotóxicos pela Lei nº 14.785/2023, bioinsumos, aviação agrícola e drones; e o Código Florestal (Lei nº 12.651/2012) com a legislação estadual de defesa vegetal e a Portaria SEMA nº 380/2023 (licenciamento rural, supressão, queima controlada e reposição florestal). Inclui o curso de redação no modelo FCC, o caderno de lei seca com 37 normas em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
+  "proofPoints": [
+   "PDF único com 2.290 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 3",
+   "2.241 questões comentadas com cinco alternativas, no estilo FCC",
+   "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
+   "Gestão ambiental: licenciamento, AIA, EIA/Rima, compensação, fiscalização e monitoramento",
+   "Defesa sanitária vegetal: CIPV, NIMFs nº 15 e nº 16, quarentena, SUASA, CFO, CFOC e PTV",
+   "Entomologia e patologia florestal: cortadeiras, pragas do eucalipto e do pinus, ferrugem, cancro e doenças de viveiro",
+   "Incêndios florestais e manejo integrado do fogo (Lei nº 14.944/2024)",
+   "Sementes e viveiros florestais: Renasem, análise de sementes, dormência e produção clonal",
+   "Agrotóxicos (Lei nº 14.785/2023), bioinsumos (Lei nº 15.070/2024), aviação agrícola e drones",
+   "Código Florestal (Lei nº 12.651/2012), leis do MA e Portaria SEMA nº 380/2023",
+   "Redação no modelo FCC, lei seca de 37 normas e audiobook em 8 capítulos + resumo",
+   "Pagamento único — sem assinatura"
+  ],
+  "assets": {
+   "coverKey": "aged-ma-engenheiro-florestal-2027/images/capa.png",
+   "pdfKey": "aged-ma-engenheiro-florestal-2027/docs/apostila-aged-ma-engenheiro-florestal-2027.pdf",
+   "pdfDownloadName": "Trilha_Aprova_AGED_MA_Engenheiro_Florestal.pdf",
+   "summary": {
+    "id": "summary",
+    "title": "Resumo em áudio - AGED-MA Engenheiro Florestal",
+    "key": "aged-ma-engenheiro-florestal-2027/audio/resumo.mp3",
+    "downloadName": "Resumo_AGED_MA_Engenheiro_Florestal.mp3"
+   },
+   "chapters": [
+    {
+     "id": "c1",
+     "title": "A prova da FCC e a Geografia e a História do Maranhão",
+     "key": "aged-ma-engenheiro-florestal-2027/audio/pt-br-v1/01-a-prova-e-o-maranhao.mp3",
+     "downloadName": "01-a-prova-e-o-maranhao.mp3"
+    },
+    {
+     "id": "c2",
+     "title": "Língua Portuguesa, Matemática e Raciocínio Lógico e Noções de Informática",
+     "key": "aged-ma-engenheiro-florestal-2027/audio/pt-br-v1/02-portugues-matematica-e-informatica.mp3",
+     "downloadName": "02-portugues-matematica-e-informatica.mp3"
+    },
+    {
+     "id": "c3",
+     "title": "Gestão ambiental: licenciamento, AIA, EIA/Rima, compensação, fiscalização e monitoramento",
+     "key": "aged-ma-engenheiro-florestal-2027/audio/pt-br-v1/03-gestao-ambiental.mp3",
+     "downloadName": "03-gestao-ambiental.mp3"
+    },
+    {
+     "id": "c4",
+     "title": "Defesa sanitária vegetal: NIMFs nº 15 e nº 16, quarentena, CFO, PTV e pragas regulamentadas",
+     "key": "aged-ma-engenheiro-florestal-2027/audio/pt-br-v1/04-defesa-vegetal-nimfs-e-pragas-regulamentadas.mp3",
+     "downloadName": "04-defesa-vegetal-nimfs-e-pragas-regulamentadas.mp3"
+    },
+    {
+     "id": "c5",
+     "title": "Pragas, manejo integrado, entomologia e patologia florestal e incêndios florestais",
+     "key": "aged-ma-engenheiro-florestal-2027/audio/pt-br-v1/05-pragas-e-protecao-florestal.mp3",
+     "downloadName": "05-pragas-e-protecao-florestal.mp3"
+    },
+    {
+     "id": "c6",
+     "title": "Sementes e viveiros florestais: Renasem, análise de sementes e produção de mudas",
+     "key": "aged-ma-engenheiro-florestal-2027/audio/pt-br-v1/06-sementes-e-viveiros-florestais.mp3",
+     "downloadName": "06-sementes-e-viveiros-florestais.mp3"
+    },
+    {
+     "id": "c7",
+     "title": "Agrotóxicos, bioinsumos, aviação agrícola, drones e crimes ambientais",
+     "key": "aged-ma-engenheiro-florestal-2027/audio/pt-br-v1/07-agrotoxicos-e-aviacao-agricola.mp3",
+     "downloadName": "07-agrotoxicos-e-aviacao-agricola.mp3"
+    },
+    {
+     "id": "c8",
+     "title": "Código Florestal, legislação estadual, Portaria SEMA nº 380 e a redação da FCC",
+     "key": "aged-ma-engenheiro-florestal-2027/audio/pt-br-v1/08-codigo-florestal-legislacao-estadual-e-redacao.mp3",
+     "downloadName": "08-codigo-florestal-legislacao-estadual-e-redacao.mp3"
+    }
+   ]
+  },
+  "exam": {
+   "date": "2027-04-11",
+   "confirmed": false,
+   "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+   "sourceUrl": "https://www.concursosfcc.com.br/"
+  },
+  "faqExtra": [
+   {
+    "q": "Quanto custa a apostila de Engenheiro Florestal da AGED-MA?",
+    "a": "R$ 45,90 em pagamento único, com PDF de 2.290 páginas, 2.241 questões comentadas (incluindo 2 simulados de 50 questões), curso de redação no modelo FCC, lei seca das 37 normas do Anexo V e audiobook em 8 capítulos + resumo."
+   },
+   {
+    "q": "O que cai na prova de Fiscal Estadual Agropecuário – Engenheiro Florestal da AGED-MA?",
+    "a": "Pelo Edital nº 02/2026 (FCC), cargo 3: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: gestão ambiental, defesa sanitária vegetal e NIMFs nº 15 e nº 16, pragas, entomologia e patologia florestal, incêndios florestais, sementes e viveiros florestais, agrotóxicos, Código Florestal e legislação estadual. Há ainda uma redação (prova discursiva) e prova de títulos."
+   },
+   {
+    "q": "Quantas vagas há para Engenheiro Florestal na AGED-MA e qual é o salário?",
+    "a": "É 1 vaga de ampla concorrência, mais cadastro de reserva. O vencimento inicial é de R$ 5.794,62 para 40 horas semanais, mais gratificações. O requisito é graduação em Engenharia Florestal."
+   },
+   {
+    "q": "Quando é a prova de Engenheiro Florestal da AGED-MA no Concurso Unificado do Maranhão?",
+    "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+   },
+   {
+    "q": "O edital cita a Portaria SEMA nº 308/2023. A apostila cobre?",
+    "a": "O número 308/2023 não aparece nas publicações da SEMA. A norma florestal da SEMA de 2023 sobre licenciamento rural, supressão de vegetação, queima controlada e reposição florestal é a Portaria SEMA nº 380/2023, que está estudada no Módulo 10 e transcrita na lei seca, com a explicação da diferença."
+   },
+   {
+    "q": "Onde comprar a apostila de Engenheiro Florestal da AGED-MA em PDF?",
+    "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+   }
+  ],
+  "seoTitle": "Apostila AGED-MA Engenheiro Florestal 2027 (FCC) | Trilha Aprova",
+  "seoDescription": "Apostila AGED-MA 2027 Engenheiro Florestal em PDF (FCC): NIMF 15, pragas florestais, viveiros, Código Florestal, 2.241 questões e áudio.",
+  "storefront": {
+   "badge": "CONCURSO UNIFICADO MA • AGED-MA • ENGENHEIRO FLORESTAL • FCC",
+   "cover3d": "/assets/capa-aged-ma-engenheiro-florestal-2027-completa-3d.webp",
+   "cta": "Comprar apostila com audiobook",
+   "headline": "AGED-MA: Engenheiro Florestal. Gestão ambiental, NIMF nº 15, entomologia e patologia florestal, incêndios, sementes e viveiros, Código Florestal e 2.241 questões no estilo FCC",
+   "shortTag": "AGED-MA · Engenheiro Florestal",
+   "combo": [
+    {
+     "titulo": "Apostila Completa",
+     "detalhe": "2.290 páginas: Gerais, Específicos e redação"
+    },
+    {
+     "titulo": "Caderno de Simulados",
+     "detalhe": "2 simulados de 50 + 2.141 questões comentadas"
+    },
+    {
+     "titulo": "Lei Seca Florestal e da Defesa Vegetal",
+     "detalhe": "37 normas: Código Florestal, Decreto 24.114, Lei 10.711, Portaria SEMA 380"
+    }
+   ],
+   "subheadline": "Fiscal Estadual Agropecuário · Engenheiro Florestal · Cargo 3 · Banca FCC · Prova prevista para 11/04/2027",
+   "comboCovers": [
+    "/assets/capa-aged-ma-engenheiro-florestal-2027-simulados-3d.webp",
+    "/assets/capa-aged-ma-engenheiro-florestal-2027-terceiro-3d.webp"
+   ],
+   "concurso": {
+    "local": "Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA)",
+    "cargo": "Fiscal Estadual Agropecuário – Engenheiro Florestal",
+    "salario": "R$ 5.794,62 (40h)",
+    "vagas": "1",
+    "taxa": "R$ 120,00",
+    "inscricoes": "05/01/2027 a 04/02/2027",
+    "requisito": "Graduação em Engenharia Florestal",
+    "url": "https://www.concursosfcc.com.br/",
+    "paginas": 2290,
+    "questoes": 2241
+   },
+   "area": "tecnico"
+  },
+  "funnel": {
+   "orderBump": [],
+   "upsell": [],
+   "crossSell": [],
+   "downsell": []
+  }
+ },
   "aged-ma-engenheiro-agronomo-2027": {
     "slug": "aged-ma-engenheiro-agronomo-2027",
     "active": true,
