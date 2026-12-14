@@ -1,0 +1,124 @@
+name: Normalizador 2 (Lei no / § § / arts. 6o citados em questões) - 22 apostilas - portões e PDF
+# 14/12/2026: normalizador corrigido em 9 apostilas publicadas (PDF novo, backup do antigo em docs/_antes_20261214/)
+on:
+  push:
+    branches: [claude/fix-normalizador-1412b]
+    paths: ['.github/workflows/fix-normalizador-1412b.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fix-normalizador-1412b
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        include:
+          - {SLUG: aparecida-de-goiania-agente-educativo-2026, KEY: 'aparecida-de-goiania-agente-educativo-2026/docs/apostila-aparecida-agente-educativo-2026.pdf', PASTA: 'Aparecida Agente Educativo', MINPAG: 636, VIVO: 1, DEVE: 'Lei nº 11.346', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: aparecida-de-goiania-auxiliar-de-secretaria-2026, KEY: 'aparecida-de-goiania-auxiliar-de-secretaria-2026/docs/apostila-aparecida-de-goiania-auxiliar-de-secretaria-2026.pdf', PASTA: 'Aparecida Auxiliar de Secretaria', MINPAG: 638, VIVO: 1, DEVE: 'Lei nº 11.346', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: cofen-analista-de-gestao-de-pessoas-2027, KEY: 'cofen-analista-de-gestao-de-pessoas-2027/docs/apostila-cofen-analista-de-gestao-de-pessoas-2027.pdf', PASTA: 'Cofen Analista de Gestão de Pessoas 2027', MINPAG: 1334, VIVO: 1, DEVE: 'Lei nº 5.905', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: cofen-analista-de-pessoal-2027, KEY: 'cofen-analista-de-pessoal-2027/docs/apostila-cofen-analista-de-pessoal-2027.pdf', PASTA: 'Cofen Analista de Pessoal 2027', MINPAG: 1402, VIVO: 1, DEVE: 'Lei nº 5.905', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: cofen-arquivista-2027, KEY: 'cofen-arquivista-2027/docs/apostila-cofen-arquivista-2027.pdf', PASTA: 'Cofen Arquivista 2027', MINPAG: 1191, VIVO: 1, DEVE: 'Lei nº 5.905', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: cofen-bibliotecario-2027, KEY: 'cofen-bibliotecario-2027/docs/apostila-cofen-bibliotecario-2027.pdf', PASTA: 'Cofen Bibliotecário 2027', MINPAG: 1143, VIVO: 1, DEVE: 'Lei nº 5.905', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: cofen-contador-2027, KEY: 'cofen-contador-2027/docs/apostila-cofen-contador-2027.pdf', PASTA: 'Cofen Contador 2027', MINPAG: 1517, VIVO: 1, DEVE: 'Lei nº 5.905', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: cofen-enfermeiro-2027, KEY: 'cofen-enfermeiro-2027/docs/apostila-cofen-enfermeiro-2027.pdf', PASTA: 'Cofen Enfermeiro 2027', MINPAG: 1635, VIVO: 1, DEVE: 'Lei nº 5.905', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: cofen-enfermeiro-fiscal-2027, KEY: 'cofen-enfermeiro-fiscal-2027/docs/apostila-cofen-enfermeiro-fiscal-2027.pdf', PASTA: 'Cofen Enfermeiro Fiscal 2027', MINPAG: 1414, VIVO: 1, DEVE: 'Lei nº 5.905', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, KEY: 'dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-2027.pdf', PASTA: 'DPDF Analista de Apoio à Assistência Judiciária 2027', MINPAG: 4171, VIVO: 1, DEVE: 'Lei nº 11.340', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: direito-constitucional-administrativo-concursos, KEY: 'direito-constitucional-administrativo-concursos/docs/apostila-direito-constitucional-administrativo-concursos.pdf', PASTA: 'Direito Constitucional e Administrativo', MINPAG: 792, VIVO: 1, DEVE: 'Lei nº 9.784', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: guarda-municipal-sao-goncalo-2026, KEY: 'guarda-municipal-sao-goncalo-2026/docs/apostila-guarda-municipal-sao-goncalo-2026.pdf', PASTA: 'GCM São Gonçalo Guarda Municipal 2027', MINPAG: 1739, VIVO: 1, DEVE: 'Lei nº 1.625', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: inss-tecnico-do-seguro-social-2026, KEY: 'inss-tecnico-do-seguro-social-2026/docs/apostila-inss-tecnico-do-seguro-social-2026.pdf', PASTA: 'INSS Técnico do Seguro Social', MINPAG: 1239, VIVO: 1, DEVE: 'Lei nº 8.112', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: ministerio-saude-gestor-2026, KEY: 'ministerio-saude-gestor-2026/docs/apostila-ministerio-saude-gestor-2026.pdf', PASTA: 'Ministério da Saúde FNS Gestor 2027', MINPAG: 2106, VIVO: 1, DEVE: 'Lei nº 8.745', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: ministerio-saude-tecnico-analista-2026, KEY: 'ministerio-saude-tecnico-analista-2026/docs/apostila-ministerio-saude-tecnico-analista-2026.pdf', PASTA: 'Ministério da Saúde FNS Técnico e Analista 2027', MINPAG: 1699, VIVO: 1, DEVE: 'Lei nº 8.745', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: pc-ac-oficial-investigador-2026, KEY: 'pc-ac-oficial-investigador-2026/docs/apostila-pc-ac-oficial-investigador-2026.pdf', PASTA: 'PC-AC Oficial Investigador 2027', MINPAG: 1947, VIVO: 1, DEVE: 'Lei nº 14.735', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: pc-pe-agente-de-policia-2026, KEY: 'pc-pe-agente-de-policia-2026/docs/apostila-pc-pe-agente-de-policia-2026.pdf', PASTA: 'PC-PE Agente de Polícia 2027', MINPAG: 1645, VIVO: 1, DEVE: 'Decreto nº 44.469', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: pc-pe-escrivao-de-policia-2026, KEY: 'pc-pe-escrivao-de-policia-2026/docs/apostila-pc-pe-escrivao-de-policia-2026.pdf', PASTA: 'PC-PE Escrivão de Polícia 2027', MINPAG: 1595, VIVO: 1, DEVE: 'Decreto nº 44.469', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: prf-policial-rodoviario-federal-2027, KEY: 'prf-policial-rodoviario-federal-2027/docs/apostila-prf-policial-rodoviario-federal-2027.pdf', PASTA: 'PRF Policial Rodoviário Federal 2027', MINPAG: 1843, VIVO: 1, DEVE: 'Lei nº 14.811', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: sema-ma-tecnico-ambiental-2027, KEY: 'sema-ma-tecnico-ambiental-2027/docs/apostila-sema-ma-tecnico-ambiental-2027.pdf', PASTA: 'SEMA-MA Técnico Ambiental 2027', MINPAG: 1727, VIVO: 1, DEVE: 'Lei nº 15.190', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: tce-go-tecnico-controle-externo-2027, KEY: 'tce-go-tecnico-controle-externo-2027/docs/apostila-tce-go-tecnico-controle-externo-2027.pdf', PASTA: 'TCE-GO Técnico de Controle Externo', MINPAG: 2091, VIVO: 1, DEVE: 'Lei nº 15.122', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+          - {SLUG: tjsp-oficial-de-justica-2027, KEY: 'tjsp-oficial-de-justica-2027/docs/apostila-tjsp-oficial-de-justica-2027.pdf', PASTA: 'TJ-SP Oficial de Justiça 2027', MINPAG: 1928, VIVO: 1, DEVE: 'Lei nº 9.099', NAO: '§ § 1|§ § 2|§ § 3|Lei no 9|Lei no 8|Lei no 1|Decreto no 1|Provisória no 2|Complementar no 1'}
+    env:
+      SLUG: ${{ matrix.SLUG }}
+      KEY: ${{ matrix.KEY }}
+      PASTA: ${{ matrix.PASTA }}
+      MINPAG: ${{ matrix.MINPAG }}
+      DEVE: ${{ matrix.DEVE }}
+      NAO: ${{ matrix.NAO }}
+      VIVO: ${{ matrix.VIVO }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacotes (apostila + portões)
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/877846901 > ap.zip
+          test "$(stat -c%s ap.zip)" -eq 212453585
+          python -I -c "import zipfile, unicodedata as u; fx = lambda m: u.normalize('NFC', m.filename if m.flag_bits & 0x800 else m.filename.encode('cp437').decode('utf-8')); [[(setattr(m, 'filename', fx(m)), zf.extract(m, 'w')) for m in zf.infolist()] for zf in map(zipfile.ZipFile, ('ap.zip',))]"
+          ls w
+          ln -s "w/$PASTA/v1" v1 && test -f v1/build_cloud.py
+      - name: Portão de conteúdo
+        run: cd w && python -u _Operação/auditar_conteudo.py "$PASTA"
+      - name: Alternativas (a correta não pode ser sempre a mais longa)
+        run: cd w && python -u _Operação/conferir_alternativas.py "$PASTA" --detalhe
+      - name: Lei seca contra o texto oficial
+        run: cd w && python -u _Operação/conferir_lei_seca.py "$PASTA"
+      - name: Leitura do roteiro do audiobook
+        run: cd w && python -u _Operação/auditar_leitura.py "$PASTA"
+      - name: Montar PDF (Chrome headless)
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || {
+          python - <<'PY'
+          import pymupdf as fitz
+          d = fitz.open('apostila.pdf')
+          for i, p in enumerate(d):
+              t = p.get_text().split()
+              if len(t) < 40:
+                  for j in range(max(0, i - 1), min(len(d), i + 2)):
+                      print('=== PAGINA', j + 1, len(d[j].get_text().split()), 'palavras:', ' '.join(d[j].get_text().split())[:1500], flush=True)
+          PY
+          exit 1; }
+      - name: Conferir PDF (páginas, letra, textos obrigatórios e proibidos)
+        run: |
+          python - <<'PY'
+          import os, collections
+          import pymupdf as fitz
+          d = fitz.open('v1/apostila.pdf'); n = len(d); print('PAGINAS', n, flush=True)
+          assert n >= int(os.environ['MINPAG']), 'poucas páginas'
+          t = ' '.join(' '.join(p.get_text().split()) for p in d)
+          for s in os.environ['DEVE'].split('|'): assert s in t, ('faltou', s)
+          for s in os.environ['NAO'].split('|'): assert s not in t, ('sobrou', s)
+          print('CAPA', ' '.join(d[0].get_text().split())[:600], flush=True)
+          print('PAG2', ' '.join(d[1].get_text().split())[:300], flush=True)
+          c = collections.Counter()
+          for p in list(d)[20:60]:
+              for b in p.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
+          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, 'pt', flush=True)
+          assert corpo >= 10.5, 'letra pequena demais'
+          print('PDF_OK', os.environ['SLUG'], n, 'páginas', len(t.split()), 'palavras', flush=True)
+          PY
+      - name: Guardar PDF no rascunho
+        run: |
+          cp v1/apostila.pdf pdf_${SLUG}.pdf  # rascunho
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=pdf_${SLUG}-$(date +%H%M%S).pdf" -H 'Content-Type: application/pdf' --input pdf_${SLUG}.pdf --jq .id
+      - name: Enviar PDF ao R2 (privado)
+        run: |
+          python - <<'PY'
+          import boto3, os
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = os.environ['KEY']; assert key.startswith(slug + '/'), key
+          if os.environ['VIVO'] == '1':
+              s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/_antes_20261214b/' + key.split('/')[-1], CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
