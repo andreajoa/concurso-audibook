@@ -78,7 +78,7 @@ R$ 42,90 em pagamento único, com PDF de 1.859 páginas, 2.018 questões comenta
 Pelo Edital nº 02/2026 (FCC), cargo 13: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: gestão e licenciamento ambiental, ecologia e poluição, Código Florestal, Mata Atlântica, manejo florestal e inventário, silvicultura, unidades de conservação, recuperação de áreas degradadas, PSA e REDD+, geoprocessamento e ecologia do fogo. Há ainda a redação.
 
 ### Quantas vagas há para Engenheiro Florestal na SEMA-MA e qual é o salário?
-São 14 vagas: 9 de ampla concorrência, 2 para pessoas com deficiência e 3 para candidatos negros, mais cadastro de reserva. É a especialidade com mais vagas entre os Analistas Ambientais. O vencimento inicial é de R$ 5.794,62 para 40 horas semanais. O requisito é graduação em Engenharia Florestal e registro no conselho de classe.
+São 14 vagas: 9 de ampla concorrência, 2 para pessoas com deficiência e 3 para candidatos negros, mais cadastro de reserva. É a especialidade com mais vagas entre os Analistas Ambientais. O vencimento inicial é de R$ 6.046,56 para 40 horas semanais. O requisito é graduação em Engenharia Florestal e registro no conselho de classe.
 
 ### Quando é a prova de Engenheiro Florestal da SEMA-MA no Concurso Unificado do Maranhão?
 As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração.
