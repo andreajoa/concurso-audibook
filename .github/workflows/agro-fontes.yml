@@ -17,11 +17,12 @@ jobs:
         run: |
           mkdir out && cd out
           baixa() { for i in 1 2 3; do curl -sSL --http1.1 --max-time 90 -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/120" -o "$1.pdf" "$2" && file "$1.pdf" | grep -q PDF && break; sleep 5; done; file "$1.pdf"; pdftotext -layout "$1.pdf" "$1.txt" || true; pdftotext "$1.pdf" "$1_raw.txt" || true; wc -w "$1.txt" || true; }
-          baixa in38_2018 "https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/sanidade-vegetal/arquivos-prevencao/INSTRUONORMATIVAN38DE1DEOUTUBRODE2018.pdf"
-          baixa in38_2018_alt "https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/sanidade-vegetal/copy2_of_IN382018esuasalteraes.pdf"
-          baixa p1291_2025 "https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/sanidade-vegetal/planos-de-contingencia-pragas-ausentes/PORTARIASDA_MAPAN1.291DE22DEMAIODE2025PORTARIASDA_MAPAN1.291DE22DEMAIODE2025DOUImprensaNacional.pdf"
+          G=https://www.gov.br/agricultura/pt-br
+          baixa p1257_a "$G/assuntos/sanidade-animal-e-vegetal/sanidade-vegetal/PORTARIASDA_MAPAN1.257DE19DEMARODE2025.pdf/@@download/file"
+          baixa p1257_b "$G/acesso-a-informacao/bpr/analise-de-impacto-regulatorio/relatorio-de-analise-de-impacto-regulatorio/sda/2025/PORTARIA1257.pdf"
+          baixa p1257_c "$G/acesso-a-informacao/bpr/analise-de-impacto-regulatorio/relatorio-de-analise-de-impacto-regulatorio/sda/2025/PORTARIA1257.pdf/@@download/file"
+          baixa vbm_adepara "https://adepara.pa.gov.br/sites/default/files/Vassoura-de-Bruxa%20da%20Mandioca_0.pdf"
           baixa insda4_2012 "https://www.adapar.pr.gov.br/sites/adapar/arquivos_restritos/files/documento/2023-03/in_sda_004-12.pdf"
-          baixa p1257_2025 "https://www.gov.br/agricultura/pt-br/assuntos/sanidade-animal-e-vegetal/sanidade-vegetal/PORTARIASDA_MAPAN1.257DE19DEMARODE2025.pdf"
-          baixa d10586_mapa "https://www.gov.br/agricultura/pt-br/assuntos/lfda/legislacao-metodos-da-rede-lfda/sementes-mudas/decreto105862020.pdf"
-          cd .. && zip -qr agro_fontes.zip out && ls -l agro_fontes.zip
-          gh release upload -R ${{ github.repository }} --clobber $(gh api repos/${{ github.repository }}/releases --jq '.[] | select(.id==474828736) | .tag_name') agro_fontes.zip
+          head -c 300 insda4_2012.pdf; echo
+          cd .. && zip -qr agro_fontes2.zip out && ls -l agro_fontes2.zip
+          gh release upload -R ${{ github.repository }} --clobber $(gh api repos/${{ github.repository }}/releases --jq '.[] | select(.id==474828736) | .tag_name') agro_fontes2.zip
