@@ -500,7 +500,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['detran-ma', 'código de trânsito', 'gabarito', 'simulado', 'contran', 'lei nº 14.133'],
     },
     'sema-ma-tecnico-ambiental-2027': {
-        'pages': 1742,
+        'pages': 1743,
         'topics': ['sema-ma', 'técnico ambiental', 'fcc', 'licenciamento', 'gabarito', 'simulado', 'lei seca'],
     },
     'sema-ma-analista-ambiental-engenheiro-florestal-2027': {

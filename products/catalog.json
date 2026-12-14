@@ -4159,9 +4159,9 @@
     "currency": "brl",
     "priceCents": 3890,
     "stripePriceEnv": "STRIPE_PRICE_SEMA_MA_TECNICO_AMBIENTAL_2027",
-    "description": "Apostila digital para Técnico Ambiental (cargo 39) da SEMA-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 1.742 páginas com 1.902 questões comentadas de múltipla escolha (A a E, no estilo da FCC), incluindo 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: gestão ambiental, Política Nacional do Meio Ambiente, Sisnama e Lei Complementar nº 140/2011, licenciamento pela Lei Geral do Licenciamento Ambiental (Lei nº 15.190/2025) e pela Resolução Conama nº 237/1997, impactos e medidas mitigadoras, fiscalização (Lei nº 9.605/1998 e Decreto nº 6.514/2008) e audiência pública; ecologia, ecossistemas, ciclos biogeoquímicos, dinâmica das populações, SNUC (Lei nº 9.985/2000) e Código Florestal (Lei nº 12.651/2012); recursos hídricos, bacias hidrográficas, Lei nº 9.433/1997, Resolução Conama nº 357/2005, parâmetros e IQA; saneamento, Lei nº 11.445/2007, efluentes pela Resolução Conama nº 430/2011, drenagem, resíduos sólidos e PNRS (Lei nº 12.305/2010); poluição atmosférica, Resolução Conama nº 506/2024, Lei nº 14.850/2024, Pronar e poluição sonora; uso sustentável da água e da energia, fontes renováveis, A3P e ODS; e estudos e monitoramento ambiental (AIA, EIA/Rima, coleta e preservação de amostras, formulários, georreferenciamento e segurança em campo). Inclui o caderno de lei seca com 20 normas ambientais em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Técnico Ambiental (cargo 39) da SEMA-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 1.743 páginas com 1.902 questões comentadas de múltipla escolha (A a E, no estilo da FCC), incluindo 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: gestão ambiental, Política Nacional do Meio Ambiente, Sisnama e Lei Complementar nº 140/2011, licenciamento pela Lei Geral do Licenciamento Ambiental (Lei nº 15.190/2025) e pela Resolução Conama nº 237/1997, impactos e medidas mitigadoras, fiscalização (Lei nº 9.605/1998 e Decreto nº 6.514/2008) e audiência pública; ecologia, ecossistemas, ciclos biogeoquímicos, dinâmica das populações, SNUC (Lei nº 9.985/2000) e Código Florestal (Lei nº 12.651/2012); recursos hídricos, bacias hidrográficas, Lei nº 9.433/1997, Resolução Conama nº 357/2005, parâmetros e IQA; saneamento, Lei nº 11.445/2007, efluentes pela Resolução Conama nº 430/2011, drenagem, resíduos sólidos e PNRS (Lei nº 12.305/2010); poluição atmosférica, Resolução Conama nº 506/2024, Lei nº 14.850/2024, Pronar e poluição sonora; uso sustentável da água e da energia, fontes renováveis, A3P e ODS; e estudos e monitoramento ambiental (AIA, EIA/Rima, coleta e preservação de amostras, formulários, georreferenciamento e segurança em campo). Inclui o caderno de lei seca com 20 normas ambientais em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.742 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 39",
+      "PDF único com 1.743 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 39",
       "1.902 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "Licenciamento pela Lei nº 15.190/2025 e Conama nº 237/1997, fiscalização pela Lei nº 9.605/1998 e Decreto nº 6.514/2008",
@@ -4242,7 +4242,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Técnico Ambiental da SEMA-MA?",
-        "a": "R$ 38,90 em pagamento único, com PDF de 1.742 páginas, 1.902 questões comentadas (incluindo 2 simulados de 50 questões), lei seca das normas ambientais do Anexo V e audiobook em 8 capítulos + resumo."
+        "a": "R$ 38,90 em pagamento único, com PDF de 1.743 páginas, 1.902 questões comentadas (incluindo 2 simulados de 50 questões), lei seca das normas ambientais do Anexo V e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Técnico Ambiental da SEMA-MA?",
@@ -4272,7 +4272,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.742 páginas: Gerais + todos os Específicos"
+          "detalhe": "1.743 páginas: Gerais + todos os Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -4297,7 +4297,7 @@
         "inscricoes": "05/01/2027 a 04/02/2027",
         "requisito": "Nível médio profissionalizante em Contabilidade, Química, Saneamento, Agrimensura e Agropecuária ou Laboratório",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 1742,
+        "paginas": 1743,
         "questoes": 1902
       },
       "area": "tecnico"
