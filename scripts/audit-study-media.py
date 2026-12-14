@@ -507,6 +507,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1859,
         'topics': ['sema-ma', 'engenheiro florestal', 'fcc', 'código florestal', 'gabarito', 'simulado', 'lei seca'],
     },
+    'sema-ma-analista-ambiental-engenheiro-agronomo-2027': {
+        'pages': 1988,
+        'topics': ['sema-ma', 'engenheiro agrônomo', 'fcc', 'código florestal', 'gabarito', 'simulado', 'lei seca'],
+    },
     'iprev-ma-tecnico-previdenciario-2027': {
         'pages': 2185,
         'topics': ['iprev', 'previdenciário', 'fcc', 'rpps', 'gabarito', 'simulado', 'lei seca'],
