@@ -535,6 +535,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1590,
         'topics': ['fase-ma', 'psicologia', 'fcc', 'sinase', 'gabarito', 'simulado', 'lei seca'],
     },
+    'aged-ma-engenheiro-florestal-2027': {
+        'pages': 2290,
+        'topics': ['aged-ma', 'engenheiro florestal', 'fcc', 'código florestal', 'gabarito', 'simulado', 'lei seca'],
+    },
     'aged-ma-engenheiro-agronomo-2027': {
         'pages': 2050,
         'topics': ['aged-ma', 'engenheiro agrônomo', 'fcc', 'defesa sanitária vegetal', 'gabarito', 'simulado', 'lei seca'],
