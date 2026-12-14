@@ -535,6 +535,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1590,
         'topics': ['fase-ma', 'psicologia', 'fcc', 'sinase', 'gabarito', 'simulado', 'lei seca'],
     },
+    'aged-ma-engenheiro-agronomo-2027': {
+        'pages': 2050,
+        'topics': ['aged-ma', 'engenheiro agrônomo', 'fcc', 'defesa sanitária vegetal', 'gabarito', 'simulado', 'lei seca'],
+    },
     'aged-ma-medico-veterinario-2027': {
         'pages': 1928,
         'topics': ['aged-ma', 'médico veterinário', 'fcc', 'riispoa', 'brucelose', 'gabarito', 'simulado'],
