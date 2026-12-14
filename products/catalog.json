@@ -5153,6 +5153,174 @@
       "downsell": []
     }
   },
+    "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027": {
+      "slug": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027",
+      "active": true,
+      "brand": "Trilha Aprova",
+      "contest": "Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 11: Analista Legislativo – Atribuição: Registro e Redação",
+      "examBoard": "Cebraspe",
+      "category": "Concursos públicos",
+      "name": "Apostila Câmara dos Deputados 2027 Analista Legislativo Registro e Redação (Cebraspe) + audiobook",
+      "shortName": "Câmara dos Deputados — Registro e Redação",
+      "edition": "Pós-edital · edição de 14/12/2026 · Edital nº 1/2026 (Cebraspe), de 02/10/2026, consolidado até a retificação nº 7 (18/11/2026)",
+      "author": "Trilha Aprova",
+      "audience": "Candidatos a Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, com graduação em qualquer área, que farão a prova do Cebraspe em 17/01/2027",
+      "currency": "brl",
+      "priceCents": 5590,
+      "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_REGISTRO_E_REDACAO_2027",
+      "description": "Apostila digital para Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.181 páginas com 2.669 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Registro e Redação: linguística (signo, semântica, enunciação, discurso, retórica e oratória parlamentar), gêneros e retextualização da fala para a escrita, variação linguística, comunicações oficiais e técnica legislativa (LC nº 95/1998), reconhecimento automático de fala, transcrição e inteligência artificial, processo legislativo (Regimento Interno, arts. 25 a 64 e 95 a 200, e Regimento Comum) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 13 normas em texto vigente e audiobook em 8 capítulos + resumo.",
+      "proofPoints": [
+        "PDF único com 1.181 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 11",
+        "2.669 questões comentadas, quase todas Certo ou Errado, no estilo do Cebraspe",
+        "2 simulados de 180 itens: P1 com 90 Conhecimentos Básicos e P2 com 90 Específicos, com o cálculo da nota (errado desconta um certo)",
+        "Regimento Interno da Câmara (Resolução nº 17/1989, até a Resolução nº 34/2026) e Regimento Comum em texto vigente",
+        "Processo legislativo completo: PEC, lei complementar e ordinária, medida provisória, urgência, emendas, votação e sanção",
+        "Retextualização da fala para a escrita: o que o redator de debates mantém, corta e corrige",
+        "Reconhecimento de fala, taxa de erro de palavras (WER), transcrição assistida e IA no parlamento",
+        "Linguística, semântica, enunciação, retórica e oratória parlamentar",
+        "Comunicações oficiais (Manual de Redação da Presidência) e técnica legislativa da LC nº 95/1998",
+        "Prova discursiva: fórmula da nota do Cebraspe, padrões de resposta e peças técnicas",
+        "Língua Inglesa, Tecnologia da Informação e Dados, Direito Administrativo e Constitucional",
+        "Lei seca de 13 normas e audiobook em 8 capítulos + resumo",
+        "Pagamento único — sem assinatura"
+      ],
+      "assets": {
+        "coverKey": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/images/capa.png",
+        "pdfKey": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/docs/apostila-camara-dos-deputados-analista-legislativo-registro-e-redacao-2027.pdf",
+        "pdfDownloadName": "Trilha_Aprova_Camara_Deputados_Registro_e_Redacao.pdf",
+        "summary": {
+          "id": "summary",
+          "title": "Resumo em áudio - Câmara dos Deputados Registro e Redação",
+          "key": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/audio/resumo.mp3",
+          "downloadName": "Resumo_Camara_Registro_e_Redacao.mp3"
+        },
+        "chapters": [
+          {
+            "id": "c1",
+            "title": "A prova do Cebraspe para o Registro e Redação e a Língua Portuguesa",
+            "key": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+            "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+          },
+          {
+            "id": "c2",
+            "title": "Tecnologia da informação e dados: Office 365, redes, colaboração, segurança, IA e visualização de dados",
+            "key": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/audio/pt-br-v1/02-tecnologia-da-informacao-e-dados.mp3",
+            "downloadName": "02-tecnologia-da-informacao-e-dados.mp3"
+          },
+          {
+            "id": "c3",
+            "title": "Direito Administrativo, Administração Pública, licitações, LAI e LGPD",
+            "key": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/audio/pt-br-v1/03-direito-administrativo-e-gestao.mp3",
+            "downloadName": "03-direito-administrativo-e-gestao.mp3"
+          },
+          {
+            "id": "c4",
+            "title": "Direito Constitucional, Regimento Interno da Câmara e Regimento Comum",
+            "key": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/audio/pt-br-v1/04-constituicao-e-regimentos.mp3",
+            "downloadName": "04-constituicao-e-regimentos.mp3"
+          },
+          {
+            "id": "c5",
+            "title": "Linguística: signo, sentido, enunciação, discurso, retórica, gêneros, variação, comunicações oficiais e técnica legislativa",
+            "key": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/audio/pt-br-v1/05-linguistica.mp3",
+            "downloadName": "05-linguistica.mp3"
+          },
+          {
+            "id": "c6",
+            "title": "Reconhecimento de fala, transcrição e inteligência artificial no parlamento",
+            "key": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/audio/pt-br-v1/06-fala-transcricao-e-ia.mp3",
+            "downloadName": "06-fala-transcricao-e-ia.mp3"
+          },
+          {
+            "id": "c7",
+            "title": "Processo legislativo, Regimento Interno e Regimento Comum (parte específica) e Ciência Política",
+            "key": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/audio/pt-br-v1/07-processo-legislativo-e-ciencia-politica.mp3",
+            "downloadName": "07-processo-legislativo-e-ciencia-politica.mp3"
+          },
+          {
+            "id": "c8",
+            "title": "A prova discursiva do Registro e Redação: nota, padrão de resposta e peças técnicas",
+            "key": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/audio/pt-br-v1/08-prova-discursiva.mp3",
+            "downloadName": "08-prova-discursiva.mp3"
+          }
+        ]
+      },
+      "exam": {
+        "date": "2027-01-17",
+        "confirmed": true,
+        "source": "Cebraspe, Edital nº 1 – Câmara dos Deputados – Analista Legislativo, de 02/10/2026, consolidado até o Edital nº 7, de 18/11/2026 — inscrições de 15/10/2026 a 17/11/2026 (encerradas); provas objetivas (P1 e P2) e discursiva (P3) em 17/01/2027, nas 26 capitais e no Distrito Federal; consulta aos locais de prova a partir de 22/12/2026",
+        "sourceUrl": "https://www.cebraspe.org.br/concursos/cd_26_analista"
+      },
+      "faqExtra": [
+        {
+          "q": "Quanto custa a apostila de Analista Legislativo – Registro e Redação da Câmara dos Deputados?",
+          "a": "R$ 55,90 em pagamento único, com PDF de 1.181 páginas, 2.669 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 13 normas e audiobook em 8 capítulos + resumo."
+        },
+        {
+          "q": "O que cai na prova de Registro e Redação da Câmara dos Deputados?",
+          "a": "Pelo Edital nº 1/2026 (Cebraspe), cargo 11: a P1 tem 90 itens Certo ou Errado de Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública, licitações, LAI e LGPD, Direito Constitucional, Regimento Interno e Regimento Comum, Tecnologia da Informação e Dados); a P2 tem 90 itens de Conhecimentos Específicos (linguística, gêneros e retextualização, variação, comunicações oficiais e técnica legislativa, reconhecimento de fala e transcrição, processo legislativo e Ciência Política). À tarde vem a P3 discursiva, com 2 questões e 1 peça técnica."
+        },
+        {
+          "q": "Quantas vagas há para Registro e Redação na Câmara e qual é o salário?",
+          "a": "São 25 vagas imediatas (15 de ampla concorrência, 2 para pessoas com deficiência, 6 para pretos e pardos, 1 para indígenas e 1 para quilombolas) e mais 25 de cadastro de reserva. A remuneração é de R$ 32.070,88 para 40 horas semanais, com lotação em Brasília. O requisito é diploma de graduação em qualquer área."
+        },
+        {
+          "q": "Quando é a prova da Câmara dos Deputados para Analista Legislativo?",
+          "a": "Em 17/01/2027, nas 26 capitais e no Distrito Federal: P1 e P2 pela manhã, em 5 horas, e a discursiva à tarde, em 3 horas. As inscrições foram de 15/10 a 17/11/2026, com taxa de R$ 130,00. Os locais de prova saem a partir de 22/12/2026 no site do Cebraspe."
+        },
+        {
+          "q": "Onde comprar a apostila de Registro e Redação da Câmara em PDF?",
+          "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+        }
+      ],
+      "seoTitle": "Apostila Câmara dos Deputados 2027 Registro e Redação | Trilha Aprova",
+      "seoDescription": "Apostila Câmara dos Deputados 2027 Analista Legislativo Registro e Redação (Cebraspe) em PDF: regimentos, linguística, transcrição e 2.669 questões.",
+      "storefront": {
+        "badge": "CÂMARA DOS DEPUTADOS • ANALISTA LEGISLATIVO • REGISTRO E REDAÇÃO • CEBRASPE",
+        "cover3d": "/assets/capa-camara-dos-deputados-analista-legislativo-registro-e-redacao-2027-completa-3d.webp",
+        "cta": "Comprar apostila com audiobook",
+        "headline": "Câmara dos Deputados: Analista Legislativo – Registro e Redação. Regimentos, processo legislativo, linguística, transcrição com IA e 2.669 questões Certo ou Errado no estilo Cebraspe",
+        "shortTag": "Câmara · Registro e Redação",
+        "combo": [
+          {
+            "titulo": "Apostila Completa",
+            "detalhe": "1.181 páginas: P1, P2 e discursiva"
+          },
+          {
+            "titulo": "Caderno de Simulados",
+            "detalhe": "2 simulados de 180 + 2.309 questões comentadas"
+          },
+          {
+            "titulo": "Lei Seca",
+            "detalhe": "13 normas: Regimento Interno, Regimento Comum, Constituição, LC 95, Lei 8.112, Lei 14.133, LAI e LGPD"
+          }
+        ],
+        "subheadline": "Analista Legislativo · Registro e Redação · Cargo 11 · Banca Cebraspe · Prova em 17/01/2027",
+        "comboCovers": [
+          "/assets/capa-camara-dos-deputados-analista-legislativo-registro-e-redacao-2027-simulados-3d.webp",
+          "/assets/capa-camara-dos-deputados-analista-legislativo-registro-e-redacao-2027-terceiro-3d.webp"
+        ],
+        "concurso": {
+          "local": "Câmara dos Deputados (Brasília – DF)",
+          "cargo": "Analista Legislativo – Registro e Redação",
+          "salario": "R$ 32.070,88 (40h)",
+          "vagas": "25 + 25 CR",
+          "taxa": "R$ 130,00",
+          "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
+          "requisito": "Graduação em qualquer área",
+          "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
+          "paginas": 1181,
+          "questoes": 2669
+        },
+        "area": "administrativo"
+      },
+      "funnel": {
+        "orderBump": [],
+        "upsell": [],
+        "crossSell": [],
+        "downsell": []
+      }
+    },
   "detran-sp-agente-de-transito-2026": {
     "slug": "detran-sp-agente-de-transito-2026",
     "active": false,
