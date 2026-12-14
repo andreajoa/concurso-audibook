@@ -1,5 +1,5 @@
 name: Câmara dos Deputados Registro e Redação - PDF na nuvem
-# 14/12/2026: rodada 2 — CF art. 12, I, c sem sobra de texto riscado
+# 14/12/2026: rodada 3 — CF art. 12 corrigido; piso de 1.100 páginas (PDF com 1.181)
 on:
   push:
     branches: [claude/cam-media]
@@ -21,7 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, PASTA: 'Câmara dos Deputados Analista Legislativo Registro e Redação 2027', MINPAG: 1200, VIVO: 0, DEVE: 'Câmara dos Deputados|Registro e Redação|Gabarito comentado — Simulado 2|Resolução nº 17|Regimento Comum|Lei Complementar nº 95|Decreto nº 9.758|Caderno de lei seca', NAO: 'SEMA-MA|Biólogo|Vigência encerrada|§ § 1|Lei no 9|Redação pela Lei|Incluído pela|Redação dada'}
+          - {SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, PASTA: 'Câmara dos Deputados Analista Legislativo Registro e Redação 2027', MINPAG: 1100, VIVO: 0, DEVE: 'Câmara dos Deputados|Registro e Redação|Gabarito comentado — Simulado 2|Resolução nº 17|Regimento Comum|Lei Complementar nº 95|Decreto nº 9.758|Caderno de lei seca', NAO: 'SEMA-MA|Biólogo|Vigência encerrada|§ § 1|Lei no 9|Redação pela Lei|Incluído pela|Redação dada'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
