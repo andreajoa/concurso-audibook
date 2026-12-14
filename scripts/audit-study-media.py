@@ -503,6 +503,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1742,
         'topics': ['sema-ma', 'técnico ambiental', 'fcc', 'licenciamento', 'gabarito', 'simulado', 'lei seca'],
     },
+    'iprev-ma-tecnico-previdenciario-2027': {
+        'pages': 2185,
+        'topics': ['iprev', 'previdenciário', 'fcc', 'rpps', 'gabarito', 'simulado', 'lei seca'],
+    },
     'fase-ma-especialista-socioeducativo-terapia-ocupacional-2027': {
         'pages': 1535,
         'topics': ['fase-ma', 'terapia ocupacional', 'fcc', 'sinase', 'gabarito', 'simulado', 'lei seca'],
