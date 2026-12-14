@@ -19,6 +19,6 @@ jobs:
           baixa() { for i in 1 2 3; do curl -sSL --http1.1 --max-time 90 -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/120" -o "$1.pdf" "$2" && file "$1.pdf" | grep -q PDF && break; sleep 5; done; file "$1.pdf"; pdftotext -layout "$1.pdf" "$1.txt" || true; pdftotext "$1.pdf" "$1_raw.txt" || true; wc -w "$1.txt" || true; }
           baixa conama465_fao "https://faolex.fao.org/docs/pdf/bra140114.pdf"
           baixa conama465_luz "https://www.luziania.go.gov.br/wp-content/uploads/2022/01/Resolucao-no465-CONAMA-2014-Requisistos-e-criterios-tecnicos-para-licenciamento-ambiental.pdf"
-          head -c 600 conama465_fao.txt; echo; head -c 600 conama465_luz.txt; echo
+          head -c 600 conama465_fao.txt || true
           cd .. && zip -qr agro_fontes3.zip out && ls -l agro_fontes3.zip
           gh release upload -R ${{ github.repository }} --clobber $(gh api repos/${{ github.repository }}/releases --jq '.[] | select(.id==474828736) | .tag_name') agro_fontes3.zip
