@@ -1250,8 +1250,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas e Redação previstas para 04/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas e Redação previstas para 04/04/2027, pela manhã (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -1269,7 +1269,7 @@
       },
       {
         "q": "Quando é a prova da SEPLAN-MA?",
-        "a": "As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 180,00. As provas objetivas e a Redação estão previstas para 04/04/2027, pela manhã (4 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 180,00. As provas objetivas e a Redação estão previstas para 04/04/2027, pela manhã (4 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
       },
       {
         "q": "Onde comprar a apostila de Analista de Finanças e Controle da SEPLAN-MA em PDF?",
@@ -1298,7 +1298,7 @@
           "detalhe": "CF arts. 165 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão"
         }
       ],
-      "subheadline": "Analista de Planejamento e Finanças Públicas – Finanças e Controle · Cargo 30 · Banca FCC · Provas previstas para 04/04/2027",
+      "subheadline": "Analista de Planejamento e Finanças Públicas – Finanças e Controle · Cargo 30 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seplan-ma-analista-financas-controle-2027-simulados-3d.webp",
         "/assets/capa-seplan-ma-analista-financas-controle-2027-terceiro-3d.webp"
@@ -1309,7 +1309,7 @@
         "salario": "R$ 11.662,98 (40h)",
         "vagas": "6",
         "taxa": "R$ 180,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Graduação em Administração, Contabilidade, Direito ou Economia e pós-graduação em Orçamento Público e Finanças Públicas ou equivalente",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 2166,
@@ -1416,8 +1416,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas e Redação previstas para 04/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas e Redação previstas para 04/04/2027, pela manhã (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -1435,7 +1435,7 @@
       },
       {
         "q": "Quando é a prova da SEPLAN-MA?",
-        "a": "As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 180,00. As provas objetivas e a Redação estão previstas para 04/04/2027, pela manhã (4 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 180,00. As provas objetivas e a Redação estão previstas para 04/04/2027, pela manhã (4 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
       },
       {
         "q": "Onde comprar a apostila de Analista de Planejamento e Orçamento da SEPLAN-MA em PDF?",
@@ -1464,7 +1464,7 @@
           "detalhe": "CF arts. 165 a 169, LRF, Lei nº 4.320/1964, LAI e Constituição do Maranhão"
         }
       ],
-      "subheadline": "Analista de Planejamento e Finanças Públicas – Planejamento e Orçamento · Cargo 29 · Banca FCC · Provas previstas para 04/04/2027",
+      "subheadline": "Analista de Planejamento e Finanças Públicas – Planejamento e Orçamento · Cargo 29 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seplan-ma-analista-planejamento-orcamento-2027-simulados-3d.webp",
         "/assets/capa-seplan-ma-analista-planejamento-orcamento-2027-terceiro-3d.webp"
@@ -1475,7 +1475,7 @@
         "salario": "R$ 11.662,98 (40h)",
         "vagas": "5",
         "taxa": "R$ 180,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Graduação em Administração, Contabilidade, Direito ou Economia e pós-graduação em Orçamento Público e Finanças Públicas ou equivalente",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1591,
@@ -1582,8 +1582,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas e Redação previstas para 04/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas e Redação previstas para 04/04/2027, pela manhã (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -1601,7 +1601,7 @@
       },
       {
         "q": "Quando é a prova da SEPLAN-MA?",
-        "a": "As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 180,00. As provas objetivas e a Redação estão previstas para 04/04/2027, pela manhã (4 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 180,00. As provas objetivas e a Redação estão previstas para 04/04/2027, pela manhã (4 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
       },
       {
         "q": "Onde comprar a apostila da SEPLAN-MA em PDF?",
@@ -1630,7 +1630,7 @@
           "detalhe": "CF arts. 165 a 169, LRF, Lei nº 4.320/1964 e Decreto nº 39.336/2013"
         }
       ],
-      "subheadline": "Especialista em Gestão Pública · Cargo 28 · Banca FCC · Provas previstas para 04/04/2027",
+      "subheadline": "Especialista em Gestão Pública · Cargo 28 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seplan-ma-especialista-em-gestao-publica-2027-simulados-3d.webp",
         "/assets/capa-seplan-ma-especialista-em-gestao-publica-2027-terceiro-3d.webp"
@@ -1641,7 +1641,7 @@
         "salario": "R$ 11.662,98 (40h)",
         "vagas": "8",
         "taxa": "R$ 180,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Graduação em qualquer área e pós-graduação em Gestão Pública ou equivalente",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1392,
@@ -1748,8 +1748,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas previstas para 04/04/2027, pela manhã, e Estudo de Caso à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas previstas para 04/04/2027, pela manhã, e Estudo de Caso à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -1767,7 +1767,7 @@
       },
       {
         "q": "Quando é a prova de Auditor da STC-MA?",
-        "a": "As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 250,00. As provas objetivas estão previstas para 04/04/2027, pela manhã (4 horas), e o Estudo de Caso à tarde (3 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 250,00. As provas objetivas estão previstas para 04/04/2027, pela manhã (4 horas), e o Estudo de Caso à tarde (3 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
       },
       {
         "q": "Onde comprar a apostila da STC-MA em PDF?",
@@ -1796,7 +1796,7 @@
           "detalhe": "LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI"
         }
       ],
-      "subheadline": "Auditor – Área Geral · Cargo 31 · Banca FCC · Provas previstas para 04/04/2027",
+      "subheadline": "Auditor – Área Geral · Cargo 31 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-stc-ma-auditor-area-geral-2027-simulados-3d.webp",
         "/assets/capa-stc-ma-auditor-area-geral-2027-terceiro-3d.webp"
@@ -1807,7 +1807,7 @@
         "salario": "R$ 14.950,78 (30h)",
         "vagas": "14",
         "taxa": "R$ 250,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Graduação em Ciências Contábeis, Economia, Direito, TI ou Engenharia Civil e registro profissional",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 2309,
@@ -1913,8 +1913,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas do nível médio previstas para 04/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas do nível médio previstas para 04/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -1932,7 +1932,7 @@
       },
       {
         "q": "Quando é a prova da SEAD-MA para Técnico em Contabilidade?",
-        "a": "As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 04/04/2027, à tarde (3 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 04/04/2027, à tarde (3 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
       },
       {
         "q": "Onde comprar a apostila de Técnico em Contabilidade da SEAD-MA em PDF?",
@@ -1961,7 +1961,7 @@
           "detalhe": "CF arts. 163 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão"
         }
       ],
-      "subheadline": "Assistente Técnico – Técnico em Contabilidade · Cargo 42 · Nível médio · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Assistente Técnico – Técnico em Contabilidade · Cargo 42 · Nível médio · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-sead-ma-tecnico-em-contabilidade-2027-simulados-3d.webp",
         "/assets/capa-sead-ma-tecnico-em-contabilidade-2027-terceiro-3d.webp"
@@ -1972,7 +1972,7 @@
         "salario": "R$ 1.631,76 (30h)",
         "vagas": "13",
         "taxa": "R$ 60,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Certificado de conclusão de curso de formação profissional técnica de nível médio e habilitação legal específica, nos termos da especialidade do cargo",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1449,
@@ -2079,8 +2079,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas de nível médio previstas para 04/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; provas objetivas de nível médio previstas para 04/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -2098,7 +2098,7 @@
       },
       {
         "q": "Quando é a prova de Assistente de Administração da SEAD-MA?",
-        "a": "As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 04/04/2027, à tarde, com 3 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 04/04/2027, à tarde, com 3 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
       },
       {
         "q": "Onde comprar a apostila da SEAD-MA em PDF?",
@@ -2127,7 +2127,7 @@
           "detalhe": "Lei nº 14.133/2021, Lei nº 4.320/1964, LRF e LGPD em texto vigente"
         }
       ],
-      "subheadline": "Assistente Técnico – Assistente de Administração · Cargo 35 · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Assistente Técnico – Assistente de Administração · Cargo 35 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-sead-ma-assistente-de-administracao-2027-simulados-3d.webp",
         "/assets/capa-sead-ma-assistente-de-administracao-2027-terceiro-3d.webp"
@@ -2138,7 +2138,7 @@
         "salario": "R$ 1.631,76 (30h)",
         "vagas": "30",
         "taxa": "R$ 60,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Curso técnico de nível médio e habilitação legal específica",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1432,
@@ -2246,8 +2246,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -2265,7 +2265,7 @@
       },
       {
         "q": "Quando é a prova de Analista de Trânsito do Detran-MA?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
       },
       {
         "q": "Onde comprar a apostila do Detran-MA em PDF?",
@@ -2294,7 +2294,7 @@
           "detalhe": "CTB com Anexo I, Lei nº 14.133/2021 e LGPD em texto vigente"
         }
       ],
-      "subheadline": "Analista de Trânsito · Cargo 4 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Analista de Trânsito · Cargo 4 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-detran-ma-analista-de-transito-2027-simulados-3d.webp",
         "/assets/capa-detran-ma-analista-de-transito-2027-terceiro-3d.webp"
@@ -2305,7 +2305,7 @@
         "salario": "R$ 4.922,75 (30h) + gratificações do Anexo VI",
         "vagas": "30",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em qualquer área",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 2360,
@@ -2413,8 +2413,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -2432,7 +2432,7 @@
       },
       {
         "q": "Quando é a prova do Detran-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
       },
       {
         "q": "Onde comprar a apostila do Detran-MA em PDF?",
@@ -2461,7 +2461,7 @@
           "detalhe": "CTB completo, Anexo I e LGPD em texto vigente"
         }
       ],
-      "subheadline": "Assistente de Trânsito · Cargo 37 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Assistente de Trânsito · Cargo 37 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-detran-ma-assistente-de-transito-2027-simulados-3d.webp",
         "/assets/capa-detran-ma-assistente-de-transito-2027-terceiro-3d.webp"
@@ -2472,7 +2472,7 @@
         "salario": "R$ 2.080,24 (30h) + Gratificação de Atividade de Trânsito",
         "vagas": "55",
         "taxa": "R$ 60,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Certificado de conclusão do ensino médio",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1984,
@@ -2579,8 +2579,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -2598,7 +2598,7 @@
       },
       {
         "q": "Quando é a prova da AGED-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração."
       },
       {
         "q": "Onde comprar a apostila da AGED-MA em PDF?",
@@ -2627,7 +2627,7 @@
           "detalhe": "8 normas da defesa agropecuária e o Estatuto em texto vigente"
         }
       ],
-      "subheadline": "Auxiliar de Fiscalização Agropecuária · Cargo 36 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Auxiliar de Fiscalização Agropecuária · Cargo 36 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027-simulados-3d.webp",
         "/assets/capa-aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027-terceiro-3d.webp"
@@ -2638,7 +2638,7 @@
         "salario": "R$ 2.132,33 (40h) + gratificações do Anexo VI",
         "vagas": "37",
         "taxa": "R$ 60,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Certificado de conclusão do ensino médio",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1522,
@@ -2744,8 +2744,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -2763,7 +2763,7 @@
       },
       {
         "q": "Quando é a prova da AGED-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Técnico da AGED-MA em PDF?",
@@ -2792,7 +2792,7 @@
           "detalhe": "33 normas de defesa agropecuária e agrotóxicos em texto vigente"
         }
       ],
-      "subheadline": "Técnico de Fiscalização Agropecuária · Cargo 35 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Técnico de Fiscalização Agropecuária · Cargo 35 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027-simulados-3d.webp",
         "/assets/capa-aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027-terceiro-3d.webp"
@@ -2803,7 +2803,7 @@
         "salario": "R$ 3.081,68 (40h) + gratificações do Anexo VI",
         "vagas": "50",
         "taxa": "R$ 60,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Nível médio profissionalizante em Agropecuária e Agronegócios",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1629,
@@ -2909,8 +2909,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -2928,7 +2928,7 @@
       },
       {
         "q": "Quando é a prova de Médico Veterinário da AGED-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Médico Veterinário da AGED-MA em PDF?",
@@ -2957,7 +2957,7 @@
           "detalhe": "21 normas em texto vigente, RIISPOA completo"
         }
       ],
-      "subheadline": "Fiscal Estadual Agropecuário · Médico Veterinário · Cargo 1 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Fiscal Estadual Agropecuário · Médico Veterinário · Cargo 1 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-aged-ma-medico-veterinario-2027-simulados-3d.webp",
         "/assets/capa-aged-ma-medico-veterinario-2027-terceiro-3d.webp"
@@ -2968,7 +2968,7 @@
         "salario": "R$ 5.794,62 (40h)",
         "vagas": "32",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Medicina Veterinária",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1928,
@@ -3076,8 +3076,8 @@
   },
   "exam": {
    "date": "2027-04-11",
-   "confirmed": false,
-   "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+   "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+   "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
    "sourceUrl": "https://www.concursosfcc.com.br/"
   },
   "faqExtra": [
@@ -3095,7 +3095,7 @@
    },
    {
     "q": "Quando é a prova de Engenheiro Florestal da AGED-MA no Concurso Unificado do Maranhão?",
-    "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+    "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
    },
    {
     "q": "O edital cita a Portaria SEMA nº 308/2023. A apostila cobre?",
@@ -3128,7 +3128,7 @@
      "detalhe": "37 normas: Código Florestal, Decreto 24.114, Lei 10.711, Portaria SEMA 380"
     }
    ],
-   "subheadline": "Fiscal Estadual Agropecuário · Engenheiro Florestal · Cargo 3 · Banca FCC · Prova prevista para 11/04/2027",
+   "subheadline": "Fiscal Estadual Agropecuário · Engenheiro Florestal · Cargo 3 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
    "comboCovers": [
     "/assets/capa-aged-ma-engenheiro-florestal-2027-simulados-3d.webp",
     "/assets/capa-aged-ma-engenheiro-florestal-2027-terceiro-3d.webp"
@@ -3139,7 +3139,7 @@
     "salario": "R$ 5.794,62 (40h)",
     "vagas": "1",
     "taxa": "R$ 120,00",
-    "inscricoes": "05/01/2027 a 04/02/2027",
+    "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
     "requisito": "Graduação em Engenharia Florestal",
     "url": "https://www.concursosfcc.com.br/",
     "paginas": 2290,
@@ -3246,8 +3246,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -3265,7 +3265,7 @@
       },
       {
         "q": "Quando é a prova de Engenheiro Agrônomo da AGED-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Engenheiro Agrônomo da AGED-MA em PDF?",
@@ -3294,7 +3294,7 @@
           "detalhe": "35 normas: Decreto 24.114, Lei 10.711, Lei 14.785 e leis do MA"
         }
       ],
-      "subheadline": "Fiscal Estadual Agropecuário · Engenheiro Agrônomo · Cargo 2 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Fiscal Estadual Agropecuário · Engenheiro Agrônomo · Cargo 2 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-aged-ma-engenheiro-agronomo-2027-simulados-3d.webp",
         "/assets/capa-aged-ma-engenheiro-agronomo-2027-terceiro-3d.webp"
@@ -3305,7 +3305,7 @@
         "salario": "R$ 5.794,62 (40h)",
         "vagas": "12",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Engenharia Agronômica",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 2050,
@@ -3411,8 +3411,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -3430,7 +3430,7 @@
       },
       {
         "q": "Quando é a prova de Psicologia da FASE-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Psicologia da FASE-MA em PDF?",
@@ -3459,7 +3459,7 @@
           "detalhe": "14 normas: ECA, SINASE, CONANDA, CNJ e CFP"
         }
       ],
-      "subheadline": "Especialista Socioeducativo · Psicologia · Cargo 32 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Especialista Socioeducativo · Psicologia · Cargo 32 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-fase-ma-especialista-socioeducativo-psicologia-2027-simulados-3d.webp",
         "/assets/capa-fase-ma-especialista-socioeducativo-psicologia-2027-terceiro-3d.webp"
@@ -3470,7 +3470,7 @@
         "salario": "R$ 4.787,58 (30h)",
         "vagas": "21",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Psicologia e registro no CRP",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1590,
@@ -3577,8 +3577,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -3596,7 +3596,7 @@
       },
       {
         "q": "Quando é a prova de Serviço Social da FASE-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Serviço Social da FASE-MA em PDF?",
@@ -3625,7 +3625,7 @@
           "detalhe": "22 normas: ECA, SINASE, CFESS, LOAS, SUS e CDC"
         }
       ],
-      "subheadline": "Especialista Socioeducativo · Serviço Social · Cargo 33 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Especialista Socioeducativo · Serviço Social · Cargo 33 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-fase-ma-especialista-socioeducativo-servico-social-2027-simulados-3d.webp",
         "/assets/capa-fase-ma-especialista-socioeducativo-servico-social-2027-terceiro-3d.webp"
@@ -3636,7 +3636,7 @@
         "salario": "R$ 4.787,58 (30h)",
         "vagas": "21",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Serviço Social e registro no CRESS",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1824,
@@ -3743,8 +3743,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -3762,7 +3762,7 @@
       },
       {
         "q": "Quando é a prova de Direito da FASE-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Direito da FASE-MA em PDF?",
@@ -3791,7 +3791,7 @@
           "detalhe": "25 normas: ECA, SINASE, Estatuto MA, Juizados, MS, ACP"
         }
       ],
-      "subheadline": "Especialista Socioeducativo · Direito · Cargo 25 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Especialista Socioeducativo · Direito · Cargo 25 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-fase-ma-especialista-socioeducativo-direito-2027-simulados-3d.webp",
         "/assets/capa-fase-ma-especialista-socioeducativo-direito-2027-terceiro-3d.webp"
@@ -3802,7 +3802,7 @@
         "salario": "R$ 4.787,58 (30h)",
         "vagas": "15",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Direito (sem exigência de OAB)",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 2462,
@@ -3909,8 +3909,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -3928,7 +3928,7 @@
       },
       {
         "q": "Quando é a prova de Enfermagem da FASE-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Enfermagem da FASE-MA em PDF?",
@@ -3957,7 +3957,7 @@
           "detalhe": "19 normas: ECA, SINASE, Lei 7.498, Cofen, SUS, 10.216"
         }
       ],
-      "subheadline": "Especialista Socioeducativo · Enfermagem · Cargo 28 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Especialista Socioeducativo · Enfermagem · Cargo 28 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-fase-ma-especialista-socioeducativo-enfermagem-2027-simulados-3d.webp",
         "/assets/capa-fase-ma-especialista-socioeducativo-enfermagem-2027-terceiro-3d.webp"
@@ -3968,7 +3968,7 @@
         "salario": "R$ 4.787,58 (30h)",
         "vagas": "15",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Enfermagem e registro no Coren",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1795,
@@ -4075,8 +4075,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -4094,7 +4094,7 @@
       },
       {
         "q": "Quando é a prova de Pedagogia da FASE-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Pedagogia da FASE-MA em PDF?",
@@ -4123,7 +4123,7 @@
           "detalhe": "17 normas: ECA, SINASE, LDB, PNE, CNE/CEB 3, Decreto 9.579"
         }
       ],
-      "subheadline": "Especialista Socioeducativo · Pedagogia · Cargo 31 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Especialista Socioeducativo · Pedagogia · Cargo 31 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-fase-ma-especialista-socioeducativo-pedagogia-2027-simulados-3d.webp",
         "/assets/capa-fase-ma-especialista-socioeducativo-pedagogia-2027-terceiro-3d.webp"
@@ -4134,7 +4134,7 @@
         "salario": "R$ 4.787,58 (30h)",
         "vagas": "14",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Pedagogia",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1969,
@@ -4241,8 +4241,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -4260,7 +4260,7 @@
       },
       {
         "q": "Quando é a prova de Terapia Ocupacional da FASE-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Terapia Ocupacional da FASE-MA em PDF?",
@@ -4289,7 +4289,7 @@
           "detalhe": "15 normas: ECA, SINASE, DL 938, Lei 6.316, COFFITO 425, Lei 10.216"
         }
       ],
-      "subheadline": "Especialista Socioeducativo · Terapia Ocupacional · Cargo 34 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Especialista Socioeducativo · Terapia Ocupacional · Cargo 34 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-fase-ma-especialista-socioeducativo-terapia-ocupacional-2027-simulados-3d.webp",
         "/assets/capa-fase-ma-especialista-socioeducativo-terapia-ocupacional-2027-terceiro-3d.webp"
@@ -4300,7 +4300,7 @@
         "salario": "R$ 4.787,58 (30h)",
         "vagas": "1",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Terapia Ocupacional e registro no conselho",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1535,
@@ -4407,8 +4407,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -4426,7 +4426,7 @@
       },
       {
         "q": "Quando é a prova de Técnico Previdenciário do IPREV-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. As provas objetivas estão previstas para 11/04/2027, pela manhã, com 3 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. As provas objetivas estão previstas para 11/04/2027, pela manhã, com 3 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Técnico Previdenciário do IPREV-MA em PDF?",
@@ -4455,7 +4455,7 @@
           "detalhe": "11 normas: CF, EC 103, Lei 9.717, LCs 108 e 109, Lei 6.107/MA"
         }
       ],
-      "subheadline": "Técnico Previdenciário · Cargo 38 · Nível médio · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Técnico Previdenciário · Cargo 38 · Nível médio · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-iprev-ma-tecnico-previdenciario-2027-simulados-3d.webp",
         "/assets/capa-iprev-ma-tecnico-previdenciario-2027-terceiro-3d.webp"
@@ -4466,7 +4466,7 @@
         "salario": "R$ 2.507,00 + GEAP (30h)",
         "vagas": "13",
         "taxa": "R$ 60,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Ensino médio completo",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 2185,
@@ -4572,8 +4572,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas de nível médio previstas para 11/04/2027, pela manhã (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -4591,7 +4591,7 @@
       },
       {
         "q": "Quando é a prova da SEMA-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Técnico Ambiental da SEMA-MA em PDF?",
@@ -4620,7 +4620,7 @@
           "detalhe": "20 normas ambientais em texto vigente"
         }
       ],
-      "subheadline": "Técnico Ambiental · Cargo 39 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Técnico Ambiental · Cargo 39 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-sema-ma-tecnico-ambiental-2027-simulados-3d.webp",
         "/assets/capa-sema-ma-tecnico-ambiental-2027-terceiro-3d.webp"
@@ -4631,7 +4631,7 @@
         "salario": "R$ 3.160,70 (40h)",
         "vagas": "35",
         "taxa": "R$ 60,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Nível médio profissionalizante em Contabilidade, Química, Saneamento, Agrimensura e Agropecuária ou Laboratório",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1743,
@@ -4740,8 +4740,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -4759,7 +4759,7 @@
       },
       {
         "q": "Quando é a prova de Engenheiro Florestal da SEMA-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Engenheiro Florestal da SEMA-MA em PDF?",
@@ -4788,7 +4788,7 @@
           "detalhe": "20 normas: Código Florestal, Mata Atlântica, SNUC, Lei 15.190, PSA, Lei 14.944"
         }
       ],
-      "subheadline": "Analista Ambiental · Engenheiro Florestal · Cargo 13 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Analista Ambiental · Engenheiro Florestal · Cargo 13 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-sema-ma-analista-ambiental-engenheiro-florestal-2027-simulados-3d.webp",
         "/assets/capa-sema-ma-analista-ambiental-engenheiro-florestal-2027-terceiro-3d.webp"
@@ -4799,7 +4799,7 @@
         "salario": "R$ 6.046,56 (40h)",
         "vagas": "14",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Engenharia Florestal e registro no conselho",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1859,
@@ -4908,8 +4908,8 @@
     },
     "exam": {
       "date": "2027-04-11",
-      "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 02/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (01/12/2026) — inscrições de 05/01/2027 a 04/02/2027; provas objetivas e discursiva de nível superior previstas para 11/04/2027, à tarde (cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -4927,7 +4927,7 @@
       },
       {
         "q": "Quando é a prova de Engenheiro Agrônomo da SEMA-MA no Concurso Unificado do Maranhão?",
-        "a": "As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração."
       },
       {
         "q": "Onde comprar a apostila de Engenheiro Agrônomo da SEMA-MA em PDF?",
@@ -4956,7 +4956,7 @@
           "detalhe": "20 normas: Código Florestal, Lei 15.190, SNUC, águas, agrotóxicos, Portaria SEMA 380"
         }
       ],
-      "subheadline": "Analista Ambiental · Engenheiro Agrônomo · Cargo 9 · Banca FCC · Prova prevista para 11/04/2027",
+      "subheadline": "Analista Ambiental · Engenheiro Agrônomo · Cargo 9 · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-sema-ma-analista-ambiental-engenheiro-agronomo-2027-simulados-3d.webp",
         "/assets/capa-sema-ma-analista-ambiental-engenheiro-agronomo-2027-terceiro-3d.webp"
@@ -4967,7 +4967,7 @@
         "salario": "R$ 6.046,56 (40h)",
         "vagas": "9",
         "taxa": "R$ 120,00",
-        "inscricoes": "05/01/2027 a 04/02/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Engenharia Agronômica e registro no conselho",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1988,
@@ -16843,8 +16843,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "faqExtra": [
@@ -16854,7 +16854,7 @@
       },
       {
         "q": "Quando é a prova da SEDUC-MA para professor e qual é a banca?",
-        "a": "A banca é a Fundação Carlos Chagas (FCC). As inscrições vão de 14/12/2026 a 29/01/2027 (taxa de R$ 120,00), e as provas objetivas e a redação estão previstas para 04/04/2027, de manhã, com 4 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: A banca é a Fundação Carlos Chagas (FCC). As inscrições vão de 14/12/2026 a 29/01/2027 (taxa de R$ 120,00), e as provas objetivas e a redação estão previstas para 04/04/2027, de manhã, com 4 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís."
       },
       {
         "q": "Como é a prova de Professor de Língua Portuguesa da SEDUC-MA?",
@@ -16891,7 +16891,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor(a) de Língua Portuguesa · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor(a) de Língua Portuguesa · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-lingua-portuguesa-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-lingua-portuguesa-2026-terceiro-3d.webp"
@@ -16902,7 +16902,7 @@
         "salario": "R$ 3.836,25 + gratificações (40h)",
         "vagas": "291",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura em Letras com habilitação em Língua Portuguesa",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1062,
@@ -17008,8 +17008,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Concurso Unificado MA 2026 Matemática em PDF | Trilha Aprova",
@@ -17034,7 +17034,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor(a) de Matemática · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor(a) de Matemática · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-matematica-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-matematica-2026-terceiro-3d.webp"
@@ -17045,7 +17045,7 @@
         "salario": "R$ 3.836,25 + gratificações (40h)",
         "vagas": "277",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura em Matemática (ou em Ciências com habilitação em Matemática)",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1102,
@@ -17070,7 +17070,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor de Matemática são 277 vagas e vencimento de R$ 3.836,25."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor de Matemática são 277 vagas e vencimento de R$ 3.836,25."
       },
       {
         "q": "Onde comprar a apostila em PDF?",
@@ -17169,8 +17169,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA 2026 Supervisão Escolar em PDF | Trilha Aprova",
@@ -17195,7 +17195,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Especialista em Educação – Supervisão Escolar · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Especialista em Educação – Supervisão Escolar · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-especialista-supervisao-escolar-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-especialista-supervisao-escolar-2026-terceiro-3d.webp"
@@ -17206,7 +17206,7 @@
         "salario": "R$ 1.918,12 (40h)",
         "vagas": "170",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura plena em Pedagogia",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1152,
@@ -17231,7 +17231,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Supervisão Escolar?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Especialista em Educação – Supervisão Escolar são 170 vagas, com vencimento inicial de R$ 1.918,12 para 40 horas."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Especialista em Educação – Supervisão Escolar são 170 vagas, com vencimento inicial de R$ 1.918,12 para 40 horas."
       },
       {
         "q": "Onde comprar a apostila em PDF?",
@@ -17331,8 +17331,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA 2026 Professor AEE em PDF | Trilha Aprova",
@@ -17357,7 +17357,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – Atendimento Educacional Especializado · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – Atendimento Educacional Especializado · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-aee-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-aee-2026-terceiro-3d.webp"
@@ -17368,7 +17368,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "188",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura Plena + curso de 120 horas na área de deficiência intelectual",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1499,
@@ -17393,7 +17393,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de AEE?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Atendimento Educacional Especializado são 188 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas. O requisito é Licenciatura Plena acrescida de curso de, no mínimo, 120 horas na área de deficiência intelectual."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Atendimento Educacional Especializado são 188 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas. O requisito é Licenciatura Plena acrescida de curso de, no mínimo, 120 horas na área de deficiência intelectual."
       },
       {
         "q": "A apostila já usa o Decreto nº 12.686/2025?",
@@ -17496,8 +17496,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA 2026 Professor Biologia em PDF | Trilha Aprova",
@@ -17522,7 +17522,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – Biologia · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – Biologia · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-biologia-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-biologia-2026-terceiro-3d.webp"
@@ -17533,7 +17533,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "167",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura Plena em Biologia ou em Ciências Naturais",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1150,
@@ -17558,7 +17558,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de Biologia?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Biologia são 167 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas. O requisito é Licenciatura Plena em Biologia ou em Ciências Naturais."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Biologia são 167 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas. O requisito é Licenciatura Plena em Biologia ou em Ciências Naturais."
       },
       {
         "q": "A apostila ensina as contas de genética?",
@@ -17661,8 +17661,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA 2026 Professor História em PDF | Trilha Aprova",
@@ -17687,7 +17687,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – História · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – História · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-historia-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-historia-2026-terceiro-3d.webp"
@@ -17698,7 +17698,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "163",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura Plena em História (ou Estudos Sociais/Ciências Humanas com habilitação em História)",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1020,
@@ -17723,7 +17723,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de História?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – História são 163 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – História são 163 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
       },
       {
         "q": "O edital de História fala em cultura capixaba. A apostila trata disso?",
@@ -17827,8 +17827,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA 2026 Professor Química em PDF | Trilha Aprova",
@@ -17853,7 +17853,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – Química · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – Química · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-quimica-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-quimica-2026-terceiro-3d.webp"
@@ -17864,7 +17864,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "142",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura Plena em Química (ou em Ciências/Ciências Naturais com habilitação em Química, ou formação pedagógica com habilitação em Química)",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1117,
@@ -17889,7 +17889,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de Química?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Química são 142 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Química são 142 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
       },
       {
         "q": "A apostila tem contas de Química resolvidas?",
@@ -17993,8 +17993,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA 2026 Professor Geografia em PDF | Trilha Aprova",
@@ -18019,7 +18019,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – Geografia · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – Geografia · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-geografia-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-geografia-2026-terceiro-3d.webp"
@@ -18030,7 +18030,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "141",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura Plena em Geografia (ou em Ciências Humanas ou Estudos Sociais com habilitação em Geografia, ou formação pedagógica com habilitação em Geografia)",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1257,
@@ -18055,7 +18055,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de Geografia?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Geografia são 141 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Geografia são 141 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
       },
       {
         "q": "A apostila aprofunda a Geografia do Maranhão?",
@@ -18159,8 +18159,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA 2026 Professor Física em PDF | Trilha Aprova",
@@ -18185,7 +18185,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – Física · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – Física · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-fisica-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-fisica-2026-terceiro-3d.webp"
@@ -18196,7 +18196,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "123",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura Plena em Física ou Licenciatura Plena em Ciências Naturais",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1335,
@@ -18221,7 +18221,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de Física?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Física são 123 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Física são 123 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
       },
       {
         "q": "A apostila traz as contas de Física resolvidas?",
@@ -18325,8 +18325,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA 2026 Professor Inglês em PDF | Trilha Aprova",
@@ -18351,7 +18351,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – Língua Estrangeira Inglês · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – Língua Estrangeira Inglês · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-ingles-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-ingles-2026-terceiro-3d.webp"
@@ -18362,7 +18362,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "121",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura Plena em Letras com habilitação em Língua Estrangeira Inglês, Licenciatura Plena em Linguagens, Códigos e suas Tecnologias com habilitação em Inglês, ou curso superior com Programa Especial de Formação Pedagógica em Inglês",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1187,
@@ -18387,7 +18387,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de Inglês?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Língua Estrangeira Inglês são 121 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Língua Estrangeira Inglês são 121 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
       },
       {
         "q": "As questões de inglês vêm com texto, como na prova da FCC?",
@@ -18492,8 +18492,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA Professor Educação Física em PDF | Trilha Aprova",
@@ -18518,7 +18518,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – Educação Física · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – Educação Física · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-educacao-fisica-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-educacao-fisica-2026-terceiro-3d.webp"
@@ -18529,7 +18529,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "118",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura Plena em Educação Física, Licenciatura Plena em Linguagens, Códigos e suas Tecnologias com habilitação em Educação Física, ou curso superior com Programa Especial de Formação Pedagógica em Educação Física",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1052,
@@ -18554,7 +18554,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de Educação Física?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Educação Física são 118 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Educação Física são 118 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
       },
       {
         "q": "A apostila tem questões sobre situações de aula, como a FCC cobra?",
@@ -18659,8 +18659,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA Professor de Filosofia em PDF | Trilha Aprova",
@@ -18685,7 +18685,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – Filosofia · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – Filosofia · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-filosofia-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-filosofia-2026-terceiro-3d.webp"
@@ -18696,7 +18696,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "102",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura Plena em Filosofia, Licenciatura Plena em Ciências Humanas e suas Tecnologias com habilitação em Filosofia, ou curso superior com Programa Especial de Formação Pedagógica em Filosofia",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1403,
@@ -18721,7 +18721,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de Filosofia?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Filosofia são 102 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Filosofia são 102 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
       },
       {
         "q": "A apostila ensina a reconhecer o autor de cada tese, como a FCC cobra?",
@@ -18826,8 +18826,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA Professor de Arte em PDF | Trilha Aprova",
@@ -18852,7 +18852,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – Arte · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – Arte · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-arte-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-arte-2026-terceiro-3d.webp"
@@ -18863,7 +18863,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "79",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura Plena em Educação Artística, Licenciatura Plena em Linguagens, Códigos e suas Tecnologias com habilitação em Arte, Licenciatura Plena em Arte em qualquer linguagem (Artes Visuais, Artes Plásticas, Música, Teatro, Artes Cênicas ou Dança), ou curso superior com Programa Especial de Formação Pedagógica em Arte",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1225,
@@ -18888,7 +18888,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de Arte?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Arte são 79 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Arte são 79 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
       },
       {
         "q": "A apostila cobre a cultura popular do Maranhão e a Abordagem Triangular?",
@@ -18993,8 +18993,8 @@
     },
     "exam": {
       "date": "2027-04-04",
-      "confirmed": false,
-      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações)",
+      "confirmed": false, "suspended": true, "suspendedTitle": "Concurso suspenso pelo TCE-MA em 11/12/2026", "suspendedNote": "A FCC suspendeu as inscrições e as provas até nova deliberação do Tribunal, e o governo do Estado recorreu. A apostila segue o edital publicado; se ele for retificado, a versão atualizada aparece na área de quem já comprou.",
+      "source": "FCC, Edital nº 01/2026 de Abertura de Inscrições do Concurso Público Unificado do Estado do Maranhão (17/11/2026) — inscrições de 14/12/2026 a 29/01/2027; aplicação das provas objetivas e discursivas prevista para 04/04/2027 (Anexo IV, cronograma sujeito a alterações) · Suspensão: medida cautelar do TCE-MA de 11/12/2026 (Processo nº 7899/2026); comunicado da SEAD/FCC de 14/12/2026 suspendeu inscrições, isenções e provas até nova deliberação do Tribunal.",
       "sourceUrl": "https://www.concursosfcc.com.br/"
     },
     "seoTitle": "Apostila Unificado MA Professor de Sociologia em PDF | Trilha Aprova",
@@ -19019,7 +19019,7 @@
           "detalhe": "Grade do edital, modelos e temas para treinar"
         }
       ],
-      "subheadline": "Professor – Sociologia · Banca FCC · Prova prevista para 04/04/2027",
+      "subheadline": "Professor – Sociologia · Banca FCC · Concurso suspenso pelo TCE-MA · nova data a definir",
       "comboCovers": [
         "/assets/capa-seduc-ma-professor-sociologia-2026-simulados-3d.webp",
         "/assets/capa-seduc-ma-professor-sociologia-2026-terceiro-3d.webp"
@@ -19030,7 +19030,7 @@
         "salario": "R$ 3.836,25 (40h)",
         "vagas": "76",
         "taxa": "R$ 120,00",
-        "inscricoes": "14/12/2026 a 29/01/2027",
+        "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Curso de graduação em Sociologia, Licenciatura Plena em Ciências Sociais com habilitação em Sociologia, Licenciatura Plena em Ciências Humanas e suas Tecnologias com habilitação em Sociologia, ou curso superior com certificado de Programa Especial de Formação Pedagógica com habilitação na disciplina Sociologia",
         "url": "https://www.concursosfcc.com.br/",
         "paginas": 1149,
@@ -19055,7 +19055,7 @@
       },
       {
         "q": "Quando é a prova do Concurso Unificado do Maranhão para Professor de Sociologia?",
-        "a": "As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Sociologia são 76 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
+        "a": "Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Sociologia são 76 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas."
       },
       {
         "q": "A apostila cobre os clássicos e o pensamento social brasileiro?",
