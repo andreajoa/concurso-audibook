@@ -1,0 +1,35 @@
+name: Unificado MA suspenso - páginas do site na nuvem
+on:
+  push:
+    branches: [claude/unificado-suspenso]
+    paths: ['.github/workflows/susp-site.yml']
+permissions:
+  contents: write
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Testes
+        run: npm test
+      - name: Gerar HTML, sitemap, llms e feed
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: npm run verify && npm run verify:seo
+      - name: Conferir o aviso nas páginas
+        run: |
+          n=$(grep -l 'Concurso suspenso pelo TCE-MA em 11/12/2026' public/apostilas/*.html | wc -l); echo "páginas com aviso: $n"; test "$n" -ge 37
+          ! grep -l 'data-exam="2027-04-11"\|data-exam="2027-04-04"' public/apostilas/*.html
+      - name: Gravar no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/susp-site.yml
+          git add -A public content products
+          git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
+          git commit -q -m "Unificado MA suspenso: páginas do site geradas na nuvem (build-seo)"
+          git push -q origin HEAD:claude/unificado-suspenso
