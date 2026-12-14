@@ -72,7 +72,7 @@ Apenas para acessar a área individual e baixar os arquivos. Depois do download,
 São 291 vagas para o cargo 22, Professor de Língua Portuguesa da SEDUC-MA: 204 de ampla concorrência, 29 para pessoas com deficiência e 58 para candidatos negros. O vencimento inicial é de R$ 3.836,25 para 40 horas semanais, mais gratificações (Anexo VI do edital).
 
 ### Quando é a prova da SEDUC-MA para professor e qual é a banca?
-A banca é a Fundação Carlos Chagas (FCC). As inscrições vão de 14/12/2026 a 29/01/2027 (taxa de R$ 120,00), e as provas objetivas e a redação estão previstas para 04/04/2027, de manhã, com 4 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: A banca é a Fundação Carlos Chagas (FCC). As inscrições vão de 14/12/2026 a 29/01/2027 (taxa de R$ 120,00), e as provas objetivas e a redação estão previstas para 04/04/2027, de manhã, com 4 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
 
 ### Como é a prova de Professor de Língua Portuguesa da SEDUC-MA?
 São 20 questões de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2), todas com cinco alternativas, mais uma redação dissertativo-argumentativa de 20 a 30 linhas. É preciso média 6,00 nas objetivas e nota 6,00 na redação. Para o cargo 22, os Gerais são Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Informática, sem Língua Portuguesa.

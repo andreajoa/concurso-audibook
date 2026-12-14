@@ -80,7 +80,7 @@ Pelo Edital nº 02/2026 (FCC), cargo 4: 20 questões de Conhecimentos Gerais (L�
 São 30 vagas (21 de ampla concorrência, 3 para pessoas com deficiência e 6 para candidatos negros). O vencimento inicial é de R$ 4.922,75 para 30 horas semanais, mais as gratificações previstas no Anexo VI do edital. O requisito é graduação em qualquer área.
 
 ### Quando é a prova de Analista de Trânsito do Detran-MA?
-As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
 
 ### Onde comprar a apostila do Detran-MA em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.

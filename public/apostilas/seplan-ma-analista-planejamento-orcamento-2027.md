@@ -79,7 +79,7 @@ Pelo Edital nº 01/2026 (FCC), cargo 29: 20 questões de Conhecimentos Gerais (L
 São 5 vagas (3 de ampla concorrência, 1 para pessoas com deficiência e 1 para candidatos negros), além de cadastro de reserva. O vencimento inicial é de R$ 11.662,98 para 40 horas semanais. O requisito é graduação em Administração, Contabilidade, Direito ou Economia, com pós-graduação em Orçamento Público e Finanças Públicas ou equivalente.
 
 ### Quando é a prova da SEPLAN-MA?
-As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 180,00. As provas objetivas e a Redação estão previstas para 04/04/2027, pela manhã (4 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 180,00. As provas objetivas e a Redação estão previstas para 04/04/2027, pela manhã (4 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
 
 ### Onde comprar a apostila de Analista de Planejamento e Orçamento da SEPLAN-MA em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.

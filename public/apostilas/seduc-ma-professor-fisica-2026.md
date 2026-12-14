@@ -76,7 +76,7 @@ R$ 41,90 em pagamento único, com PDF de 1.335 páginas, 2.317 questões comenta
 Pelo Edital nº 01/2026 (FCC), cargo 16: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2, sobre cinemática e dinâmica, energia e momento linear, rotação, gravitação e estática, ondas e fluidos, termologia e termodinâmica, eletricidade e eletromagnetismo, matriz energética, óptica, relatividade e Física Quântica, radiações, astronomia, História e Filosofia da Ciência e Metodologia de Ensino da Física, além de redação.
 
 ### Quando é a prova do Concurso Unificado do Maranhão para Professor de Física?
-As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Física são 123 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Física são 123 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas.
 
 ### A apostila traz as contas de Física resolvidas?
 Sim. Cada módulo tem exemplos resolvidos passo a passo, com as convenções que a prova costuma informar (g = 10 m/s², π = 3), e centenas de questões de cálculo comentadas, de lançamento oblíquo e MHS a circuitos, lentes, relatividade e decaimento radioativo.

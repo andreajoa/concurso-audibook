@@ -80,7 +80,7 @@ Pelo Edital nº 02/2026 (FCC), cargo 37: 20 questões de Conhecimentos Gerais (L
 São 55 vagas (38 de ampla concorrência, 6 para pessoas com deficiência e 11 para candidatos negros). O vencimento inicial é de R$ 2.080,24 para 30 horas semanais, mais a Gratificação de Atividade de Trânsito prevista no Anexo VI do edital. O requisito é o certificado de conclusão do ensino médio.
 
 ### Quando é a prova do Detran-MA no Concurso Unificado do Maranhão?
-As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 11/04/2027, pela manhã, com 3 horas de duração, em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
 
 ### Onde comprar a apostila do Detran-MA em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.

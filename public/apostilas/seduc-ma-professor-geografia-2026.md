@@ -76,7 +76,7 @@ R$ 41,90 em pagamento único, com PDF de 1.257 páginas, 2.512 questões comenta
 Pelo Edital nº 01/2026 (FCC), cargo 17: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2, sobre pensamento geográfico, cartografia e geotecnologias, estudo da Terra e quadro natural, espaço mundial e globalização, população, campo e cidade, o Brasil natural e humano, a Geografia do Maranhão e a Metodologia de Ensino da Geografia, além de redação.
 
 ### Quando é a prova do Concurso Unificado do Maranhão para Professor de Geografia?
-As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Geografia são 141 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Geografia são 141 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas.
 
 ### A apostila aprofunda a Geografia do Maranhão?
 Sim. Além do módulo de Geografia e História do Maranhão dos Conhecimentos Gerais, o Módulo 11 aprofunda relevo, clima, vegetação, rios, economia, rede urbana e questões ambientais do estado, como pede o Anexo V, e traz a metodologia de ensino com a BNCC.

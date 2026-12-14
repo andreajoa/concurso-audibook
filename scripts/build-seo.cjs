@@ -836,7 +836,8 @@ for (const p of products) {
     (hasSample ? `<a class="combo-sample-link" href="#amostra">Ver amostra grátis antes de comprar</a>` : '') +
     '<a class="combo-member-link" href="/membros">Membros do Clube Trilha Aprova têm 15% de desconto na 1ª compra →</a>' +
     '</div><div class="combo-visual-wrap">' + visual + '</div></div></section>' +
-    (examIso ? `<div class="combo-countdown" data-exam="${esc(examIso)}"><strong>Prova prevista para ${esc(examBr)}</strong> <span class="combo-days"></span> · comece hoje e chegue revisado.</div>` : '');
+    (p.exam && p.exam.suspended ? `<div class="combo-countdown combo-suspenso" role="note"><strong>${esc(p.exam.suspendedTitle || 'Concurso suspenso')}</strong> · ${esc(p.exam.suspendedNote || 'Inscrições e provas aguardam nova data.')}</div>`
+      : examIso ? `<div class="combo-countdown" data-exam="${esc(examIso)}"><strong>Prova prevista para ${esc(examBr)}</strong> <span class="combo-days"></span> · comece hoje e chegue revisado.</div>` : '');
 
   const body =
     `<section class="combo-section"><h2>${p.kind === 'curso' ? 'Curso, modelos e correção Trilha Aprova + audiobook incluso' : '3 cadernos em 1 PDF + audiobook incluso'}</h2>` +
@@ -2871,7 +2872,7 @@ const cargosHtml = '<!-- cargos:start --><section class="ac-cargos shell" id="ca
   comDados.map(p => { const k = p.storefront.concurso; return '<tr>' +
     `<td class="ac-cargo"><a href="/apostilas/${p.slug}"><strong>${esc(k.cargo)}</strong></a><small>${esc(k.local)}${p.examBoard ? ' · ' + esc(p.examBoard) : ''}</small></td>` +
     `<td class="ac-vagas" data-label="Vagas">${esc(k.vagas || '—')}</td><td class="ac-sal" data-label="Remuneração">${esc(k.salario)}</td><td class="ac-insc-data" data-label="Inscrições">${esc(k.inscricoes || '—')}</td><td class="ac-taxa" data-label="Taxa">${esc(k.taxa || 'ver edital')}</td><td class="ac-req" data-label="Requisito">${esc(k.requisito || '—')}</td>` +
-    `<td class="ac-btns"><a class="ac-ler" href="/apostilas/${p.slug}">Ler mais</a>${k.url && !/encerrad/i.test(k.inscricoes || '') ? `<a class="ac-insc" href="${esc(k.url)}" target="_blank" rel="noopener nofollow">Fazer inscrição ↗</a>` : ''}</td></tr>`; }).join('') +
+    `<td class="ac-btns"><a class="ac-ler" href="/apostilas/${p.slug}">Ler mais</a>${k.url && !/encerrad|suspens/i.test(k.inscricoes || '') ? `<a class="ac-insc" href="${esc(k.url)}" target="_blank" rel="noopener nofollow">Fazer inscrição ↗</a>` : ''}</td></tr>`; }).join('') +
   '</tbody></table></div><p class="ac-cargos-note">Dados conferidos em sites de notícias e editais em ' + esc(BUILD_DATE) + '. Valores e datas podem mudar com retificações: o edital oficial é sempre a referência.</p></section><!-- cargos:end -->';
 home = home.replace(/<!-- cargos:start -->[\s\S]*?<!-- cargos:end -->/, '');
 /* Faixa "Novidade: simulados" na home (13/11/2026, modelo enviado pelo André, na paleta Trilha Aprova). */
