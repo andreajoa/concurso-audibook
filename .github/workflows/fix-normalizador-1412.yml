@@ -1,0 +1,110 @@
+name: Normalizador (parágrafos colados § §, ordinais Lei no/art. 2o) e SEMA Técnico (ADI 3.378, Conama 357 XXXVIII) - 9 apostilas - portões e PDF
+# 14/12/2026: normalizador corrigido em 9 apostilas publicadas (PDF novo, backup do antigo em docs/_antes_20261214/)
+on:
+  push:
+    branches: [claude/fix-normalizador-1412]
+    paths: ['.github/workflows/fix-normalizador-1412.yml']
+permissions:
+  contents: write
+concurrency:
+  group: fix-normalizador-1412
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        include:
+          - {SLUG: sema-ma-tecnico-ambiental-2027, PASTA: 'SEMA-MA Técnico Ambiental 2027', MINPAG: 1727, VIVO: 1, DEVE: 'SEMA-MA|Técnico Ambiental', NAO: '§ § 1|§ § 2|Lei no 9'}
+          - {SLUG: tce-go-tecnico-controle-externo-2027, PASTA: 'TCE-GO Técnico de Controle Externo', MINPAG: 2091, VIVO: 1, DEVE: 'TCE-GO|Técnico de Controle Externo', NAO: '§ § 1|§ § 2|Lei no 9'}
+          - {SLUG: fase-ma-especialista-socioeducativo-psicologia-2027, PASTA: 'FASE-MA Especialista Socioeducativo Psicologia 2027', MINPAG: 1575, VIVO: 1, DEVE: 'FASE-MA|Psicologia', NAO: '§ § 1|§ § 2|Lei no 9'}
+          - {SLUG: caixa-tecnico-bancario-novo-2027, PASTA: 'Caixa Técnico Bancário 2027', MINPAG: 1404, VIVO: 1, DEVE: 'Caixa|Técnico Bancário', NAO: '§ § 1|§ § 2|Lei no 9'}
+          - {SLUG: guarda-municipal-campinas-2026, PASTA: 'GCM Campinas Guarda Municipal 2027', MINPAG: 1405, VIVO: 1, DEVE: 'Campinas|Guarda', NAO: '§ § 1|§ § 2|Lei no 9'}
+          - {SLUG: pc-pe-agente-de-policia-2026, PASTA: 'PC-PE Agente de Polícia 2027', MINPAG: 1645, VIVO: 1, DEVE: 'PC-PE|Agente de Polícia', NAO: '§ § 1|§ § 2|Lei no 9'}
+          - {SLUG: pc-pe-delegado-de-policia-2026, PASTA: 'PC-PE Delegado de Polícia 2027', MINPAG: 1759, VIVO: 1, DEVE: 'PC-PE|Delegado', NAO: '§ § 1|§ § 2|Lei no 9'}
+          - {SLUG: pc-pe-escrivao-de-policia-2026, PASTA: 'PC-PE Escrivão de Polícia 2027', MINPAG: 1595, VIVO: 1, DEVE: 'PC-PE|Escrivão', NAO: '§ § 1|§ § 2|Lei no 9'}
+          - {SLUG: prf-policial-rodoviario-federal-2027, PASTA: 'PRF Policial Rodoviário Federal 2027', MINPAG: 1843, VIVO: 1, DEVE: 'PRF|Policial Rodoviário Federal', NAO: '§ § 1|§ § 2|Lei no 9'}
+    env:
+      SLUG: ${{ matrix.SLUG }}
+      PASTA: ${{ matrix.PASTA }}
+      MINPAG: ${{ matrix.MINPAG }}
+      DEVE: ${{ matrix.DEVE }}
+      NAO: ${{ matrix.NAO }}
+      VIVO: ${{ matrix.VIVO }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacotes (apostila + portões)
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/877762015 > ap.zip
+          test "$(stat -c%s ap.zip)" -eq 70511064
+          python -I -c "import zipfile, unicodedata as u; fx = lambda m: u.normalize('NFC', m.filename if m.flag_bits & 0x800 else m.filename.encode('cp437').decode('utf-8')); [[(setattr(m, 'filename', fx(m)), zf.extract(m, 'w')) for m in zf.infolist()] for zf in map(zipfile.ZipFile, ('ap.zip',))]"
+          ls w
+          ln -s "w/$PASTA/v1" v1 && test -f v1/build_cloud.py
+      - name: Portão de conteúdo
+        run: cd w && python -u _Operação/auditar_conteudo.py "$PASTA"
+      - name: Alternativas (a correta não pode ser sempre a mais longa)
+        run: cd w && python -u _Operação/conferir_alternativas.py "$PASTA" --detalhe
+      - name: Lei seca contra o texto oficial
+        run: cd w && python -u _Operação/conferir_lei_seca.py "$PASTA"
+      - name: Leitura do roteiro do audiobook
+        run: cd w && python -u _Operação/auditar_leitura.py "$PASTA"
+      - name: Montar PDF (Chrome headless)
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || {
+          python - <<'PY'
+          import pymupdf as fitz
+          d = fitz.open('apostila.pdf')
+          for i, p in enumerate(d):
+              t = p.get_text().split()
+              if len(t) < 40:
+                  for j in range(max(0, i - 1), min(len(d), i + 2)):
+                      print('=== PAGINA', j + 1, len(d[j].get_text().split()), 'palavras:', ' '.join(d[j].get_text().split())[:1500], flush=True)
+          PY
+          exit 1; }
+      - name: Conferir PDF (páginas, letra, textos obrigatórios e proibidos)
+        run: |
+          python - <<'PY'
+          import os, collections
+          import pymupdf as fitz
+          d = fitz.open('v1/apostila.pdf'); n = len(d); print('PAGINAS', n, flush=True)
+          assert n >= int(os.environ['MINPAG']), 'poucas páginas'
+          t = ' '.join(' '.join(p.get_text().split()) for p in d)
+          for s in os.environ['DEVE'].split('|'): assert s in t, ('faltou', s)
+          for s in os.environ['NAO'].split('|'): assert s not in t, ('sobrou', s)
+          print('CAPA', ' '.join(d[0].get_text().split())[:600], flush=True)
+          print('PAG2', ' '.join(d[1].get_text().split())[:300], flush=True)
+          c = collections.Counter()
+          for p in list(d)[20:60]:
+              for b in p.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
+          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, 'pt', flush=True)
+          assert corpo >= 10.5, 'letra pequena demais'
+          print('PDF_OK', os.environ['SLUG'], n, 'páginas', len(t.split()), 'palavras', flush=True)
+          PY
+      - name: Guardar PDF no rascunho
+        run: |
+          cp v1/apostila.pdf pdf_${SLUG}.pdf  # rascunho
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=pdf_${SLUG}-$(date +%H%M%S).pdf" -H 'Content-Type: application/pdf' --input pdf_${SLUG}.pdf --jq .id
+      - name: Enviar PDF ao R2 (privado)
+        run: |
+          python - <<'PY'
+          import boto3, os
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = f'{slug}/docs/apostila-{slug}.pdf'
+          if os.environ['VIVO'] == '1':
+              s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/_antes_20261214/apostila-{slug}.pdf', CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
