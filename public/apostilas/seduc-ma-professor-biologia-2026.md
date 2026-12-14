@@ -75,7 +75,7 @@ R$ 41,90 em pagamento único, com PDF de 1.150 páginas, 2.236 questões comenta
 Pelo Edital nº 01/2026 (FCC), cargo 13: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2, sobre citologia e bioquímica, evolução e classificação, reprodução e embriologia, genética e biotecnologia, doenças e parasitas, anatomia e fisiologia e ecologia, além de redação.
 
 ### Quando é a prova do Concurso Unificado do Maranhão para Professor de Biologia?
-As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Biologia são 167 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas. O requisito é Licenciatura Plena em Biologia ou em Ciências Naturais.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Biologia são 167 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas. O requisito é Licenciatura Plena em Biologia ou em Ciências Naturais.
 
 ### A apostila ensina as contas de genética?
 Sim. O módulo de genética traz exemplos resolvidos e questões de cálculo com gabarito comentado: Leis de Mendel, regras do “e” e do “ou”, sistema ABO, fator Rh, herança ligada ao cromossomo X e equilíbrio de Hardy-Weinberg.

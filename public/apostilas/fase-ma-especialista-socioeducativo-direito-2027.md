@@ -79,7 +79,7 @@ Pelo Edital nº 02/2026 (FCC), cargo 25: 20 questões de Conhecimentos Gerais (L
 São 15 vagas (10 de ampla concorrência, 2 para pessoas com deficiência e 3 para candidatos negros), mais cadastro de reserva. O vencimento inicial é de R$ 4.787,58 para 30 horas semanais, mais o adicional de qualificação. O requisito é graduação em Direito; o edital não exige inscrição na OAB para este cargo.
 
 ### Quando é a prova de Direito da FASE-MA no Concurso Unificado do Maranhão?
-As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 05/01/2027 a 04/02/2027 no site da FCC, com taxa de R$ 120,00. As provas objetivas e a redação estão previstas para 11/04/2027, à tarde, com 4 horas de duração.
 
 ### Onde comprar a apostila de Direito da FASE-MA em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.

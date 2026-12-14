@@ -75,7 +75,7 @@ R$ 34,90 em pagamento único, com PDF de 1.102 páginas, 2.056 questões comenta
 Pelo Edital nº 01/2026 (FCC), cargo 23: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Geografia e História do Maranhão e Informática), com peso 1, e 30 de Matemática (números, funções, polinômios, sistemas, geometria, trigonometria, geometria analítica, probabilidade, estatística e didática), com peso 2, além de redação.
 
 ### Quando é a prova do Concurso Unificado do Maranhão?
-As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor de Matemática são 277 vagas e vencimento de R$ 3.836,25.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor de Matemática são 277 vagas e vencimento de R$ 3.836,25.
 
 ### Onde comprar a apostila em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.

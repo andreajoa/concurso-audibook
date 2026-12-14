@@ -76,7 +76,7 @@ R$ 41,90 em pagamento único, com PDF de 1.117 páginas, 2.251 questões comenta
 Pelo Edital nº 01/2026 (FCC), cargo 24: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2, sobre História da Química, modelo atômico e tabela periódica, ligações químicas e orbitais, sólidos, líquidos e gases, funções e reações, soluções e eletrólitos, cinética e equilíbrio químico, Química Orgânica e ensino de Química com sustentabilidade, além de redação.
 
 ### Quando é a prova do Concurso Unificado do Maranhão para Professor de Química?
-As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Química são 142 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – Química são 142 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas.
 
 ### A apostila tem contas de Química resolvidas?
 Sim. Gases (Boyle, Charles e Gay-Lussac e Clapeyron), concentração, diluição, íons em solução, pH, estequiometria e equilíbrio têm exemplos resolvidos na teoria e questões de cálculo com o passo a passo no gabarito comentado.

@@ -75,7 +75,7 @@ R$ 41,90 em pagamento único, com PDF de 1.020 páginas, 1.648 questões comenta
 Pelo Edital nº 01/2026 (FCC), cargo 18: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2, sobre ensino de História, Antiguidade, Idade Média e Moderna, África e diáspora, América, Brasil Colônia, Império e República, mundo contemporâneo e o Maranhão nos séculos XX e XXI, além de redação.
 
 ### Quando é a prova do Concurso Unificado do Maranhão para Professor de História?
-As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – História são 163 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Professor – História são 163 vagas, com vencimento inicial de R$ 3.836,25 para 40 horas.
 
 ### O edital de História fala em cultura capixaba. A apostila trata disso?
 Sim. O item sobre o Maranhão nos séculos XX e XXI cita, por aparente erro de transcrição, manifestações do Espírito Santo (Congo, Ticumbi, Alardo, Jongo). A apostila estuda o Maranhão em profundidade e traz também um resumo dessas manifestações.

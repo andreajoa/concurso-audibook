@@ -78,7 +78,7 @@ Pelo Edital nº 01/2026 (FCC), cargo 42: 20 questões de Conhecimentos Gerais (L
 São 13 vagas (9 de ampla concorrência, 1 para pessoas com deficiência e 3 para candidatos negros), além de cadastro de reserva. O vencimento inicial é de R$ 1.631,76 para 30 horas semanais. O requisito é o certificado de conclusão de curso de formação profissional técnica de nível médio e a habilitação legal específica, nos termos da especialidade do cargo.
 
 ### Quando é a prova da SEAD-MA para Técnico em Contabilidade?
-As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 04/04/2027, à tarde (3 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC, com taxa de R$ 60,00. A prova objetiva está prevista para 04/04/2027, à tarde (3 horas), em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
 
 ### Onde comprar a apostila de Técnico em Contabilidade da SEAD-MA em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.

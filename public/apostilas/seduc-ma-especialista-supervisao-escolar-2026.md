@@ -75,7 +75,7 @@ R$ 36,90 em pagamento único, com PDF de 1.152 páginas, 1.753 questões comenta
 Pelo Edital nº 01/2026 (FCC), cargo 10: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2, com foco no atendimento socioeducativo (parâmetros do SINASE, PIA, rede de proteção, CRAS e CREAS), fundamentos da educação, currículo, planejamento, avaliação, EJA, inclusão e formação de educadores, além de redação.
 
 ### Quando é a prova do Concurso Unificado do Maranhão para Supervisão Escolar?
-As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Especialista em Educação – Supervisão Escolar são 170 vagas, com vencimento inicial de R$ 1.918,12 para 40 horas.
+Atualização de 14/12/2026: o TCE-MA suspendeu o Concurso Unificado em 11/12/2026, por medida cautelar, e a FCC suspendeu inscrições e provas até nova deliberação; o governo recorreu e a nova data ainda não saiu. Pelo cronograma original do edital: As provas objetivas e a redação estão previstas para 4/4/2027, pela manhã. As inscrições vão de 14/12/2026 a 29/01/2027 no site da FCC; para Especialista em Educação – Supervisão Escolar são 170 vagas, com vencimento inicial de R$ 1.918,12 para 40 horas.
 
 ### Onde comprar a apostila em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.
