@@ -2502,9 +2502,9 @@
     "currency": "brl",
     "priceCents": 4290,
     "stripePriceEnv": "STRIPE_PRICE_AGED_MA_AUXILIAR_FISCALIZACAO_AGROPECUARIA_2027",
-    "description": "Apostila digital para Auxiliar de Fiscalização Agropecuária (cargo 36) da AGED-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 1.525 páginas com 1.973 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Gestão Ambiental (Política Nacional do Meio Ambiente, avaliação de impactos, EIA/RIMA, audiência pública, licenciamento pelas Resoluções CONAMA, pela LC nº 140/2011 e pela Lei Geral do Licenciamento, Lei nº 15.190/2025, e compensação ambiental); Noções de Direito Administrativo (princípios, organização administrativa, órgãos, poderes, poder de polícia, atos, serviços públicos e delegação e controle); Estatuto dos Servidores do Maranhão (Lei nº 6.107/1994, em texto vigente); Defesa Sanitária Animal (Lei nº 7.386/1999, Decreto nº 30.608/2014, trânsito animal com GTA pela IN MAPA nº 9/2021 e e-GTS pela Portaria AGED nº 2.182/2025, biossegurança, bem-estar animal e educação sanitária); Defesa Sanitária Vegetal (Lei nº 8.182/2004, Decreto nº 22.806/2006 e Permissão de Trânsito de Vegetais pela IN MAPA nº 28/2016); e Noções de Arquivologia, correspondência e gestão de documentos. Inclui o caderno de lei seca com as 8 normas do Anexo V em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Auxiliar de Fiscalização Agropecuária (cargo 36) da AGED-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 1.522 páginas com 1.973 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Gestão Ambiental (Política Nacional do Meio Ambiente, avaliação de impactos, EIA/RIMA, audiência pública, licenciamento pelas Resoluções CONAMA, pela LC nº 140/2011 e pela Lei Geral do Licenciamento, Lei nº 15.190/2025, e compensação ambiental); Noções de Direito Administrativo (princípios, organização administrativa, órgãos, poderes, poder de polícia, atos, serviços públicos e delegação e controle); Estatuto dos Servidores do Maranhão (Lei nº 6.107/1994, em texto vigente); Defesa Sanitária Animal (Lei nº 7.386/1999, Decreto nº 30.608/2014, trânsito animal com GTA pela IN MAPA nº 9/2021 e e-GTS pela Portaria AGED nº 2.182/2025, biossegurança, bem-estar animal e educação sanitária); Defesa Sanitária Vegetal (Lei nº 8.182/2004, Decreto nº 22.806/2006 e Permissão de Trânsito de Vegetais pela IN MAPA nº 28/2016); e Noções de Arquivologia, correspondência e gestão de documentos. Inclui o caderno de lei seca com as 8 normas do Anexo V em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.525 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 36",
+      "PDF único com 1.522 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 36",
       "1.973 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "Defesa sanitária animal: Lei nº 7.386/1999, Decreto nº 30.608/2014, GTA e e-GTS",
@@ -2586,7 +2586,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Auxiliar de Fiscalização Agropecuária da AGED-MA?",
-        "a": "R$ 42,90 em pagamento único, com PDF de 1.525 páginas, 1.973 questões comentadas, 2 simulados de 50 questões, lei seca das normas do Anexo V e audiobook em 8 capítulos + resumo."
+        "a": "R$ 42,90 em pagamento único, com PDF de 1.522 páginas, 1.973 questões comentadas, 2 simulados de 50 questões, lei seca das normas do Anexo V e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Auxiliar de Fiscalização Agropecuária da AGED-MA?",
@@ -2616,7 +2616,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.525 páginas: Gerais + todos os Específicos"
+          "detalhe": "1.522 páginas: Gerais + todos os Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -2641,7 +2641,7 @@
         "inscricoes": "05/01/2027 a 04/02/2027",
         "requisito": "Certificado de conclusão do ensino médio",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 1525,
+        "paginas": 1522,
         "questoes": 1973
       },
       "area": "tecnico"
