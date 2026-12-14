@@ -1,0 +1,25 @@
+name: SEMA 1.743 - páginas do site na nuvem
+on:
+  push:
+    branches: [claude/sema-1743]
+    paths: ['.github/workflows/sema1743-seo.yml']
+permissions:
+  contents: write
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - run: node scripts/build-seo.cjs
+      - run: npm run verify && npm run verify:seo
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/sema1743-seo.yml
+          git add -A public content products
+          git commit -q -m "SEMA-MA Técnico Ambiental: páginas do site com 1.743 páginas (build-seo)"
+          git push -q origin HEAD:claude/sema-1743
