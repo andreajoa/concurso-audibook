@@ -540,7 +540,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['aged-ma', 'fiscalização agropecuária', 'fcc', 'agrotóxicos', 'gabarito', 'simulado'],
     },
     'aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027': {
-        'pages': 1525,
+        'pages': 1522,
         'topics': ['aged-ma', 'fiscalização agropecuária', 'fcc', 'defesa sanitária', 'gabarito', 'simulado'],
     },
     'detran-ma-assistente-de-transito-2027': {

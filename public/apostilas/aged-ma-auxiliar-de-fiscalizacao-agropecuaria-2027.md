@@ -1,11 +1,11 @@
 # Apostila AGED-MA Auxiliar de Fiscalização Agropecuária — Concurso Unificado MA (FCC) — PDF + Audiobook
 
-> Apostila AGED-MA 2027 Auxiliar de Fiscalização Agropecuária · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 1.525 páginas e 1.973 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para auxiliar de fiscalização agropecuária da agência estadual de defesa agropecuária do maranhão (aged-ma), cargo 36 do concurso unificado ma, com certificado de conclusão do ensino médio, tendo como referência Concurso Público Unificado do Estado do Maranhão — Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), Edital nº 02/2026 (FCC), cargo 36: Auxiliar de Fiscalização Agropecuária e a banca FCC (Fundação Carlos Chagas).
+> Apostila AGED-MA 2027 Auxiliar de Fiscalização Agropecuária · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 1.522 páginas e 1.973 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para auxiliar de fiscalização agropecuária da agência estadual de defesa agropecuária do maranhão (aged-ma), cargo 36 do concurso unificado ma, com certificado de conclusão do ensino médio, tendo como referência Concurso Público Unificado do Estado do Maranhão — Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), Edital nº 02/2026 (FCC), cargo 36: Auxiliar de Fiscalização Agropecuária e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027.md
 - **Preço:** R$ 42,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.525 páginas e 1.973 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.522 páginas e 1.973 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Auxiliar de Fiscalização Agropecuária da Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), cargo 36 do Concurso Unificado MA, com certificado de conclusão do ensino médio
 - **Concurso / referência:** Concurso Público Unificado do Estado do Maranhão — Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA), Edital nº 02/2026 (FCC), cargo 36: Auxiliar de Fiscalização Agropecuária · Banca FCC (Fundação Carlos Chagas) · Pós-edital · edição de 11/12/2026 · Edital nº 02/2026 (FCC), publicado em 01/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 50 + 1.873 questões comentadas
-2. **Apostila Completa** — 1.525 páginas: Gerais + todos os Específicos
+2. **Apostila Completa** — 1.522 páginas: Gerais + todos os Específicos
 3. **Lei Seca do Anexo V** — 8 normas da defesa agropecuária e o Estatuto em texto vigente
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.525 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 36
+- PDF único com 1.522 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 36
 - 1.973 questões comentadas com cinco alternativas, no estilo FCC
 - 2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2
 - Defesa sanitária animal: Lei nº 7.386/1999, Decreto nº 30.608/2014, GTA e e-GTS
@@ -70,7 +70,7 @@ Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito d
 Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Auxiliar de Fiscalização Agropecuária da AGED-MA?
-R$ 42,90 em pagamento único, com PDF de 1.525 páginas, 1.973 questões comentadas, 2 simulados de 50 questões, lei seca das normas do Anexo V e audiobook em 8 capítulos + resumo.
+R$ 42,90 em pagamento único, com PDF de 1.522 páginas, 1.973 questões comentadas, 2 simulados de 50 questões, lei seca das normas do Anexo V e audiobook em 8 capítulos + resumo.
 
 ### O que cai na prova de Auxiliar de Fiscalização Agropecuária da AGED-MA?
 Pelo Edital nº 02/2026 (FCC), cargo 36: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: Gestão Ambiental e licenciamento, Noções de Direito Administrativo, Estatuto dos Servidores do Maranhão (Lei nº 6.107/1994), defesa sanitária animal e trânsito animal, defesa sanitária vegetal e PTV, e Noções de Arquivologia e correspondência. O cargo não tem redação.
