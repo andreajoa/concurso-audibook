@@ -515,6 +515,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1287,
         'topics': ['câmara dos deputados', 'jornalismo', 'cebraspe', 'regimento interno', 'gabarito', 'simulado', 'lei seca'],
     },
+    'camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027': {
+        'pages': 1319,
+        'topics': ['câmara dos deputados', 'divulgação institucional', 'cebraspe', 'regimento interno', 'publicidade', 'gabarito', 'simulado', 'lei seca'],
+    },
     'camara-dos-deputados-analista-legislativo-relacoes-publicas-2027': {
         'pages': 1338,
         'topics': ['câmara dos deputados', 'relações públicas', 'cebraspe', 'regimento interno', 'cerimonial', 'gabarito', 'simulado', 'lei seca'],
