@@ -42,14 +42,16 @@
 7. **A Sociologia na escola: legislação, BNCC, orientações curriculares, metodologias e avaliação**
 8. **A redação dissertativo-argumentativa no padrão FCC**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.976 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 34,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Secretaria de Estado da Educação do Maranhão (SEDUC-MA)
+- **Cargo:** Professor – Sociologia
+- **Banca organizadora:** FCC (Fundação Carlos Chagas)
+- **Vagas:** 76
+- **Remuneração:** R$ 3.836,25 (40h)
+- **Requisito:** Curso de graduação em Sociologia, Licenciatura Plena em Ciências Sociais com habilitação em Sociologia, Licenciatura Plena em Ciências Humanas e suas Tecnologias com habilitação em Sociologia, ou curso superior com certificado de Programa Especial de Formação Pedagógica com habilitação na disciplina Sociologia
+- **Taxa de inscrição:** R$ 120,00
+- **Inscrições:** Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)
+- **Data da prova:** 04/04/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Professor – Sociologia da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 26 do Concurso Unificado MA, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — SEDUC-MA, Edital nº 01/2026 (FCC), cargo 26: Professor – Sociologia e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -58,17 +60,8 @@ Esta apostila foi desenvolvida especificamente para Professor – Sociologia da 
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Professor – Sociologia da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 26 do Concurso Unificado MA, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — SEDUC-MA, Edital nº 01/2026 (FCC), cargo 26: Professor – Sociologia e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Professor de Sociologia da SEDUC-MA?
 R$ 34,90 em pagamento único, com PDF de 1.149 páginas, 1.976 questões comentadas, 2 simulados de 50 questões, curso de redação FCC e audiobook em 8 capítulos.

@@ -43,14 +43,16 @@
 7. **Processo legislativo, Regimento Interno e Regimento Comum (parte específica) e Ciência Política**
 8. **A prova discursiva do Registro e Redação: nota, padrão de resposta e peças técnicas**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.669 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 44,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Câmara dos Deputados (Brasília – DF)
+- **Cargo:** Analista Legislativo – Registro e Redação
+- **Banca organizadora:** Cebraspe
+- **Vagas:** 25 + 25 CR
+- **Remuneração:** R$ 32.070,88 (40h)
+- **Requisito:** Graduação em qualquer área
+- **Taxa de inscrição:** R$ 130,00
+- **Inscrições:** Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027
+- **Data da prova:** 17/01/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos a Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, com graduação em qualquer área, que farão a prova do Cebraspe em 17/01/2027, com conteúdo direcionado a Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 11: Analista Legislativo – Atribuição: Registro e Redação e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -59,17 +61,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos a Analista Legisl
 ### Quanto custa esta apostila?
 R$ 44,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos a Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, com graduação em qualquer área, que farão a prova do Cebraspe em 17/01/2027, com conteúdo direcionado a Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 11: Analista Legislativo – Atribuição: Registro e Redação e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Analista Legislativo – Registro e Redação da Câmara dos Deputados?
 R$ 44,90 em pagamento único, com PDF de 1.181 páginas, 2.669 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 13 normas e audiobook em 8 capítulos + resumo.

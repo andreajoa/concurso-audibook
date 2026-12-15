@@ -40,14 +40,16 @@
 7. **Legislação especial: drogas, hediondos, organizações criminosas, Lei Antifacção, lavagem, interceptação e outras**
 8. **Execução penal, direitos humanos e a redação**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.563 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 47,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Polícia Penal de Pernambuco (PE)
+- **Cargo:** Policial Penal
+- **Banca organizadora:** Cebraspe
+- **Vagas:** 700
+- **Remuneração:** R$ 5.667,92
+- **Requisito:** Nível superior + CNH B
+- **Taxa de inscrição:** R$ 250,00
+- **Inscrições:** 12/11/2026 a 04/01/2027
+- **Data da prova:** 21/03/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos a Policial Penal de Pernambuco, nível superior em qualquer área, com conteúdo direcionado a Polícia Penal de Pernambuco (SEAP-PE) — Concurso Público 2026, Edital nº 1 – SAD/SEAP-PE (Portaria Conjunta SAD/SEAP nº 320, de 3 de novembro de 2026), Cebraspe, cargo de Policial Penal e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -56,17 +58,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos a Policial Penal 
 ### Quanto custa esta apostila?
 R$ 47,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos a Policial Penal de Pernambuco, nível superior em qualquer área, com conteúdo direcionado a Polícia Penal de Pernambuco (SEAP-PE) — Concurso Público 2026, Edital nº 1 – SAD/SEAP-PE (Portaria Conjunta SAD/SEAP nº 320, de 3 de novembro de 2026), Cebraspe, cargo de Policial Penal e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quantas vagas há para Policial Penal em Pernambuco e qual é o salário?
 O Edital nº 1 – SAD/SEAP-PE/2026 oferece 700 vagas de Policial Penal: 537 no quadro masculino e 163 no feminino, com reservas para pessoas com deficiência, pretas ou pardas, indígenas e quilombolas. A remuneração inicial é de R$ 5.667,92 (vencimento-base de R$ 2.833,96 mais a Gratificação de Risco de 100%), pela Lei Complementar nº 552/2024.

@@ -39,14 +39,16 @@
 7. **Pensamento analítico, ciência de dados e transformação digital**
 8. **Estado, Direito Administrativo, ética e a prova discursiva**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.741 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 33,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Agência de Águas do Estado de São Paulo (sede na capital ou unidades regionais)
+- **Cargo:** Especialista em Regulação e Fiscalização de Recursos Hídricos I — Gestão Ambiental e Recursos Hídricos
+- **Banca organizadora:** FGV
+- **Vagas:** 59
+- **Remuneração:** R$ 12.070,00
+- **Requisito:** Nível superior completo em qualquer área
+- **Taxa de inscrição:** R$ 110,00
+- **Inscrições:** 17/11/2026 a 17/12/2026
+- **Data da prova:** 31/01/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos ao emprego de Especialista em Regulação e Fiscalização de Recursos Hídricos I, ênfase Gestão Ambiental e Recursos Hídricos, da SP Águas (59 vagas, nível superior em qualquer área), com conteúdo direcionado a Concurso da Agência de Águas do Estado de São Paulo (SP Águas) — Edital nº 01/2026, FGV: Especialista em Regulação e Fiscalização de Recursos Hídricos I, ênfase Gestão Ambiental e Recursos Hídricos e à banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -55,17 +57,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos ao emprego de Esp
 ### Quanto custa esta apostila?
 R$ 33,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos ao emprego de Especialista em Regulação e Fiscalização de Recursos Hídricos I, ênfase Gestão Ambiental e Recursos Hídricos, da SP Águas (59 vagas, nível superior em qualquer área), com conteúdo direcionado a Concurso da Agência de Águas do Estado de São Paulo (SP Águas) — Edital nº 01/2026, FGV: Especialista em Regulação e Fiscalização de Recursos Hídricos I, ênfase Gestão Ambiental e Recursos Hídricos e à banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila da SP Águas 2026 para Especialista em Gestão Ambiental e Recursos Hídricos?
 R$ 33,90 em pagamento único, com PDF de 2.213 páginas, 2.741 questões comentadas, 2 simulados de 70 questões, lei seca, guia da prova discursiva e audiobook em 8 capítulos.

@@ -40,14 +40,16 @@
 7. **Orçamento Público, Lei nº 4.320, LRF e demonstrativos fiscais**
 8. **Administração Financeira e Orçamentária: execução, créditos, restos a pagar, emendas e STF**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.034 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 40,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Secretaria de Estado da Administração do Maranhão (SEAD)
+- **Cargo:** Assistente Técnico – Técnico em Contabilidade
+- **Banca organizadora:** FCC (Fundação Carlos Chagas)
+- **Vagas:** 13
+- **Remuneração:** R$ 1.631,76 (30h)
+- **Requisito:** Certificado de conclusão de curso de formação profissional técnica de nível médio e habilitação legal específica, nos termos da especialidade do cargo
+- **Taxa de inscrição:** R$ 60,00
+- **Inscrições:** Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)
+- **Data da prova:** 04/04/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Assistente Técnico – Técnico em Contabilidade da Secretaria de Estado da Administração do Maranhão (SEAD), cargo 42 do Concurso Unificado MA, nível médio, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado da Administração do Maranhão (SEAD), Edital nº 01/2026 (FCC), cargo 42: Assistente Técnico – Técnico em Contabilidade e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -56,17 +58,8 @@ Esta apostila foi desenvolvida especificamente para Assistente Técnico – Téc
 ### Quanto custa esta apostila?
 R$ 40,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Assistente Técnico – Técnico em Contabilidade da Secretaria de Estado da Administração do Maranhão (SEAD), cargo 42 do Concurso Unificado MA, nível médio, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado da Administração do Maranhão (SEAD), Edital nº 01/2026 (FCC), cargo 42: Assistente Técnico – Técnico em Contabilidade e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Técnico em Contabilidade da SEAD-MA?
 R$ 40,90 em pagamento único, com PDF de 1.449 páginas, 2.034 questões comentadas, 2 simulados de 50 questões, lei seca (CF arts. 163 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão) e audiobook em 8 capítulos + resumo.

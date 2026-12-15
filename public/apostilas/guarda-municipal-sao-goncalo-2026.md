@@ -38,14 +38,15 @@
 7. **Língua Portuguesa: leitura, gêneros, gramática e correspondência oficial**
 8. **Informática**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.359 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 48,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Prefeitura Municipal de São Gonçalo (RJ) — Secretaria Municipal de Ordem Pública
+- **Cargo:** Guarda Municipal Nível II
+- **Banca organizadora:** Instituto Selecon (Instituto Nacional de Seleções e Concursos)
+- **Vagas:** 100
+- **Remuneração:** R$ 3.172,96
+- **Requisito:** Ensino médio completo e CNH categoria AB ou superior; 18 a 35 anos; altura mínima de 1,60 m (homens) e 1,55 m (mulheres)
+- **Taxa de inscrição:** R$ 95,18
+- **Inscrições:** 28/09/2026 a 15/12/2026
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos a Guarda Municipal Nível II da Prefeitura de São Gonçalo (RJ): 100 vagas e cadastro de reserva de até 500, nível médio com CNH categoria AB ou superior, com conteúdo direcionado a Concurso Público da Prefeitura Municipal de São Gonçalo (RJ) — Edital nº 001/PMSG/2026 (Instituto Selecon): Guarda Municipal Nível II e à banca Instituto Selecon (Instituto Nacional de Seleções e Concursos). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -54,17 +55,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos a Guarda Municipa
 ### Quanto custa esta apostila?
 R$ 48,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos a Guarda Municipal Nível II da Prefeitura de São Gonçalo (RJ): 100 vagas e cadastro de reserva de até 500, nível médio com CNH categoria AB ou superior, com conteúdo direcionado a Concurso Público da Prefeitura Municipal de São Gonçalo (RJ) — Edital nº 001/PMSG/2026 (Instituto Selecon): Guarda Municipal Nível II e à banca Instituto Selecon (Instituto Nacional de Seleções e Concursos). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila da Guarda Municipal de São Gonçalo?
 R$ 48,90 em pagamento único, com PDF de 1.754 páginas, 2.359 questões comentadas de quatro alternativas, 2 simulados de 80 questões, lei seca e audiobook incluso em 8 capítulos.

@@ -677,6 +677,34 @@ function stripTrailingBuyCheck(s) {
     .trim();
 }
 
+/* Ficha do concurso (15/12/2026): o bloco que só esta página tem — órgão, cargo, banca, vagas, salário,
+   requisito, taxa, inscrições e data da prova. Cargos irmãos do mesmo edital repetiam ~70% do texto;
+   a ficha e o corte dos blocos genéricos (comparativo e FAQ de entrega) separam uma página da outra. */
+function fichaConcurso(p) {
+  const k = (p.storefront && p.storefront.concurso) || {};
+  const examIso = (p.exam && p.exam.date) || '';
+  return [
+    ['Órgão e local', k.local], ['Cargo', k.cargo], ['Banca organizadora', p.examBoard], ['Vagas', k.vagas],
+    ['Remuneração', k.salario], ['Requisito', k.requisito], ['Taxa de inscrição', k.taxa], ['Inscrições', k.inscricoes],
+    ['Data da prova', examIso ? examIso.split('-').reverse().join('/') : '']
+  ].filter(([, v]) => v !== undefined && v !== null && String(v).trim() && !/conforme edital|a definir/i.test(String(v)));
+}
+function fichaHtml(p, titulo, reserva = []) {
+  let rows = fichaConcurso(p);
+  // Material sem dados de um concurso específico (transversal, curso): a ficha mostra o próprio material.
+  if (rows.length < 4) { rows = reserva; titulo = 'Ficha do material'; }
+  if (!rows.length) return '';
+  const k = (p.storefront && p.storefront.concurso) || {};
+  return `<section class="combo-section combo-ficha"><h2>${esc(titulo)}</h2><div class="tabela-wrap"><table class="tabela"><tbody>` +
+    rows.map(([a, b]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td></tr>`).join('') + '</tbody></table></div>' +
+    (/^https:\/\//.test(k.url || '') ? `<p>Edital, retificações e resultados: <a href="${esc(k.url)}" target="_blank" rel="noopener">página oficial do concurso</a>.</p>` : '') +
+    '</section>';
+}
+function fichaMd(p, titulo) {
+  const rows = fichaConcurso(p);
+  return rows.length < 4 ? [] : [`## ${titulo}`, ...rows.map(([a, b]) => `- **${a}:** ${b}`), ''];
+}
+
 for (const p of products) {
   const path = '/apostilas/' + p.slug;
   const url = ORIGIN + path;
@@ -748,10 +776,7 @@ for (const p of products) {
 
   const faq = [
     { q: 'Quanto custa esta apostila?', a: `${brl(p.priceCents)} em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os ${p.assets.chapters.length} capítulos do audiobook.` },
-    { q: 'Como recebo o material depois de pagar?', a: 'A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.' },
     { q: 'Esta apostila serve para o meu concurso?', a: fit + ' Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.' },
-    { q: 'Posso pedir reembolso?', a: 'Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.' },
-    { q: 'Preciso de internet para usar o material?', a: 'Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.' },
     // Perguntas próprias do produto (fatos conferidos no edital e na legislação), quando o catálogo as traz.
     ...(Array.isArray(p.faqExtra) ? p.faqExtra.filter(f => f && f.q && f.a) : [])
   ];
@@ -840,6 +865,7 @@ for (const p of products) {
       : examIso ? `<div class="combo-countdown" data-exam="${esc(examIso)}"><strong>Prova prevista para ${esc(examBr)}</strong> <span class="combo-days"></span> · comece hoje e chegue revisado.</div>` : '');
 
   const body =
+    fichaHtml(p, 'Ficha do concurso: ' + ((p.storefront.concurso || {}).cargo || p.shortName), keyFacts) +
     `<section class="combo-section"><h2>${p.kind === 'curso' ? 'Curso, modelos e correção Trilha Aprova + audiobook incluso' : '3 cadernos em 1 PDF + audiobook incluso'}</h2>` +
     (p.kind === 'curso' ? '<p class="combo-lead">O curso e os modelos vêm no PDF completo; a Correção Trilha Aprova abre na sua área de acesso. O audiobook e o resumo em áudio já estão incluídos no preço.</p>' : '<p class="combo-lead">Os 3 cadernos vêm organizados dentro de um único PDF. O audiobook e o resumo em áudio já estão incluídos no preço, sem cobrança extra.</p>') +
     '<div class="combo-grid">' +
@@ -856,14 +882,6 @@ for (const p of products) {
     `<section class="combo-section"><h2>Conteúdo da apostila</h2><ul class="combo-list">${p.proofPoints.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
     `<p class="combo-desc">${esc(p.description)}</p></section>` +
     `<section class="combo-section"><h2>Audiobook: os ${nCap} capítulos</h2><ol class="chapter-list">${p.assets.chapters.map(c => `<li><strong>${esc(c.title)}</strong>${c.subtitle ? `<p>${esc(c.subtitle)}</p>` : ''}</li>`).join('')}</ol></section>` +
-    `<section class="combo-section combo-compare"><h2>Comparativo de formato: Combo Trilha Aprova × Apostila PDF isolada</h2>` +
-    `<div class="tabela-wrap"><table class="tabela"><thead><tr><th scope="col">Critério de preparação</th><th scope="col">${esc(p.kind === 'curso' ? 'Curso + Audiobook Trilha Aprova' : 'Combo Trilha Aprova (PDF + Áudio)')}</th><th scope="col">Apostila PDF isolada tradicional</th></tr></thead><tbody>` +
-    `<tr><td>Organização do conteúdo</td><td>${esc(p.kind === 'curso' ? 'Curso estruturado com modelos, critérios por banca e prática orientada' : '3 cadernos integrados em 1 PDF (Teoria direcionada, Simulados/questões e Revisão final)')}</td><td>Volume único estático apenas para leitura em tela ou papel</td></tr>` +
-    `<tr><td>Prática de prova</td><td>${esc(sfConcurso.questoes ? `${fmtInt(sfConcurso.questoes)} questões comentadas com explicação das alternativas` : 'Questões e propostas comentadas passo a passo')}</td><td>Muitas vezes traz apenas gabarito seco sem justificativa comentada</td></tr>` +
-    `<tr><td>Revisão fora da mesa</td><td>Resumo em áudio + audiobook em ${nCap} capítulos em português brasileiro (com download offline)</td><td>Sem versão narrada para deslocamento, caminhada ou rotina corrida</td></tr>` +
-    `<tr><td>Cobrança e acesso</td><td>${brl(p.priceCents)} em pagamento único, sem mensalidade, liberação digital imediata</td><td>Pagamento por exemplar (sujeito a frete e prazo quando impresso)</td></tr>` +
-    `<tr><td>Garantia legal</td><td>7 dias de direito de arrependimento conforme o art. 49 do CDC</td><td>Variável conforme o fornecedor</td></tr>` +
-    `</tbody></table></div></section>` +
     `<section class="combo-section"><h2>Este material serve para o meu concurso?</h2><p>${esc(fit)} Confira o conteúdo programático e as retificações no site oficial antes de comprar.</p></section>` +
     `<section class="combo-pack"><p class="combo-perks combo-perks-dark"><span>${PERK}</span><span>+ Audiobook incluso</span></p><h2>O pacote completo</h2><ul class="combo-list">` +
     ordered.map((c, i) => `<li><strong>${i + 1}. ${esc(c.titulo)}</strong> — ${esc(c.detalhe)}</li>`).join('') +
@@ -923,15 +941,7 @@ for (const p of products) {
     `## Capítulos do audiobook (${nCap})`,
     ...p.assets.chapters.map((c, i) => `${i + 1}. **${c.title}**${c.subtitle ? ` — ${c.subtitle}` : ''}`),
     '',
-    '## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)',
-    '| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |',
-    '| --- | --- | --- |',
-    `| Organização | ${p.kind === 'curso' ? 'Curso em PDF + modelos + correção orientativa' : '3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão)'} | Volume único apenas para leitura visual |`,
-    `| Prática comentada | ${sfConcurso.questoes ? `${fmtInt(sfConcurso.questoes)} questões comentadas` : 'Questões e propostas comentadas'} | Frequentemente traz apenas gabarito simples |`,
-    `| Estudo em áudio | Resumo em áudio + ${nCap} capítulos de audiobook | Sem recurso de áudio |`,
-    `| Preço e acesso | ${brl(p.priceCents)} pagamento único, acesso digital imediato | Pagamento por exemplar |`,
-    '| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |',
-    '',
+    ...fichaMd(p, 'Ficha do concurso'),
     '## Adequação ao concurso',
     `${fit} Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.`,
     '',
@@ -959,6 +969,99 @@ for (const p of products) {
     image: socialImageFor(p),
     priority: '0.9',
     images: [p.storefront.cover3d],
+    markdownPath: path + '.md'
+  });
+}
+
+/* Concurso encerrado (15/12/2026, pedido do André): a página da apostila NUNCA sai do ar.
+   Depois da prova (ou quando a edição sai de venda) ela vira página de arquivo, indexável e no sitemap:
+   como foi o concurso, o que caiu, nenhuma compra nem oferta no schema, e apostilas abertas parecidas
+   para o tráfego antigo levar aos concursos novos. Quem comprou continua com acesso pelo catálogo completo. */
+const encerrados = Object.values(catalog).filter(p => p && p.kind !== 'simulados' && !vendavel(p) &&
+  p.storefront && p.storefront.cover3d && p.assets && Array.isArray(p.assets.chapters));
+const cortaMeta = (t, n) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n - 1)).replace(/[\s,.;:–-]+$/, '') + '.';
+for (const p of encerrados) {
+  const path = '/apostilas/' + p.slug;
+  const url = ORIGIN + path;
+  const sf = p.storefront || {};
+  const k = sf.concurso || {};
+  const examIso = (p.exam && p.exam.date) || '';
+  const examBr = examIso ? examIso.split('-').reverse().join('/') : '';
+  const passou = !!examIso && examIso < BUILD_DATE;
+  const motivo = passou ? `A prova foi realizada em ${examBr}.` : 'Esta edição da apostila saiu de venda.';
+  const nome = k.cargo && k.local ? `${k.cargo} — ${k.local}` : p.shortName;
+  const pTax = classifyProduct(p);
+  const ufs = new Set(pTax.states || []);
+  const nota = o => {
+    const t = classifyProduct(o);
+    return ((t.states || []).some(x => ufs.has(x)) ? 3 : 0) + (o.storefront.area && o.storefront.area === sf.area ? 2 : 0) + (o.examBoard === p.examBoard ? 1 : 0);
+  };
+  const abertos = products.filter(o => !isTransversalProduct(o) && o.kind !== 'curso')
+    .map(o => [nota(o), o]).filter(([n]) => n > 0).sort((a, b) => b[0] - a[0]).slice(0, 4).map(([, o]) => o);
+  const caiu = (Array.isArray(p.faqExtra) ? p.faqExtra : []).find(f => f && /o que (cai|caiu)|conte[úu]do program/i.test(f.q || ''));
+  const topicos = (p.proofPoints || []).filter(t => !/pagamento|assinatura|pre[çc]o|R\$|audiobook|PDF (único|com)|p[áa]ginas/i.test(t));
+  const keyFactsArq = [
+    ['Situação', 'Concurso encerrado — apostila fora de venda'],
+    ...(examBr ? [['Data da prova', examBr]] : []),
+    ['Concurso / referência', productRefLabel(p)],
+    ['Quem comprou', 'Continua com acesso ao PDF, ao resumo em áudio e ao audiobook']
+  ];
+  const lead = `${p.shortName}: ${motivo} Esta página guarda como foi o concurso — banca, vagas, salário e o que caiu na prova — e indica apostilas abertas para concursos parecidos.`;
+  const aviso = `<div class="combo-countdown combo-suspenso" role="note"><strong>Concurso encerrado</strong> · ${esc(motivo)} A apostila não está mais à venda; quem comprou continua com acesso completo ao PDF e ao audiobook na área do aluno.</div>`;
+  const hero = crumbs => '<section class="combo-hero combo-hero-arquivo"><div class="combo-hero-inner"><div class="combo-hero-copy">' + crumbs +
+    `<span class="combo-kicker">CONCURSO ENCERRADO${p.examBoard && !/conforme/i.test(p.examBoard) ? ' • ' + esc(String(p.examBoard).toUpperCase()) : ''}</span>` +
+    `<h1>${esc(productH1(p))} (concurso encerrado)</h1>` +
+    `<p class="combo-sub">${esc(motivo)} Veja como foi o concurso e as apostilas abertas para a próxima prova.</p>` +
+    (abertos.length ? '<a class="combo-buy" href="#abertos">Ver concursos abertos parecidos</a>' : '<a class="combo-buy" href="/apostilas-para-concurso">Ver concursos abertos</a>') +
+    '</div><div class="combo-visual-wrap"><div class="combo-visual">' +
+    `<img class="combo-cover" src="${esc(sf.cover3d)}" alt="Capa da apostila ${esc(p.shortName)}, edição encerrada" width="360" height="450" loading="eager" decoding="async">` +
+    '</div></div></div></section>' + aviso;
+  const body =
+    fichaHtml(p, 'Como foi o concurso: ' + nome, keyFactsArq) +
+    ((caiu || topicos.length) ? '<section class="combo-section"><h2>O que caiu na prova</h2>' +
+      (caiu ? `<p>${esc(caiu.a)}</p>` : '') +
+      (topicos.length ? `<ul class="combo-list">${topicos.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : '') + '</section>' : '') +
+    `<section class="combo-section"><h2>Matérias que a apostila cobria</h2><p>${esc(p.description)}</p>` +
+    `<ol class="chapter-list">${p.assets.chapters.map(c => `<li><strong>${esc(c.title)}</strong>${c.subtitle ? `<p>${esc(c.subtitle)}</p>` : ''}</li>`).join('')}</ol></section>` +
+    (abertos.length ? '<section class="combo-section combo-cross" id="abertos"><h2>Concursos abertos parecidos</h2>' +
+      '<p class="combo-lead">Mesma região, área ou banca: quem estudou para este concurso aproveita boa parte da preparação nestes.</p>' +
+      `<div class="ac-grid">${abertos.map(o => apostilaCard(o)).join('')}</div></section>` : '') +
+    '<section class="combo-section"><h2>Vai ter novo concurso?</h2><p>Quando o órgão publicar um novo edital, a Trilha Aprova prepara a edição atualizada. ' +
+    'Entre no <a href="/membros">Clube Trilha Aprova</a> (grátis) para receber por e-mail cada apostila nova, ou acompanhe os editais abertos em <a href="/concursos">concursos por estado e cidade</a>.</p></section>' +
+    '<p class="combo-more"><a href="/apostilas-para-concurso">Ver todas as apostilas abertas</a> · <a href="/apostilas-por-banca">Apostilas por banca</a> · <a href="/entrega-e-acesso">Já comprei: como acessar</a></p>' +
+    disclaimer;
+  const faq = [
+    { q: `A apostila ${p.shortName} ainda está à venda?`, a: `Não. ${motivo} A página continua no ar como registro do concurso e indica apostilas abertas para concursos parecidos.` },
+    { q: 'Quem comprou continua com acesso?', a: 'Sim. O PDF, o resumo em áudio e o audiobook continuam liberados na área individual do comprador, com download.' },
+    { q: 'Vai ter apostila para o próximo concurso?', a: 'Quando sair um novo edital, a Trilha Aprova prepara a edição atualizada conforme o novo conteúdo programático. Cadastre-se grátis no Clube Trilha Aprova para ser avisado por e-mail.' }
+  ];
+  writeMarkdownMirror(path, [
+    `# ${productH1(p)} (concurso encerrado)`, '', `> ${lead}`, '',
+    `- **URL canônica:** ${url}`, `- **Situação:** concurso encerrado — apostila fora de venda; compradores mantêm o acesso`, '',
+    ...fichaMd(p, 'Como foi o concurso'),
+    ...(caiu || topicos.length ? ['## O que caiu na prova', ...(caiu ? [caiu.a, ''] : []), ...topicos.map(t => `- ${t}`), ''] : []),
+    '## Matérias que a apostila cobria', p.description, '', ...p.assets.chapters.map((c, i) => `${i + 1}. ${c.title}`), '',
+    ...(abertos.length ? ['## Concursos abertos parecidos', ...abertos.map(o => `- [${o.shortName}](${ORIGIN}/apostilas/${o.slug})`), ''] : []),
+    '## Perguntas frequentes', ...faq.flatMap(f => [`### ${f.q}`, f.a, ''])
+  ].join('\n'));
+  renderPage({
+    path,
+    title: p.shortName + ' — concurso encerrado',
+    metaTitle: cortaMeta(`${p.shortName} (encerrado)`, 54).replace(/\.$/, '') + ' | Trilha Aprova',
+    description: cortaMeta(`${p.shortName}: ${motivo} Banca, vagas, salário, o que caiu na prova e apostilas abertas para concursos parecidos.`, 158),
+    lead,
+    keyFacts: keyFactsArq,
+    body,
+    faq,
+    customHero: hero,
+    mainClass: 'combo-page',
+    styles: ['/apostila-combo.css', '/apostila-cards.css'],
+    scripts: ['/apostila-cards.js'],
+    nodes: [],
+    trail: [['Apostilas', '/apostilas-para-concurso']],
+    image: fs.existsSync('public/assets/social/' + p.slug + '.jpg') ? socialImageFor(p) : absoluteImageUrl(sf.cover3d),
+    priority: '0.5',
+    images: [sf.cover3d],
     markdownPath: path + '.md'
   });
 }

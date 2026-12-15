@@ -39,14 +39,13 @@
 7. **Pensão, auxílio-reclusão, maternidade, família, acumulação e pensões especiais**
 8. **LOAS, BPC e auxílio-inclusão, regimes próprios, CTC e o servidor do INSS**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.484 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 49,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Nacional (Gerências Executivas do INSS)
+- **Cargo:** Técnico do Seguro Social
+- **Vagas:** Pré-edital
+- **Remuneração:** até R$ 5.905,79 (edital de 2022)
+- **Requisito:** Ensino médio completo
+- **Inscrições:** edital ainda não publicado
 
 ## Adequação ao concurso
 Esta é uma edição pré-edital para Técnico do Seguro Social do INSS, organizada pelo conteúdo do último edital (Edital nº 1 – INSS, de 12/9/2022, Cebraspe) e pela legislação vigente em novembro de 2026. Até a data desta edição, o novo concurso ainda aguardava autorização e edital. Quando o edital sair, confira o conteúdo programático e a banca. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -55,17 +54,8 @@ Esta é uma edição pré-edital para Técnico do Seguro Social do INSS, organiz
 ### Quanto custa esta apostila?
 R$ 49,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta é uma edição pré-edital para Técnico do Seguro Social do INSS, organizada pelo conteúdo do último edital (Edital nº 1 – INSS, de 12/9/2022, Cebraspe) e pela legislação vigente em novembro de 2026. Até a data desta edição, o novo concurso ainda aguardava autorização e edital. Quando o edital sair, confira o conteúdo programático e a banca. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### O concurso do INSS já tem edital publicado?
 Até 23/11/2026, não. O INSS pediu autorização ao Ministério da Gestão para um novo concurso, com cerca de 10 mil vagas segundo as notícias, mas ainda não havia autorização nem edital. Por isso esta apostila é pré-edital e segue o último edital, de 2022.

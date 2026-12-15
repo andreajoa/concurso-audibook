@@ -39,14 +39,16 @@
 7. **Português: gramática aplicada ao texto**
 8. **A redação no padrão IBAM**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.289 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 27,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Prefeitura Municipal de São João de Meriti (RJ) — Secretaria Municipal de Educação
+- **Cargo:** Professor II (Educação Infantil e anos iniciais do Ensino Fundamental)
+- **Banca organizadora:** IBAM (Instituto Brasileiro de Administração Municipal)
+- **Vagas:** 400
+- **Remuneração:** R$ 3.078,38 (24h)
+- **Requisito:** Normal de nível médio (magistério), licenciatura em Pedagogia ou Normal Superior
+- **Taxa de inscrição:** R$ 98,00
+- **Inscrições:** 18/11/2026 a 20/12/2026
+- **Data da prova:** 24/01/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos a Professor II da Prefeitura de São João de Meriti (RJ): 400 vagas na Educação Infantil e nos anos iniciais do Ensino Fundamental, com formação Normal de nível médio, Pedagogia ou Normal Superior, com conteúdo direcionado a Concurso Público da Prefeitura Municipal de São João de Meriti (RJ) — Edital nº 01/2026 (IBAM): Professor II, Educação Infantil e anos iniciais do Ensino Fundamental e à banca IBAM (Instituto Brasileiro de Administração Municipal). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -55,17 +57,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos a Professor II da
 ### Quanto custa esta apostila?
 R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos a Professor II da Prefeitura de São João de Meriti (RJ): 400 vagas na Educação Infantil e nos anos iniciais do Ensino Fundamental, com formação Normal de nível médio, Pedagogia ou Normal Superior, com conteúdo direcionado a Concurso Público da Prefeitura Municipal de São João de Meriti (RJ) — Edital nº 01/2026 (IBAM): Professor II, Educação Infantil e anos iniciais do Ensino Fundamental e à banca IBAM (Instituto Brasileiro de Administração Municipal). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Professor II da Prefeitura de São João de Meriti?
 R$ 27,90 em pagamento único, com PDF de 1.742 páginas, 2.289 questões comentadas de quatro alternativas, 2 simulados de 40 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos.

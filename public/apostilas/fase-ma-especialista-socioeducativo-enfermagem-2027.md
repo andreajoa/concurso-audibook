@@ -41,14 +41,16 @@
 7. **Saúde do adolescente no socioeducativo, procedimentos, farmacologia, cálculo de medicamentos e biossegurança**
 8. **Vigilância e imunização, saúde mental, urgência e emergência, educação em saúde e a redação da FCC**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.945 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 45,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA)
+- **Cargo:** Especialista Socioeducativo – Enfermagem
+- **Banca organizadora:** FCC (Fundação Carlos Chagas)
+- **Vagas:** 15
+- **Remuneração:** R$ 4.787,58 (30h)
+- **Requisito:** Graduação em Enfermagem e registro no Coren
+- **Taxa de inscrição:** R$ 120,00
+- **Inscrições:** Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)
+- **Data da prova:** 11/04/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Especialista Socioeducativo – Enfermagem da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 28 do Concurso Unificado MA, com graduação em Enfermagem e registro no Coren, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 28: Especialista Socioeducativo – Enfermagem e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -57,17 +59,8 @@ Esta apostila foi desenvolvida especificamente para Especialista Socioeducativo 
 ### Quanto custa esta apostila?
 R$ 45,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Especialista Socioeducativo – Enfermagem da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 28 do Concurso Unificado MA, com graduação em Enfermagem e registro no Coren, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 28: Especialista Socioeducativo – Enfermagem e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Enfermagem da FASE-MA?
 R$ 45,90 em pagamento único, com PDF de 1.795 páginas, 1.945 questões comentadas (incluindo 2 simulados de 50 questões), curso de redação no modelo FCC, lei seca das 19 normas do Anexo V e audiobook em 8 capítulos + resumo.

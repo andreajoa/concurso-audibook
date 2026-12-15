@@ -41,14 +41,16 @@
 7. **Licitações e Contratos (Lei nº 14.133/2021), Controle da Administração e Responsabilização**
 8. **Transparência e Integridade, Avaliação de Políticas Públicas e o Estudo de Caso**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.549 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 42,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Secretaria de Estado de Transparência e Controle do Maranhão (STC)
+- **Cargo:** Auditor – Área Geral
+- **Banca organizadora:** FCC (Fundação Carlos Chagas)
+- **Vagas:** 14
+- **Remuneração:** R$ 14.950,78 (30h)
+- **Requisito:** Graduação em Ciências Contábeis, Economia, Direito, TI ou Engenharia Civil e registro profissional
+- **Taxa de inscrição:** R$ 250,00
+- **Inscrições:** Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)
+- **Data da prova:** 04/04/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Auditor – Área Geral da Secretaria de Estado de Transparência e Controle do Maranhão (STC), cargo 31 do Concurso Unificado MA, nível superior, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado de Transparência e Controle do Maranhão (STC), Edital nº 01/2026 (FCC), cargo 31: Auditor – Área Geral e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -57,17 +59,8 @@ Esta apostila foi desenvolvida especificamente para Auditor – Área Geral da S
 ### Quanto custa esta apostila?
 R$ 42,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Auditor – Área Geral da Secretaria de Estado de Transparência e Controle do Maranhão (STC), cargo 31 do Concurso Unificado MA, nível superior, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado de Transparência e Controle do Maranhão (STC), Edital nº 01/2026 (FCC), cargo 31: Auditor – Área Geral e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Auditor – Área Geral da STC-MA?
 R$ 42,90 em pagamento único, com PDF de 2.309 páginas, 2.549 questões comentadas, 2 simulados de 80 questões, método do Estudo de Caso, lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI) e audiobook em 8 capítulos + resumo.

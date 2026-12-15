@@ -431,5 +431,34 @@ if (!keyFile) {
   ok('chave do IndexNow publicada na raiz');
 }
 
+// ------------------------------------------------- páginas parecidas demais (15/12/2026)
+// O Google lê páginas quase iguais em volume como conteúdo automatizado. Mede o texto visível de cada
+// página de apostila à venda em trechos de 8 palavras; dois cargos não podem repetir mais de 75% entre si.
+// Medição de 15/12: mediana 32%, máximo 69% (Cofen Enfermeiro × Enfermeiro Fiscal). Concurso encerrado fica de fora.
+{
+  const LIMITE = 0.75;
+  const dir = path.join(root, 'public/apostilas');
+  const trechos = (html) => {
+    const t = html.replace(/<(script|style|header|footer|nav)[^>]*>[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')
+      .replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').toLowerCase().trim().split(' ');
+    const out = new Set();
+    for (let i = 0; i + 8 <= t.length; i++) out.add(t.slice(i, i + 8).join(' '));
+    return out;
+  };
+  const pags = fs.readdirSync(dir).filter((f) => f.endsWith('.html')).map((f) => [f, read('public/apostilas/' + f)])
+    .filter(([, h]) => h.includes('/comprar?produto=') && !h.includes('combo-hero-arquivo'))
+    .map(([f, h]) => [f.replace(/\.html$/, ''), trechos(h)]).filter(([, s]) => s.size > 300);
+  let pior = [0, '', ''];
+  for (let i = 0; i < pags.length; i++) for (let j = i + 1; j < pags.length; j++) {
+    const [a, A] = pags[i], [b, B] = pags[j];
+    const [m, M] = A.size < B.size ? [A, B] : [B, A];
+    let n = 0; for (const x of m) if (M.has(x)) n++;
+    const r = n / m.size;
+    if (r > pior[0]) pior = [r, a, b];
+  }
+  if (pior[0] > LIMITE) fail(`páginas parecidas demais (${Math.round(pior[0] * 100)}% igual): ${pior[1]} × ${pior[2]} — escreva descrição, destaques e FAQ próprios do cargo`);
+  else ok(`${pags.length} páginas de apostila com texto próprio (par mais parecido: ${Math.round(pior[0] * 100)}%, limite ${LIMITE * 100}%)`);
+}
+
 if (failed) process.exit(1);
 console.log('\nVerificação de SEO/GEO aprovada: indexação, dados estruturados e camada para IAs.');

@@ -36,14 +36,16 @@
 7. **Administração, comportamento organizacional, gestão de pessoas e ética**
 8. **Recursos materiais, patrimônio, logística e finanças**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.602 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 30,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Instituto Federal de Goiás (campi em Aparecida de Goiânia, Goiás, Formosa, Jataí, Goiânia, Senador Canedo e Uruaçu)
+- **Cargo:** Assistente em Administração — nível D
+- **Banca organizadora:** Instituto AOCP
+- **Vagas:** 14
+- **Remuneração:** R$ 3.181,39 + benefícios
+- **Requisito:** Ensino médio profissionalizante, ou médio completo + 12 meses de experiência
+- **Taxa de inscrição:** R$ 160,00
+- **Inscrições:** 24/11 a 23/12/2026
+- **Data da prova:** 14/02/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Assistente em Administração (TAE, nível D) do Instituto Federal de Goiás, com conteúdo direcionado a Instituto Federal de Goiás (IFG) - Edital 001/2026 (Técnico-Administrativos) e à banca Instituto AOCP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -52,14 +54,5 @@ Esta apostila foi desenvolvida especificamente para Assistente em Administraçã
 ### Quanto custa esta apostila?
 R$ 30,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Assistente em Administração (TAE, nível D) do Instituto Federal de Goiás, com conteúdo direcionado a Instituto Federal de Goiás (IFG) - Edital 001/2026 (Técnico-Administrativos) e à banca Instituto AOCP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.

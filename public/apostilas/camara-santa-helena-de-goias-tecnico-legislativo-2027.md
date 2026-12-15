@@ -36,14 +36,16 @@
 7. **Orçamento, licitações, controle, LAI e LGPD**
 8. **Lei Orgânica, Regimento Interno e Estatuto de Santa Helena**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.204 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 29,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Câmara Municipal de Santa Helena de Goiás (GO)
+- **Cargo:** Técnico Legislativo e Agente Administrativo
+- **Banca organizadora:** ITAME
+- **Vagas:** 12 + 36 CR
+- **Remuneração:** R$ 2.709,06 e R$ 2.002,58 (40h)
+- **Requisito:** Ensino médio
+- **Taxa de inscrição:** R$ 100,00
+- **Inscrições:** 13/12/2026 a 13/01/2027
+- **Data da prova:** 21/02/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Técnico Legislativo e Agente Administrativo (nível médio), Câmara Municipal de Santa Helena de Goiás/GO, com conteúdo direcionado a Câmara Municipal de Santa Helena de Goiás - Concurso Público 01/2026 e à banca ITAME. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -52,14 +54,5 @@ Esta apostila foi desenvolvida especificamente para Técnico Legislativo e Agent
 ### Quanto custa esta apostila?
 R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Técnico Legislativo e Agente Administrativo (nível médio), Câmara Municipal de Santa Helena de Goiás/GO, com conteúdo direcionado a Câmara Municipal de Santa Helena de Goiás - Concurso Público 01/2026 e à banca ITAME. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.

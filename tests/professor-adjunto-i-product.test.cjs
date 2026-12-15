@@ -31,8 +31,13 @@ test('Professor cover is the validated real PNG binary supplied for the product'
     'ffb24a6d1c9a8cc8eda4eaadc37a68a6474e105f07d9790c77bbb416f85da013');
 });
 
-test('Professor Adjunto I saiu do site: sem página pública e com 301 para o catálogo', () => {
-  assert.equal(fs.existsSync('public/apostilas/' + slug + '.html'), false);
+test('Professor Adjunto I fica no ar como página de arquivo: indexável, sem compra e sem redirecionamento', () => {
+  // Regra de 15/12/2026: página de concurso encerrado nunca sai do ar (histórico no Google + links para concursos abertos).
+  const html = fs.readFileSync('public/apostilas/' + slug + '.html', 'utf8');
+  assert.match(html, /concurso encerrado/i);
+  assert.ok(!html.includes('/comprar?produto=' + slug), 'sem checkout do produto encerrado');
+  assert.ok(!/noindex/.test(html), 'a página de arquivo continua indexável');
+  assert.ok(!html.includes('"@type":"Product"'), 'sem oferta no schema');
   const redirects = require('../vercel.json').redirects;
-  assert.ok(redirects.some(r => r.source === '/apostilas/' + slug && r.destination === '/apostilas-para-concurso' && r.permanent));
+  assert.ok(!redirects.some(r => r.source === '/apostilas/' + slug), 'sem redirecionamento para o catálogo');
 });

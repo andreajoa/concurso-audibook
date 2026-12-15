@@ -40,14 +40,13 @@
 7. **Direito Penal e Direito Processual Penal**
 8. **Legislação especial, Direitos Humanos e a redação**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 3.926 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 63,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Nacional (Polícia Rodoviária Federal)
+- **Cargo:** Policial Rodoviário Federal
+- **Vagas:** Pré-edital
+- **Remuneração:** R$ 12.253,84 (subsídio inicial desde maio de 2026)
+- **Requisito:** Nível superior em qualquer área e CNH categoria B
+- **Inscrições:** edital ainda não publicado
 
 ## Adequação ao concurso
 Esta é uma edição pré-edital para Policial Rodoviário Federal, organizada pelo conteúdo do último edital (Edital nº 1 – PRF, de 18/1/2021, Cebraspe) e pela legislação vigente em 1º/12/2026. Até a data desta edição, o novo concurso ainda aguardava autorização e edital. Quando o edital sair, confira o conteúdo programático e a banca. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -56,17 +55,8 @@ Esta é uma edição pré-edital para Policial Rodoviário Federal, organizada p
 ### Quanto custa esta apostila?
 R$ 63,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta é uma edição pré-edital para Policial Rodoviário Federal, organizada pelo conteúdo do último edital (Edital nº 1 – PRF, de 18/1/2021, Cebraspe) e pela legislação vigente em 1º/12/2026. Até a data desta edição, o novo concurso ainda aguardava autorização e edital. Quando o edital sair, confira o conteúdo programático e a banca. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### O concurso da PRF já tem edital publicado?
 Até 1º/12/2026, não. A PRF pediu ao Ministério da Gestão 269 vagas de Policial Rodoviário Federal, e a autorização ainda não havia saído. Por isso esta apostila é pré-edital e segue o último edital, de 2021.
