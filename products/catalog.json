@@ -5166,7 +5166,7 @@
       "author": "Trilha Aprova",
       "audience": "Candidatos a Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, formados em Comunicação Social com habilitação em Jornalismo e com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027",
       "currency": "brl",
-      "priceCents": 5490,
+      "priceCents": 5290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_JORNALISMO_2027",
       "description": "Apostila digital para Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.287 páginas com 2.741 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Jornalismo: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Jornalismo (gêneros, noticiabilidade, pauta, apuração e checagem, redação, edição, rádio, TV, podcasts, assessoria de imprensa, gestão de audiência, radiodifusão pública e TV 3.0, ética e legislação profissional), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
       "proofPoints": [
@@ -5254,7 +5254,7 @@
       "faqExtra": [
         {
           "q": "Quanto custa a apostila de Analista Legislativo – Jornalismo da Câmara dos Deputados?",
-          "a": "R$ 54,90 em pagamento único, com PDF de 1.287 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
+          "a": "R$ 52,90 em pagamento único, com PDF de 1.287 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
         },
         {
           "q": "O que cai na prova de Jornalismo da Câmara dos Deputados?",
@@ -5311,6 +5311,175 @@
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
           "paginas": 1287,
           "questoes": 2741
+        },
+        "area": "administrativo"
+      },
+      "funnel": {
+        "orderBump": [],
+        "upsell": [],
+        "crossSell": [],
+        "downsell": []
+      }
+    },
+    "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027": {
+      "slug": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027",
+      "active": true,
+      "brand": "Trilha Aprova",
+      "contest": "Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 3: Analista Legislativo – Especialidade: Comunicação Social – Área: Relações Públicas",
+      "examBoard": "Cebraspe",
+      "category": "Concursos públicos",
+      "name": "Apostila Câmara dos Deputados 2027 Analista Legislativo Relações Públicas (Cebraspe) + audiobook",
+      "shortName": "Câmara dos Deputados — Relações Públicas",
+      "edition": "Pós-edital · edição de 15/12/2026 · Edital nº 1/2026 (Cebraspe), de 02/10/2026, consolidado até a retificação nº 7 (18/11/2026)",
+      "author": "Trilha Aprova",
+      "audience": "Candidatos a Analista Legislativo – Comunicação Social – Relações Públicas (cargo 3) da Câmara dos Deputados, formados em Comunicação Social com habilitação em Relações Públicas ou em Comunicação Organizacional e com registro no Conrerp, que farão a prova do Cebraspe em 17/01/2027",
+      "currency": "brl",
+      "priceCents": 5290,
+      "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_RELACOES_PUBLICAS_2027",
+      "description": "Apostila digital para Analista Legislativo – Comunicação Social – Relações Públicas (cargo 3) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.338 páginas com 2.849 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos de Relações Públicas: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Relações Públicas (conceitos, mapeamento de públicos, comunicação dirigida, planejamento, marketing de relacionamento, visitação institucional – Ato da Mesa nº 77/2013 e Ato Conjunto nº 5/2014 –, pesquisa de opinião, RP governamentais e comunitárias, eventos, cerimonial e protocolo, precedência – Decreto nº 70.274/1972 e Ato da Mesa nº 70/2013 –, símbolos nacionais – Lei nº 5.700/1971 – e gestão de equipes), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota, modelos de roteiro de cerimonial, projeto de evento e projeto de pesquisa, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
+      "proofPoints": [
+        "PDF único com 1.338 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 3",
+        "2.849 questões comentadas, quase todas Certo ou Errado, no estilo do Cebraspe",
+        "2 simulados de 180 itens: P1 com 90 Conhecimentos Básicos e P2 com 90 Específicos, com o cálculo da nota (errado desconta um certo)",
+        "Relações Públicas completo: conceitos, públicos, comunicação dirigida, planejamento, marketing de relacionamento, pesquisa de opinião e auditorias",
+        "Eventos, cerimonial e protocolo: tipologia, briefing, checklist, roteiro, script, composição de mesa, precedência e sessão solene",
+        "Decreto nº 70.274/1972, Lei nº 5.700/1971 (símbolos nacionais), Ato da Mesa nº 70/2013 e Ato da Mesa nº 77/2013 na íntegra",
+        "Programa Visite o Congresso (Ato Conjunto nº 5/2014) e Política de Comunicação da Câmara (Ato da Mesa nº 218/2025)",
+        "Comunicação Social: teorias, opinião pública, desinformação, comunicação organizacional, crises e redes sociais oficiais",
+        "Regimento Interno da Câmara (Resolução nº 17/1989) e Regimento Comum em texto vigente",
+        "Processo legislativo e orçamentário: PEC, MP, vetos, PPA, LDO, LOA, Lei nº 4.320/1964 e LRF",
+        "Prova discursiva: fórmula da nota do Cebraspe, padrões de resposta e modelos de roteiro de cerimonial, projeto de evento e de pesquisa",
+        "Língua Inglesa, Tecnologia da Informação e Dados, Direito Administrativo, Constitucional e Ciência Política",
+        "Lei seca de 23 normas e audiobook em 8 capítulos + resumo",
+        "Pagamento único — sem assinatura"
+      ],
+      "assets": {
+        "coverKey": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/images/capa.png",
+        "pdfKey": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/docs/apostila-camara-dos-deputados-analista-legislativo-relacoes-publicas-2027.pdf",
+        "pdfDownloadName": "Trilha_Aprova_Camara_Deputados_Relacoes_Publicas.pdf",
+        "summary": {
+          "id": "summary",
+          "title": "Resumo em áudio - Câmara dos Deputados Relações Públicas",
+          "key": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/audio/resumo.mp3",
+          "downloadName": "Resumo_Camara_Relacoes_Publicas.mp3"
+        },
+        "chapters": [
+          {
+            "id": "c1",
+            "title": "A prova do Cebraspe para Relações Públicas e a Língua Portuguesa",
+            "key": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+            "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+          },
+          {
+            "id": "c2",
+            "title": "Tecnologia da informação e dados: Office 365, redes, colaboração, segurança, IA e visualização de dados",
+            "key": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/audio/pt-br-v1/02-tecnologia-da-informacao-e-dados.mp3",
+            "downloadName": "02-tecnologia-da-informacao-e-dados.mp3"
+          },
+          {
+            "id": "c3",
+            "title": "Direito Administrativo, Administração Pública, licitações, LAI e LGPD",
+            "key": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/audio/pt-br-v1/03-direito-administrativo-e-gestao.mp3",
+            "downloadName": "03-direito-administrativo-e-gestao.mp3"
+          },
+          {
+            "id": "c4",
+            "title": "Direito Constitucional, Regimento Interno da Câmara e Regimento Comum",
+            "key": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/audio/pt-br-v1/04-constituicao-e-regimentos.mp3",
+            "downloadName": "04-constituicao-e-regimentos.mp3"
+          },
+          {
+            "id": "c5",
+            "title": "Comunicação Social: teorias, opinião pública, comunicação organizacional, crises, redes sociais oficiais e comunicação pública",
+            "key": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/audio/pt-br-v1/05-comunicacao-social.mp3",
+            "downloadName": "05-comunicacao-social.mp3"
+          },
+          {
+            "id": "c6",
+            "title": "Relações Públicas: públicos, planejamento, pesquisa, eventos, cerimonial, precedência e símbolos nacionais",
+            "key": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/audio/pt-br-v1/06-relacoes-publicas.mp3",
+            "downloadName": "06-relacoes-publicas.mp3"
+          },
+          {
+            "id": "c7",
+            "title": "Processo legislativo e orçamentário, Regimento Interno e Regimento Comum (parte específica), Código de Ética e Ciência Política",
+            "key": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/audio/pt-br-v1/07-processo-legislativo-e-ciencia-politica.mp3",
+            "downloadName": "07-processo-legislativo-e-ciencia-politica.mp3"
+          },
+          {
+            "id": "c8",
+            "title": "A prova discursiva de Relações Públicas: nota, padrão de resposta e peças técnicas",
+            "key": "camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/audio/pt-br-v1/08-prova-discursiva.mp3",
+            "downloadName": "08-prova-discursiva.mp3"
+          }
+        ]
+      },
+      "exam": {
+        "date": "2027-01-17",
+        "confirmed": true,
+        "source": "Cebraspe, Edital nº 1 – Câmara dos Deputados – Analista Legislativo, de 02/10/2026, consolidado até o Edital nº 7, de 18/11/2026 — inscrições de 15/10/2026 a 17/11/2026 (encerradas); provas objetivas (P1 e P2) e discursiva (P3) em 17/01/2027, nas 26 capitais e no Distrito Federal; consulta aos locais de prova a partir de 22/12/2026",
+        "sourceUrl": "https://www.cebraspe.org.br/concursos/cd_26_analista"
+      },
+      "faqExtra": [
+        {
+          "q": "Quanto custa a apostila de Analista Legislativo – Relações Públicas da Câmara dos Deputados?",
+          "a": "R$ 52,90 em pagamento único, com PDF de 1.338 páginas, 2.849 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
+        },
+        {
+          "q": "O que cai na prova de Relações Públicas da Câmara dos Deputados?",
+          "a": "Pelo Edital nº 1/2026 (Cebraspe), cargo 3: a P1 tem 90 itens Certo ou Errado de Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública, licitações, LAI e LGPD, Direito Constitucional, Regimento Interno e Regimento Comum, Tecnologia da Informação e Dados); a P2 tem 90 itens de Conhecimentos Específicos (Comunicação Social, Relações Públicas — com eventos, cerimonial, precedência, Decreto nº 70.274/1972 e Lei nº 5.700/1971 —, Processo Legislativo e Regimento Interno, Ciência Política). À tarde vem a P3 discursiva, com 2 questões e 1 peça técnica."
+        },
+        {
+          "q": "Quantas vagas há para Relações Públicas na Câmara e qual é o salário?",
+          "a": "São 4 vagas imediatas (3 de ampla concorrência e 1 para pretos e pardos) e mais 12 de cadastro de reserva. A remuneração é de R$ 32.070,88 para 40 horas semanais, com lotação em Brasília. O requisito é diploma de Comunicação Social com habilitação em Relações Públicas ou em Comunicação Organizacional e registro no respectivo conselho profissional."
+        },
+        {
+          "q": "Quando é a prova da Câmara dos Deputados para Analista Legislativo?",
+          "a": "Em 17/01/2027, nas 26 capitais e no Distrito Federal: P1 e P2 pela manhã, em 5 horas, e a discursiva à tarde, em 3 horas. As inscrições foram de 15/10 a 17/11/2026, com taxa de R$ 130,00. Os locais de prova saem a partir de 22/12/2026 no site do Cebraspe."
+        },
+        {
+          "q": "Onde comprar a apostila de Relações Públicas da Câmara em PDF?",
+          "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+        }
+      ],
+      "seoTitle": "Apostila Câmara dos Deputados 2027 Relações Públicas | Trilha Aprova",
+      "seoDescription": "Apostila Câmara dos Deputados 2027 Relações Públicas (Cebraspe) em PDF: cerimonial, eventos, Decreto 70.274, regimentos e 2.849 questões.",
+      "storefront": {
+        "badge": "CÂMARA DOS DEPUTADOS • ANALISTA LEGISLATIVO • RELAÇÕES PÚBLICAS • CEBRASPE",
+        "cover3d": "/assets/capa-camara-dos-deputados-analista-legislativo-relacoes-publicas-2027-completa-3d.webp",
+        "cta": "Comprar apostila com audiobook",
+        "headline": "Câmara dos Deputados: Analista Legislativo – Relações Públicas. Comunicação Social, Relações Públicas, cerimonial e precedência, regimentos e 2.849 questões Certo ou Errado no estilo Cebraspe",
+        "shortTag": "Câmara · Relações Públicas",
+        "combo": [
+          {
+            "titulo": "Apostila Completa",
+            "detalhe": "1.338 páginas: P1, P2 e discursiva"
+          },
+          {
+            "titulo": "Caderno de Simulados",
+            "detalhe": "2 simulados de 180 + 2.489 questões comentadas"
+          },
+          {
+            "titulo": "Lei Seca",
+            "detalhe": "23 normas: Regimento Interno, Regimento Comum, Constituição, Decreto 70.274, Lei 5.700, Atos da Mesa 70, 77 e 218, Ato Conjunto 5, LRF, LAI e LGPD"
+          }
+        ],
+        "subheadline": "Analista Legislativo · Comunicação Social – Relações Públicas · Cargo 3 · Banca Cebraspe · Prova em 17/01/2027",
+        "comboCovers": [
+          "/assets/capa-camara-dos-deputados-analista-legislativo-relacoes-publicas-2027-simulados-3d.webp",
+          "/assets/capa-camara-dos-deputados-analista-legislativo-relacoes-publicas-2027-terceiro-3d.webp"
+        ],
+        "concurso": {
+          "local": "Câmara dos Deputados (Brasília – DF)",
+          "cargo": "Analista Legislativo – Comunicação Social – Relações Públicas",
+          "salario": "R$ 32.070,88 (40h)",
+          "vagas": "4 + 12 CR",
+          "taxa": "R$ 130,00",
+          "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
+          "requisito": "Graduação em Comunicação Social – Relações Públicas ou Comunicação Organizacional + registro no Conrerp",
+          "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
+          "paginas": 1338,
+          "questoes": 2849
         },
         "area": "administrativo"
       },
