@@ -511,6 +511,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1988,
         'topics': ['sema-ma', 'engenheiro agrônomo', 'fcc', 'código florestal', 'gabarito', 'simulado', 'lei seca'],
     },
+    'camara-dos-deputados-analista-legislativo-jornalismo-2027': {
+        'pages': 1287,
+        'topics': ['câmara dos deputados', 'jornalismo', 'cebraspe', 'regimento interno', 'gabarito', 'simulado', 'lei seca'],
+    },
     'camara-dos-deputados-analista-legislativo-registro-e-redacao-2027': {
         'pages': 1181,
         'topics': ['câmara dos deputados', 'registro e redação', 'cebraspe', 'regimento interno', 'gabarito', 'simulado', 'lei seca'],
