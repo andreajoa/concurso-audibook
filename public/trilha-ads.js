@@ -47,7 +47,7 @@
 
   var css = '' +
     '.ta-ad{margin:34px auto;max-width:880px;clear:both}' +
-    '.ta-ad__rot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 8px;font:700 10px/1.2 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6b7a8c}' +
+    '.ta-ad__rot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 8px;font:700 11px/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#6b7a8c}' +
     '.ta-ad__rot span:last-child{letter-spacing:.04em;text-transform:none;font-weight:600}' +
     '.ta-ad a{display:block;text-decoration:none;color:inherit;border-radius:14px;overflow:hidden;background:#041A35;box-shadow:0 10px 30px rgba(4,26,53,.14);transition:transform .25s ease,box-shadow .25s ease}' +
     '.ta-ad a:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(4,26,53,.2)}' +
