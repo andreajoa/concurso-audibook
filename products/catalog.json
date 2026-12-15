@@ -5153,6 +5153,174 @@
       "downsell": []
     }
   },
+    "camara-dos-deputados-analista-legislativo-jornalismo-2027": {
+      "slug": "camara-dos-deputados-analista-legislativo-jornalismo-2027",
+      "active": true,
+      "brand": "Trilha Aprova",
+      "contest": "Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 2: Analista Legislativo – Especialidade: Comunicação Social – Área: Jornalismo",
+      "examBoard": "Cebraspe",
+      "category": "Concursos públicos",
+      "name": "Apostila Câmara dos Deputados 2027 Analista Legislativo Jornalismo (Cebraspe) + audiobook",
+      "shortName": "Câmara dos Deputados — Jornalismo",
+      "edition": "Pós-edital · edição de 15/12/2026 · Edital nº 1/2026 (Cebraspe), de 02/10/2026, consolidado até a retificação nº 7 (18/11/2026)",
+      "author": "Trilha Aprova",
+      "audience": "Candidatos a Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, formados em Comunicação Social com habilitação em Jornalismo e com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027",
+      "currency": "brl",
+      "priceCents": 5490,
+      "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_JORNALISMO_2027",
+      "description": "Apostila digital para Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.287 páginas com 2.741 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Jornalismo: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Jornalismo (gêneros, noticiabilidade, pauta, apuração e checagem, redação, edição, rádio, TV, podcasts, assessoria de imprensa, gestão de audiência, radiodifusão pública e TV 3.0, ética e legislação profissional), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
+      "proofPoints": [
+        "PDF único com 1.287 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 2",
+        "2.741 questões comentadas, quase todas Certo ou Errado, no estilo do Cebraspe",
+        "2 simulados de 180 itens: P1 com 90 Conhecimentos Básicos e P2 com 90 Específicos, com o cálculo da nota (errado desconta um certo)",
+        "Jornalismo completo: gêneros, noticiabilidade, apuração e checagem, lide e pirâmide invertida, rádio, TV, podcasts e assessoria de imprensa",
+        "Comunicação Social: teorias, opinião pública, desinformação, comunicação organizacional, crises e redes sociais oficiais",
+        "Política de Comunicação da Câmara (Ato da Mesa nº 218/2025), Lei nº 15.263/2025 (linguagem simples) e radiodifusão pública (Lei nº 11.652/2008)",
+        "Legislação profissional: Decreto-Lei nº 972/1969, Decreto nº 83.284/1979, Código de Ética dos Jornalistas e da Radiodifusão",
+        "Regimento Interno da Câmara (Resolução nº 17/1989) e Regimento Comum em texto vigente",
+        "Processo legislativo e orçamentário: PEC, MP, vetos, PPA, LDO, LOA, Lei nº 4.320/1964 e LRF",
+        "Prova discursiva: fórmula da nota do Cebraspe, padrões de resposta e peças técnicas",
+        "Língua Inglesa, Tecnologia da Informação e Dados, Direito Administrativo, Constitucional e Ciência Política",
+        "Lei seca de 23 normas e audiobook em 8 capítulos + resumo",
+        "Pagamento único — sem assinatura"
+      ],
+      "assets": {
+        "coverKey": "camara-dos-deputados-analista-legislativo-jornalismo-2027/images/capa.png",
+        "pdfKey": "camara-dos-deputados-analista-legislativo-jornalismo-2027/docs/apostila-camara-dos-deputados-analista-legislativo-jornalismo-2027.pdf",
+        "pdfDownloadName": "Trilha_Aprova_Camara_Deputados_Jornalismo.pdf",
+        "summary": {
+          "id": "summary",
+          "title": "Resumo em áudio - Câmara dos Deputados Jornalismo",
+          "key": "camara-dos-deputados-analista-legislativo-jornalismo-2027/audio/resumo.mp3",
+          "downloadName": "Resumo_Camara_Jornalismo.mp3"
+        },
+        "chapters": [
+          {
+            "id": "c1",
+            "title": "A prova do Cebraspe para o Jornalismo e a Língua Portuguesa",
+            "key": "camara-dos-deputados-analista-legislativo-jornalismo-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+            "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+          },
+          {
+            "id": "c2",
+            "title": "Tecnologia da informação e dados: Office 365, redes, colaboração, segurança, IA e visualização de dados",
+            "key": "camara-dos-deputados-analista-legislativo-jornalismo-2027/audio/pt-br-v1/02-tecnologia-da-informacao-e-dados.mp3",
+            "downloadName": "02-tecnologia-da-informacao-e-dados.mp3"
+          },
+          {
+            "id": "c3",
+            "title": "Direito Administrativo, Administração Pública, licitações, LAI e LGPD",
+            "key": "camara-dos-deputados-analista-legislativo-jornalismo-2027/audio/pt-br-v1/03-direito-administrativo-e-gestao.mp3",
+            "downloadName": "03-direito-administrativo-e-gestao.mp3"
+          },
+          {
+            "id": "c4",
+            "title": "Direito Constitucional, Regimento Interno da Câmara e Regimento Comum",
+            "key": "camara-dos-deputados-analista-legislativo-jornalismo-2027/audio/pt-br-v1/04-constituicao-e-regimentos.mp3",
+            "downloadName": "04-constituicao-e-regimentos.mp3"
+          },
+          {
+            "id": "c5",
+            "title": "Comunicação Social: teorias, opinião pública, comunicação organizacional, crises, redes sociais oficiais e comunicação pública",
+            "key": "camara-dos-deputados-analista-legislativo-jornalismo-2027/audio/pt-br-v1/05-comunicacao-social.mp3",
+            "downloadName": "05-comunicacao-social.mp3"
+          },
+          {
+            "id": "c6",
+            "title": "Jornalismo: gêneros, apuração, redação, rádio, TV, assessoria de imprensa, ética e legislação profissional",
+            "key": "camara-dos-deputados-analista-legislativo-jornalismo-2027/audio/pt-br-v1/06-jornalismo.mp3",
+            "downloadName": "06-jornalismo.mp3"
+          },
+          {
+            "id": "c7",
+            "title": "Processo legislativo e orçamentário, Regimento Interno e Regimento Comum (parte específica), Código de Ética e Ciência Política",
+            "key": "camara-dos-deputados-analista-legislativo-jornalismo-2027/audio/pt-br-v1/07-processo-legislativo-e-ciencia-politica.mp3",
+            "downloadName": "07-processo-legislativo-e-ciencia-politica.mp3"
+          },
+          {
+            "id": "c8",
+            "title": "A prova discursiva do Jornalismo: nota, padrão de resposta e peças técnicas",
+            "key": "camara-dos-deputados-analista-legislativo-jornalismo-2027/audio/pt-br-v1/08-prova-discursiva.mp3",
+            "downloadName": "08-prova-discursiva.mp3"
+          }
+        ]
+      },
+      "exam": {
+        "date": "2027-01-17",
+        "confirmed": true,
+        "source": "Cebraspe, Edital nº 1 – Câmara dos Deputados – Analista Legislativo, de 02/10/2026, consolidado até o Edital nº 7, de 18/11/2026 — inscrições de 15/10/2026 a 17/11/2026 (encerradas); provas objetivas (P1 e P2) e discursiva (P3) em 17/01/2027, nas 26 capitais e no Distrito Federal; consulta aos locais de prova a partir de 22/12/2026",
+        "sourceUrl": "https://www.cebraspe.org.br/concursos/cd_26_analista"
+      },
+      "faqExtra": [
+        {
+          "q": "Quanto custa a apostila de Analista Legislativo – Jornalismo da Câmara dos Deputados?",
+          "a": "R$ 54,90 em pagamento único, com PDF de 1.287 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
+        },
+        {
+          "q": "O que cai na prova de Jornalismo da Câmara dos Deputados?",
+          "a": "Pelo Edital nº 1/2026 (Cebraspe), cargo 2: a P1 tem 90 itens Certo ou Errado de Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública, licitações, LAI e LGPD, Direito Constitucional, Regimento Interno e Regimento Comum, Tecnologia da Informação e Dados); a P2 tem 90 itens de Conhecimentos Específicos (Comunicação Social, Jornalismo, Processo Legislativo e Regimento Interno, Ciência Política). À tarde vem a P3 discursiva, com 2 questões e 1 peça técnica."
+        },
+        {
+          "q": "Quantas vagas há para Jornalismo na Câmara e qual é o salário?",
+          "a": "São 12 vagas imediatas (7 de ampla concorrência, 1 para pessoas com deficiência, 3 para pretos e pardos e 1 para indígenas) e mais 23 de cadastro de reserva. A remuneração é de R$ 32.070,88 para 40 horas semanais, com lotação em Brasília. O requisito é diploma de Comunicação Social com habilitação em Jornalismo e registro profissional no Ministério do Trabalho e Emprego."
+        },
+        {
+          "q": "Quando é a prova da Câmara dos Deputados para Analista Legislativo?",
+          "a": "Em 17/01/2027, nas 26 capitais e no Distrito Federal: P1 e P2 pela manhã, em 5 horas, e a discursiva à tarde, em 3 horas. As inscrições foram de 15/10 a 17/11/2026, com taxa de R$ 130,00. Os locais de prova saem a partir de 22/12/2026 no site do Cebraspe."
+        },
+        {
+          "q": "Onde comprar a apostila de Jornalismo da Câmara em PDF?",
+          "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
+        }
+      ],
+      "seoTitle": "Apostila Câmara dos Deputados 2027 Jornalismo | Trilha Aprova",
+      "seoDescription": "Apostila Câmara dos Deputados 2027 Analista Legislativo Jornalismo (Cebraspe) em PDF: comunicação, jornalismo, regimentos e 2.741 questões.",
+      "storefront": {
+        "badge": "CÂMARA DOS DEPUTADOS • ANALISTA LEGISLATIVO • JORNALISMO • CEBRASPE",
+        "cover3d": "/assets/capa-camara-dos-deputados-analista-legislativo-jornalismo-2027-completa-3d.webp",
+        "cta": "Comprar apostila com audiobook",
+        "headline": "Câmara dos Deputados: Analista Legislativo – Jornalismo. Comunicação Social, Jornalismo, regimentos, processo legislativo e 2.741 questões Certo ou Errado no estilo Cebraspe",
+        "shortTag": "Câmara · Jornalismo",
+        "combo": [
+          {
+            "titulo": "Apostila Completa",
+            "detalhe": "1.287 páginas: P1, P2 e discursiva"
+          },
+          {
+            "titulo": "Caderno de Simulados",
+            "detalhe": "2 simulados de 180 + 2.381 questões comentadas"
+          },
+          {
+            "titulo": "Lei Seca",
+            "detalhe": "23 normas: Regimento Interno, Regimento Comum, Constituição, Ato da Mesa 218, DL 972, LRF, Lei 4.320, LAI e LGPD"
+          }
+        ],
+        "subheadline": "Analista Legislativo · Comunicação Social – Jornalismo · Cargo 2 · Banca Cebraspe · Prova em 17/01/2027",
+        "comboCovers": [
+          "/assets/capa-camara-dos-deputados-analista-legislativo-jornalismo-2027-simulados-3d.webp",
+          "/assets/capa-camara-dos-deputados-analista-legislativo-jornalismo-2027-terceiro-3d.webp"
+        ],
+        "concurso": {
+          "local": "Câmara dos Deputados (Brasília – DF)",
+          "cargo": "Analista Legislativo – Comunicação Social – Jornalismo",
+          "salario": "R$ 32.070,88 (40h)",
+          "vagas": "12 + 23 CR",
+          "taxa": "R$ 130,00",
+          "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
+          "requisito": "Graduação em Comunicação Social – Jornalismo + registro no MTE",
+          "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
+          "paginas": 1287,
+          "questoes": 2741
+        },
+        "area": "administrativo"
+      },
+      "funnel": {
+        "orderBump": [],
+        "upsell": [],
+        "crossSell": [],
+        "downsell": []
+      }
+    },
     "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027": {
       "slug": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027",
       "active": true,
@@ -5166,7 +5334,7 @@
       "author": "Trilha Aprova",
       "audience": "Candidatos a Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, com graduação em qualquer área, que farão a prova do Cebraspe em 17/01/2027",
       "currency": "brl",
-      "priceCents": 5590,
+      "priceCents": 4490,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_REGISTRO_E_REDACAO_2027",
       "description": "Apostila digital para Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.181 páginas com 2.669 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Registro e Redação: linguística (signo, semântica, enunciação, discurso, retórica e oratória parlamentar), gêneros e retextualização da fala para a escrita, variação linguística, comunicações oficiais e técnica legislativa (LC nº 95/1998), reconhecimento automático de fala, transcrição e inteligência artificial, processo legislativo (Regimento Interno, arts. 25 a 64 e 95 a 200, e Regimento Comum) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 13 normas em texto vigente e audiobook em 8 capítulos + resumo.",
       "proofPoints": [
@@ -5254,7 +5422,7 @@
       "faqExtra": [
         {
           "q": "Quanto custa a apostila de Analista Legislativo – Registro e Redação da Câmara dos Deputados?",
-          "a": "R$ 55,90 em pagamento único, com PDF de 1.181 páginas, 2.669 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 13 normas e audiobook em 8 capítulos + resumo."
+          "a": "R$ 44,90 em pagamento único, com PDF de 1.181 páginas, 2.669 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 13 normas e audiobook em 8 capítulos + resumo."
         },
         {
           "q": "O que cai na prova de Registro e Redação da Câmara dos Deputados?",
