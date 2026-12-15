@@ -39,14 +39,16 @@
 7. **Lei 13.303/2016: licitações, contratos, fiscalização e ética**
 8. **Lei seca: arts. 28 a 90 da Lei 13.303/2016**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.592 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 42,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** CETESB — Companhia Ambiental do Estado de São Paulo
+- **Cargo:** Técnico Administrativo
+- **Banca organizadora:** FCC (Fundação Carlos Chagas)
+- **Vagas:** 17 + CR
+- **Remuneração:** R$ 5.614,38 (40h)
+- **Requisito:** Ensino médio completo
+- **Taxa de inscrição:** R$ 60,00
+- **Inscrições:** encerradas em 14/12/2026
+- **Data da prova:** 21/02/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo, com conteúdo direcionado a CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -55,17 +57,8 @@ Esta apostila foi desenvolvida especificamente para Técnico Administrativo (ní
 ### Quanto custa esta apostila?
 R$ 42,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo, com conteúdo direcionado a CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quantas vagas há para Técnico Administrativo no concurso da CETESB?
 O Edital nº 02/2026 oferece 17 vagas para Técnico Administrativo, mais cadastro de reserva: 7 na Grande São Paulo e as demais nas regiões de Bauru, Campinas, Mogi Guaçu, Presidente Prudente, Ribeirão Preto, São José do Rio Preto e Sorocaba. A remuneração inicial é de R$ 5.614,38 para 40 horas semanais, no regime da CLT.

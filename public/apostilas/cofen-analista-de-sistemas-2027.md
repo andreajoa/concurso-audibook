@@ -40,14 +40,16 @@
 7. **Análise de sistemas, programação, orientação a objetos, web e APIs**
 8. **Legislação e ética na Administração Pública e a prova discursiva**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.375 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 39,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Conselho Federal de Enfermagem (Cofen), Brasília/DF
+- **Cargo:** Analista de Sistemas
+- **Banca organizadora:** Instituto Quadrix
+- **Vagas:** 30 CR
+- **Remuneração:** R$ 18.950,52 + benefícios
+- **Requisito:** Graduação em TI, Computação, Análise ou Sistemas de Informação
+- **Taxa de inscrição:** R$ 100,00
+- **Inscrições:** 26/11/2026 a 11/01/2027
+- **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Analista de Sistemas do Conselho Federal de Enfermagem, nível superior em TI, Ciência da Computação, Análise de Sistemas, Sistemas de Informação, Engenharia de Software ou da Computação, em Brasília/DF, com conteúdo direcionado a Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 404: Analista de Sistemas e à banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -56,17 +58,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Anali
 ### Quanto custa esta apostila?
 R$ 39,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Analista de Sistemas do Conselho Federal de Enfermagem, nível superior em TI, Ciência da Computação, Análise de Sistemas, Sistemas de Informação, Engenharia de Software ou da Computação, em Brasília/DF, com conteúdo direcionado a Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 404: Analista de Sistemas e à banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quantas vagas há para Analista de Sistemas no Cofen e qual é o salário?
 O edital oferece 30 oportunidades de cadastro reserva para Analista de Sistemas (cargo 404): 18 de ampla concorrência, 2 para pessoas com deficiência, 8 para pessoas negras, 1 para indígenas e 1 para quilombolas. Não há vaga imediata para este cargo. A lotação é em Brasília/DF, com jornada de 40 horas semanais e salário-base de R$ 18.950,52, mais benefícios como auxílio-refeição, auxílio-alimentação, auxílio-saúde, auxílio-creche e auxílio-transporte. A contratação é pela CLT.

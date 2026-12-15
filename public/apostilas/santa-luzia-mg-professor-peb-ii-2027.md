@@ -40,14 +40,16 @@
 7. **Legislação educacional: CF, LDB, PNE, BNCC, ECA e leis de Santa Luzia**
 8. **Redação**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.093 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 42,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Prefeitura Municipal de Santa Luzia (MG)
+- **Cargo:** Professor de Educação Básica – PEB II
+- **Banca organizadora:** Cotec/Fadenor
+- **Vagas:** 156
+- **Remuneração:** R$ 4.578,84 (24h)
+- **Requisito:** Licenciatura em Pedagogia ou Normal Superior
+- **Taxa de inscrição:** R$ 125,00
+- **Inscrições:** 17/12/2026 a 15/01/2027
+- **Data da prova:** 14/03/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos a Professor de Educação Básica – PEB II da Prefeitura de Santa Luzia (MG): 156 vagas para licenciados em Pedagogia ou Normal Superior, na Educação Infantil e nos anos iniciais do Ensino Fundamental, com conteúdo direcionado a Prefeitura Municipal de Santa Luzia (MG) — Concurso Público, Edital nº 01/2026 (Cotec/Fadenor): Professor de Educação Básica – PEB II e à banca Cotec/Fadenor. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -56,17 +58,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos a Professor de Ed
 ### Quanto custa esta apostila?
 R$ 42,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos a Professor de Educação Básica – PEB II da Prefeitura de Santa Luzia (MG): 156 vagas para licenciados em Pedagogia ou Normal Superior, na Educação Infantil e nos anos iniciais do Ensino Fundamental, com conteúdo direcionado a Prefeitura Municipal de Santa Luzia (MG) — Concurso Público, Edital nº 01/2026 (Cotec/Fadenor): Professor de Educação Básica – PEB II e à banca Cotec/Fadenor. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Professor PEB II da Prefeitura de Santa Luzia (MG)?
 R$ 42,90 em pagamento único, com PDF de 960 páginas, 1.093 questões comentadas de cinco alternativas, 2 simulados de 40 questões e audiobook incluso em 8 capítulos.

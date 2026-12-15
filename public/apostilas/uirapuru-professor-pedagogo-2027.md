@@ -36,14 +36,16 @@
 7. **Estatuto do Magistério de Uirapuru**
 8. **Redação dissertativo-argumentativa**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.431 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 50,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Prefeitura de Uirapuru (GO)
+- **Cargo:** Professor Nível II: Pedagogo
+- **Banca organizadora:** Ganzaroli Assessoria
+- **Vagas:** 1 + 3 CR
+- **Remuneração:** R$ 3.233,50 (30h) / R$ 4.311,34 (40h)
+- **Requisito:** Licenciatura Plena em Pedagogia ou Normal Superior
+- **Taxa de inscrição:** R$ 150,00
+- **Inscrições:** encerradas em 30/11/2026
+- **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO), com conteúdo direcionado a Prefeitura de Uirapuru (GO) - Edital 001/2026 e à banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -52,14 +54,5 @@ Esta apostila foi desenvolvida especificamente para Professor Nível II: Pedagog
 ### Quanto custa esta apostila?
 R$ 50,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO), com conteúdo direcionado a Prefeitura de Uirapuru (GO) - Edital 001/2026 e à banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.

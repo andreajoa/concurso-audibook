@@ -43,14 +43,16 @@
 7. **Recursos hídricos, efluentes, tratamento avançado, avicultura e suinocultura**
 8. **Solos, calagem, agroecologia, agrotóxicos, o licenciamento agropecuário da SEMA e a redação da FCC**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.116 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 42,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Secretaria de Estado de Meio Ambiente e Recursos Naturais do Maranhão (SEMA-MA)
+- **Cargo:** Analista Ambiental – Engenheiro Agrônomo
+- **Banca organizadora:** FCC (Fundação Carlos Chagas)
+- **Vagas:** 9
+- **Remuneração:** R$ 6.046,56 (40h)
+- **Requisito:** Graduação em Engenharia Agronômica e registro no conselho
+- **Taxa de inscrição:** R$ 120,00
+- **Inscrições:** Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)
+- **Data da prova:** 11/04/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Analista Ambiental – Engenheiro Agrônomo da Secretaria de Estado de Meio Ambiente e Recursos Naturais do Maranhão (SEMA-MA), cargo 9 do Concurso Unificado MA, com graduação em Engenharia Agronômica e registro no conselho, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado de Meio Ambiente e Recursos Naturais (SEMA-MA), Edital nº 02/2026 (FCC), cargo 9: Analista Ambiental – Engenheiro Agrônomo e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -59,17 +61,8 @@ Esta apostila foi desenvolvida especificamente para Analista Ambiental – Engen
 ### Quanto custa esta apostila?
 R$ 42,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Analista Ambiental – Engenheiro Agrônomo da Secretaria de Estado de Meio Ambiente e Recursos Naturais do Maranhão (SEMA-MA), cargo 9 do Concurso Unificado MA, com graduação em Engenharia Agronômica e registro no conselho, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — Secretaria de Estado de Meio Ambiente e Recursos Naturais (SEMA-MA), Edital nº 02/2026 (FCC), cargo 9: Analista Ambiental – Engenheiro Agrônomo e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Engenheiro Agrônomo da SEMA-MA?
 R$ 42,90 em pagamento único, com PDF de 1.988 páginas, 2.116 questões comentadas (incluindo 2 simulados de 50 questões), curso de redação no modelo FCC, lei seca das 20 normas do Anexo V e audiobook em 8 capítulos + resumo.

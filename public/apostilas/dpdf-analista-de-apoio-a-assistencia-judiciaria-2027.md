@@ -40,14 +40,16 @@
 7. **ECA, Direito do Consumidor, Direitos Difusos e Coletivos e Direitos Humanos**
 8. **Normas institucionais da Defensoria Pública e da DPDF e a prova discursiva**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 3.909 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 77,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Defensoria Pública do Distrito Federal (DPDF), Brasília/DF
+- **Cargo:** Analista de Apoio à Assistência Judiciária — Direito e Legislação
+- **Banca organizadora:** Instituto ACCESS
+- **Vagas:** 3 + 500 CR
+- **Remuneração:** R$ 11.514,95 + auxílio-alimentação
+- **Requisito:** Graduação em Direito (sem exigência de OAB)
+- **Taxa de inscrição:** R$ 110,00
+- **Inscrições:** 03/12/2026 a 07/01/2027
+- **Data da prova:** 21/02/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Direito e Legislação, da Defensoria Pública do Distrito Federal, graduados em Direito, em Brasília/DF, com conteúdo direcionado a Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 1: Analista de Apoio à Assistência Judiciária — Direito e Legislação e à banca Instituto ACCESS. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -56,17 +58,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Anali
 ### Quanto custa esta apostila?
 R$ 77,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Direito e Legislação, da Defensoria Pública do Distrito Federal, graduados em Direito, em Brasília/DF, com conteúdo direcionado a Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 1: Analista de Apoio à Assistência Judiciária — Direito e Legislação e à banca Instituto ACCESS. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quantas vagas há para Analista de Direito e Legislação na DPDF e qual é o salário?
 O edital oferece 3 vagas imediatas (1 de ampla concorrência, 1 para pessoas com deficiência e 1 para pessoas negras) e 500 de cadastro reserva. A remuneração inicial é de R$ 11.514,95 (vencimento básico de R$ 8.731,96, Gratificação Judiciária de R$ 600,00 e GADP de R$ 2.182,99), mais auxílio-alimentação de R$ 1.701,41. A jornada é de 35 horas semanais, no regime estatutário da LC nº 840/2011.

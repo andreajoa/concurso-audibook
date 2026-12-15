@@ -39,14 +39,16 @@
 7. **Inquérito, prisão em flagrante, Código de Trânsito Brasileiro e taxas (CTN)**
 8. **Lei seca: Lei 13.022/2014, Lei 13.060/2014 e Decreto 12.341/2024**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.594 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 29,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Prefeitura Municipal de Campinas (SP)
+- **Cargo:** Guarda Municipal – 3ª Classe
+- **Banca organizadora:** Fundação VUNESP
+- **Vagas:** 100
+- **Remuneração:** R$ 3.796,61 + vantagens
+- **Requisito:** Ensino médio + CNH B
+- **Taxa de inscrição:** R$ 67,90
+- **Inscrições:** 25/11/2026 a 08/01/2027
+- **Data da prova:** 21/03/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos a Guarda Municipal – 3ª Classe da Prefeitura de Campinas (SP), nível médio, com conteúdo direcionado a Prefeitura Municipal de Campinas (SP) — Concurso Público 2026 da Guarda Municipal, Edital nº 02/2026 (VUNESP), cargo 91952: Guarda Municipal – 3ª Classe e à banca Fundação VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -55,17 +57,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos a Guarda Municipa
 ### Quanto custa esta apostila?
 R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos a Guarda Municipal – 3ª Classe da Prefeitura de Campinas (SP), nível médio, com conteúdo direcionado a Prefeitura Municipal de Campinas (SP) — Concurso Público 2026 da Guarda Municipal, Edital nº 02/2026 (VUNESP), cargo 91952: Guarda Municipal – 3ª Classe e à banca Fundação VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quantas vagas há no concurso da Guarda Municipal de Campinas e qual é o salário?
 O Edital nº 02/2026 oferece 100 vagas de Guarda Municipal – 3ª Classe: 50 de ampla concorrência, 15 para o sexo feminino, 25 para pessoas pretas ou pardas, 5 para pessoas com deficiência, 3 para indígenas e 2 para quilombolas. O vencimento base é de R$ 3.796,61, acrescido das vantagens do cargo.

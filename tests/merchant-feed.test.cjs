@@ -69,7 +69,9 @@ test('todo produto à venda está no feed do Merchant Center, e só eles', () =>
   const ids = items.map(i => field(i, 'id'));
   assert.equal(new Set(ids).size, ids.length, 'g:id repetido no feed');
   const paginas = [
-    ...fs.readdirSync(path.join(ROOT, 'public/apostilas')).filter(f => f.endsWith('.html')),
+    // Páginas de arquivo (concurso encerrado, 15/12/2026) ficam no ar para o Google, mas fora do feed: não estão à venda.
+    ...fs.readdirSync(path.join(ROOT, 'public/apostilas')).filter(f => f.endsWith('.html') &&
+      !fs.readFileSync(path.join(ROOT, 'public/apostilas', f), 'utf8').includes('combo-hero-arquivo')),
     ...fs.readdirSync(path.join(ROOT, 'public/simulados')).filter(f => f.endsWith('.html'))
   ].map(f => f.replace(/\.html$/, '')).sort();
   assert.deepEqual([...ids].sort(), paginas, 'feed e páginas de produto à venda divergem');
@@ -165,5 +167,18 @@ test('a página de destino de cada produto não traz oferta enganosa', () => {
       .replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ');
     const hit = LANDING_MISLEADING.exec(text);
     assert.equal(hit, null, `${id}: a página diz "${hit && hit[0]}", que o Google trata como deturpação`);
+  }
+});
+
+test('página de arquivo (concurso encerrado) fica no ar, fora do feed e sem compra', () => {
+  const ids = new Set(readItems().map(i => field(i, 'id')));
+  const arquivos = fs.readdirSync(path.join(ROOT, 'public/apostilas')).filter(f => f.endsWith('.html'))
+    .filter(f => fs.readFileSync(path.join(ROOT, 'public/apostilas', f), 'utf8').includes('combo-hero-arquivo'));
+  for (const f of arquivos) {
+    const slug = f.replace(/\.html$/, '');
+    const html = fs.readFileSync(path.join(ROOT, 'public/apostilas', f), 'utf8');
+    assert.ok(!ids.has(slug), slug + ' encerrado não pode estar no feed');
+    assert.ok(!html.includes('/comprar?produto=' + slug + '"'), slug + ' encerrado sem checkout');
+    assert.ok(!html.includes('"@type":"Product"') && !html.includes('"@type":"Offer"'), slug + ' encerrado sem oferta no schema');
   }
 });

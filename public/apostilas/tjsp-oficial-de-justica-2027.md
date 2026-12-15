@@ -39,14 +39,15 @@
 7. **Normas da Corregedoria, Execução Fiscal, Resolução CNJ 354 e taxa judiciária**
 8. **Estatuto da Pessoa com Deficiência, Matemática, Informática e discursiva**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.465 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 41,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Tribunal de Justiça de SP
+- **Cargo:** Oficial de Justiça
+- **Banca organizadora:** VUNESP
+- **Vagas:** 132 + cadastro de reserva
+- **Remuneração:** R$ 9.856,95
+- **Requisito:** Ensino superior em qualquer área
+- **Inscrições:** encerradas em 10/12/2026
+- **Data da prova:** 14/03/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Oficial de Justiça, Capital e 1ª à 10ª Região Administrativa Judiciária, TJ-SP, com conteúdo direcionado a Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça) e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -55,17 +56,8 @@ Esta apostila foi desenvolvida especificamente para Oficial de Justiça, Capital
 ### Quanto custa esta apostila?
 R$ 41,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Oficial de Justiça, Capital e 1ª à 10ª Região Administrativa Judiciária, TJ-SP, com conteúdo direcionado a Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça) e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila do Oficial de Justiça TJ-SP 2026?
 R$ 41,90 em pagamento único, com PDF de 1.943 páginas, 2.465 questões comentadas, 2 simulados de 70 questões, discursiva, lei seca do edital e audiobook em 8 capítulos.

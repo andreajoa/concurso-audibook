@@ -37,14 +37,15 @@
 7. **Alfabetização, prática pedagógica, Lei Orgânica e redação**
 8. **Dois simulados comentados**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.510 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 33,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Aparecida de Goiânia/GO
+- **Cargo:** PE-I Pedagogia
+- **Banca organizadora:** Instituto Verbena/UFG
+- **Vagas:** 1.056
+- **Remuneração:** R$ 4.508,28
+- **Requisito:** Licenciatura em Pedagogia
+- **Inscrições:** encerradas em 09/12/2026
+- **Data da prova:** 31/01/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Profissional da Educação I (PE-I) - Pedagogia, Secretaria Municipal de Educação de Aparecida de Goiânia/GO, com conteúdo direcionado a Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026 e à banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -53,14 +54,5 @@ Esta apostila foi desenvolvida especificamente para Profissional da Educação I
 ### Quanto custa esta apostila?
 R$ 33,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Profissional da Educação I (PE-I) - Pedagogia, Secretaria Municipal de Educação de Aparecida de Goiânia/GO, com conteúdo direcionado a Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026 e à banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.

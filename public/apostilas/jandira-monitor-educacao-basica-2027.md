@@ -39,14 +39,16 @@
 7. **Legislação educacional comentada: CF, ECA, LDB e Estatuto da Pessoa com Deficiência**
 8. **Trabalho em equipe, relações humanas e ética no serviço público**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 938 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 28,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Prefeitura Municipal de Jandira (SP)
+- **Cargo:** Monitor de Educação Básica
+- **Banca organizadora:** VUNESP
+- **Vagas:** 200
+- **Remuneração:** R$ 1.621,00 (30h)
+- **Requisito:** Ensino médio completo
+- **Taxa de inscrição:** R$ 80,00
+- **Inscrições:** 16/11/2026 a 04/01/2027
+- **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos a Monitor de Educação Básica da Prefeitura de Jandira (SP): 200 vagas de nível médio para cuidar e acompanhar as crianças da rede municipal, com conteúdo direcionado a Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Monitor de Educação Básica e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -55,17 +57,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos a Monitor de Educ
 ### Quanto custa esta apostila?
 R$ 28,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos a Monitor de Educação Básica da Prefeitura de Jandira (SP): 200 vagas de nível médio para cuidar e acompanhar as crianças da rede municipal, com conteúdo direcionado a Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Monitor de Educação Básica e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila de Monitor de Educação Básica da Prefeitura de Jandira?
 R$ 28,90 em pagamento único, com PDF de 629 páginas, 938 questões comentadas de cinco alternativas, 2 simulados de 40 questões, lei seca e audiobook incluso em 8 capítulos.

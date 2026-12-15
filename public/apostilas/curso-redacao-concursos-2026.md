@@ -52,15 +52,6 @@
 21. **Redação por banca: Cebraspe, FGV, Vunesp, FCC, Cesgranrio, IBFC e Ibam** — Aula 20 · 11 min
 22. **Treino final: 40 propostas com textos-modelo** — Aula 21 · 11 min
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | Curso em PDF + modelos + correção orientativa | Volume único apenas para leitura visual |
-| Prática comentada | 1.616 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 22 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 45,99 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
-
 ## Adequação ao concurso
 Este curso atende candidatos de concursos públicos de nível médio e superior com prova de redação ou questões discursivas, de qualquer banca organizadora. O tipo de texto, o número de linhas e os critérios de correção seguem o edital do seu concurso, que sempre prevalece; a nota da Correção Trilha Aprova é uma estimativa para treino. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -68,14 +59,5 @@ Este curso atende candidatos de concursos públicos de nível médio e superior 
 ### Quanto custa esta apostila?
 R$ 45,99 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 22 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Este curso atende candidatos de concursos públicos de nível médio e superior com prova de redação ou questões discursivas, de qualquer banca organizadora. O tipo de texto, o número de linhas e os critérios de correção seguem o edital do seu concurso, que sempre prevalece; a nota da Correção Trilha Aprova é uma estimativa para treino. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.

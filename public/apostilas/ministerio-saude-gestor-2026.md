@@ -40,14 +40,16 @@
 7. **Língua Portuguesa**
 8. **Raciocínio Lógico**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 2.117 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 34,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Ministério da Saúde – Fundo Nacional de Saúde (Brasília/DF)
+- **Cargo:** Gestor (perfil 406)
+- **Banca organizadora:** Instituto Avalia
+- **Vagas:** 16 imediatas + 47 em cadastro de reserva (Brasília)
+- **Remuneração:** R$ 10.354,29 (40h)
+- **Requisito:** Nível superior em Administração, Contábeis, Economia, Gestão Pública, Direito ou área da saúde
+- **Taxa de inscrição:** R$ 60,00
+- **Inscrições:** encerradas em 14/12/2026
+- **Data da prova:** 17/01/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29), com conteúdo direcionado a Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor e à banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -56,17 +58,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos ao perfil 406 –
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29), com conteúdo direcionado a Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor e à banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quanto custa a apostila do Ministério da Saúde 2026 para Gestor?
 R$ 34,90 em pagamento único, com PDF de 2.121 páginas, 2.117 questões comentadas, 2 simulados de 50 questões, lei seca completa e audiobook em 8 capítulos.

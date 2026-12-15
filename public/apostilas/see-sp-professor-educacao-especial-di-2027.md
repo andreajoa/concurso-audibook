@@ -43,14 +43,16 @@
 7. **Estudo de Caso, PAEE, PEI e deficiência intelectual**
 8. **Discursiva e vídeo de AEE**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.546 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 34,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Secretaria da Educação do Estado de São Paulo (SEDUC-SP)
+- **Cargo:** Professor de Educação Especial – DI (PEFM)
+- **Banca organizadora:** FGV
+- **Vagas:** 138
+- **Remuneração:** R$ 3.478,13 (25h)
+- **Requisito:** Licenciatura em Educação Especial ou formação em DI (Anexo IV)
+- **Taxa de inscrição:** R$ 64,00
+- **Inscrições:** 26/11/2026 a 15/02/2027
+- **Data da prova:** 25/04/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos a Professor de Educação Especial na área de Deficiência Intelectual (DI) da rede estadual de São Paulo, com conteúdo direcionado a Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Deficiência Intelectual (DI) e à banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -59,17 +61,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos a Professor de Ed
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos a Professor de Educação Especial na área de Deficiência Intelectual (DI) da rede estadual de São Paulo, com conteúdo direcionado a Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Deficiência Intelectual (DI) e à banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quantas vagas há para Professor de Educação Especial – DI na SEE-SP e qual é o salário?
 O edital oferece 5.000 vagas de Professor de Ensino Fundamental e Médio, das quais 138 são de Educação Especial – Deficiência Intelectual, todas na jornada completa de 25 horas (131 de ampla concorrência e 7 reservadas a pessoas com deficiência). O subsídio inicial é de R$ 3.478,13.

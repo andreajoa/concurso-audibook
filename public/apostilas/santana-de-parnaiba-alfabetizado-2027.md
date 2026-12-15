@@ -39,14 +39,16 @@
 7. **Raciocínio lógico: contagem e probabilidade**
 8. **A prova prática: higiene, segurança e boas práticas**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.645 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 15,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Prefeitura de Santana de Parnaíba (SP)
+- **Cargo:** Agentes de nível alfabetizado
+- **Banca organizadora:** Instituto Mais
+- **Vagas:** 55
+- **Remuneração:** R$ 1.897,52 a R$ 2.247,13 + vale-alimentação de R$ 650,00
+- **Requisito:** Alfabetizado
+- **Taxa de inscrição:** R$ 54,00
+- **Inscrições:** encerradas em 08/12/2026
+- **Data da prova:** 10/01/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos aos cargos de nível alfabetizado da Prefeitura de Santana de Parnaíba (SP): Agente de Serviços de Alimentação, Agente de Serviços Públicos, Agente de Limpeza Pública e Agente de Serviços Gerais, com conteúdo direcionado a Prefeitura do Município de Santana de Parnaíba (SP) — Concurso Público nº 07/2026 (Instituto Mais), cargos de nível alfabetizado: Agente de Serviços de Alimentação, Agente de Serviços Públicos, Agente de Limpeza Pública e Agente de Serviços Gerais e à banca Instituto Mais. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -55,17 +57,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos aos cargos de ní
 ### Quanto custa esta apostila?
 R$ 15,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos aos cargos de nível alfabetizado da Prefeitura de Santana de Parnaíba (SP): Agente de Serviços de Alimentação, Agente de Serviços Públicos, Agente de Limpeza Pública e Agente de Serviços Gerais, com conteúdo direcionado a Prefeitura do Município de Santana de Parnaíba (SP) — Concurso Público nº 07/2026 (Instituto Mais), cargos de nível alfabetizado: Agente de Serviços de Alimentação, Agente de Serviços Públicos, Agente de Limpeza Pública e Agente de Serviços Gerais e à banca Instituto Mais. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quantas vagas há nos cargos de nível alfabetizado de Santana de Parnaíba e qual é o salário?
 O Concurso Público nº 07/2026 oferece 30 vagas de Agente de Serviços de Alimentação (R$ 2.035,16), 15 de Agente de Serviços Públicos (R$ 2.214,33), 10 de Agente de Limpeza Pública (R$ 2.247,13, com insalubridade) e cadastro reserva de Agente de Serviços Gerais (R$ 1.897,52), todos com 40 horas semanais. Os quatro cargos recebem vale-alimentação de R$ 650,00 e auxílio-transporte.

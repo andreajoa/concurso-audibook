@@ -40,14 +40,16 @@
 7. **Direito Penal e Processo Penal: aplicação da lei penal, crimes do CP, inquérito, provas, prisões e cautelares**
 8. **Legislação penal especial (hediondos, tortura, ECA, drogas, desarmamento, abuso, Maria da Penha, trânsito) e redação**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.819 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 59,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Polícia Civil de Pernambuco (PE)
+- **Cargo:** Escrivão de Polícia
+- **Banca organizadora:** Cebraspe
+- **Vagas:** 70
+- **Remuneração:** R$ 5.667,92
+- **Requisito:** Nível superior + CNH B
+- **Taxa de inscrição:** R$ 250,00
+- **Inscrições:** 15/10/2026 a 16/12/2026
+- **Data da prova:** 07/03/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos a Escrivão de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área, com conteúdo direcionado a Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 3: Escrivão de Polícia e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -56,17 +58,8 @@ Esta apostila foi desenvolvida especificamente para Candidatos a Escrivão de Po
 ### Quanto custa esta apostila?
 R$ 59,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos a Escrivão de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área, com conteúdo direcionado a Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 3: Escrivão de Polícia e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### Quantas vagas há para Escrivão de Polícia na PC-PE e qual é o salário?
 O Edital nº 1 – PCPE/2026 oferece 70 vagas de Escrivão de Polícia (45 de ampla concorrência, 4 para pessoas com deficiência, 18 para pessoas pretas e pardas, 2 para indígenas e 1 para quilombolas), dentro de um total de 1.315 vagas. A remuneração inicial é de R$ 5.667,92 (Lei Complementar nº 551/2024), para 40 horas semanais.

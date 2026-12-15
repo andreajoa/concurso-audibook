@@ -36,14 +36,16 @@
 7. **Noções de Administração Pública: Constituição Federal, Constituição Paulista e LAI**
 8. **A redação da VUNESP**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.530 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 29,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** São Paulo/SP
+- **Cargo:** Aluno-Soldado PM
+- **Banca organizadora:** Fundação VUNESP
+- **Vagas:** 2.000
+- **Remuneração:** R$ 5.482,51
+- **Requisito:** Ensino médio completo
+- **Taxa de inscrição:** R$ 110,00
+- **Inscrições:** 09/11 a 22/12/2026
+- **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Aluno-Soldado PM (ensino médio), Polícia Militar do Estado de São Paulo, com conteúdo direcionado a Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26 e à banca Fundação VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -52,14 +54,5 @@ Esta apostila foi desenvolvida especificamente para Aluno-Soldado PM (ensino mé
 ### Quanto custa esta apostila?
 R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Aluno-Soldado PM (ensino médio), Polícia Militar do Estado de São Paulo, com conteúdo direcionado a Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26 e à banca Fundação VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.

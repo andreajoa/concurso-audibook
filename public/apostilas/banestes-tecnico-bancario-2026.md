@@ -37,14 +37,16 @@
 7. **Matemática financeira, estatística e informática**
 8. **Dois simulados comentados**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 1.510 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 40,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Banestes/ES
+- **Cargo:** Técnico Bancário
+- **Banca organizadora:** Fundação Carlos Chagas (FCC)
+- **Vagas:** 916 CR
+- **Remuneração:** R$ 4.552,43
+- **Requisito:** Ensino médio
+- **Taxa de inscrição:** R$ 67,00
+- **Inscrições:** encerradas em 23/11/2026
+- **Data da prova:** 24/01/2027
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Técnico Bancário (nível médio) do Banco do Estado do Espírito Santo - Banestes, cadastro de reserva, com conteúdo direcionado a Banco do Estado do Espírito Santo (Banestes) - Edital 01/2026 e à banca Fundação Carlos Chagas (FCC). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -53,14 +55,5 @@ Esta apostila foi desenvolvida especificamente para Técnico Bancário (nível m
 ### Quanto custa esta apostila?
 R$ 40,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Técnico Bancário (nível médio) do Banco do Estado do Espírito Santo - Banestes, cadastro de reserva, com conteúdo direcionado a Banco do Estado do Espírito Santo (Banestes) - Edital 01/2026 e à banca Fundação Carlos Chagas (FCC). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.

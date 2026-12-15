@@ -41,14 +41,14 @@
 7. **Legislação Tributária e Comércio Internacional**
 8. **Legislação Aduaneira e prova discursiva**
 
-## Comparativo de formato (Combo Trilha Aprova vs. Apostila PDF isolada)
-| Critério de preparação | Combo Trilha Aprova (PDF + Áudio) | Apostila PDF isolada tradicional |
-| --- | --- | --- |
-| Organização | 3 cadernos em 1 PDF (Teoria, Simulados/questões e Revisão) | Volume único apenas para leitura visual |
-| Prática comentada | 4.315 questões comentadas | Frequentemente traz apenas gabarito simples |
-| Estudo em áudio | Resumo em áudio + 8 capítulos de audiobook | Sem recurso de áudio |
-| Preço e acesso | R$ 118,90 pagamento único, acesso digital imediato | Pagamento por exemplar |
-| Garantia | 7 dias de arrependimento (CDC art. 49) | Variável conforme o fornecedor |
+## Ficha do concurso
+- **Órgão e local:** Nacional (unidades da Receita Federal)
+- **Cargo:** Auditor-Fiscal da Receita Federal do Brasil
+- **Banca organizadora:** FGV (contratada para o novo concurso; também banca do edital de 2022)
+- **Vagas:** 30 autorizadas (Portaria MGI 5.505/2026)
+- **Remuneração:** R$ 21.029,09 (edital de 2022)
+- **Requisito:** Curso superior completo em qualquer área
+- **Inscrições:** edital ainda não publicado
 
 ## Adequação ao concurso
 Esta é uma edição pré-edital para Auditor-Fiscal da Receita Federal. O conteúdo segue o programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, e a estrutura da prova é a do último edital (Edital nº 1/2022, FGV), adaptada à nova divisão das disciplinas. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -57,17 +57,8 @@ Esta é uma edição pré-edital para Auditor-Fiscal da Receita Federal. O conte
 ### Quanto custa esta apostila?
 R$ 118,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
-### Como recebo o material depois de pagar?
-A confirmação do pagamento libera automaticamente uma área individual com o PDF e os arquivos de áudio, para leitura, reprodução e download. Não há envio físico.
-
 ### Esta apostila serve para o meu concurso?
 Esta é uma edição pré-edital para Auditor-Fiscal da Receita Federal. O conteúdo segue o programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, e a estrutura da prova é a do último edital (Edital nº 1/2022, FGV), adaptada à nova divisão das disciplinas. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
-
-### Posso pedir reembolso?
-Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Basta solicitar pelo canal de atendimento dentro do prazo.
-
-### Preciso de internet para usar o material?
-Apenas para acessar a área individual e baixar os arquivos. Depois do download, o PDF e os áudios podem ser usados sem conexão.
 
 ### O concurso de Auditor-Fiscal da Receita Federal já tem edital publicado?
 Até 1º/12/2026, não. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (30 para Auditor-Fiscal e 116 para Analista-Tributário), e a FGV foi contratada como banca. A Receita divulgou o programa provisório em 27/11/2026 e o retificou em 30/11/2026. O edital deve sair até o início de janeiro de 2027.
