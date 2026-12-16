@@ -1,5 +1,5 @@
 name: Câmara Engenharia Eletrônica/Telecom (nova) + Elétrica (correção) - portões, PDF e audiobook Faber na nuvem
-# 16/12/2026: apostila nova cargo 8 e correção da cargo 7 (nota NR 10 Rc/Rr; 'artigo 146 ampères' e intro do resumo no áudio)
+# 16/12/2026 (2ª rodada: revisão Gemini + leitura de contas): apostila nova cargo 8 e correção da cargo 7 (nota NR 10 Rc/Rr; 'artigo 146 ampères' e intro do resumo no áudio)
 on:
   push:
     branches: [claude/tel-media]
@@ -22,7 +22,6 @@ jobs:
       matrix:
         include:
           - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, PASTA: 'Câmara dos Deputados Analista Legislativo Engenharia Eletrônica e Telecomunicações 2027', MINPAG: 850, VIVO: 0, DEVE: 'Câmara dos Deputados|Engenharia Eletrônica|Gabarito comentado — Simulado 2|Resolução nº 17|Regimento Comum|Decreto nº 5.820|Decreto nº 12.595|ISDB-Tb|TV 3.0|Caderno de lei seca', NAO: 'Engenharia Elétrica|engenheiro eletricista|NR 10|REN ANEEL|NBR 5410|Lei nº 5.194|Engenharia Civil|engenheiro civil|Decreto nº 7.983|Biblioteconomia|Para Biblioteconomia|cargo de Arquivologia|Para Arquivologia|BIBFRAME|IFLA LRM|Divulgação Institucional|Relações Públicas|Jornalismo|Cofen|Conselho Federal de Enfermagem|Vigência encerrada|§ § 1|Lei no 9|Lei no 7|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|RENDA'}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, PASTA: 'Câmara dos Deputados Analista Legislativo Engenharia Elétrica 2027', MINPAG: 900, VIVO: 1, DEVE: 'de 1 kV até 110 kV|Câmara dos Deputados|Engenharia Elétrica|Gabarito comentado — Simulado 2|Resolução nº 17|Regimento Comum|Lei nº 5.194|Lei nº 6.496|NR 10|Resolução Normativa ANEEL nº 1.000|NBR 5410|Caderno de lei seca', NAO: 'Engenharia Civil|engenheiro civil|Decreto nº 7.983|Biblioteconomia|Para Biblioteconomia|cargo de Arquivologia|Para Arquivologia|BIBFRAME|IFLA LRM|Divulgação Institucional|Relações Públicas|Jornalismo|Cofen|Conselho Federal de Enfermagem|Vigência encerrada|§ § 1|Lei no 9|Lei no 7|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|RENDA'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -36,8 +35,8 @@ jobs:
       - run: python -m pip install -q pymupdf boto3
       - name: Baixar pacotes (apostila + portões)
         run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/891131892 > ap.zip
-          test "$(stat -c%s ap.zip)" -eq 27440654
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/891415715 > ap.zip
+          test "$(stat -c%s ap.zip)" -eq 27443748
           python -I -c "import zipfile, unicodedata as u; fx = lambda m: u.normalize('NFC', m.filename if m.flag_bits & 0x800 else m.filename.encode('cp437').decode('utf-8')); [[(setattr(m, 'filename', fx(m)), zf.extract(m, 'w')) for m in zf.infolist()] for zf in map(zipfile.ZipFile, ('ap.zip',))]"
           ls w
           ln -s "w/$PASTA/v1" v1 && test -f v1/build_cloud.py
@@ -108,22 +107,18 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 01-a-prova-e-a-lingua-portuguesa, palavras: 13555}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10797}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16824}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 04-constituicao-e-regimentos, palavras: 18417}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 05-eletronica, palavras: 4743}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 06-acustica-e-audio, palavras: 4477}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 07-redes-de-telecomunicacoes, palavras: 4514}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 08-comunicacao-digital, palavras: 5251}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 09-radiodifusao-digital, palavras: 4392}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 10-prova-discursiva, palavras: 3483}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: resumo, palavras: 7074}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10790}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16807}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 04-constituicao-e-regimentos, palavras: 18351}
-          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 08-manutencao-bim-e-nr10, palavras: 5475}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 05-circuitos-e-medidas, palavras: 4823}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 06-instalacoes-baixa-e-media-tensao, palavras: 8695}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 07-maquinas-geradores-e-nobreaks, palavras: 4162}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 10-prova-discursiva, palavras: 3439}
           - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: resumo, palavras: 7489}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 05-eletronica, palavras: 4743}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 06-acustica-e-audio, palavras: 4498}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 07-redes-de-telecomunicacoes, palavras: 4539}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 08-comunicacao-digital, palavras: 5260}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 09-radiodifusao-digital, palavras: 4738}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 10-prova-discursiva, palavras: 3483}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: resumo, palavras: 7076}
     env:
       N: ${{ matrix.nome }}
       PALAVRAS: ${{ matrix.palavras }}
@@ -142,8 +137,8 @@ jobs:
           curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
           python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
           sha256sum v.onnx
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/891132381 > t1.zip
-          test "$(stat -c%s t1.zip)" -eq 444953 && unzip -q t1.zip
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/891416099 > t1.zip
+          test "$(stat -c%s t1.zip)" -eq 445614 && unzip -q t1.zip
           cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
           python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
       - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
