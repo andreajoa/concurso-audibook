@@ -1,10 +1,10 @@
 # Apostila Câmara dos Deputados — Arquivologia (Cebraspe) — PDF + Audiobook
 
-> Apostila Câmara dos Deputados 2027 Analista Legislativo Arquivologia (Cebraspe) + audiobook é um material digital de R$ 52,90, em pagamento único, que reúne 1.100 páginas e 2.322 questões comentadas, resumo em áudio e 10 capítulos de audiobook. Foi escrito por Trilha Aprova para arquivistas que vão disputar o cargo de analista legislativo – arquivologia (cargo 4) da câmara dos deputados: formados em arquivologia, com registro profissional no mte, que farão a prova do cebraspe em 17/01/2027, tendo como referência Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 4: Analista Legislativo – Especialidade: Documentação e Informação Legislativa – Área: Arquivologia e a banca Cebraspe.
+> Apostila Câmara dos Deputados 2027 Analista Legislativo Arquivologia (Cebraspe) + audiobook é um material digital de R$ 46,90, em pagamento único, que reúne 1.100 páginas e 2.322 questões comentadas, resumo em áudio e 10 capítulos de audiobook. Foi escrito por Trilha Aprova para arquivistas que vão disputar o cargo de analista legislativo – arquivologia (cargo 4) da câmara dos deputados: formados em arquivologia, com registro profissional no mte, que farão a prova do cebraspe em 17/01/2027, tendo como referência Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 4: Analista Legislativo – Especialidade: Documentação e Informação Legislativa – Área: Arquivologia e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-arquivologia-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-arquivologia-2027.md
-- **Preço:** R$ 52,90 — pagamento único, sem assinatura
+- **Preço:** R$ 46,90 — pagamento único, sem assinatura
 - **Formatos incluídos:** 1.100 páginas e 2.322 questões comentadas + resumo em áudio + 10 capítulos de audiobook
 - **Indicado para:** Arquivistas que vão disputar o cargo de Analista Legislativo – Arquivologia (cargo 4) da Câmara dos Deputados: formados em Arquivologia, com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027
 - **Concurso / referência:** Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 4: Analista Legislativo – Especialidade: Documentação e Informação Legislativa – Área: Arquivologia · Banca Cebraspe · Pós-edital · edição de 15/12/2026 · Edital nº 1/2026 (Cebraspe), de 02/10/2026, consolidado até a retificação nº 7 (18/11/2026)
@@ -61,13 +61,13 @@ Esta apostila foi desenvolvida especificamente para Arquivistas que vão disputa
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
-R$ 52,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 10 capítulos do audiobook.
+R$ 46,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 10 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Arquivistas que vão disputar o cargo de Analista Legislativo – Arquivologia (cargo 4) da Câmara dos Deputados: formados em Arquivologia, com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027, com conteúdo direcionado a Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 4: Analista Legislativo – Especialidade: Documentação e Informação Legislativa – Área: Arquivologia e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Qual o preço da apostila de Arquivologia da Câmara dos Deputados?
-R$ 52,90, pago uma vez só. Você recebe o PDF de 1.100 páginas com 2.322 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 10 capítulos com resumo.
+R$ 46,90, pago uma vez só. Você recebe o PDF de 1.100 páginas com 2.322 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 10 capítulos com resumo.
 
 ### O que cai na prova de Arquivologia da Câmara dos Deputados?
 A P2 do cargo 4 tem cinco blocos: Ciência da Informação; sistemas informacionais, ciência de dados e proteção da informação; tecnologia e inteligência artificial; teoria arquivística, gestão documental, política arquivística e legislação; e tratamento, preservação, memória e patrimônio. Não há processo legislativo nem ciência política na P2. A P1 traz os Conhecimentos Básicos, com Regimento Interno da Câmara.
