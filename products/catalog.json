@@ -5672,7 +5672,7 @@
       "author": "Trilha Aprova",
       "audience": "Arquivistas que vão disputar o cargo de Analista Legislativo – Arquivologia (cargo 4) da Câmara dos Deputados: formados em Arquivologia, com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027",
       "currency": "brl",
-      "priceCents": 5290,
+      "priceCents": 4690,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_ARQUIVOLOGIA_2027",
       "description": "Material de estudo para o arquivista que quer a vaga de Arquivologia (cargo 4) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7 e o Edital nº 5 (que exige registro no MTE). São 1.100 páginas em PDF e 2.322 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: teoria arquivística, gestão de documentos e legislação (Lei nº 8.159/1991, Conarq, Sinar e Siga, Decreto nº 12.939/2026, digitalização, assinaturas eletrônicas e as normas da Câmara: Ato da Mesa nº 62/1985, SIARQ-CD e Resolução nº 29/1993); tratamento, descrição, preservação digital (OAIS, PREMIS, RDC-Arq e Hipátia), memória e patrimônio; Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de parecer técnico, projeto de gestão de documentos, plano de preservação digital e nota sobre acesso; a lei seca reúne 23 normas em texto vigente; o audiobook tem 10 capítulos e um resumo.",
       "proofPoints": [
@@ -5772,7 +5772,7 @@
       "faqExtra": [
         {
           "q": "Qual o preço da apostila de Arquivologia da Câmara dos Deputados?",
-          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.100 páginas com 2.322 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 10 capítulos com resumo."
+          "a": "R$ 46,90, pago uma vez só. Você recebe o PDF de 1.100 páginas com 2.322 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 10 capítulos com resumo."
         },
         {
           "q": "O que cai na prova de Arquivologia da Câmara dos Deputados?",
