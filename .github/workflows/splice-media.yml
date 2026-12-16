@@ -13,7 +13,7 @@ env:
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
   REL: rebuild-pacotes-2
-  NAO_GERAL: 'A modalidade diálogo competitivo é restrita a contratações em que a Administração: (...) o diálogo|Perde o mandato o Deputado: (...) recebida e processada|mediante: (...) se contar'
+  NAO_GERAL: 'A modalidade diálogo competitivo é restrita a contratações em que a Administração: (...) o diálogo|Perde o mandato o Deputado: (...) recebida e processada|mediante: (...) se contar|Perde o mandato o Deputado: (...) recebida e processada na Comissão, não será'
 jobs:
   pdf:
     runs-on: ubuntu-latest
@@ -23,12 +23,12 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - { slug: prf-policial-rodoviario-federal-2027, asset: 888332094, size: 2290073, key: 'prf-policial-rodoviario-federal-2027/docs/apostila-prf-policial-rodoviario-federal-2027.pdf' }
-          - { slug: camara-dos-deputados-analista-legislativo-arquivologia-2027, asset: 888332202, size: 2153817, key: 'camara-dos-deputados-analista-legislativo-arquivologia-2027/docs/apostila-camara-dos-deputados-analista-legislativo-arquivologia-2027.pdf' }
-          - { slug: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, asset: 888332321, size: 2310813, key: 'camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027/docs/apostila-camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027.pdf' }
-          - { slug: camara-dos-deputados-analista-legislativo-jornalismo-2027, asset: 888332422, size: 2283218, key: 'camara-dos-deputados-analista-legislativo-jornalismo-2027/docs/apostila-camara-dos-deputados-analista-legislativo-jornalismo-2027.pdf' }
-          - { slug: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, asset: 888332472, size: 2183619, key: 'camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/docs/apostila-camara-dos-deputados-analista-legislativo-registro-e-redacao-2027.pdf' }
-          - { slug: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, asset: 888332583, size: 2313890, key: 'camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/docs/apostila-camara-dos-deputados-analista-legislativo-relacoes-publicas-2027.pdf' }
+          - { slug: prf-policial-rodoviario-federal-2027, asset: 888350036, size: 2290140, key: 'prf-policial-rodoviario-federal-2027/docs/apostila-prf-policial-rodoviario-federal-2027.pdf' }
+          - { slug: camara-dos-deputados-analista-legislativo-arquivologia-2027, asset: 888350367, size: 2153781, key: 'camara-dos-deputados-analista-legislativo-arquivologia-2027/docs/apostila-camara-dos-deputados-analista-legislativo-arquivologia-2027.pdf' }
+          - { slug: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, asset: 888350718, size: 2310683, key: 'camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027/docs/apostila-camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027.pdf' }
+          - { slug: camara-dos-deputados-analista-legislativo-jornalismo-2027, asset: 888351025, size: 2283099, key: 'camara-dos-deputados-analista-legislativo-jornalismo-2027/docs/apostila-camara-dos-deputados-analista-legislativo-jornalismo-2027.pdf' }
+          - { slug: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, asset: 888351288, size: 2183625, key: 'camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/docs/apostila-camara-dos-deputados-analista-legislativo-registro-e-redacao-2027.pdf' }
+          - { slug: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, asset: 888351550, size: 2313889, key: 'camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/docs/apostila-camara-dos-deputados-analista-legislativo-relacoes-publicas-2027.pdf' }
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
