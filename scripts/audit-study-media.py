@@ -519,6 +519,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1099,
         'topics': ['câmara dos deputados', 'arquivologia', 'cebraspe', 'regimento interno', 'lei nº 8.159', 'gabarito', 'simulado', 'lei seca'],
     },
+    'camara-dos-deputados-analista-legislativo-engenharia-civil-2027': {
+        'pages': 974,
+        'topics': ['câmara dos deputados', 'engenharia civil', 'cebraspe', 'regimento interno', 'lei nº 5.194', 'gabarito', 'simulado', 'lei seca'],
+    },
     'camara-dos-deputados-analista-legislativo-biblioteconomia-2027': {
         'pages': 1070,
         'topics': ['câmara dos deputados', 'biblioteconomia', 'cebraspe', 'regimento interno', 'lei nº 9.674', 'gabarito', 'simulado', 'lei seca'],
