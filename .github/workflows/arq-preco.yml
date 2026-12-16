@@ -1,0 +1,29 @@
+name: Câmara Arquivologia - preço R$ 46,90 e páginas do site na nuvem
+on:
+  push:
+    branches: [claude/arq-preco]
+    paths: ['.github/workflows/arq-preco.yml']
+permissions:
+  contents: write
+jobs:
+  site:
+    runs-on: macos-15-intel
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Gerar HTML, sitemap, llms e feed
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: npm run verify && npm run verify:seo
+      - name: Gravar no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/arq-preco.yml
+          git add -A public content products
+          git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
+          git commit -q -m "Câmara Arquivologia: páginas com o preço R$ 46,90 geradas na nuvem (build-seo)"
+          git push -q origin HEAD:claude/arq-preco
