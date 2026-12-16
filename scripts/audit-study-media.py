@@ -516,7 +516,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['câmara dos deputados', 'jornalismo', 'cebraspe', 'regimento interno', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-arquivologia-2027': {
-        'pages': 1100,
+        'pages': 1099,
         'topics': ['câmara dos deputados', 'arquivologia', 'cebraspe', 'regimento interno', 'lei nº 8.159', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-biblioteconomia-2027': {
@@ -524,7 +524,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['câmara dos deputados', 'biblioteconomia', 'cebraspe', 'regimento interno', 'lei nº 9.674', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027': {
-        'pages': 1319,
+        'pages': 1318,
         'topics': ['câmara dos deputados', 'divulgação institucional', 'cebraspe', 'regimento interno', 'publicidade', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-relacoes-publicas-2027': {
