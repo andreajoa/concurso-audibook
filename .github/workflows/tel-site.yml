@@ -1,4 +1,5 @@
 name: Câmara Engenharia Eletrônica/Telecom - capas, amostra e páginas do site na nuvem
+# 2ª tentativa 16/12: seoTitle com 66 caracteres (limite 70)
 on:
   push:
     branches: [claude/tel-site]
