@@ -5839,6 +5839,187 @@
         "downsell": []
       }
     },
+    "camara-dos-deputados-analista-legislativo-biblioteconomia-2027": {
+      "slug": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027",
+      "active": true,
+      "brand": "Trilha Aprova",
+      "contest": "Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 5: Analista Legislativo – Especialidade: Documentação e Informação Legislativa – Área: Biblioteconomia",
+      "examBoard": "Cebraspe",
+      "category": "Concursos públicos",
+      "name": "Apostila Câmara dos Deputados 2027 Analista Legislativo Biblioteconomia (Cebraspe) + audiobook",
+      "shortName": "Câmara dos Deputados — Biblioteconomia",
+      "edition": "Pós-edital · edição de 16/12/2026 · Edital nº 1/2026 (Cebraspe), de 02/10/2026, consolidado até a retificação nº 7 (18/11/2026)",
+      "author": "Trilha Aprova",
+      "audience": "Bibliotecários que vão disputar o cargo de Analista Legislativo – Biblioteconomia (cargo 5) da Câmara dos Deputados: formados em Biblioteconomia, com registro no Conselho Regional de Biblioteconomia (CRB), que farão a prova do Cebraspe em 17/01/2027",
+      "currency": "brl",
+      "priceCents": 5290,
+      "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_BIBLIOTECONOMIA_2027",
+      "description": "Material de estudo para o bibliotecário que quer a vaga de Biblioteconomia (cargo 5) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 1.070 páginas em PDF e 2.288 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: Biblioteconomia – fundamentos, organização e representação da informação (IFLA LRM, RDA, MARC 21, BIBFRAME, CDD, CDU, tesauros e SKOS, desenvolvimento de coleções, direito autoral e normas da ABNT); sistemas, serviços e métricas (Koha e FOLIO, descoberta, Z39.50, SRU e OAI-PMH, repositórios com DSpace, OAIS e PREMIS, LexML e fontes legislativas, serviço de referência, DSI, bibliometria, Lotka, Bradford, Zipf, índice h e altmetria); Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de política de coleções, parecer sobre base de dados, projeto de repositório e relatório de pesquisa; a lei seca reúne 17 normas em texto vigente, com as Leis nº 4.084/1962 e nº 9.674/1998 da profissão; o audiobook tem 10 capítulos e um resumo.",
+      "proofPoints": [
+        "1.070 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 5 – Biblioteconomia",
+        "2.288 itens comentados no padrão Certo ou Errado do Cebraspe",
+        "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
+        "Representação descritiva: IFLA LRM, RDA, AACR2, MARC 21, BIBFRAME e identificadores",
+        "Representação temática: análise de assunto, CDD, CDU, tesauros, SKOS e indexação automática",
+        "Coleções, conservação, Lei nº 9.610/1998, depósito legal (Lei nº 10.994/2004) e normas da ABNT",
+        "Sistemas de bibliotecas, descoberta, Z39.50, SRU, OAI-PMH, repositórios, OAIS e PREMIS",
+        "Fontes legislativas (LexML, RVBI, portais da Câmara e do Senado) e serviço de referência",
+        "Bibliometria e métricas: Lotka, Bradford, Zipf, índice h, DORA, Manifesto de Leiden e altmetria",
+        "Ciência da Informação, governança de dados, metadados, ontologias, dados abertos e recuperação da informação",
+        "Tecnologia e IA: SQL, expressões regulares, APIs, OCR, LLM, RAG e supervisão humana",
+        "Discursiva: fórmula da nota e modelos de política de coleções, parecer técnico e projeto de repositório",
+        "Lei seca de 17 normas e audiobook em 10 capítulos + resumo",
+        "Pagamento único — sem assinatura"
+      ],
+      "assets": {
+        "coverKey": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/images/capa.png",
+        "pdfKey": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/docs/apostila-camara-dos-deputados-analista-legislativo-biblioteconomia-2027.pdf",
+        "pdfDownloadName": "Trilha_Aprova_Camara_Deputados_Biblioteconomia.pdf",
+        "summary": {
+          "id": "summary",
+          "title": "Resumo em áudio - Câmara dos Deputados Biblioteconomia",
+          "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/resumo.mp3",
+          "downloadName": "Resumo_Camara_Biblioteconomia.mp3"
+        },
+        "chapters": [
+          {
+            "id": "c1",
+            "title": "A prova do Cebraspe para Biblioteconomia e a Língua Portuguesa",
+            "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+            "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+          },
+          {
+            "id": "c2",
+            "title": "Tecnologia da informação e dados: Office 365, redes, colaboração, segurança, IA e visualização de dados",
+            "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/pt-br-v1/02-tecnologia-da-informacao-e-dados.mp3",
+            "downloadName": "02-tecnologia-da-informacao-e-dados.mp3"
+          },
+          {
+            "id": "c3",
+            "title": "Direito Administrativo, Administração Pública, licitações, LAI e LGPD",
+            "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/pt-br-v1/03-direito-administrativo-e-gestao.mp3",
+            "downloadName": "03-direito-administrativo-e-gestao.mp3"
+          },
+          {
+            "id": "c4",
+            "title": "Direito Constitucional, Regimento Interno da Câmara e Regimento Comum",
+            "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/pt-br-v1/04-constituicao-e-regimentos.mp3",
+            "downloadName": "04-constituicao-e-regimentos.mp3"
+          },
+          {
+            "id": "c5",
+            "title": "Ciência da Informação: usuários, gestão do conhecimento, governança de dados, metadados, ontologias e dados abertos",
+            "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/pt-br-v1/05-ciencia-da-informacao.mp3",
+            "downloadName": "05-ciencia-da-informacao.mp3"
+          },
+          {
+            "id": "c6",
+            "title": "Sistemas informacionais, ciência de dados, recuperação da informação e proteção da informação",
+            "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/pt-br-v1/06-sistemas-dados-e-recuperacao.mp3",
+            "downloadName": "06-sistemas-dados-e-recuperacao.mp3"
+          },
+          {
+            "id": "c7",
+            "title": "Tecnologia e inteligência artificial: lógica, SQL, expressões regulares, APIs, OCR, LLM e RAG",
+            "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/pt-br-v1/07-tecnologia-e-inteligencia-artificial.mp3",
+            "downloadName": "07-tecnologia-e-inteligencia-artificial.mp3"
+          },
+          {
+            "id": "c8",
+            "title": "Biblioteconomia: fundamentos, catalogação, metadados, representação temática, coleções e normalização",
+            "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/pt-br-v1/08-biblioteconomia-e-representacao.mp3",
+            "downloadName": "08-biblioteconomia-e-representacao.mp3"
+          },
+          {
+            "id": "c9",
+            "title": "Sistemas de bibliotecas, repositórios, fontes legislativas, serviço de referência e bibliometria",
+            "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/pt-br-v1/09-sistemas-servicos-e-metricas.mp3",
+            "downloadName": "09-sistemas-servicos-e-metricas.mp3"
+          },
+          {
+            "id": "c10",
+            "title": "A prova discursiva de Biblioteconomia: nota, padrão de resposta e peças técnicas",
+            "key": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027/audio/pt-br-v1/10-prova-discursiva.mp3",
+            "downloadName": "10-prova-discursiva.mp3"
+          }
+        ]
+      },
+      "exam": {
+        "date": "2027-01-17",
+        "confirmed": true,
+        "source": "Cebraspe, Edital nº 1 – Câmara dos Deputados – Analista Legislativo, de 02/10/2026, consolidado até o Edital nº 7, de 18/11/2026 — inscrições de 15/10/2026 a 17/11/2026 (encerradas); provas objetivas (P1 e P2) e discursiva (P3) em 17/01/2027, nas 26 capitais e no Distrito Federal; consulta aos locais de prova a partir de 22/12/2026",
+        "sourceUrl": "https://www.cebraspe.org.br/concursos/cd_26_analista"
+      },
+      "faqExtra": [
+        {
+          "q": "Qual o preço da apostila de Biblioteconomia da Câmara dos Deputados?",
+          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.070 páginas com 2.288 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 17 normas e o audiobook em 10 capítulos com resumo."
+        },
+        {
+          "q": "O que cai na prova de Biblioteconomia da Câmara dos Deputados?",
+          "a": "A P2 do cargo 5 tem cinco blocos: Ciência da Informação; sistemas informacionais, ciência de dados e proteção da informação; tecnologia e inteligência artificial; Biblioteconomia – fundamentos, organização e representação da informação; e sistemas, serviços e métricas aplicados à Biblioteconomia. Não há processo legislativo nem ciência política na P2. A P1 traz os Conhecimentos Básicos, com Regimento Interno da Câmara."
+        },
+        {
+          "q": "Quantas vagas tem o cargo 5 da Câmara e quem pode se inscrever?",
+          "a": "São 7 vagas imediatas (4 de ampla concorrência, 1 para pessoas com deficiência e 2 para pretos e pardos) e 10 de cadastro de reserva, com R$ 32.070,88 para 40 horas em Brasília. Pode concorrer quem tem graduação em Biblioteconomia e registro no Conselho Regional de Biblioteconomia (CRB)."
+        },
+        {
+          "q": "Quantos candidatos têm a discursiva corrigida em Biblioteconomia?",
+          "a": "Os 22 mais bem colocados em cada modalidade de concorrência na prova objetiva (item 8.11.6 do edital). A discursiva vale 60 pontos e tem 2 questões de até 20 linhas e uma peça técnica de até 50 linhas, feitas à tarde do dia 17/01/2027."
+        },
+        {
+          "q": "Como recebo a apostila de Biblioteconomia depois de pagar?",
+          "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, e você pode baixar quantas vezes quiser."
+        }
+      ],
+      "seoTitle": "Apostila Câmara dos Deputados 2027 Biblioteconomia (Cebraspe)",
+      "seoDescription": "Apostila Câmara dos Deputados 2027 Biblioteconomia (Cebraspe) em PDF: RDA, MARC, BIBFRAME, CDU, bibliometria, IA e 2.288 questões.",
+      "storefront": {
+        "badge": "CÂMARA DOS DEPUTADOS • ANALISTA LEGISLATIVO • BIBLIOTECONOMIA • CEBRASPE",
+        "cover3d": "/assets/capa-camara-dos-deputados-analista-legislativo-biblioteconomia-2027-completa-3d.webp",
+        "cta": "Comprar apostila com audiobook",
+        "headline": "Câmara dos Deputados: Analista Legislativo – Biblioteconomia. Catalogação, metadados, CDD e CDU, sistemas de bibliotecas, repositórios, bibliometria, dados e IA, com 2.288 itens Certo ou Errado no estilo Cebraspe",
+        "shortTag": "Câmara · Biblioteconomia",
+        "combo": [
+          {
+            "titulo": "Apostila Completa",
+            "detalhe": "1.070 páginas: P1, P2 e discursiva"
+          },
+          {
+            "titulo": "Caderno de Simulados",
+            "detalhe": "2 simulados de 180 + 1.928 questões comentadas"
+          },
+          {
+            "titulo": "Lei Seca",
+            "detalhe": "17 normas: Leis 4.084/1962 e 9.674/1998 (profissão), Lei 9.610/1998 (direitos autorais), Lei 10.994/2004 (depósito legal), Governo Digital, Dados Abertos, Regimento Interno, Constituição, LAI e LGPD"
+          }
+        ],
+        "subheadline": "Analista Legislativo · Documentação e Informação Legislativa – Biblioteconomia · Cargo 5 · Banca Cebraspe · Prova em 17/01/2027",
+        "comboCovers": [
+          "/assets/capa-camara-dos-deputados-analista-legislativo-biblioteconomia-2027-simulados-3d.webp",
+          "/assets/capa-camara-dos-deputados-analista-legislativo-biblioteconomia-2027-terceiro-3d.webp"
+        ],
+        "concurso": {
+          "local": "Câmara dos Deputados (Brasília – DF)",
+          "cargo": "Analista Legislativo – Documentação e Informação Legislativa – Biblioteconomia",
+          "salario": "R$ 32.070,88 (40h)",
+          "vagas": "7 + 10 CR",
+          "taxa": "R$ 130,00",
+          "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
+          "requisito": "Graduação em Biblioteconomia + registro no CRB",
+          "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
+          "paginas": 1070,
+          "questoes": 2288
+        },
+        "area": "administrativo"
+      },
+      "funnel": {
+        "orderBump": [],
+        "upsell": [],
+        "crossSell": [],
+        "downsell": []
+      }
+    },
     "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027": {
       "slug": "camara-dos-deputados-analista-legislativo-registro-e-redacao-2027",
       "active": true,

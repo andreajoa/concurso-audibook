@@ -46,7 +46,7 @@
 - **Remuneração:** R$ 3.172,96
 - **Requisito:** Ensino médio completo e CNH categoria AB ou superior; 18 a 35 anos; altura mínima de 1,60 m (homens) e 1,55 m (mulheres)
 - **Taxa de inscrição:** R$ 95,18
-- **Inscrições:** 28/09/2026 a 15/12/2026
+- **Inscrições:** encerradas em 15/12/2026
 
 ## Adequação ao concurso
 Esta apostila foi desenvolvida especificamente para Candidatos a Guarda Municipal Nível II da Prefeitura de São Gonçalo (RJ): 100 vagas e cadastro de reserva de até 500, nível médio com CNH categoria AB ou superior, com conteúdo direcionado a Concurso Público da Prefeitura Municipal de São Gonçalo (RJ) — Edital nº 001/PMSG/2026 (Instituto Selecon): Guarda Municipal Nível II e à banca Instituto Selecon (Instituto Nacional de Seleções e Concursos). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
