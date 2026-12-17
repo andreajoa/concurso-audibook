@@ -47,7 +47,7 @@
 - **Remuneração:** R$ 13.560,00
 - **Requisito:** Bacharel em Direito + 3 anos de atividade jurídica ou policial + CNH B
 - **Taxa de inscrição:** R$ 350,00
-- **Inscrições:** 15/10/2026 a 16/12/2026
+- **Inscrições:** encerradas em 16/12/2026
 - **Data da prova:** 14/03/2027
 
 ## Adequação ao concurso
