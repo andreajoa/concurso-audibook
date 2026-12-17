@@ -1,10 +1,10 @@
 # Apostila Câmara dos Deputados — Jornalismo (Cebraspe) — PDF + Audiobook
 
-> Apostila Câmara dos Deputados 2027 Analista Legislativo Jornalismo (Cebraspe) + audiobook é um material digital de R$ 52,90, em pagamento único, que reúne 1.287 páginas e 2.741 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a analista legislativo – comunicação social – jornalismo (cargo 2) da câmara dos deputados, formados em comunicação social com habilitação em jornalismo e com registro profissional no mte, que farão a prova do cebraspe em 17/01/2027, tendo como referência Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 2: Analista Legislativo – Especialidade: Comunicação Social – Área: Jornalismo e a banca Cebraspe.
+> Apostila Câmara dos Deputados 2027 Analista Legislativo Jornalismo (Cebraspe) + audiobook é um material digital de R$ 37,90, em pagamento único, que reúne 1.287 páginas e 2.741 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a analista legislativo – comunicação social – jornalismo (cargo 2) da câmara dos deputados, formados em comunicação social com habilitação em jornalismo e com registro profissional no mte, que farão a prova do cebraspe em 17/01/2027, tendo como referência Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 2: Analista Legislativo – Especialidade: Comunicação Social – Área: Jornalismo e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-jornalismo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-jornalismo-2027.md
-- **Preço:** R$ 52,90 — pagamento único, sem assinatura
+- **Preço:** R$ 37,90 — pagamento único, sem assinatura
 - **Formatos incluídos:** 1.287 páginas e 2.741 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos a Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, formados em Comunicação Social com habilitação em Jornalismo e com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027
 - **Concurso / referência:** Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 2: Analista Legislativo – Especialidade: Comunicação Social – Área: Jornalismo · Banca Cebraspe · Pós-edital · edição de 15/12/2026 · Edital nº 1/2026 (Cebraspe), de 02/10/2026, consolidado até a retificação nº 7 (18/11/2026)
@@ -59,13 +59,13 @@ Esta apostila foi desenvolvida especificamente para Candidatos a Analista Legisl
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
-R$ 52,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
+R$ 37,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Candidatos a Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, formados em Comunicação Social com habilitação em Jornalismo e com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027, com conteúdo direcionado a Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 2: Analista Legislativo – Especialidade: Comunicação Social – Área: Jornalismo e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Analista Legislativo – Jornalismo da Câmara dos Deputados?
-R$ 52,90 em pagamento único, com PDF de 1.287 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo.
+R$ 37,90 em pagamento único, com PDF de 1.287 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo.
 
 ### O que cai na prova de Jornalismo da Câmara dos Deputados?
 Pelo Edital nº 1/2026 (Cebraspe), cargo 2: a P1 tem 90 itens Certo ou Errado de Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública, licitações, LAI e LGPD, Direito Constitucional, Regimento Interno e Regimento Comum, Tecnologia da Informação e Dados); a P2 tem 90 itens de Conhecimentos Específicos (Comunicação Social, Jornalismo, Processo Legislativo e Regimento Interno, Ciência Política). À tarde vem a P3 discursiva, com 2 questões e 1 peça técnica.

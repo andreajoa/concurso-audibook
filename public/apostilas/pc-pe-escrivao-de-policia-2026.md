@@ -48,7 +48,7 @@
 - **Remuneração:** R$ 5.667,92
 - **Requisito:** Nível superior + CNH B
 - **Taxa de inscrição:** R$ 250,00
-- **Inscrições:** 15/10/2026 a 16/12/2026
+- **Inscrições:** encerradas em 16/12/2026
 - **Data da prova:** 07/03/2027
 
 ## Adequação ao concurso
