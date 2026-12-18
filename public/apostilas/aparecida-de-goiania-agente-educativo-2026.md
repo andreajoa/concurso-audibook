@@ -44,7 +44,7 @@
 - **Remuneração:** R$ 3.070,76
 - **Requisito:** Ensino médio (Magistério ou com extensão em educação)
 - **Taxa de inscrição:** R$ 130,00
-- **Inscrições:** encerradas em 09/12/2026
+- **Inscrições:** encerradas em 15/12/2026
 - **Data da prova:** 31/01/2027
 
 ## Adequação ao concurso
