@@ -58,6 +58,10 @@ for (const product of Object.values(catalog).filter(p => !vendavel(p))) {
   }
 }
 const footer = fs.readFileSync('lib/site-footer.html', 'utf8');
+const praticaPorProduto = new Map([
+  ['portugues-completo-concursos', fs.readFileSync('lib/pratica/portugues.html', 'utf8')],
+  ['informatica-para-concursos', fs.readFileSync('lib/pratica/informatica.html', 'utf8')]
+]);
 const COVER = products[0].storefront.cover3d;
 const socialImageFor = product => ORIGIN + '/assets/social/' + product.slug + '.jpg';
 const absoluteImageUrl = image => new URL(String(image), ORIGIN + '/').href;
@@ -827,6 +831,7 @@ for (const p of products) {
   const buyUrl = `/comprar?produto=${p.slug}`;
   const PERK = p.kind === 'curso' ? 'Curso + Correção Trilha Aprova' : '3 cadernos em 1 PDF';
   const sampleBase = `/amostras/${p.slug}`;
+  const pratica = praticaPorProduto.get(p.slug) || '';
   const hasSample = fs.existsSync(`public${sampleBase}.pdf`);
   const hasAudioSample = fs.existsSync(`public${sampleBase}.mp3`);
   const examIso = p.exam && p.exam.date ? p.exam.date : '';
@@ -902,6 +907,7 @@ for (const p of products) {
       (hasSample ? `<a class="combo-sample-pdf" href="${sampleBase}.pdf?v=${ASSET_VERSION}" target="_blank" rel="noopener">Ler a amostra em PDF</a>` : '') +
       (hasAudioSample ? `<div class="combo-sample-audio"><span>Ouça 1 minuto e meio do audiobook</span><audio controls preload="none" src="${sampleBase}.mp3?v=${ASSET_VERSION}"></audio></div>` : '') +
       '</div></section>' : '') +
+    pratica +
     `<section class="combo-section"><h2>Conteúdo da apostila</h2><ul class="combo-list">${p.proofPoints.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
     `<p class="combo-desc">${esc(p.description)}</p></section>` +
     `<section class="combo-section"><h2>Audiobook: os ${nCap} capítulos</h2><ol class="chapter-list">${p.assets.chapters.map(c => `<li><strong>${esc(c.title)}</strong>${c.subtitle ? `<p>${esc(c.subtitle)}</p>` : ''}</li>`).join('')}</ol></section>` +
@@ -985,7 +991,7 @@ for (const p of products) {
     faq,
     customHero: hero,
     mainClass: 'combo-page',
-    styles: ['/apostila-combo.css', '/apostila-cards.css'],
+    styles: ['/apostila-combo.css', '/apostila-cards.css', ...(pratica ? ['/pratica.css'] : [])],
     scripts: ['/apostila-combo.js', '/apostila-cards.js'],
     nodes: [productNode, audiobookNode],
     trail: [['Apostilas', '/apostilas-para-concurso']],
