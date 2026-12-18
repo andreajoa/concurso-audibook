@@ -91,6 +91,19 @@ if (!/^[A-Za-z0-9_-]{10,200}$/.test(verification)) throw new Error('Invalid Sear
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const json = v => JSON.stringify(v).replace(/</g, '\\u003c');
 const plain = html => String(html ?? '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+/* A Cloudflare troca e-mails do HTML por links /cdn-cgi/l/email-protection, que o Googlebot segue e recebe 404.
+   Só o e-mail público de suporte fica entre <!--email_off--> e <!--/email_off-->; qualquer outro endereço continua protegido.
+   Só o <body> é tratado; <script> (JSON-LD) e <style> ficam intactos. */
+const SUPORTE_RE = new RegExp(SUPPORT_EMAIL.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g');
+function semOfuscarEmail(html) {
+  const i = html.indexOf('<body');
+  if (i < 0) return html;
+  const partes = html.slice(i).split(/(<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>|<!--email_off-->[\s\S]*?<!--\/email_off-->)/i);
+  return html.slice(0, i) + partes.map((p, k) => k % 2 ? p : p
+    .replace(/<a\b[^>]*href="mailto:([^"?]*)[^"]*"[^>]*>[\s\S]*?<\/a>/gi, (m, para) => para === SUPPORT_EMAIL ? '<!--email_off-->' + m + '<!--/email_off-->' : m)
+    .replace(/(<!--email_off-->[\s\S]*?<!--\/email_off-->)|(<[^>]*>)|([^<]+)/g, (m, off, tag, text) => off || tag || text.replace(SUPORTE_RE, e => '<!--email_off-->' + e + '<!--/email_off-->'))
+  ).join('');
+}
 const money = cents => (cents / 100).toFixed(2);
 const brl = cents => 'R$ ' + money(cents).replace('.', ',');
 
@@ -163,6 +176,15 @@ const faqNode = (url, faq) => ({
     name: f.q,
     acceptedAnswer: { '@type': 'Answer', text: f.a }
   }))
+});
+
+/* FAQ chega como {q, a} ou como par [pergunta, resposta] (banco de questões). O HTML visível, o JSON-LD
+   e a busca interna leem {q, a}; pergunta ou resposta em branco derruba o build em vez de publicar FAQ vazio. */
+const normalizaFaq = (lista, onde) => (lista || []).map(f => Array.isArray(f) ? { q: f[0], a: f[1] } : f).map(f => {
+  const q = String((f && f.q) || '').trim();
+  const a = String((f && f.a) || '').trim();
+  if (!q || !a) throw new Error(`FAQ com pergunta ou resposta em branco em ${onde}`);
+  return { ...f, q, a };
 });
 
 const breadcrumbNode = (url, trail) => ({
@@ -594,9 +616,10 @@ function seoBlock({ path, title, description, image, nodes, markdownPath }) {
 function renderPage(opts) {
   const {
     path, title, metaTitle, description, kicker = '', lead = '', keyFacts = [],
-    body, faq = [], nodes = [], trail = [], image = COVER, updated = BUILD_DATE,
+    body, faq: faqEntrada = [], nodes = [], trail = [], image = COVER, updated = BUILD_DATE,
     priority = '0.6', images = [], styles = [], scripts = [], markdownPath = ''
   } = opts;
+  const faq = normalizaFaq(faqEntrada, path);
 
   const url = ORIGIN + path;
   const fullTrail = [['Início', '/'], ...trail, [title, path]];
@@ -640,7 +663,7 @@ function renderPage(opts) {
 
   const dir = 'public' + path.substring(0, path.lastIndexOf('/'));
   if (dir) fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync('public' + path + '.html', html);
+  fs.writeFileSync('public' + path + '.html', semOfuscarEmail(html));
 
   addUrl(path, { lastmod: updated, priority, images });
   corpus.push({ path, title: metaTitle || title, description, updated, text: plain(lead + ' ' + body + ' ' + faq.map(f => f.q + ' ' + f.a).join(' ')) });
@@ -979,7 +1002,7 @@ for (const p of products) {
    para o tráfego antigo levar aos concursos novos. Quem comprou continua com acesso pelo catálogo completo. */
 const encerrados = Object.values(catalog).filter(p => p && p.kind !== 'simulados' && !vendavel(p) &&
   p.storefront && p.storefront.cover3d && p.assets && Array.isArray(p.assets.chapters));
-const cortaMeta = (t, n) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n - 1)).replace(/[\s,.;:–-]+$/, '') + '.';
+const cortaMeta = (t, n) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n - 1)).replace(/[\s,.;:–-]+$/, '').replace(/\s+(de|do|da|dos|das|e|em|para|a|o|com)$/i, '') + '.';
 for (const p of encerrados) {
   const path = '/apostilas/' + p.slug;
   const url = ORIGIN + path;
@@ -1875,6 +1898,7 @@ renderPage({
     ['O que elas não fazem', 'Não publicam vaga, data de prova nem nota de corte']
   ],
   body:
+    '<p>Para treinar com provas anteriores, use o <a href="/banco-de-questoes">banco de questões com provas oficiais e gabarito definitivo</a>: resolva até 10 questões por dia de graça, sem cadastro.</p>' +
     '<h2>As ferramentas</h2><div class="tool-cards">' +
     tools.map(t => '<article class="tool-card"><span class="tool-card-tag">Grátis</span>' +
       `<h3><a href="/ferramentas/${t.slug}">${esc(t.title)}</a></h3>` +
@@ -2062,6 +2086,9 @@ function concursoCard(c, { heading = 'h3' } = {}) {
   const materiais = (c.produtos || [])
     .map(slug => products.find(p => p.slug === slug))
     .filter(Boolean);
+  // Edição encerrada continua no ar como página de arquivo (prova, matérias, o que caiu); aqui entra só o link, sem compra.
+  const arquivo = (c.produtos || []).filter(slug => !materiais.some(p => p.slug === slug))
+    .map(slug => encerrados.find(p => p.slug === slug)).filter(Boolean);
 
   return '<article class="concurso-card">' +
     `<span class="concurso-status concurso-${c.statusTone}">${esc(c.statusLabel)}</span>` +
@@ -2077,6 +2104,11 @@ function concursoCard(c, { heading = 'h3' } = {}) {
     (materiais.length
       ? '<div class="concurso-material"><p><strong>Material de estudo para cargos deste edital</strong></p><ul>' +
         materiais.map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a> — ${esc(p.audience)}</li>`).join('') +
+        '</ul></div>'
+      : '') +
+    (arquivo.length
+      ? '<div class="concurso-material concurso-arquivo"><p><strong>Páginas de arquivo deste edital</strong> (' + (arquivo.length > 1 ? 'apostilas fora de catálogo' : 'apostila fora de catálogo') + ')</p><ul>' +
+        arquivo.map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a> — banca, matérias e o que caiu na prova</li>`).join('') +
         '</ul></div>'
       : '') +
     '</article>';
@@ -2114,6 +2146,13 @@ const listaNode = (url, itens) => ({
       `<h3><a href="/concursos/${e.ufSlug}">${esc(e.ufNome)}</a></h3><ul class="municipio-links">` +
       e.municipios.map(m => `<li><a href="${m.path}">${esc(m.municipio)}</a> — ${m.concursos.length} certame(s), ${esc(m.concursos[0].statusLabel.toLowerCase())}</li>`).join('') +
       '</ul>').join('') +
+    (encerrados.length
+      ? '<h2>Provas anteriores: páginas de arquivo</h2>' +
+        '<p>Apostilas fora de catálogo, de concursos com provas já realizadas ou de edições encerradas. Cada página mostra a banca, as matérias cobradas, o que caiu na prova, a data (quando confirmada) e apostilas à venda para concursos parecidos. Quem comprou continua com acesso.</p><ul class="municipio-links">' +
+        [...encerrados].sort((a, b) => String((b.exam && b.exam.date) || '').localeCompare(String((a.exam && a.exam.date) || '')))
+          .map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a>${p.exam && p.exam.date && p.exam.confirmed ? ' — prova em ' + esc(cn.brDate(p.exam.date)) : ''}</li>`).join('') +
+        '</ul>'
+      : '') +
     '<h2>Antes de escolher o que estudar</h2>' +
     '<p>Ler o edital inteiro de uma vez costuma travar mais do que ajudar. O caminho que funciona é transformar o conteúdo programático em lista marcável, distribuir as horas conforme o peso de cada matéria e só então abrir o material.</p>' +
     '<ul>' +
@@ -3399,6 +3438,16 @@ for (const file of fs.readdirSync('public')) {
   if (!current || current[0] === canonicalFooter) continue;
   fs.writeFileSync(full, html.replace(current[0], canonicalFooter));
   footersSynced++;
+}
+// Páginas estáticas do sitemap (contato, termos, privacidade, cancelamentos) recebem a mesma proteção do e-mail de suporte.
+// Páginas fora do sitemap (acesso, compra, obrigado) ficam como estão.
+const caminhosSitemap = new Set(urls.map(u => u.loc));
+for (const file of fs.readdirSync('public')) {
+  if (!file.endsWith('.html') || !caminhosSitemap.has('/' + file.replace(/\.html$/, ''))) continue;
+  const full = `public/${file}`;
+  const html = fs.readFileSync(full, 'utf8');
+  const novo = semOfuscarEmail(html);
+  if (novo !== html) fs.writeFileSync(full, novo);
 }
 
 /* O cabeçalho segue a mesma lógica do rodapé, e pelo mesmo motivo: ninguém
