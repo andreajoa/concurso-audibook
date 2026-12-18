@@ -535,6 +535,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 937,
         'topics': ['câmara dos deputados', 'engenharia mecânica', 'cebraspe', 'regimento interno', 'pmoc', 'gabarito', 'simulado', 'lei seca'],
     },
+    'camara-dos-deputados-analista-legislativo-museologo-2027': {
+        'pages': 1042,
+        'topics': ['câmara dos deputados', 'museólogo', 'cebraspe', 'regimento interno', 'estatuto de museus', 'gabarito', 'simulado', 'lei seca'],
+    },
     'camara-dos-deputados-analista-legislativo-biblioteconomia-2027': {
         'pages': 1070,
         'topics': ['câmara dos deputados', 'biblioteconomia', 'cebraspe', 'regimento interno', 'lei nº 9.674', 'gabarito', 'simulado', 'lei seca'],

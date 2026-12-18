@@ -6573,6 +6573,190 @@
         "downsell": []
       }
     },
+  "camara-dos-deputados-analista-legislativo-museologo-2027": {
+    "slug": "camara-dos-deputados-analista-legislativo-museologo-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 10: Analista Legislativo – Especialidade: Museólogo",
+    "examBoard": "Cebraspe",
+    "category": "Concursos públicos",
+    "name": "Apostila Câmara dos Deputados 2027 Analista Legislativo Museólogo (Cebraspe) + audiobook",
+    "shortName": "Câmara dos Deputados — Museólogo",
+    "edition": "Pós-edital · edição de 17/12/2026 · Edital nº 1/2026 (Cebraspe), de 02/10/2026, consolidado até a retificação nº 7 (18/11/2026)",
+    "author": "Trilha Aprova",
+    "audience": "Museólogos que vão disputar o cargo de Analista Legislativo – Museólogo (cargo 10) da Câmara dos Deputados: formados em Museologia (ou com outra habilitação do art. 2º da Lei nº 7.287/1984), com registro no Conselho Regional de Museologia, que farão a prova do Cebraspe em 17/01/2027",
+    "currency": "brl",
+    "priceCents": 3290,
+    "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_MUSEOLOGO_2027",
+    "description": "Apostila Trilha Aprova para o museólogo que quer a vaga de Museólogo (cargo 10) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, de 02/10/2026, com a retificação nº 7, de 18/11/2026. São 1.042 páginas em PDF e 2.208 itens comentados no padrão Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos blocos do edital: museus e Museologia (conceitos, patrimônio e memória, história da arte e dos museus, Nova Museologia); Museologia aplicada (documentação, inventário, pesquisa, curadoria, conservação preventiva, reservas técnicas, restauração e segurança de acervos); comunicação, expografia, tecnologia, educação em museus, gestão e acessibilidade; política e legislação (Política Nacional de Museus, Estatuto de Museus, Ibram, Decretos nº 3.551/2000, 5.753/2006 e 8.124/2013, Lei nº 12.840/2013, Lei nº 7.287/1984, códigos de ética do ICOM e do COFEM, documentos de Santiago, Quebec, Rio, Caracas e Salvador e o Ato da Mesa nº 116/2002); e Ciência Política. A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de parecer, projeto de exposição e plano de conservação com padrão de resposta; a lei seca traz 21 normas; o audiobook tem 10 capítulos e um resumo.",
+    "proofPoints": [
+      "1.042 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 10 – Museólogo",
+      "2.208 itens comentados no padrão Certo ou Errado do Cebraspe",
+      "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
+      "Museologia: fato museal, musealização, patrimônio e memória, história dos museus e da arte, ecomuseus e museologia social",
+      "Documentação e conservação: inventário, catalogação, SPECTRUM, agentes de deterioração, umidade, luz, reservas técnicas e gestão de riscos",
+      "Comunicação e educação: expografia, iluminação, museus digitais, Política Nacional de Educação Museal, públicos e acessibilidade",
+      "Legislação: Estatuto de Museus, Lei do Ibram e Decreto nº 8.124/2013 artigo por artigo, com prazos e pegadinhas",
+      "Profissão e ética: Lei nº 7.287/1984, Decreto nº 91.775/1985, Código do COFEM e Código de Ética do ICOM",
+      "Documentos de referência: Rio 1958, Santiago 1972, Quebec 1984, Caracas 1992 e Salvador 2007",
+      "Ato da Mesa nº 116/2002: as regras das exposições nas dependências da Câmara",
+      "Discursiva: fórmula da nota e modelos de parecer técnico, projeto de exposição e plano de conservação preventiva",
+      "Audiobook em 10 capítulos + resumo para a véspera",
+      "Pagamento único — sem assinatura, com acesso para sempre"
+    ],
+    "assets": {
+      "coverKey": "camara-dos-deputados-analista-legislativo-museologo-2027/images/capa.png",
+      "pdfKey": "camara-dos-deputados-analista-legislativo-museologo-2027/docs/apostila-camara-dos-deputados-analista-legislativo-museologo-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Camara_Deputados_Museologo.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Câmara dos Deputados Museólogo",
+        "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Camara_Museologo.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Cebraspe para Museólogo e a Língua Portuguesa",
+          "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Tecnologia da informação e dados: Office 365, redes, colaboração, segurança, IA e visualização de dados",
+          "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/pt-br-v1/02-tecnologia-da-informacao-e-dados.mp3",
+          "downloadName": "02-tecnologia-da-informacao-e-dados.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Direito Administrativo, Administração Pública, licitações, LAI e LGPD",
+          "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/pt-br-v1/03-direito-administrativo-e-gestao.mp3",
+          "downloadName": "03-direito-administrativo-e-gestao.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Direito Constitucional, Regimento Interno da Câmara e Regimento Comum",
+          "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/pt-br-v1/04-constituicao-e-regimentos.mp3",
+          "downloadName": "04-constituicao-e-regimentos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Museus e Museologia: conceitos, patrimônio, memória, história da arte e dos museus e Nova Museologia",
+          "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/pt-br-v1/05-museus-museologia-e-patrimonio.mp3",
+          "downloadName": "05-museus-museologia-e-patrimonio.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Museologia aplicada: documentação, pesquisa, curadoria, conservação preventiva e segurança de acervos",
+          "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/pt-br-v1/06-museologia-aplicada-e-conservacao.mp3",
+          "downloadName": "06-museologia-aplicada-e-conservacao.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Comunicação e expografia, tecnologia, educação em museus, gestão e acessibilidade",
+          "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/pt-br-v1/07-comunicacao-educacao-e-acessibilidade.mp3",
+          "downloadName": "07-comunicacao-educacao-e-acessibilidade.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Política Nacional de Museus, Estatuto, Ibram, decretos, lei da profissão, códigos de ética e documentos de referência",
+          "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/pt-br-v1/08-politica-legislacao-e-documentos.mp3",
+          "downloadName": "08-politica-legislacao-e-documentos.mp3"
+        },
+        {
+          "id": "c9",
+          "title": "Ciência Política: teoria, regimes, sistemas eleitorais, partidos, Poderes e organização política brasileira",
+          "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/pt-br-v1/09-ciencia-politica.mp3",
+          "downloadName": "09-ciencia-politica.mp3"
+        },
+        {
+          "id": "c10",
+          "title": "A prova discursiva de Museologia: nota, padrão de resposta, peças técnicas e questões comentadas",
+          "key": "camara-dos-deputados-analista-legislativo-museologo-2027/audio/pt-br-v1/10-prova-discursiva.mp3",
+          "downloadName": "10-prova-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-01-17",
+      "confirmed": true,
+      "source": "Cebraspe, Edital nº 1 – Câmara dos Deputados – Analista Legislativo, de 02/10/2026, consolidado até o Edital nº 7, de 18/11/2026 — inscrições de 15/10/2026 a 17/11/2026 (encerradas); provas objetivas (P1 e P2) e discursiva (P3) em 17/01/2027, nas 26 capitais e no Distrito Federal; consulta aos locais de prova a partir de 22/12/2026",
+      "sourceUrl": "https://www.cebraspe.org.br/concursos/cd_26_analista"
+    },
+    "faqExtra": [
+      {
+        "q": "Qual o preço da apostila de Museólogo da Câmara dos Deputados?",
+        "a": "R$ 32,90, pago uma vez só. Você recebe o PDF de 1.042 páginas com 2.208 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 21 normas e o audiobook em 10 capítulos com resumo."
+      },
+      {
+        "q": "O que cai na prova de Museólogo da Câmara dos Deputados?",
+        "a": "A P2 do cargo 10 tem Museologia (22 itens do edital: museus e patrimônio, Museologia aplicada, conservação e segurança, comunicação, educação, gestão, acessibilidade, política e legislação de museus, códigos de ética e documentos de referência) e Ciência Política (13 itens). A P1 traz os Conhecimentos Básicos, com Regimento Interno da Câmara."
+      },
+      {
+        "q": "Quantas vagas tem o cargo 10 da Câmara e quem pode se inscrever?",
+        "a": "É 1 vaga imediata (ampla concorrência) e 6 de cadastro de reserva (3 de ampla concorrência, 1 para pessoas com deficiência e 2 para pretos e pardos), com R$ 32.070,88 para 40 horas em Brasília. O requisito é a graduação em Museologia (ou outra habilitação prevista no art. 2º da Lei nº 7.287/1984) e registro no Conselho Regional de Museologia."
+      },
+      {
+        "q": "Quantos candidatos têm a discursiva corrigida em Museólogo?",
+        "a": "Os 8 mais bem colocados em cada modalidade de concorrência na prova objetiva (item 8.11.6 do edital). A discursiva vale 60 pontos e tem 2 questões de até 20 linhas e uma peça técnica de até 50 linhas, feitas à tarde do dia 17/01/2027."
+      },
+      {
+        "q": "A apostila traz o Estatuto de Museus e o Ato da Mesa nº 116/2002?",
+        "a": "Traz. O módulo de política e legislação explica o Estatuto de Museus, a Lei do Ibram, o Decreto nº 8.124/2013, a lei da profissão e o Ato da Mesa nº 116/2002, que rege as exposições na Câmara, e a lei seca traz o texto vigente de cada um."
+      },
+      {
+        "q": "Como recebo a apostila de Museólogo depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila Câmara dos Deputados 2027 Museólogo (Cebraspe)",
+    "seoDescription": "Apostila Câmara dos Deputados 2027 Museólogo (Cebraspe) em PDF: Museologia, conservação, Estatuto de Museus, Ibram e 2.208 questões.",
+    "storefront": {
+      "badge": "CÂMARA DOS DEPUTADOS • ANALISTA LEGISLATIVO • MUSEÓLOGO • CEBRASPE",
+      "cover3d": "/assets/capa-camara-dos-deputados-analista-legislativo-museologo-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Câmara dos Deputados: Analista Legislativo – Museólogo. Museologia, conservação e segurança de acervos, expografia e educação, Estatuto de Museus e Ibram, com 2.208 itens Certo ou Errado no estilo Cebraspe",
+      "shortTag": "Câmara · Museólogo",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.042 páginas: P1, P2 e discursiva"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 180 + 1.848 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "21 normas: Estatuto de Museus, Lei do Ibram, Decreto 8.124/2013, Lei 7.287/1984, Ato da Mesa 116/2002, Regimento Interno, Constituição, LAI e LGPD"
+        }
+      ],
+      "subheadline": "Analista Legislativo · Museólogo · Cargo 10 · Banca Cebraspe · Prova em 17/01/2027",
+      "comboCovers": [
+        "/assets/capa-camara-dos-deputados-analista-legislativo-museologo-2027-simulados-3d.webp",
+        "/assets/capa-camara-dos-deputados-analista-legislativo-museologo-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Câmara dos Deputados (Brasília – DF)",
+        "cargo": "Analista Legislativo – Museólogo",
+        "salario": "R$ 32.070,88 (40h)",
+        "vagas": "1 + 6 CR",
+        "taxa": "R$ 130,00",
+        "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
+        "requisito": "Graduação em Museologia (ou habilitação do art. 2º da Lei 7.287/1984) + registro no Conselho Regional de Museologia",
+        "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
+        "paginas": 1042,
+        "questoes": 2208
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
     "camara-dos-deputados-analista-legislativo-biblioteconomia-2027": {
       "slug": "camara-dos-deputados-analista-legislativo-biblioteconomia-2027",
       "active": true,
