@@ -6588,16 +6588,16 @@
     "currency": "brl",
     "priceCents": 3290,
     "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_MUSEOLOGO_2027",
-    "description": "Apostila Trilha Aprova para o museólogo que quer a vaga de Museólogo (cargo 10) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, de 02/10/2026, com a retificação nº 7, de 18/11/2026. São 1.042 páginas em PDF e 2.208 itens comentados no padrão Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos blocos do edital: museus e Museologia (conceitos, patrimônio e memória, história da arte e dos museus, Nova Museologia); Museologia aplicada (documentação, inventário, pesquisa, curadoria, conservação preventiva, reservas técnicas, restauração e segurança de acervos); comunicação, expografia, tecnologia, educação em museus, gestão e acessibilidade; política e legislação (Política Nacional de Museus, Estatuto de Museus, Ibram, Decretos nº 3.551/2000, 5.753/2006 e 8.124/2013, Lei nº 12.840/2013, Lei nº 7.287/1984, códigos de ética do ICOM e do COFEM, documentos de Santiago, Quebec, Rio, Caracas e Salvador e o Ato da Mesa nº 116/2002); e Ciência Política. A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de parecer, projeto de exposição e plano de conservação com padrão de resposta; a lei seca traz 21 normas; o audiobook tem 10 capítulos e um resumo.",
+    "description": "Apostila Trilha Aprova para o museólogo que quer a vaga de Museólogo (cargo 10) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, de 02/10/2026, com a retificação nº 7, de 18/11/2026. São 1.042 páginas em PDF e 2.208 itens comentados no padrão Certo ou Errado, entre eles 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos blocos do edital: museus e Museologia (conceitos, patrimônio e memória, história da arte e dos museus, Nova Museologia); Museologia aplicada (documentação, inventário, pesquisa, curadoria, conservação preventiva, reservas técnicas, restauração e segurança de acervos); comunicação, expografia, tecnologia, educação em museus, gestão e acessibilidade; política e legislação (Política Nacional de Museus, Estatuto de Museus, Ibram, Decretos nº 3.551/2000, 5.753/2006 e 8.124/2013, Lei nº 12.840/2013, Lei nº 7.287/1984, códigos de ética do ICOM e do COFEM, documentos de Santiago, Quebec, Rio, Caracas e Salvador e o Ato da Mesa nº 116/2002); e Ciência Política. A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de parecer, projeto de exposição e plano de conservação com padrão de resposta; a lei seca traz 21 normas; o audiobook tem 10 capítulos e um resumo.",
     "proofPoints": [
       "1.042 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 10 – Museólogo",
       "2.208 itens comentados no padrão Certo ou Errado do Cebraspe",
       "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
       "Museologia: fato museal, musealização, patrimônio e memória, história dos museus e da arte, ecomuseus e museologia social",
-      "Documentação e conservação: inventário, catalogação, SPECTRUM, agentes de deterioração, umidade, luz, reservas técnicas e gestão de riscos",
-      "Comunicação e educação: expografia, iluminação, museus digitais, Política Nacional de Educação Museal, públicos e acessibilidade",
+      "Documentação e conservação: processamento técnico, inventário, catalogação, agentes de deterioração, umidade, luz, reservas técnicas e gestão de riscos",
+      "Comunicação e educação: expografia, iluminação, museus digitais, educação em museus, públicos e acessibilidade",
       "Legislação: Estatuto de Museus, Lei do Ibram e Decreto nº 8.124/2013 artigo por artigo, com prazos e pegadinhas",
-      "Profissão e ética: Lei nº 7.287/1984, Decreto nº 91.775/1985, Código do COFEM e Código de Ética do ICOM",
+      "Profissão e ética: Lei nº 7.287/1984, Decreto nº 91.775/1985, Código do COFEM e Código de Ética do ICOM, com a revisão adotada em junho de 2026",
       "Documentos de referência: Rio 1958, Santiago 1972, Quebec 1984, Caracas 1992 e Salvador 2007",
       "Ato da Mesa nº 116/2002: as regras das exposições nas dependências da Câmara",
       "Discursiva: fórmula da nota e modelos de parecer técnico, projeto de exposição e plano de conservação preventiva",
@@ -6686,7 +6686,7 @@
     "faqExtra": [
       {
         "q": "Qual o preço da apostila de Museólogo da Câmara dos Deputados?",
-        "a": "R$ 32,90, pago uma vez só. Você recebe o PDF de 1.042 páginas com 2.208 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 21 normas e o audiobook em 10 capítulos com resumo."
+        "a": "R$ 32,90, pago uma vez só. Você recebe o PDF de 1.042 páginas com 2.208 itens comentados (entre eles, 2 simulados de 180 itens), os modelos da discursiva, a lei seca de 21 normas e o audiobook em 10 capítulos com resumo."
       },
       {
         "q": "O que cai na prova de Museólogo da Câmara dos Deputados?",
