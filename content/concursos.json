@@ -260,7 +260,7 @@
    "Técnico de Segurança do Trabalho"
   ],
   "taxaInscricao": 54.3,
-  "sourceUrl": "https://www.ibamsp-concursos.org.br/informacoes/178/",
+  "sourceUrl": "https://diariooficial.santos.sp.gov.br/edicoes/inicio/download/2026-12-04#page=69",
   "editalUrl": null,
   "produtos": [
    "agente-de-portaria-ibam-santos-2026",
@@ -268,8 +268,8 @@
    "secretario-de-unidade-escolar-ibam-santos-2026",
    "redacao-nivel-fundamental-2026"
   ],
-  "resumo": "Concurso para cargos de nível fundamental e médio. As provas objetivas ocorreram em 11/10/2026 e a banca IBAM já publicou o resultado. O certame continua em andamento nas etapas posteriores à prova.",
-  "capturedAt": "2026-10-21"
+  "resumo": "Concurso para cargos de nível fundamental e médio, com inscrições encerradas em 20/08/2026. As provas objetivas ocorreram em 11/10/2026. Em 04/12/2026, o Diário Oficial de Santos publicou a classificação preliminar parcial do Edital nº 73/2026 para vários cargos, entre eles Agente de Portaria, Inspetor de Alunos e Secretário de Unidade Escolar. A classificação ainda é preliminar: o resultado final e a homologação dependem das próximas publicações.",
+  "capturedAt": "2026-12-18"
  },
  {
   "id": "sp-santos-prefeitura-71-2026",
@@ -1131,10 +1131,10 @@
   "municipio": "Aparecida de Goiânia",
   "uf": "GO",
   "banca": "Instituto Verbena/UFG",
-  "edital": "Concurso Público – Edital nº 01/2026 (Educação), consolidado pelo Edital Complementar nº 01/2026",
+  "edital": "Concurso Público – Edital nº 01/2026 (Educação), consolidado pelo Edital Complementar nº 02/2026",
   "status": "inscricoes_abertas",
   "inscricaoInicio": "2026-11-09",
-  "inscricaoFim": "2026-12-09",
+  "inscricaoFim": "2026-12-15",
   "dataProva": "2027-01-31",
   "dataProvaConfirmada": false,
   "vagas": null,
@@ -1159,7 +1159,7 @@
   ],
   "taxaInscricao": 150.0,
   "sourceUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
-  "editalUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+  "editalUrl": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Consolidado_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO_2.pdf",
   "produtos": [
    "aparecida-de-goiania-pe1-pedagogia-2026",
    "simulados-aparecida-de-goiania-pe1-pedagogia-2026",
@@ -1174,7 +1174,31 @@
    "aparecida-de-goiania-agente-educativo-2026",
    "aparecida-de-goiania-auxiliar-de-secretaria-2026"
   ],
-  "resumo": "Concurso da Secretaria Municipal de Educação de Aparecida de Goiânia (GO), organizado pelo Instituto Verbena/UFG (Edital nº 01/2026, consolidado pelo Complementar nº 01/2026). Os cargos com apostila da Trilha Aprova são Profissional da Educação I – Pedagogia, PE-I – Língua Portuguesa (16 vagas + 80 de cadastro reserva), PE-I – Matemática (13 + 65), PE-I – Geografia (9 + 45), PE-I – História (9 + 45), PE-I – Artes (6 + 30), PE-I – Ciências (5 + 25), PE-I – Inglês (3 + 14), PE-I – Educação Física (55 + 275), Agente Educativo e Auxiliar de Secretaria (121 + 605). O PE-I tem vencimento de R$ 4.508,28 para 30 horas semanais. Inscrições de 09/11/2026 a 09/12/2026 no site do Instituto Verbena, com taxa de R$ 150,00 para o PE-I. As provas objetiva e de redação estão previstas para 31/01/2027 (cronograma sujeito a alterações).",
-  "capturedAt": "2026-11-30"
+  "resumo": "Concurso da Secretaria Municipal de Educação de Aparecida de Goiânia (GO), organizado pelo Instituto Verbena/UFG (Edital nº 01/2026, consolidado pelo Complementar nº 02/2026). Os cargos com apostila da Trilha Aprova são Profissional da Educação I – Pedagogia, PE-I – Língua Portuguesa (16 vagas + 80 de cadastro reserva), PE-I – Matemática (13 + 65), PE-I – Geografia (9 + 45), PE-I – História (9 + 45), PE-I – Artes (6 + 30), PE-I – Ciências (5 + 25), PE-I – Inglês (3 + 14), PE-I – Educação Física (55 + 275), Agente Educativo e Auxiliar de Secretaria (121 + 605). O PE-I tem vencimento de R$ 4.508,28 para 30 horas semanais. As inscrições foram de 09/11/2026 a 15/12/2026 (prazo prorrogado pelo Edital Complementar nº 02/2026), no site do Instituto Verbena, com taxa de R$ 150,00 para o PE-I. As provas objetiva e de redação estão previstas para 31/01/2027 (cronograma sujeito a alterações).",
+  "capturedAt": "2026-12-18"
+ },
+ {
+  "id": "sp-pm-aluno-soldado-dp-4-321-26",
+  "orgao": "Polícia Militar do Estado de São Paulo — Diretoria de Pessoal",
+  "municipio": "São Paulo",
+  "uf": "SP",
+  "banca": "Fundação VUNESP",
+  "edital": "Edital nº DP-4/321/26, alterado pelo Comunicado nº DP-34/321/26",
+  "status": "inscricoes_abertas",
+  "inscricaoInicio": "2026-11-09",
+  "inscricaoFim": "2027-01-07",
+  "dataProva": "2027-02-28",
+  "dataProvaConfirmada": false,
+  "vagas": 2000,
+  "salarioMin": 5482.51,
+  "salarioMax": 5482.51,
+  "escolaridade": ["medio"],
+  "cargos": ["Aluno-Soldado PM"],
+  "taxaInscricao": 110.0,
+  "sourceUrl": "https://doe.sp.gov.br/executivo/secretaria-da-seguranca-publica/comunicado-n-dp-34-321-26-20261126133616191662315606",
+  "editalUrl": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-4-321-26-concurso-para-aluno-soldado-pm/",
+  "produtos": ["pm-sp-aluno-soldado-2027"],
+  "resumo": "Concurso da Polícia Militar do Estado de São Paulo para 2.000 vagas de Aluno-Soldado PM, nível médio, organizado pela Fundação VUNESP, com taxa de R$ 110,00. As inscrições abriram em 09/11/2026 no site da VUNESP e foram prorrogadas até 07/01/2027, às 23h59, com pagamento da taxa até 08/01/2027, pelo Comunicado nº DP-34/321/26 (Diário Oficial do Estado de 27/11/2026), que também passou a permitir a participação de pessoas com deficiência. O edital previa os exames de conhecimentos para 28/02/2027; a data ainda não foi confirmada.",
+  "capturedAt": "2026-12-18"
  }
 ]

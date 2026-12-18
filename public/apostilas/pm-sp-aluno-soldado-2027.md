@@ -44,7 +44,7 @@
 - **Remuneração:** R$ 5.482,51
 - **Requisito:** Ensino médio completo
 - **Taxa de inscrição:** R$ 110,00
-- **Inscrições:** 09/11 a 22/12/2026
+- **Inscrições:** 09/11/2026 a 07/01/2027
 - **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso

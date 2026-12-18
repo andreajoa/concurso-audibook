@@ -44,7 +44,7 @@
 - **Remuneração:** R$ 4.508,28 (30h)
 - **Requisito:** Licenciatura plena em Educação Física
 - **Taxa de inscrição:** R$ 150,00
-- **Inscrições:** encerradas em 09/12/2026
+- **Inscrições:** encerradas em 15/12/2026
 - **Data da prova:** 31/01/2027
 
 ## Adequação ao concurso
