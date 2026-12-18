@@ -69,7 +69,7 @@ s = s[:k] + """(arquivo.length
 # 5) índice /concursos: provas anteriores (todas as páginas de arquivo a 2 cliques da home)
 s = rep(s, "    '<h2>Antes de escolher o que estudar</h2>' +", """    (encerrados.length
       ? '<h2>Provas anteriores: páginas de arquivo</h2>' +
-        '<p>Apostilas fora de catálogo, de concursos que já fizeram a prova ou de edições encerradas. Cada página mostra a banca, as matérias cobradas, o que caiu na prova e, quando confirmada, a data, e indica apostilas à venda para concursos parecidos. Quem comprou continua com acesso.</p><ul class="municipio-links">' +
+        '<p>Apostilas fora de catálogo, de concursos com provas já realizadas ou de edições encerradas. Cada página mostra a banca, as matérias cobradas, o que caiu na prova, a data (quando confirmada) e apostilas à venda para concursos parecidos. Quem comprou continua com acesso.</p><ul class="municipio-links">' +
         [...encerrados].sort((a, b) => String((b.exam && b.exam.date) || '').localeCompare(String((a.exam && a.exam.date) || '')))
           .map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a>${p.exam && p.exam.date && p.exam.confirmed ? ' — prova em ' + esc(cn.brDate(p.exam.date)) : ''}</li>`).join('') +
         '</ul>'
