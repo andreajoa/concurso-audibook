@@ -1,0 +1,24 @@
+name: EAGS - texto do edital na nuvem
+# 18/12/2026: extrai o texto da cópia pública do edital do EAGS; nada local.
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/eags-edital.yml']
+permissions:
+  contents: read
+jobs:
+  edital:
+    runs-on: ubuntu-latest
+    steps:
+      - name: extrair
+        run: |
+          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y poppler-utils >/dev/null
+          mkdir out && cd out
+          curl -sS -m 90 -o edital.pdf "https://www.acheconcursos.com.br/imagens/anexo/65673/edital.pdf"
+          head -c 4 edital.pdf | grep -q %PDF
+          pdfinfo edital.pdf | grep -E "Pages|Title|Creat"
+          pdftotext -layout edital.pdf edital.txt; wc -c edital.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: eags-edital
+          path: out/edital.txt
