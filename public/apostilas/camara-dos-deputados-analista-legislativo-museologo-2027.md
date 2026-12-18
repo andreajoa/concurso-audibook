@@ -23,10 +23,10 @@
 - 2.208 itens comentados no padrão Certo ou Errado do Cebraspe
 - 2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo
 - Museologia: fato museal, musealização, patrimônio e memória, história dos museus e da arte, ecomuseus e museologia social
-- Documentação e conservação: inventário, catalogação, SPECTRUM, agentes de deterioração, umidade, luz, reservas técnicas e gestão de riscos
-- Comunicação e educação: expografia, iluminação, museus digitais, Política Nacional de Educação Museal, públicos e acessibilidade
+- Documentação e conservação: processamento técnico, inventário, catalogação, agentes de deterioração, umidade, luz, reservas técnicas e gestão de riscos
+- Comunicação e educação: expografia, iluminação, museus digitais, educação em museus, públicos e acessibilidade
 - Legislação: Estatuto de Museus, Lei do Ibram e Decreto nº 8.124/2013 artigo por artigo, com prazos e pegadinhas
-- Profissão e ética: Lei nº 7.287/1984, Decreto nº 91.775/1985, Código do COFEM e Código de Ética do ICOM
+- Profissão e ética: Lei nº 7.287/1984, Decreto nº 91.775/1985, Código do COFEM e Código de Ética do ICOM, com a revisão adotada em junho de 2026
 - Documentos de referência: Rio 1958, Santiago 1972, Quebec 1984, Caracas 1992 e Salvador 2007
 - Ato da Mesa nº 116/2002: as regras das exposições nas dependências da Câmara
 - Discursiva: fórmula da nota e modelos de parecer técnico, projeto de exposição e plano de conservação preventiva
@@ -67,7 +67,7 @@ R$ 32,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o r
 Esta apostila foi desenvolvida especificamente para Museólogos que vão disputar o cargo de Analista Legislativo – Museólogo (cargo 10) da Câmara dos Deputados: formados em Museologia (ou com outra habilitação do art. 2º da Lei nº 7.287/1984), com registro no Conselho Regional de Museologia, que farão a prova do Cebraspe em 17/01/2027, com conteúdo direcionado a Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 10: Analista Legislativo – Especialidade: Museólogo e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Qual o preço da apostila de Museólogo da Câmara dos Deputados?
-R$ 32,90, pago uma vez só. Você recebe o PDF de 1.042 páginas com 2.208 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 21 normas e o audiobook em 10 capítulos com resumo.
+R$ 32,90, pago uma vez só. Você recebe o PDF de 1.042 páginas com 2.208 itens comentados (entre eles, 2 simulados de 180 itens), os modelos da discursiva, a lei seca de 21 normas e o audiobook em 10 capítulos com resumo.
 
 ### O que cai na prova de Museólogo da Câmara dos Deputados?
 A P2 do cargo 10 tem Museologia (22 itens do edital: museus e patrimônio, Museologia aplicada, conservação e segurança, comunicação, educação, gestão, acessibilidade, política e legislação de museus, códigos de ética e documentos de referência) e Ciência Política (13 itens). A P1 traz os Conhecimentos Básicos, com Regimento Interno da Câmara.
