@@ -1,0 +1,31 @@
+<section class="combo-section combo-pratica" aria-labelledby="pratica-informatica">
+  <h2 id="pratica-informatica">3 questões de Excel comentadas</h2>
+  <p>Uma planilha registra o desempenho de duas turmas. A célula E1 contém a meta de 75% de acertos.</p>
+  <table class="rt">
+    <caption>Acertos por turma</caption>
+    <thead><tr><th scope="col">Linha</th><th scope="col">A · Turma</th><th scope="col">B · Acertos</th><th scope="col">C · Questões</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" data-label="Linha">Linha 2</th><td data-label="A · Turma">Manhã</td><td data-label="B · Acertos">18</td><td data-label="C · Questões">24</td></tr>
+      <tr><th scope="row" data-label="Linha">Linha 3</th><td data-label="A · Turma">Tarde</td><td data-label="B · Acertos">21</td><td data-label="C · Questões">30</td></tr>
+    </tbody>
+  </table>
+  <h3>1. Porcentagem</h3>
+  <p>Se D2 estiver formatada como porcentagem, o que aparece ao digitar <code>=B2/C2</code>?</p>
+  <details>
+    <summary>Ver cálculo da manhã</summary>
+    <p>75%. A divisão de 18 por 24 resulta em 0,75. O formato de porcentagem já faz a conversão para exibição.</p>
+  </details>
+  <h3>2. Referências relativas</h3>
+  <p>Ao copiar D2 para D3, qual será a fórmula e qual percentual ela mostrará no mesmo formato?</p>
+  <details>
+    <summary>Ver fórmula da tarde</summary>
+    <p><code>=B3/C3</code> mostra 70%. Ao copiar a fórmula uma linha para baixo, as referências relativas avançam uma linha. A turma da tarde acertou mais questões, mas teve uma taxa de acerto menor.</p>
+  </details>
+  <h3>3. Referência absoluta</h3>
+  <p>Em F2, como comparar D2 com a meta de E1 e manter a meta fixa ao copiar a fórmula para F3?</p>
+  <details>
+    <summary>Ver comparação</summary>
+    <p>Use <code>=D2&gt;=$E$1</code>. Os sinais de dólar fixam a coluna e a linha da meta. Na linha 3, a fórmula passa a <code>=D3&gt;=$E$1</code>. A manhã atinge a meta por igualdade e a tarde fica cinco pontos percentuais abaixo dela.</p>
+  </details>
+  <p>Se errou a última questão, pratique a diferença entre referências relativas e absolutas antes de avançar para funções.</p>
+</section>
