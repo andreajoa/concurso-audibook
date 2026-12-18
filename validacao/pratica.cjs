@@ -13,9 +13,10 @@ const slugs=['portugues-completo-concursos','informatica-para-concursos'];
   const errors=[];
   pag.on('pageerror',e=>errors.push(e.message));
   await pag.route('**/*',route=>route.request().url().startsWith(base+'/') && route.request().method()==='GET' && !route.request().url().includes('/api/')?route.continue():route.abort());
-  const resp=await pag.goto(base+'/apostilas/'+slug,{waitUntil:'domcontentloaded'});
+  const resp=await pag.goto(base+'/apostilas/'+slug,{waitUntil:'load'});
   assert.equal(resp.status(),200);
-  const section=pag.locator('.combo-pratica');
+  await pag.evaluate(async()=>{await document.fonts.ready;});
+   const section=pag.locator('.combo-pratica');
   await section.waitFor({state:'visible'});
   if(js){
     const necessary=pag.getByRole("button",{name:"Somente necessários"});
@@ -39,7 +40,8 @@ const slugs=['portugues-completo-concursos','informatica-para-concursos'];
    await pag.keyboard.press('Enter');
    assert.ok(await answer.isVisible());
    assert.ok((await answer.innerText()).length>45);
-   assert.ok(await pag.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1));
+   const s=await pag.evaluate(()=>{const d=document.documentElement;return {full:d.scrollWidth,width:d.clientWidth,items:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>d.clientWidth+1).slice(0,12).map(e=>[e.tagName,e.className,e.getBoundingClientRect().right])}});
+   if(s.full>s.width+1){console.log('OVERFLOW',width,slug,js,i,s);await pag.screenshot({path:'out/overflow-'+width+'-'+js+'-'+i+'.png'});process.exitCode=1;}
    await pag.keyboard.press('Space');
    assert.ok(!(await answer.isVisible()));
   }
