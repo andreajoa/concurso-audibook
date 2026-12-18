@@ -44,3 +44,9 @@
 .combo-pratica thead { background: #e1edf6; }
 .combo-pratica code { white-space: normal; color: #143b57; }
 .combo-pratica > p:last-child { margin-top: 1rem; }
+@media (max-width: 520px) {
+  .combo-pratica table.rt caption { display: block; width: 100%; padding-inline: 0; }
+  .combo-pratica h2 { font-size: 1.35rem; line-height: 1.25; }
+  .combo-pratica summary { font-size: 1rem; }
+}
+.combo-pratica summary { scroll-margin-block: 6rem; }

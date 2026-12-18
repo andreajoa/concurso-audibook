@@ -17,7 +17,15 @@ const slugs=['portugues-completo-concursos','informatica-para-concursos'];
   assert.equal(resp.status(),200);
   const section=pag.locator('.combo-pratica');
   await section.waitFor({state:'visible'});
-  const list=section.locator('details');
+  if(js){
+    const necessary=pag.getByRole("button",{name:"Somente necessários"});
+    if(await necessary.count()) await necessary.first().click();
+   }
+   if(slug.startsWith("informatica")){
+    const box=await section.locator("caption").boundingBox();
+    assert.ok(box.width>130 && box.height<75, JSON.stringify(box));
+   }
+   const list=section.locator('details');
   assert.equal(await list.count(),3);
   assert.ok(await pag.locator('a[href^="/comprar?produto='+slug+'"]').count()>0);
   const sample=pag.locator('.combo-sample-pdf');
@@ -37,7 +45,7 @@ const slugs=['portugues-completo-concursos','informatica-para-concursos'];
   }
   if(js){
    await section.locator('details').first().locator('summary').click();
-   await section.screenshot({path:'out/'+slug+'-'+width+'.png',timeout:10000});
+   await section.screenshot({style:'.mobile-buybar,.combo-sticky,.combo-fixed,.combo-bar{visibility:hidden!important}',path:'out/'+slug+'-'+width+'.png',timeout:10000});
   }
   assert.deepEqual(errors,[]);
   console.log('OK',slug,width,js);
