@@ -46,3 +46,9 @@ R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o r
 
 ### Esta apostila serve para o meu concurso?
 Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Português Completo para Concursos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar crase e concordância com a apostila de Português e o audiobook?
+Na apostila Português Completo para Concursos, use as questões comentadas do PDF para identificar o tipo de erro. Se foi de concordância, ouça o capítulo 6, que também trata de pontuação. Para crase, volte ao capítulo 7 e revise a regência antes de refazer a questão.
+
+### Por onde começar se eu erro mais interpretação de texto do que gramática?
+Comece pelo capítulo 1 do audiobook, sobre interpretação, tipologia e gêneros. No PDF, leia o enunciado e marque a passagem que sustenta sua resposta. Se duas alternativas parecerem corretas, verifique se uma delas extrapola o que o enunciado pede. Só então confira o comentário.

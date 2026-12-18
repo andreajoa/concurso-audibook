@@ -6,6 +6,8 @@ Autoria: Trilha Aprova. Atendimento: suporte@concursotrilhaaprova.online. Idioma
 A Trilha Aprova não é banca organizadora, não tem vínculo com órgãos públicos e não promete aprovação. As fichas de concursos em /concursos são conferidas diretamente nas páginas oficiais dos órgãos e das bancas.
 Cobertura: 144 apostilas para concursos nacionais e estaduais (São Paulo (SP), Goiás (GO), Pernambuco (PE), Maranhão (MA), Espírito Santo (ES), Rio de Janeiro (RJ), Minas Gerais (MG), Paraná (PR), Distrito Federal (DF), Acre (AC)), organizadas por banca (FGV, VUNESP, Cebraspe, FCC, Cesgranrio, Verbena/UFG, ITAME, Quadrix, IBAM, Ganzaroli, Instituto Avalia), área e escolaridade. Venda e entrega digital imediata para todo o Brasil.
 
+- [Índice em JSON de apostilas e audiobooks](https://www.concursotrilhaaprova.online/consulta-apostilas.json): capítulos por assunto, amostras disponíveis e links para as páginas originais.
+
 ## Catálogo por banca, área, estado e escolaridade
 
 - [Todas as apostilas](https://www.concursotrilhaaprova.online/apostilas-para-concurso): catálogo completo com 144 apostilas em PDF + audiobook.
