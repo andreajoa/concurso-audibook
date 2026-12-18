@@ -5168,9 +5168,9 @@
       "currency": "brl",
       "priceCents": 5290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_JORNALISMO_2027",
-      "description": "Apostila digital para Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.287 páginas com 2.741 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Jornalismo: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Jornalismo (gêneros, noticiabilidade, pauta, apuração e checagem, redação, edição, rádio, TV, podcasts, assessoria de imprensa, gestão de audiência, radiodifusão pública e TV 3.0, ética e legislação profissional), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
+      "description": "Apostila digital para Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.288 páginas com 2.741 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Jornalismo: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Jornalismo (gêneros, noticiabilidade, pauta, apuração e checagem, redação, edição, rádio, TV, podcasts, assessoria de imprensa, gestão de audiência, radiodifusão pública e TV 3.0, ética e legislação profissional), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
       "proofPoints": [
-        "PDF único com 1.287 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 2",
+        "PDF único com 1.288 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 2",
         "2.741 questões comentadas, quase todas Certo ou Errado, no estilo do Cebraspe",
         "2 simulados de 180 itens: P1 com 90 Conhecimentos Básicos e P2 com 90 Específicos, com o cálculo da nota (errado desconta um certo)",
         "Jornalismo completo: gêneros, noticiabilidade, apuração e checagem, lide e pirâmide invertida, rádio, TV, podcasts e assessoria de imprensa",
@@ -5254,7 +5254,7 @@
       "faqExtra": [
         {
           "q": "Quanto custa a apostila de Analista Legislativo – Jornalismo da Câmara dos Deputados?",
-          "a": "R$ 52,90 em pagamento único, com PDF de 1.287 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
+          "a": "R$ 52,90 em pagamento único, com PDF de 1.288 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
         },
         {
           "q": "O que cai na prova de Jornalismo da Câmara dos Deputados?",
@@ -5284,7 +5284,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "1.287 páginas: P1, P2 e discursiva"
+            "detalhe": "1.288 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -5309,7 +5309,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Comunicação Social – Jornalismo + registro no MTE",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 1287,
+          "paginas": 1288,
           "questoes": 2741
         },
         "area": "administrativo"
@@ -5505,9 +5505,9 @@
       "currency": "brl",
       "priceCents": 5290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_DIVULGACAO_INSTITUCIONAL_2027",
-      "description": "Material de estudo para o publicitário que quer a vaga de Divulgação Institucional (cargo 1) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7 e o Edital nº 5 (que trocou o requisito para registro no MTE). São 1.318 páginas em PDF e 2.849 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. O coração da apostila é a Divulgação Institucional: teorias da publicidade (AIDA, DAGMAR, ELM, USP), planejamento publicitário do briefing à avaliação, criação, atendimento, mídia com GRP, CPM, alcance e frequência, marketing institucional e digital, pesquisa de mercado, de opinião e de imagem, métricas digitais, marca e branding, design gráfico, produção gráfica, audiovisual e de publicações, ética, gestão de equipes, CONAR e a Lei nº 12.232/2010 das licitações de publicidade. Completam a P2 a Comunicação Social com a Política de Comunicação da Câmara (Ato da Mesa nº 218/2025), o processo legislativo e orçamentário com os regimentos e a Ciência Política. A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de briefing, plano de campanha, plano de mídia e plano editorial; a lei seca reúne 23 normas em texto vigente; o audiobook tem 8 capítulos e um resumo.",
+      "description": "Material de estudo para o publicitário que quer a vaga de Divulgação Institucional (cargo 1) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7 e o Edital nº 5 (que trocou o requisito para registro no MTE). São 1.319 páginas em PDF e 2.849 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. O coração da apostila é a Divulgação Institucional: teorias da publicidade (AIDA, DAGMAR, ELM, USP), planejamento publicitário do briefing à avaliação, criação, atendimento, mídia com GRP, CPM, alcance e frequência, marketing institucional e digital, pesquisa de mercado, de opinião e de imagem, métricas digitais, marca e branding, design gráfico, produção gráfica, audiovisual e de publicações, ética, gestão de equipes, CONAR e a Lei nº 12.232/2010 das licitações de publicidade. Completam a P2 a Comunicação Social com a Política de Comunicação da Câmara (Ato da Mesa nº 218/2025), o processo legislativo e orçamentário com os regimentos e a Ciência Política. A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de briefing, plano de campanha, plano de mídia e plano editorial; a lei seca reúne 23 normas em texto vigente; o audiobook tem 8 capítulos e um resumo.",
       "proofPoints": [
-        "1.318 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 1 – Divulgação Institucional",
+        "1.319 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 1 – Divulgação Institucional",
         "2.849 itens comentados no padrão Certo ou Errado do Cebraspe",
         "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
         "Publicidade de ponta a ponta: teorias, planejamento, briefing, criação, atendimento e remuneração da agência",
@@ -5592,7 +5592,7 @@
       "faqExtra": [
         {
           "q": "Qual o preço da apostila de Divulgação Institucional da Câmara dos Deputados?",
-          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.318 páginas com 2.849 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 8 capítulos com resumo."
+          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.319 páginas com 2.849 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 8 capítulos com resumo."
         },
         {
           "q": "Quais assuntos de publicidade caem na prova de Divulgação Institucional?",
@@ -5622,7 +5622,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "1.318 páginas: P1, P2 e discursiva"
+            "detalhe": "1.319 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -5647,7 +5647,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Comunicação Social – Publicidade e Propaganda ou Propaganda e Marketing + registro profissional no MTE",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 1318,
+          "paginas": 1319,
           "questoes": 2849
         },
         "area": "administrativo"
@@ -5674,9 +5674,9 @@
       "currency": "brl",
       "priceCents": 4690,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_ARQUIVOLOGIA_2027",
-      "description": "Material de estudo para o arquivista que quer a vaga de Arquivologia (cargo 4) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7 e o Edital nº 5 (que exige registro no MTE). São 1.099 páginas em PDF e 2.322 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: teoria arquivística, gestão de documentos e legislação (Lei nº 8.159/1991, Conarq, Sinar e Siga, Decreto nº 12.939/2026, digitalização, assinaturas eletrônicas e as normas da Câmara: Ato da Mesa nº 62/1985, SIARQ-CD e Resolução nº 29/1993); tratamento, descrição, preservação digital (OAIS, PREMIS, RDC-Arq e Hipátia), memória e patrimônio; Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de parecer técnico, projeto de gestão de documentos, plano de preservação digital e nota sobre acesso; a lei seca reúne 23 normas em texto vigente; o audiobook tem 10 capítulos e um resumo.",
+      "description": "Material de estudo para o arquivista que quer a vaga de Arquivologia (cargo 4) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7 e o Edital nº 5 (que exige registro no MTE). São 1.100 páginas em PDF e 2.322 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: teoria arquivística, gestão de documentos e legislação (Lei nº 8.159/1991, Conarq, Sinar e Siga, Decreto nº 12.939/2026, digitalização, assinaturas eletrônicas e as normas da Câmara: Ato da Mesa nº 62/1985, SIARQ-CD e Resolução nº 29/1993); tratamento, descrição, preservação digital (OAIS, PREMIS, RDC-Arq e Hipátia), memória e patrimônio; Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de parecer técnico, projeto de gestão de documentos, plano de preservação digital e nota sobre acesso; a lei seca reúne 23 normas em texto vigente; o audiobook tem 10 capítulos e um resumo.",
       "proofPoints": [
-        "1.099 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 4 – Arquivologia",
+        "1.100 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 4 – Arquivologia",
         "2.322 itens comentados no padrão Certo ou Errado do Cebraspe",
         "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
         "Teoria arquivística, ciclo vital, classificação, avaliação, tabela de temporalidade e eliminação",
@@ -5772,7 +5772,7 @@
       "faqExtra": [
         {
           "q": "Qual o preço da apostila de Arquivologia da Câmara dos Deputados?",
-          "a": "R$ 46,90, pago uma vez só. Você recebe o PDF de 1.099 páginas com 2.322 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 10 capítulos com resumo."
+          "a": "R$ 46,90, pago uma vez só. Você recebe o PDF de 1.100 páginas com 2.322 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 10 capítulos com resumo."
         },
         {
           "q": "O que cai na prova de Arquivologia da Câmara dos Deputados?",
@@ -5802,7 +5802,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "1.099 páginas: P1, P2 e discursiva"
+            "detalhe": "1.100 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -5827,7 +5827,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Arquivologia + registro profissional no MTE",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 1099,
+          "paginas": 1100,
           "questoes": 2322
         },
         "area": "administrativo"
@@ -6772,9 +6772,9 @@
       "currency": "brl",
       "priceCents": 5290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_BIBLIOTECONOMIA_2027",
-      "description": "Material de estudo para o bibliotecário que quer a vaga de Biblioteconomia (cargo 5) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 1.070 páginas em PDF e 2.288 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: Biblioteconomia – fundamentos, organização e representação da informação (IFLA LRM, RDA, MARC 21, BIBFRAME, CDD, CDU, tesauros e SKOS, desenvolvimento de coleções, direito autoral e normas da ABNT); sistemas, serviços e métricas (Koha e FOLIO, descoberta, Z39.50, SRU e OAI-PMH, repositórios com DSpace, OAIS e PREMIS, LexML e fontes legislativas, serviço de referência, DSI, bibliometria, Lotka, Bradford, Zipf, índice h e altmetria); Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de política de coleções, parecer sobre base de dados, projeto de repositório e relatório de pesquisa; a lei seca reúne 17 normas em texto vigente, com as Leis nº 4.084/1962 e nº 9.674/1998 da profissão; o audiobook tem 10 capítulos e um resumo.",
+      "description": "Material de estudo para o bibliotecário que quer a vaga de Biblioteconomia (cargo 5) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 1.071 páginas em PDF e 2.288 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: Biblioteconomia – fundamentos, organização e representação da informação (IFLA LRM, RDA, MARC 21, BIBFRAME, CDD, CDU, tesauros e SKOS, desenvolvimento de coleções, direito autoral e normas da ABNT); sistemas, serviços e métricas (Koha e FOLIO, descoberta, Z39.50, SRU e OAI-PMH, repositórios com DSpace, OAIS e PREMIS, LexML e fontes legislativas, serviço de referência, DSI, bibliometria, Lotka, Bradford, Zipf, índice h e altmetria); Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de política de coleções, parecer sobre base de dados, projeto de repositório e relatório de pesquisa; a lei seca reúne 17 normas em texto vigente, com as Leis nº 4.084/1962 e nº 9.674/1998 da profissão; o audiobook tem 10 capítulos e um resumo.",
       "proofPoints": [
-        "1.070 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 5 – Biblioteconomia",
+        "1.071 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 5 – Biblioteconomia",
         "2.288 itens comentados no padrão Certo ou Errado do Cebraspe",
         "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
         "Representação descritiva: IFLA LRM, RDA, AACR2, MARC 21, BIBFRAME e identificadores",
@@ -6871,7 +6871,7 @@
       "faqExtra": [
         {
           "q": "Qual o preço da apostila de Biblioteconomia da Câmara dos Deputados?",
-          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.070 páginas com 2.288 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 17 normas e o audiobook em 10 capítulos com resumo."
+          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.071 páginas com 2.288 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 17 normas e o audiobook em 10 capítulos com resumo."
         },
         {
           "q": "O que cai na prova de Biblioteconomia da Câmara dos Deputados?",
@@ -6901,7 +6901,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "1.070 páginas: P1, P2 e discursiva"
+            "detalhe": "1.071 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -6926,7 +6926,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Biblioteconomia + registro no CRB",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 1070,
+          "paginas": 1071,
           "questoes": 2288
         },
         "area": "administrativo"
