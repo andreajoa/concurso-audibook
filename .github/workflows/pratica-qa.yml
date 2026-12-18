@@ -1,4 +1,4 @@
-name: Conferir publicação do índice e das três apostilas
+name: Conferir sitemap e informar páginas atualizadas ao Bing
 on:
   push:
     branches: ['codex/validacao-pratica-1812']
@@ -7,45 +7,35 @@ permissions:
 jobs:
   conferir:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 5
     steps:
-      - name: Conferir conteúdo público no domínio de produção
+      - name: Conferir sitemap e enviar ao IndexNow
         run: |
           python3 - <<'PY'
-          import urllib.request as http,urllib.parse as parse,concurrent.futures as cf,hashlib,json,time,html,collections
-          origin="https://www.concursotrilhaaprova.online"
-          def fetch(url,typ):
-           assert url.startswith(origin+'/')
-           for i in range(3):
-            try:
-             with http.urlopen(http.Request(url,headers={'User-Agent':'TrilhaAprova-Verificacao/1.0'}),timeout=12) as r:
-              assert r.geturl()==url and r.status==200 and r.headers.get_content_type()==typ,(url,r.geturl(),r.status,r.headers.get_content_type())
-              return r.read().decode()
-            except Exception:
-             if i==2:raise
-             time.sleep(2)
-          idx=json.loads(fetch(origin+'/consulta-apostilas.json','application/json'))
-          assert len(idx)==len(set(x['url'] for x in idx))==144
-          assert sum(len(x['capitulos']) for x in idx)==1181
-          assert sum(len(x['perguntas']) for x in idx)==6
-          assert {x['url'].split('/')[-1] for x in idx if x['perguntas']}=={'portugues-completo-concursos','informatica-para-concursos','pm-sp-aluno-soldado-2027'}
-          print('Índice de produção conferido, 144 apostilas, 1181 capítulos e 6 perguntas.')
-          assert '/consulta-apostilas.json' in fetch(origin+'/llms.txt','text/plain')
-          def test_md(x):
-           try:
-            s=fetch(x['markdown'],'text/markdown')
-            assert x['url'] in s
-            if x['perguntas']:
-             page=html.unescape(fetch(x['url'],'text/html'))
-             slug=x['url'].split('/')[-1]
-             assert '/comprar?produto='+slug in page and 'amostras/'+slug+'.pdf' in page
-             for q in x['perguntas']:assert q in page and q in s
-             if slug.startswith('informatica'):
-              for formula in ['=A2*$B$1','=A3*$B$1']:
-               assert '`'+formula+'`' in s and '<code>'+formula+'</code>' in page
-            return 'OK'
-           except Exception as e:return (x['url'],str(e)[:200])
-          with cf.ThreadPoolExecutor(4) as pool:results=list(pool.map(test_md,idx))
-          print('OK',results.count('OK'),'erros',[r for r in results if r!='OK'][:3])
-          assert results.count('OK')==144
+          import json, urllib.request as http, xml.etree.ElementTree as ET, re, urllib.parse as p
+          base = "https://www.concursotrilhaaprova.online/"
+          pages = ["https://www.concursotrilhaaprova.online/apostilas/portugues-completo-concursos","https://www.concursotrilhaaprova.online/apostilas/informatica-para-concursos","https://www.concursotrilhaaprova.online/apostilas/pm-sp-aluno-soldado-2027"]
+          def get(u):
+              with http.urlopen(u,timeout=25) as r:
+                  assert r.status==200 and r.geturl()==u
+                  assert 'noindex' not in r.headers.get('X-Robots-Tag','').lower()
+                  return r.read().decode('utf-8-sig')
+          assert base+'sitemap.xml' in get(base+'robots.txt')
+          root=ET.fromstring(get(base+'sitemap.xml'))
+          rows=[(u.findtext('{*}loc'),u.findtext('{*}lastmod')) for u in root.findall('{*}url')]
+          assert len(rows)==len(dict(rows))==425 and all(url.startswith(base) for url,_ in rows)
+          print('Sitemap e robots OK',len(rows))
+          for u in pages:
+              assert dict(rows)[u]=='2026-12-18'
+              h=get(u)
+              assert '<link rel="canonical" href="'+u+'"' in h and not re.search(r'<meta[^>]*noindex',h,re.I)
+              print('Canônica pública',u,dict(rows)[u])
+          keyurl=base+'a7f3c19d84b24e6ab05c7d1e93f6428b.txt'
+          key=get(keyurl).strip()
+          assert keyurl==base+key+'.txt' and re.fullmatch('[0-9a-f]{32}',key)
+          body=dict(host=p.urlsplit(base).hostname,key=key,keyLocation=keyurl,urlList=pages)
+          r=http.Request('https://www.bing.com/indexnow',data=json.dumps(body).encode(),headers={'Content-Type':'application/json; charset=utf-8'})
+          with http.urlopen(r,timeout=30) as result:
+              print('IndexNow Bing HTTP',result.status,'URLs',len(pages))
+              assert result.status in (200,202)
           PY
