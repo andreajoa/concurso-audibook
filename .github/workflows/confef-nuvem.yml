@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 901794109
-  SRC_SIZE: 10956100
-  RODADA: 2
+  SRC_ASSET: 901810953
+  SRC_SIZE: 10956410
+  RODADA: 3
 jobs:
   montar:
     runs-on: ubuntu-latest
@@ -37,6 +37,7 @@ jobs:
           D="$B/CONFEF Assistente Administrativo 2027"; mkdir -p "$GITHUB_WORKSPACE/out"
           python -I "$B/_Operação/normalizar_texto.py" "$D" | tail -3
           (cd "$D" && python -I montar.py | tail -1)
+          (cd "$D/publicacao" && python -I gerar_textos.py | tail -1)
           for g in auditar_conteudo auditar_leitura conferir_alternativas conferir_lei_seca rotulo_colado; do
             echo "== $g"; python -I "$B/_Operação/$g.py" "$D" > "$GITHUB_WORKSPACE/out/$g.log" 2>&1; echo "saida=$?"; tail -25 "$GITHUB_WORKSPACE/out/$g.log"
           done
