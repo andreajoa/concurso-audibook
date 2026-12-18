@@ -265,6 +265,7 @@
   "produtos": [
    "agente-de-portaria-ibam-santos-2026",
    "inspetor-de-alunos-ibam-santos-2026",
+   "secretario-de-unidade-escolar-ibam-santos-2026",
    "redacao-nivel-fundamental-2026"
   ],
   "resumo": "Concurso para cargos de nível fundamental e médio. As provas objetivas ocorreram em 11/10/2026 e a banca IBAM já publicou o resultado. O certame continua em andamento nas etapas posteriores à prova.",
@@ -903,7 +904,7 @@
   "taxaInscricao": null,
   "sourceUrl": "https://www.ibamsp-concursos.org.br/informacoes/204/",
   "editalUrl": "https://anexos-r2.selecao.net.br/uploads/810/concursos/204/anexos/3d35a29b-63ba-43f8-b47a-5b8fc568ed99.pdf",
-  "produtos": [],
+  "produtos": ["matao-sp-assistente-administrativo-2026"],
   "resumo": "Concurso municipal com 44 vagas no quadro da banca, incluindo 10 vagas de Agente de Gestão Pública — Assistente Administrativo (ensino médio, R$ 2.588,00, taxa R$ 76,50). Inscrições até 29/10/2026; prova objetiva prevista para 06/12/2026, sujeita a confirmação pelo IBAM.",
   "capturedAt": "2026-10-21"
  },
