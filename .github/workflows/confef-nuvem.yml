@@ -1,0 +1,55 @@
+name: CONFEF Assistente - montagem, portões e roteiros do áudio na nuvem
+on:
+  push:
+    branches: [claude/confef-nuvem]
+    paths: ['.github/workflows/confef-nuvem.yml']
+permissions:
+  contents: write
+concurrency:
+  group: confef-nuvem
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  SRC_ASSET: 901794109
+  SRC_SIZE: 10956100
+  RODADA: 1
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - name: Baixar pacote de texto
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$SRC_ASSET > src.zip
+          test "$(stat -c%s src.zip)" -eq $SRC_SIZE
+          B="$HOME/Documents/TRILHA_APROVA/3_PASTAS_DE_TRABALHO"; mkdir -p "$B" && unzip -q src.zip -d "$B"
+          echo "B=$B" >> $GITHUB_ENV
+      - name: Montar teoria, lei seca, itens, seleção e módulos com questões
+        run: |
+          cd "$B/CONFEF Assistente Administrativo 2027"
+          for s in montar_teoria gerar_lei gerar_anexo escrever_h selecionar montar; do echo "== $s"; python -I $s.py | tail -4; done
+          python -I validar.py | tail -2
+      - name: Portões de qualidade
+        run: |
+          D="$B/CONFEF Assistente Administrativo 2027"; mkdir -p "$GITHUB_WORKSPACE/out"
+          python -I "$B/_Operação/normalizar_texto.py" "$D" | tail -3
+          (cd "$D" && python -I montar.py | tail -1)
+          for g in auditar_conteudo auditar_leitura conferir_alternativas conferir_lei_seca rotulo_colado; do
+            echo "== $g"; python -I "$B/_Operação/$g.py" "$D" > "$GITHUB_WORKSPACE/out/$g.log" 2>&1; echo "saida=$?"; tail -25 "$GITHUB_WORKSPACE/out/$g.log"
+          done
+          (cd "$D" && python -I validar.py > "$GITHUB_WORKSPACE/out/validar.log" 2>&1; echo "validar saida=$?"; tail -2 "$GITHUB_WORKSPACE/out/validar.log")
+      - name: Roteiros do audiobook
+        run: |
+          cd "$B/CONFEF Assistente Administrativo 2027/publicacao" && python -I gerar_textos.py
+      - name: Devolver resultado ao rascunho
+        if: always()
+        run: |
+          D="$B/CONFEF Assistente Administrativo 2027"
+          cp -R "$GITHUB_WORKSPACE/out" "$D/_portoes"
+          (cd "$B" && zip -qr "$GITHUB_WORKSPACE/res.zip" "CONFEF Assistente Administrativo 2027" -x "*/v1/fonts/*")
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=confef_res_$RODADA.zip" -H 'Content-Type: application/zip' --input "$GITHUB_WORKSPACE/res.zip" -q '.id,.size'
+      - name: Reprovar se algum portão falhou
+        run: |
+          cd out; ! grep -l "^FAIL\|Traceback" *.log || { grep -h "^FAIL\|Traceback" *.log | head -20; exit 1; }
