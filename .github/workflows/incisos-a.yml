@@ -1,81 +1,33 @@
-name: Correção 18/12 (3ª) - lei seca com inciso acrescido (III-A, V-A) colado no anterior + leitura de "2 × P × R" - PDFs e 2 faixas na nuvem
+name: Diagnóstico 18/12 - palavras que mudaram entre o PDF à venda e o novo
 on:
   push:
     branches: [claude/incisos-a]
     paths: ['.github/workflows/incisos-a.yml']
 permissions:
-  contents: write
-concurrency:
-  group: incisos-a
-  cancel-in-progress: false
+  contents: read
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
-  pdf:
+  diff:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
     strategy:
       fail-fast: false
-      max-parallel: 8
       matrix:
-        include:
-          - { slug: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, asset: 899212515, size: 2306347 }
-          - { slug: camara-dos-deputados-analista-legislativo-jornalismo-2027, asset: 899212891, size: 2279040 }
-          - { slug: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, asset: 899213107, size: 2180504 }
-    env:
-      KEY: ${{ matrix.slug }}/docs/apostila-${{ matrix.slug }}.pdf
+        s: [arquivologia, biblioteconomia, jornalismo, divulgacao-institucional]
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: python -m pip install -q pymupdf boto3
-      - name: Baixar pacote
-        run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
-          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
-      - name: Montar PDF (Chrome headless) e conferir páginas vazias
-        run: |
-          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || python - <<'PY'
-          import fitz
-          d = fitz.open('apostila.pdf'); v = [i + 1 for i, p in enumerate(d) if len(p.get_text().split()) < 40]
-          print('só a última página curta é aceita:', v, len(d)); assert v == [len(d)]
-          PY
-      - name: Conferir o PDF novo contra o PDF à venda (incisos separados, mesmas palavras)
-        run: |
+      - run: python -m pip install -q pymupdf
+      - run: |
+          for t in antes depois; do id=$(gh api repos/${{ github.repository }}/releases/474828736/assets --paginate -q ".[]|select(.name==\"incA_camara-dos-deputados-analista-legislativo-${{ matrix.s }}-2027_$t.pdf\")|.id" | tail -1); gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$id > $t.pdf; done
           python - <<'PY'
-          import os, re, fitz, collections, boto3
-          d = fitz.open('v1/apostila.pdf'); n = len(d)
-          t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
-          col = [l for p in d for l in p.get_text().splitlines() if re.search(r'[.;:] [IVXLC]{1,7}-[A-Z] [-–] ', l) and 'parecer; IX-A - na votação' not in l]  # item C/E que cita o art. 57, IX e IX-A, do RICD
-          assert not col, ('inciso acrescido ainda colado na mesma linha', col[:3])
-          assert not re.search(r'(?:^|[\s;:])I -; ?II -', t), 'rótulo vazio'
-          c = collections.Counter()
-          for p in d:
-              for b in p.get_text('dict')['blocks']:
-                  for l in b.get('lines', []):
-                      for s in l['spans']: c[round(s['size'], 1)] += len(s['text'])
-          corpo = c.most_common(1)[0][0]; assert corpo >= 10.5, 'letra pequena demais'
-          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
-                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          s3.download_file('apostila', os.environ['KEY'], 'live.pdf'); v = fitz.open('live.pdf')
-          tv = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in v))
-          pv, pn = len(tv.split()), len(t.split())
-          print(f'PAGINAS {n} (à venda {len(v)}) | PALAVRAS {pn} (à venda {pv}, {100 * (pn - pv) / pv:+.3f}%) | LETRA_CORPO {corpo}', flush=True)
-          assert abs(n - len(v)) <= 2, 'páginas mudaram demais'
-          assert abs(pn - pv) / pv < 0.003, 'mudança de tamanho grande demais: conferir antes de publicar'
-          PY
-      - name: Guardar o PDF à venda (volta) e o novo no rascunho
-        run: |
-          for f in live:antes new:depois; do src=${f%%:*}; tag=${f#*:}; p=$([ $src = live ] && echo live.pdf || echo v1/apostila.pdf)
-            gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=incA_${{ matrix.slug }}_$tag.pdf" -H 'Content-Type: application/pdf' --input $p -q .id; done
-      - name: Enviar PDF ao R2 (privado)
-        run: |
-          python - <<'PY'
-          import boto3, os
-          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
-                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          key = os.environ['KEY']
-          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
-          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          import fitz, difflib, re
+          a=[w for p in fitz.open("antes.pdf") for w in p.get_text().split()]
+          b=[w for p in fitz.open("depois.pdf") for w in p.get_text().split()]
+          sm=difflib.SequenceMatcher(None,a,b,autojunk=False)
+          for op,i1,i2,j1,j2 in sm.get_opcodes():
+              if op=="equal": continue
+              x=" ".join(a[i1:i2]); y=" ".join(b[j1:j2])
+              if re.fullmatch(r"[\d\s]*", x+y): continue
+              print("DIF", op, "|", " ".join(a[max(0,i1-8):i1])[-90:], "[[", x[:300], "=>", y[:300], "]]", flush=True)
           PY
