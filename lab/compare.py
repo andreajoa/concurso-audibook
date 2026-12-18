@@ -36,7 +36,7 @@ for k in mud:
         if a[c] != b[c]: diffs[c].append(k)
 for c, v in diffs.items():
     print(f"  DIFERENCA[{c}] {len(v)}: {v[:8]}")
-    if c in ("title", "h1", "canonical", "robots", "compra", "offers"):
+    if c in ("title", "h1", "canonical", "robots", "compra", "offers", "precos"):
         for k in v[:3]:
             a, b = campos(open(fa[k], encoding="utf-8").read()), campos(open(fb[k], encoding="utf-8").read()); print(f"     {k}: {str(a[c])[:160]} => {str(b[c])[:160]}")
 if not diffs: print("  sem diferencas em title/h1/canonica/robots/compra/atributos/precos/ofertas/scripts")
