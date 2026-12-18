@@ -3,23 +3,23 @@ on: push
 permissions:
   contents: write
 jobs:
-  texto:
+  fontes:
     runs-on: ubuntu-latest
     steps:
-      - run: pip install -q pymupdf
-      - name: Baixar e extrair edital e cronograma
+      - name: Baixar fontes oficiais
         run: |
-          curl -sSfL -o edital.pdf "https://anexos-r2.selecao.net.br/uploads/861/concursos/3077/anexos/72ad5cae-9f3d-41c2-a131-8f28954a1f10.pdf"
-          curl -sSfL -o crono.pdf "https://anexos-r2.selecao.net.br/uploads/861/concursos/3077/anexos/384f81a3-8256-494b-b684-13a5124fcbd1.pdf"
-          python -c "
-          import fitz
-          for f in ('edital','crono'):
-              d=fitz.open(f+'.pdf'); open(f+'_confef.txt','w').write('\n'.join(f'=== PAG {i+1} ===\n'+p.get_text() for i,p in enumerate(d))); print(f,len(d))
-          "
-      - name: Enviar ao release
+          mkdir -p out; UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
+          g(){ curl -sSL -A "$UA" --max-redirs 20 -c cj -b cj -o "out/$1" -w "$1 %{http_code} %{size_download} %{url_effective}\n" "$2" || echo "$1 FALHOU"; }
+          g l9696.htm "https://www.planalto.gov.br/ccivil_03/leis/l9696.htm"
+          g l14386.htm "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14386.htm"
+          g confef_res.htm "https://www.confef.org.br/confef/resolucoes/"
+          g confef_leg.htm "https://www.confef.org.br/confef/legislacao/"
+          g confef_home.htm "https://www.confef.org.br/"
+          g confef_448.htm "https://www.confef.org.br/confef/resolucoes/522"
+          grep -o -i 'href="[^"]*\(448\|547\|regimento\)[^"]*"' out/confef_*.htm | sort -u | head -40 || true
+          grep -o -i 'href="[^"]*resolu[^"]*"' out/confef_*.htm | sort -u | head -60 || true
+      - name: Enviar
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for f in edital_confef.txt crono_confef.txt; do
-            gh api -X POST -H "Content-Type: text/plain" "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=$f" --input "$f" >/dev/null && echo "UP $f"
-          done
+          for f in out/*; do n="confef_fonte_$(basename $f)"; [ -s "$f" ] && gh api -X POST -H "Content-Type: application/octet-stream" "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=$n" --input "$f" >/dev/null && echo "UP $n"; done
