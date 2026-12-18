@@ -1,4 +1,4 @@
-name: Correção 18/12 - lei seca com inciso acrescido (III-A, V-A) colado no anterior + leitura de "2 × P × R" - PDFs e 2 faixas na nuvem
+name: Correção 18/12 (2ª) - lei seca com inciso acrescido (III-A, V-A) colado no anterior + leitura de "2 × P × R" - PDFs e 2 faixas na nuvem
 on:
   push:
     branches: [claude/incisos-a]
@@ -52,7 +52,8 @@ jobs:
           import os, re, fitz, collections, boto3
           d = fitz.open('v1/apostila.pdf'); n = len(d)
           t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
-          assert not re.search(r'[.;:] [IVXLC]{1,7}-[A-Z] [-–] ', t), 'inciso acrescido ainda colado'
+          col = [l for p in d for l in p.get_text().splitlines() if re.search(r'[.;:] [IVXLC]{1,7}-[A-Z] [-–] ', l)]
+          assert not col, ('inciso acrescido ainda colado na mesma linha', col[:3])
           assert not re.search(r'(?:^|[\s;:])I -; ?II -', t), 'rótulo vazio'
           c = collections.Counter()
           for p in d:
@@ -82,82 +83,4 @@ jobs:
           key = os.environ['KEY']
           s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
           h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
-          PY
-  tts:
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    strategy:
-      fail-fast: false
-      max-parallel: 12
-      matrix:
-        include:
-          - {SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: 06-sistemas-dados-e-recuperacao, palavras: 5791}
-          - {SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 06-sistemas-dados-e-recuperacao, palavras: 5824}
-    env:
-      N: ${{ matrix.nome }}
-      PALAVRAS: ${{ matrix.palavras }}
-      SLUG: ${{ matrix.SLUG }}
-    steps:
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
-      - run: |
-          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
-          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
-          python -m pip install -q piper-tts==1.4.2 boto3
-      - name: Voz aprovada e roteiro
-        run: |
-          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
-          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx "$B/pt_BR-faber-medium.onnx"
-          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
-          python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
-          sha256sum v.onnx
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/899213587 > t1.zip
-          test "$(stat -c%s t1.zip)" -eq 32231 && unzip -q t1.zip
-          cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
-          python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
-      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
-        run: |
-          python - <<'PY'
-          import re, os
-          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
-          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
-          blocos, cur = [], []
-          for x in s:
-              cur.append(x)
-              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
-          if cur: blocos.append(' '.join(cur))
-          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
-          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
-          PY
-          cat > s.py <<'PY'
-          import sys, wave, re
-          from piper import PiperVoice
-          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
-          partes = []
-          for f in re.split(r'(?<=[.!?])\s+', t):
-              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
-              elif f.strip(): partes.append((f, 0.2))
-          w = None
-          for txt, pausa in partes:
-              for c in v.synthesize(txt):
-                  if w is None:
-                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
-                  w.writeframes(c.audio_int16_bytes)
-              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
-          w.close()
-          PY
-          for f in b/*.txt; do i=$(basename $f .txt); timeout 900 python s.py $f b/$i.wav || { echo "FALHOU $i: $(head -c 400 $f)"; exit 1; }; done
-          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
-          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
-          ffmpeg -v error -xerror -i $N.mp3 -f null -
-          python - <<'PY'
-          import subprocess, os, boto3
-          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
-          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
-          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
-          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
-          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
-                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
-          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
           PY
