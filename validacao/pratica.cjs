@@ -1,0 +1,49 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const base='http://127.0.0.1:4173';
+const slugs=['portugues-completo-concursos','informatica-para-concursos'];
+(async()=>{
+ const browser=await chromium.launch();
+ try {
+ for(const width of [320,390,1366]){
+ for(const js of [true,false]){
+ for (const slug of slugs){
+  const pag=await browser.newPage({viewport:{width,height:900},javaScriptEnabled:js});
+  const errors=[];
+  pag.on('pageerror',e=>errors.push(e.message));
+  await pag.route('**/*',route=>route.request().url().startsWith(base+'/') && route.request().method()==='GET'?route.continue():route.abort());
+  const resp=await pag.goto(base+'/apostilas/'+slug,{waitUntil:'domcontentloaded'});
+  assert.equal(resp.status(),200);
+  const section=pag.locator('.combo-pratica');
+  await section.waitFor({state:'visible'});
+  const list=section.locator('details');
+  assert.equal(await list.count(),3);
+  assert.ok(await pag.locator('a[href^="/comprar?produto='+slug+'"]').count()>0);
+  const sample=pag.locator('.combo-sample-pdf');
+  assert.ok(await sample.isVisible());
+  assert.ok((await sample.getAttribute('href')).startsWith('/amostras/'+slug+'.pdf'));
+  for(let i=0;i<3;i++){
+   const answer=list.nth(i).locator('p');
+   const trigger=list.nth(i).locator('summary');
+   assert.ok(!(await answer.isVisible()));
+   await trigger.focus();
+   await pag.keyboard.press('Enter');
+   assert.ok(await answer.isVisible());
+   assert.ok((await answer.innerText()).length>45);
+   assert.ok(await pag.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1));
+   await pag.keyboard.press('Space');
+   assert.ok(!(await answer.isVisible()));
+  }
+  if(js){
+   await section.locator('details').first().locator('summary').click();
+   await section.screenshot({path:'out/'+slug+'-'+width+'.png',timeout:10000});
+  }
+  assert.deepEqual(errors,[]);
+  console.log('OK',slug,width,js);
+  await pag.close();
+ }
+ }
+ }
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});

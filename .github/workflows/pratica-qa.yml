@@ -1,0 +1,52 @@
+name: Validação de exercícios
+on:
+  push:
+    branches: ['codex/validacao-pratica-1812']
+permissions:
+  contents: read
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gerar e testar
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          npm ci --no-audit --no-fund
+          node scripts/build-seo.cjs > /tmp/build-log.txt
+          npm test > /tmp/test-log.txt || { grep -A12 '^not ok' /tmp/test-log.txt | head -60; exit 1; }
+          grep -E '^# (pass|fail|skipped)' /tmp/test-log.txt
+          npm run verify
+          npm run verify:seo
+          npm run verify:scrollcraft
+          git diff --name-only -- public | tee out/changes.txt | head -60
+          python3 - <<'PY'
+          import pathlib,zipfile
+          with zipfile.ZipFile('out/generated.zip','w') as z:
+              for p in pathlib.Path('out/changes.txt').read_text().splitlines():
+                  if p.endswith(('.html','.md','.xml','.txt','.json')) and pathlib.Path(p).is_file():
+                      z.write(p)
+          PY
+      - name: Verificar HTML e navegação por teclado
+        run: |
+          set -euo pipefail
+          node scripts/preview.cjs 4173 >/tmp/preview.log 2>&1 &
+          for i in $(seq 1 25); do curl -sf -o /dev/null http://127.0.0.1:4173/ && break; sleep 1; done
+          BASE=http://127.0.0.1:4173 python3 validacao/crawl.py . out/crawl.json >out/crawl.txt
+          grep -E '^\[|robots status' out/crawl.txt | head -20
+          npm install --prefix /tmp/check --no-audit --no-fund playwright@1.56.1
+          /tmp/check/node_modules/.bin/playwright install chromium >/tmp/playwright.log
+          NODE_PATH=/tmp/check/node_modules node validacao/pratica.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          path: out/
+          name: pratica
+          retention-days: 3
