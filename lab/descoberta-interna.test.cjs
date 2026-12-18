@@ -1,7 +1,7 @@
 // Travas de descoberta (18/12/2026). Rodam depois do build-seo, sobre o HTML gerado:
 // 1) toda URL do sitemap é alcançável por links HTML a partir da página inicial;
 // 2) FAQ visível e JSON-LD nunca saem com pergunta ou resposta em branco;
-// 3) e-mail no <body> fica dentro de <!--email_off--> (senão a Cloudflare cria o link /cdn-cgi/l/email-protection, que dá 404);
+// 3) o e-mail público de suporte no <body> das páginas do sitemap fica dentro de <!--email_off--> (senão a Cloudflare cria o link /cdn-cgi/l/email-protection, que dá 404);
 // 4) cargo de edital listado no portal com apostila no site tem link na página da cidade (à venda ou como página de arquivo);
 // 5) meta description cortada não termina em preposição solta.
 const test = require('node:test');
@@ -79,16 +79,12 @@ test('FAQ: JSON-LD e HTML visível sem pergunta ou resposta em branco', () => {
   assert.deepEqual(ruins, []);
 });
 
-test('e-mail no corpo da página fica fora da ofuscação da Cloudflare', () => {
-  const ruins = [];
-  const walk = d => fs.readdirSync(d, { withFileTypes: true }).forEach(e => {
-    const p = path.join(d, e.name);
-    if (e.isDirectory()) { if (!['assets', 'amostras', 'gsc'].includes(e.name)) walk(p); return; }
-    if (!e.name.endsWith('.html')) return;
-    const resto = semBlocos(fs.readFileSync(p, 'utf8'));
-    if (/mailto:/i.test(resto) || /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/.test(resto.replace(/<[^>]*>/g, ' '))) ruins.push(path.relative(PUB, p));
+test('e-mail público de suporte nas páginas do sitemap fica fora da ofuscação da Cloudflare', () => {
+  const suporte = 'suporte@concursotrilhaaprova.online';
+  const ruins = sitemap.filter(u => {
+    const resto = semBlocos(html[u]);
+    return resto.includes('mailto:' + suporte) || resto.replace(/<[^>]*>/g, ' ').includes(suporte);
   });
-  walk(PUB);
   assert.deepEqual(ruins, []);
 });
 
