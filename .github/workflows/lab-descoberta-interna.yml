@@ -1,0 +1,26 @@
+name: Lab descoberta interna
+on:
+  push:
+    branches: [claude/lab-descoberta-interna]
+    paths: ['lab/**']
+permissions:
+  contents: write
+concurrency: { group: lab-descoberta-interna, cancel-in-progress: true }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: lab-src }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: bash lab-src/lab/run.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: out, path: out/, if-no-files-found: ignore, retention-days: 3 }
