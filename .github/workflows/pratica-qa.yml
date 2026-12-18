@@ -20,6 +20,9 @@ jobs:
           set -euo pipefail
           mkdir -p out
           npm ci --no-audit --no-fund
+          node scripts/preview.cjs 4175 >/tmp/antes.log 2>&1 &
+          for i in $(seq 1 25); do curl -sf -o /dev/null http://127.0.0.1:4175/ && break; sleep 1; done
+          BASE=http://127.0.0.1:4175 python3 validacao/crawl.py . out/antes.json >out/antes.txt
           node scripts/build-seo.cjs > /tmp/build-log.txt
           npm test > /tmp/test-log.txt || { grep -A12 '^not ok' /tmp/test-log.txt | head -60; exit 1; }
           grep -E '^# (pass|fail|skipped)' /tmp/test-log.txt
@@ -57,6 +60,10 @@ jobs:
                   assert q in text and q in html.unescape(page)
               for url in d['amostras']:
                   assert pathlib.Path('public'+parse.urlsplit(url).path).is_file()
+          md=read('/apostilas/informatica-para-concursos.md','text/markdown')
+          for formula in ['=A2*$B$1','=A3*$B$1']:
+              assert '`'+formula+'`' in md
+              assert '<code>'+formula+'</code>' in read('/apostilas/informatica-para-concursos','text/html')
           print('Verificados',len(data),'registros e espelhos',sum(len(d['amostras']) for d in data),'amostras',sum(len(d['perguntas']) for d in data),'perguntas')
           PY
           node scripts/preview.cjs 4173 >/tmp/preview.log 2>&1 &

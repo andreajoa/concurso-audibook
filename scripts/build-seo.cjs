@@ -443,8 +443,9 @@ const cityLinks = cities
 const keyFactsHtml = facts => !facts || !facts.length ? '' :
   `<dl class="key-facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`;
 
+const formatFormula = (text, wrap) => text.replace(/=[A-Z]+[0-9]+\*\$[A-Z]+\$[0-9]+|\$[A-Z]+\$[0-9]+/g, wrap);
 const faqHtml = faq => !faq || !faq.length ? '' :
-  `<section class="faq-block"><h2>Perguntas frequentes</h2>${faq.map((f, i) => `<details class="faq-item"${i === 0 ? ' open' : ''}><summary><h3>${esc(f.q)}</h3></summary><p>${esc(f.a)}</p></details>`).join('')}</section>`;
+  `<section class="faq-block"><h2>Perguntas frequentes</h2>${faq.map((f, i) => `<details class="faq-item"${i === 0 ? ' open' : ''}><summary><h3>${esc(f.q)}</h3></summary><p>${f.formulas ? formatFormula(esc(f.a), value => '<code>' + value + '</code>') : esc(f.a)}</p></details>`).join('')}</section>`;
 
 const crumbsHtml = trail => `<nav class="crumbs" aria-label="Trilha de navegação">${
   trail.map((t, i) => i === trail.length - 1
@@ -978,7 +979,7 @@ for (const p of products) {
     `${fit} Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.`,
     '',
     '## Perguntas frequentes',
-    ...faq.flatMap(f => [`### ${f.q}`, f.a, ''])
+    ...faq.flatMap(f => [`### ${f.q}`, f.formulas ? formatFormula(f.a, value => '`' + value + '`') : f.a, ''])
   ].join('\n'));
 
   renderPage({
