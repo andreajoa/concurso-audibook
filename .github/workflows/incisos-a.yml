@@ -1,4 +1,4 @@
-name: Correção 18/12 (2ª) - lei seca com inciso acrescido (III-A, V-A) colado no anterior + leitura de "2 × P × R" - PDFs e 2 faixas na nuvem
+name: Correção 18/12 (3ª) - lei seca com inciso acrescido (III-A, V-A) colado no anterior + leitura de "2 × P × R" - PDFs e 2 faixas na nuvem
 on:
   push:
     branches: [claude/incisos-a]
@@ -21,14 +21,9 @@ jobs:
       max-parallel: 8
       matrix:
         include:
-          - { slug: camara-dos-deputados-analista-legislativo-arquivologia-2027, asset: 899212074, size: 2148514 }
-          - { slug: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, asset: 899212282, size: 2134872 }
           - { slug: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, asset: 899212515, size: 2306347 }
-          - { slug: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, asset: 899212700, size: 2083121 }
           - { slug: camara-dos-deputados-analista-legislativo-jornalismo-2027, asset: 899212891, size: 2279040 }
           - { slug: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, asset: 899213107, size: 2180504 }
-          - { slug: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, asset: 899213279, size: 2310820 }
-          - { slug: camara-dos-deputados-analista-legislativo-museologo-2027, asset: 899213510, size: 2122004 }
     env:
       KEY: ${{ matrix.slug }}/docs/apostila-${{ matrix.slug }}.pdf
     steps:
@@ -52,7 +47,7 @@ jobs:
           import os, re, fitz, collections, boto3
           d = fitz.open('v1/apostila.pdf'); n = len(d)
           t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
-          col = [l for p in d for l in p.get_text().splitlines() if re.search(r'[.;:] [IVXLC]{1,7}-[A-Z] [-–] ', l)]
+          col = [l for p in d for l in p.get_text().splitlines() if re.search(r'[.;:] [IVXLC]{1,7}-[A-Z] [-–] ', l) and 'parecer; IX-A - na votação' not in l]  # item C/E que cita o art. 57, IX e IX-A, do RICD
           assert not col, ('inciso acrescido ainda colado na mesma linha', col[:3])
           assert not re.search(r'(?:^|[\s;:])I -; ?II -', t), 'rótulo vazio'
           c = collections.Counter()
