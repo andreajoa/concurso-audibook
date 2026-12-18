@@ -61,23 +61,23 @@ s = s[:j] + """
     .map(slug => encerrados.find(p => p.slug === slug)).filter(Boolean);""" + s[j:]
 k = s.index("'</article>';", j)
 s = s[:k] + """(arquivo.length
-      ? '<div class="concurso-material concurso-arquivo"><p><strong>Páginas de arquivo deste edital</strong> (apostila fora de venda)</p><ul>' +
-        arquivo.map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a> — como foi a prova e as matérias cobradas</li>`).join('') +
+      ? '<div class="concurso-material concurso-arquivo"><p><strong>Páginas de arquivo deste edital</strong> (apostila fora de catálogo)</p><ul>' +
+        arquivo.map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a> — banca, matérias e o que caiu na prova</li>`).join('') +
         '</ul></div>'
       : '') +
     """ + s[k:]
 # 5) índice /concursos: provas anteriores (todas as páginas de arquivo a 2 cliques da home)
 s = rep(s, "    '<h2>Antes de escolher o que estudar</h2>' +", """    (encerrados.length
       ? '<h2>Provas anteriores: páginas de arquivo</h2>' +
-        '<p>Apostilas que saíram de venda depois da prova ou com a edição retirada. Cada página guarda a banca, a data da prova e as matérias cobradas, e indica apostilas abertas parecidas. Quem comprou continua com acesso.</p><ul class="municipio-links">' +
+        '<p>Apostilas fora de catálogo, de concursos que já fizeram a prova ou de edições encerradas. Cada página mostra a banca, as matérias cobradas e, quando confirmada, a data da prova, e indica apostilas à venda para concursos parecidos. Quem comprou continua com acesso.</p><ul class="municipio-links">' +
         [...encerrados].sort((a, b) => String((b.exam && b.exam.date) || '').localeCompare(String((a.exam && a.exam.date) || '')))
-          .map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a>${p.exam && p.exam.date ? (p.exam.confirmed ? ' — prova em ' : ' — prova prevista para ') + esc(cn.brDate(p.exam.date)) : ''}</li>`).join('') +
+          .map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a>${p.exam && p.exam.date && p.exam.confirmed ? ' — prova em ' + esc(cn.brDate(p.exam.date)) : ''}</li>`).join('') +
         '</ul>'
       : '') +
     '<h2>Antes de escolher o que estudar</h2>' +""")
 # 6) /ferramentas: caminho HTML visível até o banco de questões
 s = rep(s, """'<h2>As ferramentas</h2><div class="tool-cards">' +""",
-        """'<p>Para treinar com provas anteriores, use o <a href="/banco-de-questoes">banco de questões com provas oficiais e gabarito definitivo</a>: 10 respostas por dia grátis, sem cadastro.</p>' +
+        """'<p>Para treinar com provas anteriores, use o <a href="/banco-de-questoes">banco de questões com provas oficiais e gabarito definitivo</a>: resolva até 10 questões por dia de graça, sem cadastro.</p>' +
     '<h2>As ferramentas</h2><div class="tool-cards">' +""")
 wr(F, s)
 G = "lib/site-footer.html"; f = rd(G)
