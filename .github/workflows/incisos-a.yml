@@ -1,0 +1,163 @@
+name: Correção 18/12 - lei seca com inciso acrescido (III-A, V-A) colado no anterior + leitura de "2 × P × R" - PDFs e 2 faixas na nuvem
+on:
+  push:
+    branches: [claude/incisos-a]
+    paths: ['.github/workflows/incisos-a.yml']
+permissions:
+  contents: write
+concurrency:
+  group: incisos-a
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        include:
+          - { slug: camara-dos-deputados-analista-legislativo-arquivologia-2027, asset: 899212074, size: 2148514 }
+          - { slug: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, asset: 899212282, size: 2134872 }
+          - { slug: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, asset: 899212515, size: 2306347 }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, asset: 899212700, size: 2083121 }
+          - { slug: camara-dos-deputados-analista-legislativo-jornalismo-2027, asset: 899212891, size: 2279040 }
+          - { slug: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, asset: 899213107, size: 2180504 }
+          - { slug: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, asset: 899213279, size: 2310820 }
+          - { slug: camara-dos-deputados-analista-legislativo-museologo-2027, asset: 899213510, size: 2122004 }
+    env:
+      KEY: ${{ matrix.slug }}/docs/apostila-${{ matrix.slug }}.pdf
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF (Chrome headless) e conferir páginas vazias
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || python - <<'PY'
+          import fitz
+          d = fitz.open('apostila.pdf'); v = [i + 1 for i, p in enumerate(d) if len(p.get_text().split()) < 40]
+          print('só a última página curta é aceita:', v, len(d)); assert v == [len(d)]
+          PY
+      - name: Conferir o PDF novo contra o PDF à venda (incisos separados, mesmas palavras)
+        run: |
+          python - <<'PY'
+          import os, re, fitz, collections, boto3
+          d = fitz.open('v1/apostila.pdf'); n = len(d)
+          t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
+          assert not re.search(r'[.;:] [IVXLC]{1,7}-[A-Z] [-–] ', t), 'inciso acrescido ainda colado'
+          assert not re.search(r'(?:^|[\s;:])I -; ?II -', t), 'rótulo vazio'
+          c = collections.Counter()
+          for p in d:
+              for b in p.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for s in l['spans']: c[round(s['size'], 1)] += len(s['text'])
+          corpo = c.most_common(1)[0][0]; assert corpo >= 10.5, 'letra pequena demais'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', os.environ['KEY'], 'live.pdf'); v = fitz.open('live.pdf')
+          tv = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in v))
+          pv, pn = len(tv.split()), len(t.split())
+          print(f'PAGINAS {n} (à venda {len(v)}) | PALAVRAS {pn} (à venda {pv}, {100 * (pn - pv) / pv:+.3f}%) | LETRA_CORPO {corpo}', flush=True)
+          assert abs(n - len(v)) <= 2, 'páginas mudaram demais'
+          assert abs(pn - pv) / pv < 0.003, 'mudança de tamanho grande demais: conferir antes de publicar'
+          PY
+      - name: Guardar o PDF à venda (volta) e o novo no rascunho
+        run: |
+          for f in live:antes new:depois; do src=${f%%:*}; tag=${f#*:}; p=$([ $src = live ] && echo live.pdf || echo v1/apostila.pdf)
+            gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=incA_${{ matrix.slug }}_$tag.pdf" -H 'Content-Type: application/pdf' --input $p -q .id; done
+      - name: Enviar PDF ao R2 (privado)
+        run: |
+          python - <<'PY'
+          import boto3, os
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = os.environ['KEY']
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        include:
+          - {SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: 06-sistemas-dados-e-recuperacao, palavras: 5791}
+          - {SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 06-sistemas-dados-e-recuperacao, palavras: 5824}
+    env:
+      N: ${{ matrix.nome }}
+      PALAVRAS: ${{ matrix.palavras }}
+      SLUG: ${{ matrix.SLUG }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3
+      - name: Voz aprovada e roteiro
+        run: |
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx "$B/pt_BR-faber-medium.onnx"
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
+          python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
+          sha256sum v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/899213587 > t1.zip
+          test "$(stat -c%s t1.zip)" -eq 32231 && unzip -q t1.zip
+          cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+          python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None
+          for txt, pausa in partes:
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+          w.close()
+          PY
+          for f in b/*.txt; do i=$(basename $f .txt); timeout 900 python s.py $f b/$i.wav || { echo "FALHOU $i: $(head -c 400 $f)"; exit 1; }; done
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
