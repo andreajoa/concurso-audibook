@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 902145839
-  SRC_SIZE: 10959707
-  RODADA: 17
+  SRC_ASSET: 902508437
+  SRC_SIZE: 10960080
+  RODADA: 18
 jobs:
   montar:
     runs-on: ubuntu-latest
