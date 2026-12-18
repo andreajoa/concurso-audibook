@@ -7,6 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Baixar fontes oficiais
+        shell: bash {0}
         run: |
           mkdir -p out; UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
           g(){ curl -sSL -A "$UA" --max-redirs 20 -c cj -b cj -o "out/$1" -w "$1 %{http_code} %{size_download} %{url_effective}\n" "$2" || echo "$1 FALHOU"; }
@@ -16,5 +17,6 @@ jobs:
       - name: Enviar
         env:
           GH_TOKEN: ${{ github.token }}
+        shell: bash {0}
         run: |
           for f in out/*; do n="confef_fonte_$(basename $f)"; [ -s "$f" ] && gh api -X POST -H "Content-Type: application/octet-stream" "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=$n" --input "$f" >/dev/null && echo "UP $n"; done
