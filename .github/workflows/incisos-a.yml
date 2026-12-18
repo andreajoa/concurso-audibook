@@ -4,7 +4,7 @@ on:
     branches: [claude/incisos-a]
     paths: ['.github/workflows/incisos-a.yml']
 permissions:
-  contents: read
+  contents: write
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 jobs:
