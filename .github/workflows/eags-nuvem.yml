@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 903020568
+  SRC_ASSET: 903027212
   SRC_SIZE: 19376863
-  RODADA: 5
+  RODADA: 6
   PASTA: "EAGS 2028 Administração SAD"
 jobs:
   montar:
@@ -30,7 +30,7 @@ jobs:
       - name: Montar teoria, lei seca, itens, seleção, simulados e módulos com questões
         run: |
           cd "$B/$PASTA"
-          for s in montar_teoria gerar_lei gerar_anexo selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -12; done
+          set -o pipefail; for s in montar_teoria gerar_lei gerar_anexo selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -12; done
           python -I validar.py | tail -4
       - name: Portões de qualidade
         run: |
