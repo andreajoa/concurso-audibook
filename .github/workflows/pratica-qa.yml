@@ -1,4 +1,4 @@
-name: Conferência das páginas publicadas
+name: Validar consultas e capítulos
 on:
   push:
     branches: ['codex/validacao-pratica-1812']
@@ -7,22 +7,68 @@ permissions:
 jobs:
   conferir:
     runs-on: ubuntu-latest
-    timeout-minutes: 17
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: mkdir -p out
-      - name: Conferir as amostras no navegador
-        if: always()
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Gerar e testar
         run: |
           set -euo pipefail
+          mkdir -p out
+          npm ci --no-audit --no-fund
+          node scripts/build-seo.cjs > /tmp/build-log.txt
+          npm test > /tmp/test-log.txt || { grep -A12 '^not ok' /tmp/test-log.txt | head -60; exit 1; }
+          grep -E '^# (pass|fail|skipped)' /tmp/test-log.txt
+          npm run verify
+          npm run verify:seo
+          npm run verify:scrollcraft
+          git add -N public/consulta-apostilas.json
+          git diff --name-only -- public > out/changes.txt
+          head -30 out/changes.txt
+          python3 - <<'PY'
+          import pathlib,zipfile
+          with zipfile.ZipFile('out/generated.zip','w') as z:
+              for p in pathlib.Path('out/changes.txt').read_text().splitlines():
+                  if p.endswith(('.html','.md','.xml','.txt','.json')) and pathlib.Path(p).is_file():
+                      z.write(p)
+          PY
+      - name: Verificar HTML e navegação por teclado
+        run: |
+          set -euo pipefail
+          PORT=4174 node ops/nexacloud/vercel-adapter.mjs >/tmp/adapter.log 2>&1 &
+          for i in $(seq 1 20); do curl -sf -o /dev/null http://127.0.0.1:4174/ && break; sleep 1; done
+          python3 - <<'PY'
+          import json,urllib.request as http,urllib.parse as parse,pathlib,html
+          def read(url,typ):
+              with http.urlopen("http://127.0.0.1:4174"+parse.urlsplit(url).path,timeout=10) as r:
+                  assert r.status==200 and r.headers.get_content_type()==typ,(url,r.headers)
+                  return r.read().decode()
+          data=json.loads(read('/consulta-apostilas.json','application/json'))
+          assert len(data)==len(set(x['url'] for x in data))==144
+          for d in data:
+              text=read(d['markdown'],'text/markdown')
+              assert d['url'] in text and d['capitulos']
+              page=read(d['url'],'text/html')
+              for q in d['perguntas']:
+                  assert q in text and q in html.unescape(page)
+              for url in d['amostras']:
+                  assert pathlib.Path('public'+parse.urlsplit(url).path).is_file()
+          print('Verificados',len(data),'registros e espelhos',sum(len(d['amostras']) for d in data),'amostras',sum(len(d['perguntas']) for d in data),'perguntas')
+          PY
+          node scripts/preview.cjs 4173 >/tmp/preview.log 2>&1 &
+          for i in $(seq 1 25); do curl -sf -o /dev/null http://127.0.0.1:4173/ && break; sleep 1; done
+          BASE=http://127.0.0.1:4173 python3 validacao/crawl.py . out/crawl.json >out/crawl.txt
+          grep -E '^\[|robots status' out/crawl.txt | head -20
           npm install --prefix /tmp/check --no-audit --no-fund playwright@1.49.1
-          /tmp/check/node_modules/.bin/playwright install --with-deps chromium >/tmp/playwright.log 2>&1
+          /tmp/check/node_modules/.bin/playwright install --with-deps chromium > /tmp/playwright.log 2>&1 || { tail -15 /tmp/playwright.log; exit 1; }
           NODE_PATH=/tmp/check/node_modules node validacao/pratica.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           path: out/
-          name: publicado
+          name: pratica
           retention-days: 3

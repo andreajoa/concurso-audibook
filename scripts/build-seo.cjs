@@ -677,6 +677,8 @@ function renderPage(opts) {
  * Páginas de produto
  * ------------------------------------------------------------------ */
 
+const { orientacoes, indicePublico } = require('../lib/consulta-apostilas.cjs');
+
 function writeMarkdownMirror(routePath, markdown) {
   const full = 'public' + routePath + '.md';
   const dir = full.substring(0, full.lastIndexOf('/'));
@@ -804,6 +806,7 @@ for (const p of products) {
   const faq = [
     { q: 'Quanto custa esta apostila?', a: `${brl(p.priceCents)} em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os ${p.assets.chapters.length} capítulos do audiobook.` },
     { q: 'Esta apostila serve para o meu concurso?', a: fit + ' Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.' },
+    ...(orientacoes[p.slug] || []),
     // Perguntas próprias do produto (fatos conferidos no edital e na legislação), quando o catálogo as traz.
     ...(Array.isArray(p.faqExtra) ? p.faqExtra.filter(f => f && f.q && f.a) : [])
   ];
@@ -3209,6 +3212,9 @@ fs.writeFileSync('public/robots.txt', robots);
  * llms.txt e llms-full.txt (GEO)
  * ------------------------------------------------------------------ */
 
+const indice = indicePublico(products, ORIGIN, path => fs.existsSync('public' + path));
+fs.writeFileSync('public/consulta-apostilas.json', JSON.stringify(indice) + '\n');
+
 const llms =
   '# Trilha Aprova\n\n' +
   '> Editora digital independente de apostilas para concursos públicos no Brasil. Cada apostila reúne PDF, resumo em áudio e audiobook em capítulos, ' +
@@ -3216,6 +3222,7 @@ const llms =
   `Autoria: ${AUTHOR_NAME}. Atendimento: ${SUPPORT_EMAIL}. Idioma: português do Brasil.\n` +
   'A Trilha Aprova não é banca organizadora, não tem vínculo com órgãos públicos e não promete aprovação. As fichas de concursos em /concursos são conferidas diretamente nas páginas oficiais dos órgãos e das bancas.\n' +
   `Cobertura: ${products.length} apostilas para concursos nacionais e estaduais (${stateNamesSummary}), organizadas por banca (${boardNamesSummary}), área e escolaridade. Venda e entrega digital imediata para todo o Brasil.\n\n` +
+  `- [Índice em JSON de apostilas e audiobooks](${ORIGIN}/consulta-apostilas.json): capítulos por assunto, amostras disponíveis e links para as páginas originais.\n\n` +
   '## Catálogo por banca, área, estado e escolaridade\n\n' +
   `- [Todas as apostilas](${ORIGIN}/apostilas-para-concurso): catálogo completo com ${products.length} apostilas em PDF + audiobook.\n` +
   `- [Apostilas por banca](${ORIGIN}/apostilas-por-banca): índice completo das bancas organizadoras.\n` +

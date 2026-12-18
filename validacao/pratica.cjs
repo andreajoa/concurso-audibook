@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const base='https://www.concursotrilhaaprova.online';
+const base='http://127.0.0.1:4173';
 const slugs=['portugues-completo-concursos','informatica-para-concursos'];
 (async()=>{
  const browser=await chromium.launch();
@@ -9,14 +9,13 @@ const slugs=['portugues-completo-concursos','informatica-para-concursos'];
  for(const width of [320,390,1366]){
  for(const js of [true,false]){
  for (const slug of slugs){
-  const pag=await browser.newPage({userAgent:'Mozilla/5.0 TrilhaAprovaQA/1.0 (auditoria interna do site)',viewport:{width,height:900},javaScriptEnabled:js});
+  const pag=await browser.newPage({viewport:{width,height:900},javaScriptEnabled:js});
   const errors=[];
   pag.on('pageerror',e=>errors.push(e.message));
-  await pag.route('**/*',route=>route.request().url().startsWith(base+'/') && route.request().method()==='GET' && !route.request().url().includes('/api/')?route.continue():route.abort());
-  const resp=await pag.goto(base+'/apostilas/'+slug,{waitUntil:'load'});
+  await pag.route('**/*',route=>route.request().url().startsWith(base+'/') && route.request().method()==='GET'?route.continue():route.abort());
+  const resp=await pag.goto(base+'/apostilas/'+slug,{waitUntil:'domcontentloaded'});
   assert.equal(resp.status(),200);
-  await pag.evaluate(async()=>{await document.fonts.ready;});
-   const section=pag.locator('.combo-pratica');
+  const section=pag.locator('.combo-pratica');
   await section.waitFor({state:'visible'});
   if(js){
     const necessary=pag.getByRole("button",{name:"Somente necessários"});
@@ -40,8 +39,7 @@ const slugs=['portugues-completo-concursos','informatica-para-concursos'];
    await pag.keyboard.press('Enter');
    assert.ok(await answer.isVisible());
    assert.ok((await answer.innerText()).length>45);
-   const s=await pag.evaluate(()=>{const d=document.documentElement;return {full:d.scrollWidth,width:d.clientWidth,items:[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>d.clientWidth+1).slice(0,12).map(e=>[e.tagName,e.className,e.getBoundingClientRect().right])}});
-   if(s.full>s.width+1){console.log('OVERFLOW',width,slug,js,i,s);await pag.screenshot({path:'out/overflow-'+width+'-'+js+'-'+i+'.png'});process.exitCode=1;}
+   assert.ok(await pag.evaluate(()=>document.documentElement.scrollWidth<=document.documentElement.clientWidth+1));
    await pag.keyboard.press('Space');
    assert.ok(!(await answer.isVisible()));
   }
