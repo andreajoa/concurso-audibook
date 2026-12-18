@@ -512,11 +512,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['sema-ma', 'engenheiro agrônomo', 'fcc', 'código florestal', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-jornalismo-2027': {
-        'pages': 1287,
+        'pages': 1288,
         'topics': ['câmara dos deputados', 'jornalismo', 'cebraspe', 'regimento interno', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-arquivologia-2027': {
-        'pages': 1099,
+        'pages': 1100,
         'topics': ['câmara dos deputados', 'arquivologia', 'cebraspe', 'regimento interno', 'lei nº 8.159', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-engenharia-civil-2027': {
@@ -540,11 +540,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['câmara dos deputados', 'museólogo', 'cebraspe', 'regimento interno', 'estatuto de museus', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-biblioteconomia-2027': {
-        'pages': 1070,
+        'pages': 1071,
         'topics': ['câmara dos deputados', 'biblioteconomia', 'cebraspe', 'regimento interno', 'lei nº 9.674', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027': {
-        'pages': 1318,
+        'pages': 1319,
         'topics': ['câmara dos deputados', 'divulgação institucional', 'cebraspe', 'regimento interno', 'publicidade', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-relacoes-publicas-2027': {
