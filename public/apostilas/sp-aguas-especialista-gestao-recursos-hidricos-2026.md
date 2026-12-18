@@ -47,7 +47,7 @@
 - **Remuneração:** R$ 12.070,00
 - **Requisito:** Nível superior completo em qualquer área
 - **Taxa de inscrição:** R$ 110,00
-- **Inscrições:** 17/11/2026 a 17/12/2026
+- **Inscrições:** encerradas em 17/12/2026
 - **Data da prova:** 31/01/2027
 
 ## Adequação ao concurso
