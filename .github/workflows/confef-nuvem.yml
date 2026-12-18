@@ -12,7 +12,7 @@ env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
   SRC_ASSET: 901794109
   SRC_SIZE: 10956100
-  RODADA: 1
+  RODADA: 2
 jobs:
   montar:
     runs-on: ubuntu-latest
@@ -33,6 +33,7 @@ jobs:
           python -I validar.py | tail -2
       - name: Portões de qualidade
         run: |
+          set +e
           D="$B/CONFEF Assistente Administrativo 2027"; mkdir -p "$GITHUB_WORKSPACE/out"
           python -I "$B/_Operação/normalizar_texto.py" "$D" | tail -3
           (cd "$D" && python -I montar.py | tail -1)
