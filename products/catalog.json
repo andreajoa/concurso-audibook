@@ -24291,5 +24291,170 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "confef-assistente-administrativo-2027": {
+    "slug": "confef-assistente-administrativo-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Conselho Federal de Educação Física (CONFEF) — Concurso Público, Edital nº 1/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila CONFEF 2026 Assistente Administrativo (Quadrix) + audiobook",
+    "shortName": "CONFEF Assistente Administrativo",
+    "edition": "Pós-edital · edição de 18/12/2026 · Edital nº 1/2026 do CONFEF (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos ao cargo de Assistente Administrativo do Conselho Federal de Educação Física, nível médio, com lotação em Brasília",
+    "currency": "brl",
+    "priceCents": 2290,
+    "stripePriceEnv": "STRIPE_PRICE_CONFEF_ASSISTENTE_ADMINISTRATIVO_2027",
+    "description": "Apostila digital para Assistente Administrativo do Conselho Federal de Educação Física (CONFEF), feita pelo Edital nº 1/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 905 páginas com 1.779 itens Certo ou Errado comentados, entre eles 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos (cada erro anula um acerto). Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Microsoft 365, Google Workspace e inteligência artificial; ética, improbidade administrativa (Lei 8.429/1992) e processo administrativo (Lei 9.784/1999); LAI e LGPD; Sistema CONFEF/CREFs (Lei 9.696/1998 e Regimento Interno do CONFEF). Específicos: noções de administração e atendimento ao público, redação oficial, protocolo e arquivologia (Lei 8.159/1991), licitações e contratos (Lei 14.133/2021), convênios e prestação de contas, materiais e patrimônio. Inclui guia da redação de Atualidades com modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 905 páginas, feito pelo Edital nº 1/2026 do CONFEF (Instituto Quadrix)",
+      "1.779 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
+      "Sistema CONFEF/CREFs: Lei 9.696/1998 e Regimento Interno do CONFEF",
+      "Improbidade (Lei 8.429), processo administrativo (Lei 9.784), LAI e LGPD",
+      "Redação oficial, protocolo e arquivo, Lei 14.133, convênios, materiais e patrimônio",
+      "Microsoft 365, Google Workspace e inteligência artificial, como pede o edital",
+      "Discursiva de Atualidades: estrutura, temas prováveis e redação-modelo",
+      "Lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "confef-assistente-administrativo-2027/images/capa.png",
+      "pdfKey": "confef-assistente-administrativo-2027/docs/apostila-confef-assistente-administrativo-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_CONFEF_Assistente_Administrativo.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - CONFEF Assistente Administrativo (revisão da véspera)",
+        "key": "confef-assistente-administrativo-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_CONFEF_Assistente_Administrativo.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "confef-assistente-administrativo-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico e matemática",
+          "key": "confef-assistente-administrativo-2027/audio/pt-br-v1/02-raciocinio-logico-e-matematica.mp3",
+          "downloadName": "02-raciocinio-logico-e-matematica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Informática, Microsoft 365, Google Workspace e inteligência artificial",
+          "key": "confef-assistente-administrativo-2027/audio/pt-br-v1/03-informatica-microsoft-365-google-e-ia.mp3",
+          "downloadName": "03-informatica-microsoft-365-google-e-ia.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Ética, improbidade, processo administrativo, LAI e LGPD",
+          "key": "confef-assistente-administrativo-2027/audio/pt-br-v1/04-etica-improbidade-processo-lai-e-lgpd.mp3",
+          "downloadName": "04-etica-improbidade-processo-lai-e-lgpd.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "O Sistema CONFEF/CREFs: Lei 9.696 e Regimento Interno",
+          "key": "confef-assistente-administrativo-2027/audio/pt-br-v1/05-sistema-confef-crefs.mp3",
+          "downloadName": "05-sistema-confef-crefs.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Administração, atendimento ao público e redação oficial",
+          "key": "confef-assistente-administrativo-2027/audio/pt-br-v1/06-administracao-atendimento-e-redacao-oficial.mp3",
+          "downloadName": "06-administracao-atendimento-e-redacao-oficial.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Protocolo, arquivo, licitações, contratos, convênios e prestação de contas",
+          "key": "confef-assistente-administrativo-2027/audio/pt-br-v1/07-protocolo-arquivo-licitacoes-e-convenios.mp3",
+          "downloadName": "07-protocolo-arquivo-licitacoes-e-convenios.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Materiais, patrimônio e a prova discursiva",
+          "key": "confef-assistente-administrativo-2027/audio/pt-br-v1/08-materiais-patrimonio-e-discursiva.mp3",
+          "downloadName": "08-materiais-patrimonio-e-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-03-07",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Edital nº 1/2026 do CONFEF (Anexo I, cronograma) — inscrições de 02/12/2026 a 11/01/2027; provas objetiva e discursiva em 07/03/2027, à tarde, para Assistente Administrativo",
+      "sourceUrl": "https://www.quadrix.org.br/informacoes/3077/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Assistente Administrativo no CONFEF e qual é o salário?",
+        "a": "O edital oferece 100 vagas de Assistente Administrativo: 10 imediatas (6 de ampla concorrência, 1 para pessoa com deficiência e 3 para pessoas negras) e 90 de cadastro de reserva, com lotação em Brasília e jornada de 40 horas. O salário-base é de R$ 4.240,00, mais vale-refeição de R$ 78,30 por dia trabalhado, vale-alimentação de R$ 1.155,60 por mês, plano de saúde e vale-transporte. A contratação é pela CLT."
+      },
+      {
+        "q": "Quando é a prova do CONFEF e qual é a banca?",
+        "a": "A banca é o Instituto Quadrix. As inscrições vão de 02/12/2026 a 11/01/2027, até as 23h, com taxa de R$ 60,00. As provas objetiva e discursiva estão previstas para 07/03/2027, no turno da tarde para Assistente Administrativo, com duração total de 4 horas."
+      },
+      {
+        "q": "Como é a prova de Assistente Administrativo do CONFEF?",
+        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é uma redação dissertativa de Atualidades, de 20 a 30 linhas, valendo 10 pontos, com aprovação a partir de 5."
+      },
+      {
+        "q": "O que cai nos Conhecimentos Específicos de Assistente Administrativo do CONFEF?",
+        "a": "Noções de administração (funções, estrutura, rotinas, POP, indicadores e relatórios), atendimento ao público, redação oficial, protocolo e arquivologia (Lei 8.159/1991), licitações e contratos (Lei 14.133/2021), convênios, patrocínios e prestação de contas, e administração de materiais e patrimônio. Nos Complementares entram ética, improbidade, processo administrativo, LAI, LGPD, a Lei 9.696/1998 e o Regimento Interno do CONFEF."
+      },
+      {
+        "q": "Como recebo a apostila do CONFEF depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila CONFEF 2026 Assistente Administrativo | Trilha Aprova",
+    "seoDescription": "Apostila CONFEF Assistente Administrativo (Quadrix): 1.779 itens Certo ou Errado, Lei 9.696, Regimento, Lei 14.133, LAI, LGPD, lei seca e audiobook.",
+    "storefront": {
+      "badge": "CONFEF 2026 • ASSISTENTE ADMINISTRATIVO • QUADRIX",
+      "cover3d": "/assets/capa-confef-assistente-administrativo-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "CONFEF: 100 vagas para Assistente Administrativo em Brasília. Lei 9.696, Regimento, redação oficial, Lei 14.133 e 1.779 itens Certo ou Errado",
+      "shortTag": "CONFEF · Assistente Administrativo",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e Específicos, com 1.539 itens comentados"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 itens com gabarito comentado"
+        },
+        {
+          "titulo": "Lei Seca e Discursiva",
+          "detalhe": "Normas do edital na íntegra e redação de Atualidades"
+        }
+      ],
+      "subheadline": "Assistente Administrativo · Nível médio · Banca Instituto Quadrix · Prova em 07/03/2027",
+      "comboCovers": [
+        "/assets/capa-confef-assistente-administrativo-2027-simulados-3d.webp",
+        "/assets/capa-confef-assistente-administrativo-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Conselho Federal de Educação Física (CONFEF)",
+        "cargo": "Assistente Administrativo",
+        "salario": "R$ 4.240,00 + benefícios",
+        "vagas": "100",
+        "taxa": "R$ 60,00",
+        "inscricoes": "02/12/2026 a 11/01/2027",
+        "requisito": "Ensino médio completo",
+        "url": "https://www.quadrix.org.br/informacoes/3077/",
+        "paginas": 905,
+        "questoes": 1779
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }
