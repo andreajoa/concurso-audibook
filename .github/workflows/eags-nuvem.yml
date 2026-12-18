@@ -1,0 +1,58 @@
+name: EAGS SAD - montagem, portões e roteiros do áudio na nuvem
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/eags-nuvem.yml']
+permissions:
+  contents: write
+concurrency:
+  group: eags-nuvem
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  SRC_ASSET: 902944113
+  SRC_SIZE: 18658241
+  RODADA: 1
+  PASTA: "EAGS 2028 Administração SAD"
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - name: Baixar pacote de texto
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$SRC_ASSET > src.zip
+          test "$(stat -c%s src.zip)" -eq $SRC_SIZE
+          B="$HOME/Documents/TRILHA_APROVA/3_PASTAS_DE_TRABALHO"; mkdir -p "$B" && unzip -q src.zip -d "$B"
+          echo "B=$B" >> $GITHUB_ENV
+      - name: Montar teoria, lei seca, itens, seleção, simulados e módulos com questões
+        run: |
+          cd "$B/$PASTA"
+          for s in montar_teoria gerar_lei gerar_anexo selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -12; done
+          python -I validar.py | tail -4
+      - name: Portões de qualidade
+        run: |
+          set +e
+          D="$B/$PASTA"; mkdir -p "$GITHUB_WORKSPACE/out"
+          python -I "$B/_Operação/normalizar_texto.py" "$D" | tail -3
+          (cd "$D" && python -I montar.py | tail -1)
+          (cd "$D/publicacao" && python -I gerar_textos.py | tail -1)
+          for g in auditar_conteudo auditar_leitura conferir_alternativas conferir_lei_seca rotulo_colado; do
+            echo "== $g"; python -I "$B/_Operação/$g.py" "$D" > "$GITHUB_WORKSPACE/out/$g.log" 2>&1; echo "saida=$?"; tail -25 "$GITHUB_WORKSPACE/out/$g.log"
+          done
+          (cd "$D" && python -I validar.py > "$GITHUB_WORKSPACE/out/validar.log" 2>&1; echo "validar saida=$?"; tail -2 "$GITHUB_WORKSPACE/out/validar.log")
+      - name: Roteiros do audiobook
+        run: |
+          cd "$B/$PASTA/publicacao" && python -I gerar_textos.py
+      - name: Devolver resultado ao rascunho
+        if: always()
+        run: |
+          D="$B/$PASTA"
+          cp -R "$GITHUB_WORKSPACE/out" "$D/_portoes" 2>/dev/null
+          (cd "$B" && zip -qr "$GITHUB_WORKSPACE/res.zip" "$PASTA" -x "*/v1/fonts/*")
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=eags_res_$RODADA.zip" -H 'Content-Type: application/zip' --input "$GITHUB_WORKSPACE/res.zip" -q '.id,.size'
+      - name: Reprovar se algum portão falhou
+        run: |
+          cd out; ! grep -l "^FAIL\|Traceback" *.log || { grep -h "^FAIL\|Traceback" *.log | head -20; exit 1; }
