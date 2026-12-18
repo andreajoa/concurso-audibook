@@ -21,13 +21,15 @@ jobs:
       - run: |
           for t in antes depois; do id=$(gh api repos/${{ github.repository }}/releases/474828736/assets --paginate -q ".[]|select(.name==\"incA_camara-dos-deputados-analista-legislativo-${{ matrix.s }}-2027_$t.pdf\")|.id" | tail -1); gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$id > $t.pdf; done
           python - <<'PY'
-          import fitz, difflib, re
-          a=[w for p in fitz.open("antes.pdf") for w in p.get_text().split()]
-          b=[w for p in fitz.open("depois.pdf") for w in p.get_text().split()]
-          sm=difflib.SequenceMatcher(None,a,b,autojunk=False)
-          for op,i1,i2,j1,j2 in sm.get_opcodes():
-              if op=="equal": continue
-              x=" ".join(a[i1:i2]); y=" ".join(b[j1:j2])
-              if re.fullmatch(r"[\d\s]*", x+y): continue
-              print("DIF", op, "|", " ".join(a[max(0,i1-8):i1])[-90:], "[[", x[:300], "=>", y[:300], "]]", flush=True)
+          import fitz, collections, re
+          def W(f):
+              ws=[]
+              for p in fitz.open(f):
+                  for l in p.get_text().splitlines():
+                      if l.startswith("T R I L H A") or "· Cebraspe 2027" in l or re.fullmatch(r"\s*\d+\s*", l): continue
+                      ws += l.split()
+              return collections.Counter(ws)
+          a, b = W("antes.pdf"), W("depois.pdf")
+          print("DIF so_depois", dict((b - a).most_common(40)), flush=True)
+          print("DIF so_antes", dict((a - b).most_common(40)), flush=True)
           PY
