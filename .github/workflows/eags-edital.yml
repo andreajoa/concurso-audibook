@@ -1,5 +1,5 @@
-name: EAGS - texto do edital na nuvem
-# 18/12/2026: extrai o texto da cópia pública do edital do EAGS; nada local.
+name: EAGS - texto do edital e provas anteriores na nuvem
+# 18/12/2026: extrai texto da cópia pública do edital e de provas anteriores do EAGS (públicas); nada local.
 on:
   push:
     branches: [claude/eags-nuvem]
@@ -14,11 +14,12 @@ jobs:
         run: |
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y poppler-utils >/dev/null
           mkdir out && cd out
-          curl -sS -m 90 -o edital.pdf "https://www.acheconcursos.com.br/imagens/anexo/65673/edital.pdf"
-          head -c 4 edital.pdf | grep -q %PDF
-          pdfinfo edital.pdf | grep -E "Pages|Title|Creat"
-          pdftotext -layout edital.pdf edital.txt; wc -c edital.txt
+          U=https://militares.estrategia.com/portal/wp-content/uploads
+          for p in 2023/05/prova_eags_2024_cod_07_10-05-2023-08-11-54 2024/04/prova_eags_2025_cod_08 2024/04/prova_eags_2025_cod_18 2024/04/prova_eags_2025_cod_26 2024/04/prova_eags_2025_cod_32 2024/04/prova_eags_2025_cod_38 2024/04/prova_eags_2025_cod_42; do
+            n=$(basename $p | cut -c1-24); curl -sS -m 90 -o "$n.pdf" "$U/$p.pdf" || continue
+            head -c 4 "$n.pdf" | grep -q %PDF && pdftotext -layout "$n.pdf" "$n.txt" && echo "$n $(pdfinfo $n.pdf | grep Pages) $(grep -m1 -oiE 'L[ÍI]NGUA PORTUGUESA E [A-ZÁÉÍÓÚÇÃÕ ]+' $n.txt)"
+          done
       - uses: actions/upload-artifact@v4
         with:
-          name: eags-edital
-          path: out/edital.txt
+          name: eags-provas
+          path: out/*.txt
