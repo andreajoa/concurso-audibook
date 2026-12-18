@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 902977713
+  SRC_ASSET: 902985213
   SRC_SIZE: 19374910
-  RODADA: 3
+  RODADA: 4
   PASTA: "EAGS 2028 Administração SAD"
 jobs:
   montar:
@@ -46,6 +46,13 @@ jobs:
       - name: Roteiros do audiobook
         run: |
           cd "$B/$PASTA/publicacao" && python -I gerar_textos.py
+      - name: Pedidos de revisão (Gemini) com o texto oficial das normas anexado
+        run: |
+          D="$B/$PASTA"; mkdir -p "$D/_revisao"
+          for f in "$D"/modulos/{00,01,02,03,04,05,06,07,08,09,10}-*.md; do n=$(basename "$f" | cut -c1-2)
+            python -I "$B/_Operação/pedido_revisao.py" "$D" "modulos/$(basename "$f")" "$D/_revisao/pedido_$n.txt" \
+              "CONTEXTO FIXO: hoje é 18/12/2026. Apostila do Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento da Aeronáutica (EA EAGS 2028), especialidade Administração (SAD), Instruções Específicas IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123, de 07/12/2026, DOU 15/12/2026): inscrições de 15/12/2026 a 05/01/2027, prova escrita em 11/04/2027 com Língua Portuguesa e Conhecimentos Especializados, múltipla escolha de 4 alternativas, grau mínimo 5 em cada disciplina, média final (LP + 2CE)/3; 30 vagas SAD. Conteúdo do Anexo III para SAD: Língua Portuguesa (Cegalla; Cunha e Cintra); TGA (Chiavenato v.1 e v.2, 7. ed.); Contabilidade Geral (Osni Moura Ribeiro, Contabilidade Básica: patrimônio, contas, atos e fatos, escrituração, razonete e balancete, plano de contas, depreciação e amortização, regime de competência, demonstrações, resultado do exercício); Contabilidade Pública (Kohama: Lei 14.133, contabilidade pública, regimes contábeis, orçamento, receita, despesa, restos a pagar, dívida pública); Noções de Direito Constitucional (Vicente Paulo e Marcelo Alexandrino: poder constituinte, direitos fundamentais, art. 5º, remédios, nacionalidade, organização político-administrativa, intervenção); Noções de Direito Administrativo (Di Pietro: regime jurídico, poderes, poder de polícia, atos, contratos, agentes, controle, Lei 9.784, improbidade, Lei 4.320). Depois da prova escrita há Prova Prática de Especialidade (digitação/formatação no LibreOffice Writer, arts. 195 a 204 da IE). O produto é um combo: PDF da apostila + audiobook (8 capítulos + resumo) + lei seca (Módulo 11); mencionar o audiobook é correto. A apostila tem 12 módulos (00 mapa, 01 a 08 teoria com questões de 4 alternativas e gabarito comentado ao fim, 09 prova prática sem questões de propósito, 10 dois simulados de 100 questões no formato 40 LP + 60 SAD das últimas edições, 11 lei seca). Normas anexadas servem só para conferir o que o módulo afirma sobre elas, não para exigir que o módulo trate delas. Este é o módulo $n (só a teoria). Conferir fidelidade ao Anexo III, lei vigente pelo texto oficial anexado e correção conceitual." | tail -1
+          done
       - name: Devolver resultado ao rascunho
         if: always()
         run: |
