@@ -16,7 +16,7 @@ jobs:
           base = "https://www.concursotrilhaaprova.online/"
           pages = ["https://www.concursotrilhaaprova.online/apostilas/portugues-completo-concursos","https://www.concursotrilhaaprova.online/apostilas/informatica-para-concursos","https://www.concursotrilhaaprova.online/apostilas/pm-sp-aluno-soldado-2027"]
           def get(u):
-              with http.urlopen(u,timeout=25) as r:
+              with http.urlopen(http.Request(u,headers={'User-Agent':'TrilhaAprova-Verificacao/1.0'}),timeout=25) as r:
                   assert r.status==200 and r.geturl()==u
                   assert 'noindex' not in r.headers.get('X-Robots-Tag','').lower()
                   return r.read().decode('utf-8-sig')
