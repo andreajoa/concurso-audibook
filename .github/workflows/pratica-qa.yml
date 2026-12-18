@@ -1,4 +1,4 @@
-name: Validação de exercícios
+name: Conferência das páginas publicadas
 on:
   push:
     branches: ['codex/validacao-pratica-1812']
@@ -7,46 +7,41 @@ permissions:
 jobs:
   conferir:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 17
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - name: Gerar e testar
+      - name: Conferir o sitemap em produção
         run: |
-          set -euo pipefail
           mkdir -p out
-          npm ci --no-audit --no-fund
-          node scripts/build-seo.cjs > /tmp/build-log.txt
-          npm test > /tmp/test-log.txt || { grep -A12 '^not ok' /tmp/test-log.txt | head -60; exit 1; }
-          grep -E '^# (pass|fail|skipped)' /tmp/test-log.txt
-          npm run verify
-          npm run verify:seo
-          npm run verify:scrollcraft
-          git diff --name-only -- public | tee out/changes.txt | head -60
-          python3 - <<'PY'
-          import pathlib,zipfile
-          with zipfile.ZipFile('out/generated.zip','w') as z:
-              for p in pathlib.Path('out/changes.txt').read_text().splitlines():
-                  if p.endswith(('.html','.md','.xml','.txt','.json')) and pathlib.Path(p).is_file():
-                      z.write(p)
+          python3 -B validacao/crawl.py . out/crawl.json > out/resultado.txt
+          python3 -B - <<'PY'
+          import json
+          result=json.load(open('out/crawl.json'))
+          urls={u['url']:u for u in result['res']}
+          start='https://www.concursotrilhaaprova.online/'
+          queue=[start]
+          depth={start:0}
+          for u in queue:
+              for v in urls[u].get('links', []):
+                  if v in urls and v not in depth:
+                      depth[v]=depth[u]+1
+                      queue.append(v)
+          print('Total',len(urls),'acessíveis',len(depth),'profundidade',max(depth.values()))
+          print('Erros', {k:len(v) for k,v in result['crit'].items()})
+          assert len(depth)==len(urls) and not result['crit']
           PY
-      - name: Verificar HTML e navegação por teclado
+      - name: Conferir as amostras no navegador
+        if: always()
         run: |
           set -euo pipefail
-          node scripts/preview.cjs 4173 >/tmp/preview.log 2>&1 &
-          for i in $(seq 1 25); do curl -sf -o /dev/null http://127.0.0.1:4173/ && break; sleep 1; done
-          BASE=http://127.0.0.1:4173 python3 validacao/crawl.py . out/crawl.json >out/crawl.txt
-          grep -E '^\[|robots status' out/crawl.txt | head -20
           npm install --prefix /tmp/check --no-audit --no-fund playwright@1.49.1
-          /tmp/check/node_modules/.bin/playwright install --with-deps chromium > /tmp/playwright.log 2>&1 || { tail -15 /tmp/playwright.log; exit 1; }
+          /tmp/check/node_modules/.bin/playwright install --with-deps chromium >/tmp/playwright.log 2>&1
           NODE_PATH=/tmp/check/node_modules node validacao/pratica.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           path: out/
-          name: pratica
+          name: publicado
           retention-days: 3

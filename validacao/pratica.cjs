@@ -1,7 +1,7 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
-const base='http://127.0.0.1:4173';
+const base='https://www.concursotrilhaaprova.online';
 const slugs=['portugues-completo-concursos','informatica-para-concursos'];
 (async()=>{
  const browser=await chromium.launch();
@@ -9,10 +9,10 @@ const slugs=['portugues-completo-concursos','informatica-para-concursos'];
  for(const width of [320,390,1366]){
  for(const js of [true,false]){
  for (const slug of slugs){
-  const pag=await browser.newPage({viewport:{width,height:900},javaScriptEnabled:js});
+  const pag=await browser.newPage({userAgent:'Mozilla/5.0 TrilhaAprovaQA/1.0 (auditoria interna do site)',viewport:{width,height:900},javaScriptEnabled:js});
   const errors=[];
   pag.on('pageerror',e=>errors.push(e.message));
-  await pag.route('**/*',route=>route.request().url().startsWith(base+'/') && route.request().method()==='GET'?route.continue():route.abort());
+  await pag.route('**/*',route=>route.request().url().startsWith(base+'/') && route.request().method()==='GET' && !route.request().url().includes('/api/')?route.continue():route.abort());
   const resp=await pag.goto(base+'/apostilas/'+slug,{waitUntil:'domcontentloaded'});
   assert.equal(resp.status(),200);
   const section=pag.locator('.combo-pratica');
