@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 902944113
-  SRC_SIZE: 18658241
-  RODADA: 1
+  SRC_ASSET: 902961505
+  SRC_SIZE: 19374640
+  RODADA: 2
   PASTA: "EAGS 2028 Administração SAD"
 jobs:
   montar:
