@@ -1,0 +1,52 @@
+.combo-pratica {
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid #c8d6e6;
+  border-radius: 16px;
+  color: #142e4d;
+  background: #f7fafc;
+  overflow-wrap: anywhere;
+}
+.combo-pratica h3 { margin: 1.3rem 0 .4rem; font-size: 1.1rem; }
+.combo-pratica p { margin: .5rem 0; line-height: 1.55; }
+.combo-pratica blockquote {
+  background: #fff;
+  margin: 1rem 0;
+  border-left: 4px solid #1a597e;
+  padding: .8rem 1rem;
+}
+.combo-pratica summary {
+  display: list-item;
+  min-height: 44px;
+  padding: 12px 4px;
+  color: #07537c;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.combo-pratica summary:focus-visible { outline: 3px solid #07537c; outline-offset: 2px; }
+.combo-pratica details { border-bottom: 1px solid #c8d6e6; }
+.combo-pratica details[open] p { padding: .6rem .85rem; background: #fff; }
+.combo-pratica table {
+  width: 100%;
+  max-width: 34rem;
+  border-collapse: collapse;
+  font-size: .94rem;
+  margin: 1rem 0;
+}
+.combo-pratica caption { padding: .4rem; text-align: left; font-weight: 600; }
+.combo-pratica th, .combo-pratica td {
+  padding: .45rem .25rem;
+  border: 1px solid #c8d6e6;
+  text-align: center;
+  line-height: 1.35;
+}
+.combo-pratica thead { background: #e1edf6; }
+.combo-pratica code { white-space: normal; color: #143b57; }
+.combo-pratica > p:last-child { margin-top: 1rem; }
+@media (max-width: 520px) {
+  .combo-pratica table.rt caption { display: block; width: 100%; padding-inline: 0; }
+  .combo-pratica h2 { font-size: 1.35rem; line-height: 1.25; }
+  .combo-pratica summary { font-size: 1rem; }
+}
+.combo-pratica summary { scroll-margin-block: 6rem; }
