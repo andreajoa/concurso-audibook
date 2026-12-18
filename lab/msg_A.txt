@@ -1,0 +1,22 @@
+SEO técnico: FAQ preenchido, caminho HTML até o banco de questões e links para páginas de arquivo
+
+- renderPage aceita FAQ em par [pergunta, resposta] além de {q, a}; as páginas do
+  banco de questões publicavam Question sem name, Answer sem text e <h3> vazio.
+  Pergunta ou resposta em branco agora derruba o build.
+- /ferramentas ganha link visível para /banco-de-questoes (o índice e as páginas
+  de prova não tinham caminho a partir da página inicial).
+- A ficha do concurso lista as páginas de arquivo das apostilas fora de venda do
+  mesmo edital (sem botão de compra), e /concursos ganha a seção "Provas
+  anteriores" com todas as páginas de arquivo.
+- content/concursos.json: Secretário de Unidade Escolar no Edital 73/2026 de
+  Santos e Assistente Administrativo no Concurso 01/2026 de Matão.
+- E-mail do rodapé e do corpo das páginas fica entre <!--email_off-->, para a
+  Cloudflare não criar o link /cdn-cgi/l/email-protection (404 para o Googlebot).
+- cortaMeta não termina descrição em preposição solta.
+- tests/descoberta-interna.test.cjs: alcance de todo o sitemap a partir da home,
+  FAQ sem campo em branco e visível, e-mail protegido, link do cargo na página da
+  cidade e descrição sem preposição solta.
+
+URLs, canônicas, títulos, preços, links de compra e amostras não mudam.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
