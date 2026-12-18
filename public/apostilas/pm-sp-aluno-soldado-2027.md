@@ -56,3 +56,9 @@ R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o r
 
 ### Esta apostila serve para o meu concurso?
 Esta apostila foi desenvolvida especificamente para Aluno-Soldado PM (ensino médio), Polícia Militar do Estado de São Paulo, com conteúdo direcionado a Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26 e à banca Fundação VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como preparar a redação da Vunesp com a apostila de Aluno-Soldado da PM SP 2027?
+Na apostila de Soldado PM-SP 2027, comece pelo capítulo 8 do audiobook, dedicado à redação da Vunesp. Para praticar, escolha uma proposta, escreva sua tese em uma frase e separe dois argumentos. Depois de redigir, releia cada parágrafo e confira se ele defende a tese e responde ao tema.
+
+### Qual capítulo ouvir para revisar Informática e Português para Aluno-Soldado?
+O capítulo 6 do audiobook de Soldado PM-SP cobre Noções Básicas de Informática. Para Português, use o capítulo 1 para leitura de textos e o 2 para gramática. Resolva questões no PDF antes da revisão e repita no dia seguinte as que errou. Confira o conteúdo exigido no edital oficial e nas retificações.

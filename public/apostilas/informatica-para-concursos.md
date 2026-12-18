@@ -46,3 +46,9 @@ R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o r
 
 ### Esta apostila serve para o meu concurso?
 Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Informática para Concursos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como praticar Excel com a apostila de Informática para Concursos e o audiobook?
+Use o capítulo 5 do audiobook para revisar planilhas e apresentações. Depois, resolva os exercícios de Excel no PDF com uma planilha aberta. Antes de copiar uma fórmula, anote quais referências devem mudar. Compare sua previsão com a fórmula que apareceu na célula de destino.
+
+### Como diferenciar uma referência absoluta de uma relativa no Excel?
+Digite `=A2*$B$1` em C2 e copie a fórmula para C3. Selecione C3 e confira se a barra de fórmulas mostra `=A3*$B$1`. A referência relativa A2 acompanhou a mudança de linha. Os dois sinais de cifrão em `$B$1` mantiveram a coluna B e a linha 1 fixas. Essa é uma forma de aplicar a mesma taxa a vários valores.
