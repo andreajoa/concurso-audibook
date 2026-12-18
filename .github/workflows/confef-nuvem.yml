@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 901839764
-  SRC_SIZE: 10956827
-  RODADA: 8
+  SRC_ASSET: 901847762
+  SRC_SIZE: 10956847
+  RODADA: 9
 jobs:
   montar:
     runs-on: ubuntu-latest
@@ -45,6 +45,13 @@ jobs:
       - name: Roteiros do audiobook
         run: |
           cd "$B/CONFEF Assistente Administrativo 2027/publicacao" && python -I gerar_textos.py
+      - name: Pedidos de revisão (Gemini) com o texto oficial das normas anexado
+        run: |
+          D="$B/CONFEF Assistente Administrativo 2027"; mkdir -p "$D/_revisao"
+          for f in "$D"/modulos/{00,05,06,07,08,09,10,11,12,13,14,15}-*.md; do n=$(basename "$f" | cut -c1-2)
+            python -I "$B/_Operação/pedido_revisao.py" "$D" "modulos/$(basename "$f")" "$D/_revisao/pedido_$n.txt" \
+              "Apostila do concurso CONFEF 2026 (Edital nº 1/2026), cargo Assistente Administrativo, banca Instituto Quadrix, prova de itens Certo ou Errado. Este é o módulo $n (teoria + itens C/E com gabarito comentado). Conferir conteúdo do edital, lei vigente pelo texto oficial anexado e gabaritos." | tail -1
+          done
       - name: Devolver resultado ao rascunho
         if: always()
         run: |
