@@ -10,14 +10,9 @@ jobs:
         run: |
           mkdir -p out; UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36"
           g(){ curl -sSL -A "$UA" --max-redirs 20 -c cj -b cj -o "out/$1" -w "$1 %{http_code} %{size_download} %{url_effective}\n" "$2" || echo "$1 FALHOU"; }
-          g l9696.htm "https://www.planalto.gov.br/ccivil_03/leis/l9696.htm"
-          g l14386.htm "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14386.htm"
-          g confef_res.htm "https://www.confef.org.br/confef/resolucoes/"
-          g confef_leg.htm "https://www.confef.org.br/confef/legislacao/"
-          g confef_home.htm "https://www.confef.org.br/"
-          g confef_448.htm "https://www.confef.org.br/confef/resolucoes/522"
-          grep -o -i 'href="[^"]*\(448\|547\|regimento\)[^"]*"' out/confef_*.htm | sort -u | head -40 || true
-          grep -o -i 'href="[^"]*resolu[^"]*"' out/confef_*.htm | sort -u | head -60 || true
+          g regimento.htm "https://www.confef.org.br/conteudo/regimento-interno"
+          for i in $(seq 523 545) $(seq 600 640); do curl -sSL -A "$UA" -o out/r$i.htm "https://www.confef.org.br/resolucoes/$i"; t=$(grep -o '<title>[^<]*' out/r$i.htm | head -1); echo "ID $i $t"; case "$t" in *448/22*|*547/24*|*Regimento*) ;; *) rm -f out/r$i.htm;; esac; done
+          grep -o -i 'href="[^"]*"' out/regimento.htm | grep -i -E "pdf|resolu|regim" | sort -u | head -40
       - name: Enviar
         env:
           GH_TOKEN: ${{ github.token }}
