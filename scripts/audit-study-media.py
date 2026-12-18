@@ -535,6 +535,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 937,
         'topics': ['câmara dos deputados', 'engenharia mecânica', 'cebraspe', 'regimento interno', 'pmoc', 'gabarito', 'simulado', 'lei seca'],
     },
+    'confef-assistente-administrativo-2027': {
+        'pages': 905,
+        'topics': ['confef', 'assistente administrativo', 'lei nº 9.696', 'regimento interno do confef', 'gabarito comentado — simulado 2', 'caderno de legislação'],
+    },
     'camara-dos-deputados-analista-legislativo-museologo-2027': {
         'pages': 1042,
         'topics': ['câmara dos deputados', 'museólogo', 'cebraspe', 'regimento interno', 'estatuto de museus', 'gabarito', 'simulado', 'lei seca'],
