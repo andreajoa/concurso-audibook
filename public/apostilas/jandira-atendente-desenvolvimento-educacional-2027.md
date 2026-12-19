@@ -1,6 +1,6 @@
 # Apostila Jandira — Atendente de Desenvolvimento Educacional (VUNESP) — PDF + Audiobook
 
-> Apostila Prefeitura de Jandira 2026 Atendente de Desenvolvimento Educacional (VUNESP) em PDF + audiobook é um material digital de R$ 28,90, em pagamento único, que reúne 619 páginas e 969 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a atendente de desenvolvimento educacional da prefeitura de jandira (sp): 100 vagas de nível médio para apoiar crianças e estudantes com deficiência na educação especial inclusiva, tendo como referência Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Atendente de Desenvolvimento Educacional e a banca VUNESP.
+> Apostila Prefeitura de Jandira 2026 Atendente de Desenvolvimento Educacional (VUNESP) em PDF + audiobook é um material digital de R$ 28,90, em pagamento único, que reúne 619 páginas e 969 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Atendente de Desenvolvimento Educacional da Prefeitura de Jandira (SP): 100 vagas de nível médio para apoiar crianças e estudantes com deficiência na Educação Especial Inclusiva. Referências para a seleção dos assuntos e o treino de questões: Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Atendente de Desenvolvimento Educacional e a banca VUNESP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/jandira-atendente-desenvolvimento-educacional-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/jandira-atendente-desenvolvimento-educacional-2027.md
@@ -29,7 +29,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O concurso de Atendente de Jandira e Língua Portuguesa**
 2. **Matemática**
 3. **Relações étnico-raciais, temática indígena e diversidade**
@@ -51,14 +51,14 @@
 - **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos a Atendente de Desenvolvimento Educacional da Prefeitura de Jandira (SP): 100 vagas de nível médio para apoiar crianças e estudantes com deficiência na Educação Especial Inclusiva, com conteúdo direcionado a Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Atendente de Desenvolvimento Educacional e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Atendente de Desenvolvimento Educacional da Prefeitura de Jandira (SP): 100 vagas de nível médio para apoiar crianças e estudantes com deficiência na Educação Especial Inclusiva. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Atendente de Desenvolvimento Educacional. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 28,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos a Atendente de Desenvolvimento Educacional da Prefeitura de Jandira (SP): 100 vagas de nível médio para apoiar crianças e estudantes com deficiência na Educação Especial Inclusiva, com conteúdo direcionado a Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Atendente de Desenvolvimento Educacional e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Atendente de Desenvolvimento Educacional da Prefeitura de Jandira (SP): 100 vagas de nível médio para apoiar crianças e estudantes com deficiência na Educação Especial Inclusiva. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Atendente de Desenvolvimento Educacional. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Atendente de Desenvolvimento Educacional da Prefeitura de Jandira?
 R$ 28,90 em pagamento único, com PDF de 619 páginas, 969 questões comentadas de cinco alternativas, 2 simulados de 40 questões e audiobook incluso em 8 capítulos.

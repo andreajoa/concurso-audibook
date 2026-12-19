@@ -1,6 +1,6 @@
 # Apostila Conhecimentos Pedagógicos para Professor — PDF + Audiobook
 
-> Conhecimentos Pedagógicos para Professor + audiobook é um material digital transversal de R$ 19,90, em pagamento único, que reúne 692 páginas e 1.519 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Escrito por Trilha Aprova para candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor, com foco nas principais bancas organizadoras do país.
+> Conhecimentos Pedagógicos para Professor + audiobook é um material digital transversal de R$ 19,90, em pagamento único, que reúne 692 páginas e 1.519 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Reúne assuntos recorrentes nas provas das principais bancas e atende a Candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/conhecimentos-pedagogicos-professor
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/conhecimentos-pedagogicos-professor.md
@@ -27,7 +27,7 @@
 - Resumo em áudio + audiobook completo em 8 capítulos
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **Como usar o material e a Lei de Diretrizes e Bases**
 2. **ECA, bullying e convivência escolar**
 3. **Constituição, novo PNE, financiamento, gestão e tendências pedagógicas**

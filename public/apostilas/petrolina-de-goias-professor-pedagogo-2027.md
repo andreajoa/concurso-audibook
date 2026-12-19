@@ -1,6 +1,6 @@
 # Apostila Petrolina de Goiás Professor Pedagogo (Ganzaroli) — PDF + Audiobook
 
-> Professor Pedagogo Nível 1 - Petrolina de Goiás + audiobook é um material digital de R$ 50,90, em pagamento único, que reúne 660 páginas e 1.439 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para professor pedagogo nível 1 da prefeitura de petrolina de goiás (go), tendo como referência Prefeitura de Petrolina de Goiás (GO) - Edital 001/2026 e a banca Ganzaroli Assessoria.
+> Professor Pedagogo Nível 1 - Petrolina de Goiás + audiobook é um material digital de R$ 50,90, em pagamento único, que reúne 660 páginas e 1.439 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Professor Pedagogo Nível 1 da Prefeitura de Petrolina de Goiás (GO). Referências para a seleção dos assuntos e o treino de questões: Prefeitura de Petrolina de Goiás (GO) - Edital 001/2026 e a banca Ganzaroli Assessoria.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/petrolina-de-goias-professor-pedagogo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/petrolina-de-goias-professor-pedagogo-2027.md
@@ -26,7 +26,7 @@
 - Redação de 20 a 25 linhas com os critérios de correção do edital
 - Audiobook em 8 capítulos + resumo narrado
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova e Língua Portuguesa: leitura e sentidos**
 2. **Língua Portuguesa: gramática aplicada**
 3. **Matemática e conhecimentos gerais: Petrolina de Goiás, Goiás e Brasil**
@@ -48,11 +48,11 @@
 - **Data da prova:** 10/01/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Professor Pedagogo Nível 1 da Prefeitura de Petrolina de Goiás (GO), com conteúdo direcionado a Prefeitura de Petrolina de Goiás (GO) - Edital 001/2026 e à banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Professor Pedagogo Nível 1 da Prefeitura de Petrolina de Goiás (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Petrolina de Goiás (GO) - Edital 001/2026. Os exercícios consideram o perfil da banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 50,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Professor Pedagogo Nível 1 da Prefeitura de Petrolina de Goiás (GO), com conteúdo direcionado a Prefeitura de Petrolina de Goiás (GO) - Edital 001/2026 e à banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Professor Pedagogo Nível 1 da Prefeitura de Petrolina de Goiás (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Petrolina de Goiás (GO) - Edital 001/2026. Os exercícios consideram o perfil da banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.

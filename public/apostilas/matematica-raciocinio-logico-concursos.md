@@ -1,6 +1,6 @@
 # Apostila Matemática e Raciocínio Lógico para Concursos — PDF + Audiobook
 
-> Matemática e Raciocínio Lógico para Concursos + audiobook é um material digital transversal de R$ 27,90, em pagamento único, que reúne 643 páginas e 1.592 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Escrito por Trilha Aprova para candidatos a concursos de nível fundamental, médio e superior, com foco nas principais bancas organizadoras do país.
+> Matemática e Raciocínio Lógico para Concursos + audiobook é um material digital transversal de R$ 27,90, em pagamento único, que reúne 643 páginas e 1.592 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Reúne assuntos recorrentes nas provas das principais bancas e atende a Candidatos a concursos de nível fundamental, médio e superior.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/matematica-raciocinio-logico-concursos
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/matematica-raciocinio-logico-concursos.md
@@ -27,7 +27,7 @@
 - Resumo em áudio + audiobook completo em 8 capítulos
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **Como usar o material, números e operações**
 2. **MMC, MDC, razão, proporção e regra de três**
 3. **Porcentagem e matemática financeira**

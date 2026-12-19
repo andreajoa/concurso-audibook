@@ -1,6 +1,6 @@
 # Apostila Redação — Ensino Fundamental Completo — PDF + Audiobook
 
-> Redação para Concursos — Ensino Fundamental Completo é um material digital transversal de R$ 24,99, em pagamento único, que reúne 325 páginas e 500 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Escrito por Trilha Aprova para candidatos a cargos de ensino fundamental completo, com foco nas principais bancas organizadoras do país.
+> Redação para Concursos — Ensino Fundamental Completo é um material digital transversal de R$ 24,99, em pagamento único, que reúne 325 páginas e 500 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Reúne assuntos recorrentes nas provas das principais bancas e atende a Candidatos a cargos de Ensino Fundamental Completo.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/redacao-nivel-fundamental-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/redacao-nivel-fundamental-2026.md
@@ -27,7 +27,7 @@
 - Resumo em áudio + audiobook completo em 8 capítulos
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O comando da prova e o método em 5 passos** — Como ler a proposta, planejar e organizar começo, meio e fim
 2. **Parágrafo, conectivos e frase clara** — Tópico frasal, ligação entre ideias e frases sem ambiguidade
 3. **Dissertação, narração, relato e descrição** — Expor, argumentar, contar um fato e descrever com precisão

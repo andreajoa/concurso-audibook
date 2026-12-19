@@ -1,6 +1,6 @@
 # Apostila PC-AC — Oficial Investigador de Polícia (IDECAN) — PDF + Audiobook
 
-> Apostila PC-AC 2026 Oficial Investigador de Polícia · Polícia Civil do Acre (Idecan) em PDF + audiobook é um material digital de R$ 56,90, em pagamento único, que reúne 1.962 páginas e 2.650 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de oficial investigador de polícia da polícia civil do estado do acre (74 vagas, nível superior em qualquer área), tendo como referência Concurso da Polícia Civil do Estado do Acre (PC-AC) — Edital nº 001/2026 SEAD/PCAC, Idecan: Oficial Investigador de Polícia e a banca Idecan.
+> Apostila PC-AC 2026 Oficial Investigador de Polícia · Polícia Civil do Acre (Idecan) em PDF + audiobook é um material digital de R$ 56,90, em pagamento único, que reúne 1.962 páginas e 2.650 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao cargo de Oficial Investigador de Polícia da Polícia Civil do Estado do Acre (74 vagas, nível superior em qualquer área). Referências para a seleção dos assuntos e o treino de questões: Concurso da Polícia Civil do Estado do Acre (PC-AC) — Edital nº 001/2026 SEAD/PCAC, Idecan: Oficial Investigador de Polícia e a banca Idecan.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pc-ac-oficial-investigador-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pc-ac-oficial-investigador-2026.md
@@ -30,7 +30,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O concurso da PC-AC e a realidade do Estado do Acre**
 2. **Análise de dados e informações; TI e segurança da informação**
 3. **Contabilidade geral e análise financeira**
@@ -52,14 +52,14 @@
 - **Data da prova:** 24/01/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Oficial Investigador de Polícia da Polícia Civil do Estado do Acre (74 vagas, nível superior em qualquer área), com conteúdo direcionado a Concurso da Polícia Civil do Estado do Acre (PC-AC) — Edital nº 001/2026 SEAD/PCAC, Idecan: Oficial Investigador de Polícia e à banca Idecan. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos ao cargo de Oficial Investigador de Polícia da Polícia Civil do Estado do Acre (74 vagas, nível superior em qualquer área). A seleção dos assuntos segue o conteúdo programático do edital de Concurso da Polícia Civil do Estado do Acre (PC-AC) — Edital nº 001/2026 SEAD/PCAC, Idecan: Oficial Investigador de Polícia. Os exercícios consideram o perfil da banca Idecan. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 56,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Oficial Investigador de Polícia da Polícia Civil do Estado do Acre (74 vagas, nível superior em qualquer área), com conteúdo direcionado a Concurso da Polícia Civil do Estado do Acre (PC-AC) — Edital nº 001/2026 SEAD/PCAC, Idecan: Oficial Investigador de Polícia e à banca Idecan. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos ao cargo de Oficial Investigador de Polícia da Polícia Civil do Estado do Acre (74 vagas, nível superior em qualquer área). A seleção dos assuntos segue o conteúdo programático do edital de Concurso da Polícia Civil do Estado do Acre (PC-AC) — Edital nº 001/2026 SEAD/PCAC, Idecan: Oficial Investigador de Polícia. Os exercícios consideram o perfil da banca Idecan. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da PC-AC 2026 para Oficial Investigador?
 R$ 56,90 em pagamento único, com PDF de 1.962 páginas, 2.650 questões comentadas, 2 simulados de 100 questões, lei seca, guia da redação técnica e audiobook em 8 capítulos.

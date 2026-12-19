@@ -30,7 +30,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova da CAIXA, a situação do concurso e a Língua Portuguesa**
 2. **Matemática Financeira, Probabilidade e Estatística**
 3. **Comportamentos éticos e compliance: PLD/FT, sigilo bancário, LGPD e anticorrupção**

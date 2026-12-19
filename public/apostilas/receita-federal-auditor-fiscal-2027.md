@@ -31,7 +31,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A situação do concurso, a prova da FGV, Língua Portuguesa e Língua Inglesa**
 2. **Raciocínio lógico, estatística e Economia**
 3. **Direito Constitucional e Direito Administrativo**

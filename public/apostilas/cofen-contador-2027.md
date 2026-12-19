@@ -1,6 +1,6 @@
 # Apostila Cofen Contador (Quadrix) — PDF + Audiobook
 
-> Apostila Cofen 2027 Contador (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 1.532 páginas e 2.962 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de contador do conselho federal de enfermagem, graduados em ciências contábeis com registro no crc, em brasília/df, tendo como referência Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 410: Contador e a banca Instituto Quadrix.
+> Apostila Cofen 2027 Contador (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 1.532 páginas e 2.962 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao cargo de Contador do Conselho Federal de Enfermagem, graduados em Ciências Contábeis com registro no CRC, em Brasília/DF. Referências para a seleção dos assuntos e o treino de questões: Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 410: Contador e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cofen-contador-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cofen-contador-2027.md
@@ -30,7 +30,7 @@
 - Discursiva com resposta-modelo; lei seca das normas do edital e audiobook em 8 capítulos + resumo
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova do Instituto Quadrix e a Língua Portuguesa**
 2. **Raciocínio lógico, matemática e noções de informática**
 3. **Noções de Direito Constitucional e Administrativo e a legislação específica do Sistema Cofen**
@@ -52,14 +52,14 @@
 - **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Contador do Conselho Federal de Enfermagem, graduados em Ciências Contábeis com registro no CRC, em Brasília/DF, com conteúdo direcionado a Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 410: Contador e à banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos ao cargo de Contador do Conselho Federal de Enfermagem, graduados em Ciências Contábeis com registro no CRC, em Brasília/DF. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 410: Contador. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 39,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Contador do Conselho Federal de Enfermagem, graduados em Ciências Contábeis com registro no CRC, em Brasília/DF, com conteúdo direcionado a Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 410: Contador e à banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos ao cargo de Contador do Conselho Federal de Enfermagem, graduados em Ciências Contábeis com registro no CRC, em Brasília/DF. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 410: Contador. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Contador no Cofen e qual é o salário?
 O edital oferece 30 vagas de cadastro reserva para Contador (cargo 410): 18 de ampla concorrência, 2 para pessoas com deficiência, 8 para pessoas negras, 1 para indígenas e 1 para quilombolas; não há vaga imediata. A lotação é em Brasília/DF, com jornada de 40 horas semanais. O salário-base é de R$ 18.950,52, mais benefícios como auxílio-refeição, auxílio-alimentação, auxílio-saúde, auxílio-creche e auxílio-transporte. A contratação é pela CLT.

@@ -1,6 +1,6 @@
 # Apostila Angra dos Reis — Guarda Civil Municipal — PDF + Audiobook
 
-> Apostila Guarda Civil Municipal de Angra dos Reis 2026 (GCM, IDIB) em PDF + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.694 páginas e 2.172 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a guarda civil municipal da prefeitura de angra dos reis (rj): 200 vagas e 250 de cadastro de reserva, nível médio com cnh categoria ab, tendo como referência Concurso Público da Prefeitura Municipal de Angra dos Reis (RJ) — Edital nº 01/2026 (IDIB): Guarda Civil Municipal e a banca IDIB (Instituto de Desenvolvimento Institucional Brasileiro).
+> Apostila Guarda Civil Municipal de Angra dos Reis 2026 (GCM, IDIB) em PDF + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.694 páginas e 2.172 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Guarda Civil Municipal da Prefeitura de Angra dos Reis (RJ): 200 vagas e 250 de cadastro de reserva, nível médio com CNH categoria AB. Referências para a seleção dos assuntos e o treino de questões: Concurso Público da Prefeitura Municipal de Angra dos Reis (RJ) — Edital nº 01/2026 (IDIB): Guarda Civil Municipal e a banca IDIB (Instituto de Desenvolvimento Institucional Brasileiro).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/guarda-civil-municipal-angra-dos-reis-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/guarda-civil-municipal-angra-dos-reis-2026.md
@@ -29,7 +29,7 @@
 - Audiobook incluso em 8 capítulos + resumo narrado
 - Pagamento único, sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O concurso, o Estatuto das Guardas, a lei da GCMAR, armas, abuso de autoridade e Juizados**
 2. **Noções de Direitos Humanos**
 3. **Noções de Direito Penal e de Processo Penal**
@@ -51,14 +51,14 @@
 - **Data da prova:** 24/01/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos a Guarda Civil Municipal da Prefeitura de Angra dos Reis (RJ): 200 vagas e 250 de cadastro de reserva, nível médio com CNH categoria AB, com conteúdo direcionado a Concurso Público da Prefeitura Municipal de Angra dos Reis (RJ) — Edital nº 01/2026 (IDIB): Guarda Civil Municipal e à banca IDIB (Instituto de Desenvolvimento Institucional Brasileiro). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Guarda Civil Municipal da Prefeitura de Angra dos Reis (RJ): 200 vagas e 250 de cadastro de reserva, nível médio com CNH categoria AB. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público da Prefeitura Municipal de Angra dos Reis (RJ) — Edital nº 01/2026 (IDIB): Guarda Civil Municipal. Os exercícios consideram o perfil da banca IDIB (Instituto de Desenvolvimento Institucional Brasileiro). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos a Guarda Civil Municipal da Prefeitura de Angra dos Reis (RJ): 200 vagas e 250 de cadastro de reserva, nível médio com CNH categoria AB, com conteúdo direcionado a Concurso Público da Prefeitura Municipal de Angra dos Reis (RJ) — Edital nº 01/2026 (IDIB): Guarda Civil Municipal e à banca IDIB (Instituto de Desenvolvimento Institucional Brasileiro). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Guarda Civil Municipal da Prefeitura de Angra dos Reis (RJ): 200 vagas e 250 de cadastro de reserva, nível médio com CNH categoria AB. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público da Prefeitura Municipal de Angra dos Reis (RJ) — Edital nº 01/2026 (IDIB): Guarda Civil Municipal. Os exercícios consideram o perfil da banca IDIB (Instituto de Desenvolvimento Institucional Brasileiro). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da Guarda Civil Municipal de Angra dos Reis?
 R$ 34,90 em pagamento único, com PDF de 1.694 páginas, 2.172 questões comentadas de cinco alternativas, 2 simulados de 60 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos.

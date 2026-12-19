@@ -1,6 +1,6 @@
 # Apostila PC-PE Agente de Polícia 2026 (Cebraspe) — PDF + Audiobook
 
-> Apostila PC-PE Agente de Polícia 2026 (Cebraspe) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.660 páginas e 1.834 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a agente de polícia da polícia civil de pernambuco, nível superior em qualquer área, tendo como referência Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 1: Agente de Polícia e a banca Cebraspe.
+> Apostila PC-PE Agente de Polícia 2026 (Cebraspe) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.660 páginas e 1.834 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Agente de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área. Referências para a seleção dos assuntos e o treino de questões: Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 1: Agente de Polícia e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pc-pe-agente-de-policia-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pc-pe-agente-de-policia-2026.md
@@ -30,7 +30,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O concurso da PC-PE, Língua Portuguesa (compreensão e significação) e correspondência oficial**
 2. **Língua Portuguesa: ortografia, morfossintaxe, pontuação, concordância, regência, crase e colocação**
 3. **Informática: Windows, Microsoft 365, redes, internet, segurança, nuvem, deep web e dark web**
@@ -52,14 +52,14 @@
 - **Data da prova:** 07/03/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos a Agente de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área, com conteúdo direcionado a Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 1: Agente de Polícia e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Agente de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área. A seleção dos assuntos segue o conteúdo programático do edital de Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 1: Agente de Polícia. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos a Agente de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área, com conteúdo direcionado a Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 1: Agente de Polícia e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Agente de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área. A seleção dos assuntos segue o conteúdo programático do edital de Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 1: Agente de Polícia. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Agente de Polícia na PC-PE e qual é o salário?
 O Edital nº 1 – PCPE/2026 oferece 1.200 vagas de Agente de Polícia (780 de ampla concorrência, 60 para pessoas com deficiência, 300 para pessoas pretas e pardas, 36 para indígenas e 24 para quilombolas), dentro de um total de 1.315 vagas. A remuneração inicial é de R$ 5.667,92 (Lei Complementar nº 551/2024).

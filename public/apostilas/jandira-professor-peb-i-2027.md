@@ -1,6 +1,6 @@
 # Apostila Jandira — Professor PEB I (VUNESP) — PDF + Audiobook
 
-> Apostila Prefeitura de Jandira 2026 Professor PEB I (VUNESP) em PDF + audiobook é um material digital de R$ 24,90, em pagamento único, que reúne 657 páginas e 914 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a professor de educação básica i da prefeitura de jandira (sp): 175 vagas para licenciados em pedagogia, na educação infantil, nos anos iniciais do ensino fundamental e na eja, tendo como referência Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Professor de Educação Básica – PEB I, Educação Infantil, Ciclos I e II do Ensino Fundamental e EJA e a banca VUNESP.
+> Apostila Prefeitura de Jandira 2026 Professor PEB I (VUNESP) em PDF + audiobook é um material digital de R$ 24,90, em pagamento único, que reúne 657 páginas e 914 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Professor de Educação Básica I da Prefeitura de Jandira (SP): 175 vagas para licenciados em Pedagogia, na Educação Infantil, nos anos iniciais do Ensino Fundamental e na EJA. Referências para a seleção dos assuntos e o treino de questões: Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Professor de Educação Básica – PEB I, Educação Infantil, Ciclos I e II do Ensino Fundamental e EJA e a banca VUNESP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/jandira-professor-peb-i-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/jandira-professor-peb-i-2027.md
@@ -29,7 +29,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O concurso de PEB I de Jandira e Língua Portuguesa**
 2. **Matemática**
 3. **Relações étnico-raciais e antirracismo**
@@ -51,14 +51,14 @@
 - **Data da prova:** 21/02/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos a Professor de Educação Básica I da Prefeitura de Jandira (SP): 175 vagas para licenciados em Pedagogia, na Educação Infantil, nos anos iniciais do Ensino Fundamental e na EJA, com conteúdo direcionado a Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Professor de Educação Básica – PEB I, Educação Infantil, Ciclos I e II do Ensino Fundamental e EJA e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Professor de Educação Básica I da Prefeitura de Jandira (SP): 175 vagas para licenciados em Pedagogia, na Educação Infantil, nos anos iniciais do Ensino Fundamental e na EJA. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Professor de Educação Básica – PEB I, Educação Infantil, Ciclos I e II do Ensino Fundamental e EJA. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 24,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos a Professor de Educação Básica I da Prefeitura de Jandira (SP): 175 vagas para licenciados em Pedagogia, na Educação Infantil, nos anos iniciais do Ensino Fundamental e na EJA, com conteúdo direcionado a Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Professor de Educação Básica – PEB I, Educação Infantil, Ciclos I e II do Ensino Fundamental e EJA e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Professor de Educação Básica I da Prefeitura de Jandira (SP): 175 vagas para licenciados em Pedagogia, na Educação Infantil, nos anos iniciais do Ensino Fundamental e na EJA. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Professor de Educação Básica – PEB I, Educação Infantil, Ciclos I e II do Ensino Fundamental e EJA. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Professor PEB I da Prefeitura de Jandira?
 R$ 24,90 em pagamento único, com PDF de 657 páginas, 914 questões comentadas de cinco alternativas, 2 simulados de 50 questões, lei seca e audiobook incluso em 8 capítulos.

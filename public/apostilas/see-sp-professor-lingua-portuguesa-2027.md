@@ -1,6 +1,6 @@
 # Apostila SEE-SP Professor de Língua Portuguesa (PEFM) (FGV) — PDF + Audiobook
 
-> Apostila SEE-SP 2027 Professor de Língua Portuguesa (PEFM · FGV) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 834 páginas e 1.521 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a professor de ensino fundamental e médio de língua portuguesa da rede estadual de são paulo, tendo como referência Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Língua Portuguesa e a banca FGV.
+> Apostila SEE-SP 2027 Professor de Língua Portuguesa (PEFM · FGV) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 834 páginas e 1.521 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Professor de Ensino Fundamental e Médio de Língua Portuguesa da rede estadual de São Paulo. Referências para a seleção dos assuntos e o treino de questões: Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Língua Portuguesa e a banca FGV.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/see-sp-professor-lingua-portuguesa-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/see-sp-professor-lingua-portuguesa-2027.md
@@ -30,7 +30,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova da FGV e a gestão de sala de aula: Weinstein, Wiggins e McTighe, Willingham e as técnicas de Lemov**
 2. **Currículo Paulista e BNCC de Língua Portuguesa**
 3. **Gêneros discursivos, leitura e construção de sentidos**
@@ -52,14 +52,14 @@
 - **Data da prova:** 25/04/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos a Professor de Ensino Fundamental e Médio de Língua Portuguesa da rede estadual de São Paulo, com conteúdo direcionado a Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Língua Portuguesa e à banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Professor de Ensino Fundamental e Médio de Língua Portuguesa da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Língua Portuguesa. Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos a Professor de Ensino Fundamental e Médio de Língua Portuguesa da rede estadual de São Paulo, com conteúdo direcionado a Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Língua Portuguesa e à banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Professor de Ensino Fundamental e Médio de Língua Portuguesa da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Língua Portuguesa. Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Professor de Língua Portuguesa na SEE-SP e qual é o salário?
 O edital oferece 5.000 vagas de Professor de Ensino Fundamental e Médio, das quais 1.197 são de Língua Portuguesa (478 na jornada completa de 25 horas e 719 na jornada ampliada de 40 horas). O subsídio inicial é de R$ 3.478,13 (25h) ou R$ 5.565,00 (40h).

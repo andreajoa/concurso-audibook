@@ -1,6 +1,6 @@
 # Apostila FASE-MA Serviço Social — Concurso Unificado MA (FCC) — PDF + Audiobook
 
-> Apostila FASE-MA 2027 Especialista Socioeducativo Serviço Social · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 1.824 páginas e 1.926 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para especialista socioeducativo – serviço social da fundação de atendimento socioeducativo do maranhão (fase-ma), cargo 33 do concurso unificado ma, com graduação em serviço social e registro no cress, tendo como referência Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 33: Especialista Socioeducativo – Serviço Social e a banca FCC (Fundação Carlos Chagas).
+> Apostila FASE-MA 2027 Especialista Socioeducativo Serviço Social · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 1.824 páginas e 1.926 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Especialista Socioeducativo – Serviço Social da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 33 do Concurso Unificado MA, com graduação em Serviço Social e registro no CRESS. Referências para a seleção dos assuntos e o treino de questões: Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 33: Especialista Socioeducativo – Serviço Social e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/fase-ma-especialista-socioeducativo-servico-social-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/fase-ma-especialista-socioeducativo-servico-social-2027.md
@@ -31,7 +31,7 @@
 - Redação no modelo FCC, lei seca de 22 normas e audiobook em 8 capítulos + resumo
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova da FCC e a Geografia e a História do Maranhão**
 2. **Língua Portuguesa, Matemática e Raciocínio Lógico e Noções de Informática**
 3. **Proteção integral, Sistema de Garantia de Direitos e o ECA**
@@ -53,14 +53,14 @@
 - **Data da prova:** 11/04/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Especialista Socioeducativo – Serviço Social da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 33 do Concurso Unificado MA, com graduação em Serviço Social e registro no CRESS, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 33: Especialista Socioeducativo – Serviço Social e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Especialista Socioeducativo – Serviço Social da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 33 do Concurso Unificado MA, com graduação em Serviço Social e registro no CRESS. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 33: Especialista Socioeducativo – Serviço Social. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 42,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Especialista Socioeducativo – Serviço Social da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 33 do Concurso Unificado MA, com graduação em Serviço Social e registro no CRESS, com conteúdo direcionado a Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 33: Especialista Socioeducativo – Serviço Social e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Especialista Socioeducativo – Serviço Social da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 33 do Concurso Unificado MA, com graduação em Serviço Social e registro no CRESS. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 33: Especialista Socioeducativo – Serviço Social. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Serviço Social da FASE-MA?
 R$ 42,90 em pagamento único, com PDF de 1.824 páginas, 1.926 questões comentadas (incluindo 2 simulados de 50 questões), curso de redação no modelo FCC, lei seca das normas do Anexo V e audiobook em 8 capítulos + resumo.

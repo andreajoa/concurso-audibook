@@ -1,6 +1,6 @@
 # Cadernos de Questões por Banca — PDF + Audiobook
 
-> Cadernos de Questões por Banca: VUNESP, FGV, FCC e Cebraspe + audiobook é um material digital transversal de R$ 19,90, em pagamento único, que reúne 887 páginas e 2.010 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Escrito por Trilha Aprova para candidatos a concursos de nível fundamental, médio e superior, com foco nas principais bancas organizadoras do país.
+> Cadernos de Questões por Banca: VUNESP, FGV, FCC e Cebraspe + audiobook é um material digital transversal de R$ 19,90, em pagamento único, que reúne 887 páginas e 2.010 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Reúne assuntos recorrentes nas provas das principais bancas e atende a Candidatos a concursos de nível fundamental, médio e superior.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cadernos-questoes-por-banca
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cadernos-questoes-por-banca.md
@@ -27,7 +27,7 @@
 - Audiobook com questões resolvidas em voz alta
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **Como usar os cadernos e técnicas de prova**
 2. **VUNESP: raio-X e Língua Portuguesa**
 3. **VUNESP: Matemática, Informática e Direito**

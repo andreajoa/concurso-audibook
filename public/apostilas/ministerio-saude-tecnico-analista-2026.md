@@ -1,6 +1,6 @@
 # Apostila Ministério da Saúde — Técnico e Analistas (FNS) (Instituto Avalia) — PDF + Audiobook
 
-> Apostila Ministério da Saúde 2026 Técnico Administrativo e Analistas · Processo Seletivo FNS (Instituto Avalia) em PDF + audiobook é um material digital de R$ 26,90, em pagamento único, que reúne 1.714 páginas e 1.737 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a técnico administrativo (401), analista de dados e controle de qualidade (402), analista de requisitos processuais, normativos, econômicos, financeiros e políticas de saúde (403), analista técnico em edificações (404) e analista técnico em equipamentos (405) do ministério da saúde – fundo nacional de saúde, tendo como referência Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: Técnico Administrativo e Analistas (perfis 401 a 405) e a banca Instituto Avalia.
+> Apostila Ministério da Saúde 2026 Técnico Administrativo e Analistas · Processo Seletivo FNS (Instituto Avalia) em PDF + audiobook é um material digital de R$ 26,90, em pagamento único, que reúne 1.714 páginas e 1.737 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Técnico Administrativo (401), Analista de Dados e Controle de Qualidade (402), Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde (403), Analista Técnico em Edificações (404) e Analista Técnico em Equipamentos (405) do Ministério da Saúde – Fundo Nacional de Saúde. Referências para a seleção dos assuntos e o treino de questões: Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: Técnico Administrativo e Analistas (perfis 401 a 405) e a banca Instituto Avalia.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/ministerio-saude-tecnico-analista-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/ministerio-saude-tecnico-analista-2026.md
@@ -30,7 +30,7 @@
 - Lei seca de todas as normas do edital, no texto vigente
 - Audiobook em 8 capítulos + resumo narrado · pagamento único
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O processo seletivo do Ministério da Saúde, a prova do Instituto Avalia e como estudar**
 2. **Legislação do SUS, parte 1: Lei nº 8.080/1990 (Lei Orgânica da Saúde)**
 3. **Legislação do SUS, parte 2: Lei nº 8.142/1990 e Decreto nº 7.508/2011**
@@ -52,14 +52,14 @@
 - **Data da prova:** 17/01/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos a Técnico Administrativo (401), Analista de Dados e Controle de Qualidade (402), Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde (403), Analista Técnico em Edificações (404) e Analista Técnico em Equipamentos (405) do Ministério da Saúde – Fundo Nacional de Saúde, com conteúdo direcionado a Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: Técnico Administrativo e Analistas (perfis 401 a 405) e à banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Técnico Administrativo (401), Analista de Dados e Controle de Qualidade (402), Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde (403), Analista Técnico em Edificações (404) e Analista Técnico em Equipamentos (405) do Ministério da Saúde – Fundo Nacional de Saúde. A seleção dos assuntos segue o conteúdo programático do edital de Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: Técnico Administrativo e Analistas (perfis 401 a 405). Os exercícios consideram o perfil da banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 26,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos a Técnico Administrativo (401), Analista de Dados e Controle de Qualidade (402), Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde (403), Analista Técnico em Edificações (404) e Analista Técnico em Equipamentos (405) do Ministério da Saúde – Fundo Nacional de Saúde, com conteúdo direcionado a Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: Técnico Administrativo e Analistas (perfis 401 a 405) e à banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Técnico Administrativo (401), Analista de Dados e Controle de Qualidade (402), Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde (403), Analista Técnico em Edificações (404) e Analista Técnico em Equipamentos (405) do Ministério da Saúde – Fundo Nacional de Saúde. A seleção dos assuntos segue o conteúdo programático do edital de Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: Técnico Administrativo e Analistas (perfis 401 a 405). Os exercícios consideram o perfil da banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila do Ministério da Saúde 2026 para Técnico e Analista?
 R$ 26,90 em pagamento único, com PDF de 1.714 páginas, 1.737 questões comentadas, 2 simulados de 40 questões, lei seca completa e audiobook em 8 capítulos.

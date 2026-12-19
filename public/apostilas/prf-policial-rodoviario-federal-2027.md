@@ -30,7 +30,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova da PRF, os blocos do Cebraspe e a Língua Portuguesa**
 2. **Raciocínio lógico-matemático e informática**
 3. **Física do trânsito, ética e cidadania**

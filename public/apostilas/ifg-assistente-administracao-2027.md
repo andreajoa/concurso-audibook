@@ -1,6 +1,6 @@
 # Apostila IFG Assistente em Administração (Instituto AOCP) — PDF + Audiobook
 
-> Assistente em Administração - IFG + audiobook é um material digital de R$ 30,90, em pagamento único, que reúne 916 páginas e 1.602 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para assistente em administração (tae, nível d) do instituto federal de goiás, tendo como referência Instituto Federal de Goiás (IFG) - Edital 001/2026 (Técnico-Administrativos) e a banca Instituto AOCP.
+> Assistente em Administração - IFG + audiobook é um material digital de R$ 30,90, em pagamento único, que reúne 916 páginas e 1.602 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Assistente em Administração (TAE, nível D) do Instituto Federal de Goiás. Referências para a seleção dos assuntos e o treino de questões: Instituto Federal de Goiás (IFG) - Edital 001/2026 (Técnico-Administrativos) e a banca Instituto AOCP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/ifg-assistente-administracao-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/ifg-assistente-administracao-2027.md
@@ -26,7 +26,7 @@
 - Conhecimentos Específicos (60% da nota) explicados do zero, com cálculos de estoque e finanças
 - Audiobook em 8 capítulos + resumo narrado
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova do IFG e a legislação da educação federal**
 2. **Português: interpretação, semântica, ortografia, pontuação e crase**
 3. **Português: morfologia, sintaxe, concordância e colocação**
@@ -48,11 +48,11 @@
 - **Data da prova:** 14/02/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Assistente em Administração (TAE, nível D) do Instituto Federal de Goiás, com conteúdo direcionado a Instituto Federal de Goiás (IFG) - Edital 001/2026 (Técnico-Administrativos) e à banca Instituto AOCP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Assistente em Administração (TAE, nível D) do Instituto Federal de Goiás. A seleção dos assuntos segue o conteúdo programático do edital de Instituto Federal de Goiás (IFG) - Edital 001/2026 (Técnico-Administrativos). Os exercícios consideram o perfil da banca Instituto AOCP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 30,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Assistente em Administração (TAE, nível D) do Instituto Federal de Goiás, com conteúdo direcionado a Instituto Federal de Goiás (IFG) - Edital 001/2026 (Técnico-Administrativos) e à banca Instituto AOCP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Assistente em Administração (TAE, nível D) do Instituto Federal de Goiás. A seleção dos assuntos segue o conteúdo programático do edital de Instituto Federal de Goiás (IFG) - Edital 001/2026 (Técnico-Administrativos). Os exercícios consideram o perfil da banca Instituto AOCP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.

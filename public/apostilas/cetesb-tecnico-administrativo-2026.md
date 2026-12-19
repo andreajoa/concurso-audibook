@@ -1,6 +1,6 @@
 # Apostila CETESB Técnico Administrativo 2026 (FCC) — PDF + Audiobook
 
-> Apostila CETESB 2026 Técnico Administrativo (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 1.022 páginas e 1.592 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para técnico administrativo (nível médio) da cetesb — companhia ambiental do estado de são paulo, tendo como referência CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo e a banca FCC (Fundação Carlos Chagas).
+> Apostila CETESB 2026 Técnico Administrativo (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 1.022 páginas e 1.592 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. Referências para a seleção dos assuntos e o treino de questões: CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cetesb-tecnico-administrativo-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cetesb-tecnico-administrativo-2026.md
@@ -29,7 +29,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova da FCC e Língua Portuguesa: interpretação, semântica, figuras e discurso**
 2. **Língua Portuguesa: ortografia, morfologia, sintaxe, concordância, regência, crase e pontuação**
 3. **Matemática, raciocínio lógico e informática**
@@ -51,14 +51,14 @@
 - **Data da prova:** 21/02/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo, com conteúdo direcionado a CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 42,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo, com conteúdo direcionado a CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo e à banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Técnico Administrativo no concurso da CETESB?
 O Edital nº 02/2026 oferece 17 vagas para Técnico Administrativo, mais cadastro de reserva: 7 na Grande São Paulo e as demais nas regiões de Bauru, Campinas, Mogi Guaçu, Presidente Prudente, Ribeirão Preto, São José do Rio Preto e Sorocaba. A remuneração inicial é de R$ 5.614,38 para 40 horas semanais, no regime da CLT.

@@ -29,7 +29,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova, a situação do concurso, Língua Portuguesa e redação oficial**
 2. **Ética no serviço público, Direito Constitucional e Direito Administrativo**
 3. **Informática (Windows e LibreOffice) e raciocínio lógico**

@@ -1,6 +1,6 @@
 # Apostila Câmara dos Deputados — Divulgação Institucional (Cebraspe) — PDF + Audiobook
 
-> Apostila Câmara dos Deputados 2027 Analista Legislativo Divulgação Institucional (Cebraspe) + audiobook é um material digital de R$ 52,90, em pagamento único, que reúne 1.319 páginas e 2.849 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para publicitários que vão disputar o cargo de analista legislativo – divulgação institucional (cargo 1) da câmara dos deputados: formados em comunicação social com habilitação em publicidade e propaganda ou em propaganda e marketing, com registro profissional no mte, que farão a prova do cebraspe em 17/01/2027, tendo como referência Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 1: Analista Legislativo – Especialidade: Comunicação Social – Área: Divulgação Institucional e a banca Cebraspe.
+> Apostila Câmara dos Deputados 2027 Analista Legislativo Divulgação Institucional (Cebraspe) + audiobook é um material digital de R$ 52,90, em pagamento único, que reúne 1.319 páginas e 2.849 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Publicitários que vão disputar o cargo de Analista Legislativo – Divulgação Institucional (cargo 1) da Câmara dos Deputados: formados em Comunicação Social com habilitação em Publicidade e Propaganda ou em Propaganda e Marketing, com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027. Referências para a seleção dos assuntos e o treino de questões: Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 1: Analista Legislativo – Especialidade: Comunicação Social – Área: Divulgação Institucional e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027.md
@@ -34,7 +34,7 @@
 - Lei seca de 23 normas e audiobook em 8 capítulos + resumo
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova do Cebraspe para Divulgação Institucional e a Língua Portuguesa**
 2. **Tecnologia da informação e dados: Office 365, redes, colaboração, segurança, IA e visualização de dados**
 3. **Direito Administrativo, Administração Pública, licitações, LAI e LGPD**
@@ -56,14 +56,14 @@
 - **Data da prova:** 17/01/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Publicitários que vão disputar o cargo de Analista Legislativo – Divulgação Institucional (cargo 1) da Câmara dos Deputados: formados em Comunicação Social com habilitação em Publicidade e Propaganda ou em Propaganda e Marketing, com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027, com conteúdo direcionado a Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 1: Analista Legislativo – Especialidade: Comunicação Social – Área: Divulgação Institucional e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Publicitários que vão disputar o cargo de Analista Legislativo – Divulgação Institucional (cargo 1) da Câmara dos Deputados: formados em Comunicação Social com habilitação em Publicidade e Propaganda ou em Propaganda e Marketing, com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027. A seleção dos assuntos segue o conteúdo programático do edital de Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 1: Analista Legislativo – Especialidade: Comunicação Social – Área: Divulgação Institucional. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 52,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Publicitários que vão disputar o cargo de Analista Legislativo – Divulgação Institucional (cargo 1) da Câmara dos Deputados: formados em Comunicação Social com habilitação em Publicidade e Propaganda ou em Propaganda e Marketing, com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027, com conteúdo direcionado a Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 1: Analista Legislativo – Especialidade: Comunicação Social – Área: Divulgação Institucional e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Publicitários que vão disputar o cargo de Analista Legislativo – Divulgação Institucional (cargo 1) da Câmara dos Deputados: formados em Comunicação Social com habilitação em Publicidade e Propaganda ou em Propaganda e Marketing, com registro profissional no MTE, que farão a prova do Cebraspe em 17/01/2027. A seleção dos assuntos segue o conteúdo programático do edital de Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 1: Analista Legislativo – Especialidade: Comunicação Social – Área: Divulgação Institucional. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Qual o preço da apostila de Divulgação Institucional da Câmara dos Deputados?
 R$ 52,90, pago uma vez só. Você recebe o PDF de 1.319 páginas com 2.849 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 8 capítulos com resumo.

@@ -28,7 +28,7 @@
 - Correção de Redação Trilha Aprova: 60 correções incluídas
 - PDF liberado na hora, com leitura confortável
 
-## Capítulos do audiobook (22)
+## Assuntos para revisar no audiobook (22 capítulos)
 1. **Boas-vindas e como usar o curso** — Aula 0 · 12 min
 2. **Como a banca corrige** — Aula 1 · 13 min
 3. **Ler a proposta: comando, gênero, tema e recorte** — Aula 2 · 12 min

@@ -1,6 +1,6 @@
 # Apostila Ministério da Saúde — Gestor (FNS) (Instituto Avalia) — PDF + Audiobook
 
-> Apostila Ministério da Saúde 2026 Gestor · Processo Seletivo FNS (Instituto Avalia) em PDF + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 2.121 páginas e 2.117 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao perfil 406 – gestor do ministério da saúde – fundo nacional de saúde (vagas em brasília, subsídio de r$ 10.354,29), tendo como referência Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor e a banca Instituto Avalia.
+> Apostila Ministério da Saúde 2026 Gestor · Processo Seletivo FNS (Instituto Avalia) em PDF + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 2.121 páginas e 2.117 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29). Referências para a seleção dos assuntos e o treino de questões: Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor e a banca Instituto Avalia.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/ministerio-saude-gestor-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/ministerio-saude-gestor-2026.md
@@ -30,7 +30,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O processo seletivo do Gestor e as Políticas Públicas de saúde**
 2. **Legislação do SUS, parte 1: Lei nº 8.080/1990**
 3. **Legislação do SUS, partes 2 e 3: Lei nº 8.142, Decreto nº 7.508, LC nº 141 e Decreto nº 1.232**
@@ -52,14 +52,14 @@
 - **Data da prova:** 17/01/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29), com conteúdo direcionado a Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor e à banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29). A seleção dos assuntos segue o conteúdo programático do edital de Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor. Os exercícios consideram o perfil da banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29), com conteúdo direcionado a Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor e à banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29). A seleção dos assuntos segue o conteúdo programático do edital de Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor. Os exercícios consideram o perfil da banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila do Ministério da Saúde 2026 para Gestor?
 R$ 34,90 em pagamento único, com PDF de 2.121 páginas, 2.117 questões comentadas, 2 simulados de 50 questões, lei seca completa e audiobook em 8 capítulos.
