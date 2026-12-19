@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 905423090
-  SRC_SIZE: 14822518
-  RODADA: 4
+  SRC_ASSET: 905502764
+  SRC_SIZE: 14832809
+  RODADA: 5
   PASTA: "EAGS 2028 Eletrônica BET"
 jobs:
   montar:
