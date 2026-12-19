@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 907559972
-  SRC_SIZE: 16740330
-  RODADA: 1
+  SRC_ASSET: 907580596
+  SRC_SIZE: 16743304
+  RODADA: 2
   PASTA: "EAGS 2028 Obras SOB"
 jobs:
   montar:
