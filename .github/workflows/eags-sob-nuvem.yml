@@ -1,0 +1,66 @@
+name: EAGS SOB - montagem, portões e roteiros do áudio na nuvem
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/eags-sob-nuvem.yml']
+permissions:
+  contents: write
+concurrency:
+  group: eags-sob-nuvem
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  SRC_ASSET: 907559972
+  SRC_SIZE: 16740330
+  RODADA: 1
+  PASTA: "EAGS 2028 Obras SOB"
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - name: Baixar pacote de texto
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$SRC_ASSET > src.zip
+          test "$(stat -c%s src.zip)" -eq $SRC_SIZE
+          B="$HOME/Documents/TRILHA_APROVA/3_PASTAS_DE_TRABALHO"; mkdir -p "$B" && unzip -q src.zip -d "$B"
+          echo "B=$B" >> $GITHUB_ENV
+      - name: Montar teoria, lei seca, itens, seleção, simulados e módulos com questões
+        run: |
+          cd "$B/$PASTA"
+          set -o pipefail; for s in montar_teoria selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -12; done
+          python -I validar.py | tail -4
+      - name: Portões de qualidade
+        run: |
+          set +e
+          D="$B/$PASTA"; mkdir -p "$GITHUB_WORKSPACE/out"
+          python -I "$B/_Operação/normalizar_texto.py" "$D" | tail -3
+          (cd "$D" && python -I montar.py | tail -1)
+          (cd "$D/publicacao" && python -I gerar_textos.py | tail -1)
+          for g in auditar_conteudo auditar_leitura conferir_alternativas conferir_lei_seca rotulo_colado; do
+            echo "== $g"; python -I "$B/_Operação/$g.py" "$D" > "$GITHUB_WORKSPACE/out/$g.log" 2>&1; echo "saida=$?"; tail -25 "$GITHUB_WORKSPACE/out/$g.log"
+          done
+          (cd "$D" && python -I validar.py > "$GITHUB_WORKSPACE/out/validar.log" 2>&1; echo "validar saida=$?"; tail -2 "$GITHUB_WORKSPACE/out/validar.log")
+      - name: Roteiros do audiobook
+        run: |
+          cd "$B/$PASTA/publicacao" && python -I gerar_textos.py
+      - name: Pedidos de revisão (Gemini) com o texto oficial das normas anexado
+        run: |
+          D="$B/$PASTA"; mkdir -p "$D/_revisao"
+          for f in "$D"/modulos/{00,01,02,03,04,05,06,07,08,09,10,11,12}-*.md; do n=$(basename "$f" | cut -c1-2)
+            python -I "$B/_Operação/pedido_revisao.py" "$D" "modulos/$(basename "$f")" "$D/_revisao/pedido_$n.txt" \
+              "CONTEXTO FIXO: hoje é 19/12/2026. Apostila do Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento da Aeronáutica (EA EAGS 2028), especialidade Obras (SOB), Instruções Específicas IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123, de 07/12/2026, DOU 15/12/2026): inscrições de 15/12/2026 (10h) a 05/01/2027 (15h), taxa R$ 100,00, prova escrita em 11/04/2027 (início 9h40, 4h20 de duração) com Língua Portuguesa e Conhecimentos Especializados, múltipla escolha de 4 alternativas, grau mínimo 5 em cada disciplina, média final (LP + 2CE)/3, desempate LP, CE, maior idade; 173 vagas no exame, 4 de SOB (3 ampla + 1 pretos e pardos, nenhuma indígena ou quilombola, Lei 15.142/2025); escolaridade: Ensino Médio + Curso Técnico em Edificações (ou Construção Civil) de no mínimo 1.200 horas; idade 17 a 25 anos até 31/12/2028. Anexo III para SOB (item 2.5): 1 Língua Portuguesa (Cegalla; Cunha e Cintra; Fiorin e Savioli; Aurélio; Houaiss); 2.5.1 materiais de construção (Bauer, v. 1 e 2); 2.5.2 construção civil (Borges, Prática das pequenas construções; Yazigi, A técnica de edificar; Pacheco; Pinheiro et al.); 2.5.3 mecânica dos solos (Carlos de Sousa Pinto, Curso básico de mecânica dos solos); 2.5.4 topografia (Veiga, Zanetti e Faggion, Fundamentos de topografia); 2.5.5 estruturas (Süssekind; Botelho e Marchetti; NBR 6118:2024); 2.5.6 instalações hidráulicas e sanitárias (Creder; NBR 5626:2020; NBR 8160:1999); 2.5.7 instalações elétricas (Creder; NBR 5410); 2.5.8 a 2.5.11 NR-6, NR-10, NR-18 e NR-35. FATOS JÁ CONFERIDOS (não contestar sem citar a fonte oficial): IE — portões das 8h às 9h, gabaritos provisórios em 13/04/2027; estágio de cerca de 1 ano na EEAR, em Guaratinguetá-SP; PPE só eliminatória, grau mínimo 6; cada avaliador usa a sua Ficha de Avaliação de Desempenho e no fim os resultados são consolidados (art. 198); cada procedimento vale 1 ou 0 (art. 200); calculadora proibida nas Provas Escritas e na PPE (art. 324, V). A IE não descreve as tarefas da PPE de SOB; a sugestão de treino do Módulo 0 está rotulada como sugestão. A IE não fixa o número de questões; 100 (40 + 60) é o formato das últimas edições. NRs: textos vigentes anexados — NR-6 até a Portaria MTE 57/2025; NR-10 da Portaria 598/2004 com as Portarias 508/2016 e 915/2019 (a Portaria MTE 737/2026 só entra em vigor em 01/06/2027, depois da prova); NR-18 até a Portaria MTE 836/2026 (o edital cita a Portaria MTE 09/2025); NR-35 com as Portarias 4.218/2022, 1.680/2025 e 1.259/2026. A NR-18 vigente proíbe o tubulão de ar comprimido (18.7.2.23) e limita o tubulão escavado manualmente a 15 m, encamisado, com diâmetro mínimo de 0,9 m. As normas ABNT são protegidas por direito autoral: os módulos explicam os conceitos e valores sem reproduzir o texto — não peça transcrição literal das NBR; confira os valores pelo conhecimento técnico corrente e pela bibliografia. O produto é um combo: PDF + audiobook (8 capítulos + resumo); mencionar o audiobook é correto. A apostila tem 13 módulos: 00 mapa, 01 e 02 Língua Portuguesa, 03 materiais de construção, 04 construção civil I (terreno a fundações), 05 construção civil II (alvenaria a orçamento), 06 mecânica dos solos, 07 topografia, 08 estruturas, 09 instalações hidráulicas e sanitárias, 10 instalações elétricas, 11 NR-6, NR-10, NR-18 e NR-35, 12 dois simulados de 100 questões (40 LP + 60 SOB, gabarito comentado no PDF; o arquivo revisado do Módulo 12 traz só a apresentação). Audiobook: cap. 1 = Módulos 0 a 2; cap. 2 = 3; cap. 3 = 4 e 5; cap. 4 = 6; cap. 5 = 7; cap. 6 = 8; cap. 7 = 9 e 10; cap. 8 = 11. Cada arquivo revisado é UM módulo do PDF; nos Módulos 1 a 11 as questões e os gabaritos são acrescentados na montagem final — não aponte falta de questões. As ressalvas sobre a PPE, o número de questões, as vagas, a média e o plano de estudo ficam SÓ no Módulo 0. O Módulo 12 pode explicar como corrigir o simulado. A Língua Portuguesa é a mesma das apostilas de Informática, Eletrônica, Enfermagem e Eletricidade do mesmo exame, já revisada: o Módulo 1 traz texto, coesão, tipos de discurso, fonética, acentuação, ortografia, formação e classes de palavras e só uma prévia das figuras; o Módulo 2 traz pontuação, sintaxe, concordância, regência, crase, colocação pronominal e figuras. Reaver segue Cegalla. A teoria de Português segue a NGB. Formato editorial: tabelas, exemplos resolvidos e os quadros Revisão rápida e Pegadinhas são escolha didática — só aponte cara de robô citando o trecho. O nível é de técnico de nível médio (edificações): não peça conteúdo de engenharia além do que a bibliografia traz. Normas anexadas servem só para conferir o que o módulo afirma sobre elas. Este é o módulo $n (só a teoria). Conferir fidelidade ao Anexo III e correção técnica (fórmulas, unidades, valores numéricos, exemplos resolvidos, valores de norma e itens literais das NR)." | tail -1
+            grep -q "correção técnica (fórmulas, unidades, valores numéricos" "$D/_revisao/pedido_$n.txt" || { echo "FAIL contexto do pedido $n cortado (aspas no texto?)"; exit 1; }
+          done
+      - name: Devolver resultado ao rascunho
+        if: always()
+        run: |
+          D="$B/$PASTA"
+          cp -R "$GITHUB_WORKSPACE/out" "$D/_portoes" 2>/dev/null
+          (cd "$B" && zip -qr "$GITHUB_WORKSPACE/res.zip" "$PASTA" -x "*/v1/fonts/*")
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=eags_sob_res_$RODADA.zip" -H 'Content-Type: application/zip' --input "$GITHUB_WORKSPACE/res.zip" -q '.id,.size'
+      - name: Reprovar se algum portão falhou
+        run: |
+          cd out; ! grep -l "^FAIL\|Traceback" *.log || { grep -h "^FAIL\|Traceback" *.log | head -20; exit 1; }
