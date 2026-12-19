@@ -25,7 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: eags-2028-obras, PASTA: 'EAGS 2028 Obras SOB', MINPAG: 450, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Obras (SOB)|Gabarito comentado — Simulado 2|Bauer|Yazigi|Atterberg|SIRGAS|NBR 6118|NBR 5626|NBR 8160|NBR 5410|18.7.2.23|35.5.2|QUESTÕES', NAO: 'CONFEF|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Especialidade Eletrônica|Especialidade Enfermagem|Especialidade Eletricidade|Gussow|Mamede|NBR 14039|Boylestad|Malvino|Marco Civil|Vigência encerrada|§ § 1'}
+          - {SLUG: eags-2028-obras, PASTA: 'EAGS 2028 Obras SOB', MINPAG: 450, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Obras (SOB)|Gabarito comentado — Simulado 2|Bauer|Yazigi|Atterberg|SIRGAS|NBR 6118|NBR 5626|NBR 8160|NBR 5410|18.7.2.23|35.5.2|1.749 QUESTÕES', NAO: 'CONFEF|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Especialidade Eletrônica|Especialidade Enfermagem|Especialidade Eletricidade|Gussow|Mamede|NBR 14039|Boylestad|Malvino|Marco Civil|Vigência encerrada|§ § 1'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
