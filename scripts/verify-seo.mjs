@@ -460,5 +460,22 @@ if (!keyFile) {
   else ok(`${pags.length} páginas de apostila com texto próprio (par mais parecido: ${Math.round(pior[0] * 100)}%, limite ${LIMITE * 100}%)`);
 }
 
+// Verifica a saída final, inclusive metadados e respostas de FAQ. Nomes de disciplinas
+// e assuntos previstos em edital podem conter a sigla sem descrever o produto.
+{
+  const promessa = /\b(?:audiobooks?|narraç(?:ão|ões)|apostilas?|correç(?:ão|ões)|explicaç(?:ão|ões)|questões|redaç(?:ão|ões))\s+(?:(?:feit|gerad|produzid|narrad)[oa]s?\s+)?(?:com|por)\s+(?:IA\b|inteligência artificial)|\b(?:A IA (?:explica|mostra|pode errar)|Explicar com IA|Assinatura e IA)\b/i;
+  for (const arquivo of ['index.html', 'sobre.html', 'concursos.html', 'perguntas-frequentes.html',
+    'apostilas-para-concurso.html', 'plus.html', 'banco-de-questoes.html', 'corretor.html',
+    'banco-questoes.js', 'ia-explica.js', 'trilha-ads.js', 'llms.txt', 'llms-full.txt']) {
+    if (promessa.test(read('public/' + arquivo))) fail('Revisar descrição do material em ' + arquivo);
+  }
+  const guia = read('public/concursos.html');
+  for (const destino of ['/apostilas-para-concurso', '/apostilas-por-banca', '/banco-de-questoes', '/ferramentas/edital-verticalizado']) {
+    if (!guia.includes('href="' + destino + '"') || !exists('public' + destino + '.html')) fail('Link ausente ou inválido na página de concursos ' + destino);
+  }
+  if (!guia.includes('Como participar de um concurso público?') || !guia.includes('Como prestar concurso público')) fail('Orientação de inscrição ausente');
+  if (!read('public/sobre.html').includes('conteúdo programático do cargo')) fail('Falta indicar a base da apostila');
+}
+
 if (failed) process.exit(1);
 console.log('\nVerificação de SEO/GEO aprovada: indexação, dados estruturados e camada para IAs.');

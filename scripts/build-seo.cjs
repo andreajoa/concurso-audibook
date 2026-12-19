@@ -129,7 +129,7 @@ const organization = {
   alternateName: 'Trilha Aprova — Apostilas para Concursos Públicos',
   url: ORIGIN + '/',
   email: SUPPORT_EMAIL,
-  description: 'Editora digital independente de apostilas em PDF com audiobook incluso e questões comentadas para concursos públicos em todo o Brasil.',
+  description: 'A Trilha Aprova publica apostilas para concursos por cargo e banca, com teoria em PDF, questões comentadas e revisão em audiobook.',
   logo: { '@type': 'ImageObject', '@id': ORIGIN + '/#logo', url: ORIGIN + '/assets/trilha-aprova-logo.webp', width: 180, height: 84, caption: 'Trilha Aprova' },
   image: { '@id': ORIGIN + '/#logo' },
   sameAs: [INSTAGRAM_URL],
@@ -753,7 +753,7 @@ for (const p of products) {
       ? 'Esta apostila trabalha produção textual e redação para candidatos de ensino fundamental completo em concursos municipais e estaduais. O gênero textual e os critérios cobrados variam conforme o edital; não substitui as demais disciplinas específicas de um cargo.'
       : isTransversal
         ? `Este material transversal foi elaborado para ${p.audience}, reunindo os tópicos recorrentes de ${p.shortName} cobrados pelas principais bancas organizadoras em ${p.contest.toLowerCase()}. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo.`
-        : `Esta apostila foi desenvolvida especificamente para ${p.audience}, com conteúdo direcionado a ${p.contest} e à banca ${p.examBoard}.`;
+        : `O material é voltado a ${p.audience}. A seleção dos assuntos segue o conteúdo programático do edital de ${p.contest}. Os exercícios consideram o perfil da banca ${p.examBoard}.`;
 
   const fit = fitCore;
 
@@ -890,7 +890,7 @@ for (const p of products) {
     `<ul class="combo-checks">${checks.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
     `<div class="combo-price-row"><div><span class="combo-price-label">${p.kind === 'curso' ? 'Curso + correção + audiobook por' : '3 cadernos + audiobook por'}</span><span class="combo-price">${brl(p.priceCents)}</span><span class="combo-price-note">pagamento único · acesso imediato</span></div>` +
     `<a class="combo-buy" href="${buyUrl}">Quero o combo completo</a></div>` +
-    (hasSample ? `<a class="combo-sample-link" href="#amostra">Ver amostra grátis antes de comprar</a>` : '') +
+    (hasSample || hasAudioSample ? `<a class="combo-sample-link" href="#amostra">${hasSample && hasAudioSample ? 'Ler e ouvir amostras grátis' : hasSample ? 'Ver amostra grátis em PDF' : 'Ouvir um trecho grátis'}</a>` : '') +
     '<a class="combo-member-link" href="/membros">Membros do Clube Trilha Aprova têm 15% de desconto na 1ª compra →</a>' +
     '</div><div class="combo-visual-wrap">' + visual + '</div></div></section>' +
     (p.exam && p.exam.suspended ? `<div class="combo-countdown combo-suspenso" role="note"><strong>${esc(p.exam.suspendedTitle || 'Concurso suspenso')}</strong> · ${esc(p.exam.suspendedNote || 'Inscrições e provas aguardam nova data.')}</div>`
@@ -907,14 +907,14 @@ for (const p of products) {
     '</div></section>' +
     (p.slug.startsWith('see-sp-professor-') ? '<section class="combo-section"><h2>Vagas na sua região e cidade de prova</h2><p>Veja quantas vagas há em cada uma das 11 regiões de classificação, em quais das 77 cidades a prova é aplicada e a qual região pertence o seu município: <a href="/concurso-professor-see-sp-2027">concurso professor SEE-SP 2027 por região e cidade</a>.</p></section>' : '') +
     (hasSample || hasAudioSample ? '<section class="combo-section combo-sample" id="amostra"><h2>Experimente antes de comprar</h2>' +
-      '<p>Selecionamos as partes mais fortes da apostila: capa, sumário, páginas de teoria com dicas e quadros e um trecho dos simulados.</p><div class="combo-sample-row">' +
+      (hasSample ? '<p>Compare o sumário com as matérias do seu edital e veja como os temas são apresentados no PDF.</p>' : '') + '<div class="combo-sample-row">' +
       (hasSample ? `<a class="combo-sample-pdf" href="${sampleBase}.pdf?v=${ASSET_VERSION}" target="_blank" rel="noopener">Ler a amostra em PDF</a>` : '') +
       (hasAudioSample ? `<div class="combo-sample-audio"><span>Ouça 1 minuto e meio do audiobook</span><audio controls preload="none" src="${sampleBase}.mp3?v=${ASSET_VERSION}"></audio></div>` : '') +
       '</div></section>' : '') +
     pratica +
     `<section class="combo-section"><h2>Conteúdo da apostila</h2><ul class="combo-list">${p.proofPoints.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
     `<p class="combo-desc">${esc(p.description)}</p></section>` +
-    `<section class="combo-section"><h2>Audiobook: os ${nCap} capítulos</h2><ol class="chapter-list">${p.assets.chapters.map(c => `<li><strong>${esc(c.title)}</strong>${c.subtitle ? `<p>${esc(c.subtitle)}</p>` : ''}</li>`).join('')}</ol></section>` +
+    `<section class="combo-section"><h2>O que revisar no audiobook em ${nCap} capítulos</h2><ol class="chapter-list">${p.assets.chapters.map(c => `<li><strong>${esc(c.title)}</strong>${c.subtitle ? `<p>${esc(c.subtitle)}</p>` : ''}</li>`).join('')}</ol></section>` +
     `<section class="combo-section"><h2>Este material serve para o meu concurso?</h2><p>${esc(fit)} Confira o conteúdo programático e as retificações no site oficial antes de comprar.</p></section>` +
     `<section class="combo-pack"><p class="combo-perks combo-perks-dark"><span>${PERK}</span><span>+ Audiobook incluso</span></p><h2>O pacote completo</h2><ul class="combo-list">` +
     ordered.map((c, i) => `<li><strong>${i + 1}. ${esc(c.titulo)}</strong> — ${esc(c.detalhe)}</li>`).join('') +
@@ -949,10 +949,10 @@ for (const p of products) {
   const productLead = p.preEdital
     ? (p.preEditalLead || `Prepare-se para SME-SP PEIF com 220 páginas de estudo, resumo complementar e ${p.assets.chapters.length} capítulos de audiobook, por ${brl(p.priceCents)} em pagamento único. Esta é uma edição pré-edital da Trilha Aprova: confirme a banca, as regras e o programa no futuro edital oficial.`)
     : isTransversal
-      ? `${p.name} é um material digital transversal de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. Escrito por ${AUTHOR_NAME} para ${p.audience.toLowerCase()}, com foco nas principais bancas organizadoras do país.`
+      ? `${p.name} é um material digital transversal de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. Reúne assuntos recorrentes nas provas das principais bancas e atende a ${p.audience}.`
       : p.kind === 'curso'
         ? `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne curso em PDF, modelos, correção orientativa, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook para ${p.audience.toLowerCase()}.`
-        : `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. Foi escrito por ${AUTHOR_NAME} para ${p.audience.toLowerCase()}, tendo como referência ${p.contest} e a banca ${p.examBoard}.`;
+        : `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. O estudo é direcionado a ${p.audience}. Referências para a seleção dos assuntos e o treino de questões: ${p.contest} e a banca ${p.examBoard}.`;
 
   writeMarkdownMirror(path, [
     `# ${h1Text}`,
@@ -971,7 +971,7 @@ for (const p of products) {
     '## Destaques do material',
     ...p.proofPoints.map(pt => `- ${pt}`),
     '',
-    `## Capítulos do audiobook (${nCap})`,
+    `## Assuntos para revisar no audiobook (${nCap} capítulos)`,
     ...p.assets.chapters.map((c, i) => `${i + 1}. **${c.title}**${c.subtitle ? ` — ${c.subtitle}` : ''}`),
     '',
     ...fichaMd(p, 'Ficha do concurso'),
@@ -1131,7 +1131,7 @@ renderPage({
 });
 
 /* Trilha Plus (04/12/2026): a assinatura mensal do portal. A apostila continua com pagamento único;
-   o Plus guarda o caderno de erros em todos os aparelhos e libera 20 correções de redação com IA por mês.
+   o Plus guarda o caderno de erros em todos os aparelhos e libera 20 correções de redação por mês.
    Grátis continua existindo como amostra: 1 correção por mês e o caderno em um aparelho. */
 /* ------------------------------------------------------------------ *
  * Banco de questões: páginas de cauda longa por concurso e por matéria
@@ -1202,7 +1202,7 @@ for (const c of BANCO.concursos) {
       '<h2>Cargos com prova no banco</h2><ul>' + cargos.map(([n, t]) => `<li>${esc(n)}: ${fmtInt(t)} questões</li>`).join('') + '</ul>' +
       '<h2>Matérias cobradas</h2><ul>' + mats.slice(0, 30).map(([n, t]) => `<li>${esc(n)}: ${fmtInt(t)} questões</li>`).join('') + '</ul>' +
       `<h2>De onde vêm estas questões</h2><p>Do caderno de prova oficial e do gabarito definitivo publicados pela ${c.banca} na página pública do concurso. Questões anuladas e as que dependem de figura ficam de fora. Cada questão traz o link para o PDF oficial.</p>` +
-      '<p>Para resolver sem limite e ter a explicação dos erros com IA, conheça o <a href="/plus">Trilha Plus</a>. Veja também o <a href="/banco-de-questoes">banco completo</a>, o <a href="/ferramentas/caderno-de-erros">caderno de erros</a>, as <a href="/apostilas-para-concurso">apostilas com audiobook</a> e os <a href="/concursos">concursos abertos</a>.</p>',
+      '<p>Para resolver sem limite e ter a explicação dos erros, conheça o <a href="/plus">Trilha Plus</a>. Veja também o <a href="/banco-de-questoes">banco completo</a>, o <a href="/ferramentas/caderno-de-erros">caderno de erros</a>, as <a href="/apostilas-para-concurso">apostilas com audiobook</a> e os <a href="/concursos">concursos abertos</a>.</p>',
     faq: [
       [`As questões de ${corta(curto, 60)} são da prova real?`, `Sim. Vêm do caderno de prova oficial publicado pela ${c.banca}, com a resposta do gabarito definitivo.`],
       ['Quantas questões posso resolver de graça?', 'Dez por dia, sem cadastro. No Trilha Plus não há limite.']
@@ -1244,7 +1244,7 @@ for (const [k, v] of Object.entries(bancoMaterias).filter(([, v]) => v.total >= 
     body:
       '<h2>Provas com questões de ' + esc(m) + '</h2><ul>' +
       v.provas.sort((a, b) => b[1] - a[1]).map(([p, t]) => `<li><a href="${p.path}">${esc(p.titulo)} (${p.banca} ${p.ano || ''})</a>: ${fmtInt(t)} questões</li>`).join('') + '</ul>' +
-      '<h2>Como treinar</h2><p>Abra a prova, escolha o cargo e selecione a matéria no filtro. No treino o gabarito oficial aparece a cada resposta; no simulado, 20 questões com cronômetro. Errou? A IA explica. Sem limite no <a href="/plus">Trilha Plus</a>.</p>' +
+      '<h2>Como treinar</h2><p>Abra a prova, escolha o cargo e selecione a matéria no filtro. No treino o gabarito oficial aparece a cada resposta; no simulado, 20 questões com cronômetro. Errou? Veja a explicação da resposta. Sem limite no <a href="/plus">Trilha Plus</a>.</p>' +
       '<p>Veja também o <a href="/banco-de-questoes">banco completo</a>, o <a href="/ferramentas/caderno-de-erros">caderno de erros</a> e as <a href="/apostilas-para-concurso">apostilas com audiobook</a>.</p>',
     faq: [[`As questões de ${m} são de provas reais?`, 'Sim. Todas vêm de cadernos de prova oficiais, com o gabarito definitivo da banca.']],
     trail: [['Banco de questões', '/banco-de-questoes']],
@@ -1262,7 +1262,7 @@ renderPage({
   description: 'Resolva questões reais de concursos, tiradas das provas oficiais publicadas pela banca, com gabarito definitivo, treino e simulado. 10 por dia grátis.',
   kicker: 'BANCO DE QUESTÕES · PROVAS OFICIAIS',
   lead: 'Questões reais de concursos já aplicados, copiadas do caderno de prova oficial que a própria banca publica, com o gabarito definitivo. Treine por concurso, cargo e matéria ou faça um simulado com cronômetro.',
-  keyFacts: [['Questões no banco', '<span data-bq-total>—</span>'], ['Origem', 'Cadernos de prova e gabaritos oficiais'], ['Grátis', '10 respostas por dia, sem cadastro'], ['Trilha Plus', 'Sem limite + explicação com IA']],
+  keyFacts: [['Questões no banco', '<span data-bq-total>—</span>'], ['Origem', 'Cadernos de prova e gabaritos oficiais'], ['Grátis', '10 respostas por dia, sem cadastro'], ['Trilha Plus', 'Questões sem limite e 60 explicações por mês']],
   body:
     '<section class="tool" aria-labelledby="bq-app"><h2 id="bq-app">Resolva agora</h2><div data-banco-questoes></div>' +
     '<noscript><p>O banco de questões precisa de JavaScript para funcionar.</p></noscript></section>' +
@@ -1270,16 +1270,16 @@ renderPage({
     '<p>Cada questão sai do caderno de prova oficial que a banca publica na página pública do concurso, e a resposta vem do gabarito definitivo, já com os recursos julgados. Questões anuladas ficam de fora, assim como as que dependem de figura ou gráfico, até que possamos mostrá-las do jeito da prova. Abaixo de cada questão há o link para o PDF oficial e para a página do concurso.</p>' +
     '<p>Prova de concurso público é ato oficial e não tem proteção de direito autoral (Lei 9.610/1998, art. 8º, inciso I). Textos de apoio são reproduzidos como aparecem na prova, com a referência que a própria prova traz. A organização, a classificação por matéria e as explicações são do Trilha Aprova; não copiamos bancos de outras plataformas.</p>' +
     '<h2>Treino ou simulado</h2>' +
-    '<p>No treino você vê o gabarito oficial a cada resposta. No simulado, 20 questões seguidas com cronômetro e o resultado por matéria no fim. Errou? Com um clique a IA explica a resposta certa, por que a sua alternativa está errada e qual era a pegadinha. Anote o erro no <a href="/ferramentas/caderno-de-erros">caderno de erros</a> para ele voltar na revisão.</p>' +
+    '<p>No treino você vê o gabarito oficial a cada resposta. No simulado, 20 questões seguidas com cronômetro e o resultado por matéria no fim. Errou? Veja o raciocínio por trás do gabarito e onde sua alternativa falhou. Anote o erro no <a href="/ferramentas/caderno-de-erros">caderno de erros</a> para ele voltar na revisão.</p>' +
     '<h2>Grátis e Trilha Plus</h2>' +
-    '<p>Sem cadastro, você responde 10 questões por dia. No <a href="/plus">Trilha Plus</a> (R$ 24,90 por mês) não há limite de questões, e você tem 60 explicações com IA, 20 correções de redação por mês e o caderno de erros em todos os aparelhos.</p>' +
+    '<p>Sem cadastro, você responde 10 questões por dia. No <a href="/plus">Trilha Plus</a> (R$ 24,90 por mês) não há limite de questões, e você tem 60 explicações, 20 correções de redação por mês e o caderno de erros em todos os aparelhos.</p>' +
     '<h2>Pedido de remoção</h2>' +
     '<p>É autor de um texto de apoio ou representa a banca e quer que algum conteúdo saia do banco? Escreva pelo <a href="/contato">atendimento</a> indicando a questão; removemos o conteúdo indicado.</p>' + bancoIndiceHtml,
   faq: [
     ['As questões são reais?', 'Sim. Todas vêm do caderno de prova oficial publicado pela banca, com a resposta do gabarito definitivo.'],
     ['Preciso me cadastrar?', 'Não. São 10 respostas grátis por dia sem cadastro. Para resolver sem limite, assine o Trilha Plus.'],
     ['De quais bancas são as questões?', 'Começamos pelas provas da FGV, que publica os cadernos e os gabaritos definitivos na página de cada concurso. Outras bancas entram à medida que publicam as provas.'],
-    ['A explicação com IA é confiável?', 'Ela parte do gabarito oficial, mas pode errar. Use como apoio e confira no material de estudo.']
+    ['Como conferir a explicação de uma questão?', 'Ela parte do gabarito oficial, mas pode errar. Use como apoio e confira no material de estudo.']
   ],
   styles: ['/ferramentas.css', '/banco-questoes.css'],
   scripts: ['/banco-questoes.js'],
@@ -1290,24 +1290,24 @@ renderPage({
 renderPage({
   path: '/plus',
   title: 'Trilha Plus: caderno de erros sincronizado e 20 correções de redação por mês',
-  metaTitle: 'Trilha Plus: correção de redação com IA por R$ 24,90/mês',
-  description: 'Trilha Plus por R$ 24,90/mês: 20 correções de redação com IA, nota por critério e caderno de erros em todos os aparelhos. Cancele quando quiser.',
+  metaTitle: 'Trilha Plus | Correção de redação e questões para concursos',
+  description: 'Treine para concursos com 20 correções de redação e 60 explicações de questões por mês. Veja sua nota por critério e revise os erros por R$ 24,90/mês.',
   kicker: 'TRILHA PLUS · ASSINATURA MENSAL',
-  lead: 'A apostila você paga uma vez. O Plus é para o estudo de todo dia: correção de redação com IA, com nota por critério e versão reescrita, e o seu caderno de erros guardado e igual no celular e no computador.',
-  keyFacts: [['Preço', 'R$ 24,90 por mês'], ['Redação', '20 correções com IA por mês'], ['Caderno de erros', 'Sincronizado em todos os aparelhos'], ['Cancelamento', 'Quando quiser, nesta página']],
+  lead: 'Resolva questões de provas anteriores sem limite e entenda seus erros. A cada mês, o Trilha Plus inclui 60 explicações de questões e 20 correções de redação com nota por critério. As apostilas são vendidas à parte, em pagamento único.',
+  keyFacts: [['Preço', 'R$ 24,90 por mês'], ['Redação', '20 correções por mês'], ['Caderno de erros', 'Sincronizado em todos os aparelhos'], ['Cancelamento', 'Quando quiser, nesta página']],
   body:
     '<h2>O que vem no Plus</h2>' +
     '<div class="plus-grid">' +
-    '<article class="plus-card"><span class="plus-tag">Redação</span><h3>20 correções com IA por mês</h3><p>Mande a foto da redação escrita à mão, um PDF ou o texto. Em menos de um minuto: nota por critério, cada erro com a correção, dicas para o próximo texto e uma versão reescrita para baixar. <a href="/corretor">Abrir o corretor →</a></p></article>' +
-    '<article class="plus-card"><span class="plus-tag">IA</span><h3>60 explicações de questão por mês</h3><p>Errou e não entendeu? Cole a questão e a IA mostra a resposta explicada, por que a sua alternativa está errada, o conceito que decide e a pegadinha. <a href="/ferramentas/caderno-de-erros#ia-explica">Explicar uma questão →</a></p></article>' +
+    '<article class="plus-card"><span class="plus-tag">Redação</span><h3>20 correções por mês</h3><p>Mande a foto da redação escrita à mão, um PDF ou o texto. Em menos de um minuto: nota por critério, cada erro com a correção, dicas para o próximo texto e uma versão reescrita para baixar. <a href="/corretor">Abrir o corretor →</a></p></article>' +
+    '<article class="plus-card"><span class="plus-tag">Questões</span><h3>60 explicações de questões por mês</h3><p>Errou e não entendeu? Cole o enunciado e as alternativas para entender o gabarito e descobrir qual conceito revisar. <a href="/ferramentas/caderno-de-erros#explicacao">Explicar uma questão →</a></p></article>' +
     '<article class="plus-card"><span class="plus-tag">Caderno de erros</span><h3>O mesmo caderno em todos os aparelhos</h3><p>O erro anotado no celular entra na fila de revisão do computador, e a trilha do dia dos dois aparelhos conta os mesmos erros. O que você já anotou sobe junto na primeira vez. <a href="/ferramentas/caderno-de-erros">Abrir o caderno →</a></p></article>' +
     '</div>' +
     '<h2>Grátis × Plus</h2>' +
     '<div class="plus-table"><table><thead><tr><th></th><th>Grátis</th><th>Trilha Plus</th></tr></thead><tbody>' +
-    '<tr><td>Correção de redação com IA</td><td>1 por mês</td><td><b>20 por mês</b></td></tr>' +
+    '<tr><td>Correção de redação</td><td>1 por mês</td><td><b>20 por mês</b></td></tr>' +
     '<tr><td>Caderno de erros</td><td>Em um aparelho</td><td><b>Em todos, sincronizado</b></td></tr>' +
     '<tr><td>Banco de questões de provas oficiais</td><td>10 por dia</td><td><b>Sem limite</b></td></tr>' +
-    '<tr><td>Explicação de questão com IA</td><td>3 por mês</td><td><b>60 por mês</b></td></tr>' +
+    '<tr><td>Explicação de questão</td><td>3 por mês</td><td><b>60 por mês</b></td></tr>' +
     '<tr><td>Cronograma, edital verticalizado, trilha do dia e calculadora</td><td>Grátis</td><td>Grátis</td></tr>' +
     '<tr><td>Preço</td><td>R$ 0</td><td><b>R$ 24,90 por mês</b></td></tr>' +
     '</tbody></table></div>' +
@@ -1321,7 +1321,7 @@ renderPage({
     '<h2>Comprou uma apostila? Você ganha 30 dias de Plus</h2><p>Na sua área do aluno aparece o botão para liberar 30 dias de Trilha Plus, uma vez por compra, sem cartão.</p>' +
     disclaimer,
   faq: [
-    { q: 'A apostila também vira assinatura?', a: 'Não. A apostila continua com pagamento único e acesso ao PDF e ao audiobook. O Trilha Plus é só para os serviços de todo dia: correção de redação com IA e caderno de erros sincronizado.' },
+    { q: 'A apostila também vira assinatura?', a: 'Não. A apostila continua com pagamento único e acesso ao PDF e ao audiobook. O Trilha Plus é só para os serviços de todo dia: correção de redação e caderno de erros sincronizado.' },
     { q: 'Como cancelo?', a: 'Nesta página, em Minha assinatura, no aparelho em que você abriu o link do e-mail. A renovação para na hora e o Plus continua valendo até o fim do mês já pago.' },
     { q: 'O que acontece com o meu caderno se eu cancelar?', a: 'Ele continua no seu aparelho, inteiro. O que para é a sincronização; o que estava guardado não é apagado e volta se você assinar de novo.' },
     { q: 'As correções que sobram acumulam?', a: 'Não. São 20 por mês e elas renovam no dia 1º.' },
@@ -1433,15 +1433,15 @@ const stateNamesSummary = taxonomy.stateHubs.filter(s => s.slug !== 'nacional').
 renderPage({
   path: '/apostilas-para-concurso',
   title: 'Apostilas para Concursos Públicos em PDF e Audiobook',
-  metaTitle: 'Comprar apostila para concurso em PDF com audiobook | Trilha Aprova',
-  description: `Comprar apostila para concurso público em PDF com audiobook incluso e questões comentadas. Pelo edital, a partir de ${brl(MIN_PRICE)} com acesso imediato.`,
+  metaTitle: 'Apostilas para concurso por cargo e banca | PDF e audiobook',
+  description: `Apostilas para concursos por cargo e banca a partir de ${brl(MIN_PRICE)}. Compare o sumário com o edital e estude com PDF, questões comentadas e audiobook.`,
   kicker: 'CATÁLOGO COMPLETO',
-  lead: `A Trilha Aprova publica apostilas digitais para concursos públicos em todo o Brasil. Cada material reúne 3 cadernos no PDF completo, questões comentadas, resumo em áudio e audiobook em capítulos, a partir de ${brl(MIN_PRICE)} em pagamento único, sem assinatura.`,
+  lead: `Escolha o cargo e confira se a banca e as disciplinas correspondem ao seu edital. Nas edições pré-edital, consulte as referências usadas na preparação. Cada apostila inclui PDF, questões comentadas e audiobook em capítulos, a partir de ${brl(MIN_PRICE)} em pagamento único.`,
   keyFacts: [
     ['Apostilas disponíveis', `${products.length} títulos ativos`],
     ['Preço por apostila', `a partir de ${brl(MIN_PRICE)} — pagamento único`],
     ['Bancas cobertas', boardNamesSummary],
-    ['Formatos incluídos', 'PDF completo, resumo em áudio e audiobook em 8 capítulos'],
+    ['Formatos incluídos', 'PDF completo, resumo em áudio e audiobook em capítulos'],
     ['Entrega', 'Digital e imediata após confirmação do pagamento, em todo o Brasil']
   ],
   body:
@@ -1449,8 +1449,8 @@ renderPage({
     catalogDirectoryHtml('/apostilas-para-concurso') +
     '<h2>Todas as apostilas disponíveis</h2>' +
     '<div class="ac-grid">' + products.map(p => apostilaCard(p)).join('') + '</div>' +
-    '<h2>O que vem em cada apostila</h2><ul><li>PDF completo organizado pelo conteúdo programático do edital (combo de 3 cadernos).</li><li>Resumo em áudio para revisão rápida.</li><li>Audiobook em português brasileiro dividido em capítulos por assunto.</li><li>Questões comentadas e simulados no estilo da banca.</li><li>Acesso individual online e para download, recuperável pelo e-mail da compra.</li></ul>' +
-    '<h2>Comprar apostila para concurso: como funciona</h2><p>Para comprar apostila para concurso na Trilha Aprova, escolha a apostila do seu cargo, clique em comprar e pague por Pix ou cartão. A apostila para concurso em PDF e o audiobook são liberados na hora, na sua área individual, sem frete e sem assinatura. Cada concurso tem uma apostila feita pelo edital publicado, com a banca, as disciplinas e os pesos da prova, além de questões comentadas e simulados no formato da banca.</p>' +
+    '<h2>O que vem em cada apostila</h2><ul><li>PDF com o conteúdo organizado por assunto.</li><li>Resumo em áudio para revisão rápida.</li><li>Audiobook em português brasileiro dividido em capítulos por assunto.</li><li>Questões comentadas e simulados no estilo da banca.</li><li>Acesso individual online e para download, recuperável pelo e-mail da compra.</li></ul>' +
+    '<h2>Comprar apostila para concurso: como funciona</h2><p>Para comprar apostila para concurso na Trilha Aprova, escolha a apostila do seu cargo, clique em comprar e pague por Pix ou cartão. A apostila para concurso em PDF e o audiobook são liberados na hora, na sua área individual, sem frete e sem assinatura. Antes de comprar, confira o cargo, a edição e as matérias do sumário.</p>' +
     '<h2>Apostila para concurso em PDF ou impressa?</h2><p>A apostila para concurso em PDF chega na hora, pode ser lida no celular, no computador ou impressa, e é atualizada mais rápido quando o edital muda. Na Trilha Aprova, toda apostila para concurso público vem em PDF com audiobook, para estudar também no trânsito ou na academia.</p>' +
     '<h2>Como escolher a apostila certa</h2><p>Escolha sempre pelo cargo, órgão e banca do seu edital. Se o seu edital ainda não foi publicado ou se você quer reforçar a base comum à maioria das provas, comece pelas <a href="/apostilas/area/materias-basicas-e-redacao">apostilas de matérias básicas e redação</a>. Em caso de dúvida, leia o guia completo sobre <a href="/apostila-para-concurso-como-escolher">como escolher a apostila certa para concurso</a> e use nossas <a href="/ferramentas">ferramentas gratuitas de estudo</a>.</p>' +
     '<h2>Guias regionais — Baixada Santista</h2><ul class="city-links">' + cityLinks + '</ul>' +
@@ -1458,7 +1458,7 @@ renderPage({
   styles: ['/apostila-cards.css'],
   scripts: ['/apostila-cards.js'],
   faq: [
-    { q: 'Onde comprar apostila para concurso?', a: `Na Trilha Aprova, em ${ORIGIN.replace('https://', '')}: cada apostila para concurso é feita pelo edital do cargo, vem em PDF com audiobook e questões comentadas, custa a partir de ${brl(MIN_PRICE)} em pagamento único e é liberada na hora após o Pix ou o cartão.` },
+    { q: 'Onde comprar apostila para concurso?', a: `Na Trilha Aprova, em ${ORIGIN.replace('https://', '')}: escolha pelo cargo e pela banca. A apostila vem em PDF com audiobook e questões comentadas, custa a partir de ${brl(MIN_PRICE)} em pagamento único e é liberada na hora após o Pix ou o cartão.` },
     { q: 'Qual apostila para concurso comprar?', a: 'A do seu cargo e do edital em vigor. Confira se a apostila traz a banca, as disciplinas e os pesos do edital publicado; na Trilha Aprova, cada página mostra o edital usado, o número de páginas, de questões e o sumário antes da compra.' },
     { q: 'Apostila para concurso em PDF vale a pena?', a: 'Sim, quando é feita pelo edital: o PDF chega na hora, custa menos que a impressa, pode ser impresso em casa e é atualizado mais rápido. As apostilas da Trilha Aprova também incluem audiobook e simulados no formato da banca.' },
     { q: 'Quantas apostilas a Trilha Aprova tem hoje?', a: `Atualmente ${products.length} apostilas ativas cobrindo concursos nacionais e estaduais (${stateNamesSummary}), organizadas por banca (${boardNamesSummary}), área e escolaridade. Novos materiais entram continuamente conforme novos editais são publicados.` },
@@ -2112,8 +2112,8 @@ function concursoCard(c, { heading = 'h3' } = {}) {
     (c.editalUrl ? ` · <a href="${esc(c.editalUrl)}" rel="external nofollow noopener" target="_blank">Edital em PDF</a>` : '') +
     ` · <span class="concurso-captura">conferido em ${esc(cn.brDate(c.capturedAt))}</span></p>` +
     (materiais.length
-      ? '<div class="concurso-material"><p><strong>Material de estudo para cargos deste edital</strong></p><ul>' +
-        materiais.map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a> — ${esc(p.audience)}</li>`).join('') +
+      ? '<div class="concurso-material"><p><strong>Apostilas por cargo</strong></p><p>Compare o sumário com o conteúdo programático do edital. Quando houver amostra, você pode ler algumas páginas antes de comprar.</p><ul>' +
+        materiais.map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a> — ${esc(p.audience)}${fs.existsSync(`public/amostras/${p.slug}.pdf`) ? ` · <a href="/amostras/${p.slug}.pdf" aria-label="Ver amostra em PDF de ${esc(p.shortName)}">Ver amostra em PDF</a>` : ''}</li>`).join('') +
         '</ul></div>'
       : '') +
     (arquivo.length
@@ -2150,8 +2150,13 @@ const listaNode = (url, itens) => ({
   const body =
     ufStrip(null) +
     alertaPrazo(concursos) +
-    '<h2>O que está mapeado agora</h2>' +
-    `<p>São ${concursos.length} certame(s) em ${estados.length} estado(s), ${abertos ? abertos + ' com inscrição aberta' : 'nenhum com inscrição aberta neste momento'}. Cada ficha traz o link da página oficial e a data em que conferimos.</p>` +
+    '<h2>Como prestar concurso público pela primeira vez?</h2>' +
+    '<ol><li><strong>Escolha um cargo.</strong> Confira no edital a escolaridade exigida, os requisitos e a cidade de prova.</li>' +
+    '<li><strong>Faça a inscrição no endereço indicado no edital.</strong> Confira o prazo, a taxa e as regras de isenção. Guarde o comprovante e acompanhe a confirmação no site da organizadora.</li>' +
+    '<li><strong>Planeje o estudo.</strong> Use o <a href="/ferramentas/edital-verticalizado">checklist do edital</a> para separar as matérias. Resolva <a href="/banco-de-questoes">questões de provas anteriores</a> e anote os assuntos que precisa revisar.</li></ol>' +
+    '<p>Já escolheu o cargo? <a href="/apostilas-para-concurso">Consulte as apostilas por cargo</a> ou <a href="/apostilas-por-banca">procure pela banca organizadora</a>. A compra de material é opcional e não faz parte da inscrição.</p>' +
+    '<h2>Concursos por estado e município</h2>' +
+    `<p>Acompanhamos ${concursos.length} concursos em ${estados.length} estados. ${abertos ? 'Com inscrições abertas agora: ' + abertos + '.' : 'Nenhum deles está com inscrições abertas neste momento.'} Confira a data de verificação e o link oficial em cada ficha.</p>` +
     estados.map(e =>
       `<h3><a href="/concursos/${e.ufSlug}">${esc(e.ufNome)}</a></h3><ul class="municipio-links">` +
       e.municipios.map(m => `<li><a href="${m.path}">${esc(m.municipio)}</a> — ${m.concursos.length} certame(s), ${esc(m.concursos[0].statusLabel.toLowerCase())}</li>`).join('') +
@@ -2176,10 +2181,10 @@ const listaNode = (url, itens) => ({
   renderPage({
     path,
     title: 'Concursos públicos por estado e município',
-    metaTitle: 'Concursos públicos abertos por estado e município | Trilha Aprova',
-    description: 'Concursos públicos por estado e município: edital, banca, prazo de inscrição e data de prova, com link da página oficial de cada órgão.',
+    metaTitle: abertos ? 'Concursos com inscrições abertas por estado | Trilha Aprova' : 'Concursos por estado e município | Editais e prazos',
+    description: 'Quer prestar concurso público? Consulte os editais por estado e cidade, confira cargos, bancas e prazos e veja onde fazer sua inscrição oficial.',
     kicker: 'CONCURSOS',
-    lead: 'Escolha o estado, depois a cidade. Cada ficha mostra o que o edital diz — banca, prazo de inscrição e data de prova — com o link da página oficial e a data em que a informação foi conferida.',
+    lead: 'Escolha o estado e a cidade para consultar os concursos da região. Confira a situação de cada seleção e abra o edital oficial para ver como participar.',
     keyFacts: [
       ['Certames acompanhados', String(concursos.length)],
       ['Com inscrição aberta', String(concursosAbertos.length)],
@@ -2188,7 +2193,11 @@ const listaNode = (url, itens) => ({
       ['Estados', String(estados.length)]
     ],
     body,
-    faq: concursoFaq,
+    faq: [
+      { q: 'Como participar de um concurso público?', a: 'Escolha um cargo, confira os requisitos no edital e faça a inscrição no site indicado pela organizadora dentro do prazo. Verifique as instruções de pagamento ou isenção e acompanhe a confirmação da inscrição.' },
+      { q: 'Qual concurso posso prestar com ensino médio?', a: 'Procure o quadro de cargos do edital e confira a coluna de escolaridade. Alguns cargos também exigem formação técnica, habilitação ou registro profissional. Verifique todos os requisitos antes de se inscrever.' },
+      ...concursoFaq
+    ],
     nodes: [listaNode(ORIGIN + path, concursos)],
     styles: ['/concursos.css'],
     scripts: ['/concursos.js'],
@@ -2437,28 +2446,28 @@ var seespRegioes = [];
 
 renderPage({
   path: '/sobre',
-  title: 'Sobre a Trilha Aprova e a autoria dos materiais',
-  metaTitle: 'Sobre a Trilha Aprova | Quem escreve as apostilas',
-  description: 'Quem é a Trilha Aprova, quem escreve as apostilas, como os materiais são produzidos e quais são os limites do que prometemos a quem estuda.',
+  title: 'Como a Trilha Aprova prepara as apostilas para concursos',
+  metaTitle: 'Trilha Aprova | Como o edital e a banca orientam as apostilas',
+  description: 'Saiba como o edital do cargo orienta os assuntos da apostila e como o perfil da banca guia as questões. Veja como usar o PDF e o audiobook na revisão.',
   kicker: 'INSTITUCIONAL',
-  lead: `A Trilha Aprova é uma editora digital independente que publica apostilas para concursos públicos em PDF com audiobook. Os materiais são de autoria de ${AUTHOR_NAME} e vendidos em pagamento único, com entrega digital para todo o Brasil. Não temos vínculo com órgãos públicos nem com bancas organizadoras.`,
+  lead: 'Nas apostilas para concursos com edital publicado, a Trilha Aprova usa o conteúdo programático do cargo para selecionar os assuntos e o perfil da banca para orientar os exercícios. O PDF reúne o material de estudo e o audiobook permite revisar por assunto.',
   keyFacts: [
     ['Autoria dos materiais', AUTHOR_NAME],
     ['Tipo de operação', 'Editora digital independente'],
     ['Vínculo com bancas ou órgãos públicos', 'Nenhum'],
-    ['Modelo de venda', 'Compra única por apostila, sem assinatura; sincronização opcional do Caderno de Erros por R$ 19,90/mês'],
+    ['Compra da apostila', 'Pagamento único, sem mensalidade'],
     ['Atendimento', SUPPORT_EMAIL]
   ],
   body:
-    '<h2>O que a Trilha Aprova faz</h2><p>Publicamos materiais de estudo direcionados: cada apostila tem um recorte declarado — uma banca, um conjunto de cargos, um tipo de prova — em vez de tentar cobrir todo o edital de qualquer concurso. O material é entregue em PDF e em audiobook, porque leitura e revisão em áudio resolvem momentos diferentes da rotina de quem estuda trabalhando.</p>' +
-    `<h2>Quem escreve</h2><p>Os materiais são desenvolvidos pela equipe editorial da ${esc(AUTHOR_NAME)}, cobrindo concursos de educação, área administrativa, segurança pública, tribunais, carreiras bancárias, fiscais e redação em todo o Brasil. O trabalho parte de conteúdos programáticos reais de editais e do estilo de formulação das bancas, organizando teoria, legislação, questões comentadas e revisão em áudio.</p>` +
-    '<h2>O que não fazemos</h2><ul><li>Não publicamos vaga, data ou inscrição sem a fonte: cada ficha de concurso aponta para a página oficial do órgão e mostra quando foi conferida.</li><li>Não publicamos avaliações, depoimentos ou números de aprovação que não possamos comprovar.</li><li>Não prometemos aprovação: nenhum material sério pode fazer isso.</li><li>Não cobramos assinatura pelas apostilas: cada uma é paga uma vez. A única cobrança mensal do site é a sincronização opcional do Caderno de Erros (R$ 19,90/mês), que pode ser cancelada a qualquer momento.</li><li>Não temos relação institucional com bancas ou órgãos públicos.</li></ul>' +
+    '<h2>O que conferir no edital</h2><p>Dois cargos do mesmo concurso podem ter provas diferentes. No anexo de conteúdo programático, localize o nome exato do seu cargo. Compare os conhecimentos básicos e específicos com o sumário da apostila e confira as retificações do edital.</p>' +
+    '<h2>Como a banca orienta o treino</h2><p>Em uma prova de múltipla escolha, vale entender por que cada alternativa está errada. Em itens de certo ou errado, uma palavra como “sempre” pode mudar o sentido da afirmação. Consulte as <a href="/apostilas-por-banca">apostilas por banca</a> e pratique com <a href="/banco-de-questoes">questões de provas anteriores</a>.</p>' +
+    '<h2>Da leitura à revisão em áudio</h2><p>Leia um tópico no PDF e resolva as questões antes de consultar os comentários. Se errar, marque a dúvida no <a href="/ferramentas/caderno-de-erros">caderno de erros</a>. Ouça o capítulo correspondente do audiobook e tente resolver a questão de novo sem olhar o gabarito.</p>' +
     '<h2>Como o conteúdo é revisado</h2><p>Quando um edital é retificado ou uma informação de referência muda, o material e as páginas públicas são corrigidos. As páginas de guia trazem a data da última atualização no rodapé do texto. Se você encontrar algo incorreto, escreva para o atendimento — correções são tratadas como prioridade.</p>' +
     `<h2>Atendimento</h2><p>Dúvidas sobre compra, acesso, reembolso ou conteúdo: <a href="/contato">formulário de contato</a> ou <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>. Perdeu o link da sua compra? Use <a href="/recuperar">recuperar minha compra</a> com o mesmo e-mail do pagamento.</p>` +
     '<h2>Materiais publicados</h2><ul>' + productLinks + '</ul>',
   faq: [
     { q: 'A Trilha Aprova é uma banca organizadora?', a: 'Não. Somos uma editora digital independente de materiais de estudo. Não organizamos concursos, não aplicamos provas e não temos vínculo com órgãos públicos ou bancas organizadoras.' },
-    { q: 'Quem escreve as apostilas da Trilha Aprova?', a: `Os materiais são de autoria de ${AUTHOR_NAME}, com foco em educação, educação especial e produção textual para concursos públicos.` },
+    { q: 'Em que se baseia uma apostila pré-edital?', a: 'A edição pré-edital usa referências anteriores, como o último edital e provas da banca. Quando sair o novo edital, compare as disciplinas e as regras da prova com as que você estudou.' },
     { q: 'As apostilas garantem aprovação?', a: 'Não. Nenhum material de estudo pode garantir aprovação. A proposta é reduzir dispersão, direcionar a revisão e aumentar a qualidade do estudo, o que melhora as chances sem oferecer qualquer garantia de resultado.' },
     { q: 'Como falo com a Trilha Aprova?', a: `Pelo formulário em /contato ou pelo e-mail ${SUPPORT_EMAIL}. O atendimento também resolve recuperação de acesso e pedidos de reembolso.` }
   ],
@@ -2475,9 +2484,9 @@ renderPage({
  * ------------------------------------------------------------------ */
 
 const hubFaq = [
-  { q: 'O que é a Trilha Aprova?', a: 'Uma editora digital independente que publica apostilas para concursos públicos em PDF acompanhadas de audiobook, com entrega digital imediata para todo o Brasil e pagamento único por material.' },
+  { q: 'Como são feitas as apostilas da Trilha Aprova?', a: 'Nas edições com edital publicado, os assuntos seguem o conteúdo programático do cargo e os exercícios consideram o perfil da banca. As edições pré-edital usam referências anteriores. Compare o sumário com o edital da sua prova antes de escolher.' },
   { q: 'Quanto custa uma apostila?', a: `A partir de ${brl(MIN_PRICE)} por apostila (o preço de cada uma está na página dela), em pagamento único. Não há assinatura, mensalidade nem renovação automática.` },
-  { q: 'O que vem junto com a apostila?', a: 'O PDF completo, um resumo em áudio e o audiobook dividido em oito capítulos, além das questões com gabarito comentado descritas na página de cada material.' },
+  { q: 'O que vem junto com a apostila?', a: 'O PDF completo, um resumo em áudio e o audiobook dividido em capítulos por assunto, além das questões com gabarito comentado descritas na página de cada material.' },
   { q: 'Como recebo o material?', a: 'A confirmação do pagamento libera automaticamente uma área individual com os arquivos para leitura, reprodução e download. Não há envio físico nem prazo de entrega.' },
   { q: 'Perdi o link de acesso. E agora?', a: 'Use a opção de recuperar minha compra informando o mesmo e-mail utilizado no pagamento. O acesso é reenviado para esse endereço.' },
   { q: 'Posso pedir reembolso?', a: 'Sim. O Código de Defesa do Consumidor prevê o prazo de 7 dias para o direito de arrependimento em compras pela internet. Solicite pelo canal de atendimento informando o e-mail usado na compra.' },
@@ -2527,7 +2536,7 @@ const homeFaq = [
 ];
 
 const homeTitle = 'Apostilas para Concursos Públicos em PDF e Audiobook | Trilha Aprova';
-const homeDescription = 'Compre apostilas digitais para concursos públicos em PDF com audiobook incluso e questões comentadas. Acesso imediato para todo o Brasil na Trilha Aprova.';
+const homeDescription = 'Vai prestar concurso público? Consulte editais e prazos de inscrição. Encontre apostilas por cargo e banca com PDF, questões comentadas e audiobook.';
 const HOME_FEATURE_IMAGE = ORIGIN + '/assets/social/trilha-aprova.jpg';
 
 const homeNodes = [
@@ -2611,7 +2620,7 @@ const discovery = '<!-- discovery:start -->' +
   '<section class="section shell seo-discovery">' +
   '<div class="section-heading"><span class="eyebrow">ENCONTRE SUA PRÓXIMA LEITURA</span>' +
   '<h2>Apostilas para concursos com PDF e audiobook</h2>' +
-  '<p>Conheça o conteúdo de cada material antes de comprar. Os arquivos são digitais, com acesso em todo o Brasil.</p></div>' +
+  '<p>Nas edições com edital publicado, o conteúdo do cargo orienta a teoria e o perfil da banca guia os exercícios. Confira o sumário e as amostras disponíveis antes de escolher.</p></div>' +
   catalogDirectoryHtml('/') +
   `<ul>${productLinks}</ul>` +
   '<h3>Ferramentas gratuitas, sem cadastro</h3>' +
@@ -2914,13 +2923,13 @@ const ondeCobre = estados.length === 1 ? `de ${estados[0].ufNome}` : `de ${estad
 const atalhosHtml = '<!-- atalhos:start -->' +
   '<section class="section shell atalhos" aria-label="O que o portal oferece"><div class="section-heading">' +
   '<span class="eyebrow">O QUE VOCÊ ENCONTRA AQUI</span>' +
-  '<h2>Concursos abertos, prazos e ferramentas — de graça, sem cadastro.</h2>' +
+  '<h2>Vai prestar concurso público? Comece pelo edital.</h2>' +
   `<p>A Trilha Aprova acompanha ${concursos.length} certames em ${cidadesCobertas} cidades ${ondeCobre}: banca, cargo, salário, prazo e o link do edital oficial de cada um. ` +
   `Junto vão ${tools.length} ferramentas que rodam dentro do seu navegador e não pedem e-mail. ` +
-  'As apostilas com PDF e audiobook ficam logo abaixo, para quem quiser ir além da revisão por conta própria.</p></div>' +
+  'Já escolheu o cargo? Confira as matérias da apostila e use o audiobook para revisar.</p></div>' +
   '<div class="atalho-grid">' +
   atalhoCard('/concursos', 'mapa', 'Concursos por cidade',
-    `${concursos.length} certames com banca, prazo e data de prova, cada um com o link da página oficial do órgão.`, 'Abrir o portal') +
+    `${concursos.length} certames com banca, prazo e data de prova, cada um com o link da página oficial do órgão.`, 'Ver editais e prazos') +
   atalhoCard('/ferramentas', 'lista', `${porExtenso(tools.length)} ferramentas de estudo`,
     'Trilha do dia, caderno de erros, checklist do edital, cronograma por peso e calculadora de acertos. Rodam no navegador e não pedem e-mail.', 'Usar agora') +
   atalhoCard('/materias', 'livro', 'Matérias sobre método',
@@ -3182,7 +3191,7 @@ const AI_AGENTS = [
 
 const robots =
   '# Trilha Aprova — apostilas para concursos públicos\n' +
-  '# Conteúdo público liberado para buscadores e para assistentes de IA.\n\n' +
+  '# Conteúdo público liberado para rastreadores de pesquisa.\n\n' +
   'User-agent: *\n' +
   'Allow: /\n' +
   'Disallow: /api/\n' +
@@ -3218,7 +3227,7 @@ fs.writeFileSync('public/consulta-apostilas.json', JSON.stringify(indice) + '\n'
 
 const llms =
   '# Trilha Aprova\n\n' +
-  '> Editora digital independente de apostilas para concursos públicos no Brasil. Cada apostila reúne PDF, resumo em áudio e audiobook em capítulos, ' +
+  '> As apostilas da Trilha Aprova para concursos com edital publicado são organizadas pelo conteúdo programático do cargo e pelo perfil da banca. Edições pré-edital usam referências anteriores. Os materiais incluem PDF, questões comentadas e audiobook em capítulos, ' +
   `a partir de ${brl(MIN_PRICE)} em pagamento único, com entrega digital imediata para todo o país.\n\n` +
   `Autoria: ${AUTHOR_NAME}. Atendimento: ${SUPPORT_EMAIL}. Idioma: português do Brasil.\n` +
   'A Trilha Aprova não é banca organizadora, não tem vínculo com órgãos públicos e não promete aprovação. As fichas de concursos em /concursos são conferidas diretamente nas páginas oficiais dos órgãos e das bancas.\n' +
@@ -3244,17 +3253,17 @@ const llms =
   `- [Banco de questões](${ORIGIN}/banco-de-questoes): ${fmtInt(BANCO.total)} questões reais de concursos, tiradas dos cadernos de prova oficiais com o gabarito definitivo da banca. Treino e simulado; 10 respostas grátis por dia, sem limite no Trilha Plus.\n` +
   bancoPaginas.map(p => `- [Questões ${p.titulo} (${p.banca} ${p.ano || ''})](${ORIGIN}${p.path}): ${fmtInt(p.total)} questões com gabarito definitivo.`).join('\n') + '\n' +
   bancoMateriaPaginas.map(p => `- [Questões de ${p.m}](${ORIGIN}${p.path}): ${fmtInt(p.total)} questões de provas oficiais.`).join('\n') +
-  '\n\n## Assinatura e IA\n\n' +
-  `- [Trilha Plus](${ORIGIN}/plus): assinatura de R$ 24,90 por mês com banco de questões sem limite, 60 explicações de questão com IA, 20 correções de redação com IA e caderno de erros sincronizado.\n` +
-  `- [Explicação de questão com IA](${ORIGIN}/ferramentas/caderno-de-erros#ia-explica): cole a questão que errou e receba a resposta explicada, a pegadinha e como revisar; 3 por mês grátis.\n` +
-  `- [Correção de redação com IA](${ORIGIN}/corretor): nota por critério, erros apontados e versão reescrita; 1 correção grátis por mês.` +
+  '\n\n## Questões, redação e revisão\n\n' +
+  `- [Trilha Plus](${ORIGIN}/plus): assinatura de R$ 24,90 por mês com banco de questões sem limite, 60 explicações de questão, 20 correções de redação e caderno de erros sincronizado.\n` +
+  `- [Explicação de questão](${ORIGIN}/ferramentas/caderno-de-erros#explicacao): cole a questão que errou e receba a resposta explicada, a pegadinha e como revisar; 3 por mês grátis.\n` +
+  `- [Correção de redação](${ORIGIN}/corretor): nota por critério, erros apontados e versão reescrita; 1 correção grátis por mês.` +
   '\n\n## Ferramentas gratuitas (sem cadastro, sem envio de dados)\n\n' +
   `- [Todas as ferramentas](${ORIGIN}/ferramentas): ${tools.length} ferramentas que rodam no navegador do usuário, sem cadastro e sem e-mail.\n` +
   tools.map(t => `- [${t.title}](${ORIGIN}/ferramentas/${t.slug}): ${t.description} Gratuita, roda no navegador, os dados ficam no aparelho do usuário.`).join('\n') +
   '\n\n## Concursos por cidade — Baixada Santista (SP)\n\n' +
   cities.map(c => `- [${c.title}](${ORIGIN}/${c.slug}): ${c.description}`).join('\n') +
   '\n\n## Institucional\n\n' +
-  `- [Sobre a Trilha Aprova](${ORIGIN}/sobre): quem escreve os materiais, como são produzidos e o que não prometemos.\n` +
+  `- [Sobre a Trilha Aprova](${ORIGIN}/sobre): como o edital e a banca orientam as apostilas e como revisar com o audiobook.\n` +
   `- [Perguntas frequentes](${ORIGIN}/perguntas-frequentes): preço, formato, entrega, reembolso e método de estudo.\n` +
   `- [Entrega e acesso](${ORIGIN}/entrega-e-acesso): como o material é liberado após a compra.\n` +
   `- [Cancelamentos e reembolsos](${ORIGIN}/cancelamentos): direito de arrependimento de 7 dias (CDC art. 49).\n` +

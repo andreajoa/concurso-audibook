@@ -1,7 +1,7 @@
 /*
  * Banco de questões reais (04/12/2026): provas oficiais publicadas pela banca, com o gabarito
  * definitivo. Treino (questão a questão) ou simulado (bloco cronometrado). Grátis 10 respostas
- * por dia; Trilha Plus sem limite. Errou? A IA explica (usa o limite de explicações).
+ * por dia; Trilha Plus sem limite. Errou? Veja a explicação (usa o limite de explicações).
  */
 (function () {
   'use strict';
@@ -123,7 +123,7 @@
       ret.innerHTML = (r.certa ? '<b class="bq-ok">Certo!</b>' : '<b class="bq-no">Errado.</b> Gabarito oficial: <b>' + r.gabarito + '</b>.') +
         (r.restantes != null ? ' <small>Respostas grátis restantes hoje: ' + r.restantes + '.</small>' : '') +
         '<div class="bq-acoes">' +
-        (!r.certa ? '<button type="button" class="tool-button bq-sec" data-acao="ia">Por que errei? Explicar com IA</button>' : '') +
+        (!r.certa ? '<button type="button" class="tool-button bq-sec" data-acao="ia">Entender meu erro</button>' : '') +
         '<button type="button" class="tool-button" data-acao="prox">' + (estado.pos + 1 < estado.lote.length ? 'Próxima questão →' : 'Ver resultado') + '</button></div><div class="bq-ia"></div>';
       ret.querySelector('[data-acao="prox"]').onclick = function () { estado.pos++; mostra(); };
       var bia = ret.querySelector('[data-acao="ia"]');
@@ -132,7 +132,7 @@
   }
 
   function explica(q, marcada, gabarito, bia) {
-    var caixa = area.querySelector('.bq-ia'); bia.disabled = true; caixa.textContent = 'A IA está lendo a questão… (até 30 segundos)';
+    var caixa = area.querySelector('.bq-ia'); bia.disabled = true; caixa.textContent = 'Preparando a explicação… (até 30 segundos)';
     var texto = (q.apoio ? 'Texto de apoio:\n' + q.apoio + '\n\n' : '') + q.enunciado + '\n' + ['A', 'B', 'C', 'D', 'E'].filter(function (k) { return q.alternativas[k]; }).map(function (k) { return '(' + k + ') ' + q.alternativas[k]; }).join('\n');
     api({ kind: 'ia', questao: texto, marcada: marcada, gabarito: gabarito, materia: q.materia }).then(function (x) {
       if (!x.ok) { bia.disabled = false; caixa.innerHTML = '<span class="bq-err">' + esc(x.j.error || 'Não foi possível explicar agora.') + '</span>' + (x.j.plus ? ' <a href="/plus">Conhecer o Trilha Plus →</a>' : ''); return; }
@@ -140,7 +140,7 @@
       caixa.innerHTML = '<div class="ia-saida"><h3>Explicação</h3><p>' + esc(r.explicacao) + '</p>' +
         (r.por_que_errou ? '<h3>Por que a sua alternativa está errada</h3><p>' + esc(r.por_que_errou) + '</p>' : '') +
         '<h3>O que decide a questão</h3><p>' + esc(r.conceito_chave) + '</p>' + (r.pegadinha ? '<h3>A pegadinha</h3><p>' + esc(r.pegadinha) + '</p>' : '') +
-        '<p><small>Explicação gerada por IA a partir do gabarito oficial; pode conter imprecisões. Explicações restantes neste mês: ' + x.j.restantes + '.</small></p></div>';
+        '<p><small>A explicação parte do gabarito oficial e pode conter imprecisões. Explicações restantes neste mês: ' + x.j.restantes + '.</small></p></div>';
     }).catch(function () { bia.disabled = false; caixa.textContent = 'Falha de conexão.'; });
   }
 
