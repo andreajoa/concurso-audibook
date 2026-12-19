@@ -543,6 +543,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 941,
         'topics': ['eags 2028', 'sargento da', 'informática (sin)', 'manzano', 'php', 'java', 'mysql', 'tanenbaum', 'cartilha', 'gabarito comentado — simulado 2', 'lei seca'],
     },
+    'eags-2028-enfermagem': {
+        'pages': 899,
+        'topics': ['eags 2028', 'sargento da', 'enfermagem (sef)', 'apgar', 'gotejamento', 'naegele', 'volpato e passos', 'gabarito comentado — simulado 2'],
+    },
     'eags-2028-eletronica': {
         'pages': 671,
         'topics': ['eags 2028', 'sargento da', 'eletrônica (bet)', 'thévenin', 'kirchhoff', 'flip-flop', 'gussow', 'malvino', 'gabarito comentado — simulado 2'],

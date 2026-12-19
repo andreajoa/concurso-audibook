@@ -24959,5 +24959,174 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "eags-2028-enfermagem": {
+    "slug": "eags-2028-enfermagem",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Enfermagem (SEF)",
+    "examBoard": "Aeronáutica (EEAR)",
+    "category": "Concursos públicos",
+    "name": "Apostila EAGS 2028 Enfermagem (SEF) — Sargento da Aeronáutica + audiobook",
+    "shortName": "EAGS 2028 Enfermagem (SEF)",
+    "edition": "Pós-edital · edição de 19/12/2026 · IE/EA EAGS 2028 (Anexo III, especialidade SEF)",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em Enfermagem que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Enfermagem (SEF)",
+    "currency": "brl",
+    "priceCents": 1990,
+    "stripePriceEnv": "STRIPE_PRICE_EAGS_2028_ENFERMAGEM",
+    "description": "Apostila digital para o EAGS 2028 da Aeronáutica, especialidade Enfermagem (SEF), feita pelas Instruções Específicas IE/EA EAGS 2028, item por item do Anexo III. PDF de 899 páginas com 1.620 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 100 questões no formato das últimas provas: 40 de Língua Portuguesa e 60 de Conhecimentos Especializados. Língua Portuguesa pelo programa da IE. Conhecimentos Especializados: urgência, emergência e trauma (choque, suporte básico e avançado de vida, RCP, triagem, XABCDE), vigilância epidemiológica (notificação compulsória e as doenças do Guia de Vigilância em Saúde 2024), biossegurança hospitalar (material biológico, PEP, resíduos, EPI e precauções), administração de medicamentos com cálculo de dosagem, diluição, transformação de soluções e gotejamento, deontologia (Lei nº 7.498/1986, Decreto nº 94.406/1987 e Código de Ética, Resolução Cofen nº 564/2017) e anotação de enfermagem, anatomia e fisiologia, saúde da mulher e materno-infantil (pré-natal, DPP, síndromes hipertensivas, sífilis gestacional, parto, puerpério, amamentação, pediatria), neonatologia (Apgar, cuidados ao recém-nascido, teste do pezinho, icterícia) e fundamentos de enfermagem (sinais vitais, sondagens, PVC, curativos, oxigenoterapia, hipertensão arterial). As questões de cálculo trazem a conta passo a passo no comentário, porque na prova não há calculadora (art. 324 da IE). Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 899 páginas, feito pelo Anexo III da IE/EA EAGS 2028 (especialidade SEF)",
+      "1.620 questões de 4 alternativas com gabarito comentado",
+      "2 simulados de 100 questões (40 Língua Portuguesa + 60 Conhecimentos Especializados)",
+      "Urgência e emergência: choque, SBV, SAV, RCP, triagem e atendimento ao trauma",
+      "Vigilância epidemiológica: notificação compulsória e as doenças do Guia de Vigilância em Saúde 2024",
+      "Medicamentos: vias, grupos de fármacos e cálculo de dose, diluição e gotejamento",
+      "Deontologia e anotação: Lei nº 7.498/1986, Decreto nº 94.406/1987 e Código de Ética (Cofen nº 564/2017)",
+      "Saúde da mulher, materno-infantil, neonatologia e fundamentos de enfermagem",
+      "A conta da média final (LP + 2 × CE) ÷ 3 e plano de estudo de 16 semanas até 11/04/2027",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "eags-2028-enfermagem/images/capa.png",
+      "pdfKey": "eags-2028-enfermagem/docs/apostila-eags-2028-enfermagem.pdf",
+      "pdfDownloadName": "Trilha_Aprova_EAGS_2028_Enfermagem_SEF.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - EAGS 2028 Enfermagem (revisão da véspera)",
+        "key": "eags-2028-enfermagem/audio/resumo.mp3",
+        "downloadName": "Resumo_EAGS_2028_Enfermagem.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O EAGS 2028 e a Língua Portuguesa",
+          "key": "eags-2028-enfermagem/audio/pt-br-v1/01-o-concurso-e-lingua-portuguesa.mp3",
+          "downloadName": "01-o-concurso-e-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Urgência, emergência e trauma",
+          "key": "eags-2028-enfermagem/audio/pt-br-v1/02-urgencia-emergencia-e-trauma.mp3",
+          "downloadName": "02-urgencia-emergencia-e-trauma.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Vigilância epidemiológica",
+          "key": "eags-2028-enfermagem/audio/pt-br-v1/03-vigilancia-epidemiologica.mp3",
+          "downloadName": "03-vigilancia-epidemiologica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Biossegurança hospitalar",
+          "key": "eags-2028-enfermagem/audio/pt-br-v1/04-biosseguranca-hospitalar.mp3",
+          "downloadName": "04-biosseguranca-hospitalar.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Administração de medicamentos e cálculo",
+          "key": "eags-2028-enfermagem/audio/pt-br-v1/05-medicamentos-e-calculo.mp3",
+          "downloadName": "05-medicamentos-e-calculo.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Deontologia, anotação de enfermagem, anatomia e fisiologia",
+          "key": "eags-2028-enfermagem/audio/pt-br-v1/06-deontologia-anotacao-anatomia-e-fisiologia.mp3",
+          "downloadName": "06-deontologia-anotacao-anatomia-e-fisiologia.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Saúde da mulher, materno-infantil e neonatologia",
+          "key": "eags-2028-enfermagem/audio/pt-br-v1/07-mulher-materno-infantil-e-neonatologia.mp3",
+          "downloadName": "07-mulher-materno-infantil-e-neonatologia.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Fundamentos de enfermagem",
+          "key": "eags-2028-enfermagem/audio/pt-br-v1/08-fundamentos-de-enfermagem.mp3",
+          "downloadName": "08-fundamentos-de-enfermagem.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": true,
+      "source": "IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026, DOU de 15/12/2026) — inscrições de 15/12/2026 (10h) a 05/01/2027 (15h); prova escrita em 11/04/2027, início às 9h40, duração de 4h20",
+      "sourceUrl": "https://ingresso.eear.fab.mil.br"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Enfermagem (SEF) no EAGS 2028?",
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Enfermagem (SEF) são 20: 14 de ampla concorrência, 5 para pretos e pardos e 1 para indígenas, pela reserva da Lei nº 15.142/2025 (não há vaga para quilombolas nesta especialidade). Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+      },
+      {
+        "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SEF é preciso ter Ensino Médio e Curso Técnico em Enfermagem, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+      },
+      {
+        "q": "Como é calculada a nota do EAGS?",
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental."
+      },
+      {
+        "q": "Posso usar calculadora nos cálculos de medicação?",
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz 142 questões de cálculo de dose, diluição, transformação de soluções e gotejamento com valores que dão para resolver à mão, e cada comentário mostra a regra de três passo a passo."
+      },
+      {
+        "q": "A apostila explica a Prova Prática de Especialidade de SEF?",
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Enfermagem: pelo calendário, a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar as técnicas básicas do Módulo 12."
+      },
+      {
+        "q": "Como recebo a apostila do EAGS depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila EAGS 2028 Enfermagem (SEF) | Trilha Aprova",
+    "seoDescription": "Apostila EAGS 2028 Enfermagem (SEF): 1.620 questões de 4 alternativas, urgência, vigilância, cálculo de medicação, materno-infantil e audiobook.",
+    "storefront": {
+      "badge": "EAGS 2028 • ENFERMAGEM (SEF) • AERONÁUTICA",
+      "cover3d": "/assets/capa-eags-2028-enfermagem-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "EAGS 2028: 20 vagas de Sargento da Aeronáutica em Enfermagem. Urgência, vigilância, cálculo de medicação, materno-infantil e 1.620 questões comentadas",
+      "shortTag": "EAGS 2028 · Enfermagem (SEF)",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Língua Portuguesa e Conhecimentos Especializados, com 1.420 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 questões com gabarito comentado"
+        },
+        {
+          "titulo": "Cálculos e Revisão",
+          "detalhe": "Cálculo de medicação passo a passo e revisão rápida de cada módulo"
+        }
+      ],
+      "subheadline": "Sargento da Aeronáutica · Especialidade Enfermagem (SEF) · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-eags-2028-enfermagem-simulados-3d.webp",
+        "/assets/capa-eags-2028-enfermagem-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Provas nas cidades das OCL designadas pelo COMGEP (art. 62 e Anexos IV e V da IE); estágio na EEAR, Guaratinguetá-SP",
+        "cargo": "3º Sargento — Enfermagem (SEF)",
+        "salario": "Remuneração de 3º Sargento (MP 2.215-10/2001 e Lei 13.954/2019)",
+        "vagas": "20 (173 no exame)",
+        "taxa": "R$ 100,00",
+        "inscricoes": "15/12/2026 a 05/01/2027",
+        "requisito": "Ensino médio + Técnico em Enfermagem (1.200 horas)",
+        "url": "https://ingresso.eear.fab.mil.br",
+        "paginas": 899,
+        "questoes": 1620
+      },
+      "area": "saude"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }
