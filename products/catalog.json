@@ -24960,6 +24960,179 @@
       "downsell": []
     }
   },
+  "eags-2028-obras": {
+    "slug": "eags-2028-obras",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Obras (SOB)",
+    "examBoard": "Aeronáutica (EEAR)",
+    "category": "Concursos públicos",
+    "name": "Apostila EAGS 2028 Obras (SOB) — Sargento da Aeronáutica + audiobook",
+    "shortName": "EAGS 2028 Obras (SOB)",
+    "edition": "Pós-edital · edição de 19/12/2026 · IE/EA EAGS 2028 (Anexo III, especialidade SOB)",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em Edificações (ou Construção Civil) que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Obras (SOB)",
+    "currency": "brl",
+    "priceCents": 1790,
+    "stripePriceEnv": "STRIPE_PRICE_EAGS_2028_OBRAS",
+    "description": "Apostila digital para o EAGS 2028 da Aeronáutica, especialidade Obras (SOB), feita pelas Instruções Específicas IE/EA EAGS 2028, item por item do Anexo III. PDF de 959 páginas com 1.751 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 100 questões no formato das últimas provas: 40 de Língua Portuguesa e 60 de Conhecimentos Especializados. Língua Portuguesa pelo programa da IE. Conhecimentos Especializados: materiais de construção (cimento, agregados, aditivos, dosagem e traço, concreto fresco e endurecido, ensaios, patologia, madeira, cerâmicos, tintas, vidro), construção civil (terreno, prefeitura, projetos, canteiro, locação, fundações rasas e profundas, alvenaria, lajes, cobertura, revestimentos, impermeabilização, quantitativos e orçamento com BDI), mecânica dos solos (granulometria, limites de Atterberg, índices físicos, SPT e classificação), topografia (escalas, azimute e rumo, UTM, poligonais, nivelamento, curvas de nível), estruturas (equilíbrio, apoios, reações, diagramas, estados-limites e NBR 6118), instalações hidráulicas e sanitárias (NBR 5626 e NBR 8160), instalações elétricas (NBR 5410) e as NR-6, NR-10, NR-18 e NR-35 pelo texto vigente. As questões de cálculo trazem a conta passo a passo no comentário, porque na prova não há calculadora (art. 324 da IE). Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 959 páginas, feito pelo Anexo III da IE/EA EAGS 2028 (especialidade SOB)",
+      "1.751 questões de 4 alternativas com gabarito comentado",
+      "2 simulados de 100 questões (40 Língua Portuguesa + 60 Conhecimentos Especializados)",
+      "Centenas de questões de cálculo resolvidas à mão: traço, consumo de cimento, blocos, empolamento, índices físicos, escalas, azimute, reações e momentos",
+      "Materiais e construção civil do terreno ao orçamento (Bauer, Borges e Yazigi)",
+      "Mecânica dos solos, topografia e estruturas no nível do técnico em edificações",
+      "Instalações hidráulicas, sanitárias e elétricas (NBR 5626, NBR 8160 e NBR 5410)",
+      "NR-6, NR-10, NR-18 e NR-35 conferidas no texto oficial vigente",
+      "Módulo 0 com a conta da média final (LP + 2 × CE) ÷ 3 e um plano de estudo de 16 semanas, de 21/12/2026 a 11/04/2027",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "eags-2028-obras/images/capa.png",
+      "pdfKey": "eags-2028-obras/docs/apostila-eags-2028-obras.pdf",
+      "pdfDownloadName": "Trilha_Aprova_EAGS_2028_Obras_SOB.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - EAGS 2028 Obras (revisão da véspera)",
+        "key": "eags-2028-obras/audio/resumo.mp3",
+        "downloadName": "Resumo_EAGS_2028_Obras.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O EAGS 2028 e a Língua Portuguesa",
+          "key": "eags-2028-obras/audio/pt-br-v1/01-o-concurso-e-portugues.mp3",
+          "downloadName": "01-o-concurso-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Materiais de construção",
+          "key": "eags-2028-obras/audio/pt-br-v1/02-materiais-de-construcao.mp3",
+          "downloadName": "02-materiais-de-construcao.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Construção civil: do terreno ao acabamento, quantitativos e orçamento",
+          "key": "eags-2028-obras/audio/pt-br-v1/03-construcao-civil.mp3",
+          "downloadName": "03-construcao-civil.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Mecânica dos solos",
+          "key": "eags-2028-obras/audio/pt-br-v1/04-mecanica-dos-solos.mp3",
+          "downloadName": "04-mecanica-dos-solos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Topografia",
+          "key": "eags-2028-obras/audio/pt-br-v1/05-topografia.mp3",
+          "downloadName": "05-topografia.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Estruturas",
+          "key": "eags-2028-obras/audio/pt-br-v1/06-estruturas.mp3",
+          "downloadName": "06-estruturas.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Instalações hidráulicas, sanitárias e elétricas",
+          "key": "eags-2028-obras/audio/pt-br-v1/07-instalacoes-hidraulicas-sanitarias-e-eletricas.mp3",
+          "downloadName": "07-instalacoes-hidraulicas-sanitarias-e-eletricas.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Normas regulamentadoras: NR-6, NR-10, NR-18 e NR-35",
+          "key": "eags-2028-obras/audio/pt-br-v1/08-normas-regulamentadoras.mp3",
+          "downloadName": "08-normas-regulamentadoras.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": true,
+      "source": "IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026, DOU de 15/12/2026) — inscrições de 15/12/2026 (10h) a 05/01/2027 (15h); prova escrita em 11/04/2027, início às 9h40, duração de 4h20",
+      "sourceUrl": "https://ingresso.eear.fab.mil.br"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Obras (SOB) no EAGS 2028?",
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Obras (SOB) são 4: 3 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas nesta especialidade). Com tão poucas vagas, cada questão de especialidade pesa muito. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+      },
+      {
+        "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SOB é preciso ter Ensino Médio e Curso Técnico em Edificações (ou Construção Civil), com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+      },
+      {
+        "q": "Como é calculada a nota do EAGS?",
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental."
+      },
+      {
+        "q": "Posso usar calculadora nas questões de cálculo de Obras?",
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz centenas de questões de cálculo — traço e consumo de cimento, blocos e argamassa, empolamento, índices físicos do solo, escalas, azimute e rumo, nivelamento, reações e momentos, vazões e potência — com valores que dão para resolver à mão e a conta completa no comentário."
+      },
+      {
+        "q": "A apostila cobre as normas regulamentadoras do edital?",
+        "a": "Sim. O Módulo 11 da apostila (capítulo 8 do audiobook) traz a NR-6 (EPI), a NR-10 (eletricidade), a NR-18 (construção) e a NR-35 (trabalho em altura) conferidas no texto oficial vigente, com os números que mais caem: escavação acima de 1,25 m, guarda-corpo de 1,2 m, áreas de vivência, treinamentos de 4 h e 8 h, desenergização em 6 etapas, 6 kN e fator de queda."
+      },
+      {
+        "q": "A apostila explica a Prova Prática de Especialidade de SOB?",
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Obras: pelo calendário (Anexo VI), a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar leitura de plantas, quantitativos, locação e o uso de trena, nível e prumo."
+      },
+      {
+        "q": "Como recebo a apostila do EAGS depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila EAGS 2028 Obras (SOB) | Trilha Aprova",
+    "seoDescription": "Apostila EAGS 2028 Obras (SOB): 1.751 questões de 4 alternativas, materiais, construção civil, solos, topografia, estruturas, instalações, NRs e audiobook.",
+    "storefront": {
+      "badge": "EAGS 2028 • OBRAS (SOB) • AERONÁUTICA",
+      "cover3d": "/assets/capa-eags-2028-obras-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "EAGS 2028: 4 vagas de Sargento da Aeronáutica em Obras. Materiais, construção civil, solos, topografia, estruturas, instalações, NRs e 1.751 questões comentadas",
+      "shortTag": "EAGS 2028 · Obras (SOB)",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Língua Portuguesa e Conhecimentos Especializados, com 1.551 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 questões com gabarito comentado"
+        },
+        {
+          "titulo": "Cálculos e Revisão",
+          "detalhe": "Contas de obra passo a passo e revisão rápida de cada módulo"
+        }
+      ],
+      "subheadline": "Sargento da Aeronáutica · Especialidade Obras (SOB) · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-eags-2028-obras-simulados-3d.webp",
+        "/assets/capa-eags-2028-obras-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Provas nas cidades das OCL designadas pelo COMGEP (art. 62 e Anexos IV e V da IE); estágio na EEAR, Guaratinguetá-SP",
+        "cargo": "3º Sargento — Obras (SOB)",
+        "salario": "Remuneração de 3º Sargento (MP 2.215-10/2001 e Lei 13.954/2019)",
+        "vagas": "4 (173 no exame)",
+        "taxa": "R$ 100,00",
+        "inscricoes": "15/12/2026 a 05/01/2027",
+        "requisito": "Ensino médio + Técnico em Edificações (1.200 horas)",
+        "url": "https://ingresso.eear.fab.mil.br",
+        "paginas": 959,
+        "questoes": 1751
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "eags-2028-enfermagem": {
     "slug": "eags-2028-enfermagem",
     "active": true,
