@@ -18,11 +18,11 @@
   var V = '20261204';
   var ADS = {
     'apostila-audiobook': { href: '/apostilas-para-concurso', title: 'Apostila completa + audiobook', text: 'PDF do seu concurso com audiobook incluso, a partir de R$ 15,90. Pagamento único.' },
-    'correcao-redacao': { href: '/apostilas/curso-redacao-concursos-2026', title: 'Curso de Redação + correção com IA', text: 'Mande a foto da redação e receba nota por critério, erros corrigidos e versão reescrita.' },
+    'correcao-redacao': { href: '/apostilas/curso-redacao-concursos-2026', title: 'Curso de Redação + correção', text: 'Mande a foto da redação e receba nota por critério, erros corrigidos e versão reescrita.' },
     'caderno-de-erros': { href: '/ferramentas/caderno-de-erros', title: 'Caderno de erros grátis', text: 'O que você errou volta antes de você esquecer: revisão agendada para cada questão.' },
     'cronograma-edital': { href: '/ferramentas/cronograma-de-estudos', title: 'Cronograma pelo peso do edital', text: 'Grátis e sem cadastro: seu tempo dividido pelo que vale mais ponto.' },
     'trilha-do-dia': { href: '/ferramentas/trilha-do-dia', title: 'Trilha do dia', text: 'Diga quanto tempo você tem hoje e receba os blocos de estudo, começando pelo que você mais erra.' },
-    'trilha-plus': { href: '/plus', title: 'Trilha Plus', text: 'R$ 24,90/mês: redação corrigida com IA, questões explicadas e caderno de erros em todos os aparelhos.' },
+    'trilha-plus': { href: '/plus', title: 'Trilha Plus', text: 'R$ 24,90/mês: redação corrigida, questões explicadas e caderno de erros em todos os aparelhos.' },
     'clube': { href: '/membros', title: 'Clube Trilha Aprova', text: 'Cadastro grátis: 15% de desconto na primeira apostila e 10% nas seguintes.' }
   };
   var FERRAMENTAS = ['apostila-audiobook', 'trilha-do-dia', 'caderno-de-erros', 'cronograma-edital', 'correcao-redacao', 'trilha-plus', 'clube'];
