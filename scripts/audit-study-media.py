@@ -535,6 +535,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 937,
         'topics': ['câmara dos deputados', 'engenharia mecânica', 'cebraspe', 'regimento interno', 'pmoc', 'gabarito', 'simulado', 'lei seca'],
     },
+    'eags-2028-administracao': {
+        'pages': 1672,
+        'topics': ['eags 2028', 'sargento da', 'administração (sad)', 'chiavenato', 'lei nº 4.320', 'lei nº 14.133', 'libreoffice writer', 'gabarito comentado — simulado 2', 'lei seca'],
+    },
     'confef-assistente-administrativo-2027': {
         'pages': 905,
         'topics': ['confef', 'assistente administrativo', 'lei nº 9.696', 'regimento interno do confef', 'gabarito comentado — simulado 2', 'caderno de legislação'],
