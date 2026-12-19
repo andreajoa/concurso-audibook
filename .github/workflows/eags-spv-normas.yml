@@ -1,5 +1,5 @@
 name: EAGS SPV - normas DNER/DNIT da bibliografia (gov.br/dnit) na nuvem
-# 19/12/2026: Anexo III 2.6.5 da IE/EA EAGS 2028 (Pavimentação). DNER-ME 004/94 e 148/94 não estão mais na coletânea do IPR.
+# 19/12/2026 (v2: links diretos dos arquivos): Anexo III 2.6.5 da IE/EA EAGS 2028 (Pavimentação). DNER-ME 004/94 e 148/94 não estão mais na coletânea do IPR.
 on:
   push:
     branches: [claude/eags-nuvem]
@@ -22,41 +22,41 @@ jobs:
           while read -r nome cam; do
             [ -z "$nome" ] && continue
             ok=0
-            for u in "$B/$cam/@@download/file" "$B/$cam"; do
+            for u in "$B/$cam" "$B/$cam/@@download/file"; do
               if curl -fsSL --retry 4 -A "Mozilla/5.0" -o "$nome.pdf" "$u" && head -c 5 "$nome.pdf" | grep -q '%PDF'; then ok=1; break; fi
             done
             echo "$nome ok=$ok $(stat -c%s $nome.pdf 2>/dev/null)"
             [ $ok = 1 ] || rm -f "$nome.pdf"
           done <<'LISTA'
-          dnit095_2006em especificacao-de-material-em/dnit-095-2006-2013-em
-          dnit031_2024es especificacao-de-servico-es/dnit-031-2024-es-1
-          dnit047_2004es especificacao-de-servico-es/dnit-047-2004-es
-          dnit106_2009es especificacao-de-servico-es/dnit-106-2009-es
-          dnit137_2010es especificacao-de-servico-es/dnit-137-2010-es
-          dnerme041_94 metodo-de-ensaio-me/dner-me-041-94
-          dnerme046_98 metodo-de-ensaio-me/dner-me-046-98
-          dnerme082_94 metodo-de-ensaio-me/dner-me-082-94
-          dnerme087_94 metodo-de-ensaio-me/dner-me-087-94
-          dnerme091_98 metodo-de-ensaio-me/dner-me-091-98
-          dnerme093_94 metodo-de-ensaio-me/dner-me-093-94
-          dnerme122_94 metodo-de-ensaio-me/dner-me-122-94
-          dnerme163_98 metodo-de-ensaio-me/dner-me-163-98
-          dnerme194_98 metodo-de-ensaio-me/dner-me-194-98
-          dnerme195_97 metodo-de-ensaio-me/dner-me-195-97
-          dnerme402_00 metodo-de-ensaio-me/dner-me-402-00
-          dnerme404_00 metodo-de-ensaio-me/dner-me-404-00
-          dnit131_2010me metodo-de-ensaio-me/dnit-131-2010-me
-          dnit155_2010me metodo-de-ensaio-me/dnit-155-2010-me
-          dnit164_2013me metodo-de-ensaio-me/dnit-164-2013-me
-          dnit172_2016me metodo-de-ensaio-me/dnit-172-2016-me
-          dnit412_2025me metodo-de-ensaio-me/dnit-412-2025-me
-          dnit443_2023me metodo-de-ensaio-me/dnit-443-2023-2013-me-2013-pavimentacao-2013-solos-2013-ensaio-de-compactacao-utilizando-moldes-tripartidos-2013-metodo-de-ensaio
-          dnit447_2024me metodo-de-ensaio-me/dnit-447-2024-2013-me-2013-misturas-asfalticas-2013-ensaio-de-estabilidade-e-fluencia-marshall-2013-metodo-de-ensaio-com-incorporacao-da-errata-1
-          dnit451_2024me metodo-de-ensaio-me/dnit-451-2024-2013-me
-          dnit456_2025me metodo-de-ensaio-me/dnit-456-2025-2013-me
-          dnit458_2025me metodo-de-ensaio-me/dnit-458-2025-2013-me
-          dnit459_2025me metodo-de-ensaio-me/dnit-459-2025-2013-me
-          dnerpro102_97 procedimento-pro/dner-pro-102-97
+          dnit095_2006em especificacao-de-material-em/dnit_095_2006_em.pdf
+          dnit031_2024es especificacao-de-servico-es/dnit-031-2024-es-pavimentacao-concreto-asfaltico-especificacao-de-servico
+          dnit047_2004es especificacao-de-servico-es/dnit_047_2004_es.pdf
+          dnit106_2009es especificacao-de-servico-es/dnit_106_2009_es-1.pdf
+          dnit137_2010es especificacao-de-servico-es/dnit_137_2010_es-1.pdf
+          dnerme041_94 metodo-de-ensaio-me/dner_me_041_94-1.pdf
+          dnerme046_98 metodo-de-ensaio-me/dner_me_046_98.pdf
+          dnerme082_94 metodo-de-ensaio-me/dner_me_082_94-1.pdf
+          dnerme087_94 metodo-de-ensaio-me/dner_me_087_94-2.pdf
+          dnerme091_98 metodo-de-ensaio-me/dner_me_091_98.pdf
+          dnerme093_94 metodo-de-ensaio-me/dner_me_093_94-1.pdf
+          dnerme122_94 metodo-de-ensaio-me/dner_me_122_94-1.pdf
+          dnerme163_98 metodo-de-ensaio-me/dner_me_163_98.pdf
+          dnerme194_98 metodo-de-ensaio-me/dner_me_194_98.pdf
+          dnerme195_97 metodo-de-ensaio-me/dner_me_195_97.pdf
+          dnerme402_00 metodo-de-ensaio-me/dner_me_402_00.pdf
+          dnerme404_00 metodo-de-ensaio-me/dner_me_404_00.pdf
+          dnit131_2010me metodo-de-ensaio-me/dnit_131_2010_me.pdf
+          dnit155_2010me metodo-de-ensaio-me/dnit_155_2010_me.pdf
+          dnit164_2013me metodo-de-ensaio-me/dnit_164_2013_me.pdf
+          dnit172_2016me metodo-de-ensaio-me/dnit_172_2016_me-1.pdf
+          dnit412_2025me metodo-de-ensaio-me/dnit-412_2025_me.pdf
+          dnit443_2023me metodo-de-ensaio-me/dnit_443_2023_me.pdf
+          dnit447_2024me metodo-de-ensaio-me/errata-1-da-norma-dnit-447-2024-ensaio-de-estabilidade-e-fluencia-marshall-2-metodo-de-ensaio
+          dnit451_2024me metodo-de-ensaio-me/dnit_451_2024_me.pdf
+          dnit456_2025me metodo-de-ensaio-me/dnit-456_2025_me.pdf
+          dnit458_2025me metodo-de-ensaio-me/dnit_458_2025_me-1.pdf
+          dnit459_2025me metodo-de-ensaio-me/norma-dnit-459-2025-me-solos-analise-granulometrica-metodo-de-ensaio-versao-corrigida
+          dnerpro102_97 procedimento-pro/dner_pro_102_97-1.pdf
           LISTA
           ls | wc -l
           python - <<'PY'
