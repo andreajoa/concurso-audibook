@@ -25129,4 +25129,178 @@
       "downsell": []
     }
   }
+,
+  "eags-2028-eletricidade": {
+    "slug": "eags-2028-eletricidade",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Eletricidade (SEL)",
+    "examBoard": "Aeronáutica (EEAR)",
+    "category": "Concursos públicos",
+    "name": "Apostila EAGS 2028 Eletricidade (SEL) — Sargento da Aeronáutica + audiobook",
+    "shortName": "EAGS 2028 Eletricidade (SEL)",
+    "edition": "Pós-edital · edição de 19/12/2026 · IE/EA EAGS 2028 (Anexo III, especialidade SEL)",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em Eletroeletrônica, Eletrotécnica, Mecatrônica ou Eletromecânica que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Eletricidade (SEL)",
+    "currency": "brl",
+    "priceCents": 1590,
+    "stripePriceEnv": "STRIPE_PRICE_EAGS_2028_ELETRICIDADE",
+    "description": "Apostila digital para o EAGS 2028 da Aeronáutica, especialidade Eletricidade (SEL), feita pelas Instruções Específicas IE/EA EAGS 2028, item por item do Anexo III. PDF de 853 páginas com 1.542 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 100 questões no formato das últimas provas: 40 de Língua Portuguesa e 60 de Conhecimentos Especializados. Língua Portuguesa pelo programa da IE. Conhecimentos Especializados: eletricidade básica pelo Gussow (lei de Ohm, circuitos série e paralelo, baterias, Kirchhoff, magnetismo, corrente alternada, reatâncias, circuitos RLC, ressonância, constantes de tempo, geradores, motores, transformadores e sistemas trifásicos), instalações elétricas industriais pelo Mamede Filho (elementos de projeto, iluminação pelo método dos lúmens, dimensionamento de condutores e queda de tensão, correção do fator de potência, curto-circuito, partida de motores, proteção e coordenação, aterramento, subestação de consumidor, proteção contra descargas atmosféricas pela NBR 5419, eficiência energética e geração), NBR 5410 (baixa tensão), NBR 14039 (média tensão, de 1,0 kV a 36,2 kV) e NR-10, com o texto literal dos itens mais cobrados. As questões de cálculo trazem a conta passo a passo no comentário, porque na prova não há calculadora (art. 324 da IE). Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 853 páginas, feito pelo Anexo III da IE/EA EAGS 2028 (especialidade SEL)",
+      "1.542 questões de 4 alternativas com gabarito comentado",
+      "2 simulados de 100 questões (40 Língua Portuguesa + 60 Conhecimentos Especializados)",
+      "444 questões de cálculo com a conta passo a passo, para resolver sem calculadora",
+      "Eletricidade básica (Gussow): corrente contínua e alternada, magnetismo, máquinas, transformadores e trifásico",
+      "Instalações industriais (Mamede Filho): projeto, iluminação, condutores, fator de potência, curto-circuito, motores e proteção",
+      "Aterramento, subestação de consumidor, SPDA (NBR 5419), eficiência energética e geração",
+      "NBR 5410, NBR 14039 e NR-10 (redação da Portaria SEPRT nº 915/2019, com o texto literal dos itens mais cobrados)",
+      "A conta da média final (LP + 2 × CE) ÷ 3 e plano de estudo de 16 semanas até 11/04/2027",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "eags-2028-eletricidade/images/capa.png",
+      "pdfKey": "eags-2028-eletricidade/docs/apostila-eags-2028-eletricidade.pdf",
+      "pdfDownloadName": "Trilha_Aprova_EAGS_2028_Eletricidade_SEL.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - EAGS 2028 Eletricidade (revisão da véspera)",
+        "key": "eags-2028-eletricidade/audio/resumo.mp3",
+        "downloadName": "Resumo_EAGS_2028_Eletricidade.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O EAGS 2028 e a Língua Portuguesa",
+          "key": "eags-2028-eletricidade/audio/pt-br-v1/01-o-concurso-e-portugues.mp3",
+          "downloadName": "01-o-concurso-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Eletricidade em corrente contínua",
+          "key": "eags-2028-eletricidade/audio/pt-br-v1/02-eletricidade-em-corrente-continua.mp3",
+          "downloadName": "02-eletricidade-em-corrente-continua.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Corrente alternada, magnetismo e medidas elétricas",
+          "key": "eags-2028-eletricidade/audio/pt-br-v1/03-corrente-alternada-magnetismo-e-medidas.mp3",
+          "downloadName": "03-corrente-alternada-magnetismo-e-medidas.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Máquinas elétricas, transformadores e sistemas trifásicos",
+          "key": "eags-2028-eletricidade/audio/pt-br-v1/04-maquinas-transformadores-e-trifasico.mp3",
+          "downloadName": "04-maquinas-transformadores-e-trifasico.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Instalações industriais: projeto, condutores, curto-circuito, motores e proteção",
+          "key": "eags-2028-eletricidade/audio/pt-br-v1/05-instalacoes-industriais-projeto-e-protecao.mp3",
+          "downloadName": "05-instalacoes-industriais-projeto-e-protecao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Aterramento, subestação, SPDA, eficiência e geração",
+          "key": "eags-2028-eletricidade/audio/pt-br-v1/06-aterramento-subestacao-spda-e-eficiencia.mp3",
+          "downloadName": "06-aterramento-subestacao-spda-e-eficiencia.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "NBR 5410 e NBR 14039",
+          "key": "eags-2028-eletricidade/audio/pt-br-v1/07-nbr-5410-e-nbr-14039.mp3",
+          "downloadName": "07-nbr-5410-e-nbr-14039.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "NR-10: segurança em instalações e serviços em eletricidade",
+          "key": "eags-2028-eletricidade/audio/pt-br-v1/08-nr-10.mp3",
+          "downloadName": "08-nr-10.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": true,
+      "source": "IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026, DOU de 15/12/2026) — inscrições de 15/12/2026 (10h) a 05/01/2027 (15h); prova escrita em 11/04/2027, início às 9h40, duração de 4h20",
+      "sourceUrl": "https://ingresso.eear.fab.mil.br"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Eletricidade (SEL) no EAGS 2028?",
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Eletricidade (SEL) são 20: 14 de ampla concorrência, 5 para pretos e pardos e 1 para indígenas, pela reserva da Lei nº 15.142/2025 (não há vaga para quilombolas nesta especialidade). Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+      },
+      {
+        "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SEL é preciso ter Ensino Médio e Curso Técnico em Eletroeletrônica, Eletrotécnica, Mecatrônica ou Eletromecânica, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+      },
+      {
+        "q": "Como é calculada a nota do EAGS?",
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental."
+      },
+      {
+        "q": "Posso usar calculadora nas contas de eletricidade?",
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz 444 questões de cálculo (lei de Ohm, Kirchhoff, reatâncias, potência trifásica, motores, iluminação, queda de tensão, fator de potência, curto-circuito) com valores que dão para resolver à mão, e cada comentário mostra a conta passo a passo."
+      },
+      {
+        "q": "A apostila cobre a NBR 5410, a NBR 14039 e a NR-10?",
+        "a": "Sim. As normas da ABNT são explicadas pelos conceitos e valores que caem na prova (esquemas de aterramento, seções mínimas, queda de tensão, DR, previsão de cargas, proteção em média tensão), sem reproduzir o texto da norma, que é protegido por direito autoral. A NR-10 vem na redação vigente da Portaria SEPRT nº 915/2019, com o texto literal dos itens mais cobrados. A nova redação aprovada pela Portaria MTE nº 737/2026 só entra em vigor em 01/06/2027, depois da prova."
+      },
+      {
+        "q": "A apostila explica a Prova Prática de Especialidade de SEL?",
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Eletricidade: pelo calendário, a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar medições, comandos de motores e circuitos de iluminação, sempre com a sequência de desenergização da NR-10."
+      },
+      {
+        "q": "Como recebo a apostila do EAGS depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila EAGS 2028 Eletricidade (SEL) | Trilha Aprova",
+    "seoDescription": "Apostila EAGS 2028 Eletricidade (SEL): 1.542 questões de 4 alternativas, Gussow, Mamede Filho, NBR 5410, NBR 14039, NR-10 e audiobook.",
+    "storefront": {
+      "badge": "EAGS 2028 • ELETRICIDADE (SEL) • AERONÁUTICA",
+      "cover3d": "/assets/capa-eags-2028-eletricidade-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "EAGS 2028: 20 vagas de Sargento da Aeronáutica em Eletricidade. Gussow, instalações industriais, NBR 5410, NBR 14039, NR-10 e 1.542 questões comentadas",
+      "shortTag": "EAGS 2028 · Eletricidade (SEL)",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Língua Portuguesa e Conhecimentos Especializados, com 1.342 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 questões com gabarito comentado"
+        },
+        {
+          "titulo": "Normas e Revisão",
+          "detalhe": "NBR 5410, NBR 14039, NR-10 e revisão rápida de cada módulo"
+        }
+      ],
+      "subheadline": "Sargento da Aeronáutica · Especialidade Eletricidade (SEL) · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-eags-2028-eletricidade-simulados-3d.webp",
+        "/assets/capa-eags-2028-eletricidade-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Provas nas cidades das OCL designadas pelo COMGEP (art. 62 e Anexos IV e V da IE); estágio na EEAR, Guaratinguetá-SP",
+        "cargo": "3º Sargento — Eletricidade (SEL)",
+        "salario": "Remuneração de 3º Sargento (MP 2.215-10/2001 e Lei 13.954/2019)",
+        "vagas": "20 (173 no exame)",
+        "taxa": "R$ 100,00",
+        "inscricoes": "15/12/2026 a 05/01/2027",
+        "requisito": "Ensino médio + Técnico em Eletroeletrônica, Eletrotécnica, Mecatrônica ou Eletromecânica (1.200 horas)",
+        "url": "https://ingresso.eear.fab.mil.br",
+        "paginas": 853,
+        "questoes": 1542
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  }
 }
