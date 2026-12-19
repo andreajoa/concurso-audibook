@@ -1,0 +1,66 @@
+name: EAGS BET - montagem, portões e roteiros do áudio na nuvem
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/eags-bet-nuvem.yml']
+permissions:
+  contents: write
+concurrency:
+  group: eags-bet-nuvem
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  SRC_ASSET: 904837839
+  SRC_SIZE: 14820866
+  RODADA: 1
+  PASTA: "EAGS 2028 Eletrônica BET"
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - name: Baixar pacote de texto
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$SRC_ASSET > src.zip
+          test "$(stat -c%s src.zip)" -eq $SRC_SIZE
+          B="$HOME/Documents/TRILHA_APROVA/3_PASTAS_DE_TRABALHO"; mkdir -p "$B" && unzip -q src.zip -d "$B"
+          echo "B=$B" >> $GITHUB_ENV
+      - name: Montar teoria, lei seca, itens, seleção, simulados e módulos com questões
+        run: |
+          cd "$B/$PASTA"
+          set -o pipefail; for s in montar_teoria selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -12; done
+          python -I validar.py | tail -4
+      - name: Portões de qualidade
+        run: |
+          set +e
+          D="$B/$PASTA"; mkdir -p "$GITHUB_WORKSPACE/out"
+          python -I "$B/_Operação/normalizar_texto.py" "$D" | tail -3
+          (cd "$D" && python -I montar.py | tail -1)
+          (cd "$D/publicacao" && python -I gerar_textos.py | tail -1)
+          for g in auditar_conteudo auditar_leitura conferir_alternativas conferir_lei_seca rotulo_colado; do
+            echo "== $g"; python -I "$B/_Operação/$g.py" "$D" > "$GITHUB_WORKSPACE/out/$g.log" 2>&1; echo "saida=$?"; tail -25 "$GITHUB_WORKSPACE/out/$g.log"
+          done
+          (cd "$D" && python -I validar.py > "$GITHUB_WORKSPACE/out/validar.log" 2>&1; echo "validar saida=$?"; tail -2 "$GITHUB_WORKSPACE/out/validar.log")
+      - name: Roteiros do audiobook
+        run: |
+          cd "$B/$PASTA/publicacao" && python -I gerar_textos.py
+      - name: Pedidos de revisão (Gemini) com o texto oficial das normas anexado
+        run: |
+          D="$B/$PASTA"; mkdir -p "$D/_revisao"
+          for f in "$D"/modulos/{00,01,02,03,04,05,06,07,08,09,10,11}-*.md; do n=$(basename "$f" | cut -c1-2)
+            python -I "$B/_Operação/pedido_revisao.py" "$D" "modulos/$(basename "$f")" "$D/_revisao/pedido_$n.txt" \
+              "CONTEXTO FIXO: hoje é 19/12/2026. Apostila do Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento da Aeronáutica (EA EAGS 2028), especialidade Eletrônica (BET), Instruções Específicas IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123, de 07/12/2026, DOU 15/12/2026): inscrições de 15/12/2026 (10h) a 05/01/2027 (15h), taxa R$ 100,00, prova escrita em 11/04/2027 (início 9h40, 4h20 de duração) com Língua Portuguesa e Conhecimentos Especializados, múltipla escolha de 4 alternativas, grau mínimo 5 em cada disciplina, média final (LP + 2CE)/3, desempate LP, CE, maior idade; 173 vagas no exame, 50 de BET (34 ampla + 13 pretos e pardos + 2 indígenas + 1 quilombola, Lei 15.142/2025); escolaridade: Ensino Médio + Curso Técnico de Nível Médio em Eletrônica de no mínimo 1.200 horas (Resolução CNE/CEB nº 04/99); idade 17 a 25 anos até 31/12/2028. Anexo III para BET (item 2.3): 1 Língua Portuguesa (Cegalla; Cunha e Cintra; Fiorin e Savioli; Luft; Aurélio; Houaiss); 2.3.1 Eletricidade (natureza da eletricidade, padrões e convenções, Ohm, tensão, corrente, resistência e potência, série, paralelo e misto em CC e CA, baterias, Kirchhoff, Norton, Thévenin, superposição, Wheatstone, Y e Delta, máxima transferência, magnetismo e eletromagnetismo, CA, capacitores, indutores, reatâncias, RC, RL e RLC, transformadores, constantes de tempo, unidades, algarismos significativos, precisão, potência de dez, valores de pico, médio e eficaz, medidas elétricas: multímetro, voltímetro, amperímetro, ohmímetro, osciloscópio, frequencímetro, wattímetro, gerador de funções); 2.3.2 Eletrônica analógica (semicondutores, junção PN, efeito zener e avalanche, diodos e folhas de dados, retas de carga, retificadores, diodos Zener, túnel, Schottky, varicap, LED, fotodiodo, portas lógicas com diodos, reguladores, multiplicadores, limitadores, ceifadores, grampeadores, detetores de pico, defeitos; TBJ: polarização, modelos CC e CA, pequenos sinais, regiões, reta de carga, resposta de frequência, osciladores, classes, transcondutância, chave e fonte de corrente, Darlington, cascata, push-pull; FET; Amp Op: inversor, não inversor, somador, integrador, diferenciador, comparador, geradores de forma de onda, realimentação negativa, osciladores, temporizadores; termistores; tiristores SCR, DIAC, TRIAC e UJT); 2.3.3 Eletrônica digital (numeração e códigos, portas, Boole, CMOS e TTL, multivibradores, flip-flops D, RS e JK, latch, aritmética digital, contadores e registradores, famílias lógicas, codificadores, decodificadores, MUX, DEMUX, conversores D/A e A/D, memórias); 2.3.4 Telecomunicações (AM: DSB, DSB/SC, SSB, VSB, relação sinal-ruído, sensibilidade, recepção e transmissão; FM e PM; sistemas pulsados PAM, PWM, PPM, PCM, PSK, FSK, ASK, multiplexação; linhas de transmissão e guias de ondas, casamento de impedância, parâmetro S, acopladores, antenas e propagação, filtros, fibras ópticas; processamento do sinal). Bibliografia 2.3.5: Boylestad (Introdução à análise de circuitos, 12. ed.); Boylestad e Nashelsky (Dispositivos eletrônicos e teoria de circuitos, 11. ed.); Del Soto e Sánchez (Transmissão digital e fibras ópticas); Frenzel (Fundamentos de comunicação eletrônica, 3. ed.); Gomes (Telecomunicações: transmissão e recepção AM-FM, sistemas pulsados); Gussow (Eletricidade básica); Idoeta e Capuano (Elementos de eletrônica digital, 41. ed.); Malvino e Bates (Eletrônica, volumes I e II, 8. ed.); Pertence (Amplificadores operacionais e filtros ativos, 8. ed.); Tocci, Widmer e Moss (Sistemas digitais, 11. ed.). FATOS JÁ CONFERIDOS NO TEXTO DA IE (não contestar sem citar a IE): portões das 8h às 9h, gabaritos provisórios em 13/04/2027; estágio de cerca de 1 ano na EEAR, em Guaratinguetá-SP; PPE só eliminatória, grau mínimo 6 (arts. 187 a 189); para BET a Banca Examinadora disponibiliza equipamentos e instrumentos e a relação deles é divulgada na página do EA (art. 204, § 5º); para BET cada avaliador usa a sua Ficha de Avaliação de Desempenho e no fim os resultados são consolidados numa ficha única (art. 198); cada procedimento vale 1 ou 0 (art. 200); procedimento que cause ou possa causar dano leva a advertência e, se persistir, grau zero (art. 190); o tempo não para por dúvida ou mal-estar (art. 203); calculadora é proibida nas Provas Escritas e na PPE (art. 324, V); calendário da PPE: informações sobre procedimentos em 09/09/2027, convocados em 22/09/2027, realização em 09/10/2027. A IE não descreve as tarefas da PPE de BET; a sugestão de treino do Módulo 0 está rotulada como sugestão, não como previsão. A IE não fixa o número de questões; 100 questões (40 + 60) é o formato das últimas edições do EAGS, e a apostila diz isso. O produto é um combo: PDF da apostila + audiobook (8 capítulos + resumo); mencionar o audiobook é correto. A apostila tem 12 módulos: 00 mapa, 01 e 02 Língua Portuguesa, 03 eletricidade em CC, 04 CA, magnetismo e medidas, 05 semicondutores e diodos, 06 transistores TBJ e FET, 07 Amp Op, osciladores, temporizadores, termistores e tiristores, 08 eletrônica digital, 09 telecom AM, FM e PM, 10 sistemas pulsados, linhas, antenas, filtros, fibras e processamento do sinal, 11 dois simulados de 100 questões (40 LP + 60 BET, cada um com gabarito comentado no PDF; o arquivo revisado do Módulo 11 traz só a apresentação, porque as questões e os comentários entram na montagem). Audiobook: cap. 1 = Módulos 0 a 2; caps. 2 a 7 = Módulos 3 a 8; cap. 8 = Módulos 9 e 10. Cada arquivo revisado é UM módulo do PDF; nos Módulos 1 a 10 as questões e os gabaritos são acrescentados na montagem final — não aponte falta de questões. As ressalvas sobre a PPE, o número de questões, as vagas, a média e o plano de estudo ficam SÓ no Módulo 0. O Módulo 11 pode explicar como corrigir o simulado: é instrução de uso, não repetição indevida. A Língua Portuguesa é a mesma da apostila de Informática do mesmo exame, já revisada: o Módulo 1 traz texto, coesão, tipos de discurso, fonética, acentuação, ortografia, formação e classes de palavras e só uma prévia das figuras, estudadas no Módulo 2; o Módulo 2 traz pontuação, sintaxe, concordância, regência, crase, colocação pronominal e figuras — a extensão de cada um é escolha editorial. Reaver segue Cegalla (conjuga-se nas formas em que haver tem v, inclusive no pretérito perfeito). A teoria de Português segue a Nomenclatura Gramatical Brasileira. Formato editorial: tabelas, fórmulas, exemplos resolvidos e os quadros Revisão rápida e Pegadinhas são escolha didática do padrão da casa — só aponte cara de robô se houver frase artificial, repetitiva ou vazia, citando o trecho. O nível é de técnico de nível médio (bibliografia de Gussow, Boylestad, Malvino, Idoeta, Frenzel), não de engenharia: não peça cálculo diferencial ou demonstrações. Notação: os índices aparecem com sublinhado (V_CE, I_B, R_Th) ou subscrito (R₁); 1 kΩ = 1.000 Ω; vírgula decimal. Normas anexadas servem só para conferir o que o módulo afirma sobre elas. Este é o módulo $n (só a teoria). Conferir fidelidade ao Anexo III e correção técnica e conceitual (fórmulas, unidades, ordens de grandeza, valores numéricos dos exemplos resolvidos, sinais, nomes de terminais e de configurações, funcionamento dos circuitos)." | tail -1
+            grep -q "correção técnica e conceitual (fórmulas, unidades" "$D/_revisao/pedido_$n.txt" || { echo "FAIL contexto do pedido $n cortado (aspas no texto?)"; exit 1; }
+          done
+      - name: Devolver resultado ao rascunho
+        if: always()
+        run: |
+          D="$B/$PASTA"
+          cp -R "$GITHUB_WORKSPACE/out" "$D/_portoes" 2>/dev/null
+          (cd "$B" && zip -qr "$GITHUB_WORKSPACE/res.zip" "$PASTA" -x "*/v1/fonts/*")
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=eags_bet_res_$RODADA.zip" -H 'Content-Type: application/zip' --input "$GITHUB_WORKSPACE/res.zip" -q '.id,.size'
+      - name: Reprovar se algum portão falhou
+        run: |
+          cd out; ! grep -l "^FAIL\|Traceback" *.log || { grep -h "^FAIL\|Traceback" *.log | head -20; exit 1; }
