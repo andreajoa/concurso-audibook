@@ -24602,7 +24602,7 @@
         "/assets/capa-eags-2028-administracao-terceiro-3d.webp"
       ],
       "concurso": {
-        "local": "Comando da Aeronáutica — EEAR (Guaratinguetá-SP)",
+        "local": "Provas nas cidades das OCL designadas pelo COMGEP (art. 62 e Anexos IV e V da IE); estágio na EEAR, Guaratinguetá-SP",
         "cargo": "3º Sargento — Administração (SAD)",
         "salario": "Remuneração de 3º Sargento (MP 2.215-10/2001 e Lei 13.954/2019)",
         "vagas": "30 (173 no exame)",
@@ -24612,6 +24612,175 @@
         "url": "https://ingresso.eear.fab.mil.br",
         "paginas": 1672,
         "questoes": 1922
+      },
+      "area": "seguranca"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
+  "eags-2028-informatica": {
+    "slug": "eags-2028-informatica",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Informática (SIN)",
+    "examBoard": "Aeronáutica (EEAR)",
+    "category": "Concursos públicos",
+    "name": "Apostila EAGS 2028 Informática (SIN) — Sargento da Aeronáutica + audiobook",
+    "shortName": "EAGS 2028 Informática (SIN)",
+    "edition": "Pós-edital · edição de 19/12/2026 · IE/EA EAGS 2028 (Anexo III, especialidade SIN)",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em Informática que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Informática (SIN)",
+    "currency": "brl",
+    "priceCents": 1790,
+    "stripePriceEnv": "STRIPE_PRICE_EAGS_2028_INFORMATICA",
+    "description": "Apostila digital para o EAGS 2028 da Aeronáutica, especialidade Informática (SIN), feita pelas Instruções Específicas IE/EA EAGS 2028, item por item do Anexo III. PDF de 941 páginas com 1.651 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 100 questões no formato das últimas provas: 40 de Língua Portuguesa e 60 de Conhecimentos Especializados. Língua Portuguesa pelo programa da IE. Conhecimentos Especializados: lógica de programação e algoritmos com teste de mesa (Manzano), orientação a objetos com UML e padrões de projeto (Sintes), PHP (Niederauer) e Java (Deitel, com lambdas, streams, coleções e java.time), sistemas operacionais (Tanenbaum), administração Linux e shell Bash, banco de dados com modelagem, SQL, MySQL e PostgreSQL, manutenção de computadores (hardware), redes de computadores e criptografia (Tanenbaum) e segurança da informação pela Cartilha do CERT.br. Inclui a lei seca do Marco Civil da Internet (Lei 12.965/2014) e da LGPD (Lei 13.709/2018) e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 941 páginas, feito pelo Anexo III da IE/EA EAGS 2028 (especialidade SIN)",
+      "1.651 questões de 4 alternativas com gabarito comentado",
+      "2 simulados de 100 questões (40 Língua Portuguesa + 60 Conhecimentos Especializados)",
+      "Lógica de programação com teste de mesa, orientação a objetos e UML",
+      "PHP e Java: sintaxe, sessões, PDO, coleções, lambdas e streams",
+      "Linux e shell Bash, banco de dados com SQL no MySQL e no PostgreSQL",
+      "Hardware, redes de computadores (Tanenbaum) e segurança pela Cartilha do CERT.br",
+      "A conta da média final (LP + 2 × CE) ÷ 3 e plano de estudo de 16 semanas até 11/04/2027",
+      "Lei seca do Marco Civil da Internet e da LGPD e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "eags-2028-informatica/images/capa.png",
+      "pdfKey": "eags-2028-informatica/docs/apostila-eags-2028-informatica.pdf",
+      "pdfDownloadName": "Trilha_Aprova_EAGS_2028_Informatica_SIN.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - EAGS 2028 Informática (revisão da véspera)",
+        "key": "eags-2028-informatica/audio/resumo.mp3",
+        "downloadName": "Resumo_EAGS_2028_Informatica.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O EAGS 2028 e a Língua Portuguesa",
+          "key": "eags-2028-informatica/audio/pt-br-v1/01-o-concurso-e-portugues.mp3",
+          "downloadName": "01-o-concurso-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Lógica de programação e orientação a objetos",
+          "key": "eags-2028-informatica/audio/pt-br-v1/02-logica-e-orientacao-a-objetos.mp3",
+          "downloadName": "02-logica-e-orientacao-a-objetos.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Linguagens de programação: PHP e Java",
+          "key": "eags-2028-informatica/audio/pt-br-v1/03-php-e-java.mp3",
+          "downloadName": "03-php-e-java.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Sistemas operacionais, Linux e shell",
+          "key": "eags-2028-informatica/audio/pt-br-v1/04-sistemas-operacionais-e-linux.mp3",
+          "downloadName": "04-sistemas-operacionais-e-linux.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Banco de dados: modelagem, SQL, MySQL e PostgreSQL",
+          "key": "eags-2028-informatica/audio/pt-br-v1/05-banco-de-dados.mp3",
+          "downloadName": "05-banco-de-dados.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Manutenção de computadores: hardware",
+          "key": "eags-2028-informatica/audio/pt-br-v1/06-manutencao-de-computadores.mp3",
+          "downloadName": "06-manutencao-de-computadores.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Redes de computadores e criptografia",
+          "key": "eags-2028-informatica/audio/pt-br-v1/07-redes-e-criptografia.mp3",
+          "downloadName": "07-redes-e-criptografia.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Segurança da informação, Marco Civil e LGPD",
+          "key": "eags-2028-informatica/audio/pt-br-v1/08-seguranca-marco-civil-e-lgpd.mp3",
+          "downloadName": "08-seguranca-marco-civil-e-lgpd.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": true,
+      "source": "IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026, DOU de 15/12/2026) — inscrições de 15/12/2026 (10h) a 05/01/2027 (15h); prova escrita em 11/04/2027, início às 9h40, duração de 4h20",
+      "sourceUrl": "https://ingresso.eear.fab.mil.br"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Informática (SIN) no EAGS 2028?",
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Informática (SIN) são 40: 28 de ampla concorrência, 10 para pretos e pardos, 1 para indígenas e 1 para quilombolas, pela reserva da Lei nº 15.142/2025. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+      },
+      {
+        "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SIN é preciso ter Ensino Médio e Curso Técnico em Informática, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+      },
+      {
+        "q": "Como é calculada a nota do EAGS?",
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental."
+      },
+      {
+        "q": "O que cai em Conhecimentos Especializados de Informática (SIN)?",
+        "a": "Lógica de programação (Manzano), linguagens PHP e Java, sistemas operacionais com administração Linux e shell, banco de dados (MySQL e PostgreSQL), orientação a objetos, manutenção de computadores, redes de computadores (Tanenbaum) e segurança da informação pela Cartilha do CERT.br, com o Marco Civil da Internet e a LGPD."
+      },
+      {
+        "q": "A apostila explica a Prova Prática de Especialidade de SIN?",
+        "a": "Sim, do jeito que a IE permite: ela traz as regras da PPE de SIN (só eliminatória, grau mínimo 6, correção por procedimento feito ou não feito). A IE não descreve o conteúdo da prática de SIN: pelo calendário da IE, a EEAR divulga as informações sobre os procedimentos da PPE pela internet em 09/09/2027, e a PPE é em 09/10/2027. Enquanto isso, a apostila indica o treino prático com terminal Linux, SQL, montagem de PC e configuração de rede."
+      },
+      {
+        "q": "Como recebo a apostila do EAGS depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila EAGS 2028 Informática (SIN) | Trilha Aprova",
+    "seoDescription": "Apostila EAGS 2028 Informática (SIN): 1.651 questões de 4 alternativas, lógica, PHP e Java, Linux, SQL, hardware, redes, segurança, LGPD e audiobook.",
+    "storefront": {
+      "badge": "EAGS 2028 • INFORMÁTICA (SIN) • AERONÁUTICA",
+      "cover3d": "/assets/capa-eags-2028-informatica-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "EAGS 2028: 40 vagas de Sargento da Aeronáutica em Informática. Lógica, PHP e Java, Linux, SQL, redes, segurança e 1.651 questões comentadas",
+      "shortTag": "EAGS 2028 · Informática (SIN)",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Língua Portuguesa e Conhecimentos Especializados, com 1.451 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 questões com gabarito comentado"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "Marco Civil da Internet (Lei 12.965) e LGPD (Lei 13.709)"
+        }
+      ],
+      "subheadline": "Sargento da Aeronáutica · Especialidade Informática (SIN) · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-eags-2028-informatica-simulados-3d.webp",
+        "/assets/capa-eags-2028-informatica-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Provas nas cidades das OCL designadas pelo COMGEP (art. 62 e Anexos IV e V da IE); estágio na EEAR, Guaratinguetá-SP",
+        "cargo": "3º Sargento — Informática (SIN)",
+        "salario": "Remuneração de 3º Sargento (MP 2.215-10/2001 e Lei 13.954/2019)",
+        "vagas": "40 (173 no exame)",
+        "taxa": "R$ 100,00",
+        "inscricoes": "15/12/2026 a 05/01/2027",
+        "requisito": "Ensino médio + Técnico em Informática (1.200 horas)",
+        "url": "https://ingresso.eear.fab.mil.br",
+        "paginas": 941,
+        "questoes": 1651
       },
       "area": "seguranca"
     },
