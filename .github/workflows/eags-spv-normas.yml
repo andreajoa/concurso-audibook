@@ -11,6 +11,7 @@ env:
 jobs:
   normas:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
@@ -23,7 +24,7 @@ jobs:
             [ -z "$nome" ] && continue
             ok=0
             for u in "$B/$cam" "$B/$cam/@@download/file"; do
-              if curl -fsSL --retry 4 -A "Mozilla/5.0" -o "$nome.pdf" "$u" && head -c 5 "$nome.pdf" | grep -q '%PDF'; then ok=1; break; fi
+              if curl -fsSL --retry 4 --connect-timeout 20 --max-time 180 -A "Mozilla/5.0" -o "$nome.pdf" "$u" && head -c 5 "$nome.pdf" | grep -q '%PDF'; then ok=1; break; fi
             done
             echo "$nome ok=$ok $(stat -c%s $nome.pdf 2>/dev/null)"
             [ $ok = 1 ] || rm -f "$nome.pdf"
