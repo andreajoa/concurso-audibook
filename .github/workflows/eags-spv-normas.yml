@@ -1,5 +1,5 @@
 name: EAGS SPV - normas DNER/DNIT da bibliografia (gov.br/dnit) na nuvem
-# 19/12/2026 (v2: links diretos dos arquivos): Anexo III 2.6.5 da IE/EA EAGS 2028 (Pavimentação). DNER-ME 004/94 e 148/94 não estão mais na coletânea do IPR.
+# 19/12/2026 (v3: versões com errata incorporada): Anexo III 2.6.5 da IE/EA EAGS 2028 (Pavimentação). DNER-ME 004/94 e 148/94 não estão mais na coletânea do IPR.
 on:
   push:
     branches: [claude/eags-nuvem]
@@ -29,7 +29,7 @@ jobs:
             [ $ok = 1 ] || rm -f "$nome.pdf"
           done <<'LISTA'
           dnit095_2006em especificacao-de-material-em/dnit_095_2006_em.pdf
-          dnit031_2024es especificacao-de-servico-es/dnit-031-2024-es-pavimentacao-concreto-asfaltico-especificacao-de-servico
+          dnit031_2024es especificacao-de-servico-es/dnit_031_2024_es_com_incorporacao_da_errata-1.pdf
           dnit047_2004es especificacao-de-servico-es/dnit_047_2004_es.pdf
           dnit106_2009es especificacao-de-servico-es/dnit_106_2009_es-1.pdf
           dnit137_2010es especificacao-de-servico-es/dnit_137_2010_es-1.pdf
@@ -51,11 +51,11 @@ jobs:
           dnit172_2016me metodo-de-ensaio-me/dnit_172_2016_me-1.pdf
           dnit412_2025me metodo-de-ensaio-me/dnit-412_2025_me.pdf
           dnit443_2023me metodo-de-ensaio-me/dnit_443_2023_me.pdf
-          dnit447_2024me metodo-de-ensaio-me/errata-1-da-norma-dnit-447-2024-ensaio-de-estabilidade-e-fluencia-marshall-2-metodo-de-ensaio
+          dnit447_2024me metodo-de-ensaio-me/dnit_447_2024_me_estabilidade_marshall_com_incorporacao_errata_1.pdf
           dnit451_2024me metodo-de-ensaio-me/dnit_451_2024_me.pdf
           dnit456_2025me metodo-de-ensaio-me/dnit-456_2025_me.pdf
           dnit458_2025me metodo-de-ensaio-me/dnit_458_2025_me-1.pdf
-          dnit459_2025me metodo-de-ensaio-me/norma-dnit-459-2025-me-solos-analise-granulometrica-metodo-de-ensaio-versao-corrigida
+          dnit459_2025me metodo-de-ensaio-me/dnit_459_2025_me_com_incorporacao_da_errata_1.pdf
           dnerpro102_97 procedimento-pro/dner_pro_102_97-1.pdf
           LISTA
           ls | wc -l
