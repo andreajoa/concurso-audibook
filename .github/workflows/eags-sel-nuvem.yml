@@ -1,0 +1,66 @@
+name: EAGS SEL - montagem, portões e roteiros do áudio na nuvem
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/eags-sel-nuvem.yml']
+permissions:
+  contents: write
+concurrency:
+  group: eags-sel-nuvem
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  SRC_ASSET: 906693135
+  SRC_SIZE: 15222178
+  RODADA: 1
+  PASTA: "EAGS 2028 Eletricidade SEL"
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - name: Baixar pacote de texto
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$SRC_ASSET > src.zip
+          test "$(stat -c%s src.zip)" -eq $SRC_SIZE
+          B="$HOME/Documents/TRILHA_APROVA/3_PASTAS_DE_TRABALHO"; mkdir -p "$B" && unzip -q src.zip -d "$B"
+          echo "B=$B" >> $GITHUB_ENV
+      - name: Montar teoria, lei seca, itens, seleção, simulados e módulos com questões
+        run: |
+          cd "$B/$PASTA"
+          set -o pipefail; for s in montar_teoria selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -12; done
+          python -I validar.py | tail -4
+      - name: Portões de qualidade
+        run: |
+          set +e
+          D="$B/$PASTA"; mkdir -p "$GITHUB_WORKSPACE/out"
+          python -I "$B/_Operação/normalizar_texto.py" "$D" | tail -3
+          (cd "$D" && python -I montar.py | tail -1)
+          (cd "$D/publicacao" && python -I gerar_textos.py | tail -1)
+          for g in auditar_conteudo auditar_leitura conferir_alternativas conferir_lei_seca rotulo_colado; do
+            echo "== $g"; python -I "$B/_Operação/$g.py" "$D" > "$GITHUB_WORKSPACE/out/$g.log" 2>&1; echo "saida=$?"; tail -25 "$GITHUB_WORKSPACE/out/$g.log"
+          done
+          (cd "$D" && python -I validar.py > "$GITHUB_WORKSPACE/out/validar.log" 2>&1; echo "validar saida=$?"; tail -2 "$GITHUB_WORKSPACE/out/validar.log")
+      - name: Roteiros do audiobook
+        run: |
+          cd "$B/$PASTA/publicacao" && python -I gerar_textos.py
+      - name: Pedidos de revisão (Gemini) com o texto oficial das normas anexado
+        run: |
+          D="$B/$PASTA"; mkdir -p "$D/_revisao"
+          for f in "$D"/modulos/{00,01,02,03,04,05,06,07,08,09,10,11,12}-*.md; do n=$(basename "$f" | cut -c1-2)
+            python -I "$B/_Operação/pedido_revisao.py" "$D" "modulos/$(basename "$f")" "$D/_revisao/pedido_$n.txt" \
+              "CONTEXTO FIXO: hoje é 19/12/2026. Apostila do Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento da Aeronáutica (EA EAGS 2028), especialidade Eletricidade (SEL), Instruções Específicas IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123, de 07/12/2026, DOU 15/12/2026): inscrições de 15/12/2026 (10h) a 05/01/2027 (15h), taxa R$ 100,00, prova escrita em 11/04/2027 (início 9h40, 4h20 de duração) com Língua Portuguesa e Conhecimentos Especializados, múltipla escolha de 4 alternativas, grau mínimo 5 em cada disciplina, média final (LP + 2CE)/3, desempate LP, CE, maior idade; 173 vagas no exame, 20 de SEL (14 ampla + 5 pretos e pardos + 1 indígena, nenhuma quilombola, Lei 15.142/2025); escolaridade: Ensino Médio + Curso Técnico em Eletroeletrônica (ou Eletrotécnica ou Mecatrônica ou Eletromecânica) de no mínimo 1.200 horas (art. com alínea o); idade 17 a 25 anos até 31/12/2028. Anexo III para SEL (item 2.2): 1 Língua Portuguesa (Cegalla; Cunha e Cintra; Fiorin e Savioli; Luft; Aurélio; Houaiss); 2.2.1.1 eletricidade básica (natureza da eletricidade, padronizações e convenções, lei de Ohm e potência, circuitos série e paralelos de CC, baterias, leis de Kirchhoff, cálculo de redes, magnetismo e eletromagnetismo, geradores e motores de CC, princípios da CA, indutância e reatância indutiva, capacitância e reatância capacitiva, circuitos monofásicos, geradores e motores de CA, transformadores, sistemas trifásicos, ressonância série e paralelo, formas de onda e constantes de tempo); 2.2.2.1 instalações elétricas industriais (elementos de projeto, iluminação industrial, dimensionamento de condutores, fator de potência, curto-circuito, motores, partida de motores de indução, materiais elétricos, proteção e coordenação, aterramento, subestação de consumidor, proteção contra descargas atmosféricas, eficiência energética, usinas de geração industrial); 2.2.3.1 NBR 5410 e NBR 14039 (1,0 kV a 36,2 kV); 2.2.4 NR-10. Bibliografia 2.2.5: ABNT NBR 14039:2021; ABNT NBR 5410:2008; NR 10 alterada pela Portaria SEPRT nº 915/2019; Gussow, Eletricidade básica, 2. ed., Bookman, 2009; Mamede Filho, Instalações elétricas industriais de acordo com a NBR 5419:2015, 9. ed., LTC, 2018. FATOS JÁ CONFERIDOS (não contestar sem citar a fonte oficial): IE — portões das 8h às 9h, gabaritos provisórios em 13/04/2027; estágio de cerca de 1 ano na EEAR, em Guaratinguetá-SP; PPE só eliminatória, grau mínimo 6; cada avaliador usa a sua Ficha de Avaliação de Desempenho e no fim os resultados são consolidados (art. 198); cada procedimento vale 1 ou 0 (art. 200); procedimento que cause ou possa causar dano leva a advertência e, se persistir, grau zero (art. 190); o tempo não para (art. 203); o art. 204 só tem orientações específicas para SAD, BET e SMU, não para SEL; calculadora proibida nas Provas Escritas e na PPE (art. 324, V); PPE: informações em 09/09/2027, convocados em 22/09/2027, realização em 09/10/2027. A IE não descreve as tarefas da PPE de SEL; a sugestão de treino do Módulo 0 está rotulada como sugestão. A IE não fixa o número de questões; 100 (40 + 60) é o formato das últimas edições. NR-10: o texto vigente (anexado) é o da Portaria 598/2004 com as Portarias 508/2016 e 915/2019; a Portaria MTE 737/2026 aprovou nova redação que só entra em vigor em 01/06/2027, depois da prova; os itens 10.13.1, 10.14.1 e 10.14.5 estão revogados; o direito de recusa segue na NR-1. As normas ABNT são protegidas por direito autoral: os Módulos 9 e 10 explicam os conceitos e valores sem reproduzir o texto — não peça transcrição literal da NBR; confira os valores (seções mínimas 1,5/2,5/0,5 mm², PE S/16/S÷2, queda de tensão 7%/5%/4% e 10% na partida, eletroduto 53/31/40%, previsão de cargas 100 VA + 60 VA por 4 m², TUG 600 VA × 3, DR 30 mA, U_L 50/25 V, SELV 50 V CA/120 V CC, esquemas TN/TT/IT e TNR/TTN/TTS/ITN/ITS/ITR, proteção geral MT por disjuntor e relés 50/51, seccionadora com fusível até 300 kVA) pelo conhecimento técnico corrente e por Mamede Filho. O produto é um combo: PDF + audiobook (8 capítulos + resumo); mencionar o audiobook é correto. A apostila tem 13 módulos: 00 mapa, 01 e 02 Língua Portuguesa, 03 corrente contínua, 04 corrente alternada, magnetismo e medidas, 05 máquinas, transformadores e trifásico, 06 projeto, iluminação, condutores e fator de potência, 07 curto-circuito, motores e proteção, 08 aterramento, subestação, SPDA, eficiência e geração, 09 NBR 5410, 10 NBR 14039, 11 NR-10, 12 dois simulados de 100 questões (40 LP + 60 SEL, gabarito comentado no PDF; o arquivo revisado do Módulo 12 traz só a apresentação). Audiobook: cap. 1 = Módulos 0 a 2; cap. 2 = 3; cap. 3 = 4; cap. 4 = 5; cap. 5 = 6 e 7; cap. 6 = 8; cap. 7 = 9 e 10; cap. 8 = 11. Cada arquivo revisado é UM módulo do PDF; nos Módulos 1 a 11 as questões e os gabaritos são acrescentados na montagem final — não aponte falta de questões. As ressalvas sobre a PPE, o número de questões, as vagas, a média e o plano de estudo ficam SÓ no Módulo 0. O Módulo 12 pode explicar como corrigir o simulado. A Língua Portuguesa é a mesma das apostilas de Informática, Eletrônica e Enfermagem do mesmo exame, já revisada: o Módulo 1 traz texto, coesão, tipos de discurso, fonética, acentuação, ortografia, formação e classes de palavras e só uma prévia das figuras; o Módulo 2 traz pontuação, sintaxe, concordância, regência, crase, colocação pronominal e figuras. Reaver segue Cegalla. A teoria de Português segue a NGB. Formato editorial: tabelas, exemplos resolvidos e os quadros Revisão rápida e Pegadinhas são escolha didática — só aponte cara de robô citando o trecho. O nível é de técnico de nível médio (eletrotécnica): não peça conteúdo de engenharia além do que a bibliografia traz. Normas anexadas servem só para conferir o que o módulo afirma sobre elas. Este é o módulo $n (só a teoria). Conferir fidelidade ao Anexo III e correção técnica (fórmulas, unidades, valores numéricos, exemplos resolvidos, valores de norma e itens literais da NR-10)." | tail -1
+            grep -q "correção técnica (fórmulas, unidades, valores numéricos" "$D/_revisao/pedido_$n.txt" || { echo "FAIL contexto do pedido $n cortado (aspas no texto?)"; exit 1; }
+          done
+      - name: Devolver resultado ao rascunho
+        if: always()
+        run: |
+          D="$B/$PASTA"
+          cp -R "$GITHUB_WORKSPACE/out" "$D/_portoes" 2>/dev/null
+          (cd "$B" && zip -qr "$GITHUB_WORKSPACE/res.zip" "$PASTA" -x "*/v1/fonts/*")
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=eags_sel_res_$RODADA.zip" -H 'Content-Type: application/zip' --input "$GITHUB_WORKSPACE/res.zip" -q '.id,.size'
+      - name: Reprovar se algum portão falhou
+        run: |
+          cd out; ! grep -l "^FAIL\|Traceback" *.log || { grep -h "^FAIL\|Traceback" *.log | head -20; exit 1; }
