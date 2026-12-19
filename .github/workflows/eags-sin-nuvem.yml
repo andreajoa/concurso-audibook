@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 904681595
-  SRC_SIZE: 20016925
-  RODADA: 10
+  SRC_ASSET: 904708430
+  SRC_SIZE: 20017118
+  RODADA: 11
   PASTA: "EAGS 2028 Informática SIN"
 jobs:
   montar:
