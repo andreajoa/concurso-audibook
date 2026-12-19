@@ -25,7 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: eags-2028-administracao, PASTA: 'EAGS 2028 Administração SAD', MINPAG: 500, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Administração (SAD)|Gabarito comentado — Simulado 2|Lei nº 4.320|Lei nº 14.133|Lei nº 9.784|Lei nº 8.429|LibreOffice Writer|Chiavenato', NAO: 'CONFEF|Coren|Cofen|Cebraspe|Museólogo|Maranhão|Pernambuco|FCC|Vigência encerrada|§ § 1|Lei no 9|Lei no 7|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)'}
+          - {SLUG: eags-2028-administracao, PASTA: 'EAGS 2028 Administração SAD', MINPAG: 500, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Administração (SAD)|Gabarito comentado — Simulado 2|Lei nº 4.320|Lei nº 14.133|Lei nº 9.784|Lei nº 8.429|LibreOffice Writer|Chiavenato', NAO: 'CONFEF|Coren|Cofen|Cebraspe|Museólogo|Maranhão|Pernambuco (PC-PE)|Polícia Civil de Pernambuco|FCC|Vigência encerrada|§ § 1|Lei no 9|Lei no 7|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -103,6 +103,7 @@ jobs:
           h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
           PY
   tts:
+    if: false  # 19/12: audiobook já gerado e enviado ao R2 no run 50415860592
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
