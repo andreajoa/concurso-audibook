@@ -547,6 +547,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 853,
         'topics': ['eags 2028', 'sargento da', 'eletricidade (sel)', 'kirchhoff', 'gussow', 'mamede', 'nbr 5410', 'nbr 14039', 'gabarito comentado — simulado 2'],
     },
+    'eags-2028-obras': {
+        'pages': 959,
+        'topics': ['eags 2028', 'sargento da', 'obras (sob)', 'atterberg', 'sirgas', 'nbr 6118', 'nbr 5626', '18.7.2.23', 'gabarito comentado — simulado 2'],
+    },
     'eags-2028-enfermagem': {
         'pages': 899,
         'topics': ['eags 2028', 'sargento da', 'enfermagem (sef)', 'apgar', 'gotejamento', 'naegele', 'volpato e passos', 'gabarito comentado — simulado 2'],
