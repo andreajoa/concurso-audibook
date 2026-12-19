@@ -1,0 +1,39 @@
+name: Conferir textos publicados
+on:
+  push:
+    branches: [codex/verificar-concursos-7396eed]
+permissions: {}
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Ler páginas públicas e conferir conteúdo
+        run: |
+          node <<'NODE'
+          const base = 'https://www.concursotrilhaaprova.online';
+          const pages = {
+            '/': 'Vai prestar concurso público',
+            '/concursos': 'Como prestar concurso público',
+            '/sobre': 'conteúdo programático do cargo',
+            '/apostilas-para-concurso': 'Escolha o cargo e confira',
+            '/plus': '60 explicações de questões',
+            '/banco-de-questoes': 'Como conferir a explicação',
+            '/ferramentas/caderno-de-erros': 'caderno',
+            '/perguntas-frequentes': 'Como são feitas as apostilas',
+            '/apostilas/camara-dos-deputados-analista-legislativo-relacoes-publicas-2027': 'O que revisar no audiobook',
+            '/llms.txt': 'perfil da banca',
+            '/llms-full.txt': 'Como prestar concurso público',
+            '/corretor': 'CORREÇÃO DE REDAÇÃO PARA CONCURSOS'
+          };
+          (async()=>{
+            for(const [path,expected] of Object.entries(pages)){
+              const r = await fetch(base+path, {signal: AbortSignal.timeout(12000)});
+              const html = await r.text();
+              const previous = /(?:correções de redação|correção de redação|explicações de questão|explicar|explicação|audiobooks?|apostilas?) (?:com|por) IA\b|A IA explica|Assinatura e IA/i.test(html);
+              const ok = r.ok && html.toLowerCase().includes(expected.toLowerCase()) && !previous;
+              console.log(ok?'OK':'FAIL',r.status,path,'novo',html.toLowerCase().includes(expected.toLowerCase()),'anterior',previous);
+              if(!ok) process.exitCode=1;
+            }
+          })();
+          NODE
