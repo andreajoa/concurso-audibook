@@ -1,0 +1,66 @@
+name: EAGS SEF - montagem, portões e roteiros do áudio na nuvem
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/eags-sef-nuvem.yml']
+permissions:
+  contents: write
+concurrency:
+  group: eags-sef-nuvem
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  SRC_ASSET: 905740301
+  SRC_SIZE: 14726478
+  RODADA: 1
+  PASTA: "EAGS 2028 Enfermagem SEF"
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - name: Baixar pacote de texto
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$SRC_ASSET > src.zip
+          test "$(stat -c%s src.zip)" -eq $SRC_SIZE
+          B="$HOME/Documents/TRILHA_APROVA/3_PASTAS_DE_TRABALHO"; mkdir -p "$B" && unzip -q src.zip -d "$B"
+          echo "B=$B" >> $GITHUB_ENV
+      - name: Montar teoria, lei seca, itens, seleção, simulados e módulos com questões
+        run: |
+          cd "$B/$PASTA"
+          set -o pipefail; for s in montar_teoria selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -12; done
+          python -I validar.py | tail -4
+      - name: Portões de qualidade
+        run: |
+          set +e
+          D="$B/$PASTA"; mkdir -p "$GITHUB_WORKSPACE/out"
+          python -I "$B/_Operação/normalizar_texto.py" "$D" | tail -3
+          (cd "$D" && python -I montar.py | tail -1)
+          (cd "$D/publicacao" && python -I gerar_textos.py | tail -1)
+          for g in auditar_conteudo auditar_leitura conferir_alternativas conferir_lei_seca rotulo_colado; do
+            echo "== $g"; python -I "$B/_Operação/$g.py" "$D" > "$GITHUB_WORKSPACE/out/$g.log" 2>&1; echo "saida=$?"; tail -25 "$GITHUB_WORKSPACE/out/$g.log"
+          done
+          (cd "$D" && python -I validar.py > "$GITHUB_WORKSPACE/out/validar.log" 2>&1; echo "validar saida=$?"; tail -2 "$GITHUB_WORKSPACE/out/validar.log")
+      - name: Roteiros do audiobook
+        run: |
+          cd "$B/$PASTA/publicacao" && python -I gerar_textos.py
+      - name: Pedidos de revisão (Gemini) com o texto oficial das normas anexado
+        run: |
+          D="$B/$PASTA"; mkdir -p "$D/_revisao"
+          for f in "$D"/modulos/{00,01,02,03,04,05,06,07,08,09,10,11,12,13}-*.md; do n=$(basename "$f" | cut -c1-2)
+            python -I "$B/_Operação/pedido_revisao.py" "$D" "modulos/$(basename "$f")" "$D/_revisao/pedido_$n.txt" \
+              "CONTEXTO FIXO: hoje é 19/12/2026. Apostila do Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento da Aeronáutica (EA EAGS 2028), especialidade Enfermagem (SEF), Instruções Específicas IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123, de 07/12/2026, DOU 15/12/2026): inscrições de 15/12/2026 (10h) a 05/01/2027 (15h), taxa R$ 100,00, prova escrita em 11/04/2027 (início 9h40, 4h20 de duração) com Língua Portuguesa e Conhecimentos Especializados, múltipla escolha de 4 alternativas, grau mínimo 5 em cada disciplina, média final (LP + 2CE)/3, desempate LP, CE, maior idade; 173 vagas no exame, 20 de SEF (14 ampla + 5 pretos e pardos + 1 indígena, nenhuma quilombola, Lei 15.142/2025); escolaridade: Ensino Médio + Curso Técnico em Enfermagem de no mínimo 1.200 horas; idade 17 a 25 anos até 31/12/2028. Anexo III para SEF (item 2.4): 1 Língua Portuguesa (Cegalla; Cunha e Cintra; Fiorin e Savioli; Luft; Aurélio; Houaiss); 2.4.1 urgência, emergência e trauma (choque, SBV, SAV, diretrizes de RCP, triagem, emergências médicas, traumáticas e não traumáticas, fluxos, atendimento inicial, urgências clínicas); 2.4.2 vigilância epidemiológica (influenza, rubéola, sarampo, SRC, coqueluche, difteria, parotidite, poliomielite, tétano acidental e neonatal, varicela, herpes-zóster, botulismo, cólera, DDA, febre tifoide, aids, hepatites, sífilis congênita e em gestantes, hanseníase, tuberculose, TDO, coleta na tuberculose, leptospirose, dengue, febre amarela, covid-19, zika, chikungunya, malária, LTA, LV, febre maculosa, meningites, raiva, peçonhentos, rotavírus, notificação compulsória, febre purpúrica brasileira, oncocercose, hantavirose, IST, influenza sazonal); 2.4.3 biossegurança hospitalar (material biológico, PEP ao HIV, controle de infecção, resíduos, EPI, precauções, acidente de trabalho); 2.4.4 administração de medicamentos (farmacocinética, farmacodinâmica, vias, drogas por sistema, cálculo e diluição, interações, incompatibilidades, antineoplásicos, antimicrobianos, drogas vasoativas, opioides, transformação de solução, gotejamento); 2.4.5 deontologia (ética, regulamentação do exercício, Cofen, Código de Ética); 2.4.6 anotação de enfermagem (aspectos ético-legais, registros, prescrição, anotações, prontuário); 2.4.7 anatomia e fisiologia humana; 2.4.8 saúde da mulher (DHEG, planejamento familiar, pré-natal, vacinação da gestante, parto e puerpério, prevenção do câncer de colo e de mama, vacina HPV, sífilis gestacional, DPP); 2.4.9 materno-infantil (pré-parto, parto, puerpério, emergências obstétricas, pediatria, alto risco, desenvolvimento intrauterino, crescimento e desenvolvimento, amamentação); 2.4.10 neonatologia (classificação do RN, sala de parto, vitalidade, cuidados iniciais, medidas, teste do pezinho, doença hemolítica, icterícia fisiológica); 2.4.11 fundamentos (atenção à saúde, sinais vitais, necessidades básicas, higiene, conforto e segurança, alimentação, oxigênio, tricotomia, sondagens, PVC, lavagem intestinal, colostomia, diálise peritoneal, decúbitos, coleta de exames, curativos, imobilizações, eliminações, administração de medicamentos, oxigenoterapia, preparo do leito, transporte, calor e frio, HAS, terminologia, precaução padrão). Bibliografia 2.4.12: Afonso et al. (Assistência à Saúde da Mulher e da Criança, 2020); Araújo e Reis (Enfermagem na prática materno-neonatal, 9. ed.); NAEMT, PHTLS 10. ed. (2023); Coren-SP, Anotações de Enfermagem (2022); MS, Atenção ao pré-natal de baixo risco (2012); MS, Guia de vigilância integrada da covid-19, influenza e outros vírus respiratórios (2024); MS, Guia de Vigilância em Saúde, 6. ed. rev., volumes I a III (2024); Resolução Cofen 564/2017; Mello (Preparo e administração de medicamentos, 2025); Mora (Anatomia e fisiologia humana, 2022); Silva (Cálculo e administração de medicamentos na Enfermagem, 5. ed., 2018); Volpato e Passos (Técnicas Básicas de Enfermagem, 5. ed., 2018). FATOS JÁ CONFERIDOS (não contestar sem citar a fonte oficial): IE — portões das 8h às 9h, gabaritos provisórios em 13/04/2027; estágio de cerca de 1 ano na EEAR, em Guaratinguetá-SP; PPE só eliminatória, grau mínimo 6 (arts. 187 a 189); cada avaliador usa a sua Ficha de Avaliação de Desempenho e no fim os resultados são consolidados (art. 198); cada procedimento vale 1 ou 0 (art. 200); procedimento que cause ou possa causar dano leva a advertência e, se persistir, grau zero (art. 190); o tempo não para (art. 203); calculadora proibida nas Provas Escritas e na PPE (art. 324, V); PPE: informações em 09/09/2027, convocados em 22/09/2027, realização em 09/10/2027. A IE não descreve as tarefas da PPE de SEF; a sugestão de treino do Módulo 0 está rotulada como sugestão. A IE não fixa o número de questões; 100 (40 + 60) é o formato das últimas edições. Normas atuais já conferidas: classificação da PA pela Diretriz Brasileira de Hipertensão Arterial 2025 (SBC/SBH/SBN): normal menor que 120 e 80, pré-hipertensão 120 a 139 e/ou 80 a 89, estágio 1 140 a 159/90 a 99, estágio 2 160 a 179/100 a 109, estágio 3 a partir de 180/110; mamografia de rastreamento a cada 2 anos de 50 a 74 anos e, de 40 a 49, sob demanda por decisão compartilhada (MS, Nota Técnica 626/2025); teste DNA-HPV em implantação gradual no SUS (Portaria Conjunta SAES/SECTICS 13/2025), com o citopatológico (25 a 64 anos, dois anuais negativos e depois a cada 3 anos) ainda vigente onde o DNA-HPV não chegou; Lei 14.443/2022 (esterilização voluntária a partir de 21 anos ou com 2 filhos vivos, 60 dias de prazo, sem consentimento do cônjuge); Lei 11.108/2005 (acompanhante); Lei 14.154/2021 (teste do pezinho ampliado). O produto é um combo: PDF + audiobook (8 capítulos + resumo); mencionar o audiobook é correto. A apostila tem 14 módulos: 00 mapa, 01 e 02 Língua Portuguesa, 03 urgência e emergência, 04 e 05 vigilância epidemiológica, 06 biossegurança, 07 medicamentos e cálculo, 08 deontologia e anotação, 09 anatomia e fisiologia, 10 mulher e materno-infantil, 11 neonatologia, 12 fundamentos, 13 dois simulados de 100 questões (40 LP + 60 SEF, gabarito comentado no PDF; o arquivo revisado do Módulo 13 traz só a apresentação). Audiobook: cap. 1 = Módulos 0 a 2; cap. 2 = 3; cap. 3 = 4 e 5; cap. 4 = 6; cap. 5 = 7; cap. 6 = 8 e 9; cap. 7 = 10 e 11; cap. 8 = 12. Cada arquivo revisado é UM módulo do PDF; nos Módulos 1 a 12 as questões e os gabaritos são acrescentados na montagem final — não aponte falta de questões. As ressalvas sobre a PPE, o número de questões, as vagas, a média e o plano de estudo ficam SÓ no Módulo 0. O Módulo 13 pode explicar como corrigir o simulado. A Língua Portuguesa é a mesma das apostilas de Informática e Eletrônica do mesmo exame, já revisada: o Módulo 1 traz texto, coesão, tipos de discurso, fonética, acentuação, ortografia, formação e classes de palavras e só uma prévia das figuras; o Módulo 2 traz pontuação, sintaxe, concordância, regência, crase, colocação pronominal e figuras. Reaver segue Cegalla. A teoria de Português segue a NGB. Formato editorial: tabelas, exemplos resolvidos e os quadros Revisão rápida e Pegadinhas são escolha didática — só aponte cara de robô citando o trecho. O nível é de técnico de enfermagem de nível médio: não peça conteúdo privativo de enfermeiro ou de médico além do que a bibliografia traz. Normas anexadas servem só para conferir o que o módulo afirma sobre elas. Este é o módulo $n (só a teoria). Conferir fidelidade ao Anexo III e correção técnica (doses, vias, valores de referência, prazos, esquemas vacinais e de tratamento, condutas de enfermagem, cálculos dos exemplos)." | tail -1
+            grep -q "correção técnica (doses, vias, valores de referência" "$D/_revisao/pedido_$n.txt" || { echo "FAIL contexto do pedido $n cortado (aspas no texto?)"; exit 1; }
+          done
+      - name: Devolver resultado ao rascunho
+        if: always()
+        run: |
+          D="$B/$PASTA"
+          cp -R "$GITHUB_WORKSPACE/out" "$D/_portoes" 2>/dev/null
+          (cd "$B" && zip -qr "$GITHUB_WORKSPACE/res.zip" "$PASTA" -x "*/v1/fonts/*")
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=eags_sef_res_$RODADA.zip" -H 'Content-Type: application/zip' --input "$GITHUB_WORKSPACE/res.zip" -q '.id,.size'
+      - name: Reprovar se algum portão falhou
+        run: |
+          cd out; ! grep -l "^FAIL\|Traceback" *.log || { grep -h "^FAIL\|Traceback" *.log | head -20; exit 1; }
