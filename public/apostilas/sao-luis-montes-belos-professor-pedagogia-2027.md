@@ -44,7 +44,7 @@
 - **Remuneração:** R$ 4.362,19 (30h)
 - **Requisito:** Licenciatura em Pedagogia e/ou Normal Superior
 - **Taxa de inscrição:** R$ 150,00
-- **Inscrições:** 24/11 a 18/12/2026
+- **Inscrições:** encerradas em 18/12/2026
 - **Data da prova:** 24/01/2027
 
 ## Adequação ao concurso
