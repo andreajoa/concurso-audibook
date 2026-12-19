@@ -753,7 +753,7 @@ for (const p of products) {
       ? 'Esta apostila trabalha produção textual e redação para candidatos de ensino fundamental completo em concursos municipais e estaduais. O gênero textual e os critérios cobrados variam conforme o edital; não substitui as demais disciplinas específicas de um cargo.'
       : isTransversal
         ? `Este material transversal foi elaborado para ${p.audience}, reunindo os tópicos recorrentes de ${p.shortName} cobrados pelas principais bancas organizadoras em ${p.contest.toLowerCase()}. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo.`
-        : `Esta apostila foi desenvolvida especificamente para ${p.audience}, com conteúdo direcionado a ${p.contest} e à banca ${p.examBoard}.`;
+        : `O material é voltado a ${p.audience}. A seleção dos assuntos segue o conteúdo programático do edital de ${p.contest}. Os exercícios consideram o perfil da banca ${p.examBoard}.`;
 
   const fit = fitCore;
 
@@ -890,7 +890,7 @@ for (const p of products) {
     `<ul class="combo-checks">${checks.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
     `<div class="combo-price-row"><div><span class="combo-price-label">${p.kind === 'curso' ? 'Curso + correção + audiobook por' : '3 cadernos + audiobook por'}</span><span class="combo-price">${brl(p.priceCents)}</span><span class="combo-price-note">pagamento único · acesso imediato</span></div>` +
     `<a class="combo-buy" href="${buyUrl}">Quero o combo completo</a></div>` +
-    (hasSample ? `<a class="combo-sample-link" href="#amostra">Ver amostra grátis antes de comprar</a>` : '') +
+    (hasSample || hasAudioSample ? `<a class="combo-sample-link" href="#amostra">${hasSample && hasAudioSample ? 'Ler e ouvir amostras grátis' : hasSample ? 'Ver amostra grátis em PDF' : 'Ouvir um trecho grátis'}</a>` : '') +
     '<a class="combo-member-link" href="/membros">Membros do Clube Trilha Aprova têm 15% de desconto na 1ª compra →</a>' +
     '</div><div class="combo-visual-wrap">' + visual + '</div></div></section>' +
     (p.exam && p.exam.suspended ? `<div class="combo-countdown combo-suspenso" role="note"><strong>${esc(p.exam.suspendedTitle || 'Concurso suspenso')}</strong> · ${esc(p.exam.suspendedNote || 'Inscrições e provas aguardam nova data.')}</div>`
@@ -907,14 +907,14 @@ for (const p of products) {
     '</div></section>' +
     (p.slug.startsWith('see-sp-professor-') ? '<section class="combo-section"><h2>Vagas na sua região e cidade de prova</h2><p>Veja quantas vagas há em cada uma das 11 regiões de classificação, em quais das 77 cidades a prova é aplicada e a qual região pertence o seu município: <a href="/concurso-professor-see-sp-2027">concurso professor SEE-SP 2027 por região e cidade</a>.</p></section>' : '') +
     (hasSample || hasAudioSample ? '<section class="combo-section combo-sample" id="amostra"><h2>Experimente antes de comprar</h2>' +
-      '<p>Selecionamos as partes mais fortes da apostila: capa, sumário, páginas de teoria com dicas e quadros e um trecho dos simulados.</p><div class="combo-sample-row">' +
+      (hasSample ? '<p>Compare o sumário com as matérias do seu edital e veja como os temas são apresentados no PDF.</p>' : '') + '<div class="combo-sample-row">' +
       (hasSample ? `<a class="combo-sample-pdf" href="${sampleBase}.pdf?v=${ASSET_VERSION}" target="_blank" rel="noopener">Ler a amostra em PDF</a>` : '') +
       (hasAudioSample ? `<div class="combo-sample-audio"><span>Ouça 1 minuto e meio do audiobook</span><audio controls preload="none" src="${sampleBase}.mp3?v=${ASSET_VERSION}"></audio></div>` : '') +
       '</div></section>' : '') +
     pratica +
     `<section class="combo-section"><h2>Conteúdo da apostila</h2><ul class="combo-list">${p.proofPoints.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
     `<p class="combo-desc">${esc(p.description)}</p></section>` +
-    `<section class="combo-section"><h2>Audiobook: os ${nCap} capítulos</h2><ol class="chapter-list">${p.assets.chapters.map(c => `<li><strong>${esc(c.title)}</strong>${c.subtitle ? `<p>${esc(c.subtitle)}</p>` : ''}</li>`).join('')}</ol></section>` +
+    `<section class="combo-section"><h2>O que revisar no audiobook em ${nCap} capítulos</h2><ol class="chapter-list">${p.assets.chapters.map(c => `<li><strong>${esc(c.title)}</strong>${c.subtitle ? `<p>${esc(c.subtitle)}</p>` : ''}</li>`).join('')}</ol></section>` +
     `<section class="combo-section"><h2>Este material serve para o meu concurso?</h2><p>${esc(fit)} Confira o conteúdo programático e as retificações no site oficial antes de comprar.</p></section>` +
     `<section class="combo-pack"><p class="combo-perks combo-perks-dark"><span>${PERK}</span><span>+ Audiobook incluso</span></p><h2>O pacote completo</h2><ul class="combo-list">` +
     ordered.map((c, i) => `<li><strong>${i + 1}. ${esc(c.titulo)}</strong> — ${esc(c.detalhe)}</li>`).join('') +
@@ -949,10 +949,10 @@ for (const p of products) {
   const productLead = p.preEdital
     ? (p.preEditalLead || `Prepare-se para SME-SP PEIF com 220 páginas de estudo, resumo complementar e ${p.assets.chapters.length} capítulos de audiobook, por ${brl(p.priceCents)} em pagamento único. Esta é uma edição pré-edital da Trilha Aprova: confirme a banca, as regras e o programa no futuro edital oficial.`)
     : isTransversal
-      ? `${p.name} é um material digital transversal de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. Escrito por ${AUTHOR_NAME} para ${p.audience.toLowerCase()}, com foco nas principais bancas organizadoras do país.`
+      ? `${p.name} é um material digital transversal de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. Reúne assuntos recorrentes nas provas das principais bancas e atende a ${p.audience}.`
       : p.kind === 'curso'
         ? `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne curso em PDF, modelos, correção orientativa, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook para ${p.audience.toLowerCase()}.`
-        : `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. Foi escrito por ${AUTHOR_NAME} para ${p.audience.toLowerCase()}, tendo como referência ${p.contest} e a banca ${p.examBoard}.`;
+        : `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. O estudo é direcionado a ${p.audience}. Referências para a seleção dos assuntos e o treino de questões: ${p.contest} e a banca ${p.examBoard}.`;
 
   writeMarkdownMirror(path, [
     `# ${h1Text}`,
@@ -971,7 +971,7 @@ for (const p of products) {
     '## Destaques do material',
     ...p.proofPoints.map(pt => `- ${pt}`),
     '',
-    `## Capítulos do audiobook (${nCap})`,
+    `## Assuntos para revisar no audiobook (${nCap} capítulos)`,
     ...p.assets.chapters.map((c, i) => `${i + 1}. **${c.title}**${c.subtitle ? ` — ${c.subtitle}` : ''}`),
     '',
     ...fichaMd(p, 'Ficha do concurso'),
