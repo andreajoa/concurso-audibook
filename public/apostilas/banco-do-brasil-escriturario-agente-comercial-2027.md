@@ -30,7 +30,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova do Banco do Brasil, a situação do concurso e a Língua Portuguesa**
 2. **Matemática: números, contagem, lógica, funções, matrizes, sistemas e progressões**
 3. **Atualidades do Mercado Financeiro: bancos digitais, Pix, Open Finance e arranjos de pagamento**

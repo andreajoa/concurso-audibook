@@ -1,6 +1,6 @@
 # Apostila Português Completo para Concursos — PDF + Audiobook
 
-> Português Completo para Concursos + audiobook é um material digital transversal de R$ 27,90, em pagamento único, que reúne 752 páginas e 1.526 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Escrito por Trilha Aprova para candidatos a concursos de nível fundamental, médio e superior, com foco nas principais bancas organizadoras do país.
+> Português Completo para Concursos + audiobook é um material digital transversal de R$ 27,90, em pagamento único, que reúne 752 páginas e 1.526 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Reúne assuntos recorrentes nas provas das principais bancas e atende a Candidatos a concursos de nível fundamental, médio e superior.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/portugues-completo-concursos
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/portugues-completo-concursos.md
@@ -27,7 +27,7 @@
 - Resumo em áudio + audiobook completo em 8 capítulos
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **Como usar o material, interpretação, tipologia e gêneros**
 2. **Coesão, coerência, reescrita e o sentido das palavras**
 3. **Ortografia, acentuação, hífen e porquês**

@@ -30,7 +30,7 @@
 - Resumo complementar fornecido + audiobook completo em 8 capítulos
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **Panorama do concurso, Português e tecnologia** — Apresentação, método de estudo e módulos 0, 1 e 2
 2. **Legislação educacional e Currículo da Cidade** — Constituição, LDB, ECA, inclusão e políticas curriculares da SME-SP
 3. **Fundamentos da Educação e autores** — Referências pedagógicas e aplicação das ideias dos autores

@@ -1,6 +1,6 @@
 # Apostila Câmara dos Deputados — Engenharia Elétrica (Cebraspe) — PDF + Audiobook
 
-> Apostila Câmara dos Deputados 2027 Analista Legislativo Engenharia Elétrica (Cebraspe) + audiobook é um material digital de R$ 52,90, em pagamento único, que reúne 990 páginas e 2.161 questões comentadas, resumo em áudio e 10 capítulos de audiobook. Foi escrito por Trilha Aprova para engenheiros eletricistas que vão disputar o cargo de analista legislativo – engenharia elétrica (cargo 7) da câmara dos deputados: formados em engenharia elétrica (ou em outro bacharelado em engenharia com grade curricular equivalente), com registro no crea, que farão a prova do cebraspe em 17/01/2027, tendo como referência Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 7: Analista Legislativo – Especialidade: Engenheiro – Área: Engenharia Elétrica e a banca Cebraspe.
+> Apostila Câmara dos Deputados 2027 Analista Legislativo Engenharia Elétrica (Cebraspe) + audiobook é um material digital de R$ 52,90, em pagamento único, que reúne 990 páginas e 2.161 questões comentadas, resumo em áudio e 10 capítulos de audiobook. O estudo é direcionado a Engenheiros eletricistas que vão disputar o cargo de Analista Legislativo – Engenharia Elétrica (cargo 7) da Câmara dos Deputados: formados em Engenharia Elétrica (ou em outro bacharelado em Engenharia com grade curricular equivalente), com registro no Crea, que farão a prova do Cebraspe em 17/01/2027. Referências para a seleção dos assuntos e o treino de questões: Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 7: Analista Legislativo – Especialidade: Engenheiro – Área: Engenharia Elétrica e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027.md
@@ -35,7 +35,7 @@
 - Lei seca com NR 10, REN 1.000, Leis 5.194 e 6.496 e audiobook em 10 capítulos + resumo
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (10)
+## Assuntos para revisar no audiobook (10 capítulos)
 1. **A prova do Cebraspe para Engenharia Elétrica e a Língua Portuguesa**
 2. **Tecnologia da informação e dados: Office 365, redes, colaboração, segurança, IA e visualização de dados**
 3. **Direito Administrativo, Administração Pública, licitações, LAI e LGPD**
@@ -59,14 +59,14 @@
 - **Data da prova:** 17/01/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Engenheiros eletricistas que vão disputar o cargo de Analista Legislativo – Engenharia Elétrica (cargo 7) da Câmara dos Deputados: formados em Engenharia Elétrica (ou em outro bacharelado em Engenharia com grade curricular equivalente), com registro no Crea, que farão a prova do Cebraspe em 17/01/2027, com conteúdo direcionado a Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 7: Analista Legislativo – Especialidade: Engenheiro – Área: Engenharia Elétrica e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Engenheiros eletricistas que vão disputar o cargo de Analista Legislativo – Engenharia Elétrica (cargo 7) da Câmara dos Deputados: formados em Engenharia Elétrica (ou em outro bacharelado em Engenharia com grade curricular equivalente), com registro no Crea, que farão a prova do Cebraspe em 17/01/2027. A seleção dos assuntos segue o conteúdo programático do edital de Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 7: Analista Legislativo – Especialidade: Engenheiro – Área: Engenharia Elétrica. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 52,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 10 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Engenheiros eletricistas que vão disputar o cargo de Analista Legislativo – Engenharia Elétrica (cargo 7) da Câmara dos Deputados: formados em Engenharia Elétrica (ou em outro bacharelado em Engenharia com grade curricular equivalente), com registro no Crea, que farão a prova do Cebraspe em 17/01/2027, com conteúdo direcionado a Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 7: Analista Legislativo – Especialidade: Engenheiro – Área: Engenharia Elétrica e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Engenheiros eletricistas que vão disputar o cargo de Analista Legislativo – Engenharia Elétrica (cargo 7) da Câmara dos Deputados: formados em Engenharia Elétrica (ou em outro bacharelado em Engenharia com grade curricular equivalente), com registro no Crea, que farão a prova do Cebraspe em 17/01/2027. A seleção dos assuntos segue o conteúdo programático do edital de Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 7: Analista Legislativo – Especialidade: Engenheiro – Área: Engenharia Elétrica. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Qual o preço da apostila de Engenharia Elétrica da Câmara dos Deputados?
 R$ 52,90, pago uma vez só. Você recebe o PDF de 990 páginas com 2.161 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca com a NR 10 e a REN ANEEL 1.000 e o audiobook em 10 capítulos com resumo.

@@ -1,6 +1,6 @@
 # Apostila Direito Constitucional e Administrativo — PDF + Audiobook
 
-> Direito Constitucional e Administrativo para Concursos + audiobook é um material digital transversal de R$ 27,90, em pagamento único, que reúne 807 páginas e 1.759 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Escrito por Trilha Aprova para candidatos a concursos de nível fundamental, médio e superior, com foco nas principais bancas organizadoras do país.
+> Direito Constitucional e Administrativo para Concursos + audiobook é um material digital transversal de R$ 27,90, em pagamento único, que reúne 807 páginas e 1.759 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Reúne assuntos recorrentes nas provas das principais bancas e atende a Candidatos a concursos de nível fundamental, médio e superior.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/direito-constitucional-administrativo-concursos
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/direito-constitucional-administrativo-concursos.md
@@ -27,7 +27,7 @@
 - Resumo em áudio + audiobook completo em 8 capítulos
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **Princípios fundamentais e direitos individuais**
 2. **Direitos sociais, nacionalidade e direitos políticos**
 3. **Organização do Estado e Administração Pública na CF**

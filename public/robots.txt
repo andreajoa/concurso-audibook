@@ -1,5 +1,5 @@
 # Trilha Aprova — apostilas para concursos públicos
-# Conteúdo público liberado para buscadores e para assistentes de IA.
+# Conteúdo público liberado para rastreadores de pesquisa.
 
 User-agent: *
 Allow: /

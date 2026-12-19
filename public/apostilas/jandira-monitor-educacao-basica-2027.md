@@ -1,6 +1,6 @@
 # Apostila Jandira — Monitor de Educação Básica (VUNESP) — PDF + Audiobook
 
-> Apostila Prefeitura de Jandira 2026 Monitor de Educação Básica (VUNESP) em PDF + audiobook é um material digital de R$ 28,90, em pagamento único, que reúne 629 páginas e 938 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos a monitor de educação básica da prefeitura de jandira (sp): 200 vagas de nível médio para cuidar e acompanhar as crianças da rede municipal, tendo como referência Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Monitor de Educação Básica e a banca VUNESP.
+> Apostila Prefeitura de Jandira 2026 Monitor de Educação Básica (VUNESP) em PDF + audiobook é um material digital de R$ 28,90, em pagamento único, que reúne 629 páginas e 938 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Monitor de Educação Básica da Prefeitura de Jandira (SP): 200 vagas de nível médio para cuidar e acompanhar as crianças da rede municipal. Referências para a seleção dos assuntos e o treino de questões: Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Monitor de Educação Básica e a banca VUNESP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/jandira-monitor-educacao-basica-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/jandira-monitor-educacao-basica-2027.md
@@ -29,7 +29,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O concurso de Monitor de Jandira e Língua Portuguesa**
 2. **Matemática**
 3. **Relações étnico-raciais, temática indígena e diversidade**
@@ -51,14 +51,14 @@
 - **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos a Monitor de Educação Básica da Prefeitura de Jandira (SP): 200 vagas de nível médio para cuidar e acompanhar as crianças da rede municipal, com conteúdo direcionado a Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Monitor de Educação Básica e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Monitor de Educação Básica da Prefeitura de Jandira (SP): 200 vagas de nível médio para cuidar e acompanhar as crianças da rede municipal. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Monitor de Educação Básica. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 28,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos a Monitor de Educação Básica da Prefeitura de Jandira (SP): 200 vagas de nível médio para cuidar e acompanhar as crianças da rede municipal, com conteúdo direcionado a Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Monitor de Educação Básica e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos a Monitor de Educação Básica da Prefeitura de Jandira (SP): 200 vagas de nível médio para cuidar e acompanhar as crianças da rede municipal. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura Municipal de Jandira (SP) — Concurso Público nº 4/2026 (Fundação VUNESP): Monitor de Educação Básica. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Monitor de Educação Básica da Prefeitura de Jandira?
 R$ 28,90 em pagamento único, com PDF de 629 páginas, 938 questões comentadas de cinco alternativas, 2 simulados de 40 questões, lei seca e audiobook incluso em 8 capítulos.

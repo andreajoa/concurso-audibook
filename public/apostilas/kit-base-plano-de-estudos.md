@@ -1,6 +1,6 @@
 # Kit Base + Plano de Estudos — PDF + Audiobook
 
-> Kit Base para Concursos: Português, Matemática, Informática, Redação + Plano de Estudos é um material digital transversal de R$ 49,90, em pagamento único, que reúne 2,395 páginas e 5.627 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Escrito por Trilha Aprova para candidatos a concursos de nível fundamental, médio e superior, com foco nas principais bancas organizadoras do país.
+> Kit Base para Concursos: Português, Matemática, Informática, Redação + Plano de Estudos é um material digital transversal de R$ 49,90, em pagamento único, que reúne 2,395 páginas e 5.627 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Reúne assuntos recorrentes nas provas das principais bancas e atende a Candidatos a concursos de nível fundamental, médio e superior.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/kit-base-plano-de-estudos
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/kit-base-plano-de-estudos.md
@@ -27,7 +27,7 @@
 - Fichas de controle para imprimir
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **Como usar o Kit e como funciona um concurso**
 2. **Diagnóstico e metas**
 3. **Ciclo de estudos**

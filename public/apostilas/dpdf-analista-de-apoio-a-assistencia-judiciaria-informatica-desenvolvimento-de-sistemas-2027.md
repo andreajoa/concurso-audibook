@@ -1,6 +1,6 @@
 # Apostila DPDF Analista Desenvolvimento de Sistemas — PDF + Audiobook
 
-> Apostila DPDF 2027 Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas (Instituto ACCESS) + audiobook é um material digital de R$ 67,90, em pagamento único, que reúne 2.778 páginas e 2.343 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de analista de apoio à assistência judiciária, especialidade informática, área desenvolvimento de sistemas, da defensoria pública do distrito federal, graduados em tecnologia da informação ou com especialização em ti, em brasília/df, tendo como referência Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 4: Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas e a banca Instituto ACCESS.
+> Apostila DPDF 2027 Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas (Instituto ACCESS) + audiobook é um material digital de R$ 67,90, em pagamento único, que reúne 2.778 páginas e 2.343 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Informática, área Desenvolvimento de Sistemas, da Defensoria Pública do Distrito Federal, graduados em Tecnologia da Informação ou com especialização em TI, em Brasília/DF. Referências para a seleção dos assuntos e o treino de questões: Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 4: Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas e a banca Instituto ACCESS.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027.md
@@ -31,7 +31,7 @@
 - Discursiva com respostas-modelo, lei seca e audiobook em 8 capítulos + resumo
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova do Instituto ACCESS e a Língua Portuguesa**
 2. **LODF, LC distrital nº 828/2010, LC nº 840/2011, o DF, a RIDE e a Política para Mulheres**
 3. **Lei Maria da Penha, noções de informática e primeiros socorros**
@@ -53,14 +53,14 @@
 - **Data da prova:** 21/02/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Informática, área Desenvolvimento de Sistemas, da Defensoria Pública do Distrito Federal, graduados em Tecnologia da Informação ou com especialização em TI, em Brasília/DF, com conteúdo direcionado a Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 4: Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas e à banca Instituto ACCESS. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Informática, área Desenvolvimento de Sistemas, da Defensoria Pública do Distrito Federal, graduados em Tecnologia da Informação ou com especialização em TI, em Brasília/DF. A seleção dos assuntos segue o conteúdo programático do edital de Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 4: Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas. Os exercícios consideram o perfil da banca Instituto ACCESS. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 67,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Informática, área Desenvolvimento de Sistemas, da Defensoria Pública do Distrito Federal, graduados em Tecnologia da Informação ou com especialização em TI, em Brasília/DF, com conteúdo direcionado a Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 4: Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas e à banca Instituto ACCESS. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos ao cargo de Analista de Apoio à Assistência Judiciária, especialidade Informática, área Desenvolvimento de Sistemas, da Defensoria Pública do Distrito Federal, graduados em Tecnologia da Informação ou com especialização em TI, em Brasília/DF. A seleção dos assuntos segue o conteúdo programático do edital de Defensoria Pública do Distrito Federal (DPDF) — Edital nº 1-DPDF, de 26/10/2026 (Instituto ACCESS), cargo 4: Analista de Apoio à Assistência Judiciária — Informática — Desenvolvimento de Sistemas. Os exercícios consideram o perfil da banca Instituto ACCESS. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Analista de Desenvolvimento de Sistemas na DPDF e qual é o salário?
 O edital oferece 1 vaga imediata (ampla concorrência) e 50 de cadastro reserva para Informática – Desenvolvimento de Sistemas. A remuneração inicial é de R$ 11.514,95 (vencimento básico de R$ 8.731,96, Gratificação Judiciária de R$ 600,00 e GADP de R$ 2.182,99), mais auxílio-alimentação de R$ 1.701,41. A jornada é de 35 horas semanais, no regime estatutário da LC nº 840/2011.

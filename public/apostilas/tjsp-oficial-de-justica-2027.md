@@ -1,6 +1,6 @@
 # Apostila Oficial de Justiça TJ-SP 2026 (VUNESP) — PDF + Audiobook
 
-> Apostila Oficial de Justiça TJ-SP 2026 + audiobook é um material digital de R$ 41,90, em pagamento único, que reúne 1.943 páginas e 2.465 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para oficial de justiça, capital e 1ª à 10ª região administrativa judiciária, tj-sp, tendo como referência Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça) e a banca VUNESP.
+> Apostila Oficial de Justiça TJ-SP 2026 + audiobook é um material digital de R$ 41,90, em pagamento único, que reúne 1.943 páginas e 2.465 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Oficial de Justiça, Capital e 1ª à 10ª Região Administrativa Judiciária, TJ-SP. Referências para a seleção dos assuntos e o treino de questões: Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça) e a banca VUNESP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/tjsp-oficial-de-justica-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/tjsp-oficial-de-justica-2027.md
@@ -29,7 +29,7 @@
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O concurso, a prova da Vunesp e Língua Portuguesa**
 2. **Direito Penal: ação penal, prescrição e os crimes do edital**
 3. **Processo Penal: citações, intimações, busca, prisão, nulidades e habeas corpus**
@@ -50,14 +50,14 @@
 - **Data da prova:** 14/03/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Oficial de Justiça, Capital e 1ª à 10ª Região Administrativa Judiciária, TJ-SP, com conteúdo direcionado a Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça) e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Oficial de Justiça, Capital e 1ª à 10ª Região Administrativa Judiciária, TJ-SP. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça). Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 41,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Oficial de Justiça, Capital e 1ª à 10ª Região Administrativa Judiciária, TJ-SP, com conteúdo direcionado a Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça) e à banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Oficial de Justiça, Capital e 1ª à 10ª Região Administrativa Judiciária, TJ-SP. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Justiça de São Paulo - Edital 01/2026 (Oficial de Justiça). Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila do Oficial de Justiça TJ-SP 2026?
 R$ 41,90 em pagamento único, com PDF de 1.943 páginas, 2.465 questões comentadas, 2 simulados de 70 questões, discursiva, lei seca do edital e audiobook em 8 capítulos.

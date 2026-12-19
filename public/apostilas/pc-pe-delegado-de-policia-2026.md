@@ -1,6 +1,6 @@
 # Apostila PC-PE Delegado de Polícia 2026 (Cebraspe) — PDF + Audiobook
 
-> Apostila PC-PE Delegado de Polícia 2026 (Cebraspe) + audiobook é um material digital de R$ 81,90, em pagamento único, que reúne 1.774 páginas e 1.281 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para bacharéis em direito candidatos a delegado de polícia da polícia civil de pernambuco, tendo como referência Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 2: Delegado de Polícia e a banca Cebraspe.
+> Apostila PC-PE Delegado de Polícia 2026 (Cebraspe) + audiobook é um material digital de R$ 81,90, em pagamento único, que reúne 1.774 páginas e 1.281 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Bacharéis em Direito candidatos a Delegado de Polícia da Polícia Civil de Pernambuco. Referências para a seleção dos assuntos e o treino de questões: Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 2: Delegado de Polícia e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pc-pe-delegado-de-policia-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pc-pe-delegado-de-policia-2026.md
@@ -29,7 +29,7 @@
 - Lei seca da legislação central e audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **O concurso de Delegado da PC-PE e Direito Constitucional**
 2. **Direito Administrativo e legislação estadual de Pernambuco**
 3. **Direito Penal: parte geral, crimes em espécie e jurisprudência**
@@ -51,14 +51,14 @@
 - **Data da prova:** 14/03/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Bacharéis em Direito candidatos a Delegado de Polícia da Polícia Civil de Pernambuco, com conteúdo direcionado a Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 2: Delegado de Polícia e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Bacharéis em Direito candidatos a Delegado de Polícia da Polícia Civil de Pernambuco. A seleção dos assuntos segue o conteúdo programático do edital de Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 2: Delegado de Polícia. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 81,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Bacharéis em Direito candidatos a Delegado de Polícia da Polícia Civil de Pernambuco, com conteúdo direcionado a Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 2: Delegado de Polícia e à banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Bacharéis em Direito candidatos a Delegado de Polícia da Polícia Civil de Pernambuco. A seleção dos assuntos segue o conteúdo programático do edital de Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 2: Delegado de Polícia. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Delegado de Polícia na PC-PE e qual é o salário?
 O Edital nº 1 – PCPE/2026 oferece 45 vagas de Delegado de Polícia (29 de ampla concorrência, 3 para pessoas com deficiência, 11 para pessoas pretas e pardas, 1 para indígenas e 1 para quilombolas), dentro de um total de 1.315 vagas. A remuneração inicial é de R$ 13.560,00 (Lei Complementar nº 548/2024).

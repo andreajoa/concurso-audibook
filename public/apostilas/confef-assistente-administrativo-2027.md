@@ -1,6 +1,6 @@
 # Apostila CONFEF Assistente Administrativo (Quadrix) — PDF + Audiobook
 
-> Apostila CONFEF 2026 Assistente Administrativo (Quadrix) + audiobook é um material digital de R$ 22,90, em pagamento único, que reúne 905 páginas e 1.779 questões comentadas, resumo em áudio e 8 capítulos de audiobook. Foi escrito por Trilha Aprova para candidatos ao cargo de assistente administrativo do conselho federal de educação física, nível médio, com lotação em brasília, tendo como referência Conselho Federal de Educação Física (CONFEF) — Concurso Público, Edital nº 1/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo e a banca Instituto Quadrix.
+> Apostila CONFEF 2026 Assistente Administrativo (Quadrix) + audiobook é um material digital de R$ 22,90, em pagamento único, que reúne 905 páginas e 1.779 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao cargo de Assistente Administrativo do Conselho Federal de Educação Física, nível médio, com lotação em Brasília. Referências para a seleção dos assuntos e o treino de questões: Conselho Federal de Educação Física (CONFEF) — Concurso Público, Edital nº 1/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/confef-assistente-administrativo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/confef-assistente-administrativo-2027.md
@@ -30,7 +30,7 @@
 - Lei seca das normas do edital e audiobook em 8 capítulos + resumo
 - Pagamento único — sem assinatura
 
-## Capítulos do audiobook (8)
+## Assuntos para revisar no audiobook (8 capítulos)
 1. **A prova do Instituto Quadrix e a Língua Portuguesa**
 2. **Raciocínio lógico e matemática**
 3. **Informática, Microsoft 365, Google Workspace e inteligência artificial**
@@ -52,14 +52,14 @@
 - **Data da prova:** 07/03/2027
 
 ## Adequação ao concurso
-Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Assistente Administrativo do Conselho Federal de Educação Física, nível médio, com lotação em Brasília, com conteúdo direcionado a Conselho Federal de Educação Física (CONFEF) — Concurso Público, Edital nº 1/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo e à banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos ao cargo de Assistente Administrativo do Conselho Federal de Educação Física, nível médio, com lotação em Brasília. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Federal de Educação Física (CONFEF) — Concurso Público, Edital nº 1/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 22,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta apostila foi desenvolvida especificamente para Candidatos ao cargo de Assistente Administrativo do Conselho Federal de Educação Física, nível médio, com lotação em Brasília, com conteúdo direcionado a Conselho Federal de Educação Física (CONFEF) — Concurso Público, Edital nº 1/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo e à banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Candidatos ao cargo de Assistente Administrativo do Conselho Federal de Educação Física, nível médio, com lotação em Brasília. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Federal de Educação Física (CONFEF) — Concurso Público, Edital nº 1/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Assistente Administrativo no CONFEF e qual é o salário?
 O edital oferece 100 vagas de Assistente Administrativo: 10 imediatas (6 de ampla concorrência, 1 para pessoa com deficiência e 3 para pessoas negras) e 90 de cadastro de reserva, com lotação em Brasília e jornada de 40 horas. O salário-base é de R$ 4.240,00, mais vale-refeição de R$ 78,30 por dia trabalhado, vale-alimentação de R$ 1.155,60 por mês, plano de saúde e vale-transporte. A contratação é pela CLT.
