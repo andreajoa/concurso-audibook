@@ -1,0 +1,31 @@
+name: EAGS SOB - texto oficial das NR-6, NR-18 e NR-35 (gov.br) na nuvem
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/eags-sob-nrs.yml']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  nrs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf
+      - name: Baixar do gov.br e extrair o texto
+        run: |
+          P=https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes
+          curl -fsSL --retry 5 -A "Mozilla/5.0" -o nr06.pdf "$P/nr-06-atualizada-2025-ii.pdf"
+          curl -fsSL --retry 5 -A "Mozilla/5.0" -o nr18.pdf "$P/NR18atualizada2026I.pdf"
+          curl -fsSL --retry 5 -A "Mozilla/5.0" -o nr35.pdf "$P/nr-35-atualizada-2025-1.pdf"
+          ls -l *.pdf
+          python - <<'PY'
+          import pymupdf as fitz
+          for n in ('nr06', 'nr18', 'nr35'):
+              d = fitz.open(f'{n}.pdf'); t = '\n'.join(p.get_text() for p in d)
+              open(f'{n}.txt', 'w', encoding='utf-8').write(t); print(n, len(d), 'páginas', len(t.split()), 'palavras'); print(t[:600])
+          PY
+          zip -q nrs_sob.zip nr06.txt nr18.txt nr35.txt nr06.pdf nr18.pdf nr35.pdf
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=nrs_sob_$(date +%H%M%S).zip" -H 'Content-Type: application/zip' --input nrs_sob.zip -q '.id,.name'
