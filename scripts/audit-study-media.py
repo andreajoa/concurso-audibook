@@ -543,6 +543,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 941,
         'topics': ['eags 2028', 'sargento da', 'informática (sin)', 'manzano', 'php', 'java', 'mysql', 'tanenbaum', 'cartilha', 'gabarito comentado — simulado 2', 'lei seca'],
     },
+    'eags-2028-eletronica': {
+        'pages': 671,
+        'topics': ['eags 2028', 'sargento da', 'eletrônica (bet)', 'thévenin', 'kirchhoff', 'flip-flop', 'gussow', 'malvino', 'gabarito comentado — simulado 2'],
+    },
     'confef-assistente-administrativo-2027': {
         'pages': 905,
         'topics': ['confef', 'assistente administrativo', 'lei nº 9.696', 'regimento interno do confef', 'gabarito comentado — simulado 2', 'caderno de legislação'],
