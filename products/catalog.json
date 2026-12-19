@@ -24790,5 +24790,174 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "eags-2028-eletronica": {
+    "slug": "eags-2028-eletronica",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Eletrônica (BET)",
+    "examBoard": "Aeronáutica (EEAR)",
+    "category": "Concursos públicos",
+    "name": "Apostila EAGS 2028 Eletrônica (BET) — Sargento da Aeronáutica + audiobook",
+    "shortName": "EAGS 2028 Eletrônica (BET)",
+    "edition": "Pós-edital · edição de 19/12/2026 · IE/EA EAGS 2028 (Anexo III, especialidade BET)",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em Eletrônica que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Eletrônica (BET)",
+    "currency": "brl",
+    "priceCents": 1790,
+    "stripePriceEnv": "STRIPE_PRICE_EAGS_2028_ELETRONICA",
+    "description": "Apostila digital para o EAGS 2028 da Aeronáutica, especialidade Eletrônica (BET), feita pelas Instruções Específicas IE/EA EAGS 2028, item por item do Anexo III. PDF de 671 páginas com 1.536 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 100 questões no formato das últimas provas: 40 de Língua Portuguesa e 60 de Conhecimentos Especializados. Língua Portuguesa pelo programa da IE. Conhecimentos Especializados: eletricidade em corrente contínua (lei de Ohm, Kirchhoff, Thévenin, Norton, superposição, ponte de Wheatstone, redes Y e delta), corrente alternada, magnetismo, capacitores, indutores, circuitos RC, RL e RLC, transformadores e medidas elétricas (Gussow e Boylestad), semicondutores, diodos e retificadores, transistores bipolares e FET (Malvino e Boylestad), amplificadores operacionais, osciladores, temporizadores e tiristores, eletrônica digital (Tocci e Idoeta) e telecomunicações: AM, FM e PM, PCM e modulações digitais, linhas de transmissão, guias de ondas, antenas e fibras ópticas (Frenzel). As questões de cálculo trazem a conta passo a passo no comentário, porque na prova não há calculadora (art. 324 da IE). Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 671 páginas, feito pelo Anexo III da IE/EA EAGS 2028 (especialidade BET)",
+      "1.536 questões de 4 alternativas com gabarito comentado",
+      "2 simulados de 100 questões (40 Língua Portuguesa + 60 Conhecimentos Especializados)",
+      "Eletricidade CC e CA: Ohm, Kirchhoff, Thévenin, RLC, transformadores e medidas",
+      "Semicondutores, diodos, transistores TBJ e FET, amplificadores operacionais e tiristores",
+      "Eletrônica digital: numeração, álgebra booleana, flip-flops, contadores, conversores A/D e D/A",
+      "Telecomunicações: AM, FM, PCM, linhas, antenas, guias de ondas e fibras ópticas",
+      "Contas resolvidas à mão no comentário (a IE proíbe calculadora na prova escrita)",
+      "A conta da média final (LP + 2 × CE) ÷ 3 e plano de estudo de 16 semanas até 11/04/2027",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "eags-2028-eletronica/images/capa.png",
+      "pdfKey": "eags-2028-eletronica/docs/apostila-eags-2028-eletronica.pdf",
+      "pdfDownloadName": "Trilha_Aprova_EAGS_2028_Eletronica_BET.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - EAGS 2028 Eletrônica (revisão da véspera)",
+        "key": "eags-2028-eletronica/audio/resumo.mp3",
+        "downloadName": "Resumo_EAGS_2028_Eletronica.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O EAGS 2028 e a Língua Portuguesa",
+          "key": "eags-2028-eletronica/audio/pt-br-v1/01-o-concurso-e-portugues.mp3",
+          "downloadName": "01-o-concurso-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Eletricidade em corrente contínua",
+          "key": "eags-2028-eletronica/audio/pt-br-v1/02-eletricidade-em-corrente-continua.mp3",
+          "downloadName": "02-eletricidade-em-corrente-continua.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Corrente alternada, magnetismo e medidas elétricas",
+          "key": "eags-2028-eletronica/audio/pt-br-v1/03-corrente-alternada-magnetismo-e-medidas.mp3",
+          "downloadName": "03-corrente-alternada-magnetismo-e-medidas.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Semicondutores e diodos",
+          "key": "eags-2028-eletronica/audio/pt-br-v1/04-semicondutores-e-diodos.mp3",
+          "downloadName": "04-semicondutores-e-diodos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Transistores bipolares e de efeito de campo",
+          "key": "eags-2028-eletronica/audio/pt-br-v1/05-transistores.mp3",
+          "downloadName": "05-transistores.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Amplificadores operacionais, osciladores e tiristores",
+          "key": "eags-2028-eletronica/audio/pt-br-v1/06-amplificadores-operacionais-e-tiristores.mp3",
+          "downloadName": "06-amplificadores-operacionais-e-tiristores.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Eletrônica digital",
+          "key": "eags-2028-eletronica/audio/pt-br-v1/07-eletronica-digital.mp3",
+          "downloadName": "07-eletronica-digital.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Telecomunicações: modulação, sistemas pulsados, linhas, antenas e fibras",
+          "key": "eags-2028-eletronica/audio/pt-br-v1/08-telecomunicacoes.mp3",
+          "downloadName": "08-telecomunicacoes.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": true,
+      "source": "IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026, DOU de 15/12/2026) — inscrições de 15/12/2026 (10h) a 05/01/2027 (15h); prova escrita em 11/04/2027, início às 9h40, duração de 4h20",
+      "sourceUrl": "https://ingresso.eear.fab.mil.br"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Eletrônica (BET) no EAGS 2028?",
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Eletrônica (BET) são 50, a especialidade com mais vagas: 34 de ampla concorrência, 13 para pretos e pardos, 2 para indígenas e 1 para quilombolas, pela reserva da Lei nº 15.142/2025. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+      },
+      {
+        "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para BET é preciso ter Ensino Médio e Curso Técnico de Nível Médio em Eletrônica, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+      },
+      {
+        "q": "Como é calculada a nota do EAGS?",
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental."
+      },
+      {
+        "q": "Posso usar calculadora na prova de Eletrônica?",
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso as questões de cálculo da apostila usam valores que dão para resolver à mão, e cada comentário mostra a conta passo a passo, com potências de dez e prefixos."
+      },
+      {
+        "q": "A apostila explica a Prova Prática de Especialidade de BET?",
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; a banca fornece os equipamentos e instrumentos, cuja lista sai na página do exame (art. 204, § 5º); cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. Pelo calendário da IE, a EEAR divulga as informações sobre os procedimentos da PPE pela internet em 09/09/2027, e a PPE é em 09/10/2027."
+      },
+      {
+        "q": "Como recebo a apostila do EAGS depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila EAGS 2028 Eletrônica (BET) | Trilha Aprova",
+    "seoDescription": "Apostila EAGS 2028 Eletrônica (BET): 1.536 questões de 4 alternativas, eletricidade, diodos, transistores, Amp Op, digital, telecomunicações e audiobook.",
+    "storefront": {
+      "badge": "EAGS 2028 • ELETRÔNICA (BET) • AERONÁUTICA",
+      "cover3d": "/assets/capa-eags-2028-eletronica-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "EAGS 2028: 50 vagas de Sargento da Aeronáutica em Eletrônica. Eletricidade, transistores, digital, telecomunicações e 1.536 questões comentadas",
+      "shortTag": "EAGS 2028 · Eletrônica (BET)",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Língua Portuguesa e Conhecimentos Especializados, com 1.336 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 questões com gabarito comentado"
+        },
+        {
+          "titulo": "Contas e Revisão",
+          "detalhe": "Contas resolvidas à mão, revisão rápida de cada módulo e plano de estudo"
+        }
+      ],
+      "subheadline": "Sargento da Aeronáutica · Especialidade Eletrônica (BET) · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-eags-2028-eletronica-simulados-3d.webp",
+        "/assets/capa-eags-2028-eletronica-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Provas nas cidades das OCL designadas pelo COMGEP (art. 62 e Anexos IV e V da IE); estágio na EEAR, Guaratinguetá-SP",
+        "cargo": "3º Sargento — Eletrônica (BET)",
+        "salario": "Remuneração de 3º Sargento (MP 2.215-10/2001 e Lei 13.954/2019)",
+        "vagas": "50 (173 no exame)",
+        "taxa": "R$ 100,00",
+        "inscricoes": "15/12/2026 a 05/01/2027",
+        "requisito": "Ensino médio + Técnico em Eletrônica (1.200 horas)",
+        "url": "https://ingresso.eear.fab.mil.br",
+        "paginas": 671,
+        "questoes": 1536
+      },
+      "area": "seguranca"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }
