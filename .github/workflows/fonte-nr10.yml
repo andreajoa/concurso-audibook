@@ -1,0 +1,23 @@
+name: Fonte oficial NR-10 (texto da redação de 2019, gov.br)
+# 19/12/2026: extrair o texto do PDF oficial para a apostila EAGS SEL (conferir lei seca)
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/fonte-nr10.yml']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  nr10:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf
+      - run: |
+          curl -fsSL --retry 5 -A "Mozilla/5.0" -o nr10.pdf "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-10-atualizada-2019-1.pdf"
+          sha256sum nr10.pdf
+          python -c "import pymupdf as f; d=f.open('nr10.pdf'); open('nr10_2019.txt','w').write('\n'.join(p.get_text() for p in d)); print(len(d),'paginas')"
+          wc -w nr10_2019.txt; head -40 nr10_2019.txt
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=nr10_2019_$(date +%H%M%S).txt" -H 'Content-Type: text/plain' --input nr10_2019.txt --jq .id
