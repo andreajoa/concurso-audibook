@@ -1,0 +1,91 @@
+name: EAGS STP - leis (Planalto), IBGE 2017 e manual INCRA na nuvem
+# 20/12/2026: Anexo III 2.8.9, 2.8.13 e 2.8.14 da IE/EA EAGS 2028 (Topografia). Texto vigente: o conversor descarta o que está riscado (revogado).
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/eags-stp-leis.yml']
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  leis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf
+      - name: Baixar
+        run: |
+          mkdir n && cd n
+          while read -r nome u; do
+            [ -z "$nome" ] && continue
+            ext=${u##*.}; [ "$ext" = pdf ] || ext=htm
+            if curl -fsSL --retry 4 --connect-timeout 20 --max-time 180 -A "Mozilla/5.0" -o "$nome.$ext" "$u"; then echo "$nome ok $(stat -c%s $nome.$ext)"; echo "$u" > "$nome.url"; else echo "$nome FALHOU $u"; rm -f "$nome.$ext"; fi
+          done <<'LISTA'
+          lei4504_1964 https://www.planalto.gov.br/ccivil_03/leis/l4504.htm
+          lei10257_2001 https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10257.htm
+          lei6766_1979 https://www.planalto.gov.br/ccivil_03/leis/l6766.htm
+          lei6015_1973 https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm
+          lei10267_2001 https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10267.htm
+          dec4449_2002 https://www.planalto.gov.br/ccivil_03/decreto/2002/d4449.htm
+          lei5868_1972 https://www.planalto.gov.br/ccivil_03/leis/l5868.htm
+          lei13465_2017 https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13465.htm
+          ibge2017 https://biblioteca.ibge.gov.br/visualizacao/livros/liv101448.pdf
+          incra2022a https://www.gov.br/incra/pt-br/assuntos/governanca-fundiaria/manual_tecnico_para_georreferenciamento_de_imoveis_rurais_2a_edicao.pdf
+          incra2022b https://www.gov.br/incra/pt-br/assuntos/governanca-fundiaria/manual-tecnico-para-georreferenciamento-de-imoveis-rurais-2a-edicao.pdf
+          incra2022c https://sigef.incra.gov.br/static/documentos/manual_tecnico_georreferenciamento_imoveis_rurais_2ed.pdf
+          LISTA
+          cat > conv.py <<'PY'
+          #!/usr/bin/env python3
+          """HTML do Planalto -> texto, descartando TODO texto revogado: tags strike/s/del E elementos com style line-through."""
+          import re, sys, html
+          from html.parser import HTMLParser
+          from pathlib import Path
+          VOID = {"br", "img", "hr", "meta", "link", "input", "area", "base", "col", "wbr"}
+          class P(HTMLParser):
+              def __init__(s):
+                  super().__init__(convert_charrefs=True); s.out = []; s.stack = []; s.skip = 0
+              def handle_starttag(s, tag, attrs):
+                  if tag in VOID:
+                      if tag == "br" and not s.skip: s.out.append("\n")
+                      return
+                  st = dict(attrs).get("style", "") or ""
+                  riscado = tag in ("strike", "s", "del", "script", "style") or "line-through" in st.replace(" ", "").lower()
+                  s.stack.append((tag, riscado))
+                  if riscado: s.skip += 1
+              def handle_endtag(s, tag):
+                  if tag in VOID: return
+                  for i in range(len(s.stack) - 1, -1, -1):
+                      if s.stack[i][0] == tag:
+                          for t, r in s.stack[i:]:
+                              if r: s.skip -= 1
+                          del s.stack[i:]; break
+                  if tag in ("p", "div", "tr", "h1", "h2", "h3", "h4", "li") and not s.skip: s.out.append("\n")
+              def handle_data(s, d):
+                  if not s.skip: s.out.append(d)
+          for f in sys.argv[1:]:
+              raw = Path(f).read_bytes()
+              if raw[:2] in (b"\xff\xfe", b"\xfe\xff"): t = raw.decode("utf-16")
+              elif raw[:3] == b"\xef\xbb\xbf": t = raw[3:].decode("utf-8")
+              else:
+                  try: t = raw.decode("utf-8")
+                  except UnicodeDecodeError: t = raw.decode("cp1252")
+              p = P(); p.feed(t)
+              s = "".join(p.out).replace("\xa0", " ")
+              s = re.sub(r"[ \t]+", " ", s); s = "\n".join(l.strip() for l in s.splitlines() if l.strip())
+              Path(f).with_suffix(".txt").write_text(s, encoding="utf-8"); print(f, len(s.split()))
+          PY
+          ls *.htm >/dev/null 2>&1 && python conv.py *.htm
+          python - <<'PY'
+          import pymupdf as fitz, glob
+          for f in sorted(glob.glob('*.pdf')):
+              try:
+                  d = fitz.open(f); t = '\n'.join(p.get_text() for p in d)
+                  open(f[:-4] + '.txt', 'w', encoding='utf-8').write(t); print(f, len(d), 'págs', len(t.split()), 'palavras', '|', ' '.join(t.split()[:25]))
+              except Exception as e: print(f, 'ERRO', e)
+          PY
+          for f in *.txt; do echo "== $f $(wc -w < $f) palavras"; head -c 300 $f; echo; done
+          rm -f conv.py; cd .. && zip -q -r leis_stp.zip n
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=leis_stp_$(date +%H%M%S).zip" -H 'Content-Type: application/zip' --input leis_stp.zip -q '.id,.name'
