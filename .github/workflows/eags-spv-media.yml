@@ -11,10 +11,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 910085316
-  SRC_SIZE: 15844547
-  RES_ASSET: 910087872
-  RES_SIZE: 1865583
+  SRC_ASSET: 911275923
+  SRC_SIZE: 15844673
+  RES_ASSET: 911278991
+  RES_SIZE: 1865952
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -25,7 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: eags-2028-pavimentacao, PASTA: 'EAGS 2028 Pavimentação SPV', MINPAG: 450, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Pavimentação (SPV)|Gabarito comentado — Simulado 2|Petrucci|Senço|Atterberg|Marshall|Los Angeles|DNIT 031/2024|DNIT 047/2004|DNIT 447/2024|1.691 QUESTÕES', NAO: 'CONFEF|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Especialidade Eletrônica|Especialidade Enfermagem|Especialidade Eletricidade|Especialidade Obras|Obras (SOB)|Gussow|Mamede|NBR 14039|Boylestad|Malvino|Marco Civil|Vigência encerrada|§ § 1|NR-18'}
+          - {SLUG: eags-2028-pavimentacao, PASTA: 'EAGS 2028 Pavimentação SPV', MINPAG: 450, VIVO: 1, DEVE: 'EAGS 2028|Sargento da|Pavimentação (SPV)|Gabarito comentado — Simulado 2|Petrucci|Senço|Atterberg|Marshall|Los Angeles|DNIT 031/2024|DNIT 047/2004|DNIT 447/2024|1.691 QUESTÕES', NAO: 'CONFEF|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Especialidade Eletrônica|Especialidade Enfermagem|Especialidade Eletricidade|Especialidade Obras|Obras (SOB)|Gussow|Mamede|NBR 14039|Boylestad|Malvino|Marco Civil|Vigência encerrada|§ § 1|NR-18'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -111,13 +111,6 @@ jobs:
       matrix:
         include:
           - {SLUG: eags-2028-pavimentacao, nome: 01-o-concurso-e-portugues}
-          - {SLUG: eags-2028-pavimentacao, nome: 02-mecanica-dos-solos}
-          - {SLUG: eags-2028-pavimentacao, nome: 03-cimento-agregados-e-concreto}
-          - {SLUG: eags-2028-pavimentacao, nome: 04-materiais-betuminosos}
-          - {SLUG: eags-2028-pavimentacao, nome: 05-misturas-asfalticas-e-agregados}
-          - {SLUG: eags-2028-pavimentacao, nome: 06-pavimentos-flexiveis-1}
-          - {SLUG: eags-2028-pavimentacao, nome: 07-pavimentos-flexiveis-2}
-          - {SLUG: eags-2028-pavimentacao, nome: 08-pavimento-de-concreto}
           - {SLUG: eags-2028-pavimentacao, nome: resumo}
     env:
       N: ${{ matrix.nome }}
