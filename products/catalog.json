@@ -25305,6 +25305,178 @@
       "downsell": []
     }
   },
+  "eags-2028-musica": {
+    "slug": "eags-2028-musica",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Música (SMU), subespecialidade SMU-10 Clarinete Bb",
+    "examBoard": "Aeronáutica (EEAR)",
+    "category": "Concursos públicos",
+    "name": "Apostila EAGS 2028 Música (SMU) — Sargento da Aeronáutica + audiobook",
+    "shortName": "EAGS 2028 Música (SMU)",
+    "edition": "Pós-edital · edição de 20/12/2026 · IE/EA EAGS 2028 (Anexo III, especialidade SMU)",
+    "author": "Trilha Aprova",
+    "audience": "Clarinetistas com Ensino Médio que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Música (SMU), subespecialidade SMU-10 Clarinete Bb",
+    "currency": "brl",
+    "priceCents": 4590,
+    "stripePriceEnv": "STRIPE_PRICE_EAGS_2028_MUSICA",
+    "description": "Apostila digital para o EAGS 2028 da Aeronáutica, especialidade Música (SMU), subespecialidade SMU-10 Clarinete Bb, feita pelas Instruções Específicas IE/EA EAGS 2028, item por item do Anexo III. PDF de 1.117 páginas com 2.542 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 100 questões no formato das últimas provas: 40 de Língua Portuguesa e 60 de Conhecimentos Especializados. Língua Portuguesa pelo programa da IE. Conhecimentos Especializados pela bibliografia de Priolli, Med e Bennett: som e notação (propriedades do som, pauta, claves, valores, ligaduras, pontos, quiálteras), compasso e ritmo (simples, compostos, mistos e alternados, síncope, contratempo, andamento e metrônomo), tons e semitons (alterações, enarmonia, comas, diapasão, escala geral, série harmônica), intervalos (classificação, inversão, compostos, consonância e dissonância), escalas e tonalidades (maior e menores, armaduras, tons vizinhos, modulação, modos litúrgicos, escalas artificiais, notas atrativas), acordes e vozes (acordes de quinta, sétima e nona, inversões, quatro vozes, movimento das vozes, cadências), expressão, ornamentos e transposição para instrumentos transpositores, e história da música do período clássico e do século XX. As questões de identificação e conta trazem a resolução no comentário. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.117 páginas, feito pelo Anexo III da IE/EA EAGS 2028 (especialidade SMU)",
+      "2.542 questões de 4 alternativas com gabarito comentado",
+      "2 simulados de 100 questões (40 Língua Portuguesa + 60 Conhecimentos Especializados)",
+      "Centenas de questões de identificação e conta: intervalos, armaduras, graus, acordes e inversões, compassos, enarmonia e série harmônica",
+      "Transposição para clarinete em si♭, clarinete em lá, requinta, trompa e saxofones, com o caminho da conta no comentário",
+      "Teoria pela escola de Priolli e Bohumil Med e história da música pelo livro de Roy Bennett, a bibliografia da IE",
+      "A Prova Prática de clarinete explicada: Música de Confronto (0 a 3) e Música à Primeira Vista (0 a 7)",
+      "Módulo 0 com a conta da média final (LP + 2 × CE) ÷ 3 e um plano de estudo de 16 semanas, de 21/12/2026 a 11/04/2027, com leitura diária à primeira vista",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "eags-2028-musica/images/capa.png",
+      "pdfKey": "eags-2028-musica/docs/apostila-eags-2028-musica.pdf",
+      "pdfDownloadName": "Trilha_Aprova_EAGS_2028_Musica_SMU.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - EAGS 2028 Música (revisão da véspera)",
+        "key": "eags-2028-musica/audio/resumo.mp3",
+        "downloadName": "Resumo_EAGS_2028_Musica.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O EAGS 2028 e a Língua Portuguesa",
+          "key": "eags-2028-musica/audio/pt-br-v1/01-o-concurso-e-portugues.mp3",
+          "downloadName": "01-o-concurso-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Som e notação",
+          "key": "eags-2028-musica/audio/pt-br-v1/02-som-e-notacao.mp3",
+          "downloadName": "02-som-e-notacao.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Compasso e ritmo",
+          "key": "eags-2028-musica/audio/pt-br-v1/03-compasso-e-ritmo.mp3",
+          "downloadName": "03-compasso-e-ritmo.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Tons, semitons e intervalos",
+          "key": "eags-2028-musica/audio/pt-br-v1/04-tons-semitons-e-intervalos.mp3",
+          "downloadName": "04-tons-semitons-e-intervalos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Escalas e tonalidades",
+          "key": "eags-2028-musica/audio/pt-br-v1/05-escalas-e-tonalidades.mp3",
+          "downloadName": "05-escalas-e-tonalidades.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Acordes e vozes",
+          "key": "eags-2028-musica/audio/pt-br-v1/06-acordes-e-vozes.mp3",
+          "downloadName": "06-acordes-e-vozes.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Expressão, ornamentos e transposição",
+          "key": "eags-2028-musica/audio/pt-br-v1/07-expressao-ornamentos-e-transposicao.mp3",
+          "downloadName": "07-expressao-ornamentos-e-transposicao.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "História da música: o período clássico e o século XX",
+          "key": "eags-2028-musica/audio/pt-br-v1/08-historia-da-musica.mp3",
+          "downloadName": "08-historia-da-musica.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": true,
+      "source": "IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026, DOU de 15/12/2026) — inscrições de 15/12/2026 (10h) a 05/01/2027 (15h); prova escrita em 11/04/2027, início às 9h40, duração de 4h20",
+      "sourceUrl": "https://ingresso.eear.fab.mil.br"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Música (SMU) no EAGS 2028?",
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Música são 4, todas na subespecialidade SMU-10 Clarinete Bb (clarinete soprano): 3 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas). As vagas e a classificação são por subespecialidade. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+      },
+      {
+        "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever em Música?",
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Música é a única especialidade dispensada do Curso Técnico: basta o Ensino Médio (art. 293, IV), além de não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+      },
+      {
+        "q": "Como é calculada a nota do EAGS?",
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental."
+      },
+      {
+        "q": "Como é a Prova Prática de Música (clarinete)?",
+        "a": "A PPE é só eliminatória e exige grau 6 ou mais, de 0 a 10. É feita no clarinete em si bemol, com o instrumento do próprio candidato, e tem duas partes (art. 204, § 6º): a Música de Confronto, divulgada antes na página do exame para o candidato estudar, vale de 0 a 3; a Música à Primeira Vista, apresentada na hora, vale de 0 a 7. Pelo calendário (Anexo VI), as informações saem em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027."
+      },
+      {
+        "q": "A apostila segue a bibliografia do edital?",
+        "a": "Sim. A teoria segue a escola de Maria Luisa de Mattos Priolli (Princípios básicos da música para a juventude, volumes 1 e 2) e de Bohumil Med (Teoria da música): escala geral com dó central = dó³, tom de 9 comas, acordes de quinta perfeito maior, perfeito menor, de quinta diminuta e de quinta aumentada. A história da música segue Roy Bennett (Uma breve história da música): o período clássico e a música do século XX. Os módulos explicam os conceitos com as próprias palavras, sem copiar os livros."
+      },
+      {
+        "q": "A apostila treina transposição para instrumentos transpositores?",
+        "a": "Sim. O Módulo 9 e as questões de conta treinam a transposição para clarinete em si♭ (que soa uma 2ª maior abaixo), clarinete em lá, requinta em mi♭, trompa em fá e saxofones, tanto de notas quanto de armaduras e melodias, com o caminho completo no comentário."
+      },
+      {
+        "q": "Como recebo a apostila do EAGS depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila EAGS 2028 Música (SMU) Clarinete | Trilha Aprova",
+    "seoDescription": "Apostila EAGS 2028 Música (SMU), Clarinete Bb: 2.542 questões de 4 alternativas, teoria musical por Priolli e Med, história da música por Bennett e audiobook.",
+    "storefront": {
+      "badge": "EAGS 2028 • MÚSICA (SMU) • AERONÁUTICA",
+      "cover3d": "/assets/capa-eags-2028-musica-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "EAGS 2028: 4 vagas de Sargento da Aeronáutica em Música (Clarinete Bb). Teoria musical, transposição, história da música e 2.542 questões comentadas",
+      "shortTag": "EAGS 2028 · Música (SMU)",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Língua Portuguesa e Conhecimentos Especializados, com 2.342 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 questões com gabarito comentado"
+        },
+        {
+          "titulo": "Teoria e Revisão",
+          "detalhe": "Intervalos, escalas, acordes e transposição passo a passo e revisão rápida de cada módulo"
+        }
+      ],
+      "subheadline": "Sargento da Aeronáutica · Especialidade Música (SMU-10 Clarinete Bb) · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-eags-2028-musica-simulados-3d.webp",
+        "/assets/capa-eags-2028-musica-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Provas nas cidades das OCL designadas pelo COMGEP (art. 62 e Anexos IV e V da IE); estágio na EEAR, Guaratinguetá-SP",
+        "cargo": "3º Sargento — Música (SMU-10 Clarinete Bb)",
+        "salario": "Remuneração de 3º Sargento (MP 2.215-10/2001 e Lei 13.954/2019)",
+        "vagas": "4 (173 no exame)",
+        "taxa": "R$ 100,00",
+        "inscricoes": "15/12/2026 a 05/01/2027",
+        "requisito": "Ensino médio (Música é dispensada do curso técnico)",
+        "url": "https://ingresso.eear.fab.mil.br",
+        "paginas": 1117,
+        "questoes": 2542
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "eags-2028-pavimentacao": {
     "slug": "eags-2028-pavimentacao",
     "active": true,
