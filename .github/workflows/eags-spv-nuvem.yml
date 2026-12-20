@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 909835003
-  SRC_SIZE: 15337990
-  RODADA: 1
+  SRC_ASSET: 909931044
+  SRC_SIZE: 15843591
+  RODADA: 2
   PASTA: "EAGS 2028 Pavimentação SPV"
 jobs:
   montar:
