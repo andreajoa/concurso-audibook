@@ -1,0 +1,66 @@
+name: EAGS SPV - montagem, portões e roteiros do áudio na nuvem
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/eags-spv-nuvem.yml']
+permissions:
+  contents: write
+concurrency:
+  group: eags-spv-nuvem
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  SRC_ASSET: 909835003
+  SRC_SIZE: 15337990
+  RODADA: 1
+  PASTA: "EAGS 2028 Pavimentação SPV"
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - name: Baixar pacote de texto
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$SRC_ASSET > src.zip
+          test "$(stat -c%s src.zip)" -eq $SRC_SIZE
+          B="$HOME/Documents/TRILHA_APROVA/3_PASTAS_DE_TRABALHO"; mkdir -p "$B" && unzip -q src.zip -d "$B"
+          echo "B=$B" >> $GITHUB_ENV
+      - name: Montar teoria, lei seca, itens, seleção, simulados e módulos com questões
+        run: |
+          cd "$B/$PASTA"
+          set -o pipefail; for s in montar_teoria selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -12; done
+          python -I validar.py | tail -4
+      - name: Portões de qualidade
+        run: |
+          set +e
+          D="$B/$PASTA"; mkdir -p "$GITHUB_WORKSPACE/out"
+          python -I "$B/_Operação/normalizar_texto.py" "$D" | tail -3
+          (cd "$D" && python -I montar.py | tail -1)
+          (cd "$D/publicacao" && python -I gerar_textos.py | tail -1)
+          for g in auditar_conteudo auditar_leitura conferir_alternativas conferir_lei_seca rotulo_colado; do
+            echo "== $g"; python -I "$B/_Operação/$g.py" "$D" > "$GITHUB_WORKSPACE/out/$g.log" 2>&1; echo "saida=$?"; tail -25 "$GITHUB_WORKSPACE/out/$g.log"
+          done
+          (cd "$D" && python -I validar.py > "$GITHUB_WORKSPACE/out/validar.log" 2>&1; echo "validar saida=$?"; tail -2 "$GITHUB_WORKSPACE/out/validar.log")
+      - name: Roteiros do audiobook
+        run: |
+          cd "$B/$PASTA/publicacao" && python -I gerar_textos.py
+      - name: Pedidos de revisão (Gemini) com o texto oficial das normas anexado
+        run: |
+          D="$B/$PASTA"; mkdir -p "$D/_revisao"
+          for f in "$D"/modulos/{00,01,02,03,04,05,06,07,08,09,10,11,12}-*.md; do n=$(basename "$f" | cut -c1-2)
+            python -I "$B/_Operação/pedido_revisao.py" "$D" "modulos/$(basename "$f")" "$D/_revisao/pedido_$n.txt" \
+              "CONTEXTO FIXO: hoje é 20/12/2026. Apostila do Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento da Aeronáutica (EA EAGS 2028), especialidade Pavimentação (SPV), Instruções Específicas IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123, de 07/12/2026, DOU 15/12/2026): inscrições de 15/12/2026 (10h) a 05/01/2027 (15h), taxa R$ 100,00, prova escrita em 11/04/2027 (início 9h40, 4h20 de duração) com Língua Portuguesa e Conhecimentos Especializados, múltipla escolha de 4 alternativas, grau mínimo 5 em cada disciplina, média final (LP + 2CE)/3, desempate LP, CE, maior idade; 173 vagas no exame, 3 de SPV (2 ampla + 1 pretos e pardos, nenhuma indígena ou quilombola, Lei 15.142/2025); escolaridade: Ensino Médio + Curso Técnico em Estradas de no mínimo 1.200 horas (art. r); idade 17 a 25 anos até 31/12/2028. Anexo III para SPV (item 2.6): 1 Língua Portuguesa (1.3.1 Cegalla; 1.3.2 Cunha e Cintra; 1.3.3 Aurélio; 1.3.4 Fiorin e Savioli; 1.3.5 Houaiss; 1.3.6 e 1.3.7 Luft, Dicionário prático de regência nominal e Dicionário prático de regência verbal); 2.6.1 mecânica dos solos (índices físicos, tátil-visual, plasticidade e consistência, gráfico de plasticidade, IC, grau e limite de contração, compactação, curvas de resistência, campo, controle, ensaio Califórnia, adensamento, granulometria, equivalente de areia, massa específica real, SUCS, HRB, sondagem e SPT); 2.6.2 concreto-cimento (cimento Portland, agregados, fíler, água e aditivos, concreto fresco, abatimento, exsudação, segregação, agregado graúdo, dosagem não experimental e experimental, produção, centrais e usinas, controle tecnológico, ensaios não destrutivos); 2.6.3 materiais betuminosos (asfalto, CAP, diluídos, emulsões, Saybolt-Furol, fulgor, ponto de amolecimento, IST, ductilidade, penetração, destilação, adesividade, densidade relativa, espuma, solubilidade, Marshall, teor de betume, granulometria e classificação comercial de britas, densidades, Los Angeles, Deval, Page, Treton, produção de agregados); 2.6.4 construção de pavimentos (regularização e reforço do subleito, bases rígidas e flexíveis, usinas de asfalto, pré-misturados, binder, imprimadura e pintura de ligação, CBUQ, areia-asfalto, lama asfáltica, TSS/TSD/TST, pavimento de concreto: revestimento, lançamento, acabamento, cura, abertura ao tráfego, juntas e selagem, fabricação e usinas de concreto, barras de aço); 2.6.5 bibliografia: 31 normas DNER/DNIT (DNER-ME 004/94, 041/94, 046/98, 082/94, 087/94, 091/98, 093/94, 122/94, 148/94, 163/98, 194/98, 195/97, 402/00, 404/00, DNER-PRO 102/97, DNIT 031/2024-ES, 047/2004-ES, 095/2006, 106/2009-ES, 131/2010-ME, 137/2010-ES, 155/2010-ME, 164/2013-ME, 172/2016-ME, 412/2025-ME, 443/2023-ME, 447/2024-ME, 451/2024-ME, 456/2025-ME, 458/2025-ME, 459/2025-ME), Petrucci (Concreto de cimento Portland, 13. ed.) e Senço (Manual de técnicas de pavimentação, v. 1). FATOS JÁ CONFERIDOS (não contestar sem citar a fonte oficial): IE — portões das 8h às 9h, gabaritos provisórios em 13/04/2027; estágio de cerca de 1 ano na EEAR, em Guaratinguetá-SP; PPE só eliminatória, grau mínimo 6; cada avaliador usa a sua Ficha de Avaliação de Desempenho e no fim os resultados são consolidados (art. 198); cada procedimento vale 1 ou 0 (art. 200); calculadora proibida nas Provas Escritas e na PPE (art. 324, V); procedimento que cause ou possa causar dano leva a advertência e, se persistir, a grau zero (art. 190); o tempo não é interrompido (art. 203); o art. 204 só traz orientações próprias para SAD, BET e SMU. Anexo VI: informações da PPE em 09/09/2027 (item 120), convocados em 22/09/2027 (item 121), PPE em 09/10/2027 (item 122). A IE não descreve as tarefas da PPE de SPV; a sugestão de treino do Módulo 0 está rotulada como sugestão. A IE não fixa o número de questões; 100 (40 + 60) é o formato das últimas edições. O texto oficial das normas DNER/DNIT da coletânea do IPR vai anexado quando o módulo as cita: confira os valores contra ele. DNER-ME 004/94 e DNER-ME 148/94 não constam mais da coletânea do IPR: o módulo ensina o conceito do ensaio sem inventar valores de norma. A DNIT 095/2006 é especificação de material (EM); a IE a cita como ME. Livros (Petrucci, Senço) e normas ABNT: os módulos explicam conceitos sem reproduzir texto — não peça transcrição. O produto é um combo: PDF + audiobook (8 capítulos + resumo); mencionar o audiobook é correto. A apostila tem 13 módulos: 00 mapa, 01 e 02 Língua Portuguesa, 03 mecânica dos solos I, 04 mecânica dos solos II, 05 cimento Portland e agregados, 06 concreto, 07 materiais betuminosos, 08 misturas asfálticas e agregados, 09 pavimentos flexíveis I (terraplenagem, subleito, bases), 10 pavimentos flexíveis II (usinas, imprimação, CBUQ, revestimentos e tratamentos), 11 pavimento de concreto (DNIT 047/2004), 12 dois simulados de 100 questões (40 LP + 60 SPV, gabarito comentado no PDF; o arquivo revisado do Módulo 12 traz só a apresentação). Audiobook: cap. 1 = Módulos 0 a 2; cap. 2 = 3 e 4; cap. 3 = 5 e 6; cap. 4 = 7; cap. 5 = 8; cap. 6 = 9; cap. 7 = 10; cap. 8 = 11. Cada arquivo revisado é UM módulo do PDF; nos Módulos 1 a 11 as questões e os gabaritos são acrescentados na montagem final — não aponte falta de questões. As ressalvas sobre a PPE, o número de questões, as vagas, a média e o plano de estudo ficam SÓ no Módulo 0. O Módulo 12 pode explicar como fazer e corrigir o simulado: tempo, caneta, cálculo dos graus, mínimo 5, média, desempate (arts. 154, 155 e seguintes da IE), a bibliografia de Português usada nas questões e uma nota curta de que a tabela de distribuição segue o formato das provas anteriores. A Língua Portuguesa é a mesma das apostilas de Informática, Eletrônica, Enfermagem, Eletricidade e Obras do mesmo exame, já revisada: o Módulo 1 traz texto, coesão, tipos de discurso, fonética, acentuação, ortografia, formação e classes de palavras e só uma prévia das figuras; o Módulo 2 traz pontuação, sintaxe, concordância, regência, crase, colocação pronominal e figuras. Reaver segue Cegalla. A teoria de Português segue a NGB. Formato editorial: tabelas, exemplos resolvidos e os quadros Revisão rápida e Pegadinhas são escolha didática — só aponte cara de robô citando o trecho. O nível é de técnico de nível médio (estradas): não peça conteúdo de engenharia além do que a bibliografia traz. Este é o módulo $n (só a teoria). Conferir fidelidade ao Anexo III e correção técnica (fórmulas, unidades, valores numéricos, exemplos resolvidos e valores das normas DNER/DNIT)." | tail -1
+            grep -q "correção técnica (fórmulas, unidades, valores numéricos" "$D/_revisao/pedido_$n.txt" || { echo "FAIL contexto do pedido $n cortado (aspas no texto?)"; exit 1; }
+          done
+      - name: Devolver resultado ao rascunho
+        if: always()
+        run: |
+          D="$B/$PASTA"
+          cp -R "$GITHUB_WORKSPACE/out" "$D/_portoes" 2>/dev/null
+          (cd "$B" && zip -qr "$GITHUB_WORKSPACE/res.zip" "$PASTA" -x "*/v1/fonts/*")
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=eags_spv_res_$RODADA.zip" -H 'Content-Type: application/zip' --input "$GITHUB_WORKSPACE/res.zip" -q '.id,.size'
+      - name: Reprovar se algum portão falhou
+        run: |
+          cd out; ! grep -l "^FAIL\|Traceback" *.log || { grep -h "^FAIL\|Traceback" *.log | head -20; exit 1; }
