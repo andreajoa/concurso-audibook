@@ -25133,6 +25133,178 @@
       "downsell": []
     }
   },
+  "eags-2028-pavimentacao": {
+    "slug": "eags-2028-pavimentacao",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Pavimentação (SPV)",
+    "examBoard": "Aeronáutica (EEAR)",
+    "category": "Concursos públicos",
+    "name": "Apostila EAGS 2028 Pavimentação (SPV) — Sargento da Aeronáutica + audiobook",
+    "shortName": "EAGS 2028 Pavimentação (SPV)",
+    "edition": "Pós-edital · edição de 20/12/2026 · IE/EA EAGS 2028 (Anexo III, especialidade SPV)",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em Estradas que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Pavimentação (SPV)",
+    "currency": "brl",
+    "priceCents": 1790,
+    "stripePriceEnv": "STRIPE_PRICE_EAGS_2028_PAVIMENTACAO",
+    "description": "Apostila digital para o EAGS 2028 da Aeronáutica, especialidade Pavimentação (SPV), feita pelas Instruções Específicas IE/EA EAGS 2028, item por item do Anexo III. PDF de 947 páginas com 1.691 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 100 questões no formato das últimas provas: 40 de Língua Portuguesa e 60 de Conhecimentos Especializados. Língua Portuguesa pelo programa da IE. Conhecimentos Especializados: mecânica dos solos (índices físicos, limites de Atterberg, gráfico de plasticidade, compactação, grau de compactação, Índice de Suporte Califórnia, adensamento, granulometria, SUCS, HRB e sondagens), cimento Portland e agregados, concreto (abatimento, dosagem, produção e controle), materiais betuminosos (CAP, asfaltos diluídos, emulsões e seus ensaios), misturas asfálticas (volumetria, ensaio Marshall, teor de betume, Los Angeles, Deval, Page e Treton), pavimentos flexíveis (terraplenagem, regularização e reforço do subleito, bases, usinas, imprimação, pintura de ligação, concreto asfáltico, pré-misturados, lama asfáltica e tratamentos superficiais) e pavimento de concreto, com os valores conferidos no texto oficial das normas DNER e DNIT da bibliografia. As questões de cálculo trazem a conta passo a passo no comentário, porque na prova não há calculadora (art. 324 da IE). Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 947 páginas, feito pelo Anexo III da IE/EA EAGS 2028 (especialidade SPV)",
+      "1.691 questões de 4 alternativas com gabarito comentado",
+      "2 simulados de 100 questões (40 Língua Portuguesa + 60 Conhecimentos Especializados)",
+      "Centenas de questões de cálculo resolvidas à mão: índices físicos, limites, grau de compactação, ISC, granulometria, dosagem, Vv, VAM, RBV, estabilidade Marshall e Los Angeles",
+      "As normas DNER e DNIT da bibliografia (DNIT 031/2024, 047/2004, 447/2024, 451/2024 e outras) conferidas no texto oficial",
+      "Mecânica dos solos, concreto e materiais betuminosos no nível do técnico em estradas (Petrucci e Senço)",
+      "Construção de pavimentos flexíveis e de concreto: subleito, bases, imprimação, CBUQ, tratamentos superficiais, juntas e cura",
+      "Módulo 0 com a conta da média final (LP + 2 × CE) ÷ 3 e um plano de estudo de 16 semanas, de 21/12/2026 a 11/04/2027",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "eags-2028-pavimentacao/images/capa.png",
+      "pdfKey": "eags-2028-pavimentacao/docs/apostila-eags-2028-pavimentacao.pdf",
+      "pdfDownloadName": "Trilha_Aprova_EAGS_2028_Pavimentacao_SPV.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - EAGS 2028 Pavimentação (revisão da véspera)",
+        "key": "eags-2028-pavimentacao/audio/resumo.mp3",
+        "downloadName": "Resumo_EAGS_2028_Pavimentacao.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O EAGS 2028 e a Língua Portuguesa",
+          "key": "eags-2028-pavimentacao/audio/pt-br-v1/01-o-concurso-e-portugues.mp3",
+          "downloadName": "01-o-concurso-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Mecânica dos solos",
+          "key": "eags-2028-pavimentacao/audio/pt-br-v1/02-mecanica-dos-solos.mp3",
+          "downloadName": "02-mecanica-dos-solos.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Cimento Portland, agregados e concreto",
+          "key": "eags-2028-pavimentacao/audio/pt-br-v1/03-cimento-agregados-e-concreto.mp3",
+          "downloadName": "03-cimento-agregados-e-concreto.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Materiais betuminosos",
+          "key": "eags-2028-pavimentacao/audio/pt-br-v1/04-materiais-betuminosos.mp3",
+          "downloadName": "04-materiais-betuminosos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Misturas asfálticas e agregados",
+          "key": "eags-2028-pavimentacao/audio/pt-br-v1/05-misturas-asfalticas-e-agregados.mp3",
+          "downloadName": "05-misturas-asfalticas-e-agregados.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Pavimentos flexíveis, parte 1: terraplenagem, subleito, sub-bases e bases",
+          "key": "eags-2028-pavimentacao/audio/pt-br-v1/06-pavimentos-flexiveis-1.mp3",
+          "downloadName": "06-pavimentos-flexiveis-1.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Pavimentos flexíveis, parte 2: usinas, imprimação, revestimentos asfálticos e tratamentos superficiais",
+          "key": "eags-2028-pavimentacao/audio/pt-br-v1/07-pavimentos-flexiveis-2.mp3",
+          "downloadName": "07-pavimentos-flexiveis-2.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Pavimento de concreto",
+          "key": "eags-2028-pavimentacao/audio/pt-br-v1/08-pavimento-de-concreto.mp3",
+          "downloadName": "08-pavimento-de-concreto.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": true,
+      "source": "IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026, DOU de 15/12/2026) — inscrições de 15/12/2026 (10h) a 05/01/2027 (15h); prova escrita em 11/04/2027, início às 9h40, duração de 4h20",
+      "sourceUrl": "https://ingresso.eear.fab.mil.br"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Pavimentação (SPV) no EAGS 2028?",
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Pavimentação (SPV) são 3: 2 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas nesta especialidade). Com tão poucas vagas, cada questão de especialidade pesa muito. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+      },
+      {
+        "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SPV é preciso ter Ensino Médio e Curso Técnico em Estradas, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+      },
+      {
+        "q": "Como é calculada a nota do EAGS?",
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental."
+      },
+      {
+        "q": "Posso usar calculadora nas questões de cálculo de Pavimentação?",
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz centenas de questões de cálculo — umidade e índices físicos, limites de Atterberg, grau de compactação, Índice de Suporte Califórnia, granulometria, dosagem do concreto, volume de vazios, VAM e RBV de misturas asfálticas, estabilidade Marshall e desgaste Los Angeles — com valores que dão para resolver à mão e a conta completa no comentário."
+      },
+      {
+        "q": "A apostila usa as normas DNER e DNIT do edital?",
+        "a": "Sim. A bibliografia de SPV tem 31 normas DNER e DNIT, além do Petrucci e do Senço. Os módulos explicam cada ensaio e cada especificação com os valores conferidos no texto oficial da coletânea do IPR/DNIT: concreto asfáltico (DNIT 031/2024), pavimento rígido (DNIT 047/2004), ensaio Marshall (DNIT 447/2024), Los Angeles (DNIT 451/2024), compactação, ISC, frasco de areia, regularização do subleito e as demais. As duas normas que saíram da coletânea (DNER-ME 004/94 e 148/94) são ensinadas pelo conceito do ensaio."
+      },
+      {
+        "q": "A apostila explica a Prova Prática de Especialidade de SPV?",
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Pavimentação: pelo calendário (Anexo VI), a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar os ensaios de rotina do laboratório de pavimentação e as contas de campo feitas à mão."
+      },
+      {
+        "q": "Como recebo a apostila do EAGS depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila EAGS 2028 Pavimentação (SPV) | Trilha Aprova",
+    "seoDescription": "Apostila EAGS 2028 Pavimentação (SPV): 1.691 questões de 4 alternativas, solos, concreto, asfaltos, Marshall, pavimentos e normas DNIT, com audiobook.",
+    "storefront": {
+      "badge": "EAGS 2028 • PAVIMENTAÇÃO (SPV) • AERONÁUTICA",
+      "cover3d": "/assets/capa-eags-2028-pavimentacao-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "EAGS 2028: 3 vagas de Sargento da Aeronáutica em Pavimentação. Solos, concreto, asfaltos, misturas, pavimentos flexíveis e de concreto e 1.691 questões comentadas",
+      "shortTag": "EAGS 2028 · Pavimentação (SPV)",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Língua Portuguesa e Conhecimentos Especializados, com 1.491 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 questões com gabarito comentado"
+        },
+        {
+          "titulo": "Cálculos e Revisão",
+          "detalhe": "Contas de laboratório e de campo passo a passo e revisão rápida de cada módulo"
+        }
+      ],
+      "subheadline": "Sargento da Aeronáutica · Especialidade Pavimentação (SPV) · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-eags-2028-pavimentacao-simulados-3d.webp",
+        "/assets/capa-eags-2028-pavimentacao-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Provas nas cidades das OCL designadas pelo COMGEP (art. 62 e Anexos IV e V da IE); estágio na EEAR, Guaratinguetá-SP",
+        "cargo": "3º Sargento — Pavimentação (SPV)",
+        "salario": "Remuneração de 3º Sargento (MP 2.215-10/2001 e Lei 13.954/2019)",
+        "vagas": "3 (173 no exame)",
+        "taxa": "R$ 100,00",
+        "inscricoes": "15/12/2026 a 05/01/2027",
+        "requisito": "Ensino médio + Técnico em Estradas (1.200 horas)",
+        "url": "https://ingresso.eear.fab.mil.br",
+        "paginas": 947,
+        "questoes": 1691
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "eags-2028-enfermagem": {
     "slug": "eags-2028-enfermagem",
     "active": true,
