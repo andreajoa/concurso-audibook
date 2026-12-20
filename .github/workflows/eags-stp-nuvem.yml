@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 911030946
-  SRC_SIZE: 15456253
-  RODADA: 2
+  SRC_ASSET: 911122928
+  SRC_SIZE: 15456652
+  RODADA: 3
   PASTA: "EAGS 2028 Topografia STP"
 jobs:
   montar:
