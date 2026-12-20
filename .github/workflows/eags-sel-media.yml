@@ -11,10 +11,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 906741547
-  SRC_SIZE: 15222740
-  RES_ASSET: 906743944
-  RES_SIZE: 1374543
+  SRC_ASSET: 911291326
+  SRC_SIZE: 15726594
+  RES_ASSET: 911293354
+  RES_SIZE: 1375754
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -25,7 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: eags-2028-eletricidade, PASTA: 'EAGS 2028 Eletricidade SEL', MINPAG: 450, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Eletricidade (SEL)|Gabarito comentado — Simulado 2|Kirchhoff|Gussow|Mamede|NBR 5410|NBR 14039|10.5.1|1.542 QUESTÕES', NAO: 'CONFEF|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Especialidade Eletrônica|Especialidade Enfermagem|Boylestad|Malvino|Marco Civil|Vigência encerrada|§ § 1'}
+          - {SLUG: eags-2028-eletricidade, PASTA: 'EAGS 2028 Eletricidade SEL', MINPAG: 450, VIVO: 1, DEVE: 'EAGS 2028|Sargento da|Eletricidade (SEL)|Gabarito comentado — Simulado 2|Kirchhoff|Gussow|Mamede|NBR 5410|NBR 14039|10.5.1|1.542 QUESTÕES', NAO: 'CONFEF|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Especialidade Eletrônica|Especialidade Enfermagem|Boylestad|Malvino|Marco Civil|Vigência encerrada|§ § 1'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -111,13 +111,6 @@ jobs:
       matrix:
         include:
           - {SLUG: eags-2028-eletricidade, nome: 01-o-concurso-e-portugues}
-          - {SLUG: eags-2028-eletricidade, nome: 02-eletricidade-em-corrente-continua}
-          - {SLUG: eags-2028-eletricidade, nome: 03-corrente-alternada-magnetismo-e-medidas}
-          - {SLUG: eags-2028-eletricidade, nome: 04-maquinas-transformadores-e-trifasico}
-          - {SLUG: eags-2028-eletricidade, nome: 05-instalacoes-industriais-projeto-e-protecao}
-          - {SLUG: eags-2028-eletricidade, nome: 06-aterramento-subestacao-spda-e-eficiencia}
-          - {SLUG: eags-2028-eletricidade, nome: 07-nbr-5410-e-nbr-14039}
-          - {SLUG: eags-2028-eletricidade, nome: 08-nr-10}
           - {SLUG: eags-2028-eletricidade, nome: resumo}
     env:
       N: ${{ matrix.nome }}
