@@ -25133,6 +25133,178 @@
       "downsell": []
     }
   },
+  "eags-2028-topografia": {
+    "slug": "eags-2028-topografia",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Topografia (STP)",
+    "examBoard": "Aeronáutica (EEAR)",
+    "category": "Concursos públicos",
+    "name": "Apostila EAGS 2028 Topografia (STP) — Sargento da Aeronáutica + audiobook",
+    "shortName": "EAGS 2028 Topografia (STP)",
+    "edition": "Pós-edital · edição de 20/12/2026 · IE/EA EAGS 2028 (Anexo III, especialidade STP)",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em Topografia, Geodésia e Cartografia, Agrimensura ou Geoprocessamento que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Topografia (STP)",
+    "currency": "brl",
+    "priceCents": 1990,
+    "stripePriceEnv": "STRIPE_PRICE_EAGS_2028_TOPOGRAFIA",
+    "description": "Apostila digital para o EAGS 2028 da Aeronáutica, especialidade Topografia (STP), feita pelas Instruções Específicas IE/EA EAGS 2028, item por item do Anexo III. PDF de 1.066 páginas com 2.139 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 100 questões no formato das últimas provas: 40 de Língua Portuguesa e 60 de Conhecimentos Especializados. Língua Portuguesa pelo programa da IE. Conhecimentos Especializados: conceitos gerais e medições (escala, exatidão e precisão, erros), distâncias (trena, taqueometria e medição eletrônica), nivelamento (geométrico, trigonométrico e taqueométrico, caderneta e fechamento), ângulos e direções (azimute, rumo, declinação magnética), poligonais e áreas (fechamento angular e linear, Bowditch, coordenadas, Gauss), levantamento e desenho topográfico (curvas de nível, MDT, NBR 13133, 15777 e 16752), GPS e GNSS (sinais, erros, DOP, métodos e altitude), cartografia (escalas, projeções, CIM e fusos), geodésia (elipsoide, SIRGAS2000, UTM, fator de escala e convergência), cadastro técnico multifinalitário e legislação (NBR 14166 e 17047, georreferenciamento de imóveis rurais, Leis 6.015, 6.766, 10.267 e 13.465 conferidas no texto vigente do Planalto) e estradas e locação (estaqueamento, curvas circulares, de transição e verticais, volumes, NBR 17058 e 17082). As questões de cálculo trazem a conta passo a passo no comentário, porque na prova não há calculadora (art. 324, V, da IE). Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.066 páginas, feito pelo Anexo III da IE/EA EAGS 2028 (especialidade STP)",
+      "2.139 questões de 4 alternativas com gabarito comentado",
+      "2 simulados de 100 questões (40 Língua Portuguesa + 60 Conhecimentos Especializados)",
+      "Centenas de questões de cálculo resolvidas à mão: escala, correções de trena, nivelamento, azimutes, fechamento de poligonal, área por coordenadas, UTM e curvas",
+      "Normas da bibliografia (NBR 13133, 14166, 15777, 16752, 17047, 17058 e 17082) explicadas no nível do técnico, sem decoreba",
+      "Georreferenciamento de imóveis rurais e as leis do cadastro (6.015, 6.766, 10.267 e 13.465) conferidas no texto vigente do Planalto",
+      "GNSS, cartografia e geodésia com SIRGAS2000, UTM, fusos e transformação de coordenadas",
+      "Módulo 0 com a conta da média final (LP + 2 × CE) ÷ 3 e um plano de estudo de 16 semanas, de 21/12/2026 a 11/04/2027",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "eags-2028-topografia/images/capa.png",
+      "pdfKey": "eags-2028-topografia/docs/apostila-eags-2028-topografia.pdf",
+      "pdfDownloadName": "Trilha_Aprova_EAGS_2028_Topografia_STP.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - EAGS 2028 Topografia (revisão da véspera)",
+        "key": "eags-2028-topografia/audio/resumo.mp3",
+        "downloadName": "Resumo_EAGS_2028_Topografia.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O EAGS 2028 e a Língua Portuguesa",
+          "key": "eags-2028-topografia/audio/pt-br-v1/01-o-concurso-e-portugues.mp3",
+          "downloadName": "01-o-concurso-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Conceitos gerais, medições e distâncias",
+          "key": "eags-2028-topografia/audio/pt-br-v1/02-conceitos-medicoes-e-distancias.mp3",
+          "downloadName": "02-conceitos-medicoes-e-distancias.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Nivelamento",
+          "key": "eags-2028-topografia/audio/pt-br-v1/03-nivelamento.mp3",
+          "downloadName": "03-nivelamento.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Ângulos, direções, poligonais e áreas",
+          "key": "eags-2028-topografia/audio/pt-br-v1/04-angulos-poligonais-e-areas.mp3",
+          "downloadName": "04-angulos-poligonais-e-areas.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Levantamento e desenho topográfico, GPS e GNSS",
+          "key": "eags-2028-topografia/audio/pt-br-v1/05-levantamento-desenho-e-gnss.mp3",
+          "downloadName": "05-levantamento-desenho-e-gnss.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Cartografia e geodésia",
+          "key": "eags-2028-topografia/audio/pt-br-v1/06-cartografia-e-geodesia.mp3",
+          "downloadName": "06-cartografia-e-geodesia.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Cadastro técnico e legislação",
+          "key": "eags-2028-topografia/audio/pt-br-v1/07-cadastro-e-legislacao.mp3",
+          "downloadName": "07-cadastro-e-legislacao.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Estradas e locação",
+          "key": "eags-2028-topografia/audio/pt-br-v1/08-estradas-e-locacao.mp3",
+          "downloadName": "08-estradas-e-locacao.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": true,
+      "source": "IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026, DOU de 15/12/2026) — inscrições de 15/12/2026 (10h) a 05/01/2027 (15h); prova escrita em 11/04/2027, início às 9h40, duração de 4h20",
+      "sourceUrl": "https://ingresso.eear.fab.mil.br"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Topografia (STP) no EAGS 2028?",
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Topografia (STP) são 2: 1 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas nesta especialidade). Com só 2 vagas, cada questão de especialidade pesa muito. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+      },
+      {
+        "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para STP é preciso ter Ensino Médio e Curso Técnico em Topografia ou em Geodésia e Cartografia (mínimo de 1.200 horas), ou em Geoprocessamento ou Agrimensura (mínimo de 1.000 horas), e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+      },
+      {
+        "q": "Como é calculada a nota do EAGS?",
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental."
+      },
+      {
+        "q": "Posso usar calculadora nas questões de cálculo de Topografia?",
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324, V). Por isso a apostila traz centenas de questões de cálculo — escala, correções de trena, diferença de nível e fechamento de nivelamento, conversão de azimute e rumo, fechamento angular e linear de poligonal, área por coordenadas, coordenadas UTM e elementos de curva — com valores que dão para resolver à mão e a conta completa no comentário."
+      },
+      {
+        "q": "A apostila cobre as normas e a legislação do edital?",
+        "a": "Sim. Os módulos explicam as normas ABNT da bibliografia (NBR 13133, 14166, 15777, 16752, 17047, 17058 e 17082), as especificações do IBGE e o georreferenciamento de imóveis rurais do INCRA no nível do técnico. As leis do cadastro e do registro de imóveis — Lei 6.015/1973, Lei 6.766/1979, Lei 10.267/2001, Lei 13.465/2017 e o Decreto 4.449/2002, entre outras — foram conferidas no texto vigente publicado no Planalto."
+      },
+      {
+        "q": "A apostila explica a Prova Prática de Especialidade de STP?",
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Topografia: pelo calendário (Anexo VI), a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar o manuseio do nível e da estação total, a caderneta de campo e as contas feitas à mão."
+      },
+      {
+        "q": "Como recebo a apostila do EAGS depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila EAGS 2028 Topografia (STP) | Trilha Aprova",
+    "seoDescription": "Apostila EAGS 2028 Topografia (STP): 2.139 questões de 4 alternativas, nivelamento, poligonais, GNSS, cartografia, geodésia, cadastro e estradas, com audiobook.",
+    "storefront": {
+      "badge": "EAGS 2028 • TOPOGRAFIA (STP) • AERONÁUTICA",
+      "cover3d": "/assets/capa-eags-2028-topografia-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "EAGS 2028: 2 vagas de Sargento da Aeronáutica em Topografia. Medições, nivelamento, poligonais, GNSS, cartografia, geodésia, cadastro, estradas e 2.139 questões comentadas",
+      "shortTag": "EAGS 2028 · Topografia (STP)",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Língua Portuguesa e Conhecimentos Especializados, com 1.939 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 questões com gabarito comentado"
+        },
+        {
+          "titulo": "Cálculos e Revisão",
+          "detalhe": "Contas de campo e de escritório passo a passo e revisão rápida de cada módulo"
+        }
+      ],
+      "subheadline": "Sargento da Aeronáutica · Especialidade Topografia (STP) · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-eags-2028-topografia-simulados-3d.webp",
+        "/assets/capa-eags-2028-topografia-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Provas nas cidades das OCL designadas pelo COMGEP (art. 62 e Anexos IV e V da IE); estágio na EEAR, Guaratinguetá-SP",
+        "cargo": "3º Sargento — Topografia (STP)",
+        "salario": "Remuneração de 3º Sargento (MP 2.215-10/2001 e Lei 13.954/2019)",
+        "vagas": "2 (173 no exame)",
+        "taxa": "R$ 100,00",
+        "inscricoes": "15/12/2026 a 05/01/2027",
+        "requisito": "Ensino médio + Técnico em Topografia ou Geodésia e Cartografia (1.200 h), ou Geoprocessamento ou Agrimensura (1.000 h)",
+        "url": "https://ingresso.eear.fab.mil.br",
+        "paginas": 1066,
+        "questoes": 2139
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
   "eags-2028-pavimentacao": {
     "slug": "eags-2028-pavimentacao",
     "active": true,

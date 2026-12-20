@@ -547,6 +547,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 853,
         'topics': ['eags 2028', 'sargento da', 'eletricidade (sel)', 'kirchhoff', 'gussow', 'mamede', 'nbr 5410', 'nbr 14039', 'gabarito comentado — simulado 2'],
     },
+    'eags-2028-topografia': {
+        'pages': 1066,
+        'topics': ['eags 2028', 'sargento da', 'topografia (stp)', 'nbr 13133', 'sirgas2000', 'bowditch', 'mccormac', 'georreferenciamento', 'gabarito comentado — simulado 2'],
+    },
     'eags-2028-pavimentacao': {
         'pages': 947,
         'topics': ['eags 2028', 'sargento da', 'pavimentação (spv)', 'atterberg', 'marshall', 'dnit 031/2024', 'los angeles', 'petrucci', 'gabarito comentado — simulado 2'],
