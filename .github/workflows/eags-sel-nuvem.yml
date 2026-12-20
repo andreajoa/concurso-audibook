@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 906741547
-  SRC_SIZE: 15222740
-  RODADA: 2
+  SRC_ASSET: 911291326
+  SRC_SIZE: 15726594
+  RODADA: 30
   PASTA: "EAGS 2028 Eletricidade SEL"
 jobs:
   montar:
