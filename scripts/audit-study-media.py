@@ -564,7 +564,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['eags 2028', 'sargento da', 'enfermagem (sef)', 'apgar', 'gotejamento', 'naegele', 'volpato e passos', 'gabarito comentado — simulado 2'],
     },
     'eags-2028-eletronica': {
-        'pages': 671,
+        'pages': 672,
         'topics': ['eags 2028', 'sargento da', 'eletrônica (bet)', 'thévenin', 'kirchhoff', 'flip-flop', 'gussow', 'malvino', 'gabarito comentado — simulado 2'],
     },
     'confef-assistente-administrativo-2027': {

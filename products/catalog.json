@@ -24806,9 +24806,9 @@
     "currency": "brl",
     "priceCents": 1790,
     "stripePriceEnv": "STRIPE_PRICE_EAGS_2028_ELETRONICA",
-    "description": "Apostila digital para o EAGS 2028 da Aeronáutica, especialidade Eletrônica (BET), feita pelas Instruções Específicas IE/EA EAGS 2028, item por item do Anexo III. PDF de 671 páginas com 1.536 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 100 questões no formato das últimas provas: 40 de Língua Portuguesa e 60 de Conhecimentos Especializados. Língua Portuguesa pelo programa da IE. Conhecimentos Especializados: eletricidade em corrente contínua (lei de Ohm, Kirchhoff, Thévenin, Norton, superposição, ponte de Wheatstone, redes Y e delta), corrente alternada, magnetismo, capacitores, indutores, circuitos RC, RL e RLC, transformadores e medidas elétricas (Gussow e Boylestad), semicondutores, diodos e retificadores, transistores bipolares e FET (Malvino e Boylestad), amplificadores operacionais, osciladores, temporizadores e tiristores, eletrônica digital (Tocci e Idoeta) e telecomunicações: AM, FM e PM, PCM e modulações digitais, linhas de transmissão, guias de ondas, antenas e fibras ópticas (Frenzel). As questões de cálculo trazem a conta passo a passo no comentário, porque na prova não há calculadora (art. 324 da IE). Inclui audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para o EAGS 2028 da Aeronáutica, especialidade Eletrônica (BET), feita pelas Instruções Específicas IE/EA EAGS 2028, item por item do Anexo III. PDF de 672 páginas com 1.536 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 100 questões no formato das últimas provas: 40 de Língua Portuguesa e 60 de Conhecimentos Especializados. Língua Portuguesa pelo programa da IE. Conhecimentos Especializados: eletricidade em corrente contínua (lei de Ohm, Kirchhoff, Thévenin, Norton, superposição, ponte de Wheatstone, redes Y e delta), corrente alternada, magnetismo, capacitores, indutores, circuitos RC, RL e RLC, transformadores e medidas elétricas (Gussow e Boylestad), semicondutores, diodos e retificadores, transistores bipolares e FET (Malvino e Boylestad), amplificadores operacionais, osciladores, temporizadores e tiristores, eletrônica digital (Tocci e Idoeta) e telecomunicações: AM, FM e PM, PCM e modulações digitais, linhas de transmissão, guias de ondas, antenas e fibras ópticas (Frenzel). As questões de cálculo trazem a conta passo a passo no comentário, porque na prova não há calculadora (art. 324 da IE). Inclui audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 671 páginas, feito pelo Anexo III da IE/EA EAGS 2028 (especialidade BET)",
+      "PDF único com 672 páginas, feito pelo Anexo III da IE/EA EAGS 2028 (especialidade BET)",
       "1.536 questões de 4 alternativas com gabarito comentado",
       "2 simulados de 100 questões (40 Língua Portuguesa + 60 Conhecimentos Especializados)",
       "Eletricidade CC e CA: Ohm, Kirchhoff, Thévenin, RLC, transformadores e medidas",
@@ -24948,7 +24948,7 @@
         "inscricoes": "15/12/2026 a 05/01/2027",
         "requisito": "Ensino médio + Técnico em Eletrônica (1.200 horas)",
         "url": "https://ingresso.eear.fab.mil.br",
-        "paginas": 671,
+        "paginas": 672,
         "questoes": 1536
       },
       "area": "seguranca"
