@@ -11,10 +11,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 903760098
-  SRC_SIZE: 19377766
-  RES_ASSET: 903762725
-  RES_SIZE: 2541152
+  SRC_ASSET: 911317465
+  SRC_SIZE: 19921407
+  RES_ASSET: 911320740
+  RES_SIZE: 2542568
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -25,7 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: eags-2028-administracao, PASTA: 'EAGS 2028 Administração SAD', MINPAG: 500, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Administração (SAD)|Gabarito comentado — Simulado 2|Lei nº 4.320|Lei nº 14.133|Lei nº 9.784|Lei nº 8.429|LibreOffice Writer|Chiavenato', NAO: 'CONFEF|Coren|Cofen|Cebraspe|Museólogo|Maranhão|Pernambuco (PC-PE)|Polícia Civil de Pernambuco|FCC|Vigência encerrada|§ § 1|Lei no 9|Lei no 7|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)'}
+          - {SLUG: eags-2028-administracao, PASTA: 'EAGS 2028 Administração SAD', MINPAG: 500, VIVO: 1, DEVE: 'EAGS 2028|Sargento da|Administração (SAD)|Gabarito comentado — Simulado 2|Lei nº 4.320|Lei nº 14.133|Lei nº 9.784|Lei nº 8.429|LibreOffice Writer|Chiavenato', NAO: 'CONFEF|Coren|Cofen|Cebraspe|Museólogo|Maranhão|Pernambuco (PC-PE)|Polícia Civil de Pernambuco|FCC|Vigência encerrada|§ § 1|Lei no 9|Lei no 7|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -112,13 +112,6 @@ jobs:
       matrix:
         include:
           - {SLUG: eags-2028-administracao, nome: 01-o-concurso-e-portugues-1}
-          - {SLUG: eags-2028-administracao, nome: 02-portugues-2}
-          - {SLUG: eags-2028-administracao, nome: 03-teoria-geral-da-administracao}
-          - {SLUG: eags-2028-administracao, nome: 04-contabilidade-geral}
-          - {SLUG: eags-2028-administracao, nome: 05-contabilidade-publica-e-licitacoes}
-          - {SLUG: eags-2028-administracao, nome: 06-direito-constitucional}
-          - {SLUG: eags-2028-administracao, nome: 07-direito-administrativo}
-          - {SLUG: eags-2028-administracao, nome: 08-prova-pratica-no-writer}
           - {SLUG: eags-2028-administracao, nome: resumo}
     env:
       N: ${{ matrix.nome }}
