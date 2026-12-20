@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 911500452
-  SRC_SIZE: 15176646
-  RODADA: 4
+  SRC_ASSET: 912110450
+  SRC_SIZE: 15176825
+  RODADA: 5
   PASTA: "EAGS 2028 Música SMU"
 jobs:
   montar:
