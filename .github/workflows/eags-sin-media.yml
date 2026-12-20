@@ -11,10 +11,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 905370748
-  SRC_SIZE: 20017230
-  RES_ASSET: 905373351
-  RES_SIZE: 1505050
+  SRC_ASSET: 911309106
+  SRC_SIZE: 20561020
+  RES_ASSET: 911313081
+  RES_SIZE: 1506308
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -25,7 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: eags-2028-informatica, PASTA: 'EAGS 2028 Informática SIN', MINPAG: 500, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Informática (SIN)|Gabarito comentado — Simulado 2|Lei nº 12.965|Lei nº 13.709|Tanenbaum|Manzano|CERT.br', NAO: 'CONFEF|Coren|Cofen|Cebraspe|Museólogo|Maranhão|Pernambuco (PC-PE)|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Vigência encerrada|§ § 1|Lei no 9|Lei no 7|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)|Medida Provisória nº 1.068'}
+          - {SLUG: eags-2028-informatica, PASTA: 'EAGS 2028 Informática SIN', MINPAG: 500, VIVO: 1, DEVE: 'EAGS 2028|Sargento da|Informática (SIN)|Gabarito comentado — Simulado 2|Lei nº 12.965|Lei nº 13.709|Tanenbaum|Manzano|CERT.br', NAO: 'CONFEF|Coren|Cofen|Cebraspe|Museólogo|Maranhão|Pernambuco (PC-PE)|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Vigência encerrada|§ § 1|Lei no 9|Lei no 7|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)|Medida Provisória nº 1.068'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -111,13 +111,6 @@ jobs:
       matrix:
         include:
           - {SLUG: eags-2028-informatica, nome: 01-o-concurso-e-portugues}
-          - {SLUG: eags-2028-informatica, nome: 02-logica-e-orientacao-a-objetos}
-          - {SLUG: eags-2028-informatica, nome: 03-php-e-java}
-          - {SLUG: eags-2028-informatica, nome: 04-sistemas-operacionais-e-linux}
-          - {SLUG: eags-2028-informatica, nome: 05-banco-de-dados}
-          - {SLUG: eags-2028-informatica, nome: 06-manutencao-de-computadores}
-          - {SLUG: eags-2028-informatica, nome: 07-redes-e-criptografia}
-          - {SLUG: eags-2028-informatica, nome: 08-seguranca-marco-civil-e-lgpd}
           - {SLUG: eags-2028-informatica, nome: resumo}
     env:
       N: ${{ matrix.nome }}
