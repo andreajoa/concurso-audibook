@@ -1,0 +1,72 @@
+name: EAGS SMU - geração das questões, montagem, portões e roteiros do áudio na nuvem
+on:
+  push:
+    branches: [claude/eags-nuvem]
+    paths: ['.github/workflows/eags-smu-nuvem.yml']
+permissions:
+  contents: write
+concurrency:
+  group: eags-smu-nuvem
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  SRC_ASSET: 911414837
+  SRC_SIZE: 15175864
+  RODADA: 1
+  PASTA: "EAGS 2028 Música SMU"
+jobs:
+  montar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - name: Baixar pacote de texto
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$SRC_ASSET > src.zip
+          test "$(stat -c%s src.zip)" -eq $SRC_SIZE
+          B="$HOME/Documents/TRILHA_APROVA/3_PASTAS_DE_TRABALHO"; mkdir -p "$B" && unzip -q src.zip -d "$B"
+          echo "B=$B" >> $GITHUB_ENV
+      - name: Gerar as questões de cálculo e as conceituais (questoes/NNc.tsv e NNp.tsv)
+        run: |
+          cd "$B/$PASTA" && mkdir -p questoes
+          set -o pipefail; python -I gerar_calculo.py | tail -12
+          (cd conceituais && python -I gerar_conceituais.py | tail -12)
+          ls questoes | wc -l; test -s questoes/03c.tsv && test -s questoes/11p.tsv
+      - name: Montar teoria, lei seca, itens, seleção, simulados e módulos com questões
+        run: |
+          cd "$B/$PASTA"
+          set -o pipefail; for s in montar_teoria selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -12; done
+          python -I validar.py | tail -4
+      - name: Portões de qualidade
+        run: |
+          set +e
+          D="$B/$PASTA"; mkdir -p "$GITHUB_WORKSPACE/out"
+          python -I "$B/_Operação/normalizar_texto.py" "$D" | tail -3
+          (cd "$D" && python -I montar.py | tail -1)
+          (cd "$D/publicacao" && python -I gerar_textos.py | tail -1)
+          for g in auditar_conteudo auditar_leitura conferir_alternativas conferir_lei_seca rotulo_colado; do
+            echo "== $g"; python -I "$B/_Operação/$g.py" "$D" > "$GITHUB_WORKSPACE/out/$g.log" 2>&1; echo "saida=$?"; tail -25 "$GITHUB_WORKSPACE/out/$g.log"
+          done
+          (cd "$D" && python -I validar.py > "$GITHUB_WORKSPACE/out/validar.log" 2>&1; echo "validar saida=$?"; tail -2 "$GITHUB_WORKSPACE/out/validar.log")
+      - name: Roteiros do audiobook
+        run: |
+          cd "$B/$PASTA/publicacao" && python -I gerar_textos.py
+      - name: Pedidos de revisão (Gemini) com o contexto fixo do edital
+        run: |
+          D="$B/$PASTA"; mkdir -p "$D/_revisao"
+          for f in "$D"/modulos/{00,01,02,03,04,05,06,07,08,09,10,11,12}-*.md; do n=$(basename "$f" | cut -c1-2)
+            python -I "$B/_Operação/pedido_revisao.py" "$D" "modulos/$(basename "$f")" "$D/_revisao/pedido_$n.txt" \
+              "CONTEXTO FIXO: hoje é 20/12/2026. Apostila do Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento da Aeronáutica (EA EAGS 2028), especialidade Música (SMU), subespecialidade SMU-10 Clarinete Bb (clarinete soprano), Instruções Específicas IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123, de 07/12/2026, DOU 15/12/2026): inscrições de 15/12/2026 (10h) a 05/01/2027 (15h), taxa R$ 100,00, prova escrita em 11/04/2027 (início 9h40, 4h20 de duração) com Língua Portuguesa e Conhecimentos Especializados, múltipla escolha de 4 alternativas, grau mínimo 5 em cada disciplina, média final (LP + 2CE)/3, desempate LP, CE, maior idade; 173 vagas no exame, 4 de Música, todas em SMU-10 Clarinete Bb (3 ampla + 1 pretos e pardos, nenhuma indígena ou quilombola, Lei 15.142/2025); vagas e classificação por subespecialidade (arts. 21, 22 e 157); escolaridade: só Ensino Médio — Música é a única especialidade dispensada do Curso Técnico (art. 293, IV); idade 17 a 25 anos até 31/12/2028. Anexo III, item 2.9 MÚSICA – SMU: 1 Língua Portuguesa (Cegalla; Cunha e Cintra; Aurélio; Fiorin e Savioli; Houaiss; Luft); 2.9.1 Princípios básicos da música; 2.9.2 Teoria da música (inclui escala maior nas formas harmônica e melódica, modos litúrgicos, escalas artificiais, acordes de quinta, sétima e nona, ornamentos, transposição para instrumentos transpositores); 2.9.3 História da música (música clássica: orquestra, piano, sonatas, sinfonia, forma sonata, concerto, ópera; música no século XX: impressionismo, nacionalismo, influências jazzísticas, politonalidade, atonalidade, expressionismo, serialismo/dodecafonismo, neoclassicismo, novos sons e materiais, música concreta, eletrônica, serialismo total, aleatória); 2.9.4 bibliografia: Bennett, Uma breve história da música (Zahar, 1986); Med, Teoria da música (4. ed., Musimed, 1996); Priolli, Princípios básicos da música para a juventude (v. 1, 44. ed., 2002; v. 2, 24. ed.). FATOS JÁ CONFERIDOS (não contestar sem citar a fonte oficial): portões das 8h às 9h, gabaritos provisórios em 13/04/2027; estágio de cerca de 1 ano na EEAR, em Guaratinguetá-SP; PPE só eliminatória (art. 187), grau mínimo 6 (art. 189), no instrumento da subespecialidade (art. 193), com instrumento próprio (art. 204, § 6º, II); duas partes (art. 204, § 6º): Música de Confronto, divulgada antes na página do EA, de 0 a 3, e Música à Primeira Vista, apresentada na hora, de 0 a 7; procedimento que cause dano leva a advertência e, se persistir, grau zero (art. 190). Anexo VI (Programa de Atividades): informações da PPE em 09/09/2027, convocados em 22/09/2027, PPE em 09/10/2027. A IE não fixa o número de questões; 100 (40 + 60) é o formato das últimas edições. Terminologia segue a escola brasileira de Priolli e Med: escala geral franco-belga com dó central = dó3 e diapasão lá3 (435 vibrações no padrão francês de 1859; 440 Hz no padrão internacional); divisão do tom em 9 comas (semitom cromático 5, diatônico 4); acordes de quinta chamados perfeito maior, perfeito menor, de quinta diminuta e de quinta aumentada; graus tônica, supertônica, mediante, subdominante, dominante, superdominante e sensível (subtônica quando a um tom da tônica). Clarinete em si bemol soa uma 2ª maior abaixo do escrito. Livros: os módulos explicam conceitos sem reproduzir texto — não peça transcrição. Não há leis anexadas: o conteúdo é teoria e história da música. O produto é um combo: PDF + audiobook (8 capítulos + resumo); mencionar o audiobook é correto. A apostila tem 13 módulos: 00 mapa, 01 e 02 Língua Portuguesa, 03 som e notação, 04 compasso e ritmo, 05 tons, semitons e acústica, 06 intervalos, 07 escalas e tonalidades, 08 acordes e vozes, 09 expressão, ornamentos e transposição, 10 história da música: o período clássico, 11 história da música: o século XX, 12 dois simulados de 100 questões (40 LP + 60 SMU, gabarito comentado no PDF; o arquivo revisado do Módulo 12 traz só a apresentação). Audiobook: cap. 1 = Módulos 0 a 2; cap. 2 = 3; cap. 3 = 4; cap. 4 = 5 e 6; cap. 5 = 7; cap. 6 = 8; cap. 7 = 9; cap. 8 = 10 e 11. Cada arquivo revisado é UM módulo do PDF; nos Módulos 1 a 11 as questões e os gabaritos são acrescentados na montagem final — não aponte falta de questões. As ressalvas sobre a PPE, o número de questões, as vagas, a média e o plano de estudo ficam SÓ no Módulo 0. O Módulo 12 pode explicar como fazer e corrigir o simulado. A Língua Portuguesa é a mesma das apostilas de Informática, Eletrônica, Enfermagem, Eletricidade, Obras, Pavimentação e Topografia do mesmo exame, já revisada. A teoria de Português segue a NGB. Formato editorial: tabelas, exemplos resolvidos e os quadros Revisão rápida e Pegadinhas são escolha didática — só aponte cara de robô citando o trecho. O nível é de candidato de nível médio com formação musical: não peça conteúdo além do que a bibliografia traz. Este é o módulo $n (só a teoria). Conferir fidelidade ao Anexo III e correção técnica (fórmulas, unidades, valores numéricos, exemplos resolvidos, nomes, datas e obras)." | tail -1
+            grep -q "correção técnica (fórmulas, unidades, valores numéricos" "$D/_revisao/pedido_$n.txt" || { echo "FAIL contexto do pedido $n cortado (aspas no texto?)"; exit 1; }
+          done
+      - name: Devolver resultado ao rascunho
+        if: always()
+        run: |
+          D="$B/$PASTA"
+          cp -R "$GITHUB_WORKSPACE/out" "$D/_portoes" 2>/dev/null
+          (cd "$B" && zip -qr "$GITHUB_WORKSPACE/res.zip" "$PASTA" -x "*/v1/fonts/*")
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=eags_smu_res_$RODADA.zip" -H 'Content-Type: application/zip' --input "$GITHUB_WORKSPACE/res.zip" -q '.id,.size'
+      - name: Reprovar se algum portão falhou
+        run: |
+          cd out; ! grep -l "^FAIL\|Traceback" *.log || { grep -h "^FAIL\|Traceback" *.log | head -20; exit 1; }
