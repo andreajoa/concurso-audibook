@@ -11,10 +11,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 906432572
-  SRC_SIZE: 14886647
-  RES_ASSET: 906434788
-  RES_SIZE: 1375699
+  SRC_ASSET: 911297275
+  SRC_SIZE: 15390483
+  RES_ASSET: 911299364
+  RES_SIZE: 1376818
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -25,7 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: eags-2028-enfermagem, PASTA: 'EAGS 2028 Enfermagem SEF', MINPAG: 450, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Enfermagem (SEF)|Gabarito comentado — Simulado 2|Apgar|gotejamento|Naegele|Volpato e Passos|PHTLS|1.620 QUESTÕES', NAO: 'CONFEF|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Especialidade Eletrônica|Thévenin|Marco Civil|Vigência encerrada|§ § 1|Abandonar o plantão'}
+          - {SLUG: eags-2028-enfermagem, PASTA: 'EAGS 2028 Enfermagem SEF', MINPAG: 450, VIVO: 1, DEVE: 'EAGS 2028|Sargento da|Enfermagem (SEF)|Gabarito comentado — Simulado 2|Apgar|gotejamento|Naegele|Volpato e Passos|PHTLS|1.620 QUESTÕES', NAO: 'CONFEF|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Especialidade Eletrônica|Thévenin|Marco Civil|Vigência encerrada|§ § 1|Abandonar o plantão'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -111,13 +111,6 @@ jobs:
       matrix:
         include:
           - {SLUG: eags-2028-enfermagem, nome: 01-o-concurso-e-lingua-portuguesa}
-          - {SLUG: eags-2028-enfermagem, nome: 02-urgencia-emergencia-e-trauma}
-          - {SLUG: eags-2028-enfermagem, nome: 03-vigilancia-epidemiologica}
-          - {SLUG: eags-2028-enfermagem, nome: 04-biosseguranca-hospitalar}
-          - {SLUG: eags-2028-enfermagem, nome: 05-medicamentos-e-calculo}
-          - {SLUG: eags-2028-enfermagem, nome: 06-deontologia-anotacao-anatomia-e-fisiologia}
-          - {SLUG: eags-2028-enfermagem, nome: 07-mulher-materno-infantil-e-neonatologia}
-          - {SLUG: eags-2028-enfermagem, nome: 08-fundamentos-de-enfermagem}
           - {SLUG: eags-2028-enfermagem, nome: resumo}
     env:
       N: ${{ matrix.nome }}
