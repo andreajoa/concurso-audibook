@@ -11,10 +11,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 905506541
-  SRC_SIZE: 14832809
-  RES_ASSET: 905508979
-  RES_SIZE: 980621
+  SRC_ASSET: 911303003
+  SRC_SIZE: 15376737
+  RES_ASSET: 911304968
+  RES_SIZE: 982069
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -25,7 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: eags-2028-eletronica, PASTA: 'EAGS 2028 Eletrônica BET', MINPAG: 500, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Eletrônica (BET)|Gabarito comentado — Simulado 2|Thévenin|Kirchhoff|flip-flop|Gussow|Malvino', NAO: 'CONFEF|Coren|Cofen|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Marco Civil|LGPD|Vigência encerrada|§ § 1'}
+          - {SLUG: eags-2028-eletronica, PASTA: 'EAGS 2028 Eletrônica BET', MINPAG: 500, VIVO: 1, DEVE: 'EAGS 2028|Sargento da|Eletrônica (BET)|Gabarito comentado — Simulado 2|Thévenin|Kirchhoff|flip-flop|Gussow|Malvino', NAO: 'CONFEF|Coren|Cofen|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Marco Civil|LGPD|Vigência encerrada|§ § 1'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -111,13 +111,6 @@ jobs:
       matrix:
         include:
           - {SLUG: eags-2028-eletronica, nome: 01-o-concurso-e-portugues}
-          - {SLUG: eags-2028-eletronica, nome: 02-eletricidade-em-corrente-continua}
-          - {SLUG: eags-2028-eletronica, nome: 03-corrente-alternada-magnetismo-e-medidas}
-          - {SLUG: eags-2028-eletronica, nome: 04-semicondutores-e-diodos}
-          - {SLUG: eags-2028-eletronica, nome: 05-transistores}
-          - {SLUG: eags-2028-eletronica, nome: 06-amplificadores-operacionais-e-tiristores}
-          - {SLUG: eags-2028-eletronica, nome: 07-eletronica-digital}
-          - {SLUG: eags-2028-eletronica, nome: 08-telecomunicacoes}
           - {SLUG: eags-2028-eletronica, nome: resumo}
     env:
       N: ${{ matrix.nome }}
