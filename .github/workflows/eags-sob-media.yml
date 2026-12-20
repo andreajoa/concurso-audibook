@@ -11,10 +11,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 907654638
-  SRC_SIZE: 16743955
-  RES_ASSET: 907656696
-  RES_SIZE: 2956142
+  SRC_ASSET: 911284350
+  SRC_SIZE: 17247808
+  RES_ASSET: 911287305
+  RES_SIZE: 2957336
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -25,7 +25,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: eags-2028-obras, PASTA: 'EAGS 2028 Obras SOB', MINPAG: 450, VIVO: 0, DEVE: 'EAGS 2028|Sargento da|Obras (SOB)|Gabarito comentado — Simulado 2|Bauer|Yazigi|Atterberg|SIRGAS|NBR 6118|NBR 5626|NBR 8160|NBR 5410|18.7.2.23|35.5.2|1.751 QUESTÕES', NAO: 'CONFEF|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Especialidade Eletrônica|Especialidade Enfermagem|Especialidade Eletricidade|Gussow|Mamede|NBR 14039|Boylestad|Malvino|Marco Civil|Vigência encerrada|§ § 1'}
+          - {SLUG: eags-2028-obras, PASTA: 'EAGS 2028 Obras SOB', MINPAG: 450, VIVO: 1, DEVE: 'EAGS 2028|Sargento da|Obras (SOB)|Gabarito comentado — Simulado 2|Bauer|Yazigi|Atterberg|SIRGAS|NBR 6118|NBR 5626|NBR 8160|NBR 5410|18.7.2.23|35.5.2|1.751 QUESTÕES', NAO: 'CONFEF|Cebraspe|Museólogo|Maranhão|Polícia Civil de Pernambuco|Defensoria|DPDF|FCC|Especialidade Administração|Especialidade Informática|Especialidade Eletrônica|Especialidade Enfermagem|Especialidade Eletricidade|Gussow|Mamede|NBR 14039|Boylestad|Malvino|Marco Civil|Vigência encerrada|§ § 1'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -111,13 +111,6 @@ jobs:
       matrix:
         include:
           - {SLUG: eags-2028-obras, nome: 01-o-concurso-e-portugues}
-          - {SLUG: eags-2028-obras, nome: 02-materiais-de-construcao}
-          - {SLUG: eags-2028-obras, nome: 03-construcao-civil}
-          - {SLUG: eags-2028-obras, nome: 04-mecanica-dos-solos}
-          - {SLUG: eags-2028-obras, nome: 05-topografia}
-          - {SLUG: eags-2028-obras, nome: 06-estruturas}
-          - {SLUG: eags-2028-obras, nome: 07-instalacoes-hidraulicas-sanitarias-e-eletricas}
-          - {SLUG: eags-2028-obras, nome: 08-normas-regulamentadoras}
           - {SLUG: eags-2028-obras, nome: resumo}
     env:
       N: ${{ matrix.nome }}
