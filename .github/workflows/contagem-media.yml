@@ -14,6 +14,91 @@ env:
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, PASTA: 'Prefeitura de Contagem Assistente Administrativo 2027', MINPAG: 500, VIVO: 1, DEVE: 'Prefeitura de Contagem|Assistente Administrativo|IBGP|Gabarito comentado — Simulado 2|Lei Orgânica do Município de Contagem|Lei nº 2.160/1990|Lei Complementar nº 105/2011|Lei nº 14.133/2021|Lei nº 12.527/2011|Lei nº 13.709/2018', NAO: 'CONFEF|Quadrix|Cebraspe|SEAD-MA|CETESB|Certo ou Errado|Incluído pela|Redação dada|Efeitos restabelecidos|inconstitucional em|§ § 1|Lei no 9|Lei no 7|Sistema Cofen|Coren-SP|Res. Cofen|fiscalização da profissão|cobrada pela FCC|Pegadinha da Lei nº 8.112'}
+    env:
+      SLUG: ${{ matrix.SLUG }}
+      PASTA: ${{ matrix.PASTA }}
+      MINPAG: ${{ matrix.MINPAG }}
+      DEVE: ${{ matrix.DEVE }}
+      NAO: ${{ matrix.NAO }}
+      VIVO: ${{ matrix.VIVO }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacotes (apostila + portões)
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/916901777 > ap.zip
+          test "$(stat -c%s ap.zip)" -eq 5039589
+          python -I -c "import zipfile, unicodedata as u; fx = lambda m: u.normalize('NFC', m.filename if m.flag_bits & 0x800 else m.filename.encode('cp437').decode('utf-8')); [[(setattr(m, 'filename', fx(m)), zf.extract(m, 'w')) for m in zf.infolist()] for zf in map(zipfile.ZipFile, ('ap.zip',))]"
+          ls w
+          ln -s "w/$PASTA/v1" v1 && test -f v1/build_cloud.py
+      - name: Portão de conteúdo
+        run: cd w && python -u _Operação/auditar_conteudo.py "$PASTA"
+      - name: Alternativas (a correta não pode ser sempre a mais longa)
+        run: cd w && python -u _Operação/conferir_alternativas.py "$PASTA" --detalhe
+      - name: Lei seca contra o texto oficial
+        run: cd w && python -u _Operação/conferir_lei_seca.py "$PASTA"
+      - name: Leitura do roteiro do audiobook
+        run: cd w && python -u _Operação/auditar_leitura.py "$PASTA"
+      - name: Montar PDF (Chrome headless)
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || {
+          python - <<'PY'
+          import pymupdf as fitz
+          d = fitz.open('apostila.pdf')
+          for i, p in enumerate(d):
+              t = p.get_text().split()
+              if len(t) < 40:
+                  for j in range(max(0, i - 1), min(len(d), i + 2)):
+                      print('=== PAGINA', j + 1, len(d[j].get_text().split()), 'palavras:', ' '.join(d[j].get_text().split())[:1500], flush=True)
+          PY
+          exit 1; }
+      - name: Conferir PDF (páginas, letra, textos obrigatórios e proibidos)
+        run: |
+          python - <<'PY'
+          import os, collections
+          import pymupdf as fitz
+          d = fitz.open('v1/apostila.pdf'); n = len(d); print('PAGINAS', n, flush=True)
+          assert n >= int(os.environ['MINPAG']), 'poucas páginas'
+          t = ' '.join(' '.join(p.get_text().split()) for p in d)
+          for s in os.environ['DEVE'].split('|'): assert s in t, ('faltou', s)
+          for s in os.environ['NAO'].split('|'): assert s not in t, ('sobrou', s)
+          print('CAPA', ' '.join(d[0].get_text().split())[:600], flush=True)
+          print('PAG2', ' '.join(d[1].get_text().split())[:300], flush=True)
+          c = collections.Counter()
+          for p in list(d)[20:60]:
+              for b in p.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
+          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, 'pt', flush=True)
+          assert corpo >= 10.5, 'letra pequena demais'
+          print('PDF_OK', os.environ['SLUG'], n, 'páginas', len(t.split()), 'palavras', flush=True)
+          PY
+      - name: Guardar PDF no rascunho
+        run: |
+          cp v1/apostila.pdf pdf_${SLUG}.pdf  # rascunho
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=pdf_${SLUG}-$(date +%H%M%S).pdf" -H 'Content-Type: application/pdf' --input pdf_${SLUG}.pdf --jq .id
+      - name: Enviar PDF ao R2 (privado)
+        run: |
+          python - <<'PY'
+          import boto3, os
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = f'{slug}/docs/apostila-{slug}.pdf'
+          if os.environ['VIVO'] == '1':
+              s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/_antes_20261221/apostila-{slug}.pdf', CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
   tts:
     runs-on: ubuntu-latest
     timeout-minutes: 350
@@ -22,14 +107,14 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 01-a-prova-e-o-portugues, palavras: 12072}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 02-raciocinio-logico, palavras: 3757}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 03-informatica, palavras: 9807}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 04-contagem-lei-organica-estatuto-pccv, palavras: 7457}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 05-administracao-publica-e-licitacoes, palavras: 6942}
+          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 01-a-prova-e-o-portugues, palavras: 12270}
+          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 02-raciocinio-logico, palavras: 3755}
+          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 03-informatica, palavras: 9805}
+          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 04-contagem-lei-organica-estatuto-pccv, palavras: 7452}
+          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 05-administracao-publica-e-licitacoes, palavras: 6913}
           - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 06-rotinas-materiais-e-documentos, palavras: 5774}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 07-atendimento-etica-e-redacao-oficial, palavras: 5674}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 08-lai-e-lgpd, palavras: 2300}
+          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 07-atendimento-etica-e-redacao-oficial, palavras: 5518}
+          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 08-lai-e-lgpd, palavras: 2330}
           - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: resumo, palavras: 3958}
     env:
       N: ${{ matrix.nome }}
@@ -49,8 +134,8 @@ jobs:
           curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
           python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
           sha256sum v.onnx
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/916590016 > t1.zip
-          test "$(stat -c%s t1.zip)" -eq 142774 && unzip -q t1.zip
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/916902038 > t1.zip
+          test "$(stat -c%s t1.zip)" -eq 142757 && unzip -q t1.zip
           cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
           python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
       - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
