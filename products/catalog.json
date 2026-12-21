@@ -25991,5 +25991,176 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "prefeitura-contagem-assistente-administrativo-2027": {
+    "slug": "prefeitura-contagem-assistente-administrativo-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo",
+    "examBoard": "IBGP",
+    "category": "Concursos públicos",
+    "name": "Apostila Prefeitura de Contagem 2026 — Assistente Administrativo (IBGP) + audiobook",
+    "shortName": "Contagem — Assistente Administrativo",
+    "edition": "Pós-edital · edição de 21/12/2026 · Edital nº 01/2026 consolidado até a Retificação nº 04",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP",
+    "currency": "brl",
+    "priceCents": 3390,
+    "stripePriceEnv": "STRIPE_PRICE_CONTAGEM_ASSISTENTE_ADMINISTRATIVO_2027",
+    "description": "Apostila digital para o concurso da Prefeitura de Contagem-MG, cargo 301 Assistente Administrativo (Edital nº 01/2026, banca IBGP), feita item por item pelo Anexo IV do edital consolidado até a Retificação nº 04. PDF de 1.655 páginas com 1.841 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 45 questões no formato da prova de 24/01/2027: 10 de Língua Portuguesa, 5 de Raciocínio Lógico, 5 de Noções de Informática, 5 de Conhecimentos Gerais do Município e 20 de Conhecimentos Específicos, com os pesos do edital. Conhecimentos Gerais de Contagem pelo Material de Estudo publicado pela IBGP (história, geografia, economia e símbolos), mais a Lei Orgânica do Município, o Estatuto dos Servidores (Lei nº 2.160/1990) e o PCCV (Lei Complementar nº 105/2011). Conhecimentos Específicos: Administração Pública, Lei nº 14.133/2021, rotinas administrativas e de materiais, gestão de documentos e protocolo, atendimento ao cidadão, ética, redação oficial, LAI e LGPD. Caderno de lei seca com o texto vigente das leis de Contagem (portal oficial do Município) e das leis federais do edital. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.655 páginas, feito pelo Anexo IV do Edital nº 01/2026 (cargo 301), consolidado até a Retificação nº 04",
+      "1.841 questões de 4 alternativas (A a D) com gabarito comentado",
+      "2 simulados de 45 questões no formato da prova: 10 LP, 5 RL, 5 Informática, 5 Município e 20 Específicos",
+      "Conhecimentos Gerais de Contagem pelo Material de Estudo da IBGP, com a Lei Orgânica, o Estatuto (Lei 2.160/1990) e o PCCV (LC 105/2011)",
+      "Caderno de lei seca: Lei Orgânica, Estatuto, PCCV, CF arts. 37 a 41, Leis 14.133, 12.527 (LAI) e 13.709 (LGPD), texto vigente",
+      "Módulo 0 com os pesos da prova (Específicos valem 60 dos 100 pontos), a nota de corte de 60 e um plano de estudo até 24/01/2027",
+      "Audiobook em 8 capítulos + resumo para revisar ouvindo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "prefeitura-contagem-assistente-administrativo-2027/images/capa.png",
+      "pdfKey": "prefeitura-contagem-assistente-administrativo-2027/docs/apostila-prefeitura-contagem-assistente-administrativo-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Contagem_Assistente_Administrativo.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Contagem Assistente Administrativo (revisão da véspera)",
+        "key": "prefeitura-contagem-assistente-administrativo-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Contagem_Assistente_Administrativo.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da IBGP e a Língua Portuguesa",
+          "key": "prefeitura-contagem-assistente-administrativo-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio Lógico",
+          "key": "prefeitura-contagem-assistente-administrativo-2027/audio/pt-br-v1/02-raciocinio-logico.mp3",
+          "downloadName": "02-raciocinio-logico.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Noções de Informática",
+          "key": "prefeitura-contagem-assistente-administrativo-2027/audio/pt-br-v1/03-informatica.mp3",
+          "downloadName": "03-informatica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Contagem: história, Lei Orgânica, Estatuto e PCCV",
+          "key": "prefeitura-contagem-assistente-administrativo-2027/audio/pt-br-v1/04-contagem-lei-organica-estatuto-pccv.mp3",
+          "downloadName": "04-contagem-lei-organica-estatuto-pccv.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Administração Pública e licitações (Lei 14.133)",
+          "key": "prefeitura-contagem-assistente-administrativo-2027/audio/pt-br-v1/05-administracao-publica-e-licitacoes.mp3",
+          "downloadName": "05-administracao-publica-e-licitacoes.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Rotinas, materiais e gestão de documentos",
+          "key": "prefeitura-contagem-assistente-administrativo-2027/audio/pt-br-v1/06-rotinas-materiais-e-documentos.mp3",
+          "downloadName": "06-rotinas-materiais-e-documentos.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Atendimento, ética e redação oficial",
+          "key": "prefeitura-contagem-assistente-administrativo-2027/audio/pt-br-v1/07-atendimento-etica-e-redacao-oficial.mp3",
+          "downloadName": "07-atendimento-etica-e-redacao-oficial.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "LAI e LGPD",
+          "key": "prefeitura-contagem-assistente-administrativo-2027/audio/pt-br-v1/08-lai-e-lgpd.mp3",
+          "downloadName": "08-lai-e-lgpd.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-01-24",
+      "confirmed": true,
+      "source": "Edital nº 01/2026 do Município de Contagem (IBGP), consolidado até a Retificação nº 04 (14/12/2026) e cronograma preliminar — inscrições de 19/10 a 03/12/2026 (encerradas); prova objetiva em 24/01/2027, com duração de 3 horas",
+      "sourceUrl": "https://novo.ibgpconcursos.com.br"
+    },
+    "faqExtra": [
+      {
+        "q": "Quando é a prova do concurso da Prefeitura de Contagem para Assistente Administrativo?",
+        "a": "A prova objetiva é em 24/01/2027 (domingo) e dura 3 horas. O Cartão Definitivo de Inscrição (CDI), com o local e o horário, sai em 15/01/2027 na área do candidato da IBGP. O gabarito preliminar sai no mesmo dia da prova. As inscrições foram de 19/10 a 03/12/2026 e já estão encerradas."
+      },
+      {
+        "q": "Quantas vagas e qual o salário de Assistente Administrativo em Contagem?",
+        "a": "São 150 vagas no cargo 301 (89 de ampla concorrência, 16 para pessoas com deficiência, 37 para pessoas negras, 5 para indígenas e 3 para quilombolas), de um total de 269 no concurso. O vencimento é de R$ 2.698,73 mais auxílio-alimentação, para 40 horas semanais. O requisito é o Ensino Médio completo."
+      },
+      {
+        "q": "Como é a prova de Assistente Administrativo da IBGP em Contagem?",
+        "a": "São 45 questões de 4 alternativas que somam 100 pontos: Língua Portuguesa 10 questões de 2 pontos, Raciocínio Lógico 5 de 2 pontos, Noções de Informática 5 de 1 ponto, Conhecimentos Gerais do Município 5 de 1 ponto e Conhecimentos Específicos 20 de 3 pontos. É aprovado quem faz 60 pontos. Os Específicos valem 60 dos 100 pontos, por isso a apostila dá mais espaço a eles. Não há prova discursiva nem de títulos para o nível médio."
+      },
+      {
+        "q": "Onde vai ser a prova do concurso de Contagem?",
+        "a": "Pelo item 9.1.2 do edital, as provas são em Minas Gerais, preferencialmente na cidade de Contagem. Se faltar espaço, a IBGP pode alocar candidatos em cidades próximas. O endereço exato de cada candidato aparece no CDI, publicado em 15/01/2027."
+      },
+      {
+        "q": "O que estudar em Conhecimentos Gerais do Município de Contagem?",
+        "a": "O edital cobra a história, a geografia, a economia e os símbolos de Contagem, a Lei Orgânica do Município, o Estatuto dos Servidores (Lei nº 2.160/1990) e o Plano de Cargos, Carreiras e Vencimentos (Lei Complementar nº 105/2011). A IBGP publicou um Material de Estudo do Município em 10/09/2026, e o Módulo 5 da apostila segue esse material, com questões de 4 alternativas e as três leis no caderno de lei seca."
+      },
+      {
+        "q": "A apostila tem provas anteriores e gabarito da IBGP?",
+        "a": "A apostila traz questões de 4 alternativas no estilo da IBGP sobre cada item do edital, todas com gabarito comentado, e 2 simulados completos de 45 questões com os pesos da prova. O gabarito oficial do concurso de 2027 só sai em 24/01/2027, no site da IBGP."
+      },
+      {
+        "q": "Como recebo a apostila de Contagem depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila Prefeitura de Contagem Assistente Administrativo IBGP 2026",
+    "seoDescription": "Apostila Assistente Administrativo da Prefeitura de Contagem-MG (IBGP, prova 24/01/2027): 1.841 questões comentadas, 2 simulados, lei seca e audiobook.",
+    "storefront": {
+      "badge": "CONTAGEM-MG • ASSISTENTE ADMINISTRATIVO • IBGP",
+      "cover3d": "/assets/capa-prefeitura-contagem-assistente-administrativo-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Prefeitura de Contagem: 150 vagas de Assistente Administrativo. Prova em 24/01/2027 com 1.841 questões comentadas no estilo IBGP",
+      "shortTag": "Contagem · Assistente Administrativo",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Todos os itens do Anexo IV, com 1.751 questões comentadas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 45 questões com os pesos da prova e gabarito comentado"
+        },
+        {
+          "titulo": "Lei Seca de Contagem",
+          "detalhe": "Lei Orgânica, Estatuto (Lei 2.160/1990), PCCV (LC 105/2011) e leis federais do edital"
+        }
+      ],
+      "subheadline": "Prefeitura de Contagem-MG · Cargo 301 · Ensino Médio · R$ 2.698,73 · Prova em 24/01/2027",
+      "comboCovers": [
+        "/assets/capa-prefeitura-contagem-assistente-administrativo-2027-simulados-3d.webp",
+        "/assets/capa-prefeitura-contagem-assistente-administrativo-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Minas Gerais, preferencialmente em Contagem (item 9.1.2 do edital)",
+        "cargo": "301 — Assistente Administrativo",
+        "salario": "R$ 2.698,73 + auxílio-alimentação (40 h semanais)",
+        "vagas": "150 (269 no concurso)",
+        "taxa": "R$ 70,00",
+        "inscricoes": "19/10 a 03/12/2026 (encerradas)",
+        "requisito": "Ensino médio completo",
+        "url": "https://novo.ibgpconcursos.com.br",
+        "paginas": 1655,
+        "questoes": 1841
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }
