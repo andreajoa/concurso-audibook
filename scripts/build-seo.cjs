@@ -577,18 +577,26 @@ function heroHtml({ slot, trail, kicker, title, lead }) {
  * <head> comum
  * ------------------------------------------------------------------ */
 
-function seoBlock({ path, title, description, image, nodes, markdownPath }) {
+/* Host canônico (21/12/2026): o domínio sem www e a cópia antiga na Vercel
+   respondiam 200 com o site inteiro. O adaptador do NexaCloud ainda não lê a
+   condição "has: host" do vercel.json (aplicaria o redirect a todo host e
+   entraria em laço), então o redirect vai na própria página, antes de tudo.
+   A tag canonical continua apontando para o www. */
+const HOST_CANONICO = '<script>(function(h){if(h!=="www.concursotrilhaaprova.online"&&(/(^|\\.)concursotrilhaaprova\\.online$/.test(h)||/\\.vercel\\.app$/.test(h)))location.replace("https://www.concursotrilhaaprova.online"+location.pathname+location.search+location.hash)})(location.hostname)</script>';
+function seoBlock({ path, title, description, image, nodes, markdownPath, noindex = false }) {
   const url = ORIGIN + path;
   const socialImage = absoluteImageUrl(image);
   const sizedPreview = socialImage.startsWith(ORIGIN + '/assets/social/');
-  return '<!-- seo:start -->' +
+  return '<!-- seo:start -->' + HOST_CANONICO +
     `<meta name="google-site-verification" content="${verification}">` +
     `<link rel="canonical" href="${url}">` +
     `<link rel="alternate" hreflang="pt-BR" href="${url}">` +
     `<link rel="alternate" hreflang="x-default" href="${url}">` +
     (markdownPath ? `<link rel="alternate" type="text/markdown" href="${ORIGIN}${markdownPath}">` : '') +
-    '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">' +
-    '<meta name="googlebot" content="index,follow,max-image-preview:large,max-snippet:-1">' +
+    (noindex
+      ? '<meta name="robots" content="noindex,follow"><meta name="googlebot" content="noindex,follow">'
+      : '<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">' +
+        '<meta name="googlebot" content="index,follow,max-image-preview:large,max-snippet:-1">') +
     '<meta property="og:type" content="website">' +
     '<meta property="og:locale" content="pt_BR">' +
     '<meta property="og:site_name" content="Trilha Aprova">' +
@@ -622,7 +630,7 @@ function renderPage(opts) {
   const {
     path, title, metaTitle, description, kicker = '', lead = '', keyFacts = [],
     body, faq: faqEntrada = [], nodes = [], trail = [], image = COVER, updated = BUILD_DATE,
-    priority = '0.6', images = [], styles = [], scripts = [], markdownPath = ''
+    priority = '0.6', images = [], styles = [], scripts = [], markdownPath = '', noindex = false
   } = opts;
   const faq = normalizaFaq(faqEntrada, path);
 
@@ -641,7 +649,7 @@ function renderPage(opts) {
     '<meta name="theme-color" content="#08284f">' +
     `<title>${esc(metaTitle || title)}</title>` +
     `<meta name="description" content="${esc(description)}">` +
-    seoBlock({ path, title: metaTitle || title, description, image, nodes: graph, markdownPath }) +
+    seoBlock({ path, title: metaTitle || title, description, image, nodes: graph, markdownPath, noindex }) +
     '<link rel="stylesheet" href="/legal.css"><link rel="stylesheet" href="/site-footer.css">' +
     HEADER_CSS_TAG +
     '<link rel="stylesheet" href="/newsletter.css"><link rel="stylesheet" href="/seo.css">' +
@@ -670,7 +678,7 @@ function renderPage(opts) {
   if (dir) fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync('public' + path + '.html', semOfuscarEmail(html));
 
-  addUrl(path, { lastmod: updated, priority, images });
+  if (!noindex) addUrl(path, { lastmod: updated, priority, images });
   corpus.push({ path, title: metaTitle || title, description, updated, text: plain(lead + ' ' + body + ' ' + faq.map(f => f.q + ' ' + f.a).join(' ')) });
 }
 
@@ -1210,7 +1218,12 @@ for (const c of BANCO.concursos) {
     styles: ['/ferramentas.css', '/banco-questoes.css'],
     scripts: ['/banco-questoes.js'],
     trail: [['Banco de questões', '/banco-de-questoes']],
-    priority: '0.6'
+    priority: '0.6',
+    /* 21/12/2026: as questões só aparecem com JavaScript e o HTML é contagem
+       + texto padrão (~45% igual entre as 159 páginas). Em 91 dias deram 248
+       impressões e 4 cliques. Ficam no ar para quem chega pelo hub, mas fora
+       do índice e do sitemap até terem questões no HTML. */
+    noindex: true
   });
 }
 // por matéria
@@ -1248,7 +1261,12 @@ for (const [k, v] of Object.entries(bancoMaterias).filter(([, v]) => v.total >= 
       '<p>Veja também o <a href="/banco-de-questoes">banco completo</a>, o <a href="/ferramentas/caderno-de-erros">caderno de erros</a> e as <a href="/apostilas-para-concurso">apostilas com audiobook</a>.</p>',
     faq: [[`As questões de ${m} são de provas reais?`, 'Sim. Todas vêm de cadernos de prova oficiais, com o gabarito definitivo da banca.']],
     trail: [['Banco de questões', '/banco-de-questoes']],
-    priority: '0.6'
+    priority: '0.6',
+    /* 21/12/2026: as questões só aparecem com JavaScript e o HTML é contagem
+       + texto padrão (~45% igual entre as 159 páginas). Em 91 dias deram 248
+       impressões e 4 cliques. Ficam no ar para quem chega pelo hub, mas fora
+       do índice e do sitemap até terem questões no HTML. */
+    noindex: true
   });
 }
 const bancoIndiceHtml = BANCO.concursos.length ?

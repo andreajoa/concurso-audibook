@@ -96,6 +96,13 @@ for (const loc of locs) {
   if (PRIVATE.some((p) => route.startsWith(p))) fail('sitemap expõe rota privada: ' + route);
   const file = route === '/' ? 'public/index.html' : `public${route}.html`;
   if (!exists(file)) fail(`sitemap aponta para página inexistente: ${route} (${file})`);
+  else {
+    const h = read(file);
+    // 21/12/2026: página fora do índice não pode estar no sitemap, e toda página
+    // indexável leva o redirect do host canônico (sem www / Vercel -> www).
+    if (/<meta name="robots" content="noindex/.test(h)) fail(`sitemap lista página noindex: ${route}`);
+    if (!h.includes('location.replace("https://www.concursotrilhaaprova.online"')) fail(`página sem redirect de host canônico: ${route}`);
+  }
 }
 if (new Set(locs).size !== locs.length) fail('sitemap com URLs duplicadas');
 if (!/<lastmod>/.test(sitemap)) fail('sitemap sem lastmod');
