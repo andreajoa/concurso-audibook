@@ -47,7 +47,7 @@
 - **Remuneração:** R$ 3.078,38 (24h)
 - **Requisito:** Formação do Professor II + especialização em Educação Inclusiva ou Especial ou formação continuada de 180 horas
 - **Taxa de inscrição:** R$ 98,00
-- **Inscrições:** 18/11/2026 a 20/12/2026
+- **Inscrições:** encerradas em 20/12/2026
 - **Data da prova:** 24/01/2027
 
 ## Adequação ao concurso
