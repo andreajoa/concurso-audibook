@@ -1,5 +1,5 @@
 name: Contagem 301 - capas, amostra e páginas do site na nuvem
-# 21/12/2026: apostila nova Prefeitura de Contagem, cargo 301 Assistente Administrativo (IBGP)
+# 21/12/2026: apostila nova Prefeitura de Contagem, cargo 301 Assistente Administrativo (IBGP) · title e description curtos
 on:
   push:
     branches: [claude/contagem-site]
