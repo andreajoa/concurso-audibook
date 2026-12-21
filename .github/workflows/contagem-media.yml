@@ -36,7 +36,7 @@ jobs:
       - name: Baixar pacotes (apostila + portões)
         run: |
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/917266551 > ap.zip
-          test \"$(stat -c%s ap.zip)\" -eq 5039343
+          test "$(stat -c%s ap.zip)" -eq 5039343
           python -I -c "import zipfile, unicodedata as u; fx = lambda m: u.normalize('NFC', m.filename if m.flag_bits & 0x800 else m.filename.encode('cp437').decode('utf-8')); [[(setattr(m, 'filename', fx(m)), zf.extract(m, 'w')) for m in zf.infolist()] for zf in map(zipfile.ZipFile, ('ap.zip',))]"
           ls w
           ln -s "w/$PASTA/v1" v1 && test -f v1/build_cloud.py
@@ -127,7 +127,7 @@ jobs:
           python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
           sha256sum v.onnx
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/917266712 > t1.zip
-          test \"$(stat -c%s t1.zip)\" -eq 142709 && unzip -q t1.zip
+          test "$(stat -c%s t1.zip)" -eq 142709 && unzip -q t1.zip
           cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
           python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
       - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
