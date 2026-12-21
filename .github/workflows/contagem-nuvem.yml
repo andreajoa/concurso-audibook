@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 916452866
-  SRC_SIZE: 6791224
-  RODADA: 2
+  SRC_ASSET: 916461856
+  SRC_SIZE: 6791592
+  RODADA: 3
   PASTA: "Prefeitura de Contagem Assistente Administrativo 2027"
 jobs:
   montar:
@@ -33,7 +33,7 @@ jobs:
       - name: Teoria, lei seca, questões de lei, seleção, simulados e módulos com questões
         run: |
           cd "$B/$PASTA" && mkdir -p questoes
-          set -o pipefail; for s in montar_teoria gerar_anexo gerar_lei selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -16; done
+          set -o pipefail; for s in montar_teoria gerar_anexo gerar_lei selecionar montar_simulados montar; do echo "== $s"; python -I $s.py | tail -60; done
           python -I validar.py | tail -4
       - name: Portões de qualidade
         run: |
