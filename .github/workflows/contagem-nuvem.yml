@@ -1,4 +1,4 @@
-name: Contagem 2026 - extrair edital na nuvem
+name: Contagem 2026 - fontes oficiais na nuvem
 on:
   push:
     branches: [claude/contagem-nuvem]
@@ -7,31 +7,39 @@ permissions:
   contents: write
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RODADA: 2
+  RODADA: 3
 jobs:
-  edital:
+  fontes:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
-      - name: Baixar edital oficial (IBGP, consolidado até a Retificação nº 04) e extrair texto
+      - name: Ferramentas
+        run: sudo apt-get -qq update && sudo apt-get -qq install -y poppler-utils tesseract-ocr tesseract-ocr-por >/dev/null
+      - name: Leis municipais (portal oficial de legislação de Contagem + SAPL da Câmara)
         run: |
-          sudo apt-get -qq update && sudo apt-get -qq install -y poppler-utils jq >/dev/null
-          mkdir out && cd out
-          B="https://novo.ibgpconcursos.com.br/rest/concurso"
-          curl -sSL -A "Mozilla/5.0" "$B/editais/739" -o editais.json
-          curl -sSL -A "Mozilla/5.0" "$B/comunicados/739" -o comunicados.json
-          i=0
-          for k in editais comunicados; do
-            jq -r '.[]|[.id,.nomeReal]|@tsv' $k.json | while IFS=$'\t' read id nome; do
-              i=$((i+1)); f=$(printf "%s_%02d.pdf" $k $i)
-              enc=$(jq -rn --arg v "$nome" '$v|@uri')
-              curl -sSL -A "Mozilla/5.0" -o "$f" "https://arquivos1.ibgpconcursos.com.br/site/anexos/739/$enc" || true
-              file "$f" | grep -q PDF || curl -sSL -A "Mozilla/5.0" -o "$f" "$B/download/edital/$id/?file=site/anexos/739/$enc" || true
-              echo "$f <- $nome"; file "$f" | cut -c1-80
-              pdftotext -layout "$f" "${f%.pdf}.txt" 2>/dev/null && wc -l "${f%.pdf}.txt"
-            done
-          done
-          zip -q ../contagem_edital_$RODADA.zip *.txt *.pdf *.json
+          mkdir -p out/leis && cd out/leis
+          UA="Mozilla/5.0"
+          for p in "427843 lei_2160_1990_estatuto" "787849 lc_105_2011_pccv" "566673 lc_110_2011"; do set -- $p
+            curl -sSL -A "$UA" "https://legislacao.contagem.mg.gov.br/legislacao/view/$1" -o "$2.html"; wc -c "$2.html"; done
+          S="http://sapl.contagem.mg.leg.br/media/sapl/public/normajuridica"
+          curl -sSL -A "$UA" "$S/1990/4259/4259_texto_integral.pdf" -o lom.pdf
+          curl -sSL -A "$UA" "$S/2024/4213/4213_texto_integral.pdf" -o elom_44_2024.pdf
+          curl -sSL -A "$UA" "$S/2022/2839/2839_texto_integral.pdf" -o elom_43_2022.pdf
+          curl -sSL -A "$UA" "$S/2019/2406/2406_texto_integral.pdf" -o elom_42_2019.pdf
+          curl -sSL -A "$UA" "$S/2018/670/670_texto_integral.pdf" -o elom_40_2018.pdf
+          for f in *.pdf; do pdfinfo "$f" | grep -E "Pages|ModDate"; pdftotext -layout "$f" "${f%.pdf}.txt"; echo "$f $(wc -w < ${f%.pdf}.txt) palavras"; done
+      - name: OCR do Material de Estudo da banca (PDF em imagem)
+        run: |
+          mkdir -p out/material && cd out/material
+          curl -sSL -A "Mozilla/5.0" "https://arquivos1.ibgpconcursos.com.br/site/anexos/739/MATERIAL%20DE%20ESTUDO.pdf" -o material.pdf
+          pdfinfo material.pdf | grep Pages
+          pdftoppm -r 300 -png material.pdf pg
+          for p in pg-*.png; do tesseract "$p" "${p%.png}" -l por --psm 4 >/dev/null 2>&1; done
+          cat pg-*.txt > material_ocr.txt; wc -w material_ocr.txt
+          # LOM: se vier em imagem, OCR também
+          cd ../leis; if [ "$(wc -w < lom.txt)" -lt 2000 ]; then pdftoppm -r 300 -png lom.pdf lp; for p in lp-*.png; do tesseract "$p" "${p%.png}" -l por --psm 4 >/dev/null 2>&1; done; cat lp-*.txt > lom_ocr.txt; wc -w lom_ocr.txt; rm -f lp-*.png lp-*.txt; fi
+          rm -f ../material/pg-*.png
       - name: Devolver ao rascunho privado
         run: |
-          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=contagem_edital_$RODADA.zip" -H 'Content-Type: application/zip' --input contagem_edital_$RODADA.zip -q '.id,.size'
+          cd out && zip -qr ../contagem_fontes_$RODADA.zip . && cd ..
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=contagem_fontes_$RODADA.zip" -H 'Content-Type: application/zip' --input contagem_fontes_$RODADA.zip -q '.id,.size'
