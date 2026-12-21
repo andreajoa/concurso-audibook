@@ -25,7 +25,7 @@ module.exports = async (req, res) => {
     if (!session.metadata?.access_email_sent && purchase.email) {
       const accessUrl=linkDeAcesso(baseUrl(req),session.id,purchase.email);
       try {
-        await sendAccessEmail({to:purchase.email,productName:product.name,accessUrl,idempotencyKey:`purchase-access-${session.id}`});
+        await sendAccessEmail({to:purchase.email,productName:product.name,amountPaid:session.amount_total,currency:session.currency,accessUrl,idempotencyKey:`purchase-access-${session.id}`});
         await updateSessionMetadata(session.id,{access_email_sent:`status-${Date.now()}`});
       } catch (error) {
         console.error('access_email_status',error);

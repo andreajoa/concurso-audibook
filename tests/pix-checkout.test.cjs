@@ -22,8 +22,10 @@ test('card only when STRIPE_PIX_ENABLED=false', async () => {
 
 test('Pix, Card and Wallets join via dedicated Trilha PMC with Trilha branding', async () => {
   delete process.env.STRIPE_PIX_ENABLED;
-  await createCheckout(req, 'redacao-nivel-fundamental-2026', { embedded: true, name: 'Maria Silva' });
+  await createCheckout(req, 'redacao-nivel-fundamental-2026', { embedded: true, name: 'Maria Silva', email:'cliente@example.invalid' });
   const params = sent.at(-1);
+  assert.equal(params.customer_email, 'cliente@example.invalid');
+  assert.equal(params['payment_intent_data[receipt_email]'], undefined);
   assert.equal(params.payment_method_configuration, 'pmc_1Uk9axG3HxcyUpFW98sKQAsb');
   assert.equal(params['payment_method_options[pix][expires_after_seconds]'], String(24 * 60 * 60 - 60));
   assert.equal(params['payment_method_options[card][setup_future_usage]'], undefined, 'pagamento único não deve pedir autorização de cobranças futuras');

@@ -124,7 +124,7 @@ module.exports = async (req,res) => {
         const accessUrl=linkDeAcesso(baseUrl(req),session.id,email);
         const extras=String(session.metadata?.bump_slugs||'').split(',').map(x=>x.trim()).filter(x=>x&&x!==slug);
         const nomes=[product.name,...(product.includes||[]).map(x=>getProduct(x)?.name).filter(Boolean),...extras.map(x=>getProduct(x)?.name).filter(Boolean)].join(' + ');
-        await sendAccessEmail({to:email,productName:nomes,accessUrl,idempotencyKey:`purchase-access-${session.id}`});
+        await sendAccessEmail({to:email,productName:nomes,amountPaid:session.amount_total,currency:session.currency,accessUrl,idempotencyKey:`purchase-access-${session.id}`});
         await updateSessionMetadata(session.id,{access_email_sent:event.id});
       }
       return res.status(200).json({received:true,paid:true});

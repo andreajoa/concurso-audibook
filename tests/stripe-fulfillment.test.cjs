@@ -10,7 +10,7 @@ test('signed paid events use the same email key as return-page fulfillment; unpa
   const originals=paths.map(path=>{require(path);return require.cache[require.resolve(path)].exports;});
   const sent=[];
   let stripeReads=0;
-  const session={id:'cs_test_fulfillment',payment_status:'paid',amount_total:2499,
+  const session={id:'cs_test_fulfillment',payment_status:'paid',amount_total:2499,currency:'brl',
     metadata:{site_id:'concurso_audiobook',project_id:'concurso_audiobook',product_slug:'sme-sp-peif-pre-edital-2026'}};
   require.cache[require.resolve(paths[0])].exports={
     baseUrl:()=> 'https://test.invalid',retrieveCheckoutSession:async()=>{stripeReads++;return session;},
@@ -34,6 +34,7 @@ test('signed paid events use the same email key as return-page fulfillment; unpa
   try{
     assert.equal((await dispatch('checkout.session.completed')).code,200);
     assert.equal((await dispatch('checkout.session.async_payment_succeeded')).code,200);
+    assert.ok(sent.every(m=>m.amountPaid===2499 && m.currency==='brl'));
     assert.deepEqual(sent.map(m=>m.idempotencyKey),['purchase-access-cs_test_fulfillment','purchase-access-cs_test_fulfillment']);
     // Com segredo no ambiente (build de produção) o link leva o token da trava (lib/acesso-email).
     assert.ok(sent.every(m=>/^https:\/\/test\.invalid\/acesso\?session_id=cs_test_fulfillment(&t=[A-Za-z0-9_-]{32})?$/.test(m.accessUrl)));
