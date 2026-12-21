@@ -1,3 +1,4 @@
+const { saveSession, readSession, clearSession } = require('../lib/dashboard-session');
 const { request, baseUrl } = require('../lib/stripe');
 const { rpc } = require('../lib/crm-rpc');
 const { commercialData } = require('../lib/dashboard-data');
@@ -10,7 +11,16 @@ const metricas = require('../lib/metricas');
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'private, no-store, max-age=0');
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return res.status(405).json({error:'Método não permitido.'}); }
-  const key=String(req.headers['x-dashboard-key']||'');
+  const session = req.headers['x-dashboard-session'] === '1';
+  if (session && req.headers['sec-fetch-site'] && req.headers['sec-fetch-site'] !== 'same-origin') {
+    return res.status(403).json({ error: 'Origem inválida.' });
+  }
+  if (session && req.body?.action === 'logout') {
+    clearSession(res);
+    return res.status(200).json({ ok: true });
+  }
+  const supplied = String(req.headers['x-dashboard-key'] || '');
+  const key = supplied || (session ? readSession(req) : '');
   if(key.length<20||key.length>256)return res.status(401).json({error:'Acesso negado.'});
 
   if (req.body?.action === 'send_coupon_email') {
@@ -44,6 +54,10 @@ module.exports = async (req, res) => {
   let activity;
   try { activity=await rpc('crm_dashboard_activity',{p_admin_key:key,p_days:days}); }
   catch { return res.status(401).json({error:'Não foi possível validar o acesso. Confira a credencial e tente novamente.'}); }
+  if (session && supplied) {
+    try { saveSession(res, key, req.body?.remember === true); }
+    catch { return res.status(503).json({ error: 'Não foi possível iniciar a sessão. Tente novamente.' }); }
+  }
   // As datas de prova vêm do catálogo, não do processador de pagamento:
   // o aviso de desativar a apostila precisa aparecer mesmo com a Stripe fora do ar.
   const exams=examWatch(catalog);

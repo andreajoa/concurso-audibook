@@ -1,7 +1,7 @@
 (()=>{
   const $=s=>document.querySelector(s),gate=$('#gate'),dash=$('#dashboard'),input=$('#access');
-  let key='',commerce=null,busy=false;
-  try{key=sessionStorage.getItem('concurso_dashboard_key')||'';}catch{}
+  let commerce=null,busy=false,leaving=false;
+  const headers={'Content-Type':'application/json','x-dashboard-session':'1'};
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const number=v=>v==null?'—':new Intl.NumberFormat('pt-BR').format(Number(v));
   const money=(v,c='BRL')=>v==null?'—':new Intl.NumberFormat('pt-BR',{style:'currency',currency:c.toUpperCase()}).format(Number(v)/100);
@@ -29,7 +29,7 @@
     const email=btn.dataset.email,slug=btn.dataset.slug,name=btn.dataset.name;
     btn.disabled=true;btn.textContent='Enviando…';
     try{
-      const r=await fetch('/api/dashboard',{method:'POST',headers:{'Content-Type':'application/json','x-dashboard-key':key},body:JSON.stringify({action:'send_coupon_email',email,slug,name,coupon:'TRILHA10'})});
+      const r=await fetch('/api/dashboard',{method:'POST',headers,body:JSON.stringify({action:'send_coupon_email',email,slug,name,coupon:'TRILHA10'})});
       const d=await r.json().catch(()=>({}));
       if(!r.ok||!d.ok)throw new Error(d.error||'Falha ao enviar.');
       sentCoupons.add(`${email}|${slug}`);
@@ -69,13 +69,84 @@
     $('#subscriber-rows').innerHTML=a.subscribers.length?a.subscribers.map(r=>`<tr><td><b>${esc(r.email)}</b></td><td>${date(r.created_at)}</td><td>${r.source==='storefront'?'Loja Trilha Aprova':esc(r.source)}</td></tr>`).join(''):`<tr><td colspan="3">${empty('As inscrições autorizadas aparecerão aqui.')}</td></tr>`;
     $('#updated').textContent=`Atualizado em ${date(a.generated_at)}`;
   }
-  function logout(){key='';input.value='';commerce=null;try{sessionStorage.removeItem('concurso_dashboard_key');}catch{}dash.hidden=true;gate.hidden=false;$('#logout').hidden=true;for(const id of ['buyers','subscriber-rows','kpis','exam-list'])$('#'+id).innerHTML='';$('#exam-alert').hidden=true;}
-  async function load(){if(busy||!key)return;busy=true;$('#refresh').disabled=true;$('#login-button').disabled=true;$('#gate-error').textContent='';dash.setAttribute('aria-busy','true');
-    try{const r=await fetch('/api/dashboard',{method:'POST',headers:{'Content-Type':'application/json','x-dashboard-key':key},body:JSON.stringify({days:Number($('#period').value)}),signal:AbortSignal.timeout(65000)});const data=await r.json();if(!r.ok){if(r.status===401)logout();throw new Error(data.error||'Não foi possível atualizar.');}render(data);gate.hidden=true;dash.hidden=false;$('#logout').hidden=false;try{sessionStorage.setItem('concurso_dashboard_key',key);}catch{}input.value='';}
-    catch(error){const message=error.name==='TimeoutError'?'A consulta demorou mais que o esperado. Tente atualizar novamente.':error.message;if(!gate.hidden)$('#gate-error').textContent=message;else{$('#data-warning').hidden=false;$('#data-warning').textContent=`${message} Os dados exibidos são da última atualização concluída.`;}}
-    finally{busy=false;$('#refresh').disabled=false;$('#login-button').disabled=false;dash.removeAttribute('aria-busy');}}
-  $('#gate-form').onsubmit=e=>{e.preventDefault();key=input.value.trim();load();};$('#logout').onclick=logout;$('#refresh').onclick=load;$('#period').onchange=load;$('#buyer-search').oninput=buyers;
+  function showLogin(){
+    commerce=null;
+    input.value='';
+    dash.hidden=true;
+    gate.hidden=false;
+    $('#logout').hidden=true;
+    $('#checking').hidden=true;
+    for(const id of ['buyers','subscriber-rows','kpis','exam-list'])$('#'+id).replaceChildren();
+    $('#exam-alert').hidden=true;
+  }
+  async function logout(){
+    if(leaving)return;
+    leaving=true;
+    $('#logout').disabled=true;
+    try{
+      const r=await fetch('/api/dashboard',{method:'POST',headers,body:JSON.stringify({action:'logout'}),signal:AbortSignal.timeout(15000)});
+      if(!r.ok)throw new Error();
+      location.reload();
+    }catch{
+      leaving=false;
+      $('#logout').disabled=false;
+      $('#data-warning').hidden=false;
+      $('#data-warning').textContent='Não foi possível encerrar a sessão. Confira sua conexão e clique em Sair novamente.';
+    }
+  }
+  async function load(key=''){
+    if(busy||leaving)return;
+    busy=true;
+    $('#refresh').disabled=true;
+    $('#login-button').disabled=true;
+    $('#gate-error').textContent='';
+    dash.setAttribute('aria-busy','true');
+    try{
+      const r=await fetch('/api/dashboard',{
+        method:'POST',headers:key?{...headers,'x-dashboard-key':key}:headers,
+        body:JSON.stringify({days:Number($('#period').value),remember:$('#remember').checked}),
+        signal:AbortSignal.timeout(65000)
+      });
+      const data=await r.json();
+      if(leaving)return;
+      if(r.status===401){
+        showLogin();
+        if(key)$('#gate-error').textContent=data.error||'Confira a senha e tente novamente.';
+        return;
+      }
+      if(!r.ok)throw new Error(data.error||'Não foi possível atualizar.');
+      render(data);
+      $('#checking').hidden=true;
+      gate.hidden=true;
+      dash.hidden=false;
+      $('#logout').hidden=false;
+      input.value='';
+    }catch(error){
+      const message=error.name==='TimeoutError'?'A consulta demorou mais que o esperado. Tente atualizar novamente.':error.message;
+      if(dash.hidden){showLogin();$('#gate-error').textContent=message;}
+      else{$('#data-warning').hidden=false;$('#data-warning').textContent=message+' Os dados exibidos são da última atualização concluída.';}
+    }finally{
+      busy=false;
+      $('#refresh').disabled=false;
+      $('#login-button').disabled=false;
+      dash.removeAttribute('aria-busy');
+    }
+  }
+  $('#gate-form').onsubmit=e=>{e.preventDefault();load(input.value.trim());};
+  $('#logout').onclick=logout;
+  $('#refresh').onclick=()=>load();
+  $('#period').onchange=()=>load();
+  $('#buyer-search').oninput=buyers;
   $('#toggle-password').onclick=()=>{const show=input.type==='password';input.type=show?'text':'password';$('#toggle-password').textContent=show?'Ocultar':'Mostrar';$('#toggle-password').setAttribute('aria-label',show?'Ocultar senha':'Mostrar senha');};
   document.querySelectorAll('.sidebar nav a').forEach(a=>a.onclick=()=>{document.querySelectorAll('.sidebar nav a').forEach(n=>n.classList.toggle('selected',n===a));});
-  setInterval(()=>{if(!dash.hidden&&!document.hidden)load();},300000);if(key)load();
+  setInterval(()=>{if(!dash.hidden&&!document.hidden)load();},300000);
+  // Migra uma aba já autenticada uma única vez.
+  let previous='';
+  try{
+    previous=sessionStorage.getItem('concurso_dashboard_key')||'';
+    sessionStorage.removeItem('concurso_dashboard_key');
+  }catch{}
+  load(previous);
+  previous='';
+  window.addEventListener('pageshow',event=>{if(event.persisted)location.reload();});
 })();
