@@ -7,7 +7,7 @@ permissions:
   contents: write
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RODADA: 3
+  RODADA: 4
 jobs:
   fontes:
     runs-on: ubuntu-latest
@@ -21,12 +21,8 @@ jobs:
           UA="Mozilla/5.0"
           for p in "427843 lei_2160_1990_estatuto" "787849 lc_105_2011_pccv" "566673 lc_110_2011"; do set -- $p
             curl -sSL -A "$UA" "https://legislacao.contagem.mg.gov.br/legislacao/view/$1" -o "$2.html"; wc -c "$2.html"; done
-          S="http://sapl.contagem.mg.leg.br/media/sapl/public/normajuridica"
-          curl -sSL -A "$UA" "$S/1990/4259/4259_texto_integral.pdf" -o lom.pdf
-          curl -sSL -A "$UA" "$S/2024/4213/4213_texto_integral.pdf" -o elom_44_2024.pdf
-          curl -sSL -A "$UA" "$S/2022/2839/2839_texto_integral.pdf" -o elom_43_2022.pdf
-          curl -sSL -A "$UA" "$S/2019/2406/2406_texto_integral.pdf" -o elom_42_2019.pdf
-          curl -sSL -A "$UA" "$S/2018/670/670_texto_integral.pdf" -o elom_40_2018.pdf
+          # SAPL da Câmara não aceita conexão de fora do Brasil: PDFs oficiais baixados pelo Mac e guardados no rascunho privado
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/916213487 > lom.zip && unzip -q lom.zip && rm lom.zip
           for f in *.pdf; do pdfinfo "$f" | grep -E "Pages|ModDate"; pdftotext -layout "$f" "${f%.pdf}.txt"; echo "$f $(wc -w < ${f%.pdf}.txt) palavras"; done
       - name: OCR do Material de Estudo da banca (PDF em imagem)
         run: |
