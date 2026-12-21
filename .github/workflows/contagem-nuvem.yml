@@ -10,9 +10,9 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 916525877
-  SRC_SIZE: 6793277
-  RODADA: 5
+  SRC_ASSET: 916547813
+  SRC_SIZE: 6793478
+  RODADA: 6
   PASTA: "Prefeitura de Contagem Assistente Administrativo 2027"
 jobs:
   montar:
