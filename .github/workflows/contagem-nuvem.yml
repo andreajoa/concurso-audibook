@@ -7,25 +7,31 @@ permissions:
   contents: write
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RODADA: 1
+  RODADA: 2
 jobs:
   edital:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Baixar edital e anexos (cópias públicas do PDF do IBGP) e extrair texto
+      - name: Baixar edital oficial (IBGP, consolidado até a Retificação nº 04) e extrair texto
         run: |
-          sudo apt-get -qq update && sudo apt-get -qq install -y poppler-utils >/dev/null
+          sudo apt-get -qq update && sudo apt-get -qq install -y poppler-utils jq >/dev/null
           mkdir out && cd out
-          UA="Mozilla/5.0"
-          curl -sSL -A "$UA" -o edital.pdf "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/08/edital-01-2026-da-prefeitura-de-contagem-mg.pdf"
-          curl -sSL -A "$UA" -o anexos.pdf "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/08/anexos-edital-01-2026-da-prefeitura-de-contagem-mg.pdf"
-          curl -sSL -A "$UA" -o mesclado.pdf "https://cdn.direcaoconcursos.com.br/uploads/2026/08/00-EDITAL-01-2026-CONCURSO-CONTAGEM_-mesclado.pdf"
-          for f in *.pdf; do pdfinfo "$f" | grep -E "Pages|Title|CreationDate|ModDate"; pdftotext -layout "$f" "${f%.pdf}.txt"; wc -l "${f%.pdf}.txt"; sha256sum "$f"; done
-          # fonte oficial: página do concurso no IBGP (lista de documentos via DWR)
-          curl -sSL -A "$UA" "https://novo.ibgpconcursos.com.br/concurso.jsp?cod=739" -o ibgp_concurso.html || true
-          for s in $(grep -oE 'src="[^"]*(dwr|js)[^"]*"' ibgp_concurso.html | cut -d'"' -f2 | head -20); do echo "script: $s"; done
-          zip -q ../contagem_edital_$RODADA.zip *.txt *.pdf ibgp_concurso.html
+          B="https://novo.ibgpconcursos.com.br/rest/concurso"
+          curl -sSL -A "Mozilla/5.0" "$B/editais/739" -o editais.json
+          curl -sSL -A "Mozilla/5.0" "$B/comunicados/739" -o comunicados.json
+          i=0
+          for k in editais comunicados; do
+            jq -r '.[]|[.id,.nomeReal]|@tsv' $k.json | while IFS=$'\t' read id nome; do
+              i=$((i+1)); f=$(printf "%s_%02d.pdf" $k $i)
+              enc=$(jq -rn --arg v "$nome" '$v|@uri')
+              curl -sSL -A "Mozilla/5.0" -o "$f" "https://arquivos1.ibgpconcursos.com.br/site/anexos/739/$enc" || true
+              file "$f" | grep -q PDF || curl -sSL -A "Mozilla/5.0" -o "$f" "$B/download/edital/$id/?file=site/anexos/739/$enc" || true
+              echo "$f <- $nome"; file "$f" | cut -c1-80
+              pdftotext -layout "$f" "${f%.pdf}.txt" 2>/dev/null && wc -l "${f%.pdf}.txt"
+            done
+          done
+          zip -q ../contagem_edital_$RODADA.zip *.txt *.pdf *.json
       - name: Devolver ao rascunho privado
         run: |
           gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=contagem_edital_$RODADA.zip" -H 'Content-Type: application/zip' --input contagem_edital_$RODADA.zip -q '.id,.size'
