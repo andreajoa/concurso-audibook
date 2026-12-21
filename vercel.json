@@ -76,10 +76,6 @@
       "source": "/(.*)\\.md",
       "headers": [
         {
-          "key": "X-Robots-Tag",
-          "value": "noindex, follow"
-        },
-        {
           "key": "Content-Type",
           "value": "text/markdown; charset=utf-8"
         },
@@ -160,6 +156,15 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.md",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
         }
       ]
     }
