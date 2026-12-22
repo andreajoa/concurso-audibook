@@ -1,0 +1,43 @@
+name: Varredura 22/12 - regra antiga de acumulação nos PDFs à venda
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/varre.yml']
+permissions:
+  contents: read
+jobs:
+  varre:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: { parte: [0, 1, 2, 3, 4, 5, 6, 7] }
+    env:
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      PARTE: ${{ matrix.parte }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - run: |
+          python -u - <<'PY'
+          import os, re, fitz, boto3
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          ks = []
+          for pg in s3.get_paginator('list_objects_v2').paginate(Bucket='apostila'):
+              for o in pg.get('Contents', []):
+                  if re.fullmatch(r'[^/]+/docs/apostila-[^/]+\.pdf', o['Key']): ks.append(o['Key'])
+          ks = sorted(ks)[int(os.environ['PARTE'])::8]
+          P = {'ACUM': r'professor\s*(?:com|e|\+)\s*(?:um\s*)?(?:outro|cargo)?,?\s*(?:de\s+)?técnico ou científico',
+               'CINCO': r'(?:cinco|5)\s+(?:formas|tipos|espécies) de violência(?: doméstica| contra a mulher| previst)',
+               'NATU': r'professor\s*(?:com|e|\+)\s*(?:um\s*)?(?:outro|cargo)?,?\s*de qualquer natureza'}
+          for k in ks:
+              s3.download_file('apostila', k, 'x.pdf'); d = fitz.open('x.pdf')
+              t = ''; ini = []
+              for p in d: ini.append(len(t)); t += re.sub(r'\s+', ' ', p.get_text()) + ' '
+              import bisect
+              print('PDF', k.split('/')[0], len(d), {n: len(re.findall(r, t, re.I)) for n, r in P.items()}, flush=True)
+              for n in ('ACUM', 'CINCO'):
+                  for m in re.finditer(P[n], t, re.I): print('  ACHOU', n, 'p', bisect.bisect(ini, m.start()), '|', t[max(0, m.start()-260):m.end()+130], flush=True)
+          PY
