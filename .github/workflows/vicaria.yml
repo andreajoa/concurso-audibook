@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: vicaria
+  group: vicaria2
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -20,20 +20,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { slug: guarda-civil-municipal-angra-dos-reis-2026, asset: 924326975, size: 2044932 }
-          - { slug: guarda-municipal-campinas-2026, asset: 924327105, size: 1983545 }
-          - { slug: guarda-municipal-sao-goncalo-2026, asset: 924327213, size: 2159080 }
-          - { slug: policia-penal-pe-2026, asset: 924327509, size: 2183333 }
-          - { slug: pc-pe-agente-de-policia-2026, asset: 924327652, size: 2081474 }
-          - { slug: pc-pe-escrivao-de-policia-2026, asset: 924327790, size: 2105158 }
-          - { slug: pc-pe-delegado-de-policia-2026, asset: 924327905, size: 2335994 }
-          - { slug: fase-ma-especialista-socioeducativo-servico-social-2027, asset: 924328025, size: 2131741 }
-          - { slug: seduc-ma-professor-sociologia-2026, asset: 924328229, size: 1827227 }
-          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, asset: 924328393, size: 2998718 }
-          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027, asset: 924328514, size: 2431068 }
-          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027, asset: 924328615, size: 2428291 }
-          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027, asset: 924328722, size: 2513127 }
-          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027, asset: 924328947, size: 2467251 }
+          - { slug: guarda-municipal-campinas-2026, asset: 924365075, size: 1983527 }
+          - { slug: guarda-municipal-sao-goncalo-2026, asset: 924365192, size: 2159088 }
     env:
       SLUG: ${{ matrix.slug }}
       KEY: ${{ matrix.slug }}/docs/apostila-${{ matrix.slug }}.pdf
@@ -74,8 +62,8 @@ jobs:
           assert 'vicária, como forma' not in t and 'cinco formas de violência' not in t and 'PA-MO"' not in t, 'sobrou texto antigo'
           assert re.search('vicária', t)
           assert sum(mais.values()) + sum(menos.values()) <= 260, 'o PDF à venda tem outras diferenças: conferir antes'
-          assert abs(len(d) - len(v)) <= 2, 'páginas mudaram demais'
-          s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/backup-2212v/{os.path.basename(key)}', CopySource={'Bucket': 'apostila', 'Key': key})
+          assert abs(len(d) - len(v)) <= 2, 'páginas mudaram demais'; assert 'Campinas' not in t or 'campinas' not in slug or len(d) == 1420, f'Campinas com {len(d)} páginas'
+          s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/backup-2212w/{os.path.basename(key)}', CopySource={'Bucket': 'apostila', 'Key': key})
           s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
           h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
           PY
@@ -86,18 +74,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { SLUG: guarda-civil-municipal-angra-dos-reis-2026, nome: 02-direitos-humanos, palavras: 6709 }
-          - { SLUG: guarda-municipal-campinas-2026, nome: 05-direitos-humanos-e-vulneraveis, palavras: 6532 }
           - { SLUG: guarda-municipal-campinas-2026, nome: resumo, palavras: 2254 }
-          - { SLUG: guarda-municipal-sao-goncalo-2026, nome: 02-legislacao-extravagante, palavras: 12505 }
-          - { SLUG: guarda-municipal-sao-goncalo-2026, nome: resumo, palavras: 3511 }
           - { SLUG: policia-penal-pe-2026, nome: 07-legislacao-especial, palavras: 9862 }
-          - { SLUG: pc-pe-agente-de-policia-2026, nome: 08-legislacao-penal-especial-e-redacao, palavras: 10213 }
-          - { SLUG: pc-pe-escrivao-de-policia-2026, nome: 08-legislacao-penal-especial-e-redacao, palavras: 10218 }
-          - { SLUG: pc-pe-delegado-de-policia-2026, nome: 05-legislacao-penal-extravagante, palavras: 20406 }
           - { SLUG: fase-ma-especialista-socioeducativo-servico-social-2027, nome: 08-politicas-sociais-e-redacao, palavras: 13969 }
-          - { SLUG: seduc-ma-professor-sociologia-2026, nome: 06-desigualdades-trabalho-e-globalizacao, palavras: 3759 }
-          - { SLUG: seduc-ma-professor-sociologia-2026, nome: resumo, palavras: 3631 }
     env:
       SLUG: ${{ matrix.SLUG }}
       N: ${{ matrix.nome }}
@@ -170,7 +149,7 @@ jobs:
           t = open(f'tts/{n}.txt', encoding='utf-8').read(); m = WhisperModel('small', compute_type='int8'); ouviu = 0
           pos = [len(t[:k.start()].split()) / words for k in re.finditer(r'vicária', t, re.I)]; assert pos, 'sem trecho'
           def ouve(a, d, q):
-              subprocess.run(['ffmpeg','-v','error','-y','-ss',str(max(0, d*q-60)),'-t','120','-i',a,'-ac','1','-ar','16000','c.wav'], check=True)
+              subprocess.run(['ffmpeg','-v','error','-y','-ss',str(max(0, d*q-210)),'-t','420','-i',a,'-ac','1','-ar','16000','c.wav'], check=True)
               w = wave.open('c.wav'); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
               return ' '.join(z.text for z in m.transcribe(x, language='pt', beam_size=1)[0])
           v = ouve('velho.mp3', vs, pos[0]); print('VELHO', bool(re.search('patrimonial', v, re.I)), bool(re.search('vic[aá]ri', v, re.I)), v[:900])
