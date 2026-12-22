@@ -322,7 +322,7 @@ SPEC = {
    simulados=['2 simulados de 100 questões (A, B, C, D)', '40 Língua Portuguesa + 60 Conhecimentos Especializados', 'gabarito comentado questão a questão'],
    terceiro=('CONTAS E REVISÃO', ['Contas resolvidas à mão (sem calculadora)', 'Revisão rápida de cada módulo', 'Média final (LP + 2 × CE) ÷ 3 e plano de estudo'])),
  'prefeitura-contagem-assistente-administrativo-2027': dict(sim_t1='SIMULADOS', sigla='CONTAGEM', cobre='PREFEITURA DE CONTAGEM-MG • 2027', ed='EDITAL Nº 01/2026 • IBGP • CARGO 301', lomb=['CONTAGEM', 'ASSISTENTE', 'ADMINISTRATIVO'],
-   completa=('ASSISTENTE', 'ADMINISTRATIVO', ['150 vagas • 1.891 questões de 4 alternativas comentadas', 'Português • Raciocínio Lógico • Informática • Contagem', 'Lei 14.133 • Arquivo • Redação oficial • LAI e LGPD']),
+   completa=('ASSISTENTE', 'ADMINISTRATIVO', ['150 vagas • 1.904 questões de 4 alternativas comentadas', 'Português • Raciocínio Lógico • Informática • Contagem', 'Lei 14.133 • Arquivo • Redação oficial • LAI e LGPD']),
    simulados=['2 simulados de 45 questões (A, B, C, D)', 'pesos da prova: Português e RL 2 • Específicos 3', 'gabarito comentado questão a questão'],
    terceiro=('LEI SECA DE CONTAGEM', ['Lei Orgânica do Município', 'Estatuto (Lei 2.160/1990) e PCCV (LC 105/2011)', 'CF arts. 37 a 41 • Leis 14.133, LAI e LGPD'])),
  'confef-assistente-administrativo-2027': dict(sim_t1='SIMULADOS', sigla='CONFEF', cobre='CONSELHO FEDERAL DE EDUCAÇÃO FÍSICA', ed='EDITAL Nº 1/2026 • INSTITUTO QUADRIX', lomb=['CONFEF', 'ASSISTENTE', 'ADMINISTRATIVO'],
