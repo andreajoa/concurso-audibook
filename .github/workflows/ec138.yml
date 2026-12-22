@@ -1,0 +1,202 @@
+name: Correção 22/12 - acumulação de cargos (EC 138/2025) - 22 PDFs e 22 faixas na nuvem
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/ec138.yml']
+permissions:
+  contents: write
+concurrency:
+  group: ec138
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { slug: camara-dos-deputados-analista-legislativo-arquivologia-2027, asset: 924383020, size: 2143112 }
+          - { slug: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, asset: 924383022, size: 2129508 }
+          - { slug: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, asset: 924383054, size: 2300834 }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, asset: 924382988, size: 2077521 }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, asset: 924383021, size: 2080488 }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, asset: 924383150, size: 2050316 }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, asset: 924383186, size: 2056036 }
+          - { slug: camara-dos-deputados-analista-legislativo-jornalismo-2027, asset: 924383210, size: 2273537 }
+          - { slug: camara-dos-deputados-analista-legislativo-museologo-2027, asset: 924383221, size: 2116437 }
+          - { slug: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, asset: 924383239, size: 2174985 }
+          - { slug: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, asset: 924383276, size: 2305354 }
+          - { slug: cofen-advogado-2027, asset: 924383310, size: 2204523 }
+          - { slug: cofen-analista-tecnico-2027, asset: 924383336, size: 1995361 }
+          - { slug: detran-ma-analista-de-transito-2027, asset: 924383375, size: 2208587 }
+          - { slug: detran-ma-assistente-de-transito-2027, asset: 924383380, size: 2054476 }
+          - { slug: iprev-ma-tecnico-previdenciario-2027, asset: 924383446, size: 2295477 }
+          - { slug: seplan-ma-analista-financas-controle-2027, asset: 924383449, size: 2177424 }
+          - { slug: stc-ma-auditor-area-geral-2027, asset: 924383515, size: 2198690 }
+          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, asset: 924383540, size: 2998728 }
+          - { slug: fase-ma-especialista-socioeducativo-direito-2027, asset: 924383558, size: 2452005 }
+          - { slug: pc-pe-delegado-de-policia-2026, asset: 924383566, size: 2336001 }
+          - { slug: santa-luzia-mg-professor-peb-ii-2027, asset: 924383593, size: 1837223 }
+    env:
+      SLUG: ${{ matrix.slug }}
+      KEY: ${{ matrix.slug }}/docs/apostila-${{ matrix.slug }}.pdf
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || python - <<'PY'
+          import fitz
+          d = fitz.open('apostila.pdf'); v = [i + 1 for i, p in enumerate(d) if len(p.get_text().split()) < 40]
+          print('só a última página curta é aceita:', v, len(d)); assert v == [len(d)]
+          PY
+      - name: Comparar com o PDF à venda, guardar a volta e enviar
+        run: |
+          python - <<'PY'
+          import os, re, fitz, collections, boto3
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key, slug = os.environ['KEY'], os.environ['SLUG']
+          s3.download_file('apostila', key, 'live.pdf')
+          d, v = fitz.open('v1/apostila.pdf'), fitz.open('live.pdf')
+          def W(x):
+              c = collections.Counter()
+              for p in x:
+                  for l in p.get_text().splitlines():
+                      if l.startswith('T R I L H A') or re.fullmatch(r'\s*\d+\s*', l): continue
+                      c.update(l.split())
+              return c
+          a, b = W(v), W(d); mais, menos = b - a, a - b
+          print(f'PAGINAS novo {len(d)} | à venda {len(v)} | PALAVRAS {sum(b.values())} x {sum(a.values())}', flush=True)
+          print('ENTROU', dict(mais.most_common(70)), flush=True); print('SAIU', dict(menos.most_common(70)), flush=True)
+          t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
+          tv = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in v)); V = r'rofessor (?:com |\+ )(?:outro )?técnico ou científico'; cv, cn = len(re.findall(V, tv)), len(re.findall(V, t)); print('REGRA_ANTIGA à venda', cv, 'novo (só lei local)', cn)
+          assert cn < cv and re.search(r'qualquer natureza \(EC nº 138/2025\)', t), 'correção não entrou'
+          assert sum(mais.values()) + sum(menos.values()) <= 60, 'o PDF à venda tem outras diferenças: conferir antes'
+          assert abs(len(d) - len(v)) <= 0, 'páginas mudaram demais'
+          s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/backup-2212e/{os.path.basename(key)}', CopySource={'Bucket': 'apostila', 'Key': key})
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16816 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16794 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16824 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16789 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16815 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16832 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16837 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-jornalismo-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16764 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16837 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16940 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16776 }
+          - { SLUG: cofen-advogado-2027, nome: 05-direito-administrativo-e-licitacoes, palavras: 7683 }
+          - { SLUG: cofen-analista-tecnico-2027, nome: 04-direitos-humanos-e-administrativo, palavras: 3929 }
+          - { SLUG: detran-ma-analista-de-transito-2027, nome: 03-direito-constitucional-e-administrativo, palavras: 9357 }
+          - { SLUG: detran-ma-assistente-de-transito-2027, nome: 03-direito-constitucional-administrativo-e-lgpd, palavras: 9137 }
+          - { SLUG: iprev-ma-tecnico-previdenciario-2027, nome: 04-direito-administrativo, palavras: 11347 }
+          - { SLUG: seplan-ma-analista-financas-controle-2027, nome: 07-direito-administrativo-e-politicas-publicas, palavras: 15370 }
+          - { SLUG: stc-ma-auditor-area-geral-2027, nome: 04-auditoria-governamental-e-administracao, palavras: 7728 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, nome: 04-constitucional-e-administrativo, palavras: 29816 }
+          - { SLUG: fase-ma-especialista-socioeducativo-direito-2027, nome: 06-direito-constitucional, palavras: 19034 }
+          - { SLUG: pc-pe-delegado-de-policia-2026, nome: 02-direito-administrativo-e-legislacao-de-pernambuco, palavras: 22561 }
+          - { SLUG: santa-luzia-mg-professor-peb-ii-2027, nome: 03-constituicao-e-legislacao-de-santa-luzia, palavras: 13244 }
+    env:
+      SLUG: ${{ matrix.SLUG }}
+      N: ${{ matrix.nome }}
+      PALAVRAS: ${{ matrix.palavras }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3 faster-whisper
+      - name: Voz aprovada e roteiro
+        run: |
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx "$B/pt_BR-faber-medium.onnx"
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
+          python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
+          sha256sum v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/924382821 > t1.zip
+          test "$(stat -c%s t1.zip)" -eq 769942 && unzip -q t1.zip
+          cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+          python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None
+          for txt, pausa in partes:
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+          w.close()
+          PY
+          for f in b/*.txt; do i=$(basename $f .txt); timeout 900 python s.py $f b/$i.wav || { echo "FALHOU $i: $(head -c 400 $f)"; exit 1; }; done
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          import re, wave, numpy as np
+          from faster_whisper import WhisperModel
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'velho.mp3'); vs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1','velho.mp3'], text=True))
+          print('DURACAO velho', round(vs), 'novo', round(secs)); assert 0.62 < secs / vs < 1.35, 'roteiro local nao bate com o audio no ar'
+          t = open(f'tts/{n}.txt', encoding='utf-8').read(); m = WhisperModel('small', compute_type='int8'); ouviu = 0
+          pos = [len(t[:k.start()].split()) / words for k in re.finditer(r'qualquer natureza, regra da emenda', t)]; assert pos, 'sem trecho'
+          def ouve(a, d, q):
+              subprocess.run(['ffmpeg','-v','error','-y','-ss',str(max(0, d*q-210)),'-t','420','-i',a,'-ac','1','-ar','16000','c.wav'], check=True)
+              w = wave.open('c.wav'); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+              return ' '.join(z.text for z in m.transcribe(x, language='pt', beam_size=1)[0])
+          v = ouve('velho.mp3', vs, pos[0]); print('VELHO', bool(re.search('compatibilidade de hor', v, re.I)), v[:300])
+          for q in sorted({pos[0], pos[-1]}):
+              r = ouve(f'{n}.mp3', secs, q); k = re.search(r'qualquer nature', r, re.I)
+              ouviu += bool(k); print('ESCUTA', bool(k), r[max(0, k.start()-200):k.end()+160] if k else r[:900])
+          assert ouviu, 'nenhum trecho corrigido ouvido'
+          s3.copy_object(Bucket='apostila', Key=key.replace('/audio/', '/audio/_antes_20261222e/'), CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
