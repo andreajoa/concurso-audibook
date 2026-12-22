@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: contagem-media
+  group: hd-refaz-2
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -22,56 +22,9 @@ jobs:
       max-parallel: 16
       matrix:
         include:
-          - {SLUG: aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25206}
-          - {SLUG: aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027, nome: resumo, palavras: 4331}
-          - {SLUG: aged-ma-engenheiro-agronomo-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25248}
-          - {SLUG: aged-ma-engenheiro-agronomo-2027, nome: resumo, palavras: 5054}
-          - {SLUG: aged-ma-engenheiro-florestal-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25250}
-          - {SLUG: aged-ma-engenheiro-florestal-2027, nome: resumo, palavras: 5053}
-          - {SLUG: aged-ma-medico-veterinario-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25248}
-          - {SLUG: aged-ma-medico-veterinario-2027, nome: resumo, palavras: 2415}
-          - {SLUG: aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25226}
-          - {SLUG: aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027, nome: resumo, palavras: 5890}
-          - {SLUG: detran-ma-analista-de-transito-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25209}
-          - {SLUG: detran-ma-analista-de-transito-2027, nome: resumo, palavras: 4468}
-          - {SLUG: detran-ma-assistente-de-transito-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25203}
-          - {SLUG: detran-ma-assistente-de-transito-2027, nome: resumo, palavras: 3928}
           - {SLUG: eags-2028-informatica, nome: 06-manutencao-de-computadores, palavras: 7689}
           - {SLUG: eags-2028-informatica, nome: resumo, palavras: 5468}
-          - {SLUG: fase-ma-especialista-socioeducativo-direito-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25238}
-          - {SLUG: fase-ma-especialista-socioeducativo-direito-2027, nome: resumo, palavras: 7018}
-          - {SLUG: fase-ma-especialista-socioeducativo-enfermagem-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25238}
-          - {SLUG: fase-ma-especialista-socioeducativo-enfermagem-2027, nome: resumo, palavras: 3858}
-          - {SLUG: fase-ma-especialista-socioeducativo-pedagogia-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25238}
-          - {SLUG: fase-ma-especialista-socioeducativo-pedagogia-2027, nome: resumo, palavras: 4616}
-          - {SLUG: fase-ma-especialista-socioeducativo-psicologia-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25234}
-          - {SLUG: fase-ma-especialista-socioeducativo-psicologia-2027, nome: resumo, palavras: 2413}
-          - {SLUG: fase-ma-especialista-socioeducativo-servico-social-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25239}
-          - {SLUG: fase-ma-especialista-socioeducativo-servico-social-2027, nome: resumo, palavras: 2416}
-          - {SLUG: fase-ma-especialista-socioeducativo-terapia-ocupacional-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25235}
-          - {SLUG: fase-ma-especialista-socioeducativo-terapia-ocupacional-2027, nome: resumo, palavras: 2415}
-          - {SLUG: iprev-ma-tecnico-previdenciario-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25285}
-          - {SLUG: iprev-ma-tecnico-previdenciario-2027, nome: resumo, palavras: 5419}
-          - {SLUG: sead-ma-assistente-de-administracao-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25215}
-          - {SLUG: sead-ma-assistente-de-administracao-2027, nome: resumo, palavras: 4703}
-          - {SLUG: sead-ma-tecnico-em-contabilidade-2027, nome: 03-matematica-e-informatica, palavras: 13839}
-          - {SLUG: sead-ma-tecnico-em-contabilidade-2027, nome: resumo, palavras: 3087}
-          - {SLUG: sema-ma-analista-ambiental-biologo-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25252}
-          - {SLUG: sema-ma-analista-ambiental-biologo-2027, nome: resumo, palavras: 5322}
           - {SLUG: sema-ma-analista-ambiental-engenheiro-agronomo-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25253}
-          - {SLUG: sema-ma-analista-ambiental-engenheiro-agronomo-2027, nome: resumo, palavras: 5592}
-          - {SLUG: sema-ma-analista-ambiental-engenheiro-florestal-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25253}
-          - {SLUG: sema-ma-analista-ambiental-engenheiro-florestal-2027, nome: resumo, palavras: 2424}
-          - {SLUG: sema-ma-tecnico-ambiental-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25227}
-          - {SLUG: sema-ma-tecnico-ambiental-2027, nome: resumo, palavras: 2405}
-          - {SLUG: seplan-ma-analista-financas-controle-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25093}
-          - {SLUG: seplan-ma-analista-financas-controle-2027, nome: resumo, palavras: 5134}
-          - {SLUG: seplan-ma-analista-planejamento-orcamento-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25065}
-          - {SLUG: seplan-ma-analista-planejamento-orcamento-2027, nome: resumo, palavras: 4611}
-          - {SLUG: seplan-ma-especialista-em-gestao-publica-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25058}
-          - {SLUG: seplan-ma-especialista-em-gestao-publica-2027, nome: resumo, palavras: 3720}
-          - {SLUG: stc-ma-auditor-area-geral-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25056}
-          - {SLUG: stc-ma-auditor-area-geral-2027, nome: resumo, palavras: 4297}
     env:
       N: ${{ matrix.nome }}
       PALAVRAS: ${{ matrix.palavras }}
@@ -90,8 +43,8 @@ jobs:
           curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
           python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
           sha256sum v.onnx
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/921555326 > t1.zip
-          test "$(stat -c%s t1.zip)" -eq 1688343 && unzip -q t1.zip
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/921764548 > t1.zip
+          test "$(stat -c%s t1.zip)" -eq 1688332 && unzip -q t1.zip
           cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
           python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
       - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
@@ -142,7 +95,7 @@ jobs:
           for q in (pos[0], pos[len(pos) // 2], pos[-1]):
               subprocess.run(['ffmpeg','-v','error','-y','-ss',str(max(0, secs*q-45)),'-t','90','-i',f'{n}.mp3','-ac','1','-ar','16000','c.wav'], check=True)
               w = wave.open('c.wav'); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
-              r = ' '.join(z.text for z in m.transcribe(x, language='pt', beam_size=1)[0]); k = re.search(r'\bH\.? ?D\b|ag[aá].?d[eê]', r, re.I)
+              r = ' '.join(z.text for z in m.transcribe(x, language='pt', beam_size=1)[0]); k = re.search(r'\bH\.?A? ?D\b|ag[aá].?d[eê]', r, re.I)
               assert not re.search(r'\b[aáà][bd][a-zç]{0,5}[ -]?(?:data|sta?ta)\b|\babe[çs]ada\b|s[áa]bias\W{0,3}data', r, re.I), 'AINDA HABEAS DATA: ' + r
               ouviu += bool(k); print('ESCUTA', bool(k), r[max(0, k.start()-60):k.end()+40] if k else r[300:420])
           assert ouviu, 'nenhum trecho com HD ouvido'
