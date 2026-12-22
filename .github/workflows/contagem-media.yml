@@ -35,8 +35,8 @@ jobs:
       - run: python -m pip install -q pymupdf boto3
       - name: Baixar pacotes (apostila + portões)
         run: |
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/921439350 > ap.zip
-          test "$(stat -c%s ap.zip)" -eq 5109565
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/921475901 > ap.zip
+          test "$(stat -c%s ap.zip)" -eq 5109637
           python -I -c "import zipfile, unicodedata as u; fx = lambda m: u.normalize('NFC', m.filename if m.flag_bits & 0x800 else m.filename.encode('cp437').decode('utf-8')); [[(setattr(m, 'filename', fx(m)), zf.extract(m, 'w')) for m in zf.infolist()] for zf in map(zipfile.ZipFile, ('ap.zip',))]"
           ls w
           ln -s "w/$PASTA/v1" v1 && test -f v1/build_cloud.py
@@ -95,7 +95,7 @@ jobs:
                             aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
           key = f'{slug}/docs/apostila-{slug}.pdf'
           if os.environ['VIVO'] == '1':
-              s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/_antes_20261222d/apostila-{slug}.pdf', CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+              s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/_antes_20261222e/apostila-{slug}.pdf', CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
           s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
           h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
           PY
@@ -107,15 +107,8 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 01-a-prova-e-o-portugues, palavras: 12256}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 02-raciocinio-logico, palavras: 5756}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 03-informatica, palavras: 10722}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 04-contagem-lei-organica-estatuto-pccv, palavras: 7566}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 05-administracao-publica-e-licitacoes, palavras: 6987}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 06-rotinas-materiais-e-documentos, palavras: 6207}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 07-atendimento-etica-e-redacao-oficial, palavras: 6134}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 08-lai-e-lgpd, palavras: 2357}
-          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: resumo, palavras: 4286}
+          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 01-a-prova-e-o-portugues, palavras: 12255}
+          - {SLUG: prefeitura-contagem-assistente-administrativo-2027, nome: 03-informatica, palavras: 10720}
     env:
       N: ${{ matrix.nome }}
       PALAVRAS: ${{ matrix.palavras }}
@@ -134,8 +127,8 @@ jobs:
           curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
           python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
           sha256sum v.onnx
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/921439481 > t1.zip
-          test "$(stat -c%s t1.zip)" -eq 150052 && unzip -q t1.zip
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/921476006 > t1.zip
+          test "$(stat -c%s t1.zip)" -eq 150049 && unzip -q t1.zip
           cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
           python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
       - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
@@ -181,7 +174,7 @@ jobs:
           slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
           s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
                             aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          s3.copy_object(Bucket='apostila', Key=key.replace('/audio/', '/audio/_antes_20261222d/'), CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.copy_object(Bucket='apostila', Key=key.replace('/audio/', '/audio/_antes_20261222e/'), CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
           s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
           h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
           PY
