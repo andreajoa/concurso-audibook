@@ -1,5 +1,5 @@
 name: Contagem 301 - capas, amostra e páginas do site na nuvem
-# 22/12/2026: revisão da Contagem 301 (1.678 págs, 1.891 questões)
+# 22/12/2026 (b): revisão da Contagem 301 (1.678 págs, 1.891 questões)
 on:
   push:
     branches: [claude/contagem-site-r20]
