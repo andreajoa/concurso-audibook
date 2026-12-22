@@ -1,0 +1,109 @@
+name: Áudios da EC 138/2025 - 2ª leva
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/ec138c.yml']
+permissions:
+  contents: write
+concurrency:
+  group: ec138c
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16816 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16815 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16832 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16837 }
+    env:
+      SLUG: ${{ matrix.SLUG }}
+      N: ${{ matrix.nome }}
+      PALAVRAS: ${{ matrix.palavras }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3 faster-whisper
+      - name: Voz aprovada e roteiro
+        run: |
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx "$B/pt_BR-faber-medium.onnx"
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
+          python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
+          sha256sum v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/924382821 > t1.zip
+          test "$(stat -c%s t1.zip)" -eq 769942 && unzip -q t1.zip
+          cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+          python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None
+          for txt, pausa in partes:
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+          w.close()
+          PY
+          ls b/*.txt | sed 's/\.txt$//' | xargs -P 2 -I{} timeout 900 python s.py {}.txt {}.wav || { echo FALHOU; exit 1; }
+          test "$(ls b/*.wav | wc -l)" -eq "$(ls b/*.txt | wc -l)"
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          import re, wave, numpy as np
+          from faster_whisper import WhisperModel
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'velho.mp3'); vs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1','velho.mp3'], text=True))
+          print('DURACAO velho', round(vs), 'novo', round(secs)); assert 0.62 < secs / vs < 1.35, 'roteiro local nao bate com o audio no ar'
+          import glob
+          m = WhisperModel('small', compute_type='int8'); ouviu = 0
+          bl = [f for f in sorted(glob.glob('b/*.txt')) if re.search(r"qualquer natureza, regra da emenda", open(f, encoding='utf-8').read(), re.I)]; assert bl, 'sem trecho'
+          for f in bl[:4]:
+              subprocess.run(['ffmpeg','-v','error','-y','-i',f[:-3]+'wav','-ac','1','-ar','16000','c.wav'], check=True)
+              w = wave.open('c.wav'); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+              r = ' '.join(z.text for z in m.transcribe(x, language='pt', beam_size=5)[0]); k = re.search(r"qualquer,? natur", r, re.I)
+              ouviu += bool(k); print('ESCUTA', f, bool(k), r[max(0, k.start()-200):k.end()+160] if k else r)
+          assert ouviu == len(bl[:4]), 'trecho corrigido não ouvido'
+          s3.copy_object(Bucket='apostila', Key=key.replace('/audio/', '/audio/_antes_20261222e/'), CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
