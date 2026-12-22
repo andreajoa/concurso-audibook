@@ -27,9 +27,12 @@ jobs:
               subprocess.run(['ffmpeg','-v','error','-y','-ss',str(max(0,d*x['pos']-45)),'-t','90','-i',f'{i}.mp3','-ac','1','-ar','16000',f'{i}.wav'],check=True); os.remove(f'{i}.mp3')
               return h['LastModified'].strftime('%d/%m %H:%M'),h['ContentLength'],d
           with ThreadPoolExecutor(8) as p: I=list(p.map(pega,range(len(L))))
+          import wave,numpy as np
+          def som(i):
+              w=wave.open(f'{i}.wav'); return np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(np.float32)/32768
           m=WhisperModel('small',compute_type='int8')
           for i,x in enumerate(L):
-              t=' '.join(s.text for s in m.transcribe(f'{i}.wav',language='pt',beam_size=1)[0]); a=I[i]
+              t=' '.join(s.text for s in m.transcribe(som(i),language='pt',beam_size=1)[0]); a=I[i]
               import re; k=re.search(r'[áa]b[ei]a.{0,3} ?data',t,re.I)
               print('INV',x['slug'],x['nome'][:12],a[0],round(a[2]),'s',round(x['palavras']/a[2],2),'pal/s','OUVIU' if k else 'NAO','|',t[max(0,(k.start() if k else 200)-60):(k.end() if k else 320)+40],flush=True)
           PY
