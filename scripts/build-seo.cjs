@@ -241,6 +241,12 @@ const concursos = concursosRaw.map(c => cn.normalize(c, BUILD_DATE));
 const estados = cn.groupByUf(concursos);
 const estadoPorUf = new Map(estados.map(e => [e.uf, e]));
 const concursosAbertos = concursos.filter(c => c.status === 'inscricoes_abertas');
+/* Radar nacional (22/12/2026): lista resumida do país inteiro, com página por estado. */
+const rd = require('../lib/radar');
+const radar = JSON.parse(fs.readFileSync('content/radar-concursos.json', 'utf8'));
+const radarAtivos = rd.ativos(radar, BUILD_DATE);
+const radarPorUf = uf => radarAtivos.filter(i => i.uf === uf);
+const radarUfs = Object.keys(cn.UF_NOMES).filter(uf => radarPorUf(uf).length);
 
 /* Os destinos do menu principal. A lista é curta de propósito: cada item aqui é
    uma seção inteira do site, não uma página solta. O que ficou de fora
@@ -1989,6 +1995,7 @@ function ufStrip(activeUf) {
   const botoes = Object.keys(cn.UF_NOMES).sort().map(uf => {
     const estado = estadoPorUf.get(uf);
     const nome = cn.UF_NOMES[uf];
+    if (!estado && radarUfs.includes(uf)) return `<a class="uf-chip${uf === activeUf ? ' is-active' : ''}" href="/concursos/${uf.toLowerCase()}" title="${esc(nome)}: ${radarPorUf(uf).length} na lista nacional">${uf}</a>`;
     if (!estado) return `<span class="uf-chip is-empty" title="Sem concurso mapeado em ${esc(nome)} no momento">${uf}</span>`;
     const marca = uf === activeUf ? ' is-active' : '';
     const abertos = estado.abertos ? `${estado.abertos} com inscrição aberta` : 'acompanhamento';
@@ -1996,6 +2003,22 @@ function ufStrip(activeUf) {
   }).join('');
   return `<nav class="uf-strip" aria-label="Concursos por estado"><span class="uf-strip-label">Região</span><div class="uf-chips">${botoes}</div></nav>`;
 }
+
+/** Tabela do radar. data-fim deixa o navegador esconder o que venceu depois do build. */
+function radarTabela(itens, { id = '', comUf = false } = {}) {
+  if (!itens.length) return '';
+  const linha = i => {
+    const alvo = i.uf === 'BR' ? '' : `/concursos/${i.uf.toLowerCase()}`;
+    const mat = (i.produtos || []).map(s => products.find(p => p.slug === s)).filter(Boolean);
+    return `<tr data-fim="${i.fim}">` + (comUf ? `<td data-l="UF">${i.uf === 'BR' ? 'Nacional' : alvo ? `<a href="${alvo}">${i.uf}</a>` : i.uf}</td>` : '') +
+      `<td data-l="Concurso"><strong>${esc(i.orgao)}</strong>${i.cargos ? `<small>${esc(i.cargos)}</small>` : ''}${mat.map(p => `<a class="radar-mat" href="/apostilas/${p.slug}">Apostila ${esc(p.shortName)}</a>`).join('')}</td>` +
+      `<td data-l="Nível">${esc(i.nivel.join(', '))}</td><td data-l="Vagas">${i.vagas ? i.vagas.toLocaleString('pt-BR') : 'ver edital'}</td>` +
+      `<td data-l="Salário">${esc(i.salario || 'ver edital')}</td><td data-l="Taxa">${esc(i.taxa || 'ver edital')}</td>` +
+      `<td data-l="Inscrição">${esc(rd.prazo(i))}</td><td data-l="Prova">${i.prova ? cn.brDate(i.prova) : 'ver edital'}</td></tr>`;
+  };
+  return `<div class="radar-wrap"${id ? ` id="${id}"` : ''}><table class="radar-tab" data-radar><thead><tr>${comUf ? '<th>UF</th>' : ''}<th>Concurso</th><th>Nível</th><th>Vagas</th><th>Salário</th><th>Taxa</th><th>Inscrição</th><th>Prova</th></tr></thead><tbody>${itens.map(linha).join('')}</tbody></table></div>`;
+}
+const radarNota = `<p class="radar-nota">Lista conferida em ${cn.brDate(radar.conferidoEm)} por ${esc(radar.fonte)}. Datas, taxas e salários podem mudar: confirme no edital, no site da banca, antes de pagar a inscrição.</p>`;
 
 /** O aviso de prazo. Vem com data-prazo para o navegador recontar no dia do acesso. */
 function prazoHtml(c) {
@@ -2143,7 +2166,7 @@ function concursoCard(c, { heading = 'h3' } = {}) {
 }
 
 const concursoFaq = [
-  { q: 'De onde vêm estas informações?', a: 'De páginas oficiais dos órgãos e das bancas organizadoras. Cada certame traz o link da fonte e a data em que a informação foi conferida. Nada é copiado de portal de notícias sem confirmar no documento oficial.' },
+  { q: 'De onde vêm estas informações?', a: 'As fichas detalhadas vêm de páginas oficiais dos órgãos e das bancas, com o link da fonte e a data em que a informação foi conferida. As tabelas da lista nacional são um resumo levantado em notícias de concursos e servem para você descobrir a seleção: confirme sempre no edital.' },
   { q: 'A Trilha Aprova organiza algum destes concursos?', a: 'Não. A Trilha Aprova é uma editora independente de material de estudo. Não temos vínculo com prefeituras, órgãos públicos ou bancas, não recebemos inscrição e não influenciamos a seleção.' },
   { q: 'A data da prova pode mudar?', a: 'Pode. Quando a data aparece marcada como prevista, ela consta do edital de abertura mas ainda depende de edital de convocação. Confirme sempre na página oficial antes de programar seu estudo.' },
   { q: 'Preciso comprar apostila para usar esta parte do site?', a: 'Não. As páginas de concurso e as ferramentas de estudo são gratuitas e não pedem cadastro. As apostilas são vendidas à parte e só aparecem quando existe material para um cargo daquele edital.' }
@@ -2168,6 +2191,8 @@ const listaNode = (url, itens) => ({
   const body =
     ufStrip(null) +
     alertaPrazo(concursos) +
+    (radarAtivos.length ? `<h2>Concursos com inscrição em janeiro e fevereiro de 2027</h2><p>São ${radarAtivos.length} concursos no país, com ${rd.somaVagas(radarAtivos).toLocaleString('pt-BR')} vagas. Toque na sigla do estado para ver a lista da sua região.</p>` +
+      radarTabela(radarAtivos, { id: 'lista-nacional', comUf: true }) + radarNota : '') +
     '<h2>Como prestar concurso público pela primeira vez?</h2>' +
     '<ol><li><strong>Escolha um cargo.</strong> Confira no edital a escolaridade exigida, os requisitos e a cidade de prova.</li>' +
     '<li><strong>Faça a inscrição no endereço indicado no edital.</strong> Confira o prazo, a taxa e as regras de isenção. Guarde o comprovante e acompanhe a confirmação no site da organizadora.</li>' +
@@ -2199,7 +2224,7 @@ const listaNode = (url, itens) => ({
   renderPage({
     path,
     title: 'Concursos públicos por estado e município',
-    metaTitle: abertos ? 'Concursos com inscrições abertas por estado | Trilha Aprova' : 'Concursos por estado e município | Editais e prazos',
+    metaTitle: radarAtivos.length ? 'Concursos 2027: inscrições abertas por estado | Trilha Aprova' : abertos ? 'Concursos com inscrições abertas por estado | Trilha Aprova' : 'Concursos por estado e município | Editais e prazos',
     description: 'Quer prestar concurso público? Consulte os editais por estado e cidade, confira cargos, bancas e prazos e veja onde fazer sua inscrição oficial.',
     kicker: 'CONCURSOS',
     lead: 'Escolha o estado e a cidade para consultar os concursos da região. Confira a situação de cada seleção e abra o edital oficial para ver como participar.',
@@ -2212,30 +2237,40 @@ const listaNode = (url, itens) => ({
     ],
     body,
     faq: [
+      ...(radarAtivos.length ? rd.perguntas(null, radarAtivos) : []),
       { q: 'Como participar de um concurso público?', a: 'Escolha um cargo, confira os requisitos no edital e faça a inscrição no site indicado pela organizadora dentro do prazo. Verifique as instruções de pagamento ou isenção e acompanhe a confirmação da inscrição.' },
       { q: 'Qual concurso posso prestar com ensino médio?', a: 'Procure o quadro de cargos do edital e confira a coluna de escolaridade. Alguns cargos também exigem formação técnica, habilitação ou registro profissional. Verifique todos os requisitos antes de se inscrever.' },
       ...concursoFaq
     ],
     nodes: [listaNode(ORIGIN + path, concursos)],
-    styles: ['/concursos.css'],
-    scripts: ['/concursos.js'],
+    styles: ['/concursos.css', '/radar.css'],
+    scripts: ['/concursos.js', '/radar.js'],
     priority: '0.9'
   });
 }
 
 /* ---- página de estado ---- */
-for (const e of estados) {
+const estadosPagina = [...estados, ...radarUfs.filter(uf => !estadoPorUf.has(uf)).map(uf => ({ uf, ufNome: cn.UF_NOMES[uf], ufSlug: uf.toLowerCase(), municipios: [], abertos: 0 }))];
+for (const e of estadosPagina) {
   const path = '/concursos/' + e.ufSlug;
   const doEstado = e.municipios.flatMap(m => m.concursos);
+  const noRadar = radarPorUf(e.uf), onde = rd.noEstado(e.uf);
+  const nacionais = radarPorUf('BR');
+  const radarBloco = noRadar.length
+    ? `<h2>Concursos com inscrição em janeiro e fevereiro de 2027 ${esc(onde)}</h2>` +
+      `<p>${noRadar.length === 1 ? 'Há 1 concurso' : `São ${noRadar.length} concursos`} ${esc(onde)}${rd.somaVagas(noRadar) ? `, com ${rd.somaVagas(noRadar).toLocaleString('pt-BR')} ${rd.somaVagas(noRadar) === 1 ? 'vaga' : 'vagas'}` : ''}. ${noRadar.filter(i => i.inicio).length ? `Destes, ${noRadar.filter(i => i.inicio).length} ainda ${noRadar.filter(i => i.inicio).length === 1 ? 'vai abrir' : 'vão abrir'} a inscrição.` : 'Todos já estão com a inscrição aberta.'}</p>` +
+      radarTabela(noRadar) + radarNota +
+      (nacionais.length ? `<p>Concursos nacionais também aceitam candidatos do estado: ${nacionais.map(i => esc(i.orgao) + ' (' + esc(rd.prazo(i)) + ')').join(' e ')}.</p>` : '')
+    : '';
   const body =
     ufStrip(e.uf) +
-    alertaPrazo(doEstado) +
-    '<h2>Cidades com certame mapeado em ' + esc(e.ufNome) + '</h2>' +
+    alertaPrazo(doEstado) + radarBloco +
+    (!doEstado.length ? '' : '<h2>Cidades com certame mapeado em ' + esc(e.ufNome) + '</h2>' +
     '<ul class="municipio-links">' +
     e.municipios.map(m => `<li><a href="${m.path}">${esc(m.municipio)}</a> — ${m.concursos.length} certame(s), ${esc(m.concursos[0].statusLabel.toLowerCase())}</li>`).join('') +
     '</ul>' +
     '<h2>Certames de ' + esc(e.ufNome) + '</h2>' +
-    doEstado.map(c => concursoCard(c)).join('') +
+    doEstado.map(c => concursoCard(c)).join('')) +
     avisoEdital(e.ufNome, 'concursos:' + e.ufSlug, doEstado) +
     '<p><a href="/concursos">Ver todos os estados</a> · <a href="/ferramentas">Ferramentas gratuitas de estudo</a></p>' +
     disclaimer;
@@ -2243,19 +2278,23 @@ for (const e of estados) {
   renderPage({
     path,
     title: 'Concursos públicos em ' + e.ufNome,
-    metaTitle: 'Concursos públicos em ' + e.ufNome + ': editais por município | Trilha Aprova',
-    description: `Concursos públicos em ${e.ufNome} por município: banca, edital, prazo de inscrição e data de prova, com link da página oficial de cada órgão.`,
+    metaTitle: noRadar.length ? `Concursos ${onde} 2027: vagas, salários e inscrições | Trilha Aprova` : 'Concursos públicos em ' + e.ufNome + ': editais por município | Trilha Aprova',
+    description: noRadar.length ? `${noRadar.length === 1 ? '1 concurso' : noRadar.length + ' concursos'} ${onde} com inscrição em janeiro e fevereiro de 2027: cargo, nível, vagas, salário, taxa, prazo e data da prova.` : `Concursos públicos em ${e.ufNome} por município: banca, edital, prazo de inscrição e data de prova, com link da página oficial de cada órgão.`,
     kicker: 'CONCURSOS / ' + e.uf,
-    lead: `Certames de ${e.ufNome} acompanhados pela Trilha Aprova, agrupados por cidade. A informação vem da página oficial de cada órgão e traz a data em que foi conferida.`,
-    keyFacts: [['Cidades', String(e.municipios.length)], ['Certames', String(doEstado.length)], ['Com inscrição aberta', String(e.abertos)]],
+    lead: noRadar.length ? `Veja os concursos ${onde} com inscrição aberta ou por abrir em janeiro e fevereiro de 2027. O próximo prazo é ${cn.brDate(noRadar[0].fim)}: ${rd.nome(noRadar[0])}.` : `Certames de ${e.ufNome} acompanhados pela Trilha Aprova, agrupados por cidade. A informação vem da página oficial de cada órgão e traz a data em que foi conferida.`,
+    keyFacts: noRadar.length ? [['Concursos na lista', String(noRadar.length)], ...(rd.somaVagas(noRadar) ? [['Vagas somadas', rd.somaVagas(noRadar).toLocaleString('pt-BR')]] : []), ['Próximo prazo', cn.brDate(noRadar[0].fim)]] : [['Cidades', String(e.municipios.length)], ['Certames', String(doEstado.length)], ['Com inscrição aberta', String(e.abertos)]],
     body,
-    faq: concursoFaq,
-    nodes: [listaNode(ORIGIN + path, doEstado)],
+    faq: [...(noRadar.length ? rd.perguntas(e.uf, noRadar) : []), ...concursoFaq],
+    ...(noRadar.length ? { markdownPath: path + '.md' } : {}),
+    nodes: doEstado.length ? [listaNode(ORIGIN + path, doEstado)] : [],
     trail: [['Concursos', '/concursos']],
-    styles: ['/concursos.css'],
-    scripts: ['/concursos.js'],
+    styles: ['/concursos.css', '/radar.css'],
+    scripts: ['/concursos.js', '/radar.js'],
     priority: '0.8'
   });
+  if (noRadar.length) writeMarkdownMirror(path, `# Concursos ${onde} com inscrição em janeiro e fevereiro de 2027\n\nConferido em ${cn.brDate(radar.conferidoEm)} por ${radar.fonte}. Confirme no edital.\n\n| Concurso | Nível | Vagas | Salário | Taxa | Inscrição | Prova |\n|---|---|---|---|---|---|---|\n` +
+    noRadar.map(i => `| ${rd.nome(i)} | ${i.nivel.join(', ')} | ${i.vagas || 'ver edital'} | ${i.salario || 'ver edital'} | ${i.taxa || 'ver edital'} | ${rd.prazo(i)} | ${i.prova ? cn.brDate(i.prova) : 'ver edital'} |`).join('\n') +
+    '\n\n' + rd.perguntas(e.uf, noRadar).map(f => `## ${f.q}\n\n${f.a}`).join('\n\n') + `\n\nPágina: ${ORIGIN}${path}`);
 }
 
 /* ---- página de município ---- */
@@ -3072,6 +3111,21 @@ const vitrineHtml = '<!-- vitrine-capas:start --><section class="ac-vitrine" ari
 home = home.replace(/<!-- vitrine-capas:start -->[\s\S]*?<!-- vitrine-capas:end -->/, '');
 home = home.replace('<!-- banners:start -->', vitrineHtml + '<!-- banners:start -->');
 home = home.replace('<!-- banners:end -->', '<!-- banners:end -->' + cargosHtml + simHomeHtml);
+/* Próximos concursos do país: começo da lista na home; o botão abre a lista inteira em janela.
+   As páginas /concursos/<uf> é que ranqueiam: a janela é só atalho de quem já está no site. */
+home = home.replace(/<!-- radar:start -->[\s\S]*?<!-- radar:end -->/, '').replace(/<link rel="stylesheet" href="\/radar\.css[^"]*">/g, '').replace(/<script src="\/radar\.js[^"]*" defer><\/script>/g, '');
+if (radarAtivos.length) {
+  const topo = radarAtivos.filter(i => i.vagas && cn.daysBetween(BUILD_DATE, i.fim) >= 7).sort((a, b) => b.vagas - a.vagas).slice(0, 8);
+  const radarHome = '<!-- radar:start --><section class="radar-home shell" id="proximos-concursos" aria-labelledby="radar-t"><h2 id="radar-t">Próximos concursos no Brasil</h2>' +
+    `<p>${radarAtivos.length} concursos com inscrição em janeiro e fevereiro de 2027. Estes são os que têm mais vagas.</p>` +
+    radarTabela(topo, { comUf: true }) +
+    '<a class="radar-btn" href="/concursos#lista-nacional" data-radar-open>Ver a lista completa</a>' +
+    '<p class="radar-ufs"><strong>Por estado:</strong> ' + radarUfs.map(uf => `<a href="/concursos/${uf.toLowerCase()}">${esc(cn.UF_NOMES[uf])}</a>`).join(' ') + '</p>' + radarNota + '</section><!-- radar:end -->';
+  home = home.replace('<!-- cargos:start -->', () => radarHome + '<!-- cargos:start -->')
+    .replace('</head>', `<link rel="stylesheet" href="${assetVer('/radar.css')}"></head>`)
+    .replace('</body>', `<script src="${assetVer('/radar.js')}" defer></script></body>`);
+}
+fs.writeFileSync('public/radar-concursos.json', JSON.stringify({ conferidoEm: radar.conferidoEm, itens: radarAtivos.map(({ produtos, ...i }) => ({ ...i, apostila: (produtos || []).find(s => products.some(p => p.slug === s)) })) }) + '\n');
 home = home.replace(/<link rel="stylesheet" href="\/apostila-cards\.css[^"]*">/g, '').replace(/<script src="\/apostila-cards\.js[^"]*" defer><\/script>/g, '');
 home = home.replace('</head>', `<link rel="stylesheet" href="${assetVer('/apostila-cards.css')}"></head>`).replace('</body>', `<script src="${assetVer('/apostila-cards.js')}" defer></script></body>`);
 
@@ -3557,7 +3611,7 @@ let tabelasRotuladas = 0;
     if (!nome.name.endsWith('.html')) continue;
     const antes = fs.readFileSync(f, 'utf8');
     const depois = antes.replace(/<table\b([^>]*)>([\s\S]*?)<\/table>/g, (inteira, attrs, dentro) => {
-      if (/ac-cargos-table|tool-table/.test(attrs)) return inteira;
+      if (/ac-cargos-table|tool-table|radar-tab/.test(attrs)) return inteira;
       const head = dentro.match(/<thead>([\s\S]*?)<\/thead>/);
       if (!head) return inteira;
       const nomes = [...head[1].matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/g)].map(x => x[1].replace(/<[^>]+>/g, '').replace(/"/g, '&quot;').trim());

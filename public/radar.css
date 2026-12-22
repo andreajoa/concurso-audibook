@@ -1,0 +1,34 @@
+.radar-wrap{margin:14px 0}
+.radar-tab{width:100%;border-collapse:collapse;font:14px/1.45 Arial,sans-serif;color:#0b1626;background:#fff}
+.radar-tab th{text-align:left;padding:9px 10px 9px 0;border-bottom:2px solid #08284f;color:#08284f;font-size:13px;vertical-align:bottom}
+.radar-tab td{padding:11px 10px 11px 0;border-bottom:1px solid #e6dece;vertical-align:top;overflow-wrap:anywhere}
+.radar-tab td a{color:#08284f;font-weight:700}
+.radar-tab small{display:block;color:#46586d;font-size:13px}
+.radar-tab .radar-mat{display:block;margin-top:5px;color:#15756e;font-size:13px}
+.radar-nota{font-size:13px;line-height:1.5;color:#46586d}
+.radar-home{padding:36px 20px}
+.radar-home h2{margin:0 0 6px;color:#08284f}
+.radar-btn{display:inline-block;margin:8px 0 14px;padding:14px 24px;border-radius:9px;background:#08284f;color:#fff;font:700 16px/1.2 Arial,sans-serif;text-decoration:none}
+.radar-btn:hover{background:#041a35}
+.radar-ufs{line-height:2.1}.radar-ufs a{display:inline-block;margin-right:12px;color:#08284f}
+.radar-dlg{width:min(1120px,calc(100vw - 24px));max-width:none;height:min(88vh,900px);max-height:none;padding:0;border:0;border-radius:14px;color:#0b1626;background:#fff}
+.radar-dlg::backdrop{background:rgba(4,26,53,.7)}
+.radar-in{display:flex;flex-direction:column;height:100%}
+.radar-top{padding:18px 20px 14px;border-bottom:1px solid #e6dece}
+.radar-top h2{margin:0 52px 12px 0;color:#08284f;font-size:24px;line-height:1.2}
+.radar-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:9px;background:#f1e6ce;color:#08284f;font-size:22px;cursor:pointer}
+.radar-f{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px}
+.radar-f label{font:700 13px/1.3 Arial,sans-serif;color:#08284f;min-width:0}
+.radar-f input,.radar-f select{display:block;width:100%;height:44px;margin-top:4px;padding:0 10px;border:1px solid #b9c3cd;border-radius:8px;background:#fff;color:#0b1626;font:16px Arial,sans-serif;box-sizing:border-box}
+.radar-res{flex:1;overflow:auto;padding:0 20px 20px}
+.radar-n{margin:12px 0 0;font:700 14px/1.4 Arial,sans-serif}
+.radar-dlg :focus-visible,.radar-btn:focus-visible{outline:3px solid #e1bd61;outline-offset:2px}
+@media(max-width:760px){
+.radar-tab,.radar-tab tbody,.radar-tab tr,.radar-tab td{display:block;width:auto}
+.radar-tab thead{display:none}
+.radar-tab tr{padding:12px 0;border-bottom:1px solid #d9cfb8}
+.radar-tab td{position:relative;padding:3px 0 3px 88px;border:0;font-size:15px}
+.radar-tab td::before{content:attr(data-l);position:absolute;left:0;top:4px;font-size:13px;font-weight:700;color:#15756e}
+.radar-f{grid-template-columns:1fr 1fr}.radar-f label:first-child{grid-column:1/-1}
+.radar-top h2{font-size:20px}.radar-btn{display:block;text-align:center}}
+.radar-tab [data-l="Prova"],.radar-tab [data-l="Vagas"],.radar-tab [data-l="UF"]{white-space:nowrap;overflow-wrap:normal}
