@@ -1,0 +1,186 @@
+name: Menus refaz capitulos
+# 21/12/2026: apostila nova Prefeitura de Contagem, cargo 301 Assistente Administrativo (IBGP)
+on:
+  push:
+    branches: [claude/hd-audios]
+    paths: ['.github/workflows/menus-refaz.yml']
+permissions:
+  contents: write
+concurrency:
+  group: menus-audio
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        include:
+          - {SLUG: aparecida-de-goiania-auxiliar-de-secretaria-2026, nome: 07-redacao-oficial-informatica, palavras: 7091}
+          - {SLUG: banco-do-brasil-escriturario-agente-comercial-2027, nome: 07-informatica, palavras: 12124}
+          - {SLUG: cetesb-tecnico-administrativo-2026, nome: 03-matematica-e-informatica, palavras: 13404}
+          - {SLUG: cadernos-questoes-por-banca, nome: 08-cebraspe, palavras: 1139}
+          - {SLUG: caixa-tecnico-bancario-novo-2027, nome: 06-tecnologia-da-informacao, palavras: 10194}
+          - {SLUG: campo-limpo-de-goias-professor-2027, nome: 04-conhecimentos-gerais-informatica, palavras: 8947}
+          - {SLUG: cofen-advogado-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12895}
+          - {SLUG: cofen-analista-tecnico-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12756}
+          - {SLUG: cofen-analista-de-comunicacao-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12757}
+          - {SLUG: cofen-analista-de-gestao-de-pessoas-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12746}
+          - {SLUG: cofen-analista-de-pessoal-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12744}
+          - {SLUG: cofen-analista-de-sistemas-2027, nome: 02-raciocinio-logico-e-lingua-inglesa, palavras: 16086}
+          - {SLUG: cofen-analista-de-sistemas-2027, nome: 04-fundamentos-de-computacao-e-redes, palavras: 6355}
+          - {SLUG: cofen-analista-de-suporte-tecnico-2027, nome: 02-raciocinio-logico-e-lingua-inglesa, palavras: 16087}
+          - {SLUG: cofen-analista-de-suporte-tecnico-2027, nome: 04-fundamentos-de-computacao-e-redes, palavras: 6356}
+          - {SLUG: cofen-analista-de-tic-2027, nome: 02-raciocinio-logico-e-lingua-inglesa, palavras: 16090}
+          - {SLUG: cofen-analista-de-tic-2027, nome: 04-fundamentos-de-computacao-e-redes, palavras: 6359}
+          - {SLUG: cofen-arquivista-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12742}
+          - {SLUG: cofen-bibliotecario-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12742}
+          - {SLUG: cofen-contador-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12764}
+          - {SLUG: cofen-enfermeiro-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12895}
+          - {SLUG: cofen-enfermeiro-fiscal-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12896}
+          - {SLUG: coren-sp-analista-suporte-gestao-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12873}
+          - {SLUG: coren-sp-analista-suporte-gestao-2027, nome: 07-dados-indicadores-e-excel, palavras: 2081}
+          - {SLUG: coren-sp-assistente-administrativo-2027, nome: 03-informatica-office-e-ia, palavras: 8647}
+          - {SLUG: coren-sp-enfermeiro-apoio-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12762}
+          - {SLUG: coren-sp-enfermeiro-fiscal-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12898}
+          - {SLUG: camara-santa-helena-de-goias-tecnico-legislativo-2027, nome: 03-gerais-e-informatica, palavras: 9791}
+          - {SLUG: camara-santa-helena-de-goias-analista-legislativo-2027, nome: 03-gerais-e-informatica, palavras: 10768}
+          - {SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10790}
+          - {SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10790}
+          - {SLUG: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10796}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10782}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10789}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10782}
+          - {SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10786}
+          - {SLUG: camara-dos-deputados-analista-legislativo-jornalismo-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10781}
+          - {SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10792}
+          - {SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10890}
+          - {SLUG: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, nome: 02-tecnologia-da-informacao-e-dados, palavras: 10785}
+          - {SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 19980}
+          - {SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 19979}
+          - {SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 19979}
+          - {SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 20024}
+          - {SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 19978}
+          - {SLUG: faina-professor-pedagogo-2027, nome: 04-conhecimentos-gerais-informatica, palavras: 8779}
+          - {SLUG: guarda-civil-municipal-angra-dos-reis-2026, nome: 06-direito-administrativo-e-informatica, palavras: 13078}
+          - {SLUG: guarda-municipal-sao-goncalo-2026, nome: 08-informatica, palavras: 9497}
+          - {SLUG: ifg-assistente-administracao-2027, nome: 05-rlm-e-informatica, palavras: 8908}
+          - {SLUG: inss-tecnico-do-seguro-social-2026, nome: 03-informatica-e-logica, palavras: 8069}
+          - {SLUG: informatica-para-concursos, nome: 02-windows, palavras: 905}
+          - {SLUG: informatica-para-concursos, nome: 04-word-e-writer, palavras: 907}
+          - {SLUG: informatica-para-concursos, nome: 05-planilhas-e-apresentacoes, palavras: 1691}
+          - {SLUG: pc-ac-oficial-investigador-2026, nome: 08-raciocinio-logico-e-informatica, palavras: 12182}
+          - {SLUG: pc-pe-agente-de-policia-2026, nome: 03-informatica, palavras: 7309}
+          - {SLUG: pc-pe-escrivao-de-policia-2026, nome: 03-informatica, palavras: 7303}
+          - {SLUG: prf-policial-rodoviario-federal-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 9499}
+          - {SLUG: policia-penal-pe-2026, nome: 03-informatica, palavras: 7557}
+          - {SLUG: seduc-ma-professor-aee-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25159}
+          - {SLUG: seduc-ma-professor-arte-2026, nome: 02-portugues-matematica-e-informatica, palavras: 24907}
+          - {SLUG: seduc-ma-professor-biologia-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25157}
+          - {SLUG: seduc-ma-professor-educacao-fisica-2026, nome: 02-portugues-matematica-e-informatica, palavras: 24908}
+          - {SLUG: seduc-ma-professor-filosofia-2026, nome: 02-portugues-matematica-e-informatica, palavras: 24907}
+          - {SLUG: seduc-ma-professor-fisica-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25174}
+          - {SLUG: seduc-ma-professor-geografia-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25151}
+          - {SLUG: seduc-ma-professor-historia-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25157}
+          - {SLUG: seduc-ma-professor-ingles-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25191}
+          - {SLUG: seduc-ma-professor-lingua-portuguesa-2026, nome: 02-matematica-e-informatica, palavras: 13566}
+          - {SLUG: seduc-ma-professor-matematica-2026, nome: 02-portugues-e-informatica, palavras: 20957}
+          - {SLUG: seduc-ma-professor-quimica-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25152}
+          - {SLUG: seduc-ma-professor-sociologia-2026, nome: 02-portugues-matematica-e-informatica, palavras: 24907}
+          - {SLUG: seduc-ma-especialista-supervisao-escolar-2026, nome: 02-portugues-matematica-e-informatica, palavras: 25159}
+          - {SLUG: santa-luzia-mg-professor-peb-ii-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 9332}
+          - {SLUG: sao-francisco-de-goias-professor-2027, nome: 04-gerais-sao-francisco-informatica, palavras: 10609}
+          - {SLUG: sao-luis-montes-belos-professor-pedagogia-2027, nome: 03-rlm-goias-informatica, palavras: 11367}
+          - {SLUG: tce-go-tecnico-controle-externo-2027, nome: 02-carreira-e-estatuto, palavras: 17939}
+          - {SLUG: tjsp-oficial-de-justica-2027, nome: 08-gerais-e-discursiva, palavras: 8831}
+    env:
+      N: ${{ matrix.nome }}
+      PALAVRAS: ${{ matrix.palavras }}
+      SLUG: ${{ matrix.SLUG }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3 faster-whisper
+      - name: Voz aprovada e roteiro
+        run: |
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx "$B/pt_BR-faber-medium.onnx"
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
+          python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
+          sha256sum v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/921855150 > t1.zip
+          test "$(stat -c%s t1.zip)" -eq 2370873 && unzip -q t1.zip
+          cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+          python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None
+          for txt, pausa in partes:
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+          w.close()
+          PY
+          for f in b/*.txt; do i=$(basename $f .txt); timeout 900 python s.py $f b/$i.wav || { echo "FALHOU $i: $(head -c 400 $f)"; exit 1; }; done
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          import re, wave, numpy as np
+          from faster_whisper import WhisperModel
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'velho.mp3'); vs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1','velho.mp3'], text=True))
+          print('DURACAO velho', round(vs), 'novo', round(secs)); assert 0.62 < secs / vs < 1.35, 'roteiro local nao bate com o audio no ar'
+          t = open(f'tts/{n}.txt', encoding='utf-8').read(); m = WhisperModel('small', compute_type='int8'); ouviu = 0
+          pos = [len(t[:k.start()].split()) / words for k in re.finditer(r', depois [A-ZÀ-Ú]|\bCompare:|\bNão confunda', t)]; assert pos, 'sem trecho'
+          def ouve(a, d, q):
+              subprocess.run(['ffmpeg','-v','error','-y','-ss',str(max(0, d*q-45)),'-t','90','-i',a,'-ac','1','-ar','16000','c.wav'], check=True)
+              w = wave.open('c.wav'); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+              return ' '.join(z.text for z in m.transcribe(x, language='pt', beam_size=1)[0])
+          print('VELHO', bool(re.search('maior que', ouve('velho.mp3', vs, pos[0]), re.I)))
+          for q in sorted({pos[0], pos[len(pos) // 2], pos[-1]}):
+              r = ouve(f'{n}.mp3', secs, q); k = re.search(r'depois|compar|confund', r, re.I)
+              assert not re.search(r'(exibir|formatar|refer[êe]ncias|slide|ferramentas|arquivo),? maior que', r, re.I), 'AINDA MAIOR QUE: ' + r
+              ouviu += bool(k); print('ESCUTA', bool(k), r[max(0, k.start()-60):k.end()+40] if k else r[300:420])
+          assert ouviu, 'nenhum trecho corrigido ouvido'
+          s3.copy_object(Bucket='apostila', Key=key.replace('/audio/', '/audio/_antes_20261222m/'), CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
