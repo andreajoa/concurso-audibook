@@ -7892,7 +7892,7 @@
       },
       {
         "q": "Quando é a prova da PC-AC 2026?",
-        "a": "As provas objetiva e discursiva estão previstas para 24/01/2027, no turno da manhã, com 5 horas de duração. As inscrições vão de 11/11 a 14/12/2026 no site do Idecan, com taxa de R$ 105,00. São 74 vagas de Oficial Investigador, distribuídas por município, com remuneração inicial de R$ 6.342,07."
+        "a": "As provas objetiva e discursiva passaram para 28/02/2027. As inscrições foram prorrogadas até 14/01/2027 no site do Idecan, com taxa de R$ 105,00. São 74 vagas de Oficial Investigador, distribuídas por município, com remuneração inicial de R$ 6.342,07."
       },
       {
         "q": "Qual a formação exigida para Oficial Investigador da PC-AC?",
@@ -7925,7 +7925,7 @@
           "detalhe": "Roteiro, critérios e modelos comentados"
         }
       ],
-      "subheadline": "Oficial Investigador de Polícia · Banca Idecan · Prova prevista para 24/01/2027",
+      "subheadline": "Oficial Investigador de Polícia · Banca Idecan · Prova prevista para 28/02/2027",
       "comboCovers": [
         "/assets/capa-pc-ac-oficial-investigador-2026-simulados-3d.webp",
         "/assets/capa-pc-ac-oficial-investigador-2026-terceiro-3d.webp"
@@ -7936,7 +7936,7 @@
         "salario": "R$ 6.342,07",
         "vagas": "74",
         "taxa": "R$ 105,00",
-        "inscricoes": "11/11/2026 a 14/12/2026",
+        "inscricoes": "11/11/2026 a 14/01/2027",
         "requisito": "Nível superior em qualquer área + CNH categoria AB",
         "url": "https://www.idecan.org.br/",
         "paginas": 1962,
@@ -7951,9 +7951,9 @@
       "downsell": []
     },
     "exam": {
-      "date": "2027-01-24",
+      "date": "2027-02-28",
       "confirmed": false,
-      "source": "IDECAN, Edital nº 001/2026 SEAD/PCAC (Anexo II, cronograma previsto) — inscrições de 11/11 a 14/12/2026; provas objetivas e discursivas em 24/01/2027 (Oficial Investigador de Polícia: manhã, das 7h às 12h, horário do Acre)",
+      "source": "IDECAN, Edital nº 001/2026 SEAD/PCAC retificado pelo Edital nº 002 SEAD/PCAC (DOE-AC de 11/12/2026) — inscrições até 14/01/2027; provas objetivas e discursivas em 28/02/2027",
       "sourceUrl": "https://www.idecan.org.br/"
     }
   },
@@ -18621,12 +18621,12 @@
       ]
     },
     "preEdital": true,
-    "preEditalFit": "Esta é uma edição pré-edital para Auditor-Fiscal da Receita Federal. O conteúdo segue o programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, e a estrutura da prova é a do último edital (Edital nº 1/2022, FGV), adaptada à nova divisão das disciplinas. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo.",
+    "preEditalFit": "Esta é uma edição pré-edital para Auditor-Fiscal da Receita Federal. O conteúdo segue o programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, e a estrutura da prova é a do último edital (Edital nº 1/2022, FGV), adaptada à nova divisão das disciplinas. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo.",
     "preEditalLead": "Comece antes do edital da Receita Federal: 3.957 páginas, 4.315 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 118,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, feita pelo programa provisório de 2026 e pela legislação de dezembro de 2026, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "O concurso de Auditor-Fiscal da Receita Federal já tem edital publicado?",
-        "a": "Até 1º/12/2026, não. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (30 para Auditor-Fiscal e 116 para Analista-Tributário), e a FGV foi contratada como banca. A Receita divulgou o programa provisório em 27/11/2026 e o retificou em 30/11/2026. O edital deve sair até o início de janeiro de 2027."
+        "a": "Sim. As inscrições vão de 21/12/2026 a 04/02/2027, com taxa de R$ 230,00 para Auditor-Fiscal, e as provas estão previstas para 21/03/2027. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (30 para Auditor-Fiscal e 116 para Analista-Tributário), e a FGV foi contratada como banca. A Receita divulgou o programa provisório em 27/11/2026 e o retificou em 30/11/2026. Esta apostila ainda é a edição pré-edital."
       },
       {
         "q": "O que cai na prova de Auditor-Fiscal?",
@@ -18642,7 +18642,7 @@
       },
       {
         "q": "Qual é o requisito e a remuneração do cargo?",
-        "a": "No edital de 2022, o cargo exigia curso superior completo em qualquer área e a remuneração inicial era de R$ 21.029,09. Os valores do novo edital podem ser atualizados."
+        "a": "O cargo exige curso superior completo em qualquer área e a remuneração inicial é de R$ 22.921,71."
       },
       {
         "q": "E se o novo edital mudar o conteúdo?",
@@ -18687,10 +18687,10 @@
       "concurso": {
         "local": "Nacional (unidades da Receita Federal)",
         "cargo": "Auditor-Fiscal da Receita Federal do Brasil",
-        "salario": "R$ 21.029,09 (edital de 2022)",
-        "vagas": "30 autorizadas (Portaria MGI 5.505/2026)",
+        "salario": "R$ 22.921,71",
+        "vagas": "30",
         "taxa": null,
-        "inscricoes": "edital ainda não publicado",
+        "inscricoes": "21/12/2026 a 04/02/2027",
         "requisito": "Curso superior completo em qualquer área",
         "url": "https://www.gov.br/receitafederal/pt-br",
         "paginas": 3957,
@@ -18796,12 +18796,12 @@
       ]
     },
     "preEdital": true,
-    "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo.",
+    "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo.",
     "preEditalLead": "Comece antes do edital da Receita Federal: 3.647 páginas no programa provisório de 27/11/2026, 4.028 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 110,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "O concurso da Receita Federal já tem edital publicado?",
-        "a": "Até 2/12/2026, não. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (116 para Analista-Tributário e 30 para Auditor-Fiscal), e a FGV foi contratada como banca. Em 27/11/2026 a Receita Federal divulgou o programa provisório, que esta apostila segue. O edital deve sair até o início de janeiro de 2027."
+        "a": "Sim. As inscrições vão de 21/12/2026 a 04/02/2027, com taxa de R$ 130,00 para Analista-Tributário, e as provas estão previstas para 21/03/2027. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (116 para Analista-Tributário e 30 para Auditor-Fiscal), e a FGV foi contratada como banca. Em 27/11/2026 a Receita Federal divulgou o programa provisório, que esta apostila segue. A edição ainda é a pré-edital."
       },
       {
         "q": "Como foi a prova de Analista-Tributário no último concurso?",
@@ -18813,7 +18813,7 @@
       },
       {
         "q": "Qual é o requisito e a remuneração do cargo?",
-        "a": "No edital de 2022, o cargo exigia curso superior completo em qualquer área e a remuneração inicial era de R$ 11.684,39. Os valores do novo edital podem ser atualizados."
+        "a": "O cargo exige curso superior completo em qualquer área e a remuneração inicial é de R$ 12.735,99."
       },
       {
         "q": "E se o novo edital mudar o conteúdo?",
@@ -18858,10 +18858,10 @@
       "concurso": {
         "local": "Nacional (unidades da Receita Federal)",
         "cargo": "Analista-Tributário da Receita Federal do Brasil",
-        "salario": "R$ 11.684,39 (edital de 2022)",
-        "vagas": "116 autorizadas (Portaria MGI 5.505/2026)",
+        "salario": "R$ 12.735,99",
+        "vagas": "116",
         "taxa": null,
-        "inscricoes": "edital ainda não publicado",
+        "inscricoes": "21/12/2026 a 04/02/2027",
         "requisito": "Curso superior completo em qualquer área",
         "url": "https://www.gov.br/receitafederal/pt-br",
         "paginas": 3647,
@@ -22595,9 +22595,9 @@
       ]
     },
     "exam": {
-      "date": "2027-02-21",
+      "date": "2027-03-07",
       "confirmed": false,
-      "source": "FCC, Edital nº 02/2026 da CETESB (abertura de inscrições para empregos de nível médio e técnico) — inscrições de 12/11/2026 a 14/12/2026; aplicação das provas objetivas prevista para 21/02/2027 (Anexo VII)",
+      "source": "FCC, Edital nº 02/2026 da CETESB (abertura de inscrições para empregos de nível médio e técnico) — inscrições prorrogadas até 11/01/2027 e prova alterada para 07/03/2027, conforme aviso na página da FCC (conferido em 22/12/2026)",
       "sourceUrl": "https://www.concursosfcc.com.br/concursos/cetes126/index.html"
     },
     "faqExtra": [
@@ -22607,7 +22607,7 @@
       },
       {
         "q": "Quando é a prova da CETESB e qual é a banca?",
-        "a": "A banca é a Fundação Carlos Chagas (FCC). As inscrições vão de 12/11/2026 a 14/12/2026, com taxa de R$ 60,00, e a prova objetiva está prevista para 21/02/2027."
+        "a": "A banca é a Fundação Carlos Chagas (FCC). As inscrições foram prorrogadas e vão até 11/01/2027, com taxa de R$ 60,00, e a prova objetiva passou para 07/03/2027."
       },
       {
         "q": "Como é a prova de Técnico Administrativo da CETESB?",
@@ -22644,7 +22644,7 @@
           "detalhe": "Arts. 28 a 90 em texto oficial"
         }
       ],
-      "subheadline": "Técnico Administrativo · Nível médio · Banca FCC · Prova prevista para 21/02/2027",
+      "subheadline": "Técnico Administrativo · Nível médio · Banca FCC · Prova prevista para 07/03/2027",
       "comboCovers": [
         "/assets/capa-cetesb-tecnico-administrativo-2026-simulados-3d.webp",
         "/assets/capa-cetesb-tecnico-administrativo-2026-terceiro-3d.webp"
@@ -22655,7 +22655,7 @@
         "salario": "R$ 5.614,38 (40h)",
         "vagas": "17 + CR",
         "taxa": "R$ 60,00",
-        "inscricoes": "12/11/2026 a 14/12/2026",
+        "inscricoes": "12/11/2026 a 11/01/2027",
         "requisito": "Ensino médio completo",
         "url": "https://www.concursosfcc.com.br/concursos/cetes126/index.html",
         "paginas": 1022,

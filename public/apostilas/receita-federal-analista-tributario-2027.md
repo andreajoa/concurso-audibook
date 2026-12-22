@@ -45,23 +45,23 @@
 - **Órgão e local:** Nacional (unidades da Receita Federal)
 - **Cargo:** Analista-Tributário da Receita Federal do Brasil
 - **Banca organizadora:** FGV (contratada para o novo concurso; também banca do edital de 2022)
-- **Vagas:** 116 autorizadas (Portaria MGI 5.505/2026)
-- **Remuneração:** R$ 11.684,39 (edital de 2022)
+- **Vagas:** 116
+- **Remuneração:** R$ 12.735,99
 - **Requisito:** Curso superior completo em qualquer área
-- **Inscrições:** edital ainda não publicado
+- **Inscrições:** 21/12/2026 a 04/02/2027
 
 ## Adequação ao concurso
-Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 110,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), mas o edital ainda não havia sido publicado na data desta edição. Quando o edital sair, confira o conteúdo programático; quem comprou recebe a atualização sem custo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### O concurso da Receita Federal já tem edital publicado?
-Até 2/12/2026, não. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (116 para Analista-Tributário e 30 para Auditor-Fiscal), e a FGV foi contratada como banca. Em 27/11/2026 a Receita Federal divulgou o programa provisório, que esta apostila segue. O edital deve sair até o início de janeiro de 2027.
+Sim. As inscrições vão de 21/12/2026 a 04/02/2027, com taxa de R$ 130,00 para Analista-Tributário, e as provas estão previstas para 21/03/2027. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (116 para Analista-Tributário e 30 para Auditor-Fiscal), e a FGV foi contratada como banca. Em 27/11/2026 a Receita Federal divulgou o programa provisório, que esta apostila segue. A edição ainda é a pré-edital.
 
 ### Como foi a prova de Analista-Tributário no último concurso?
 No Edital nº 1/2022, da FGV, a prova objetiva teve 140 questões de múltipla escolha com cinco alternativas: 70 de conhecimentos básicos e 70 de específicos. Era preciso acertar pelo menos 50% em cada módulo, sem zerar disciplina. Houve ainda 1 questão discursiva de 30 pontos. No programa provisório de 2026, Direito Constitucional e Administrativo passaram para os básicos e Contabilidade Geral para os específicos.
@@ -70,7 +70,7 @@ No Edital nº 1/2022, da FGV, a prova objetiva teve 140 questões de múltipla e
 Sim. Traz a Constituição com a EC nº 132/2023 (IBS, CBS, Imposto Seletivo e Comitê Gestor), a transição de 2026 a 2033, a LC nº 214/2025, o Regulamento da CBS, o Código de Defesa do Contribuinte (LC nº 225/2026), a reforma do IR da Lei nº 15.270/2025 e o CTN e o Decreto 70.235/1972 na redação vigente.
 
 ### Qual é o requisito e a remuneração do cargo?
-No edital de 2022, o cargo exigia curso superior completo em qualquer área e a remuneração inicial era de R$ 11.684,39. Os valores do novo edital podem ser atualizados.
+O cargo exige curso superior completo em qualquer área e a remuneração inicial é de R$ 12.735,99.
 
 ### E se o novo edital mudar o conteúdo?
 Quem comprar recebe sem custo a versão atualizada, conferida item por item com o novo edital.
