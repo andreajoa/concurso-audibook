@@ -1,26 +1,26 @@
 # Apostila Contagem — Assistente Administrativo — PDF + Audiobook
 
-> Apostila Prefeitura de Contagem 2026 — Assistente Administrativo (IBGP) + audiobook é um material digital de R$ 33,90, em pagamento único, que reúne 1.678 páginas e 1.891 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP. Referências para a seleção dos assuntos e o treino de questões: Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo e a banca IBGP.
+> Apostila Prefeitura de Contagem 2026 — Assistente Administrativo (IBGP) + audiobook é um material digital de R$ 33,90, em pagamento único, que reúne 1.699 páginas e 1.904 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP. Referências para a seleção dos assuntos e o treino de questões: Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo e a banca IBGP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/prefeitura-contagem-assistente-administrativo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/prefeitura-contagem-assistente-administrativo-2027.md
 - **Preço:** R$ 33,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.678 páginas e 1.891 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.699 páginas e 1.904 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP
-- **Concurso / referência:** Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo · Banca IBGP · Pós-edital · edição de 21/12/2026 · Edital nº 01/2026 consolidado até a Retificação nº 04
+- **Concurso / referência:** Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo · Banca IBGP · Pós-edital · edição de 22/12/2026 · Edital nº 01/2026 consolidado até a Retificação nº 04
 - **Autoria editorial:** Trilha Aprova
 - **Entrega e garantia:** Acesso digital imediato em todo o Brasil · 7 dias de arrependimento (CDC art. 49)
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 45 questões com os pesos da prova e gabarito comentado
-2. **Apostila Completa** — Todos os itens do Anexo IV, com 1.801 questões comentadas
+2. **Apostila Completa** — Todos os itens do Anexo IV, com 1.814 questões comentadas
 3. **Lei Seca de Contagem** — Lei Orgânica, Estatuto (Lei 2.160/1990), PCCV (LC 105/2011) e leis federais do edital
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.678 páginas, feito pelo Anexo IV do Edital nº 01/2026 (cargo 301), consolidado até a Retificação nº 04
-- 1.891 questões de 4 alternativas (A a D) com gabarito comentado
+- PDF único com 1.699 páginas, feito pelo Anexo IV do Edital nº 01/2026 (cargo 301), consolidado até a Retificação nº 04
+- 1.904 questões de 4 alternativas (A a D) com gabarito comentado
 - 2 simulados de 45 questões no formato da prova: 10 LP, 5 RL, 5 Informática, 5 Município e 20 Específicos
 - Conhecimentos Gerais de Contagem pelo Material de Estudo da IBGP, com a Lei Orgânica, o Estatuto (Lei 2.160/1990) e o PCCV (LC 105/2011)
 - Caderno de lei seca: Lei Orgânica, Estatuto, PCCV, CF arts. 37 a 41, Leis 14.133, 12.527 (LAI) e 13.709 (LGPD), texto vigente
