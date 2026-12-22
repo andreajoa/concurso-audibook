@@ -47,7 +47,7 @@
 - **Remuneração:** R$ 3.872,27 + 30% de periculosidade
 - **Requisito:** Ensino médio completo e CNH categoria AB; altura mínima de 1,60 m (homens) e 1,55 m (mulheres)
 - **Taxa de inscrição:** R$ 133,00
-- **Inscrições:** 18/11/2026 a 21/12/2026
+- **Inscrições:** encerradas em 21/12/2026
 - **Data da prova:** 24/01/2027
 
 ## Adequação ao concurso
