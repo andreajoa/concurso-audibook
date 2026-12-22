@@ -560,7 +560,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['eags 2028', 'sargento da', 'obras (sob)', 'atterberg', 'sirgas', 'nbr 6118', 'nbr 5626', '18.7.2.23', 'gabarito comentado — simulado 2'],
     },
     'prefeitura-contagem-assistente-administrativo-2027': {
-        'pages': 1678,
+        'pages': 1699,
         'topics': ['prefeitura de contagem', 'assistente administrativo', 'ibgp', 'lei orgânica do município de contagem', 'lei nº 2.160/1990', 'lei complementar nº 105/2011', 'lei nº 14.133/2021', 'gabarito comentado — simulado 2'],
     },
     'eags-2028-musica': {
