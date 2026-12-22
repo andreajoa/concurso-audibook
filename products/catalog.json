@@ -26007,9 +26007,9 @@
     "currency": "brl",
     "priceCents": 3390,
     "stripePriceEnv": "STRIPE_PRICE_CONTAGEM_ASSISTENTE_ADMINISTRATIVO_2027",
-    "description": "Apostila digital para o concurso da Prefeitura de Contagem-MG, cargo 301 Assistente Administrativo (Edital nº 01/2026, banca IBGP), feita item por item pelo Anexo IV do edital consolidado até a Retificação nº 04. PDF de 1.699 páginas com 1.904 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 45 questões no formato da prova de 24/01/2027: 10 de Língua Portuguesa, 5 de Raciocínio Lógico, 5 de Noções de Informática, 5 de Conhecimentos Gerais do Município e 20 de Conhecimentos Específicos, com os pesos do edital. Conhecimentos Gerais de Contagem pelo Material de Estudo publicado pela IBGP (história, geografia, economia e símbolos), mais a Lei Orgânica do Município, o Estatuto dos Servidores (Lei nº 2.160/1990) e o PCCV (Lei Complementar nº 105/2011). Conhecimentos Específicos: Administração Pública, Lei nº 14.133/2021, rotinas administrativas e de materiais, gestão de documentos e protocolo, atendimento ao cidadão, ética, redação oficial, LAI e LGPD. Caderno de lei seca com o texto vigente das leis de Contagem (portal oficial do Município) e das leis federais do edital. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para o concurso da Prefeitura de Contagem-MG, cargo 301 Assistente Administrativo (Edital nº 01/2026, banca IBGP), feita item por item pelo Anexo IV do edital consolidado até a Retificação nº 04. PDF de 1.698 páginas com 1.904 questões de 4 alternativas (A, B, C, D) e gabarito comentado, entre elas 2 simulados de 45 questões no formato da prova de 24/01/2027: 10 de Língua Portuguesa, 5 de Raciocínio Lógico, 5 de Noções de Informática, 5 de Conhecimentos Gerais do Município e 20 de Conhecimentos Específicos, com os pesos do edital. Conhecimentos Gerais de Contagem pelo Material de Estudo publicado pela IBGP (história, geografia, economia e símbolos), mais a Lei Orgânica do Município, o Estatuto dos Servidores (Lei nº 2.160/1990) e o PCCV (Lei Complementar nº 105/2011). Conhecimentos Específicos: Administração Pública, Lei nº 14.133/2021, rotinas administrativas e de materiais, gestão de documentos e protocolo, atendimento ao cidadão, ética, redação oficial, LAI e LGPD. Caderno de lei seca com o texto vigente das leis de Contagem (portal oficial do Município) e das leis federais do edital. Inclui audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.699 páginas, feito pelo Anexo IV do Edital nº 01/2026 (cargo 301), consolidado até a Retificação nº 04",
+      "PDF único com 1.698 páginas, feito pelo Anexo IV do Edital nº 01/2026 (cargo 301), consolidado até a Retificação nº 04",
       "1.904 questões de 4 alternativas (A a D) com gabarito comentado",
       "2 simulados de 45 questões no formato da prova: 10 LP, 5 RL, 5 Informática, 5 Município e 20 Específicos",
       "Conhecimentos Gerais de Contagem pelo Material de Estudo da IBGP, com a Lei Orgânica, o Estatuto (Lei 2.160/1990) e o PCCV (LC 105/2011)",
@@ -26151,7 +26151,7 @@
         "inscricoes": "19/10 a 03/12/2026 (encerradas)",
         "requisito": "Ensino médio completo",
         "url": "https://novo.ibgpconcursos.com.br",
-        "paginas": 1699,
+        "paginas": 1698,
         "questoes": 1904
       },
       "area": "administrativo"
