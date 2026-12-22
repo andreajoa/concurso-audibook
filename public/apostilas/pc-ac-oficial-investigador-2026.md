@@ -48,8 +48,8 @@
 - **Remuneração:** R$ 6.342,07
 - **Requisito:** Nível superior em qualquer área + CNH categoria AB
 - **Taxa de inscrição:** R$ 105,00
-- **Inscrições:** encerradas em 14/12/2026
-- **Data da prova:** 24/01/2027
+- **Inscrições:** 11/11/2026 a 14/01/2027
+- **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso
 O material é voltado a Candidatos ao cargo de Oficial Investigador de Polícia da Polícia Civil do Estado do Acre (74 vagas, nível superior em qualquer área). A seleção dos assuntos segue o conteúdo programático do edital de Concurso da Polícia Civil do Estado do Acre (PC-AC) — Edital nº 001/2026 SEAD/PCAC, Idecan: Oficial Investigador de Polícia. Os exercícios consideram o perfil da banca Idecan. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -68,7 +68,7 @@ R$ 56,90 em pagamento único, com PDF de 1.962 páginas, 2.650 questões comenta
 São 100 questões de cinco alternativas: 24 de Conhecimentos Básicos (Português, Raciocínio Lógico, Informática e Realidade do Acre) e 16 de Conhecimentos Jurídicos (Constitucional, Administrativo, Penal e Processual Penal e Legislação Institucional), com peso 1, e 60 de Conhecimentos Específicos, com peso 2 (Contabilidade e Análise Financeira, Estatística, Arquivologia, TI e Segurança da Informação, Análise de Dados e Informações e Administração). Há ainda uma redação técnica de 20 a 30 linhas, valendo 40 pontos.
 
 ### Quando é a prova da PC-AC 2026?
-As provas objetiva e discursiva estão previstas para 24/01/2027, no turno da manhã, com 5 horas de duração. As inscrições vão de 11/11 a 14/12/2026 no site do Idecan, com taxa de R$ 105,00. São 74 vagas de Oficial Investigador, distribuídas por município, com remuneração inicial de R$ 6.342,07.
+As provas objetiva e discursiva passaram para 28/02/2027. As inscrições foram prorrogadas até 14/01/2027 no site do Idecan, com taxa de R$ 105,00. São 74 vagas de Oficial Investigador, distribuídas por município, com remuneração inicial de R$ 6.342,07.
 
 ### Qual a formação exigida para Oficial Investigador da PC-AC?
 Diploma de curso superior completo em qualquer área, reconhecido pelo MEC, e Carteira Nacional de Habilitação na categoria mínima AB, conforme o edital e a Lei nº 14.735/2023.

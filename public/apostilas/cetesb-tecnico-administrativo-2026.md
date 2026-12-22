@@ -47,8 +47,8 @@
 - **Remuneração:** R$ 5.614,38 (40h)
 - **Requisito:** Ensino médio completo
 - **Taxa de inscrição:** R$ 60,00
-- **Inscrições:** encerradas em 14/12/2026
-- **Data da prova:** 21/02/2027
+- **Inscrições:** 12/11/2026 a 11/01/2027
+- **Data da prova:** 07/03/2027
 
 ## Adequação ao concurso
 O material é voltado a Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -64,7 +64,7 @@ O material é voltado a Técnico Administrativo (nível médio) da CETESB — Co
 O Edital nº 02/2026 oferece 17 vagas para Técnico Administrativo, mais cadastro de reserva: 7 na Grande São Paulo e as demais nas regiões de Bauru, Campinas, Mogi Guaçu, Presidente Prudente, Ribeirão Preto, São José do Rio Preto e Sorocaba. A remuneração inicial é de R$ 5.614,38 para 40 horas semanais, no regime da CLT.
 
 ### Quando é a prova da CETESB e qual é a banca?
-A banca é a Fundação Carlos Chagas (FCC). As inscrições vão de 12/11/2026 a 14/12/2026, com taxa de R$ 60,00, e a prova objetiva está prevista para 21/02/2027.
+A banca é a Fundação Carlos Chagas (FCC). As inscrições foram prorrogadas e vão até 11/01/2027, com taxa de R$ 60,00, e a prova objetiva passou para 07/03/2027.
 
 ### Como é a prova de Técnico Administrativo da CETESB?
 São 60 questões de cinco alternativas em 3 horas: 30 de Conhecimentos Básicos (10 de Língua Portuguesa, 10 de Matemática e Raciocínio Lógico, 5 de Informática e 5 de Noções de Administração Pública), com peso 1, e 30 de Conhecimentos Específicos, com peso 2. A nota mínima é 5,00 e não há redação.
