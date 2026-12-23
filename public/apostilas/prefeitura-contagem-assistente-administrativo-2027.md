@@ -53,11 +53,38 @@
 O material é voltado a Candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo. Os exercícios consideram o perfil da banca IBGP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/prefeitura-contagem-assistente-administrativo-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 33,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo. Os exercícios consideram o perfil da banca IBGP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Onde baixar uma amostra grátis da apostila da Prefeitura de Contagem para Assistente Administrativo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/prefeitura-contagem-assistente-administrativo-2027#apostila-pdf)
+
+Na seção “Experimente antes de comprar”, abra a amostra gratuita em PDF da Trilha Aprova. A edição é para o cargo 301, de nível médio, e segue o Anexo IV do Edital nº 01/2026 da IBGP. A amostra mostra parte do material. A edição completa inclui o PDF e os áudios.
+
+### O que cai na prova de Assistente Administrativo de Contagem e por onde começar?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/prefeitura-contagem-assistente-administrativo-2027#conteudo-cargo-301)
+
+Para o cargo 301 da Prefeitura de Contagem, a IBGP cobra Português, Raciocínio Lógico, Informática, Conhecimentos Gerais do Município e Conhecimentos Específicos. Comece pelos Específicos, que valem 60 dos 100 pontos. Revise licitações, gestão de documentos, rotinas administrativas, atendimento, ética, redação oficial, LAI e LGPD. Depois, faça um simulado para descobrir onde perde mais pontos.
+
+### Como calcular a nota no simulado de Assistente Administrativo de Contagem da IBGP?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/prefeitura-contagem-assistente-administrativo-2027#simulados-ibgp)
+
+Multiplique os acertos em Conhecimentos Específicos por 3 e os de Português e Raciocínio Lógico por 2. Some um ponto por acerto em Informática e em Conhecimentos Gerais do Município. Por exemplo, 15 acertos em Específicos, 8 em Português, 4 em Lógico, 3 em Informática e 4 em Município rendem 45 + 16 + 8 + 3 + 4 = 76 pontos de 100.
+
+### As 1.904 questões da apostila de Contagem incluem os simulados?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/prefeitura-contagem-assistente-administrativo-2027#questoes-comentadas)
+
+Sim. O PDF de Assistente Administrativo da Trilha Aprova reúne 1.814 questões por assunto e mais 90 nos dois simulados de 45 questões cada. As 1.904 questões têm gabarito comentado. Resolva o primeiro simulado sem consulta, revise os erros por matéria e use o segundo para comparar sua pontuação.
+
+### Como revisar a legislação de Contagem pelo audiobook?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/prefeitura-contagem-assistente-administrativo-2027#audio-legislacao)
+
+Ouça o capítulo 4 do audiobook de Assistente Administrativo de Contagem para revisar a Lei Orgânica, o Estatuto dos Servidores e o Plano de Cargos, Carreiras e Vencimentos. Depois, confira os artigos no caderno de lei seca do PDF e refaça as questões que errou no Módulo 5.
 
 ### Quando é a prova do concurso da Prefeitura de Contagem para Assistente Administrativo?
 A prova objetiva é em 24/01/2027 (domingo) e dura 3 horas. O Cartão Definitivo de Inscrição (CDI), com o local e o horário, sai em 15/01/2027 na área do candidato da IBGP. O gabarito preliminar sai no mesmo dia da prova. As inscrições foram de 19/10 a 03/12/2026 e já estão encerradas.
