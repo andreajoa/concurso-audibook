@@ -26967,6 +26967,21 @@
     },
     "faqExtra": [
       {
+        "id": "apostila-pdf",
+        "q": "Onde ver uma amostra grátis em PDF da apostila SEEDF 2027 para Professor de Matemática?",
+        "a": "Na página de Professor de Educação Básica em Matemática da Trilha Aprova, abra “Experimente antes de comprar” e selecione “Ler a amostra em PDF”. A prévia gratuita é do cargo 27 da SEEDF. A edição completa inclui a Matemática do edital, educação matemática, BNCC e estudo de caso, dois simulados e oito capítulos de audiobook."
+      },
+      {
+        "id": "questoes-matematica",
+        "q": "Como treinar os itens de Matemática da Quadrix para a SEEDF 2027?",
+        "a": "Leia todos os itens ligados à mesma situação antes de calcular, pois uma conta pode responder a vários deles. Depois confira se o item pede raio ou diâmetro, variância ou desvio-padrão. Os módulos 10 a 13 da apostila trazem a teoria e os itens comentados de números, funções, matrizes, geometria, estatística e finanças."
+      },
+      {
+        "id": "estudo-de-caso",
+        "q": "Como treinar o estudo de caso da SEEDF 2027 para Professor de Matemática?",
+        "a": "Use o módulo 15 da apostila. Antes de ler a resposta-modelo, analise o erro da turma, proponha duas intervenções em sala, diga como vai acompanhar os avanços e com quem vai trabalhar na escola. Depois compare a sua resposta com o modelo e com a folha de autocorreção."
+      },
+      {
         "q": "Quantas vagas há para professor de Matemática no concurso da SEEDF e qual é o salário?",
         "a": "O edital oferece 283 vagas imediatas para Professor de Educação Básica – Matemática (141 de ampla concorrência, 57 para pessoas com deficiência, 57 para pessoas pretas e pardas e 28 para pessoas hipossuficientes), mais 400 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00."
       },
@@ -26995,7 +27010,7 @@
         "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
       }
     ],
-    "seoTitle": "Apostila SEEDF 2027 Professor Matemática (Quadrix) | Trilha Aprova",
+    "seoTitle": "Apostila SEEDF 2027 Professor de Matemática em PDF | Quadrix",
     "seoDescription": "Apostila SEEDF Matemática (Quadrix, prova 16/05/2027): 2.331 itens Certo ou Errado, 2 simulados, funções, geometria, probabilidade, BNCC e audiobook.",
     "storefront": {
       "badge": "SEEDF 2027 • PROFESSOR: MATEMÁTICA • QUADRIX",

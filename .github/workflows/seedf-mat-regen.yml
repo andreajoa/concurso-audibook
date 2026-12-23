@@ -19,3 +19,4 @@ jobs:
           git add -A public content products
           git commit -q -m "SEEDF Matemática: páginas regeneradas com o main atual"
           git push -q origin HEAD:claude/seedf-matematica-site
+# r2
