@@ -1,0 +1,27 @@
+name: Teste - como a voz le cada simbolo
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/simbolos.yml']
+permissions:
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          python -m pip install -q piper-tts==1.4.2
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL --retry 5 -o v.onnx "$B/pt_BR-faber-medium.onnx"; curl -fsSL --retry 5 -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
+          python - <<'PY'
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx')
+          for s in '° ² ³ ⁴ ⁵ ⁶ ⁰ ⁻ ⁺ ⁿ ₀ ₁ ₂ ₃ ₄ ₙ ᵢ ≥ ≤ ≈ ≠ ± × ÷ √ Σ ∑ π Ω μ µ α β γ δ θ λ φ ω Δ ∝ ∞ → ← ↑ ↓ ⇒ ↔ ∈ ∩ ∪ ∧ ∨ ¬ ½ ¼ ¾ · § ª º ‰ £ €'.split():
+              a = ''.join(sum(v.phonemize(f'casa x {s} 5 bola.'), [])); z = ''.join(sum(v.phonemize('casa x 5 bola.'), []))
+              print('SIMB', s, 'MUDO' if a == z else 'fala', a)
+          for s in ['36 a 37 grausC', '37 °C', '100 m²', '50 m³', 'km²', '25 kN', '2,5 mm²', '1.200 cm²', 'CO₂', 'P 1 ≥ 18', 'QL² ou 8', '3 L por s', '2⁵ igual a 32', '1/√n', 'm/s', 'kg/m³', '10⁻⁵', 'a⁻¹']:
+              print('FRASE', s, '=>', ''.join(sum(v.phonemize(s), [])))
+          PY
