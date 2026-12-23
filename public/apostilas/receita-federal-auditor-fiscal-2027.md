@@ -1,32 +1,31 @@
-# Apostila Receita Federal Auditor-Fiscal — Pré-edital 2027 (FGV) — PDF + Audiobook
+# Apostila Receita Federal Auditor-Fiscal (FGV) — PDF + Audiobook
 
-> Comece antes do edital da Receita Federal: 3.958 páginas, 4.315 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 118,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, feita pelo programa provisório de 2026 e pela legislação de dezembro de 2026, com atualização gratuita quando o novo edital for publicado.
+> Apostila Receita Federal 2027 Auditor-Fiscal (FGV) + audiobook é um material digital de R$ 118,90, em pagamento único, que reúne 3.966 páginas e 4.314 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Auditor-Fiscal da Receita Federal do Brasil (nível superior). Referências para a seleção dos assuntos e o treino de questões: Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Auditor-Fiscal e a banca FGV (Fundação Getulio Vargas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/receita-federal-auditor-fiscal-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/receita-federal-auditor-fiscal-2027.md
 - **Preço:** R$ 118,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 3.958 páginas e 4.315 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 3.966 páginas e 4.314 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Auditor-Fiscal da Receita Federal do Brasil (nível superior)
-- **Concurso / referência:** Receita Federal — Auditor-Fiscal (pré-edital; programa provisório de 27/11/2026, retificado em 30/11/2026; estrutura da prova do Edital nº 1/2022, FGV) · Referência: FGV (contratada para o novo concurso; também banca do edital de 2022) · Pré-edital · edição de 01/12/2026 · programa provisório retificado em 30/11/2026 e legislação vigente em dezembro de 2026
+- **Concurso / referência:** Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Auditor-Fiscal · Banca FGV (Fundação Getulio Vargas) · Pós-edital · edição de 23/12/2026 · Edital nº 1/2026 – RFB (FGV)
 - **Autoria editorial:** Trilha Aprova
 - **Entrega e garantia:** Acesso digital imediato em todo o Brasil · 7 dias de arrependimento (CDC art. 49)
 
 ## O que está incluído no combo
-1. **Caderno de Simulados** — 2 simulados de 140 questões + 4.035 questões comentadas
-2. **Apostila Completa** — 3.958 páginas: básicos + todos os específicos
-3. **Discursiva e Lei Seca** — discursiva de 2 questões, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro
+1. **Caderno de Simulados** — 2 simulados de 140 questões + 4.034 questões comentadas
+2. **Apostila Completa** — 3.966 páginas: básicos + todos os específicos do edital
+3. **Discursiva e Lei Seca** — discursivas de Tributário e Aduaneira, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 3.958 páginas
-- 4.315 questões comentadas de múltipla escolha (A a E, modelo FGV)
-- 2 simulados de 140 questões: 80 básicas + 60 específicas, na divisão do programa de 2026
-- Segue o programa provisório de 27/11/2026, retificado em 30/11/2026
+- PDF único com 3.966 páginas, feito pelo Edital nº 1/2026 da Receita Federal (FGV)
+- 4.314 questões comentadas de múltipla escolha (A a E, modelo FGV)
+- 2 simulados de 140 questões: 60 básicas + 80 específicas, na divisão do edital
+- Discursiva: 2 questões de 30 pontos, uma de Direito Tributário e uma de Legislação Aduaneira, com questões-modelo comentadas
+- Contabilidade Avançada, Auditoria, Economia e Comércio Internacional
 - Código de Defesa do Contribuinte (LC 225/2026): devedor contumaz, Confia, Sintonia e OEA
 - Reforma tributária: IBS, CBS, Imposto Seletivo e Regulamento da CBS (Decreto 12.955/2026)
-- Contabilidade Avançada, Auditoria, Economia e Comércio Internacional do programa novo
-- Discursiva de 2 questões de 30 pontos com questões-modelo comentadas
 - Caderno de lei seca: CF tributária, CTN, PAF, Lei 8.137, LC 225, Lei 9.430 e Regulamento Aduaneiro
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
@@ -44,30 +43,45 @@
 ## Ficha do concurso
 - **Órgão e local:** Nacional (unidades da Receita Federal)
 - **Cargo:** Auditor-Fiscal da Receita Federal do Brasil
-- **Banca organizadora:** FGV (contratada para o novo concurso; também banca do edital de 2022)
+- **Banca organizadora:** FGV (Fundação Getulio Vargas)
 - **Vagas:** 30
 - **Remuneração:** R$ 22.921,71
 - **Requisito:** Curso superior completo em qualquer área
+- **Taxa de inscrição:** R$ 230,00
 - **Inscrições:** 21/12/2026 a 04/02/2027
+- **Data da prova:** 21/03/2027
 
 ## Adequação ao concurso
-Esta é uma edição pré-edital para Auditor-Fiscal da Receita Federal. O conteúdo segue o programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, e a estrutura da prova é a do último edital (Edital nº 1/2022, FGV), adaptada à nova divisão das disciplinas. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Auditor-Fiscal da Receita Federal do Brasil (nível superior). A seleção dos assuntos segue o conteúdo programático do edital de Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Auditor-Fiscal. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/receita-federal-auditor-fiscal-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 118,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta é uma edição pré-edital para Auditor-Fiscal da Receita Federal. O conteúdo segue o programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, e a estrutura da prova é a do último edital (Edital nº 1/2022, FGV), adaptada à nova divisão das disciplinas. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Auditor-Fiscal da Receita Federal do Brasil (nível superior). A seleção dos assuntos segue o conteúdo programático do edital de Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Auditor-Fiscal. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
-### O concurso de Auditor-Fiscal da Receita Federal já tem edital publicado?
-Sim. As inscrições vão de 21/12/2026 a 04/02/2027, com taxa de R$ 230,00 para Auditor-Fiscal, e as provas estão previstas para 21/03/2027. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (30 para Auditor-Fiscal e 116 para Analista-Tributário), e a FGV foi contratada como banca. A Receita divulgou o programa provisório em 27/11/2026 e o retificou em 30/11/2026. Esta apostila ainda é a edição pré-edital.
+### Quando é a prova da Receita Federal 2027 para Auditor-Fiscal?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-auditor-fiscal-2027#edital-datas)
 
-### O que cai na prova de Auditor-Fiscal?
-Pelo programa provisório retificado, os conhecimentos básicos são Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Economia, Administração Geral e Pública e Fluência em Dados. Os específicos são Contabilidade Geral e Avançada, Auditoria, Direito Tributário, Direito Previdenciário, Legislação Tributária, Comércio Internacional e Legislação Aduaneira.
+A FGV prevê as provas objetiva e discursiva para 21/03/2027, em todas as capitais. As inscrições vão de 21/12/2026 até as 16h de 04/02/2027, com taxa de R$ 230,00 para Auditor-Fiscal. O Edital nº 1/2026, de 18/12/2026, oferece 146 vagas de nível superior: 30 para Auditor-Fiscal e 116 para Analista-Tributário.
 
-### Como foi a prova de Auditor-Fiscal no último concurso?
-No Edital nº 1/2022, da FGV, a prova objetiva teve 140 questões de múltipla escolha com cinco alternativas, e era preciso acertar pelo menos 50% em cada módulo, sem zerar disciplina. A discursiva teve 2 questões de 30 pontos, com mínimo de 30 dos 60 pontos. Os simulados desta apostila usam 80 questões básicas e 60 específicas, na divisão do programa de 2026.
+### O que cai na prova de Auditor-Fiscal da Receita Federal?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-auditor-fiscal-2027#o-que-cai)
+
+São 140 questões de múltipla escolha. Os conhecimentos básicos somam 60: Língua Portuguesa (10 questões), Língua Inglesa (6), Raciocínio Lógico-Matemático e Estatística (6), Direito Constitucional (8), Direito Administrativo (8), Economia e Finanças Públicas (6), Administração Geral e Pública (6) e Fluência em Dados (10). Os específicos somam 80, com peso 2: Contabilidade Geral e Avançada (12), Auditoria (10), Direito Tributário (12), Direito Previdenciário (10), Legislação Tributária (12), Comércio Internacional (12) e Legislação Aduaneira (12). A apostila segue essa divisão.
+
+### Quanto preciso acertar para passar na prova de Auditor-Fiscal?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-auditor-fiscal-2027#nota-minima)
+
+O edital exige pelo menos 50% de acertos nos básicos (30 questões), 50% nos específicos (40 questões) e nenhuma disciplina zerada. A discursiva tem 2 questões de 30 pontos, uma de Direito Tributário e uma de Legislação Aduaneira, com 20 a 30 linhas cada resposta e mínimo de 30 dos 60 pontos. Só é corrigida a de quem fica dentro do limite de classificação.
+
+### A apostila segue o edital publicado em dezembro de 2026?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-auditor-fiscal-2027#edital-conferido)
+
+Sim. O conteúdo foi comparado item por item com o conteúdo programático do Edital nº 1/2026 – RFB. Os 2 simulados têm 60 questões básicas e 80 específicas, com a mesma quantidade por disciplina do edital.
 
 ### A apostila traz a reforma tributária e o Código de Defesa do Contribuinte?
 Sim. Traz a Constituição com a EC nº 132/2023 (IBS, CBS, Imposto Seletivo e Comitê Gestor), a LC nº 214/2025, o Regulamento da CBS (Decreto nº 12.955/2026), a LC nº 225/2026 (devedor contumaz, Confia, Sintonia e OEA), a reforma do IR da Lei nº 15.270/2025 e o CTN e o Decreto 70.235/1972 na redação vigente.
@@ -75,11 +89,8 @@ Sim. Traz a Constituição com a EC nº 132/2023 (IBS, CBS, Imposto Seletivo e C
 ### Qual é o requisito e a remuneração do cargo?
 O cargo exige curso superior completo em qualquer área e a remuneração inicial é de R$ 22.921,71.
 
-### E se o novo edital mudar o conteúdo?
-Quem comprar recebe sem custo a versão atualizada, conferida item por item com o novo edital.
-
 ### Quanto custa a apostila da Receita Federal Auditor-Fiscal?
-R$ 118,90 em pagamento único, com PDF de 3.958 páginas, 4.315 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital.
+R$ 118,90 em pagamento único, com PDF de 3.966 páginas, 4.314 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook em 8 capítulos.
 
 ### Onde comprar a apostila em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.

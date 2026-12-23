@@ -1,32 +1,31 @@
-# Apostila Receita Federal Analista-Tributário — Pré-edital 2027 (FGV) — PDF + Audiobook
+# Apostila Receita Federal Analista-Tributário (FGV) — PDF + Audiobook
 
-> Comece antes do edital da Receita Federal: 3.648 páginas no programa provisório de 27/11/2026, 4.028 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 110,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, com atualização gratuita quando o novo edital for publicado.
+> Apostila Receita Federal 2027 Analista-Tributário (FGV) + audiobook é um material digital de R$ 110,90, em pagamento único, que reúne 3.640 páginas e 4.027 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Analista-Tributário da Receita Federal do Brasil (nível superior). Referências para a seleção dos assuntos e o treino de questões: Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário e a banca FGV (Fundação Getulio Vargas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027.md
 - **Preço:** R$ 110,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 3.648 páginas e 4.028 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 3.640 páginas e 4.027 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Analista-Tributário da Receita Federal do Brasil (nível superior)
-- **Concurso / referência:** Receita Federal — Analista-Tributário (pré-edital; programa provisório de 27/11/2026) · Referência: FGV (contratada para o novo concurso; também banca do edital de 2022) · Pré-edital · edição de 2/12/2026 · programa provisório de 27/11/2026 · legislação vigente em dezembro de 2026
+- **Concurso / referência:** Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário · Banca FGV (Fundação Getulio Vargas) · Pós-edital · edição de 23/12/2026 · Edital nº 1/2026 – RFB (FGV)
 - **Autoria editorial:** Trilha Aprova
 - **Entrega e garantia:** Acesso digital imediato em todo o Brasil · 7 dias de arrependimento (CDC art. 49)
 
 ## O que está incluído no combo
-1. **Caderno de Simulados** — 2 simulados de 140 questões + 3.748 questões comentadas
-2. **Apostila Completa** — 3.648 páginas: básicos + todos os específicos do programa de 2026
-3. **Discursiva e Lei Seca** — discursiva de 30 pontos, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro
+1. **Caderno de Simulados** — 2 simulados de 140 questões + 3.747 questões comentadas
+2. **Apostila Completa** — 3.640 páginas: básicos + todos os específicos do edital
+3. **Discursiva e Lei Seca** — discursiva de Tributário e Previdenciário, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 3.648 páginas
-- 4.028 questões comentadas de múltipla escolha (A a E, modelo FGV)
-- Segue o programa provisório de Analista-Tributário de 27/11/2026
-- 2 simulados de 140 questões: a distribuição de 2022 (70 + 70) aplicada à divisão de 2026
+- PDF único com 3.640 páginas, feito pelo Edital nº 1/2026 da Receita Federal (FGV)
+- 4.027 questões comentadas de múltipla escolha (A a E, modelo FGV)
+- 2 simulados de 140 questões: 60 básicas + 80 específicas, na divisão do edital
+- Discursiva: 1 questão de 30 pontos, de Direito Tributário e Previdenciário, com questões-modelo comentadas
 - CTN, processo administrativo fiscal e Código de Defesa do Contribuinte (LC 225/2026)
 - Reforma tributária: IBS, CBS, Regulamento da CBS, Imposto Seletivo e Simples Nacional
 - IR com a Lei 15.270/2025 e Legislação Aduaneira pelo Regulamento Aduaneiro
-- Discursiva de 30 pontos com questões-modelo comentadas
 - Caderno de lei seca: CF tributária, CTN, PAF, LC 225, Lei 9.430, Lei 8.137 e Regulamento Aduaneiro
 - Audiobook em 8 capítulos + resumo narrado
 - Pagamento único — sem assinatura
@@ -44,27 +43,45 @@
 ## Ficha do concurso
 - **Órgão e local:** Nacional (unidades da Receita Federal)
 - **Cargo:** Analista-Tributário da Receita Federal do Brasil
-- **Banca organizadora:** FGV (contratada para o novo concurso; também banca do edital de 2022)
+- **Banca organizadora:** FGV (Fundação Getulio Vargas)
 - **Vagas:** 116
 - **Remuneração:** R$ 12.735,99
 - **Requisito:** Curso superior completo em qualquer área
+- **Taxa de inscrição:** R$ 130,00
 - **Inscrições:** 21/12/2026 a 04/02/2027
+- **Data da prova:** 21/03/2027
 
 ## Adequação ao concurso
-Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Analista-Tributário da Receita Federal do Brasil (nível superior). A seleção dos assuntos segue o conteúdo programático do edital de Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/receita-federal-analista-tributario-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 110,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a Analista-Tributário da Receita Federal do Brasil (nível superior). A seleção dos assuntos segue o conteúdo programático do edital de Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
-### O concurso da Receita Federal já tem edital publicado?
-Sim. As inscrições vão de 21/12/2026 a 04/02/2027, com taxa de R$ 130,00 para Analista-Tributário, e as provas estão previstas para 21/03/2027. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (116 para Analista-Tributário e 30 para Auditor-Fiscal), e a FGV foi contratada como banca. Em 27/11/2026 a Receita Federal divulgou o programa provisório, que esta apostila segue. A edição ainda é a pré-edital.
+### Quando é a prova da Receita Federal 2027 para Analista-Tributário?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027#edital-datas)
 
-### Como foi a prova de Analista-Tributário no último concurso?
-No Edital nº 1/2022, da FGV, a prova objetiva teve 140 questões de múltipla escolha com cinco alternativas: 70 de conhecimentos básicos e 70 de específicos. Era preciso acertar pelo menos 50% em cada módulo, sem zerar disciplina. Houve ainda 1 questão discursiva de 30 pontos. No programa provisório de 2026, Direito Constitucional e Administrativo passaram para os básicos e Contabilidade Geral para os específicos.
+A FGV prevê as provas objetiva e discursiva para 21/03/2027, em todas as capitais. As inscrições vão de 21/12/2026 até as 16h de 04/02/2027, com taxa de R$ 130,00 para Analista-Tributário. O Edital nº 1/2026, de 18/12/2026, oferece 146 vagas de nível superior: 116 para Analista-Tributário e 30 para Auditor-Fiscal.
+
+### O que cai na prova de Analista-Tributário da Receita Federal?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027#o-que-cai)
+
+São 140 questões de múltipla escolha. Os conhecimentos básicos somam 60: Língua Portuguesa (10 questões), Língua Inglesa (8), Raciocínio Lógico-Matemático e Estatística (8), Direito Constitucional (8), Direito Administrativo (8), Administração Geral e Pública e Finanças Públicas (8) e Fluência em Dados (10). Os específicos somam 80, com peso 2: Contabilidade Geral (16), Direito Tributário e Previdenciário (20), Legislação Tributária (22) e Legislação Aduaneira (22). A apostila segue essa divisão.
+
+### Quanto preciso acertar para passar na prova de Analista-Tributário?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027#nota-minima)
+
+O edital exige pelo menos 50% de acertos nos básicos (30 questões), 50% nos específicos (40 questões) e nenhuma disciplina zerada. A discursiva tem 1 questão de 30 pontos, de Direito Tributário e Previdenciário, com 20 a 30 linhas cada resposta e mínimo de 15 dos 30 pontos. Só é corrigida a de quem fica dentro do limite de classificação.
+
+### A apostila segue o edital publicado em dezembro de 2026?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027#edital-conferido)
+
+Sim. O conteúdo foi comparado item por item com o conteúdo programático do Edital nº 1/2026 – RFB. Os 2 simulados têm 60 questões básicas e 80 específicas, com a mesma quantidade por disciplina do edital.
 
 ### A apostila está atualizada com a reforma tributária?
 Sim. Traz a Constituição com a EC nº 132/2023 (IBS, CBS, Imposto Seletivo e Comitê Gestor), a transição de 2026 a 2033, a LC nº 214/2025, o Regulamento da CBS, o Código de Defesa do Contribuinte (LC nº 225/2026), a reforma do IR da Lei nº 15.270/2025 e o CTN e o Decreto 70.235/1972 na redação vigente.
@@ -72,11 +89,8 @@ Sim. Traz a Constituição com a EC nº 132/2023 (IBS, CBS, Imposto Seletivo e C
 ### Qual é o requisito e a remuneração do cargo?
 O cargo exige curso superior completo em qualquer área e a remuneração inicial é de R$ 12.735,99.
 
-### E se o novo edital mudar o conteúdo?
-Quem comprar recebe sem custo a versão atualizada, conferida item por item com o novo edital.
-
 ### Quanto custa a apostila da Receita Federal Analista-Tributário?
-R$ 110,90 em pagamento único, com PDF de 3.648 páginas, 4.028 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital.
+R$ 110,90 em pagamento único, com PDF de 3.640 páginas, 4.027 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook em 8 capítulos.
 
 ### Onde comprar a apostila em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.
