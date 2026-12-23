@@ -111,11 +111,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['agente de polícia', 'pernambuco', 'cebraspe', 'gabarito', 'simulado'],
     },
     'cofen-advogado-2027': {
-        'pages': 1664,
+        'pages': 1666,
         'topics': ['cofen', 'advogado', 'gabarito', 'simulado', 'lei 14.133'],
     },
     'cofen-analista-tecnico-2027': {
-        'pages': 1279,
+        'pages': 1280,
         'topics': ['cofen', 'analista técnico', 'gabarito', 'simulado', 'decreto nº 11.246'],
     },
     'cofen-analista-de-comunicacao-2027': {
@@ -123,35 +123,35 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['cofen', 'analista de comunicação', 'gabarito', 'simulado', 'lei nº 15.263'],
     },
     'cofen-analista-de-tic-2027': {
-        'pages': 1169,
+        'pages': 1170,
         'topics': ['cofen', 'analista de tic', 'gabarito', 'simulado', 'in sgd/me nº 94/2022'],
     },
     'cofen-analista-de-sistemas-2027': {
-        'pages': 1200,
+        'pages': 1205,
         'topics': ['cofen', 'analista de sistemas', 'gabarito', 'simulado', 'bpmn'],
     },
     'cofen-contador-2027': {
-        'pages': 1532,
+        'pages': 1533,
         'topics': ['cofen', 'contador', 'gabarito', 'simulado', 'lei nº 4.320/1964'],
     },
     'cofen-arquivista-2027': {
-        'pages': 1206,
+        'pages': 1207,
         'topics': ['cofen', 'arquivista', 'gabarito', 'simulado', 'lei nº 8.159/1991'],
     },
     'cofen-analista-de-gestao-de-pessoas-2027': {
-        'pages': 1349,
+        'pages': 1351,
         'topics': ['cofen', 'gestão de pessoas', 'gabarito', 'simulado', 'lei nº 6.019/1974'],
     },
     'cofen-analista-de-pessoal-2027': {
-        'pages': 1417,
+        'pages': 1418,
         'topics': ['cofen', 'analista de pessoal', 'gabarito', 'simulado', 'lei nº 7.418/1985'],
     },
     'cofen-analista-de-suporte-tecnico-2027': {
-        'pages': 1188,
+        'pages': 1193,
         'topics': ['cofen', 'analista de suporte técnico', 'gabarito', 'simulado', 'service desk'],
     },
     'cofen-bibliotecario-2027': {
-        'pages': 1158,
+        'pages': 1161,
         'topics': ['cofen', 'bibliotecário', 'gabarito', 'simulado', 'cdu'],
     },
     'dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027': {
@@ -171,7 +171,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['dpdf', 'redes de computadores', 'gabarito', 'simulado', 'lei nº 14.133'],
     },
     'dpdf-analista-de-apoio-a-assistencia-judiciaria-2027': {
-        'pages': 4186,
+        'pages': 4192,
         'topics': ['dpdf', 'defensoria', 'gabarito', 'simulado', 'lodf'],
     },
     'coren-sp-analista-suporte-gestao-2027': {
@@ -187,7 +187,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['escriturário', 'cesgranrio', 'banco do brasil', 'gabarito', 'simulado'],
     },
     'receita-federal-auditor-fiscal-2027': {
-        'pages': 3957,
+        'pages': 3958,
         'topics': ['auditor-fiscal', 'fgv', 'receita federal', 'gabarito', 'simulado'],
     },
     'caixa-tecnico-bancario-novo-2027': {
@@ -199,11 +199,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['policial rodoviário federal', 'cebraspe', 'contran', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-2027': {
-        'pages': 1650,
+        'pages': 1651,
         'topics': ['enfermeiro', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-fiscal-2027': {
-        'pages': 1429,
+        'pages': 1430,
         'topics': ['enfermeiro fiscal', 'cofen', 'quadrix', 'gabarito', 'simulado'],
     },
     'coren-sp-enfermeiro-apoio-2027': {
@@ -283,7 +283,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['sp águas', 'recursos hídricos', 'outorga', 'gabarito', 'simulado'],
     },
     'pc-ac-oficial-investigador-2026': {
-        'pages': 1962,
+        'pages': 1969,
         'topics': ['pc-ac', 'oficial investigador', 'acre', 'gabarito', 'simulado'],
     },
     'ministerio-saude-tecnico-analista-2026': {
@@ -295,11 +295,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['são joão de meriti', 'mediador', 'tecnologia assistiva', 'gabarito', 'simulado'],
     },
     'guarda-municipal-sao-goncalo-2026': {
-        'pages': 1754,
+        'pages': 1756,
         'topics': ['são gonçalo', 'guarda municipal', 'lei nº 1.625', 'gabarito', 'simulado'],
     },
     'guarda-civil-municipal-angra-dos-reis-2026': {
-        'pages': 1694,
+        'pages': 1695,
         'topics': ['angra dos reis', 'guarda civil municipal', 'gcmar', 'gabarito', 'simulado'],
     },
     'jandira-professor-peb-i-2027': {
@@ -379,7 +379,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['língua portuguesa', 'literatura', 'maranhão', 'gabarito', 'simulado'],
     },
     'receita-federal-analista-tributario-2027': {
-        'pages': 3647,
+        'pages': 3648,
         'topics': ['analista-tributário', 'receita federal', 'código tributário nacional', 'gabarito', 'simulado'],
     },
     'inss-tecnico-do-seguro-social-2026': {
@@ -387,7 +387,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['técnico do seguro social', 'inss', 'seguridade social', 'gabarito', 'simulado'],
     },
     'camara-santa-helena-de-goias-analista-legislativo-2027': {
-        'pages': 972,
+        'pages': 973,
         'topics': ['analista legislativo', 'santa helena', 'técnica legislativa', 'gabarito', 'simulado'],
     },
     'aparecida-de-goiania-agente-educativo-2026': {
@@ -423,7 +423,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['matemática', 'raciocínio lógico', 'gabarito', 'simulado'],
     },
     'direito-constitucional-administrativo-concursos': {
-        'pages': 807,
+        'pages': 808,
         'topics': ['direito constitucional', 'administrativo', 'gabarito', 'simulado'],
     },
     'cadernos-questoes-por-banca': {
@@ -472,7 +472,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['informática', 'excel', 'gabarito', 'simulado'],
     },
     'seplan-ma-analista-financas-controle-2027': {
-        'pages': 2166,
+        'pages': 2182,
         'topics': ['seplan-ma', 'auditoria', 'gabarito', 'simulado', 'controle interno', 'redação'],
     },
     'seplan-ma-analista-planejamento-orcamento-2027': {
@@ -484,7 +484,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['seplan-ma', 'políticas públicas', 'gabarito', 'simulado', 'responsabilidade fiscal', 'redação'],
     },
     'stc-ma-auditor-area-geral-2027': {
-        'pages': 2309,
+        'pages': 2326,
         'topics': ['stc-ma', 'auditoria', 'gabarito', 'simulado', 'responsabilidade fiscal', 'estudo de caso'],
     },
     'sead-ma-tecnico-em-contabilidade-2027': {
@@ -496,7 +496,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['sead-ma', 'administração', 'gabarito', 'simulado', 'responsabilidade fiscal', 'lei nº 14.133'],
     },
     'detran-ma-analista-de-transito-2027': {
-        'pages': 2360,
+        'pages': 2361,
         'topics': ['detran-ma', 'código de trânsito', 'gabarito', 'simulado', 'contran', 'lei nº 14.133'],
     },
     'sema-ma-tecnico-ambiental-2027': {
@@ -512,27 +512,27 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['sema-ma', 'engenheiro agrônomo', 'fcc', 'código florestal', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-jornalismo-2027': {
-        'pages': 1288,
+        'pages': 1289,
         'topics': ['câmara dos deputados', 'jornalismo', 'cebraspe', 'regimento interno', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-arquivologia-2027': {
-        'pages': 1100,
+        'pages': 1101,
         'topics': ['câmara dos deputados', 'arquivologia', 'cebraspe', 'regimento interno', 'lei nº 8.159', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-engenharia-civil-2027': {
-        'pages': 974,
+        'pages': 973,
         'topics': ['câmara dos deputados', 'engenharia civil', 'cebraspe', 'regimento interno', 'lei nº 5.194', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027': {
-        'pages': 990,
+        'pages': 994,
         'topics': ['câmara dos deputados', 'engenharia elétrica', 'cebraspe', 'regimento interno', 'nr 10', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027': {
-        'pages': 932,
+        'pages': 937,
         'topics': ['câmara dos deputados', 'engenharia eletrônica', 'cebraspe', 'regimento interno', 'tv 3.0', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027': {
-        'pages': 937,
+        'pages': 942,
         'topics': ['câmara dos deputados', 'engenharia mecânica', 'cebraspe', 'regimento interno', 'pmoc', 'gabarito', 'simulado', 'lei seca'],
     },
     'eags-2028-administracao': {
@@ -580,7 +580,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['seedf', 'pedagogia', 'instituto quadrix', 'lei nº 5.105', 'lei nº 15.388', 'currículo em movimento', 'estratégia de matrícula', 'gabarito comentado — simulado 2'],
     },
     'confef-assistente-administrativo-2027': {
-        'pages': 905,
+        'pages': 907,
         'topics': ['confef', 'assistente administrativo', 'lei nº 9.696', 'regimento interno do confef', 'gabarito comentado — simulado 2', 'caderno de legislação'],
     },
     'camara-dos-deputados-analista-legislativo-museologo-2027': {
@@ -588,7 +588,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['câmara dos deputados', 'museólogo', 'cebraspe', 'regimento interno', 'estatuto de museus', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-biblioteconomia-2027': {
-        'pages': 1071,
+        'pages': 1072,
         'topics': ['câmara dos deputados', 'biblioteconomia', 'cebraspe', 'regimento interno', 'lei nº 9.674', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027': {
@@ -596,11 +596,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['câmara dos deputados', 'divulgação institucional', 'cebraspe', 'regimento interno', 'publicidade', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-relacoes-publicas-2027': {
-        'pages': 1338,
+        'pages': 1339,
         'topics': ['câmara dos deputados', 'relações públicas', 'cebraspe', 'regimento interno', 'cerimonial', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-registro-e-redacao-2027': {
-        'pages': 1181,
+        'pages': 1183,
         'topics': ['câmara dos deputados', 'registro e redação', 'cebraspe', 'regimento interno', 'gabarito', 'simulado', 'lei seca'],
     },
     'sema-ma-analista-ambiental-biologo-2027': {
@@ -608,7 +608,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['sema-ma', 'biólogo', 'fcc', 'fauna', 'gabarito', 'simulado', 'lei seca'],
     },
     'iprev-ma-tecnico-previdenciario-2027': {
-        'pages': 2185,
+        'pages': 2187,
         'topics': ['iprev', 'previdenciário', 'fcc', 'rpps', 'gabarito', 'simulado', 'lei seca'],
     },
     'fase-ma-especialista-socioeducativo-terapia-ocupacional-2027': {
@@ -624,7 +624,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['fase-ma', 'enfermagem', 'fcc', 'sinase', 'gabarito', 'simulado', 'lei seca'],
     },
     'fase-ma-especialista-socioeducativo-direito-2027': {
-        'pages': 2462,
+        'pages': 2464,
         'topics': ['fase-ma', 'direito', 'fcc', 'sinase', 'gabarito', 'simulado', 'lei seca'],
     },
     'fase-ma-especialista-socioeducativo-servico-social-2027': {
