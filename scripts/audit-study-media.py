@@ -314,6 +314,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 657,
         'topics': ['jandira', 'peb i', 'vunesp', 'magda soares', 'gabarito', 'simulado'],
     },
+    'osasco-tecnico-em-farmacia-2027': {
+        'pages': 957,
+        'topics': ['osasco', 'técnico em farmácia', 'vunesp', '344/1998', 'gabarito', 'simulado'],
+    },
     'osasco-inspetor-de-alunos-2027': {
         'pages': 964,
         'topics': ['osasco', 'inspetor de alunos', 'vunesp', '13.185/2015', 'gabarito', 'simulado'],
