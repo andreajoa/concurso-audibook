@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 1.759 questões comentadas + 2 simulados
-2. **Apostila Completa** — 13 módulos · 807 páginas: da CF à Lei 14.133
+2. **Apostila Completa** — 13 módulos · 808 páginas: da CF à Lei 14.133
 3. **Caderno de Letra da Lei** — art. 5º, art. 37, 8.112, 9.784, 14.133, LAI
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- 807 páginas em 13 módulos, com leitura confortável
+- 808 páginas em 13 módulos, com leitura confortável
 - 1.759 questões comentadas, com o texto literal da lei no gabarito
 - Itens de Certo ou Errado no estilo Cebraspe
 - 2 simulados de 40 questões com gabarito comentado

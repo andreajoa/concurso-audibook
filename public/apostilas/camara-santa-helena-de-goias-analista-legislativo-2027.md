@@ -1,11 +1,11 @@
 # Apostila Analista Legislativo Câmara Santa Helena 2027 (ITAME) — PDF + Audiobook
 
-> Analista Legislativo - Câmara de Santa Helena de Goiás 2027 + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 972 páginas e 1.787 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Analista Legislativo (nível superior), Câmara Municipal de Santa Helena de Goiás/GO. Referências para a seleção dos assuntos e o treino de questões: Câmara Municipal de Santa Helena de Goiás - Concurso Público 01/2026 e a banca ITAME.
+> Analista Legislativo - Câmara de Santa Helena de Goiás 2027 + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 973 páginas e 1.787 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Analista Legislativo (nível superior), Câmara Municipal de Santa Helena de Goiás/GO. Referências para a seleção dos assuntos e o treino de questões: Câmara Municipal de Santa Helena de Goiás - Concurso Público 01/2026 e a banca ITAME.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/camara-santa-helena-de-goias-analista-legislativo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/camara-santa-helena-de-goias-analista-legislativo-2027.md
 - **Preço:** R$ 40,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 972 páginas e 1.787 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 973 páginas e 1.787 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Analista Legislativo (nível superior), Câmara Municipal de Santa Helena de Goiás/GO
 - **Concurso / referência:** Câmara Municipal de Santa Helena de Goiás - Concurso Público 01/2026 · Banca ITAME · Pós-edital 01/2026, edição de 20/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 40 + 1.707 questões comentadas
-2. **Apostila Completa** — 972 páginas: todo o edital de nível superior
+2. **Apostila Completa** — 973 páginas: todo o edital de nível superior
 3. **Caderno de Legislação** — Lei Orgânica, Regimento Interno, Estatuto e Leis 3.207 e 3.208
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 972 páginas
+- PDF único com 973 páginas
 - 1.787 questões comentadas, 4 alternativas como na prova
 - 2 simulados de 40 questões com a distribuição e os pesos do nível superior
 - Constituição e Município, técnica legislativa (LC 95/1998) e LINDB
