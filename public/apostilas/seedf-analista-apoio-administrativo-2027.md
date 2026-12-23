@@ -56,11 +56,28 @@
 O material é voltado a Candidatos com ensino superior completo em qualquer área que vão fazer a prova de Analista em Políticas Públicas e Gestão Educacional – Apoio Administrativo (cargo 73) da Secretaria de Educação do DF. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 73: Analista em Políticas Públicas e Gestão Educacional – Apoio Administrativo. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/seedf-analista-apoio-administrativo-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 35,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Candidatos com ensino superior completo em qualquer área que vão fazer a prova de Analista em Políticas Públicas e Gestão Educacional – Apoio Administrativo (cargo 73) da Secretaria de Educação do DF. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 73: Analista em Políticas Públicas e Gestão Educacional – Apoio Administrativo. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Onde ver uma amostra grátis em PDF da apostila SEEDF 2027 para Analista de Apoio Administrativo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#apostila-pdf)
+
+Na página de Analista de Apoio Administrativo da Trilha Aprova, abra “Experimente antes de comprar” e selecione “Ler a amostra em PDF”. A prévia gratuita é do cargo 73 da SEEDF. A edição completa inclui arquivo, redação oficial e contratações públicas, dois simulados e oito capítulos de audiobook.
+
+### Como revisar redação oficial e arquivo para Analista de Apoio Administrativo da SEEDF?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#redacao-oficial)
+
+O capítulo 7 do audiobook de Apoio Administrativo da SEEDF reúne redação oficial, patrimônio e arquivo. Simule o recebimento de um documento, redija um encaminhamento curto e explique onde arquivá-lo. Confira a redação no trecho da apostila sobre o Manual do GDF e revise os itens que errou.
+
+### Onde estudar a Lei 14.133 e o Decreto 44.330 do DF para Apoio Administrativo da SEEDF?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#licitacoes-df)
+
+Na apostila de Apoio Administrativo da SEEDF, o módulo de contratações aborda a Lei nº 14.133/2021 e o Decreto distrital nº 44.330/2023. Revise o capítulo 8 do audiobook e faça duas colunas no caderno. Para cada item comentado, anote qual norma foi usada e qual expressão decidiu o gabarito.
 
 ### Quantas vagas há para Apoio Administrativo no concurso da SEEDF e qual é o salário?
 O edital oferece 300 vagas imediatas para Analista em Políticas Públicas e Gestão Educacional – Apoio Administrativo, mais 900 de cadastro de reserva. O vencimento é de R$ 3.166,42, mais a gratificação GIC de R$ 2.216,49 e auxílio-alimentação de R$ 640,00, para 40 horas semanais.

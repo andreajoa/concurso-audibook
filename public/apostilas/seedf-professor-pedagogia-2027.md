@@ -55,11 +55,28 @@
 O material é voltado a Candidatos com licenciatura em Pedagogia ou Normal Superior que vão fazer a prova de Professor de Educação Básica – Pedagogia (cargo 68) da Secretaria de Educação do DF. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 68: Professor de Educação Básica – Pedagogia. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/seedf-professor-pedagogia-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 35,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Candidatos com licenciatura em Pedagogia ou Normal Superior que vão fazer a prova de Professor de Educação Básica – Pedagogia (cargo 68) da Secretaria de Educação do DF. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 68: Professor de Educação Básica – Pedagogia. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Onde ver uma amostra grátis em PDF da apostila SEEDF 2027 para Professor de Educação Básica em Pedagogia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-professor-pedagogia-2027#apostila-pdf)
+
+Na página de Professor de Educação Básica em Pedagogia da Trilha Aprova, abra “Experimente antes de comprar” e selecione “Ler a amostra em PDF”. A prévia gratuita é do cargo 68 da SEEDF. A edição completa inclui Currículo em Movimento, BNCC e estudo de caso, dois simulados e oito capítulos de audiobook.
+
+### Como estudar Currículo em Movimento e BNCC para Professor de Pedagogia da SEEDF?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-professor-pedagogia-2027#curriculo-em-movimento)
+
+No capítulo 7 do audiobook de Pedagogia da SEEDF, revise as práticas pedagógicas e o Currículo em Movimento. Escolha uma atividade de sala de aula, identifique a aprendizagem prevista na BNCC e explique como avaliaria o resultado. Confira os dois documentos na apostila antes de resolver os itens comentados.
+
+### Como treinar o estudo de caso da SEEDF 2027 para Pedagogia com a apostila?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-professor-pedagogia-2027#estudo-de-caso)
+
+Use o capítulo 8 de Pedagogia da SEEDF e a seção de discursivas do PDF. Antes de ler o texto-modelo, escreva uma resposta em três partes. Descreva o problema da turma, proponha uma intervenção pedagógica e indique como acompanhar o progresso dos alunos. Depois compare sua resposta com o modelo.
 
 ### Quantas vagas há para professor de Pedagogia no concurso da SEEDF e qual é o salário?
 O edital oferece 611 vagas imediatas para Professor de Educação Básica – Pedagogia (305 de ampla concorrência, 123 para pessoas com deficiência, 122 para pessoas pretas e pardas e 61 para pessoas hipossuficientes), mais 3.658 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00.
