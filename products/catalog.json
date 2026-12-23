@@ -27981,5 +27981,190 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "marinha-aprendiz-marinheiro-2027": {
+    "slug": "marinha-aprendiz-marinheiro-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Marinha do Brasil — Concurso Público de Admissão às Escolas de Aprendizes-Marinheiros (CPAEAM/2027)",
+    "examBoard": "Marinha do Brasil",
+    "category": "Concursos públicos",
+    "name": "Apostila Marinha Aprendiz-Marinheiro 2027 (CPAEAM) em PDF + audiobook",
+    "shortName": "Marinha — Aprendiz-Marinheiro 2027",
+    "edition": "Pós-edital · edição de 23/12/2026 · Edital do CPAEAM/2027 (Anexo IV)",
+    "author": "Trilha Aprova",
+    "audience": "Jovens de 18 a 21 anos, homens e mulheres, com ensino médio, que vão prestar o concurso de Aprendiz-Marinheiro da Marinha do Brasil",
+    "currency": "brl",
+    "priceCents": 3590,
+    "stripePriceEnv": "STRIPE_PRICE_MARINHA_APRENDIZ_MARINHEIRO_2027",
+    "description": "Apostila digital para o concurso de Aprendiz-Marinheiro da Marinha do Brasil (CPAEAM/2027), feita pelo Anexo IV do edital, matéria por matéria. PDF único de 1.441 páginas com 2.922 questões comentadas de cinco alternativas (A a E), contando os 3 simulados de 50 questões na proporção exata da prova: 15 de Língua Portuguesa, 15 de Matemática, 15 de Ciências (Física e Química) e 5 de Inglês. Matemática do programa inteiro: conjuntos, aritmética, funções, logaritmos, progressões, contagem, probabilidade, matrizes, sistemas, trigonometria, geometria plana, espacial e analítica. Física: mecânica, hidrostática, termologia, óptica, ondas, eletricidade e magnetismo. Química: matéria, átomo, ligações, funções inorgânicas, reações, cálculos, soluções e introdução à química orgânica. Traz ainda o estudo da prova de 2024, com as questões de Matemática e Ciências resolvidas passo a passo, e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.441 páginas, feito pelo Anexo IV do edital CPAEAM/2027",
+      "2.922 questões comentadas de cinco alternativas (A a E)",
+      "3 simulados de 50 questões na proporção exata da prova (15 + 15 + 15 + 5)",
+      "Matemática completa, com contas resolvidas passo a passo",
+      "Física e Química explicadas do zero, com exemplos do dia a dia e do mar",
+      "Como a Marinha cobrou cada assunto na prova de 2024",
+      "Português: texto, gramática, crase, regência, concordância e figuras",
+      "Inglês: leitura, gramática e vocabulário do programa",
+      "Audiobook em 8 capítulos + resumo narrado para a véspera",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "marinha-aprendiz-marinheiro-2027/images/capa.png",
+      "pdfKey": "marinha-aprendiz-marinheiro-2027/docs/apostila-marinha-aprendiz-marinheiro-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Marinha_Aprendiz_Marinheiro_2027.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Aprendiz-Marinheiro 2027 (revisão da véspera)",
+        "key": "marinha-aprendiz-marinheiro-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Marinha_Aprendiz_Marinheiro.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso e Língua Portuguesa",
+          "key": "marinha-aprendiz-marinheiro-2027/audio/pt-br-v1/01-o-concurso-e-lingua-portuguesa.mp3",
+          "downloadName": "01-o-concurso-e-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática: aritmética, conjuntos, funções e logaritmos",
+          "key": "marinha-aprendiz-marinheiro-2027/audio/pt-br-v1/02-aritmetica-conjuntos-e-funcoes.mp3",
+          "downloadName": "02-aritmetica-conjuntos-e-funcoes.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Matemática: sequências, contagem, probabilidade, matrizes, sistemas e trigonometria",
+          "key": "marinha-aprendiz-marinheiro-2027/audio/pt-br-v1/03-contagem-matrizes-e-trigonometria.mp3",
+          "downloadName": "03-contagem-matrizes-e-trigonometria.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Matemática: geometria plana, espacial e analítica",
+          "key": "marinha-aprendiz-marinheiro-2027/audio/pt-br-v1/04-geometria.mp3",
+          "downloadName": "04-geometria.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Física: movimento, forças, energia e hidrostática",
+          "key": "marinha-aprendiz-marinheiro-2027/audio/pt-br-v1/05-fisica-movimento-forcas-e-energia.mp3",
+          "downloadName": "05-fisica-movimento-forcas-e-energia.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Física: calor, óptica, ondas, som, eletricidade e magnetismo",
+          "key": "marinha-aprendiz-marinheiro-2027/audio/pt-br-v1/06-fisica-calor-optica-ondas-e-eletricidade.mp3",
+          "downloadName": "06-fisica-calor-optica-ondas-e-eletricidade.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Química: matéria, átomo, ligações, funções, reações e química orgânica",
+          "key": "marinha-aprendiz-marinheiro-2027/audio/pt-br-v1/07-quimica.mp3",
+          "downloadName": "07-quimica.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Inglês: leitura, gramática e vocabulário",
+          "key": "marinha-aprendiz-marinheiro-2027/audio/pt-br-v1/08-ingles.mp3",
+          "downloadName": "08-ingles.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": true,
+      "source": "Marinha do Brasil, Edital do CPAEAM/2027 — inscrições de 25/01/2027 a 24/02/2027; prova objetiva em 25/04/2027, com 4 horas de duração",
+      "sourceUrl": "https://www.marinha.mil.br/sspm/"
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila de Aprendiz-Marinheiro 2027?",
+        "a": "R$ 35,90 em pagamento único, com PDF de 1.441 páginas, 2.922 questões comentadas de cinco alternativas, 3 simulados de 50 questões e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Aprendiz-Marinheiro em 2027?",
+        "a": "São 1.000 vagas: 840 para homens e 160 para mulheres. Do total, 700 são de ampla concorrência, 250 para pessoas pretas e pardas, 30 para indígenas e 20 para quilombolas, conforme o edital do CPAEAM/2027."
+      },
+      {
+        "id": "inscricao",
+        "q": "Quando abrem as inscrições para Aprendiz-Marinheiro 2027 e quanto custa?",
+        "a": "As inscrições vão de 25/01/2027 a 24/02/2027. A taxa é de R$ 56,00, com pagamento até 25/02/2027."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova de Aprendiz-Marinheiro 2027?",
+        "a": "A prova objetiva está marcada para 25/04/2027, com 4 horas de duração."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova de Aprendiz-Marinheiro?",
+        "a": "São 50 questões de cinco alternativas: 15 de Língua Portuguesa, 15 de Matemática, 15 de Ciências (Física e Química) e 5 de Inglês. Cada questão vale 2 pontos. É eliminado quem faz menos de 40 pontos ou zera qualquer uma das disciplinas."
+      },
+      {
+        "id": "idade",
+        "q": "Qual é a idade para ser Aprendiz-Marinheiro em 2027?",
+        "a": "É preciso ter 18 anos completos e menos de 22 anos em 30/06/2028, além de ensino médio concluído ou em conclusão no prazo do edital."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um Aprendiz-Marinheiro?",
+        "a": "Segundo o edital, R$ 1.424,26 por mês como Aprendiz-Marinheiro e R$ 1.526,92 como Grumete, durante o curso de 48 semanas. Como Marinheiro, a remuneração é de R$ 2.505,10."
+      },
+      {
+        "id": "taf",
+        "q": "Quais são os testes físicos do concurso de Aprendiz-Marinheiro?",
+        "a": "Homens: nadar 50 metros em até 1 minuto e 30 segundos e correr 2.400 metros em até 14 minutos e 30 segundos. Mulheres: nadar 50 metros em até 2 minutos e 20 segundos e correr 2.400 metros em até 16 minutos. O edital também prevê inspeção de saúde, avaliação psicológica e verificações de dados e de documentos."
+      }
+    ],
+    "seoTitle": "Apostila Marinha Aprendiz-Marinheiro 2027 em PDF",
+    "seoDescription": "Apostila Aprendiz-Marinheiro 2027 (Marinha, prova 25/04/2027): 2.922 questões comentadas, 3 simulados de 50 e audiobook. PDF por R$ 35,90.",
+    "storefront": {
+      "badge": "MARINHA 2027 • APRENDIZ-MARINHEIRO • 1.000 VAGAS",
+      "cover3d": "/assets/capa-marinha-aprendiz-marinheiro-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Marinha: 1.000 vagas de Aprendiz-Marinheiro para ensino médio. Programa completo, 3 simulados e 2.922 questões",
+      "shortTag": "Marinha · Aprendiz-Marinheiro",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.441 páginas: Português, Matemática, Ciências e Inglês"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 50 + 2.772 questões comentadas"
+        },
+        {
+          "titulo": "Fórmulas e Revisão",
+          "detalhe": "Folhas de consulta, revisão rápida e a prova de 2024 explicada"
+        }
+      ],
+      "subheadline": "Homens e mulheres · Ensino médio · 18 a 21 anos · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-marinha-aprendiz-marinheiro-2027-simulados-3d.webp",
+        "/assets/capa-marinha-aprendiz-marinheiro-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Marinha do Brasil (escolas no CE, PE, ES e SC)",
+        "cargo": "Aprendiz-Marinheiro",
+        "salario": "R$ 1.424,26 no curso; R$ 2.505,10 como Marinheiro",
+        "vagas": 1000,
+        "taxa": "R$ 56,00",
+        "inscricoes": "25/01/2027 a 24/02/2027",
+        "requisito": "Ensino médio; 18 anos completos e menos de 22 em 30/06/2028",
+        "url": "https://www.marinha.mil.br/sspm/",
+        "paginas": 1441,
+        "questoes": 2922
+      },
+      "area": "seguranca"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }

@@ -318,6 +318,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 964,
         'topics': ['osasco', 'inspetor de alunos', 'vunesp', '13.185/2015', 'gabarito', 'simulado'],
     },
+    'marinha-aprendiz-marinheiro-2027': {
+        'pages': 1441,
+        'topics': ['aprendiz-marinheiro', 'cpaeam', 'stevin', 'sarrus', 'gabarito', 'simulado'],
+    },
     'jandira-monitor-educacao-basica-2027': {
         'pages': 629,
         'topics': ['jandira', 'monitor de educação básica', 'vunesp', 'primeiros socorros', 'gabarito', 'simulado'],
