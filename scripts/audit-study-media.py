@@ -314,6 +314,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 657,
         'topics': ['jandira', 'peb i', 'vunesp', 'magda soares', 'gabarito', 'simulado'],
     },
+    'osasco-inspetor-de-alunos-2027': {
+        'pages': 964,
+        'topics': ['osasco', 'inspetor de alunos', 'vunesp', '13.185/2015', 'gabarito', 'simulado'],
+    },
     'jandira-monitor-educacao-basica-2027': {
         'pages': 629,
         'topics': ['jandira', 'monitor de educação básica', 'vunesp', 'primeiros socorros', 'gabarito', 'simulado'],
