@@ -1,0 +1,58 @@
+name: ECs 141 a 143 - amostras e páginas do site
+# 23/12/2026: páginas novas de 9 apostilas
+on:
+  push:
+    branches: [claude/ec142-site]
+    paths: ['.github/workflows/ec142-site.yml']
+permissions:
+  contents: write
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SLUGS: 'ministerio-saude-gestor-2026:2123 camara-dos-deputados-analista-legislativo-relacoes-publicas-2027:1340 camara-dos-deputados-analista-legislativo-engenharia-civil-2027:976 camara-dos-deputados-analista-legislativo-jornalismo-2027:1290 ministerio-saude-tecnico-analista-2026:1716 camara-dos-deputados-analista-legislativo-biblioteconomia-2027:1073 prf-policial-rodoviario-federal-2027:1863 camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027:1320 tjsp-oficial-de-justica-2027:1944'
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pillow numpy boto3 pypdf
+      - name: Amostras das páginas iniciais
+        run: |
+          for x in $SLUGS; do
+          SLUG=${x%%:*} PAGS=${x##*:}; export SLUG PAGS
+          python - <<'PY'
+          import os, boto3
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          # amostra = 11 primeiras páginas do PDF que está no R2
+          from pypdf import PdfReader, PdfWriter
+          s3.download_file('apostila', f'{slug}/docs/espera-2312e.pdf', 'full.pdf')
+          r = PdfReader('full.pdf'); print('paginas do PDF', len(r.pages)); assert len(r.pages) == int(os.environ['PAGS'])
+          wr = PdfWriter()
+          for i in range(11): wr.add_page(r.pages[i])
+          wr.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+          with open(f'public/amostras/{slug}.pdf', 'wb') as fh: wr.write(fh)
+          print('CAPA_PDF', ' '.join(r.pages[0].extract_text().split())[:600])
+          os.remove('full.pdf'); print('amostra', os.path.getsize(f'public/amostras/{slug}.pdf'))
+          PY
+          done
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Gerar HTML, sitemap, llms e feed
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: npm run verify && npm run verify:seo
+      - name: Gravar no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/ec142-site.yml
+          git add -A public content products
+          git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
+          git commit -q -m "ECs 141 a 143: amostras e páginas do site geradas na nuvem (build-seo)"
+          git push -q origin HEAD:claude/ec142-site

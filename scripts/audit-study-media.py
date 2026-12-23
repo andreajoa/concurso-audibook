@@ -47,7 +47,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['fiscal de obras', 'matão', 'ibam', 'gabarito', 'simulado'],
     },
     'tjsp-oficial-de-justica-2027': {
-        'pages': 1943,
+        'pages': 1944,
         'topics': ['oficial de justiça', 'tj-sp', 'corregedoria', 'gabarito', 'simulado'],
     },
     'tjsp-escrevente-tecnico-judiciario-2026': {
@@ -195,7 +195,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['técnico bancário', 'cesgranrio', 'caixa', 'gabarito', 'simulado'],
     },
     'prf-policial-rodoviario-federal-2027': {
-        'pages': 1858,
+        'pages': 1863,
         'topics': ['policial rodoviário federal', 'cebraspe', 'contran', 'gabarito', 'simulado'],
     },
     'cofen-enfermeiro-2027': {
@@ -271,7 +271,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['técnico administrativo', 'cetesb', '13.303', 'gabarito', 'simulado'],
     },
     'ministerio-saude-gestor-2026': {
-        'pages': 2121,
+        'pages': 2123,
         'topics': ['ministério da saúde', 'gestor', 'lei nº 8.080', 'gabarito', 'simulado'],
     },
     'sp-aguas-especialista-gestao-ambiental-2026': {
@@ -287,7 +287,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['pc-ac', 'oficial investigador', 'acre', 'gabarito', 'simulado'],
     },
     'ministerio-saude-tecnico-analista-2026': {
-        'pages': 1714,
+        'pages': 1716,
         'topics': ['ministério da saúde', 'sus', 'lei nº 8.080', 'gabarito', 'simulado'],
     },
     'sme-sao-joao-de-meriti-professor-ii-mediador-2026': {
@@ -512,7 +512,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['sema-ma', 'engenheiro agrônomo', 'fcc', 'código florestal', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-jornalismo-2027': {
-        'pages': 1289,
+        'pages': 1290,
         'topics': ['câmara dos deputados', 'jornalismo', 'cebraspe', 'regimento interno', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-arquivologia-2027': {
@@ -520,7 +520,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['câmara dos deputados', 'arquivologia', 'cebraspe', 'regimento interno', 'lei nº 8.159', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-engenharia-civil-2027': {
-        'pages': 973,
+        'pages': 976,
         'topics': ['câmara dos deputados', 'engenharia civil', 'cebraspe', 'regimento interno', 'lei nº 5.194', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027': {
@@ -592,15 +592,15 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['câmara dos deputados', 'museólogo', 'cebraspe', 'regimento interno', 'estatuto de museus', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-biblioteconomia-2027': {
-        'pages': 1072,
+        'pages': 1073,
         'topics': ['câmara dos deputados', 'biblioteconomia', 'cebraspe', 'regimento interno', 'lei nº 9.674', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027': {
-        'pages': 1319,
+        'pages': 1320,
         'topics': ['câmara dos deputados', 'divulgação institucional', 'cebraspe', 'regimento interno', 'publicidade', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-relacoes-publicas-2027': {
-        'pages': 1339,
+        'pages': 1340,
         'topics': ['câmara dos deputados', 'relações públicas', 'cebraspe', 'regimento interno', 'cerimonial', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-registro-e-redacao-2027': {

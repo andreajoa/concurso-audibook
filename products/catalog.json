@@ -5237,9 +5237,9 @@
     "currency": "brl",
     "priceCents": 5290,
     "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_JORNALISMO_2027",
-    "description": "Apostila digital para Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.289 páginas com 2.741 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Jornalismo: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Jornalismo (gêneros, noticiabilidade, pauta, apuração e checagem, redação, edição, rádio, TV, podcasts, assessoria de imprensa, gestão de audiência, radiodifusão pública e TV 3.0, ética e legislação profissional), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
+    "description": "Apostila digital para Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.290 páginas com 2.741 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Jornalismo: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Jornalismo (gêneros, noticiabilidade, pauta, apuração e checagem, redação, edição, rádio, TV, podcasts, assessoria de imprensa, gestão de audiência, radiodifusão pública e TV 3.0, ética e legislação profissional), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
     "proofPoints": [
-      "PDF único com 1.289 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 2",
+      "PDF único com 1.290 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 2",
       "2.741 questões comentadas, quase todas Certo ou Errado, no estilo do Cebraspe",
       "2 simulados de 180 itens: P1 com 90 Conhecimentos Básicos e P2 com 90 Específicos, com o cálculo da nota (errado desconta um certo)",
       "Jornalismo completo: gêneros, noticiabilidade, apuração e checagem, lide e pirâmide invertida, rádio, TV, podcasts e assessoria de imprensa",
@@ -5323,7 +5323,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Analista Legislativo – Jornalismo da Câmara dos Deputados?",
-        "a": "R$ 52,90 em pagamento único, com PDF de 1.289 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
+        "a": "R$ 52,90 em pagamento único, com PDF de 1.290 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Jornalismo da Câmara dos Deputados?",
@@ -5353,7 +5353,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.289 páginas: P1, P2 e discursiva"
+          "detalhe": "1.290 páginas: P1, P2 e discursiva"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -5378,7 +5378,7 @@
         "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
         "requisito": "Graduação em Comunicação Social – Jornalismo + registro no MTE",
         "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-        "paginas": 1289,
+        "paginas": 1290,
         "questoes": 2741
       },
       "area": "administrativo"
@@ -5405,9 +5405,9 @@
     "currency": "brl",
     "priceCents": 5290,
     "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_RELACOES_PUBLICAS_2027",
-    "description": "Apostila digital para Analista Legislativo – Comunicação Social – Relações Públicas (cargo 3) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.339 páginas com 2.849 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos de Relações Públicas: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Relações Públicas (conceitos, mapeamento de públicos, comunicação dirigida, planejamento, marketing de relacionamento, visitação institucional – Ato da Mesa nº 77/2013 e Ato Conjunto nº 5/2014 –, pesquisa de opinião, RP governamentais e comunitárias, eventos, cerimonial e protocolo, precedência – Decreto nº 70.274/1972 e Ato da Mesa nº 70/2013 –, símbolos nacionais – Lei nº 5.700/1971 – e gestão de equipes), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota, modelos de roteiro de cerimonial, projeto de evento e projeto de pesquisa, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
+    "description": "Apostila digital para Analista Legislativo – Comunicação Social – Relações Públicas (cargo 3) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.340 páginas com 2.849 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos de Relações Públicas: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Relações Públicas (conceitos, mapeamento de públicos, comunicação dirigida, planejamento, marketing de relacionamento, visitação institucional – Ato da Mesa nº 77/2013 e Ato Conjunto nº 5/2014 –, pesquisa de opinião, RP governamentais e comunitárias, eventos, cerimonial e protocolo, precedência – Decreto nº 70.274/1972 e Ato da Mesa nº 70/2013 –, símbolos nacionais – Lei nº 5.700/1971 – e gestão de equipes), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota, modelos de roteiro de cerimonial, projeto de evento e projeto de pesquisa, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
     "proofPoints": [
-      "PDF único com 1.339 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 3",
+      "PDF único com 1.340 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 3",
       "2.849 questões comentadas, quase todas Certo ou Errado, no estilo do Cebraspe",
       "2 simulados de 180 itens: P1 com 90 Conhecimentos Básicos e P2 com 90 Específicos, com o cálculo da nota (errado desconta um certo)",
       "Relações Públicas completo: conceitos, públicos, comunicação dirigida, planejamento, marketing de relacionamento, pesquisa de opinião e auditorias",
@@ -5492,7 +5492,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Analista Legislativo – Relações Públicas da Câmara dos Deputados?",
-        "a": "R$ 52,90 em pagamento único, com PDF de 1.339 páginas, 2.849 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
+        "a": "R$ 52,90 em pagamento único, com PDF de 1.340 páginas, 2.849 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Relações Públicas da Câmara dos Deputados?",
@@ -5522,7 +5522,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.339 páginas: P1, P2 e discursiva"
+          "detalhe": "1.340 páginas: P1, P2 e discursiva"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -5547,7 +5547,7 @@
         "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
         "requisito": "Graduação em Comunicação Social – Relações Públicas ou Comunicação Organizacional + registro no Conrerp",
         "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-        "paginas": 1339,
+        "paginas": 1340,
         "questoes": 2849
       },
       "area": "administrativo"
@@ -5574,9 +5574,9 @@
     "currency": "brl",
     "priceCents": 5290,
     "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_DIVULGACAO_INSTITUCIONAL_2027",
-    "description": "Material de estudo para o publicitário que quer a vaga de Divulgação Institucional (cargo 1) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7 e o Edital nº 5 (que trocou o requisito para registro no MTE). São 1.319 páginas em PDF e 2.849 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. O coração da apostila é a Divulgação Institucional: teorias da publicidade (AIDA, DAGMAR, ELM, USP), planejamento publicitário do briefing à avaliação, criação, atendimento, mídia com GRP, CPM, alcance e frequência, marketing institucional e digital, pesquisa de mercado, de opinião e de imagem, métricas digitais, marca e branding, design gráfico, produção gráfica, audiovisual e de publicações, ética, gestão de equipes, CONAR e a Lei nº 12.232/2010 das licitações de publicidade. Completam a P2 a Comunicação Social com a Política de Comunicação da Câmara (Ato da Mesa nº 218/2025), o processo legislativo e orçamentário com os regimentos e a Ciência Política. A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de briefing, plano de campanha, plano de mídia e plano editorial; a lei seca reúne 23 normas em texto vigente; o audiobook tem 8 capítulos e um resumo.",
+    "description": "Material de estudo para o publicitário que quer a vaga de Divulgação Institucional (cargo 1) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7 e o Edital nº 5 (que trocou o requisito para registro no MTE). São 1.320 páginas em PDF e 2.849 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. O coração da apostila é a Divulgação Institucional: teorias da publicidade (AIDA, DAGMAR, ELM, USP), planejamento publicitário do briefing à avaliação, criação, atendimento, mídia com GRP, CPM, alcance e frequência, marketing institucional e digital, pesquisa de mercado, de opinião e de imagem, métricas digitais, marca e branding, design gráfico, produção gráfica, audiovisual e de publicações, ética, gestão de equipes, CONAR e a Lei nº 12.232/2010 das licitações de publicidade. Completam a P2 a Comunicação Social com a Política de Comunicação da Câmara (Ato da Mesa nº 218/2025), o processo legislativo e orçamentário com os regimentos e a Ciência Política. A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de briefing, plano de campanha, plano de mídia e plano editorial; a lei seca reúne 23 normas em texto vigente; o audiobook tem 8 capítulos e um resumo.",
     "proofPoints": [
-      "1.319 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 1 – Divulgação Institucional",
+      "1.320 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 1 – Divulgação Institucional",
       "2.849 itens comentados no padrão Certo ou Errado do Cebraspe",
       "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
       "Publicidade de ponta a ponta: teorias, planejamento, briefing, criação, atendimento e remuneração da agência",
@@ -5661,7 +5661,7 @@
     "faqExtra": [
       {
         "q": "Qual o preço da apostila de Divulgação Institucional da Câmara dos Deputados?",
-        "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.319 páginas com 2.849 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 8 capítulos com resumo."
+        "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.320 páginas com 2.849 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 8 capítulos com resumo."
       },
       {
         "q": "Quais assuntos de publicidade caem na prova de Divulgação Institucional?",
@@ -5691,7 +5691,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.319 páginas: P1, P2 e discursiva"
+          "detalhe": "1.320 páginas: P1, P2 e discursiva"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -5716,7 +5716,7 @@
         "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
         "requisito": "Graduação em Comunicação Social – Publicidade e Propaganda ou Propaganda e Marketing + registro profissional no MTE",
         "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-        "paginas": 1319,
+        "paginas": 1320,
         "questoes": 2849
       },
       "area": "administrativo"
@@ -5923,9 +5923,9 @@
     "currency": "brl",
     "priceCents": 5290,
     "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_ENGENHARIA_CIVIL_2027",
-    "description": "Material de estudo para o engenheiro civil que quer a vaga de Engenharia Civil (cargo 6) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 973 páginas em PDF e 2.389 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos seis itens do edital: projetos de fundações, contenções e estruturas de concreto armado, aço e madeira (NBR 6118, NBR 6122, análise de estruturas, fôrmas, escoramentos, materiais, CAD e BIM); instalações hidrossanitárias, especificação, levantamento de quantidades e projetos complementares (elétrica, elevadores, ar-condicionado, incêndio, acessibilidade); orçamento de obras (custos diretos e indiretos, BDI, SINAPI, Decreto nº 7.983/2013, composições, cronograma físico-financeiro e PERT-CPM); execução de obras (sondagens, canteiro, alvenaria, impermeabilização, revestimentos, pinturas e NRs); manutenção predial, patologia e recuperação de estruturas; e fiscalização de contratos pela Lei nº 14.133/2021 (medição, recebimento, controle do concreto e dos materiais). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de engenharia com padrão de resposta; a lei seca reúne 14 normas em texto vigente, com as Leis nº 5.194/1966 e nº 6.496/1977 (profissão e ART) e o Decreto nº 7.983/2013; o audiobook tem 10 capítulos e um resumo.",
+    "description": "Material de estudo para o engenheiro civil que quer a vaga de Engenharia Civil (cargo 6) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 976 páginas em PDF e 2.389 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos seis itens do edital: projetos de fundações, contenções e estruturas de concreto armado, aço e madeira (NBR 6118, NBR 6122, análise de estruturas, fôrmas, escoramentos, materiais, CAD e BIM); instalações hidrossanitárias, especificação, levantamento de quantidades e projetos complementares (elétrica, elevadores, ar-condicionado, incêndio, acessibilidade); orçamento de obras (custos diretos e indiretos, BDI, SINAPI, Decreto nº 7.983/2013, composições, cronograma físico-financeiro e PERT-CPM); execução de obras (sondagens, canteiro, alvenaria, impermeabilização, revestimentos, pinturas e NRs); manutenção predial, patologia e recuperação de estruturas; e fiscalização de contratos pela Lei nº 14.133/2021 (medição, recebimento, controle do concreto e dos materiais). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de engenharia com padrão de resposta; a lei seca reúne 14 normas em texto vigente, com as Leis nº 5.194/1966 e nº 6.496/1977 (profissão e ART) e o Decreto nº 7.983/2013; o audiobook tem 10 capítulos e um resumo.",
     "proofPoints": [
-      "973 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 6 – Engenharia Civil",
+      "976 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 6 – Engenharia Civil",
       "2.389 itens comentados no padrão Certo ou Errado do Cebraspe",
       "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
       "Fundações e contenções: sondagem SPT, sapatas, estacas, radier, muros de arrimo e cortinas",
@@ -6022,7 +6022,7 @@
     "faqExtra": [
       {
         "q": "Qual o preço da apostila de Engenharia Civil da Câmara dos Deputados?",
-        "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 973 páginas com 2.389 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca de 14 normas e o audiobook em 10 capítulos com resumo."
+        "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 976 páginas com 2.389 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca de 14 normas e o audiobook em 10 capítulos com resumo."
       },
       {
         "q": "O que cai na prova de Engenharia Civil da Câmara dos Deputados?",
@@ -6052,7 +6052,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "973 páginas: P1, P2 e discursiva"
+          "detalhe": "976 páginas: P1, P2 e discursiva"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -6077,7 +6077,7 @@
         "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
         "requisito": "Graduação em Engenharia Civil (ou Engenharia com grade equivalente) + registro no Crea",
         "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-        "paginas": 973,
+        "paginas": 976,
         "questoes": 2389
       },
       "area": "tecnico"
@@ -6841,9 +6841,9 @@
     "currency": "brl",
     "priceCents": 5290,
     "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_BIBLIOTECONOMIA_2027",
-    "description": "Material de estudo para o bibliotecário que quer a vaga de Biblioteconomia (cargo 5) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 1.072 páginas em PDF e 2.288 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: Biblioteconomia – fundamentos, organização e representação da informação (IFLA LRM, RDA, MARC 21, BIBFRAME, CDD, CDU, tesauros e SKOS, desenvolvimento de coleções, direito autoral e normas da ABNT); sistemas, serviços e métricas (Koha e FOLIO, descoberta, Z39.50, SRU e OAI-PMH, repositórios com DSpace, OAIS e PREMIS, LexML e fontes legislativas, serviço de referência, DSI, bibliometria, Lotka, Bradford, Zipf, índice h e altmetria); Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de política de coleções, parecer sobre base de dados, projeto de repositório e relatório de pesquisa; a lei seca reúne 17 normas em texto vigente, com as Leis nº 4.084/1962 e nº 9.674/1998 da profissão; o audiobook tem 10 capítulos e um resumo.",
+    "description": "Material de estudo para o bibliotecário que quer a vaga de Biblioteconomia (cargo 5) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 1.073 páginas em PDF e 2.288 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: Biblioteconomia – fundamentos, organização e representação da informação (IFLA LRM, RDA, MARC 21, BIBFRAME, CDD, CDU, tesauros e SKOS, desenvolvimento de coleções, direito autoral e normas da ABNT); sistemas, serviços e métricas (Koha e FOLIO, descoberta, Z39.50, SRU e OAI-PMH, repositórios com DSpace, OAIS e PREMIS, LexML e fontes legislativas, serviço de referência, DSI, bibliometria, Lotka, Bradford, Zipf, índice h e altmetria); Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de política de coleções, parecer sobre base de dados, projeto de repositório e relatório de pesquisa; a lei seca reúne 17 normas em texto vigente, com as Leis nº 4.084/1962 e nº 9.674/1998 da profissão; o audiobook tem 10 capítulos e um resumo.",
     "proofPoints": [
-      "1.072 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 5 – Biblioteconomia",
+      "1.073 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 5 – Biblioteconomia",
       "2.288 itens comentados no padrão Certo ou Errado do Cebraspe",
       "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
       "Representação descritiva: IFLA LRM, RDA, AACR2, MARC 21, BIBFRAME e identificadores",
@@ -6940,7 +6940,7 @@
     "faqExtra": [
       {
         "q": "Qual o preço da apostila de Biblioteconomia da Câmara dos Deputados?",
-        "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.072 páginas com 2.288 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 17 normas e o audiobook em 10 capítulos com resumo."
+        "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.073 páginas com 2.288 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 17 normas e o audiobook em 10 capítulos com resumo."
       },
       {
         "q": "O que cai na prova de Biblioteconomia da Câmara dos Deputados?",
@@ -6970,7 +6970,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.072 páginas: P1, P2 e discursiva"
+          "detalhe": "1.073 páginas: P1, P2 e discursiva"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -6995,7 +6995,7 @@
         "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
         "requisito": "Graduação em Biblioteconomia + registro no CRB",
         "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-        "paginas": 1072,
+        "paginas": 1073,
         "questoes": 2288
       },
       "area": "administrativo"
@@ -14372,9 +14372,9 @@
     "currency": "brl",
     "priceCents": 4190,
     "stripePriceEnv": "STRIPE_PRICE_TJSP_OFICIAL_JUSTICA_2027",
-    "description": "Apostila digital para Oficial de Justiça do Tribunal de Justiça de São Paulo, feita item por item pelo Anexo VIII do Edital de Abertura nº 01/2026 (Vunesp; 132 vagas + cadastro de reserva; prova em 14/3/2027), com a legislação vigente. PDF único de 1.943 páginas com 2.465 questões comentadas de cinco alternativas, no modelo Vunesp, 2 simulados de 70 questões (15 de Português, 40 de Específicos e 15 de Gerais), módulo de discursiva com questões-modelo do dia a dia do oficial e caderno de lei seca exatamente com os artigos do edital. Específicos: o Oficial de Justiça no CPC (citação, hora certa, edital, intimação, arresto, penhora, arrombamento e avaliação), Normas de Serviço da Corregedoria (Capítulo VII: deveres, vedações, prazos de cumprimento de mandados, certidões e ressarcimento), Processo Penal (citações e intimações, busca, prisão, nulidades, habeas corpus e Juizados), Direito Penal (ação penal, prescrição e crimes contra a Administração e a Justiça), Constitucional, Estatuto dos Funcionários Públicos de SP e improbidade, Código Civil e LINDB, Lei de Execução Fiscal, Resolução CNJ 354/2020 e taxa judiciária (Lei 11.608/2003). Gerais: Estatuto da Pessoa com Deficiência e atualidades, Matemática e Raciocínio Lógico e Informática (Windows, Microsoft 365, Word, Excel, Teams e OneDrive). Audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Oficial de Justiça do Tribunal de Justiça de São Paulo, feita item por item pelo Anexo VIII do Edital de Abertura nº 01/2026 (Vunesp; 132 vagas + cadastro de reserva; prova em 14/3/2027), com a legislação vigente. PDF único de 1.944 páginas com 2.465 questões comentadas de cinco alternativas, no modelo Vunesp, 2 simulados de 70 questões (15 de Português, 40 de Específicos e 15 de Gerais), módulo de discursiva com questões-modelo do dia a dia do oficial e caderno de lei seca exatamente com os artigos do edital. Específicos: o Oficial de Justiça no CPC (citação, hora certa, edital, intimação, arresto, penhora, arrombamento e avaliação), Normas de Serviço da Corregedoria (Capítulo VII: deveres, vedações, prazos de cumprimento de mandados, certidões e ressarcimento), Processo Penal (citações e intimações, busca, prisão, nulidades, habeas corpus e Juizados), Direito Penal (ação penal, prescrição e crimes contra a Administração e a Justiça), Constitucional, Estatuto dos Funcionários Públicos de SP e improbidade, Código Civil e LINDB, Lei de Execução Fiscal, Resolução CNJ 354/2020 e taxa judiciária (Lei 11.608/2003). Gerais: Estatuto da Pessoa com Deficiência e atualidades, Matemática e Raciocínio Lógico e Informática (Windows, Microsoft 365, Word, Excel, Teams e OneDrive). Audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.943 páginas",
+      "PDF único com 1.944 páginas",
       "2.465 questões comentadas de 5 alternativas, modelo Vunesp",
       "2 simulados de 70 questões: 15 Português + 40 Específicos + 15 Gerais",
       "O Oficial no CPC: citação, hora certa, penhora, arrombamento e avaliação",
@@ -14452,7 +14452,7 @@
       "sourceUrl": "https://www.vunesp.com.br"
     },
     "seoTitle": "Apostila Oficial de Justiça TJ-SP 2026 em PDF | Trilha Aprova",
-    "seoDescription": "Comprar apostila Oficial de Justiça TJ-SP 2026 em PDF (Vunesp): 1.943 páginas, 2.465 questões, Normas da Corregedoria, lei seca e audiobook.",
+    "seoDescription": "Comprar apostila Oficial de Justiça TJ-SP 2026 em PDF (Vunesp): 1.944 páginas, 2.465 questões, Normas da Corregedoria, lei seca e audiobook.",
     "storefront": {
       "badge": "TJ-SP 2026 • OFICIAL DE JUSTIÇA • VUNESP",
       "cover3d": "/assets/capa-tjsp-oficial-de-justica-2027-completa-3d.webp",
@@ -14487,7 +14487,7 @@
         "inscricoes": "28/10 a 10/12/2026",
         "requisito": "Ensino superior em qualquer área",
         "url": "https://www.vunesp.com.br",
-        "paginas": 1943,
+        "paginas": 1944,
         "questoes": 2465
       },
       "area": "administrativo"
@@ -14501,7 +14501,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila do Oficial de Justiça TJ-SP 2026?",
-        "a": "R$ 41,90 em pagamento único, com PDF de 1.943 páginas, 2.465 questões comentadas, 2 simulados de 70 questões, discursiva, lei seca do edital e audiobook em 8 capítulos."
+        "a": "R$ 41,90 em pagamento único, com PDF de 1.944 páginas, 2.465 questões comentadas, 2 simulados de 70 questões, discursiva, lei seca do edital e audiobook em 8 capítulos."
       },
       {
         "q": "O que cai na prova de Oficial de Justiça do TJ-SP?",
@@ -16042,7 +16042,7 @@
         "inscricoes": null,
         "requisito": null,
         "url": null,
-        "paginas": "807",
+        "paginas": "808",
         "questoes": 1759
       },
       "bullets": [
@@ -18124,14 +18124,14 @@
     "currency": "brl",
     "priceCents": 6390,
     "stripePriceEnv": "STRIPE_PRICE_PRF_POLICIAL_RODOVIARIO_FEDERAL_2027",
-    "description": "Apostila digital pré-edital para Policial Rodoviário Federal (PRF), organizada pelo último edital (Edital nº 1 – PRF, de 18/1/2021, banca Cebraspe) e pela legislação vigente em 1º/12/2026. PDF único de 1.858 páginas com 3.926 questões comentadas no formato Certo ou Errado do Cebraspe e 2 simulados de 120 itens na divisão da prova de 2021: 55 do Bloco I, 30 do Bloco II (Legislação de Trânsito) e 35 do Bloco III. Bloco I: Língua Portuguesa, Raciocínio Lógico-Matemático, Informática, Física, Ética e Cidadania, Geopolítica e Língua Estrangeira (Inglês e Espanhol). Bloco II: Código de Trânsito Brasileiro completo, Lei 5.970/1973 e as Resoluções do CONTRAN vigentes que substituíram as listadas em 2021 (entre elas a 1.031/2026 sobre álcool, a 985/2022 do Manual de Fiscalização, a 882/2021 de pesos e dimensões e as 968 e 969/2022), crimes de trânsito e súmulas. Bloco III: Direito Administrativo com a carreira de PRF (Leis 9.654/1998, 12.855/2013 e 13.712/2018 e Decreto 8.282/2014), Direito Constitucional com o art. 144 e a PEC 18/2025, Direito Penal com as penas da Lei 15.397/2026, Processo Penal, Legislação Especial e Direitos Humanos. Inclui 3 redações-modelo, caderno de lei seca (CTB com o Anexo I, Lei 5.970, CF arts. 5º e 144, leis da carreira, Decreto 1.655/1995 e art. 58 do Anexo I do Decreto 11.348/2023) e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital pré-edital para Policial Rodoviário Federal (PRF), organizada pelo último edital (Edital nº 1 – PRF, de 18/1/2021, banca Cebraspe) e pela legislação vigente em 1º/12/2026, mais a Emenda Constitucional nº 142, de 3/12/2026. PDF único de 1.863 páginas com 3.926 questões comentadas no formato Certo ou Errado do Cebraspe e 2 simulados de 120 itens na divisão da prova de 2021: 55 do Bloco I, 30 do Bloco II (Legislação de Trânsito) e 35 do Bloco III. Bloco I: Língua Portuguesa, Raciocínio Lógico-Matemático, Informática, Física, Ética e Cidadania, Geopolítica e Língua Estrangeira (Inglês e Espanhol). Bloco II: Código de Trânsito Brasileiro completo, Lei 5.970/1973 e as Resoluções do CONTRAN vigentes que substituíram as listadas em 2021 (entre elas a 1.031/2026 sobre álcool, a 985/2022 do Manual de Fiscalização, a 882/2021 de pesos e dimensões e as 968 e 969/2022), crimes de trânsito e súmulas. Bloco III: Direito Administrativo com a carreira de PRF (Leis 9.654/1998, 12.855/2013 e 13.712/2018 e Decreto 8.282/2014), Direito Constitucional com o art. 144 na redação da Emenda Constitucional nº 142/2026, Direito Penal com as penas da Lei 15.397/2026, Processo Penal, Legislação Especial e Direitos Humanos. Inclui 3 redações-modelo, caderno de lei seca (CTB com o Anexo I, Lei 5.970, CF arts. 5º e 144, leis da carreira, Decreto 1.655/1995 e art. 58 do Anexo I do Decreto 11.348/2023) e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.858 páginas",
+      "PDF único com 1.863 páginas",
       "3.926 questões comentadas no formato Certo ou Errado (modelo Cebraspe)",
       "2 simulados de 120 itens: 55 do Bloco I + 30 de Trânsito + 35 do Bloco III, como na prova de 2021",
       "CTB completo com o Anexo I e as Resoluções do CONTRAN vigentes em 2026",
       "Física do trânsito, Geopolítica, Inglês e Espanhol",
-      "Carreira de PRF (Leis 9.654, 12.855 e 13.712) e PEC 18/2025",
+      "Carreira de PRF (Leis 9.654, 12.855 e 13.712) e art. 144 com a Emenda Constitucional nº 142/2026",
       "Penas atualizadas pela Lei 15.397/2026",
       "3 redações-modelo e caderno de lei seca",
       "Audiobook em 8 capítulos + resumo narrado",
@@ -18200,7 +18200,7 @@
     },
     "preEdital": true,
     "preEditalFit": "Esta é uma edição pré-edital para Policial Rodoviário Federal, organizada pelo conteúdo do último edital (Edital nº 1 – PRF, de 18/1/2021, Cebraspe) e pela legislação vigente em 1º/12/2026. Até a data desta edição, o novo concurso ainda aguardava autorização e edital. Quando o edital sair, confira o conteúdo programático e a banca.",
-    "preEditalLead": "Comece antes do edital da PRF: 1.858 páginas, 3.926 questões comentadas no formato Certo ou Errado do Cebraspe, 2 simulados de 120 itens, CTB completo com as Resoluções do CONTRAN vigentes e audiobook em 8 capítulos, por R$ 63,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2021 e na legislação de 1º/12/2026: confirme a banca e o programa quando o novo edital for publicado.",
+    "preEditalLead": "Comece antes do edital da PRF: 1.863 páginas, 3.926 questões comentadas no formato Certo ou Errado do Cebraspe, 2 simulados de 120 itens, CTB completo com as Resoluções do CONTRAN vigentes e audiobook em 8 capítulos, por R$ 63,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, baseada no Edital nº 1/2021 e na legislação de 1º/12/2026: confirme a banca e o programa quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "O concurso da PRF já tem edital publicado?",
@@ -18219,8 +18219,8 @@
         "a": "A maior parte foi revogada na consolidação de 2020 a 2022. A apostila estuda as que estão em vigor em 2026, como a Resolução 1.031/2026 (álcool), a 985/2022 (Manual Brasileiro de Fiscalização de Trânsito), a 882/2021 (pesos e dimensões) e as 968 e 969/2022 (identificação e placas)."
       },
       {
-        "q": "O que muda para a PRF com a PEC 18/2025?",
-        "a": "A PEC da Segurança Pública, aprovada pelo Senado em 03/11/2026 e ainda não promulgada em 1º/12/2026, muda o art. 144, § 2º, da Constituição: a PRF passa a fazer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais. A apostila traz o texto vigente e explica a mudança."
+        "q": "O que mudou para a PRF com a Emenda Constitucional nº 142/2026 (PEC 18/2025)?",
+        "a": "A PEC da Segurança Pública virou a Emenda Constitucional nº 142, em vigor desde 3/12/2026. Pelo novo art. 144, § 2º, da Constituição, a PRF faz o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas. A apostila já traz o texto novo e um quadro com o que mudou."
       },
       {
         "q": "Qual é o salário de Policial Rodoviário Federal?",
@@ -18228,7 +18228,7 @@
       }
     ],
     "seoTitle": "Apostila PRF 2027 Policial Rodoviário Federal | Trilha Aprova",
-    "seoDescription": "Apostila PRF policial rodoviário federal pré-edital: 1.858 páginas, 3.926 questões Certo ou Errado (Cebraspe), CTB, CONTRAN e audiobook.",
+    "seoDescription": "Apostila PRF policial rodoviário federal pré-edital: 1.863 páginas, 3.926 questões Certo ou Errado (Cebraspe), CTB, CONTRAN e audiobook.",
     "storefront": {
       "badge": "PRF • POLICIAL RODOVIÁRIO FEDERAL • EDIÇÃO PRÉ-EDITAL",
       "cover3d": "/assets/capa-prf-policial-rodoviario-federal-2027-completa-3d.webp",
@@ -18238,7 +18238,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.858 páginas: Blocos I, II e III"
+          "detalhe": "1.863 páginas: Blocos I, II e III"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -18263,7 +18263,7 @@
         "inscricoes": "edital ainda não publicado",
         "requisito": "Nível superior em qualquer área e CNH categoria B",
         "url": "https://www.gov.br/prf/pt-br",
-        "paginas": 1858,
+        "paginas": 1863,
         "questoes": 3926
       },
       "area": "seguranca"
@@ -22302,9 +22302,9 @@
     "currency": "brl",
     "priceCents": 2690,
     "stripePriceEnv": "STRIPE_PRICE_MINISTERIO_SAUDE_TECNICO_ANALISTA_2026",
-    "description": "Apostila digital para o Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde), Edital nº 1/2026, organizado pelo Instituto Avalia: os perfis 401 (Técnico Administrativo), 402 (Analista de Dados e Controle de Qualidade), 403 (Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde), 404 (Analista Técnico em Edificações) e 405 (Analista Técnico em Equipamentos) fazem a mesma prova de 40 questões, e esta apostila cobre todos. PDF único de 1.714 páginas com 1.737 questões comentadas de cinco alternativas, 2 simulados de 40 questões na ordem do edital (Português, Direito Administrativo, Direito Constitucional, Raciocínio Lógico e 20 de Legislação Federal do SUS) e lei seca completa. Legislação Federal do SUS, que vale metade da prova, conferida no texto vigente: Lei nº 8.080/1990 (com as mudanças de 2024 a 2026: atenção humanizada, Complexo Econômico-Industrial da Saúde, Conitec, imunoterapia e tempo de espera), Lei nº 8.142/1990, Decreto nº 7.508/2011, Decreto nº 1.232/1994 e Lei Complementar nº 141/2012 (com as LCs nº 209/2024, 227/2026 e 234/2026). Direito Constitucional com os arts. 196 a 200 e as emendas de 2024 a 2026 (EC 140/2026 dos agentes comunitários de saúde, EC 141/2026 da jornada de 40 horas e EC 138/2025). Direito Administrativo com a Lei nº 14.133/2021 e os valores de 2026, Lei nº 13.460/2017, Decreto nº 9.094/2017, Lei nº 8.745/1993 com a Lei nº 15.367/2026 e Lei nº 8.112/1990. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para o Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde), Edital nº 1/2026, organizado pelo Instituto Avalia: os perfis 401 (Técnico Administrativo), 402 (Analista de Dados e Controle de Qualidade), 403 (Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde), 404 (Analista Técnico em Edificações) e 405 (Analista Técnico em Equipamentos) fazem a mesma prova de 40 questões, e esta apostila cobre todos. PDF único de 1.716 páginas com 1.737 questões comentadas de cinco alternativas, 2 simulados de 40 questões na ordem do edital (Português, Direito Administrativo, Direito Constitucional, Raciocínio Lógico e 20 de Legislação Federal do SUS) e lei seca completa. Legislação Federal do SUS, que vale metade da prova, conferida no texto vigente: Lei nº 8.080/1990 (com as mudanças de 2024 a 2026: atenção humanizada, Complexo Econômico-Industrial da Saúde, Conitec, imunoterapia e tempo de espera), Lei nº 8.142/1990, Decreto nº 7.508/2011, Decreto nº 1.232/1994 e Lei Complementar nº 141/2012 (com as LCs nº 209/2024, 227/2026 e 234/2026). Direito Constitucional com os arts. 196 a 200 e as emendas de 2024 a 2026 (EC 140/2026 dos agentes comunitários de saúde, EC 141/2026 da jornada de 40 horas e EC 138/2025). Direito Administrativo com a Lei nº 14.133/2021 e os valores de 2026, Lei nº 13.460/2017, Decreto nº 9.094/2017, Lei nº 8.745/1993 com a Lei nº 15.367/2026 e Lei nº 8.112/1990. Inclui audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.714 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia)",
+      "PDF único com 1.716 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia)",
       "Serve para os 5 perfis com a mesma prova: Técnico Administrativo e Analistas 402 a 405",
       "1.737 questões comentadas com cinco alternativas, no formato da banca",
       "2 simulados de 40 questões na ordem do edital, com o cálculo da nota (2 pontos por acerto)",
@@ -22379,7 +22379,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila do Ministério da Saúde 2026 para Técnico e Analista?",
-        "a": "R$ 26,90 em pagamento único, com PDF de 1.714 páginas, 1.737 questões comentadas, 2 simulados de 40 questões, lei seca completa e audiobook em 8 capítulos."
+        "a": "R$ 26,90 em pagamento único, com PDF de 1.716 páginas, 1.737 questões comentadas, 2 simulados de 40 questões, lei seca completa e audiobook em 8 capítulos."
       },
       {
         "q": "A apostila serve para Analista de Requisitos, Analista de Dados, Edificações e Equipamentos?",
@@ -22409,7 +22409,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.714 páginas: Gerais + toda a Legislação do SUS"
+          "detalhe": "1.716 páginas: Gerais + toda a Legislação do SUS"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -22434,7 +22434,7 @@
         "inscricoes": "12/11/2026 a 14/12/2026",
         "requisito": "Nível superior (área conforme o perfil)",
         "url": "https://www.avalia.org.br/concursos/644",
-        "paginas": 1714,
+        "paginas": 1716,
         "questoes": 1737
       },
       "area": "saude"
@@ -22467,9 +22467,9 @@
     "currency": "brl",
     "priceCents": 3490,
     "stripePriceEnv": "STRIPE_PRICE_MINISTERIO_SAUDE_GESTOR_2026",
-    "description": "Apostila digital para o perfil 406 – Gestor do Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde), Edital nº 1/2026, Instituto Avalia: prova de 50 questões com pesos diferentes por disciplina. PDF único de 2.121 páginas com 2.117 questões comentadas de cinco alternativas, 2 simulados de 50 questões na ordem e com os pesos da Tabela 10.2 do edital e lei seca completa. Conhecimentos Gerais: Língua Portuguesa, Raciocínio Lógico, Direito Constitucional (com os arts. 196 a 200 e as emendas de 2024 a 2026) e Direito Administrativo (Lei 14.133 com os valores de 2026, Lei 13.460, Decreto 9.094, Lei 8.745 com a Lei 15.367/2026 e Lei 8.112). Legislação Federal do SUS no texto vigente: Lei 8.080, Lei 8.142, Decreto 7.508, Decreto 1.232 e LC 141. Específicos do Gestor: Administração Pública Federal (arts. 37 a 41 da Constituição e Decreto-Lei nº 200/1967), Finanças Públicas (funções econômicas do Estado, tributação, financiamento das políticas públicas, PPA, LDO e LOA, federalismo fiscal com a reforma tributária e Lei de Responsabilidade Fiscal) e Políticas Públicas de saúde (história do SUS, estrutura, financiamento e critérios de alocação, determinantes da demanda, modelos assistenciais e análise de políticas). Inclui audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para o perfil 406 – Gestor do Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde), Edital nº 1/2026, Instituto Avalia: prova de 50 questões com pesos diferentes por disciplina. PDF único de 2.123 páginas com 2.117 questões comentadas de cinco alternativas, 2 simulados de 50 questões na ordem e com os pesos da Tabela 10.2 do edital e lei seca completa. Conhecimentos Gerais: Língua Portuguesa, Raciocínio Lógico, Direito Constitucional (com os arts. 196 a 200 e as emendas de 2024 a 2026) e Direito Administrativo (Lei 14.133 com os valores de 2026, Lei 13.460, Decreto 9.094, Lei 8.745 com a Lei 15.367/2026 e Lei 8.112). Legislação Federal do SUS no texto vigente: Lei 8.080, Lei 8.142, Decreto 7.508, Decreto 1.232 e LC 141. Específicos do Gestor: Administração Pública Federal (arts. 37 a 41 da Constituição e Decreto-Lei nº 200/1967), Finanças Públicas (funções econômicas do Estado, tributação, financiamento das políticas públicas, PPA, LDO e LOA, federalismo fiscal com a reforma tributária e Lei de Responsabilidade Fiscal) e Políticas Públicas de saúde (história do SUS, estrutura, financiamento e critérios de alocação, determinantes da demanda, modelos assistenciais e análise de políticas). Inclui audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 2.121 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia), perfil 406",
+      "PDF único com 2.123 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia), perfil 406",
       "2.117 questões comentadas com cinco alternativas, no formato da banca",
       "2 simulados de 50 questões com a ordem e os pesos da Tabela 10.2 do edital",
       "Administração Pública Federal: arts. 37 a 41 da CF e Decreto-Lei nº 200/1967",
@@ -22544,7 +22544,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila do Ministério da Saúde 2026 para Gestor?",
-        "a": "R$ 34,90 em pagamento único, com PDF de 2.121 páginas, 2.117 questões comentadas, 2 simulados de 50 questões, lei seca completa e audiobook em 8 capítulos."
+        "a": "R$ 34,90 em pagamento único, com PDF de 2.123 páginas, 2.117 questões comentadas, 2 simulados de 50 questões, lei seca completa e audiobook em 8 capítulos."
       },
       {
         "q": "O que cai na prova de Gestor do Ministério da Saúde (FNS)?",
@@ -22574,7 +22574,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "2.121 páginas: Gerais + SUS + específicos do Gestor"
+          "detalhe": "2.123 páginas: Gerais + SUS + específicos do Gestor"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -22599,7 +22599,7 @@
         "inscricoes": "12/11/2026 a 14/12/2026",
         "requisito": "Nível superior em Administração, Contábeis, Economia, Gestão Pública, Direito ou área da saúde",
         "url": "https://www.avalia.org.br/concursos/644",
-        "paginas": 2121,
+        "paginas": 2123,
         "questoes": 2117
       },
       "area": "saude"
