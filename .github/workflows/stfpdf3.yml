@@ -1,0 +1,70 @@
+name: Correção 23/12 - Lei de Improbidade (STF, ADIs 7156 e 7236) - CONFEF sobre a rodada 22
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/stfpdf3.yml']
+permissions:
+  contents: write
+concurrency:
+  group: stfpdf3
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { slug: confef-assistente-administrativo-2027, asset: 926078634, size: 1844407, key: confef-assistente-administrativo-2027/docs/apostila-confef-assistente-administrativo-2027.pdf }
+    env:
+      SLUG: ${{ matrix.slug }}
+      KEY: ${{ matrix.key }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || python - <<'PY'
+          import fitz
+          d = fitz.open('apostila.pdf'); v = [i + 1 for i, p in enumerate(d) if len(p.get_text().split()) < 40]
+          print('curtas (só sumário ou última):', v, len(d)); assert v and all(x == len(d) or x <= 6 for x in v)
+          PY
+      - name: Comparar com o PDF à venda, guardar a volta e enviar
+        run: |
+          python - <<'PY'
+          import os, re, fitz, collections, boto3
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key, slug = os.environ['KEY'], os.environ['SLUG']
+          s3.download_file('apostila', key, 'live.pdf')
+          d, v = fitz.open('v1/apostila.pdf'), fitz.open('live.pdf')
+          def W(x):
+              c = collections.Counter()
+              for p in x:
+                  for l in p.get_text().splitlines():
+                      if l.startswith('T R I L H A') or re.fullmatch(r'\s*\d+\s*', l): continue
+                      c.update(l.split())
+              return c
+          a, b = W(v), W(d); mais, menos = b - a, a - b
+          print(f'PAGINAS novo {len(d)} | à venda {len(v)} | PALAVRAS {sum(b.values())} x {sum(a.values())}', flush=True)
+          print('ENTROU', dict(mais.most_common(70)), flush=True); print('SAIU', dict(menos.most_common(70)), flush=True)
+          t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
+          tv = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in v)); V = r'ADIs 7156 e 7236'; cv, cn = len(re.findall(V, tv)), len(re.findall(V, t)); print('NOTAS_STF à venda', cv, 'novo', cn)
+          assert cn > cv, 'correção não entrou'
+          velho = [x for x in re.findall(r'[^.]{0,90}pela metade[^.]{0,120}', t) if re.search('prescri|interromp|recome', x, re.I) and not re.search('STF|do prazo|§ 5º', x)]; print('SOBRA', velho[:5])
+          tira = sum(menos.values()); print('RESUMO', slug, 'pag', len(v), '->', len(d), '| sai', tira, '| entra', sum(mais.values()))
+          assert tira <= 260, 'o PDF à venda tem outras diferenças: conferir antes'
+          assert -3 <= len(d) - len(v) <= 20, 'páginas mudaram demais'
+          s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/backup-2312s/{os.path.basename(key)}', CopySource={'Bucket': 'apostila', 'Key': key})
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
