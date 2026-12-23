@@ -3131,7 +3131,10 @@
    "taxa": "R$ 56,00",
    "inicio": "2027-01-25",
    "fim": "2027-02-24",
-   "prova": "2027-04-25"
+   "prova": "2027-04-25",
+   "produtos": [
+    "marinha-aprendiz-marinheiro-2027"
+   ]
   },
   {
    "uf": "MG",
