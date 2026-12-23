@@ -18603,27 +18603,26 @@
     "slug": "receita-federal-auditor-fiscal-2027",
     "active": true,
     "brand": "Trilha Aprova",
-    "contest": "Receita Federal — Auditor-Fiscal (pré-edital; programa provisório de 27/11/2026, retificado em 30/11/2026; estrutura da prova do Edital nº 1/2022, FGV)",
-    "examBoard": "FGV (contratada para o novo concurso; também banca do edital de 2022)",
+    "contest": "Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Auditor-Fiscal",
+    "examBoard": "FGV (Fundação Getulio Vargas)",
     "category": "Concursos públicos",
-    "name": "Apostila Receita Federal 2027 Auditor-Fiscal · pré-edital + audiobook",
-    "shortName": "Receita Federal Auditor-Fiscal — Pré-edital 2027",
-    "edition": "Pré-edital · edição de 01/12/2026 · programa provisório retificado em 30/11/2026 e legislação vigente em dezembro de 2026",
+    "name": "Apostila Receita Federal 2027 Auditor-Fiscal (FGV) + audiobook",
+    "shortName": "Receita Federal Auditor-Fiscal",
+    "edition": "Pós-edital · edição de 23/12/2026 · Edital nº 1/2026 – RFB (FGV)",
     "author": "Trilha Aprova",
     "audience": "Auditor-Fiscal da Receita Federal do Brasil (nível superior)",
     "currency": "brl",
     "priceCents": 11890,
     "stripePriceEnv": "STRIPE_PRICE_RECEITA_FEDERAL_AUDITOR_FISCAL_2027",
-    "description": "Apostila digital pré-edital para Auditor-Fiscal da Receita Federal do Brasil, organizada pelo programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e todo o conteúdo pela legislação vigente em dezembro de 2026, conferida no texto oficial. PDF único de 3.958 páginas com 4.315 questões comentadas de múltipla escolha (A a E, modelo FGV), 2 simulados de 140 questões (80 básicas + 60 específicas), módulo de discursiva com questões-modelo e caderno de lei seca. Conhecimentos básicos: Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Economia, Administração Geral e Pública e Fluência em Dados (com a Portaria RFB 647/2026 sobre inteligência artificial). Conhecimentos específicos: Contabilidade Geral e Avançada, Auditoria, Direito Tributário (CTN, reforma tributária da EC 132/2023, IBS, CBS e Imposto Seletivo, processo administrativo fiscal e Código de Defesa do Contribuinte, a LC 225/2026), Direito Previdenciário, Legislação Tributária (IR com a Lei 15.270/2025, IPI, IOF, PIS/Cofins, CSLL, Simples Nacional e Regulamento da CBS), Comércio Internacional e Legislação Aduaneira (Regulamento Aduaneiro). Audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Auditor-Fiscal da Receita Federal do Brasil, feita pelo Edital nº 1/2026 (FGV), item por item do conteúdo programático, com a legislação vigente em dezembro de 2026 conferida no texto oficial. PDF único de 3.966 páginas com 4.314 questões comentadas de múltipla escolha (A a E, modelo FGV), 2 simulados de 140 questões na divisão da prova (60 básicas + 80 específicas), módulo de discursiva com questões-modelo e caderno de lei seca. Conhecimentos básicos: Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Economia e Finanças Públicas, Administração Geral e Pública e Fluência em Dados (com a Portaria RFB 647/2026 sobre inteligência artificial). Conhecimentos específicos: Contabilidade Geral e Avançada, Auditoria, Direito Tributário (CTN, reforma tributária da EC 132/2023, IBS, CBS e Imposto Seletivo, processo administrativo fiscal e Código de Defesa do Contribuinte, a LC 225/2026), Direito Previdenciário, Legislação Tributária (IR com a Lei 15.270/2025, IPI, IOF, PIS/Cofins, CSLL, Simples Nacional e Regulamento da CBS), Comércio Internacional e Legislação Aduaneira (Regulamento Aduaneiro). Audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 3.958 páginas",
-      "4.315 questões comentadas de múltipla escolha (A a E, modelo FGV)",
-      "2 simulados de 140 questões: 80 básicas + 60 específicas, na divisão do programa de 2026",
-      "Segue o programa provisório de 27/11/2026, retificado em 30/11/2026",
+      "PDF único com 3.966 páginas, feito pelo Edital nº 1/2026 da Receita Federal (FGV)",
+      "4.314 questões comentadas de múltipla escolha (A a E, modelo FGV)",
+      "2 simulados de 140 questões: 60 básicas + 80 específicas, na divisão do edital",
+      "Discursiva: 2 questões de 30 pontos, uma de Direito Tributário e uma de Legislação Aduaneira, com questões-modelo comentadas",
+      "Contabilidade Avançada, Auditoria, Economia e Comércio Internacional",
       "Código de Defesa do Contribuinte (LC 225/2026): devedor contumaz, Confia, Sintonia e OEA",
       "Reforma tributária: IBS, CBS, Imposto Seletivo e Regulamento da CBS (Decreto 12.955/2026)",
-      "Contabilidade Avançada, Auditoria, Economia e Comércio Internacional do programa novo",
-      "Discursiva de 2 questões de 30 pontos com questões-modelo comentadas",
       "Caderno de lei seca: CF tributária, CTN, PAF, Lei 8.137, LC 225, Lei 9.430 e Regulamento Aduaneiro",
       "Audiobook em 8 capítulos + resumo narrado",
       "Pagamento único — sem assinatura"
@@ -18631,7 +18630,7 @@
     "assets": {
       "coverKey": "receita-federal-auditor-fiscal-2027/images/capa.png",
       "pdfKey": "receita-federal-auditor-fiscal-2027/docs/apostila-receita-federal-auditor-fiscal-2027.pdf",
-      "pdfDownloadName": "Trilha_Aprova_Receita_Federal_Auditor_Fiscal_Pre_Edital.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Receita_Federal_Auditor_Fiscal.pdf",
       "summary": {
         "id": "summary",
         "title": "Resumo em áudio - Receita Federal Auditor-Fiscal",
@@ -18689,21 +18688,26 @@
         }
       ]
     },
-    "preEdital": true,
-    "preEditalFit": "Esta é uma edição pré-edital para Auditor-Fiscal da Receita Federal. O conteúdo segue o programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, e a estrutura da prova é a do último edital (Edital nº 1/2022, FGV), adaptada à nova divisão das disciplinas. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo.",
-    "preEditalLead": "Comece antes do edital da Receita Federal: 3.958 páginas, 4.315 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 118,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, feita pelo programa provisório de 2026 e pela legislação de dezembro de 2026, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
-        "q": "O concurso de Auditor-Fiscal da Receita Federal já tem edital publicado?",
-        "a": "Sim. As inscrições vão de 21/12/2026 a 04/02/2027, com taxa de R$ 230,00 para Auditor-Fiscal, e as provas estão previstas para 21/03/2027. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (30 para Auditor-Fiscal e 116 para Analista-Tributário), e a FGV foi contratada como banca. A Receita divulgou o programa provisório em 27/11/2026 e o retificou em 30/11/2026. Esta apostila ainda é a edição pré-edital."
+        "id": "edital-datas",
+        "q": "Quando é a prova da Receita Federal 2027 para Auditor-Fiscal?",
+        "a": "A FGV prevê as provas objetiva e discursiva para 21/03/2027, em todas as capitais. As inscrições vão de 21/12/2026 até as 16h de 04/02/2027, com taxa de R$ 230,00 para Auditor-Fiscal. O Edital nº 1/2026, de 18/12/2026, oferece 146 vagas de nível superior: 30 para Auditor-Fiscal e 116 para Analista-Tributário."
       },
       {
-        "q": "O que cai na prova de Auditor-Fiscal?",
-        "a": "Pelo programa provisório retificado, os conhecimentos básicos são Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Economia, Administração Geral e Pública e Fluência em Dados. Os específicos são Contabilidade Geral e Avançada, Auditoria, Direito Tributário, Direito Previdenciário, Legislação Tributária, Comércio Internacional e Legislação Aduaneira."
+        "id": "o-que-cai",
+        "q": "O que cai na prova de Auditor-Fiscal da Receita Federal?",
+        "a": "São 140 questões de múltipla escolha. Os conhecimentos básicos somam 60: Língua Portuguesa (10 questões), Língua Inglesa (6), Raciocínio Lógico-Matemático e Estatística (6), Direito Constitucional (8), Direito Administrativo (8), Economia e Finanças Públicas (6), Administração Geral e Pública (6) e Fluência em Dados (10). Os específicos somam 80, com peso 2: Contabilidade Geral e Avançada (12), Auditoria (10), Direito Tributário (12), Direito Previdenciário (10), Legislação Tributária (12), Comércio Internacional (12) e Legislação Aduaneira (12). A apostila segue essa divisão."
       },
       {
-        "q": "Como foi a prova de Auditor-Fiscal no último concurso?",
-        "a": "No Edital nº 1/2022, da FGV, a prova objetiva teve 140 questões de múltipla escolha com cinco alternativas, e era preciso acertar pelo menos 50% em cada módulo, sem zerar disciplina. A discursiva teve 2 questões de 30 pontos, com mínimo de 30 dos 60 pontos. Os simulados desta apostila usam 80 questões básicas e 60 específicas, na divisão do programa de 2026."
+        "id": "nota-minima",
+        "q": "Quanto preciso acertar para passar na prova de Auditor-Fiscal?",
+        "a": "O edital exige pelo menos 50% de acertos nos básicos (30 questões), 50% nos específicos (40 questões) e nenhuma disciplina zerada. A discursiva tem 2 questões de 30 pontos, uma de Direito Tributário e uma de Legislação Aduaneira, com 20 a 30 linhas cada resposta e mínimo de 30 dos 60 pontos. Só é corrigida a de quem fica dentro do limite de classificação."
+      },
+      {
+        "id": "edital-conferido",
+        "q": "A apostila segue o edital publicado em dezembro de 2026?",
+        "a": "Sim. O conteúdo foi comparado item por item com o conteúdo programático do Edital nº 1/2026 – RFB. Os 2 simulados têm 60 questões básicas e 80 específicas, com a mesma quantidade por disciplina do edital."
       },
       {
         "q": "A apostila traz a reforma tributária e o Código de Defesa do Contribuinte?",
@@ -18714,41 +18718,37 @@
         "a": "O cargo exige curso superior completo em qualquer área e a remuneração inicial é de R$ 22.921,71."
       },
       {
-        "q": "E se o novo edital mudar o conteúdo?",
-        "a": "Quem comprar recebe sem custo a versão atualizada, conferida item por item com o novo edital."
-      },
-      {
         "q": "Quanto custa a apostila da Receita Federal Auditor-Fiscal?",
-        "a": "R$ 118,90 em pagamento único, com PDF de 3.958 páginas, 4.315 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital."
+        "a": "R$ 118,90 em pagamento único, com PDF de 3.966 páginas, 4.314 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook em 8 capítulos."
       },
       {
         "q": "Onde comprar a apostila em PDF?",
         "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
       }
     ],
-    "seoTitle": "Apostila Receita Federal Auditor-Fiscal em PDF | Trilha Aprova",
-    "seoDescription": "Comprar apostila Receita Federal Auditor-Fiscal em PDF (pré-edital FGV): 3.958 páginas, 4.315 questões, LC 225, reforma tributária e audiobook.",
+    "seoTitle": "Apostila Receita Federal 2027 Auditor-Fiscal em PDF | FGV",
+    "seoDescription": "Apostila Receita Federal Auditor-Fiscal (FGV, prova 21/03/2027): 3.966 páginas, 4.314 questões, 2 simulados, discursiva, lei seca e audiobook.",
     "storefront": {
-      "badge": "RECEITA FEDERAL • AUDITOR-FISCAL • EDIÇÃO PRÉ-EDITAL",
+      "badge": "RECEITA FEDERAL 2027 • AUDITOR-FISCAL • FGV",
       "cover3d": "/assets/capa-receita-federal-auditor-fiscal-2027-completa-3d.webp",
       "cta": "Comprar apostila com audiobook",
-      "headline": "Comece antes do edital: Auditor-Fiscal da Receita Federal pelo programa de 2026, com a LC 225 e 4.315 questões no modelo FGV",
+      "headline": "Receita Federal: 30 vagas para Auditor-Fiscal, com R$ 22.921,71. Prova prevista para 21/03/2027 e 4.314 questões comentadas no modelo FGV",
       "shortTag": "Receita Federal · Auditor-Fiscal",
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "3.958 páginas: básicos + todos os específicos"
+          "detalhe": "3.966 páginas: básicos + todos os específicos do edital"
         },
         {
           "titulo": "Caderno de Simulados",
-          "detalhe": "2 simulados de 140 questões + 4.035 questões comentadas"
+          "detalhe": "2 simulados de 140 questões + 4.034 questões comentadas"
         },
         {
           "titulo": "Discursiva e Lei Seca",
-          "detalhe": "discursiva de 2 questões, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro"
+          "detalhe": "discursivas de Tributário e Aduaneira, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro"
         }
       ],
-      "subheadline": "Auditor-Fiscal · Nível superior · Banca FGV · Edição pré-edital",
+      "subheadline": "Auditor-Fiscal · Nível superior · Banca FGV · Prova prevista para 21/03/2027",
       "comboCovers": [
         "/assets/capa-receita-federal-auditor-fiscal-2027-simulados-3d.webp",
         "/assets/capa-receita-federal-auditor-fiscal-2027-terceiro-3d.webp"
@@ -18758,12 +18758,12 @@
         "cargo": "Auditor-Fiscal da Receita Federal do Brasil",
         "salario": "R$ 22.921,71",
         "vagas": "30",
-        "taxa": null,
+        "taxa": "R$ 230,00",
         "inscricoes": "21/12/2026 a 04/02/2027",
         "requisito": "Curso superior completo em qualquer área",
-        "url": "https://www.gov.br/receitafederal/pt-br",
-        "paginas": 3958,
-        "questoes": 4315
+        "url": "https://conhecimento.fgv.br/concursos/rfb26",
+        "paginas": 3966,
+        "questoes": 4314
       },
       "area": "administrativo"
     },
@@ -18772,33 +18772,38 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "FGV, Edital nº 1/2026 – RFB, de 18/12/2026 — inscrições de 21/12/2026 a 04/02/2027; provas objetiva e discursiva em 21/03/2027 (data provável), de manhã e à tarde, para Auditor-Fiscal",
+      "sourceUrl": "https://conhecimento.fgv.br/concursos/rfb26"
     }
   },
   "receita-federal-analista-tributario-2027": {
     "slug": "receita-federal-analista-tributario-2027",
     "active": true,
     "brand": "Trilha Aprova",
-    "contest": "Receita Federal — Analista-Tributário (pré-edital; programa provisório de 27/11/2026)",
-    "examBoard": "FGV (contratada para o novo concurso; também banca do edital de 2022)",
+    "contest": "Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário",
+    "examBoard": "FGV (Fundação Getulio Vargas)",
     "category": "Concursos públicos",
-    "name": "Apostila Receita Federal 2027 Analista-Tributário · pré-edital + audiobook",
-    "shortName": "Receita Federal Analista-Tributário — Pré-edital 2027",
-    "edition": "Pré-edital · edição de 2/12/2026 · programa provisório de 27/11/2026 · legislação vigente em dezembro de 2026",
+    "name": "Apostila Receita Federal 2027 Analista-Tributário (FGV) + audiobook",
+    "shortName": "Receita Federal Analista-Tributário",
+    "edition": "Pós-edital · edição de 23/12/2026 · Edital nº 1/2026 – RFB (FGV)",
     "author": "Trilha Aprova",
     "audience": "Analista-Tributário da Receita Federal do Brasil (nível superior)",
     "currency": "brl",
     "priceCents": 11090,
     "stripePriceEnv": "STRIPE_PRICE_RECEITA_FEDERAL_ANALISTA_TRIBUTARIO_2027",
-    "description": "Apostila digital pré-edital para Analista-Tributário da Receita Federal do Brasil, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e todo o conteúdo pela legislação vigente em dezembro de 2026, conferida no texto oficial. PDF único de 3.648 páginas com 4.028 questões comentadas de múltipla escolha (A a E, modelo FGV), 2 simulados de 140 questões (86 básicas + 54 específicas), módulo de discursiva com questões-modelo e caderno de lei seca. Conhecimentos básicos: Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Administração Geral e Pública e Finanças Públicas e Fluência em Dados (com a Portaria RFB 647/2026). Conhecimentos específicos: Contabilidade Geral (Estrutura Conceitual, NBC TG 25, 27, 16 e 04, folha e demonstrações), Direito Tributário (CTN, Constituição com a reforma tributária da EC 132/2023, processo administrativo fiscal e Código de Defesa do Contribuinte, LC 225/2026), Direito Previdenciário, Legislação Tributária (IR com a Lei 15.270/2025, CSLL, PIS/Cofins, IPI, IOF, ITR, Cide-Combustíveis, CBS, Imposto Seletivo e Simples Nacional) e Legislação Aduaneira (Regulamento Aduaneiro, regimes especiais, OEA e Remessa Conforme). Audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista-Tributário da Receita Federal do Brasil, feita pelo Edital nº 1/2026 (FGV), item por item do conteúdo programático, com a legislação vigente em dezembro de 2026 conferida no texto oficial. PDF único de 3.640 páginas com 4.027 questões comentadas de múltipla escolha (A a E, modelo FGV), 2 simulados de 140 questões na divisão da prova (60 básicas + 80 específicas), módulo de discursiva com questões-modelo e caderno de lei seca. Conhecimentos básicos: Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Administração Geral e Pública e Finanças Públicas e Fluência em Dados (com a Portaria RFB 647/2026). Conhecimentos específicos: Contabilidade Geral (Estrutura Conceitual, NBC TG 25, 27, 16 e 04, folha e demonstrações), Direito Tributário (CTN, Constituição com a reforma tributária da EC 132/2023, processo administrativo fiscal e Código de Defesa do Contribuinte, LC 225/2026), Direito Previdenciário, Legislação Tributária (IR com a Lei 15.270/2025, CSLL, PIS/Cofins, IPI, IOF, ITR, Cide-Combustíveis, CBS, Imposto Seletivo e Simples Nacional) e Legislação Aduaneira (Regulamento Aduaneiro, regimes especiais, OEA e Remessa Conforme). Audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 3.648 páginas",
-      "4.028 questões comentadas de múltipla escolha (A a E, modelo FGV)",
-      "Segue o programa provisório de Analista-Tributário de 27/11/2026",
-      "2 simulados de 140 questões: a distribuição de 2022 (70 + 70) aplicada à divisão de 2026",
+      "PDF único com 3.640 páginas, feito pelo Edital nº 1/2026 da Receita Federal (FGV)",
+      "4.027 questões comentadas de múltipla escolha (A a E, modelo FGV)",
+      "2 simulados de 140 questões: 60 básicas + 80 específicas, na divisão do edital",
+      "Discursiva: 1 questão de 30 pontos, de Direito Tributário e Previdenciário, com questões-modelo comentadas",
       "CTN, processo administrativo fiscal e Código de Defesa do Contribuinte (LC 225/2026)",
       "Reforma tributária: IBS, CBS, Regulamento da CBS, Imposto Seletivo e Simples Nacional",
       "IR com a Lei 15.270/2025 e Legislação Aduaneira pelo Regulamento Aduaneiro",
-      "Discursiva de 30 pontos com questões-modelo comentadas",
       "Caderno de lei seca: CF tributária, CTN, PAF, LC 225, Lei 9.430, Lei 8.137 e Regulamento Aduaneiro",
       "Audiobook em 8 capítulos + resumo narrado",
       "Pagamento único — sem assinatura"
@@ -18806,7 +18811,7 @@
     "assets": {
       "coverKey": "receita-federal-analista-tributario-2027/images/capa.png",
       "pdfKey": "receita-federal-analista-tributario-2027/docs/apostila-receita-federal-analista-tributario-2027.pdf",
-      "pdfDownloadName": "Trilha_Aprova_Receita_Federal_Analista_Tributario_Pre_Edital.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Receita_Federal_Analista_Tributario.pdf",
       "summary": {
         "id": "summary",
         "title": "Resumo em áudio - Receita Federal Analista-Tributário",
@@ -18864,17 +18869,26 @@
         }
       ]
     },
-    "preEdital": true,
-    "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo.",
-    "preEditalLead": "Comece antes do edital da Receita Federal: 3.648 páginas no programa provisório de 27/11/2026, 4.028 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 110,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
-        "q": "O concurso da Receita Federal já tem edital publicado?",
-        "a": "Sim. As inscrições vão de 21/12/2026 a 04/02/2027, com taxa de R$ 130,00 para Analista-Tributário, e as provas estão previstas para 21/03/2027. O concurso foi autorizado pela Portaria MGI nº 5.505, de 3/7/2026, com 146 vagas de nível superior (116 para Analista-Tributário e 30 para Auditor-Fiscal), e a FGV foi contratada como banca. Em 27/11/2026 a Receita Federal divulgou o programa provisório, que esta apostila segue. A edição ainda é a pré-edital."
+        "id": "edital-datas",
+        "q": "Quando é a prova da Receita Federal 2027 para Analista-Tributário?",
+        "a": "A FGV prevê as provas objetiva e discursiva para 21/03/2027, em todas as capitais. As inscrições vão de 21/12/2026 até as 16h de 04/02/2027, com taxa de R$ 130,00 para Analista-Tributário. O Edital nº 1/2026, de 18/12/2026, oferece 146 vagas de nível superior: 116 para Analista-Tributário e 30 para Auditor-Fiscal."
       },
       {
-        "q": "Como foi a prova de Analista-Tributário no último concurso?",
-        "a": "No Edital nº 1/2022, da FGV, a prova objetiva teve 140 questões de múltipla escolha com cinco alternativas: 70 de conhecimentos básicos e 70 de específicos. Era preciso acertar pelo menos 50% em cada módulo, sem zerar disciplina. Houve ainda 1 questão discursiva de 30 pontos. No programa provisório de 2026, Direito Constitucional e Administrativo passaram para os básicos e Contabilidade Geral para os específicos."
+        "id": "o-que-cai",
+        "q": "O que cai na prova de Analista-Tributário da Receita Federal?",
+        "a": "São 140 questões de múltipla escolha. Os conhecimentos básicos somam 60: Língua Portuguesa (10 questões), Língua Inglesa (8), Raciocínio Lógico-Matemático e Estatística (8), Direito Constitucional (8), Direito Administrativo (8), Administração Geral e Pública e Finanças Públicas (8) e Fluência em Dados (10). Os específicos somam 80, com peso 2: Contabilidade Geral (16), Direito Tributário e Previdenciário (20), Legislação Tributária (22) e Legislação Aduaneira (22). A apostila segue essa divisão."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Quanto preciso acertar para passar na prova de Analista-Tributário?",
+        "a": "O edital exige pelo menos 50% de acertos nos básicos (30 questões), 50% nos específicos (40 questões) e nenhuma disciplina zerada. A discursiva tem 1 questão de 30 pontos, de Direito Tributário e Previdenciário, com 20 a 30 linhas cada resposta e mínimo de 15 dos 30 pontos. Só é corrigida a de quem fica dentro do limite de classificação."
+      },
+      {
+        "id": "edital-conferido",
+        "q": "A apostila segue o edital publicado em dezembro de 2026?",
+        "a": "Sim. O conteúdo foi comparado item por item com o conteúdo programático do Edital nº 1/2026 – RFB. Os 2 simulados têm 60 questões básicas e 80 específicas, com a mesma quantidade por disciplina do edital."
       },
       {
         "q": "A apostila está atualizada com a reforma tributária?",
@@ -18885,41 +18899,37 @@
         "a": "O cargo exige curso superior completo em qualquer área e a remuneração inicial é de R$ 12.735,99."
       },
       {
-        "q": "E se o novo edital mudar o conteúdo?",
-        "a": "Quem comprar recebe sem custo a versão atualizada, conferida item por item com o novo edital."
-      },
-      {
         "q": "Quanto custa a apostila da Receita Federal Analista-Tributário?",
-        "a": "R$ 110,90 em pagamento único, com PDF de 3.648 páginas, 4.028 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital."
+        "a": "R$ 110,90 em pagamento único, com PDF de 3.640 páginas, 4.027 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook em 8 capítulos."
       },
       {
         "q": "Onde comprar a apostila em PDF?",
         "a": "Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil."
       }
     ],
-    "seoTitle": "Apostila Receita Federal Analista-Tributário em PDF | Trilha Aprova",
-    "seoDescription": "Comprar apostila Receita Federal Analista-Tributário em PDF (pré-edital FGV, programa de 27/11/2026): 3.648 páginas, 4.028 questões e audiobook.",
+    "seoTitle": "Apostila Receita Federal 2027 Analista-Tributário em PDF | FGV",
+    "seoDescription": "Apostila Receita Federal Analista-Tributário (FGV, prova 21/03/2027): 3.640 páginas, 4.027 questões, 2 simulados, discursiva, lei seca e audiobook.",
     "storefront": {
-      "badge": "RECEITA FEDERAL • ANALISTA-TRIBUTÁRIO • EDIÇÃO PRÉ-EDITAL",
+      "badge": "RECEITA FEDERAL 2027 • ANALISTA-TRIBUTÁRIO • FGV",
       "cover3d": "/assets/capa-receita-federal-analista-tributario-2027-completa-3d.webp",
       "cta": "Comprar apostila com audiobook",
-      "headline": "Comece antes do edital: Analista-Tributário da Receita Federal no programa provisório de 2026, com 4.028 questões no modelo FGV",
+      "headline": "Receita Federal: 116 vagas para Analista-Tributário, com R$ 12.735,99. Prova prevista para 21/03/2027 e 4.027 questões comentadas no modelo FGV",
       "shortTag": "Receita Federal · Analista-Tributário",
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "3.648 páginas: básicos + todos os específicos do programa de 2026"
+          "detalhe": "3.640 páginas: básicos + todos os específicos do edital"
         },
         {
           "titulo": "Caderno de Simulados",
-          "detalhe": "2 simulados de 140 questões + 3.748 questões comentadas"
+          "detalhe": "2 simulados de 140 questões + 3.747 questões comentadas"
         },
         {
           "titulo": "Discursiva e Lei Seca",
-          "detalhe": "discursiva de 30 pontos, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro"
+          "detalhe": "discursiva de Tributário e Previdenciário, CF tributária, CTN, PAF, LC 225 e Regulamento Aduaneiro"
         }
       ],
-      "subheadline": "Analista-Tributário · Nível superior · Banca FGV · Edição pré-edital",
+      "subheadline": "Analista-Tributário · Nível superior · Banca FGV · Prova prevista para 21/03/2027",
       "comboCovers": [
         "/assets/capa-receita-federal-analista-tributario-2027-simulados-3d.webp",
         "/assets/capa-receita-federal-analista-tributario-2027-terceiro-3d.webp"
@@ -18929,12 +18939,12 @@
         "cargo": "Analista-Tributário da Receita Federal do Brasil",
         "salario": "R$ 12.735,99",
         "vagas": "116",
-        "taxa": null,
+        "taxa": "R$ 130,00",
         "inscricoes": "21/12/2026 a 04/02/2027",
         "requisito": "Curso superior completo em qualquer área",
-        "url": "https://www.gov.br/receitafederal/pt-br",
-        "paginas": 3648,
-        "questoes": 4028
+        "url": "https://conhecimento.fgv.br/concursos/rfb26",
+        "paginas": 3640,
+        "questoes": 4027
       },
       "area": "administrativo"
     },
@@ -18943,6 +18953,12 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "FGV, Edital nº 1/2026 – RFB, de 18/12/2026 — inscrições de 21/12/2026 a 04/02/2027; provas objetiva e discursiva em 21/03/2027 (data provável), de manhã e à tarde, para Analista-Tributário",
+      "sourceUrl": "https://conhecimento.fgv.br/concursos/rfb26"
     }
   },
   "seduc-ma-professor-lingua-portuguesa-2026": {

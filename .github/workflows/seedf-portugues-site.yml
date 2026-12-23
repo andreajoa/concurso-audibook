@@ -9,9 +9,9 @@ permissions:
 jobs:
   site:
     runs-on: macos-15-intel
-    timeout-minutes: 40
+    timeout-minutes: 60
     env:
-      SLUGS: 'seedf-professor-lingua-portuguesa-2027:1426'
+      SLUGS: 'seedf-professor-lingua-portuguesa-2027:1426 receita-federal-auditor-fiscal-2027:3966 receita-federal-analista-tributario-2027:3640'
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
     steps:
@@ -61,6 +61,17 @@ jobs:
       - run: npm install --no-audit --no-fund
       - name: Gerar HTML, sitemap, llms e feed
         run: node scripts/build-seo.cjs
+      - name: Receita sem pré-edital
+        run: |
+          for s in receita-federal-auditor-fiscal-2027 receita-federal-analista-tributario-2027; do ls public/apostilas/$s*; python - "$s" <<'PY'
+          import re, sys, glob
+          from pypdf import PdfReader
+          s = sys.argv[1]
+          for f in glob.glob(f'public/apostilas/{s}*'):
+              for m in re.finditer(r'.{0,120}[Pp]r[ée]-[Ee]dital.{0,60}', open(f, encoding='utf-8').read()): print('MENCAO', f, m.group())
+          t = ' '.join((p.extract_text() or '') for p in PdfReader(f'public/amostras/{s}.pdf').pages).lower(); assert 'pré-edital' not in t and 'programa provisório' not in t; print('AMOSTRA_OK', s)
+          PY
+          done
       - name: Conferir SEO e páginas
         run: npm run verify && npm run verify:seo
       - name: Gravar no branch e retirar este workflow
