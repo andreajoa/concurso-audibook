@@ -51,8 +51,20 @@
 O material é voltado a Assistente em Administração (TAE, nível D) do Instituto Federal de Goiás. A seleção dos assuntos segue o conteúdo programático do edital de Instituto Federal de Goiás (IFG) - Edital 001/2026 (Técnico-Administrativos). Os exercícios consideram o perfil da banca Instituto AOCP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/ifg-assistente-administracao-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 30,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Assistente em Administração (TAE, nível D) do Instituto Federal de Goiás. A seleção dos assuntos segue o conteúdo programático do edital de Instituto Federal de Goiás (IFG) - Edital 001/2026 (Técnico-Administrativos). Os exercícios consideram o perfil da banca Instituto AOCP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar legislação da educação federal para Assistente em Administração do IFG?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ifg-assistente-administracao-2027#guia-de-estudo)
+
+Liste os documentos indicados para o Instituto Federal de Goiás e separe as regras gerais da rede federal das disposições internas do IFG. Para cada norma, faça uma pergunta sobre atribuições e confira a resposta no texto vigente.
+
+### Como revisar crase em questões de Português para o IFG?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ifg-assistente-administracao-2027#revisao-por-questoes)
+
+Identifique a palavra que exige preposição e verifique se o termo seguinte aceita artigo feminino. Reescreva a frase com um substantivo masculino equivalente para testar se aparece a combinação ao.

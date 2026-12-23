@@ -51,8 +51,20 @@
 O material é voltado a Profissional da Educação I – Educação Física, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-pe1-educacao-fisica-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 30,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Profissional da Educação I – Educação Física, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como revisar a BNCC de Educação Física para PE-I em Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-educacao-fisica-2026#guia-de-estudo)
+
+Escolha uma prática corporal e relacione a atividade ao objetivo da aula. Pense em uma adaptação que permita a participação da turma e defina como acompanhar o progresso dos alunos.
+
+### Como estudar segurança nas aulas de Educação Física para a prova?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-educacao-fisica-2026#revisao-por-questoes)
+
+Analise o espaço, os equipamentos e a organização dos grupos em um caso de aula. Separe medidas preventivas de procedimentos de resposta e confira as referências previstas no edital.

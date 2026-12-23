@@ -53,8 +53,20 @@
 Esta é uma edição pré-edital para SME-SP PEIF 2026, organizada com referências históricas. Não representa o programa oficial de um futuro edital. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/sme-sp-peif-pre-edital-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 Esta é uma edição pré-edital para SME-SP PEIF 2026, organizada com referências históricas. Não representa o programa oficial de um futuro edital. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar para PEIF da SME de São Paulo antes do novo edital?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/sme-sp-peif-pre-edital-2026#guia-de-estudo)
+
+Use a edição pré-edital como roteiro provisório. Divida a semana entre interpretação de textos, legislação educacional e Currículo da Cidade. Quando sair o edital, confira quais documentos e versões ele exige.
+
+### Como revisar o Currículo da Cidade para uma questão de prática docente?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/sme-sp-peif-pre-edital-2026#revisao-por-questoes)
+
+Escolha um objetivo de aprendizagem, descreva uma atividade para a turma e defina o que observar nas produções das crianças. Compare as alternativas pelo que permitem avaliar desse objetivo.

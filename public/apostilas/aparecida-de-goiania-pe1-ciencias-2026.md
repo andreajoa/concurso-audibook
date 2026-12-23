@@ -51,8 +51,20 @@
 O material é voltado a Profissional da Educação I – Ciências, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-pe1-ciencias-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Profissional da Educação I – Ciências, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar ensino por investigação para Professor de Ciências em Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-ciencias-2026#guia-de-estudo)
+
+Parta de uma pergunta observável, como a influência da luz no crescimento de uma planta. Descreva os grupos de comparação, o que manter igual e como registrar os resultados da turma.
+
+### Como revisar célula e organização dos seres vivos para PE-I Ciências?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-ciencias-2026#revisao-por-questoes)
+
+Construa um esquema que relacione célula, tecido, órgão e sistema em um organismo multicelular. Use um exemplo por nível e explique a função de cada parte no conjunto.

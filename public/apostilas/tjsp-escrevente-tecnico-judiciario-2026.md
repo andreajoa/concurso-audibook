@@ -52,8 +52,20 @@
 O material é voltado a Escrevente Técnico Judiciário, 2ª à 10ª Região Administrativa Judiciária, TJ-SP. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Justiça de São Paulo - Edital 02/2026. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/tjsp-escrevente-tecnico-judiciario-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 19,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Escrevente Técnico Judiciário, 2ª à 10ª Região Administrativa Judiciária, TJ-SP. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Justiça de São Paulo - Edital 02/2026. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar Português para Escrevente do TJ-SP pela Vunesp?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/tjsp-escrevente-tecnico-judiciario-2026#guia-de-estudo)
+
+Resolva uma questão de interpretação e uma de reescrita sobre o mesmo texto. Sublinhe a passagem que sustenta a resposta e confira se a nova redação mantém a negação, o tempo verbal e a relação de causa ou contraste.
+
+### Como conciliar Informática e Raciocínio Lógico para Escrevente do TJ-SP?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/tjsp-escrevente-tecnico-judiciario-2026#revisao-por-questoes)
+
+Alterne uma tarefa prática no computador com um problema de lógica. Registre o comando usado e o passo que justificou a solução. Na revisão, tente repetir os dois procedimentos sem consultar a resposta.

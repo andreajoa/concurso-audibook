@@ -41,8 +41,20 @@
 Esta apostila trabalha produção textual e redação para candidatos de ensino fundamental completo em concursos municipais e estaduais. O gênero textual e os critérios cobrados variam conforme o edital; não substitui as demais disciplinas específicas de um cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/redacao-nivel-fundamental-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 24,99 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 Esta apostila trabalha produção textual e redação para candidatos de ensino fundamental completo em concursos municipais e estaduais. O gênero textual e os critérios cobrados variam conforme o edital; não substitui as demais disciplinas específicas de um cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como fazer uma redação de concurso de nível fundamental sem fugir do tema?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/redacao-nivel-fundamental-2026#guia-de-estudo)
+
+Antes de escrever, circule o assunto e o verbo do comando. Se a proposta pedir um relato, organize os fatos em sequência. Se pedir uma opinião, apresente sua posição e explique o motivo com um exemplo.
+
+### Como revisar um parágrafo quando faltam poucos minutos?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/redacao-nivel-fundamental-2026#revisao-por-questoes)
+
+Leia uma frase por vez. Confira se o leitor consegue identificar quem fez a ação. Troque pronomes ambíguos pelo nome correspondente e separe com ponto as ideias que ficaram longas demais.

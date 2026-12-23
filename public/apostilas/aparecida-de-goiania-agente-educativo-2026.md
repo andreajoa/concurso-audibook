@@ -51,8 +51,20 @@
 O material é voltado a Agente Educativo (nível médio), Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-agente-educativo-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 26,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Agente Educativo (nível médio), Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como revisar conhecimentos de Goiás para Agente Educativo de Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-agente-educativo-2026#guia-de-estudo)
+
+Monte fichas com o nome do lugar, o fato estudado e a fonte. Ao responder, verifique se o comando trata do município de Aparecida de Goiânia ou do estado de Goiás.
+
+### O que praticar em Português para Agente Educativo do Instituto Verbena?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-agente-educativo-2026#revisao-por-questoes)
+
+Use um comunicado escolar como exercício. Identifique o destinatário, a orientação principal e as palavras que delimitam prazos. Depois reescreva o aviso mantendo essas informações.

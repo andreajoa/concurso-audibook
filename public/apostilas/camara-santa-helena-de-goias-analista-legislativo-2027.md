@@ -51,8 +51,20 @@
 O material é voltado a Analista Legislativo (nível superior), Câmara Municipal de Santa Helena de Goiás/GO. A seleção dos assuntos segue o conteúdo programático do edital de Câmara Municipal de Santa Helena de Goiás - Concurso Público 01/2026. Os exercícios consideram o perfil da banca ITAME. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/camara-santa-helena-de-goias-analista-legislativo-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 40,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Analista Legislativo (nível superior), Câmara Municipal de Santa Helena de Goiás/GO. A seleção dos assuntos segue o conteúdo programático do edital de Câmara Municipal de Santa Helena de Goiás - Concurso Público 01/2026. Os exercícios consideram o perfil da banca ITAME. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como organizar processo legislativo e técnica legislativa para Analista da Câmara de Santa Helena de Goiás?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/camara-santa-helena-de-goias-analista-legislativo-2027#guia-de-estudo)
+
+Use um projeto de lei como exemplo. Em uma folha, trace a sequência de tramitação conforme as regras locais. Em outra, analise a estrutura do texto e a clareza de cada dispositivo.
+
+### Como diferenciar a preparação de Analista e Técnico Legislativo em Santa Helena de Goiás?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/camara-santa-helena-de-goias-analista-legislativo-2027#revisao-por-questoes)
+
+Na edição para Analista, confira os capítulos de técnica legislativa, LINDB e gestão patrimonial. A edição para Técnico trabalha rotinas como atendimento, arquivo e redação oficial.

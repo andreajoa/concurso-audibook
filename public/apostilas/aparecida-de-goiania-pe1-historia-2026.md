@@ -51,8 +51,20 @@
 O material é voltado a Profissional da Educação I – História, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-pe1-historia-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Profissional da Educação I – História, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como treinar análise de fontes para PE-I História em Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-historia-2026#guia-de-estudo)
+
+Escolha dois registros sobre um mesmo acontecimento. Identifique autoria, data, público e finalidade de cada um. Escreva uma pergunta que os alunos consigam responder ao confrontar as fontes.
+
+### Como revisar História da África e história indígena para a prova de professor?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-historia-2026#revisao-por-questoes)
+
+Estude as referências curriculares junto das Leis 10.639 e 11.645 indicadas no material. Escolha uma fonte produzida pelos grupos estudados e planeje uma atividade que destaque autoria e contexto histórico.

@@ -50,8 +50,20 @@
 O material é voltado a Professor da Prefeitura de Campo Limpo de Goiás (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Campo Limpo de Goiás (GO) - Concurso Público 01/2026 (Edital 01). Os exercícios consideram o perfil da banca ITAME. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/campo-limpo-de-goias-professor-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 42,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Professor da Prefeitura de Campo Limpo de Goiás (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Campo Limpo de Goiás (GO) - Concurso Público 01/2026 (Edital 01). Os exercícios consideram o perfil da banca ITAME. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como treinar redação para Professor de Campo Limpo de Goiás?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/campo-limpo-de-goias-professor-2027#guia-de-estudo)
+
+Escolha um tema educacional e escreva uma tese em uma frase. Planeje dois argumentos com exemplos de sala de aula e confira se a conclusão responde ao recorte pedido na proposta.
+
+### Como incluir conhecimentos locais no estudo para Campo Limpo de Goiás?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/campo-limpo-de-goias-professor-2027#revisao-por-questoes)
+
+Organize uma revisão específica sobre o município e outra sobre Goiás e Brasil. Ao buscar documentos, acrescente GO ao nome da cidade e confira se o órgão responsável é o indicado no edital.

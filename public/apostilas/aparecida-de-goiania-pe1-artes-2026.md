@@ -51,8 +51,20 @@
 O material é voltado a Profissional da Educação I – Artes, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-pe1-artes-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Profissional da Educação I – Artes, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### O que revisar sobre arte goiana para PE-I Artes em Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-artes-2026#guia-de-estudo)
+
+Escolha uma obra de Goiás e outra de contexto brasileiro diferente. Compare materiais, composição e época. Depois planeje uma atividade em que os alunos criem uma resposta visual às obras.
+
+### Como praticar leitura de imagem para uma questão de didática da Arte?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-artes-2026#revisao-por-questoes)
+
+Separe a descrição do que está visível da interpretação da imagem. Identifique cor, forma e enquadramento e peça que cada interpretação seja sustentada por um detalhe observado.

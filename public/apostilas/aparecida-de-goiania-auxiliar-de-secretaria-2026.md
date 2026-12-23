@@ -51,8 +51,20 @@
 O material é voltado a Auxiliar de Secretaria (nível médio), Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-auxiliar-de-secretaria-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Auxiliar de Secretaria (nível médio), Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### O que estudar sobre arquivo e protocolo para Auxiliar de Secretaria em Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-auxiliar-de-secretaria-2026#guia-de-estudo)
+
+Acompanhe o caminho de um requerimento escolar desde o recebimento até o arquivamento. Em cada etapa, indique quem recebe, qual informação registrar e como localizar o documento depois.
+
+### Como treinar atendimento e sigilo na secretaria escolar?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-auxiliar-de-secretaria-2026#revisao-por-questoes)
+
+Simule um pedido de informação sobre matrícula. Identifique o solicitante, o documento pedido e o procedimento previsto para aquela situação. Confira as normas indicadas no edital antes de decidir como responder.

@@ -51,6 +51,8 @@
 O material é voltado a Aluno-Soldado PM (ensino médio), Polícia Militar do Estado de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26. Os exercícios consideram o perfil da banca Fundação VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/pm-sp-aluno-soldado-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
@@ -62,3 +64,8 @@ Na apostila de Soldado PM-SP 2027, comece pelo capítulo 8 do audiobook, dedicad
 
 ### Qual capítulo ouvir para revisar Informática e Português para Aluno-Soldado?
 O capítulo 6 do audiobook de Soldado PM-SP cobre Noções Básicas de Informática. Para Português, use o capítulo 1 para leitura de textos e o 2 para gramática. Resolva questões no PDF antes da revisão e repita no dia seguinte as que errou. Confira o conteúdo exigido no edital oficial e nas retificações.
+
+### Como revisar Português e Matemática para Soldado da PM-SP pela Vunesp?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pm-sp-aluno-soldado-2027#guia-de-estudo)
+
+Alterne um texto curto com um problema de porcentagem. Em ambos, sublinhe a pergunta e destaque as condições que restringem a resposta. Na correção, separe erro de interpretação de erro de cálculo.

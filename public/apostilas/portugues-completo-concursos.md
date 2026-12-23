@@ -41,6 +41,8 @@
 Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Português Completo para Concursos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/portugues-completo-concursos.pdf)
+
 ### Quanto custa esta apostila?
 R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
@@ -52,3 +54,8 @@ Na apostila Português Completo para Concursos, use as questões comentadas do P
 
 ### Por onde começar se eu erro mais interpretação de texto do que gramática?
 Comece pelo capítulo 1 do audiobook, sobre interpretação, tipologia e gêneros. No PDF, leia o enunciado e marque a passagem que sustenta sua resposta. Se duas alternativas parecerem corretas, verifique se uma delas extrapola o que o enunciado pede. Só então confira o comentário.
+
+### Como estudar reescrita de frases para concursos sem mudar o sentido original?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/portugues-completo-concursos#guia-de-estudo)
+
+Marque a relação entre as orações antes de trocar o conectivo. Depois compare quem pratica a ação, o tempo verbal e a presença de negação. Uma frase correta pode alterar a ideia do texto.

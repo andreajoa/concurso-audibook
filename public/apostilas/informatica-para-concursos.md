@@ -41,6 +41,8 @@
 Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Informática para Concursos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/informatica-para-concursos.pdf)
+
 ### Quanto custa esta apostila?
 R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
@@ -52,3 +54,8 @@ Use o capítulo 5 do audiobook para revisar planilhas e apresentações. Depois,
 
 ### Como diferenciar uma referência absoluta de uma relativa no Excel?
 Digite `=A2*$B$1` em C2 e copie a fórmula para C3. Selecione C3 e confira se a barra de fórmulas mostra `=A3*$B$1`. A referência relativa A2 acompanhou a mudança de linha. Os dois sinais de cifrão em `$B$1` mantiveram a coluna B e a linha 1 fixas. Essa é uma forma de aplicar a mesma taxa a vários valores.
+
+### Como comparar Windows e Linux para uma prova de informática de concurso?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/informatica-para-concursos#guia-de-estudo)
+
+Monte uma lista de tarefas, como criar uma pasta, localizar um arquivo e consultar suas propriedades. Anote o caminho usado em cada sistema e confirme a versão indicada no edital antes de decorar atalhos.

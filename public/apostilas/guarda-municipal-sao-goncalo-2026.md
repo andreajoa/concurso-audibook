@@ -52,6 +52,8 @@
 O material é voltado a Candidatos a Guarda Municipal Nível II da Prefeitura de São Gonçalo (RJ): 100 vagas e cadastro de reserva de até 500, nível médio com CNH categoria AB ou superior. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público da Prefeitura Municipal de São Gonçalo (RJ) — Edital nº 001/PMSG/2026 (Instituto Selecon): Guarda Municipal Nível II. Os exercícios consideram o perfil da banca Instituto Selecon (Instituto Nacional de Seleções e Concursos). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/guarda-municipal-sao-goncalo-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 48,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
@@ -72,3 +74,13 @@ Ensino médio completo, CNH categoria AB ou superior, idade de 18 a 35 anos, 11 
 
 ### A apostila traz o Estatuto da Guarda Municipal de São Gonçalo?
 Sim. A Lei Municipal nº 1.625/2026 e a Lei Municipal nº 1.416/2022 têm teoria artigo por artigo, mais de 500 questões de Conhecimentos Específicos e o texto integral no caderno de lei seca, já com as alterações que a Lei nº 1.625 fez no Estatuto dos Servidores.
+
+### Como estudar a legislação da Guarda Municipal de São Gonçalo, RJ, para o Selecon?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/guarda-municipal-sao-goncalo-2026#guia-de-estudo)
+
+Separe a legislação nacional das normas municipais. Para cada questão, marque a norma citada, o agente responsável e a situação descrita. Confira o dispositivo na fonte oficial antes de registrar a conclusão.
+
+### Como diferenciar Direito Penal e Processo Penal na preparação para a GCM de São Gonçalo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/guarda-municipal-sao-goncalo-2026#revisao-por-questoes)
+
+Divida o caso em duas perguntas. A primeira trata da conduta descrita e de seu enquadramento. A segunda trata do procedimento e das atribuições dos envolvidos. Identifique qual delas o enunciado realmente pede.

@@ -51,8 +51,20 @@
 O material é voltado a Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Uirapuru (GO) - Edital 001/2026. Os exercícios consideram o perfil da banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/uirapuru-professor-pedagogo-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 50,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Uirapuru (GO) - Edital 001/2026. Os exercícios consideram o perfil da banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como revisar Uirapuru e Goiás para o concurso de Professor Pedagogo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/uirapuru-professor-pedagogo-2027#guia-de-estudo)
+
+Faça um quadro com três escalas, município, estado e país. Relacione cada informação ao lugar correto e crie uma pergunta que exija distinguir Uirapuru de outros municípios goianos.
+
+### Como relacionar currículo e didática em uma questão para Pedagogo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/uirapuru-professor-pedagogo-2027#revisao-por-questoes)
+
+Selecione uma habilidade e proponha uma atividade curta. Pergunte o que o aluno precisa fazer para demonstrar aquela habilidade. Elimine respostas que descrevem uma atividade sem relação com o objetivo.

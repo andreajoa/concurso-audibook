@@ -52,8 +52,20 @@
 O material é voltado a Técnico Bancário (nível médio) do Banco do Estado do Espírito Santo - Banestes, cadastro de reserva. A seleção dos assuntos segue o conteúdo programático do edital de Banco do Estado do Espírito Santo (Banestes) - Edital 01/2026. Os exercícios consideram o perfil da banca Fundação Carlos Chagas (FCC). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/banestes-tecnico-bancario-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 40,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Técnico Bancário (nível médio) do Banco do Estado do Espírito Santo - Banestes, cadastro de reserva. A seleção dos assuntos segue o conteúdo programático do edital de Banco do Estado do Espírito Santo (Banestes) - Edital 01/2026. Os exercícios consideram o perfil da banca Fundação Carlos Chagas (FCC). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar para Técnico Bancário do Banestes no Espírito Santo pela FCC?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/banestes-tecnico-bancario-2026#guia-de-estudo)
+
+Intercale Matemática e Raciocínio Lógico com leitura sobre mercado financeiro. Para cada notícia, identifique o produto ou serviço envolvido e crie uma pergunta sobre custos, riscos ou atendimento ao cliente.
+
+### Como praticar porcentagem para a prova de Técnico Bancário do Banestes?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/banestes-tecnico-bancario-2026#revisao-por-questoes)
+
+Simule um valor de R$ 1.000 que sobe 10% e depois cai 10%. O saldo passa a R$ 1.100 e termina em R$ 990. O ponto da questão é identificar a base de cálculo de cada variação.

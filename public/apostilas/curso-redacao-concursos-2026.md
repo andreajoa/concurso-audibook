@@ -56,8 +56,20 @@
 Este curso atende candidatos de concursos públicos de nível médio e superior com prova de redação ou questões discursivas, de qualquer banca organizadora. O tipo de texto, o número de linhas e os critérios de correção seguem o edital do seu concurso, que sempre prevalece; a nota da Correção Trilha Aprova é uma estimativa para treino. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/curso-redacao-concursos-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 45,99 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 22 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 Este curso atende candidatos de concursos públicos de nível médio e superior com prova de redação ou questões discursivas, de qualquer banca organizadora. O tipo de texto, o número de linhas e os critérios de correção seguem o edital do seu concurso, que sempre prevalece; a nota da Correção Trilha Aprova é uma estimativa para treino. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como transformar a correção de uma redação de concurso em um plano de estudo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/curso-redacao-concursos-2026#guia-de-estudo)
+
+Separe os comentários por tema, organização dos argumentos e uso da língua. Escolha um problema recorrente, reescreva o trecho e compare as duas versões antes de partir para outra proposta.
+
+### Como descobrir o recorte da proposta de redação?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/curso-redacao-concursos-2026#revisao-por-questoes)
+
+Separe o tema amplo da pergunta específica. Em uma proposta sobre mobilidade que peça soluções para o transporte escolar, cada argumento precisa explicar como a solução afeta o deslocamento dos alunos.
