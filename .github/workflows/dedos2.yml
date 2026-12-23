@@ -1,0 +1,68 @@
+name: Correção 22/12 - RCP em bebê - PDF da Aparecida Agente Educativo
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/dedos2.yml']
+permissions:
+  contents: write
+concurrency:
+  group: dedos2
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { slug: aparecida-de-goiania-agente-educativo-2026, asset: 924746732, size: 1691532 }
+    env:
+      SLUG: ${{ matrix.slug }}
+      KEY: aparecida-de-goiania-agente-educativo-2026/docs/apostila-aparecida-agente-educativo-2026.pdf
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || python - <<'PY'
+          import fitz
+          d = fitz.open('apostila.pdf'); v = [i + 1 for i, p in enumerate(d) if len(p.get_text().split()) < 40]
+          print('só a última página curta é aceita:', v, len(d)); assert v == [len(d)]
+          PY
+      - name: Comparar com o PDF à venda, guardar a volta e enviar
+        run: |
+          python - <<'PY'
+          import os, re, fitz, collections, boto3
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key, slug = os.environ['KEY'], os.environ['SLUG']
+          s3.download_file('apostila', key, 'live.pdf')
+          d, v = fitz.open('v1/apostila.pdf'), fitz.open('live.pdf')
+          def W(x):
+              c = collections.Counter()
+              for p in x:
+                  for l in p.get_text().splitlines():
+                      if l.startswith('T R I L H A') or re.fullmatch(r'\s*\d+\s*', l): continue
+                      c.update(l.split())
+              return c
+          a, b = W(v), W(d); mais, menos = b - a, a - b
+          print(f'PAGINAS novo {len(d)} | à venda {len(v)} | PALAVRAS {sum(b.values())} x {sum(a.values())}', flush=True)
+          print('ENTROU', dict(mais.most_common(70)), flush=True); print('SAIU', dict(menos.most_common(70)), flush=True)
+          t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
+          assert not re.search(r'(?i)(?:dois|2) dedos', t), 'sobrou dois dedos'
+          assert re.search(r'base de uma das mãos', t), 'correção não entrou'
+          assert sum(mais.values()) + sum(menos.values()) <= 130, 'o PDF à venda tem outras diferenças: conferir antes'
+          assert abs(len(d) - len(v)) <= 0, 'páginas mudaram demais'
+          s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/backup-2212d/{os.path.basename(key)}', CopySource={'Bucket': 'apostila', 'Key': key})
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
