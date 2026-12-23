@@ -28166,5 +28166,185 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "osasco-tecnico-em-farmacia-2027": {
+    "slug": "osasco-tecnico-em-farmacia-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Prefeitura do Município de Osasco (SP) — Concurso Público nº 03/2026 (Fundação VUNESP): Técnico em Farmácia",
+    "examBoard": "VUNESP",
+    "category": "Concursos públicos",
+    "name": "Apostila Prefeitura de Osasco 2027 Técnico em Farmácia (VUNESP) em PDF + audiobook",
+    "shortName": "Osasco — Técnico em Farmácia",
+    "edition": "Pós-edital · edição de 23/12/2026 · Edital do Concurso Público nº 03/2026 da Prefeitura de Osasco (Fundação VUNESP)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos a Técnico em Farmácia da Prefeitura de Osasco (SP): 32 vagas de nível médio com curso técnico em Farmácia",
+    "currency": "brl",
+    "priceCents": 2890,
+    "stripePriceEnv": "STRIPE_PRICE_OSASCO_TECNICO_EM_FARMACIA_2027",
+    "description": "Apostila digital para Técnico em Farmácia da Prefeitura de Osasco (SP), feita pelo Edital do Concurso Público nº 03/2026 da Fundação VUNESP, item por item do Anexo II do cargo. PDF único de 957 páginas com 1.697 questões comentadas de cinco alternativas (A a E), no padrão VUNESP, contando os 2 simulados de 40 questões na proporção exata da prova: 10 de Língua Portuguesa, 10 de Matemática e 20 de Conhecimentos Específicos. Nos Específicos: farmacologia geral e dos sistemas, psicofarmacologia, antimicrobianos, farmacotécnica e formas farmacêuticas, cálculos, pesos e medidas e posologia, medicamentos controlados, assistência farmacêutica, estoque e dispensação, boas práticas, fracionamento, dose unitária, biossegurança e ECA. A legislação foi conferida no texto oficial vigente: Portaria 344/1998, RDC 471/2021, RDC 44/2009, RDC 80/2006 e Anexo VI da RDC 67/2007. Traz a teoria de Português e Matemática do programa, a lei seca do cargo e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 957 páginas, feito pelo Edital nº 03/2026 de Osasco (VUNESP)",
+      "1.697 questões comentadas de cinco alternativas, no padrão VUNESP",
+      "2 simulados de 40 questões na proporção exata da prova (10 + 10 + 20)",
+      "Cálculos de farmácia resolvidos: dose, diluição, gotejamento, insulina e estoque",
+      "Medicamentos controlados: listas, cores, prazos e quantidades de cada receita",
+      "Antimicrobianos e canetas emagrecedoras: a receita com retenção da RDC 471/2021",
+      "Farmacologia por sistema, com efeitos colaterais e interações",
+      "Estudada sobre a prova de Osasco aplicada em 08/02/2026",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "osasco-tecnico-em-farmacia-2027/images/capa.png",
+      "pdfKey": "osasco-tecnico-em-farmacia-2027/docs/apostila-osasco-tecnico-em-farmacia-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Osasco_Tecnico_em_Farmacia.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Osasco Técnico em Farmácia (revisão da véspera)",
+        "key": "osasco-tecnico-em-farmacia-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Osasco_Tecnico_em_Farmacia.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso de Técnico em Farmácia de Osasco e Língua Portuguesa",
+          "key": "osasco-tecnico-em-farmacia-2027/audio/pt-br-v1/01-o-concurso-e-lingua-portuguesa.mp3",
+          "downloadName": "01-o-concurso-e-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática",
+          "key": "osasco-tecnico-em-farmacia-2027/audio/pt-br-v1/02-matematica.mp3",
+          "downloadName": "02-matematica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Farmacologia geral e dos sistemas",
+          "key": "osasco-tecnico-em-farmacia-2027/audio/pt-br-v1/03-farmacologia-geral-e-dos-sistemas.mp3",
+          "downloadName": "03-farmacologia-geral-e-dos-sistemas.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Antimicrobianos, dor, alergia e psicofarmacologia",
+          "key": "osasco-tecnico-em-farmacia-2027/audio/pt-br-v1/04-antimicrobianos-dor-e-psicofarmacologia.mp3",
+          "downloadName": "04-antimicrobianos-dor-e-psicofarmacologia.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Farmacotécnica, formas farmacêuticas e cálculos",
+          "key": "osasco-tecnico-em-farmacia-2027/audio/pt-br-v1/05-farmacotecnica-e-calculos.mp3",
+          "downloadName": "05-farmacotecnica-e-calculos.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Portaria 344 e RDC 471: medicamentos sujeitos a controle",
+          "key": "osasco-tecnico-em-farmacia-2027/audio/pt-br-v1/06-controle-especial-e-antimicrobianos.mp3",
+          "downloadName": "06-controle-especial-e-antimicrobianos.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Assistência farmacêutica, estoque, compras e dispensação",
+          "key": "osasco-tecnico-em-farmacia-2027/audio/pt-br-v1/07-assistencia-estoque-e-dispensacao.mp3",
+          "downloadName": "07-assistencia-estoque-e-dispensacao.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "RDC 44, RDC 80, RDC 67, biossegurança e ECA",
+          "key": "osasco-tecnico-em-farmacia-2027/audio/pt-br-v1/08-normas-da-farmacia-biosseguranca-e-eca.mp3",
+          "downloadName": "08-normas-da-farmacia-biosseguranca-e-eca.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-03-07",
+      "confirmed": false,
+      "source": "Fundação VUNESP, Edital do Concurso Público nº 03/2026 da Prefeitura de Osasco, de 23/11/2026 — inscrições das 10h de 09/12/2026 às 23h59 de 18/01/2027; prova objetiva de Técnico em Farmácia prevista para 07/03/2027, à tarde",
+      "sourceUrl": "https://www.vunesp.com.br/"
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila de Técnico em Farmácia da Prefeitura de Osasco?",
+        "a": "R$ 28,90 em pagamento único, com PDF de 957 páginas, 1.697 questões comentadas de cinco alternativas, 2 simulados de 40 questões, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Técnico em Farmácia em Osasco e qual é o salário?",
+        "a": "O edital abre 32 vagas: 24 de ampla concorrência, 6 para pessoas negras e indígenas e 2 para pessoas com deficiência. A jornada é de 40 horas semanais e o salário é de R$ 2.615,32."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova de Técnico em Farmácia de Osasco e qual é a banca?",
+        "a": "A banca é a Fundação VUNESP. As inscrições vão das 10h de 09/12/2026 às 23h59 de 18/01/2027, com taxa de R$ 71,00. A prova objetiva está prevista para 07/03/2027, no período da tarde."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova de Técnico em Farmácia de Osasco?",
+        "a": "São 40 questões de cinco alternativas: 10 de Língua Portuguesa, 10 de Matemática e 20 de Conhecimentos Específicos. Passa quem faz 50 pontos ou mais (20 acertos) e não zera nenhuma disciplina."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai nos Conhecimentos Específicos de Técnico em Farmácia?",
+        "a": "Farmacologia geral e dos sistemas, psicofarmacologia, farmacotécnica, formas farmacêuticas, cálculos, pesos e medidas, posologia, assistência farmacêutica, estoque, dispensação, medicamentos controlados e antimicrobianos, normas da Anvisa, biossegurança e o ECA (arts. 1º a 18-A)."
+      },
+      {
+        "id": "requisito",
+        "q": "Qual é o requisito para Técnico em Farmácia em Osasco?",
+        "a": "Ensino médio completo e curso técnico em Farmácia, com as demais exigências do edital para a posse."
+      },
+      {
+        "id": "lei-atualizada",
+        "q": "A Portaria 344 da apostila está atualizada?",
+        "a": "Sim. As listas foram conferidas em dezembro de 2026 no texto vigente da Anvisa (Atualização nº 102, RDC nº 1.052/2026), e a apostila explica as regras do receituário eletrônico da RDC nº 1.000/2025."
+      }
+    ],
+    "seoTitle": "Apostila Osasco 2027 Técnico em Farmácia VUNESP em PDF",
+    "seoDescription": "Apostila Prefeitura de Osasco Técnico em Farmácia (VUNESP, prova 07/03/2027): 1.697 questões, 2 simulados, lei seca e audiobook. R$ 28,90.",
+    "storefront": {
+      "badge": "OSASCO 2027 • TÉCNICO EM FARMÁCIA • VUNESP",
+      "cover3d": "/assets/capa-osasco-tecnico-em-farmacia-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Osasco: 32 vagas de Técnico em Farmácia (R$ 2.615,32). Programa completo, lei seca e 1.697 questões",
+      "shortTag": "Osasco · Técnico em Farmácia",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "957 páginas: Específicos, Português e Matemática"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 40 + 1.617 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "Portaria 344, RDC 471, RDC 44, RDC 80, RDC 67 (Anexo VI) e ECA"
+        }
+      ],
+      "subheadline": "Técnico em Farmácia · Médio + técnico · Banca VUNESP · Prova em 07/03/2027",
+      "comboCovers": [
+        "/assets/capa-osasco-tecnico-em-farmacia-2027-simulados-3d.webp",
+        "/assets/capa-osasco-tecnico-em-farmacia-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura do Município de Osasco (SP)",
+        "cargo": "Técnico em Farmácia",
+        "salario": "R$ 2.615,32 (40h)",
+        "vagas": 32,
+        "taxa": "R$ 71,00",
+        "inscricoes": "09/12/2026 a 18/01/2027",
+        "requisito": "Ensino médio + técnico em Farmácia",
+        "url": "https://www.vunesp.com.br/",
+        "paginas": 957,
+        "questoes": 1697
+      },
+      "area": "saude"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }

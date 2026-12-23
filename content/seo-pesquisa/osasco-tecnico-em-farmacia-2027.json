@@ -1,0 +1,89 @@
+{
+  "slug": "osasco-tecnico-em-farmacia-2027",
+  "data": "2026-12-23",
+  "consultaPrincipal": "apostila prefeitura de osasco técnico em farmácia",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/prefeitura-osasco-sp-tecnico-farmacia-pdf",
+      "titulo": "Apostilas Opção: Prefeitura de Osasco-SP - Técnico em Farmácia (PDF)",
+      "cobre": [
+        "digital R$ 31,25"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/prefeitura-osasco-sp-tecnico-farmacia",
+      "titulo": "Editora Solução: Prefeitura de Osasco-SP - Técnico em Farmácia",
+      "cobre": [
+        "digital R$ 32,93"
+      ]
+    }
+  ],
+  "precoRegra": "menor PDF do cargo em 23/12/2026: Apostilas Opção, R$ 31,25; menos R$ 2,00 = R$ 29,25, arredondado para baixo = R$ 28,90",
+  "caudaLonga": [
+    {
+      "consulta": "concurso osasco tecnico de farmacia",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso prefeitura de osasco 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso público prefeitura de osasco 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital concurso prefeitura de osasco 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "prova vunesp tecnico em farmacia",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila técnico em farmácia pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila tecnico em farmacia ebserh",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila tecnico em farmacia",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso osasco vunesp",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso osasco vunesp 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso vunesp osasco 2025",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso vunesp osasco 2024",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quem zera Matemática passa na prova de Técnico em Farmácia de Osasco?",
+      "resposta": "Não. O edital exige 50 pontos ou mais e nenhuma disciplina zerada.",
+      "fonte": "Edital nº 03/2026 da Prefeitura de Osasco (VUNESP), item 9"
+    },
+    {
+      "pergunta": "Quais normas caem para Técnico em Farmácia de Osasco?",
+      "resposta": "Portaria SVS/MS 344/1998, RDC 471/2021, RDC 44/2009, RDC 80/2006, Anexo VI da RDC 67/2007 e ECA, arts. 1º a 18-A.",
+      "fonte": "Edital nº 03/2026, Anexo II"
+    },
+    {
+      "pergunta": "Caem contas na prova de Técnico em Farmácia de Osasco?",
+      "resposta": "Sim. Na prova de 08/02/2026, 3 das 20 questões específicas eram de cálculo: gotas, redução de dose e estoque máximo.",
+      "fonte": "Prova da Prefeitura de Osasco, VUNESP, 08/02/2026"
+    }
+  ]
+}
