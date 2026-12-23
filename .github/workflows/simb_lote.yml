@@ -1,0 +1,313 @@
+name: Correção 23/12 - símbolos, fórmulas e valores lidos por extenso
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/simb_lote.yml']
+permissions:
+  contents: write
+concurrency:
+  group: simb_lote
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        include:
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 05-projetos-estruturas-e-fundacoes, palavras: 7128, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: resumo, palavras: 7703, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 06-instalacoes-e-projetos-complementares, palavras: 5187, asset: 925892953, size: 5145156 }
+          - { SLUG: iprev-ma-tecnico-previdenciario-2027, nome: 07-orcamento-financas-e-contabilidade, palavras: 17746, asset: 925892953, size: 5145156 }
+          - { SLUG: guarda-civil-municipal-angra-dos-reis-2026, nome: 04-transito-eca-e-crimes-ambientais, palavras: 7272, asset: 925892953, size: 5145156 }
+          - { SLUG: pc-pe-escrivao-de-policia-2026, nome: 04-raciocinio-logico-e-estatistica, palavras: 6990, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: 05-linguistica, palavras: 9556, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-agronomo-2027, nome: 08-solos-agrotoxicos-e-redacao, palavras: 19309, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 08-execucao-de-obras, palavras: 6041, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 09-manutencao-patologia-e-fiscalizacao, palavras: 6091, asset: 925892953, size: 5145156 }
+          - { SLUG: sead-ma-assistente-de-administracao-2027, nome: 06-financas-orcamento-e-lrf, palavras: 6214, asset: 925892953, size: 5145156 }
+          - { SLUG: guarda-municipal-campinas-2026, nome: 07-processo-penal-transito-e-ctn, palavras: 5836, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-agronomo-2027, nome: resumo, palavras: 5538, asset: 925892953, size: 5145156 }
+          - { SLUG: seplan-ma-analista-financas-controle-2027, nome: 05-orcamento-financas-publicas-e-lrf, palavras: 16012, asset: 925892953, size: 5145156 }
+          - { SLUG: seplan-ma-analista-planejamento-orcamento-2027, nome: 05-orcamento-financas-publicas-e-lrf, palavras: 15330, asset: 925892953, size: 5145156 }
+          - { SLUG: tce-go-tecnico-controle-externo-2027, nome: 05-contabilidade-publica, palavras: 9255, asset: 925892953, size: 5145156 }
+          - { SLUG: guarda-municipal-sao-goncalo-2026, nome: 02-legislacao-extravagante, palavras: 12317, asset: 925892953, size: 5145156 }
+          - { SLUG: iprev-ma-tecnico-previdenciario-2027, nome: resumo, palavras: 5377, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: resumo, palavras: 7328, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, nome: resumo, palavras: 8259, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-biologo-2027, nome: 04-ecologia-e-ecotoxicologia, palavras: 10451, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-florestal-2027, nome: 04-ecologia-e-poluicao, palavras: 15065, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16822, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16799, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: resumo, palavras: 6869, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16830, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, nome: resumo, palavras: 7828, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16795, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-jornalismo-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16770, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-jornalismo-2027, nome: resumo, palavras: 8005, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16842, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: resumo, palavras: 5323, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16715, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16782, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-direito-2027, nome: 07-direito-administrativo, palavras: 31631, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-biologo-2027, nome: resumo, palavras: 5292, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027, nome: resumo, palavras: 5833, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: resumo, palavras: 6850, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16836, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16819, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16841, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-enfermagem-2027, nome: 07-adolescente-assistencia-e-farmacologia, palavras: 9382, asset: 925892953, size: 5145156 }
+          - { SLUG: pc-pe-delegado-de-policia-2026, nome: resumo, palavras: 10973, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-agronomo-2027, nome: 07-agua-saneamento-e-pecuaria, palavras: 10931, asset: 925892953, size: 5145156 }
+          - { SLUG: seplan-ma-analista-financas-controle-2027, nome: resumo, palavras: 5134, asset: 925892953, size: 5145156 }
+          - { SLUG: seplan-ma-analista-planejamento-orcamento-2027, nome: resumo, palavras: 4611, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 07-orcamento-de-obras, palavras: 4371, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: resumo, palavras: 7078, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: resumo, palavras: 7492, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: resumo, palavras: 7118, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-direito-2027, nome: resumo, palavras: 6953, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-biologo-2027, nome: 07-ecossistemas-aquaticos-e-agua, palavras: 11959, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-florestal-2027, nome: 06-manejo-silvicultura-e-ucs, palavras: 4991, asset: 925892953, size: 5145156 }
+          - { SLUG: tce-go-tecnico-controle-externo-2027, nome: 02-carreira-e-estatuto, palavras: 17636, asset: 925892953, size: 5145156 }
+          - { SLUG: tce-go-tecnico-controle-externo-2027, nome: 08-licitacoes-e-contratos, palavras: 12920, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24925, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-engenheiro-agronomo-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24967, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-engenheiro-florestal-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24969, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-medico-veterinario-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24967, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24945, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027, nome: 07-defesa-sanitaria-vegetal, palavras: 11185, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 10-prova-discursiva, palavras: 3003, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-direito-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24957, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-enfermagem-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24957, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-pedagogia-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24957, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-psicologia-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24953, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-servico-social-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24958, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-terapia-ocupacional-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24954, asset: 925892953, size: 5145156 }
+          - { SLUG: iprev-ma-tecnico-previdenciario-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25004, asset: 925892953, size: 5145156 }
+          - { SLUG: pc-pe-delegado-de-policia-2026, nome: 02-direito-administrativo-e-legislacao-de-pernambuco, palavras: 22562, asset: 925892953, size: 5145156 }
+          - { SLUG: sead-ma-assistente-de-administracao-2027, nome: 05-projetos-e-responsabilidade-social, palavras: 4224, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-biologo-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24971, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-biologo-2027, nome: 08-microbiologia-saude-e-redacao, palavras: 15112, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-agronomo-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24972, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-agronomo-2027, nome: 04-conservacao-risco-e-poluicao, palavras: 7329, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-florestal-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24972, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-florestal-2027, nome: 08-geoprocessamento-fogo-e-redacao, palavras: 14543, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-tecnico-ambiental-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24946, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-tecnico-ambiental-2027, nome: 05-recursos-hidricos, palavras: 7496, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027, nome: 03-gestao-ambiental-e-licenciamento, palavras: 4363, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027, nome: resumo, palavras: 4290, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-engenheiro-florestal-2027, nome: 03-gestao-ambiental, palavras: 13925, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-engenheiro-florestal-2027, nome: 05-pragas-e-protecao-florestal, palavras: 8707, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-tecnico-de-fiscalizacao-agropecuaria-2027, nome: 03-fundamentos-extensao-e-agroecologia, palavras: 4718, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: 01-a-prova-e-a-lingua-portuguesa, palavras: 13448, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 01-a-prova-e-a-lingua-portuguesa, palavras: 13536, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, nome: 01-a-prova-e-a-lingua-portuguesa, palavras: 13388, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, nome: 07-processo-legislativo-e-ciencia-politica, palavras: 26490, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, nome: 08-prova-discursiva, palavras: 2582, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 01-a-prova-e-a-lingua-portuguesa, palavras: 13435, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-jornalismo-2027, nome: 01-a-prova-e-a-lingua-portuguesa, palavras: 13180, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-jornalismo-2027, nome: 07-processo-legislativo-e-ciencia-politica, palavras: 26465, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 01-a-prova-e-a-lingua-portuguesa, palavras: 13442, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 07-comunicacao-educacao-e-acessibilidade, palavras: 4757, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 09-ciencia-politica, palavras: 5315, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: 01-a-prova-e-a-lingua-portuguesa, palavras: 12977, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: 07-processo-legislativo-e-ciencia-politica, palavras: 19555, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, nome: 01-a-prova-e-a-lingua-portuguesa, palavras: 13286, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, nome: 06-relacoes-publicas, palavras: 10949, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, nome: 07-processo-legislativo-e-ciencia-politica, palavras: 26481, asset: 925892953, size: 5145156 }
+          - { SLUG: detran-ma-analista-de-transito-2027, nome: resumo, palavras: 4432, asset: 925892953, size: 5145156 }
+          - { SLUG: guarda-civil-municipal-angra-dos-reis-2026, nome: resumo, palavras: 3676, asset: 925892953, size: 5145156 }
+          - { SLUG: seduc-ma-professor-matematica-2026, nome: 05-geometria, palavras: 3029, asset: 925892953, size: 5145156 }
+          - { SLUG: see-sp-professor-matematica-2027, nome: 06-geometria, palavras: 2117, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-biologo-2027, nome: 03-gestao-e-licenciamento-ambiental, palavras: 14018, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-agronomo-2027, nome: 03-gestao-e-licenciamento-ambiental, palavras: 14625, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-florestal-2027, nome: 03-gestao-e-licenciamento-ambiental, palavras: 13996, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-tecnico-ambiental-2027, nome: 08-estudos-e-monitoramento, palavras: 7386, asset: 925892953, size: 5145156 }
+          - { SLUG: santa-luzia-mg-professor-peb-ii-2027, nome: 03-constituicao-e-legislacao-de-santa-luzia, palavras: 13248, asset: 925892953, size: 5145156 }
+          - { SLUG: tce-go-tecnico-controle-externo-2027, nome: resumo, palavras: 4304, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-engenheiro-agronomo-2027, nome: resumo, palavras: 4997, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-engenheiro-florestal-2027, nome: resumo, palavras: 4996, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-medico-veterinario-2027, nome: 03-defesa-sanitaria-animal, palavras: 9385, asset: 925892953, size: 5145156 }
+          - { SLUG: aged-ma-medico-veterinario-2027, nome: resumo, palavras: 2391, asset: 925892953, size: 5145156 }
+          - { SLUG: cetesb-tecnico-administrativo-2026, nome: 03-matematica-e-informatica, palavras: 13239, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-advogado-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12710, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-analista-tecnico-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12700, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-analista-de-comunicacao-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12701, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-analista-de-gestao-de-pessoas-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12718, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-analista-de-pessoal-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12716, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-analista-de-sistemas-2027, nome: 02-raciocinio-logico-e-lingua-inglesa, palavras: 16020, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-analista-de-suporte-tecnico-2027, nome: 02-raciocinio-logico-e-lingua-inglesa, palavras: 16021, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-analista-de-suporte-tecnico-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18269, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-analista-de-suporte-tecnico-2027, nome: 08-legislacao-etica-e-discursiva, palavras: 4295, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-analista-de-suporte-tecnico-2027, nome: resumo, palavras: 3081, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-analista-de-tic-2027, nome: 02-raciocinio-logico-e-lingua-inglesa, palavras: 16024, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-arquivista-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12714, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-bibliotecario-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12714, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-contador-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 12707, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-enfermeiro-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12710, asset: 925892953, size: 5145156 }
+          - { SLUG: cofen-enfermeiro-fiscal-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12711, asset: 925892953, size: 5145156 }
+          - { SLUG: coren-sp-analista-suporte-gestao-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12718, asset: 925892953, size: 5145156 }
+          - { SLUG: coren-sp-assistente-administrativo-2027, nome: 02-raciocinio-logico-e-matematica, palavras: 4213, asset: 925892953, size: 5145156 }
+          - { SLUG: coren-sp-enfermeiro-apoio-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12705, asset: 925892953, size: 5145156 }
+          - { SLUG: coren-sp-enfermeiro-fiscal-2027, nome: 02-raciocinio-logico-informatica-e-ia, palavras: 12713, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: 07-tecnologia-e-inteligencia-artificial, palavras: 4519, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: 10-prova-discursiva, palavras: 2391, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 07-tecnologia-e-inteligencia-artificial, palavras: 4543, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 09-sistemas-servicos-e-metricas, palavras: 10546, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 10-prova-discursiva, palavras: 2626, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 05-circuitos-e-medidas, palavras: 4824, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: 10-prova-discursiva, palavras: 3907, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-jornalismo-2027, nome: 08-prova-discursiva, palavras: 3077, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 10-prova-discursiva, palavras: 2668, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: 06-fala-transcricao-e-ia, palavras: 4129, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: 08-prova-discursiva, palavras: 3031, asset: 925892953, size: 5145156 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, nome: 08-prova-discursiva, palavras: 2776, asset: 925892953, size: 5145156 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, nome: 06-penal-e-processo-penal, palavras: 46567, asset: 925892953, size: 5145156 }
+          - { SLUG: detran-ma-analista-de-transito-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24912, asset: 925892953, size: 5145156 }
+          - { SLUG: detran-ma-analista-de-transito-2027, nome: 07-resolucoes-do-contran, palavras: 9654, asset: 925892953, size: 5145156 }
+          - { SLUG: detran-ma-assistente-de-transito-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24906, asset: 925892953, size: 5145156 }
+          - { SLUG: detran-ma-assistente-de-transito-2027, nome: resumo, palavras: 3890, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-enfermagem-2027, nome: resumo, palavras: 3822, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-pedagogia-2027, nome: resumo, palavras: 4572, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-psicologia-2027, nome: resumo, palavras: 2389, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-servico-social-2027, nome: resumo, palavras: 2392, asset: 925892953, size: 5145156 }
+          - { SLUG: fase-ma-especialista-socioeducativo-terapia-ocupacional-2027, nome: resumo, palavras: 2391, asset: 925892953, size: 5145156 }
+          - { SLUG: guarda-municipal-campinas-2026, nome: 03-matematica-e-legislacao-municipal, palavras: 7862, asset: 925892953, size: 5145156 }
+          - { SLUG: guarda-municipal-campinas-2026, nome: resumo, palavras: 2247, asset: 925892953, size: 5145156 }
+          - { SLUG: iprev-ma-tecnico-previdenciario-2027, nome: 06-direito-previdenciario, palavras: 7748, asset: 925892953, size: 5145156 }
+          - { SLUG: iprev-ma-tecnico-previdenciario-2027, nome: 08-gestao-de-pessoas, palavras: 7556, asset: 925892953, size: 5145156 }
+          - { SLUG: pc-pe-agente-de-policia-2026, nome: 04-raciocinio-logico-e-estatistica, palavras: 7034, asset: 925892953, size: 5145156 }
+          - { SLUG: pc-pe-agente-de-policia-2026, nome: 08-legislacao-penal-especial-e-redacao, palavras: 10197, asset: 925892953, size: 5145156 }
+          - { SLUG: pc-pe-delegado-de-policia-2026, nome: 05-legislacao-penal-extravagante, palavras: 20406, asset: 925892953, size: 5145156 }
+          - { SLUG: pc-pe-delegado-de-policia-2026, nome: 06-medicina-legal-e-criminologia, palavras: 13300, asset: 925892953, size: 5145156 }
+          - { SLUG: pc-pe-delegado-de-policia-2026, nome: 08-direitos-humanos-e-direito-ambiental, palavras: 18282, asset: 925892953, size: 5145156 }
+          - { SLUG: pc-pe-escrivao-de-policia-2026, nome: 08-legislacao-penal-especial-e-redacao, palavras: 10202, asset: 925892953, size: 5145156 }
+          - { SLUG: pc-pe-escrivao-de-policia-2026, nome: resumo, palavras: 2995, asset: 925892953, size: 5145156 }
+          - { SLUG: prf-policial-rodoviario-federal-2027, nome: 02-raciocinio-logico-e-informatica, palavras: 9406, asset: 925892953, size: 5145156 }
+          - { SLUG: prf-policial-rodoviario-federal-2027, nome: 03-fisica-e-etica, palavras: 13242, asset: 925892953, size: 5145156 }
+          - { SLUG: prf-policial-rodoviario-federal-2027, nome: 04-geopolitica, palavras: 12453, asset: 925892953, size: 5145156 }
+          - { SLUG: policia-penal-pe-2026, nome: 07-legislacao-especial, palavras: 9860, asset: 925892953, size: 5145156 }
+          - { SLUG: sead-ma-assistente-de-administracao-2027, nome: 02-portugues-matematica-e-informatica, palavras: 24918, asset: 925892953, size: 5145156 }
+          - { SLUG: sead-ma-assistente-de-administracao-2027, nome: resumo, palavras: 4651, asset: 925892953, size: 5145156 }
+          - { SLUG: seduc-ma-professor-matematica-2026, nome: 03-numeros-e-financeira, palavras: 4114, asset: 925892953, size: 5145156 }
+          - { SLUG: see-sp-professor-matematica-2027, nome: 03-numeros, palavras: 3381, asset: 925892953, size: 5145156 }
+          - { SLUG: see-sp-professor-matematica-2027, nome: 04-algebra, palavras: 929, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-biologo-2027, nome: 05-conservacao-vegetacao-e-restauracao, palavras: 15110, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-florestal-2027, nome: resumo, palavras: 2400, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-tecnico-ambiental-2027, nome: 03-gestao-licenciamento-e-fiscalizacao, palavras: 10412, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-tecnico-ambiental-2027, nome: 04-ecologia-e-conservacao, palavras: 6769, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-tecnico-ambiental-2027, nome: 06-saneamento-ambiental, palavras: 6675, asset: 925892953, size: 5145156 }
+          - { SLUG: sema-ma-tecnico-ambiental-2027, nome: resumo, palavras: 2381, asset: 925892953, size: 5145156 }
+          - { SLUG: stc-ma-auditor-area-geral-2027, nome: 02-portugues-matematica-e-informatica, palavras: 25040, asset: 925892953, size: 5145156 }
+          - { SLUG: stc-ma-auditor-area-geral-2027, nome: 08-transparencia-politicas-e-estudo-de-caso, palavras: 7293, asset: 925892953, size: 5145156 }
+          - { SLUG: stc-ma-auditor-area-geral-2027, nome: resumo, palavras: 4294, asset: 925892953, size: 5145156 }
+          - { SLUG: tce-go-tecnico-controle-externo-2027, nome: 03-controle-externo, palavras: 7534, asset: 925892953, size: 5145156 }
+          - { SLUG: tce-go-tecnico-controle-externo-2027, nome: 07-direito-constitucional-e-administrativo, palavras: 22525, asset: 925892953, size: 5145156 }
+          - { SLUG: tjsp-oficial-de-justica-2027, nome: 08-gerais-e-discursiva, palavras: 8775, asset: 925892953, size: 5145156 }
+          - { SLUG: detran-ma-assistente-de-transito-2027, nome: 03-direito-constitucional-administrativo-e-lgpd, palavras: 9057, asset: 925892953, size: 5145156 }
+    env:
+      SLUG: ${{ matrix.SLUG }}
+      N: ${{ matrix.nome }}
+      PALAVRAS: ${{ matrix.palavras }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3 faster-whisper
+      - name: Voz aprovada e roteiro
+        run: |
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx "$B/pt_BR-faber-medium.onnx"
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
+          python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
+          sha256sum v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > t1.zip
+          test "$(stat -c%s t1.zip)" -eq ${{ matrix.size }} && unzip -q t1.zip
+          cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+          python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None; mapa = []; import json
+          for txt, pausa in partes:
+              ini = w.getnframes() / sr if w is not None else 0.0
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+              mapa.append([txt, ini, w.getnframes() / sr])
+          w.close(); json.dump(mapa, open(sys.argv[2][:-3] + 'json', 'w'), ensure_ascii=False)
+          PY
+          ls b/*.txt | sed 's/\.txt$//' | xargs -P 2 -I{} timeout 900 python s.py {}.txt {}.wav || { echo FALHOU; exit 1; }
+          test "$(ls b/*.wav | wc -l)" -eq "$(ls b/*.txt | wc -l)"
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          import re, wave, numpy as np
+          from faster_whisper import WhisperModel
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'velho.mp3'); vs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1','velho.mp3'], text=True))
+          print('DURACAO velho', round(vs), 'novo', round(secs)); assert 0.62 < secs / vs < 1.35, 'roteiro local nao bate com o audio no ar'
+          import glob
+          m = WhisperModel('large-v3-turbo', compute_type='int8'); 
+          import json, difflib
+          ALVO = re.compile(r'no mínimo|no máximo|maior ou igual|menor ou igual|(?:milhões|milhão|bilhões|bilhão) de reais|\d mil reais|elevado a|ao quadrado|ao cubo|dividido p|sobre \d|por hora|por litro|por segundo|por metro|por mil\b|raiz quadrada|mais ou menos|não P|seja ele qual', re.I)
+          def norma(x):
+              x = x.lower(); x = re.sub(r'r\$ ?([\d.,]+)( mil(?!h)| milh\w+| bilh\w+)?', lambda k: k[1] + ((k[2] + (' reais' if k[2] == ' mil' else ' de reais')) if k[2] else ' reais'), x)
+              for a, b in [('km/h','quilômetros por hora'),('m/s','metros por segundo'),('%',' por cento'),('²',' ao quadrado'),('³',' ao cubo'),('≥','maior ou igual a'),('≤','menor ou igual a')]: x = x.replace(a, b)
+              return re.sub(r'[^a-zà-ú0-9]', '', x)
+          partes = [(f, x, a, z) for f in sorted(glob.glob('b/*.txt')) for x, a, z in json.load(open(f[:-3] + 'json')) if ALVO.search(x)]
+          assert partes, 'sem trecho'; passo = max(1, len(partes) / 14); partes = [partes[int(i * passo)] for i in range(min(14, len(partes)))]
+          bons = 0; atual = None
+          for f, x, a, z in partes:
+              if f != atual:
+                  subprocess.run(['ffmpeg','-v','error','-y','-i',f[:-3]+'wav','-ac','1','-ar','16000','c.wav'], check=True); atual = f
+                  w = wave.open('c.wav'); au = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+              nota, melhor = 0, ''
+              for folga in (0.15, 1.5):
+                  c = au[max(0, int((a - folga) * 16000)):int((z + folga) * 16000)]
+                  r = ' '.join(k.text for i in range(0, max(1, len(c) - 4*16000), 24*16000) for k in m.transcribe(c[i:i+28*16000], language='pt', beam_size=5, condition_on_previous_text=False)[0])
+                  A, C = norma(x), norma(r); g = sum(b.size for b in difflib.SequenceMatcher(None, A, C, autojunk=False).get_matching_blocks()) / max(1, len(A))
+                  if g > nota: nota, melhor = g, r
+                  if nota >= .72: break
+              bons += nota >= .6; print('ESCUTA', nota >= .6, round(nota, 2), x[:220], '=>', melhor[:260])
+          print('FRASES_OUVIDAS', bons, 'de', len(partes)); assert bons >= .75 * len(partes), 'trecho corrigido não confere com o roteiro'
+          s3.copy_object(Bucket='apostila', Key=key.replace('/audio/', '/audio/_antes_20261223b/'), CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
