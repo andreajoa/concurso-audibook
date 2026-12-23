@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: seedf-professor-pedagogia-2027, PASTA: 'SEEDF Professor Pedagogia 2027', MINPAG: 650, VIVO: 0, DEVE: 'SEEDF|Pedagogia|Gabarito comentado — Simulado 2|Lei nº 5.105|Lei nº 9.394|Lei nº 8.069|Lei nº 15.247|Lei nº 15.388|Caderno de legislação', NAO: 'CONFEF|Coren|Cofen|Museólogo|Vigência encerrada|§ § 1|Lei no 9|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)'}
+          - {SLUG: seedf-professor-pedagogia-2027, PASTA: 'SEEDF Professor Pedagogia 2027', MINPAG: 650, VIVO: 0, DEVE: 'SEEDF|Pedagogia|Gabarito comentado — Simulado 2|Lei nº 5.105|Lei nº 9.394|Lei nº 8.069|Lei nº 15.247|Lei nº 15.388|Lei seca no recorte do edital', NAO: 'CONFEF|Coren|Cofen|Museólogo|Vigência encerrada|§ § 1|Lei no 9|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
