@@ -1,0 +1,601 @@
+{
+  "redacao-nivel-fundamental-2026": {
+    "faq": [
+      {
+        "q": "Como fazer uma redação de concurso de nível fundamental sem fugir do tema?",
+        "a": "Antes de escrever, circule o assunto e o verbo do comando. Se a proposta pedir um relato, organize os fatos em sequência. Se pedir uma opinião, apresente sua posição e explique o motivo com um exemplo.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar um parágrafo quando faltam poucos minutos?",
+        "a": "Leia uma frase por vez. Confira se o leitor consegue identificar quem fez a ação. Troque pronomes ambíguos pelo nome correspondente e separe com ponto as ideias que ficaram longas demais.",
+        "id": "revisao-por-questoes"
+      }
+    ],
+    "title": "Apostila de Redação para Concursos de Nível Fundamental",
+    "description": "Aprenda a interpretar a proposta de redação, organizar parágrafos e revisar o texto para concursos de nível fundamental. Consulte o sumário e os exemplos."
+  },
+  "curso-redacao-concursos-2026": {
+    "faq": [
+      {
+        "q": "Como transformar a correção de uma redação de concurso em um plano de estudo?",
+        "a": "Separe os comentários por tema, organização dos argumentos e uso da língua. Escolha um problema recorrente, reescreva o trecho e compare as duas versões antes de partir para outra proposta.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como descobrir o recorte da proposta de redação?",
+        "a": "Separe o tema amplo da pergunta específica. Em uma proposta sobre mobilidade que peça soluções para o transporte escolar, cada argumento precisa explicar como a solução afeta o deslocamento dos alunos.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "sme-sp-peif-pre-edital-2026": {
+    "faq": [
+      {
+        "q": "Como estudar para PEIF da SME de São Paulo antes do novo edital?",
+        "a": "Use a edição pré-edital como roteiro provisório. Divida a semana entre interpretação de textos, legislação educacional e Currículo da Cidade. Quando sair o edital, confira quais documentos e versões ele exige.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar o Currículo da Cidade para uma questão de prática docente?",
+        "a": "Escolha um objetivo de aprendizagem, descreva uma atividade para a turma e defina o que observar nas produções das crianças. Compare as alternativas pelo que permitem avaliar desse objetivo.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "matao-sp-fiscal-de-obras-ed02-2026": {
+    "faq": [
+      {
+        "q": "Como revisar Português e Matemática para Fiscal de Obras de Matão, edital 02/2026?",
+        "a": "Treine a leitura de um enunciado técnico em duas etapas. Primeiro marque as condições e exceções. Depois organize medidas e unidades antes de calcular. Confira o resultado com uma estimativa.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como praticar conversão de medidas para Fiscal de Obras em Matão?",
+        "a": "Desenhe um terreno retangular e indique uma medida em metros e outra em centímetros. Converta ambas para a mesma unidade e resolva duas perguntas separadas, uma sobre perímetro e outra sobre área.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "tjsp-escrevente-tecnico-judiciario-2026": {
+    "faq": [
+      {
+        "q": "Como estudar Português para Escrevente do TJ-SP pela Vunesp?",
+        "a": "Resolva uma questão de interpretação e uma de reescrita sobre o mesmo texto. Sublinhe a passagem que sustenta a resposta e confira se a nova redação mantém a negação, o tempo verbal e a relação de causa ou contraste.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como conciliar Informática e Raciocínio Lógico para Escrevente do TJ-SP?",
+        "a": "Alterne uma tarefa prática no computador com um problema de lógica. Registre o comando usado e o passo que justificou a solução. Na revisão, tente repetir os dois procedimentos sem consultar a resposta.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-pe1-pedagogia-2026": {
+    "faq": [
+      {
+        "q": "Como estudar conhecimentos locais para PE-I Pedagogia em Aparecida de Goiânia?",
+        "a": "Ao revisar Goiás e Aparecida de Goiânia, faça duas colunas. Registre em uma os fatos estaduais e na outra as referências municipais. Transforme cada anotação em uma pergunta que identifique o território correto.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como treinar questões pedagógicas do Instituto Verbena para Aparecida de Goiânia?",
+        "a": "Leia a situação de sala de aula e identifique a aprendizagem em jogo. Antes de olhar as opções, escreva o que o professor observaria e qual intervenção faria. Compare sua proposta com o gabarito comentado.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-agente-educativo-2026": {
+    "faq": [
+      {
+        "q": "Como revisar conhecimentos de Goiás para Agente Educativo de Aparecida de Goiânia?",
+        "a": "Monte fichas com o nome do lugar, o fato estudado e a fonte. Ao responder, verifique se o comando trata do município de Aparecida de Goiânia ou do estado de Goiás.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "O que praticar em Português para Agente Educativo do Instituto Verbena?",
+        "a": "Use um comunicado escolar como exercício. Identifique o destinatário, a orientação principal e as palavras que delimitam prazos. Depois reescreva o aviso mantendo essas informações.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "tce-go-tecnico-controle-externo-2027": {
+    "faq": [
+      {
+        "q": "Por onde começar controle externo para Técnico do TCE-GO da FCC?",
+        "a": "Comece pelo papel do controle externo na Constituição. Passe à Lei Orgânica do Tribunal de Contas do Estado de Goiás e consulte o Regimento para acompanhar o procedimento. Faça uma ficha por competência, com responsável e finalidade.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como diferenciar auditoria governamental e rotinas do TCE-GO na revisão?",
+        "a": "Para auditoria, registre a pergunta de fiscalização e a evidência que ajudaria a respondê-la. Para as rotinas do Tribunal, anote quem atua em cada etapa. Resolva um caso alternando essas duas perspectivas.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "banestes-tecnico-bancario-2026": {
+    "faq": [
+      {
+        "q": "Como estudar para Técnico Bancário do Banestes no Espírito Santo pela FCC?",
+        "a": "Intercale Matemática e Raciocínio Lógico com leitura sobre mercado financeiro. Para cada notícia, identifique o produto ou serviço envolvido e crie uma pergunta sobre custos, riscos ou atendimento ao cliente.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como praticar porcentagem para a prova de Técnico Bancário do Banestes?",
+        "a": "Simule um valor de R$ 1.000 que sobe 10% e depois cai 10%. O saldo passa a R$ 1.100 e termina em R$ 990. O ponto da questão é identificar a base de cálculo de cada variação.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "ibge-recenseador-censo-agro-2026": {
+    "faq": [
+      {
+        "q": "Como estudar Matemática para Recenseador do IBGE no Censo Agropecuário?",
+        "a": "Crie uma tabela de visitas concluídas, pendentes e reagendadas. Calcule a proporção de visitas concluídas, confira o total e explique qual quantidade usou como denominador.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como treinar interpretação de texto com instruções de coleta do IBGE?",
+        "a": "Leia um procedimento e marque as condições que mudam a próxima ação. Escreva um exemplo para cada caminho possível e volte ao texto para confirmar se respeitou as exceções.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "conhecimentos-pedagogicos-professor": {
+    "faq": [
+      {
+        "q": "Como estudar LDB e ECA para concurso de professor com questões comentadas?",
+        "a": "Escolha um caso escolar, como faltas recorrentes. Anote a questão que precisa resolver e consulte os textos atualizados da LDB e do ECA indicados no edital. Compare as alternativas pelo responsável, pela ação e pelo momento de agir.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como diferenciar tendências pedagógicas em questões de concurso municipal?",
+        "a": "Compare o papel do professor, a atividade do aluno e a forma de avaliar em cada abordagem. Depois descreva como duas tendências tratariam a mesma aula e destaque qual pista do enunciado muda a resposta.",
+        "id": "revisao-por-questoes"
+      }
+    ],
+    "title": "Apostila de Conhecimentos Pedagógicos para Professor | LDB e ECA",
+    "description": "Revise LDB, ECA e tendências pedagógicas para concursos de professor. Veja como resolver questões de prática docente com a apostila em PDF e o audiobook."
+  },
+  "matematica-raciocinio-logico-concursos": {
+    "faq": [
+      {
+        "q": "Como saber se uma questão de concurso pede MMC ou MDC?",
+        "a": "Para descobrir quando dois ciclos coincidem novamente, liste os múltiplos e encontre o menor positivo em comum. Para repartir quantidades em grupos iguais do maior tamanho possível, procure o maior divisor comum.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como identificar regra de três inversa em prova de concurso?",
+        "a": "Mantenha a tarefa fixa e imagine o dobro de trabalhadores com a mesma produtividade. Se o tempo necessário cai pela metade, as grandezas são inversamente proporcionais. Faça esse teste antes de montar a conta.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "direito-constitucional-administrativo-concursos": {
+    "faq": [
+      {
+        "q": "Por onde começar Direito Constitucional e Administrativo para concursos municipais?",
+        "a": "Leia primeiro os princípios da Administração Pública no texto atualizado da Constituição. Escolha uma situação do serviço público e identifique qual princípio está em discussão. Confira separadamente a legislação municipal exigida no edital.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar a organização do Estado em questões de concurso?",
+        "a": "Monte uma tabela com União, estados, Distrito Federal e municípios. Ao resolver cada questão, registre qual ente foi citado e confira a competência no dispositivo indicado no gabarito.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "cadernos-questoes-por-banca": {
+    "faq": [
+      {
+        "q": "Como usar cadernos de questões por banca para estudar para a Vunesp?",
+        "a": "Escolha uma matéria e resolva um bloco sem ver os comentários. Marque as respostas certas dadas por dúvida. Na correção, registre quais palavras do comando eliminaram as demais opções.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como comparar provas de duas bancas sem misturar os resultados?",
+        "a": "Selecione o mesmo assunto e igual número de questões por banca. Compare o tempo e a proporção de acertos em cada bloco. Separe erros de leitura dos que exigem voltar à teoria.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "kit-base-plano-de-estudos": {
+    "faq": [
+      {
+        "q": "Como montar um ciclo de estudos para concursos com uma hora por dia?",
+        "a": "Reserve 25 minutos para uma matéria, 25 para outra e 10 para conferir erros. No dia seguinte, retome o próximo bloco do ciclo. Se perder um dia, continue do ponto onde parou.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como definir prioridades no plano de estudos antes do edital?",
+        "a": "Faça um diagnóstico curto por disciplina. Dê mais espaço aos temas em que você erra com frequência e reserve revisões para os acertos inseguros. Recalcule o ciclo quando conhecer o peso das matérias.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "ifg-assistente-administracao-2027": {
+    "faq": [
+      {
+        "q": "Como estudar legislação da educação federal para Assistente em Administração do IFG?",
+        "a": "Liste os documentos indicados para o Instituto Federal de Goiás e separe as regras gerais da rede federal das disposições internas do IFG. Para cada norma, faça uma pergunta sobre atribuições e confira a resposta no texto vigente.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar crase em questões de Português para o IFG?",
+        "a": "Identifique a palavra que exige preposição e verifique se o termo seguinte aceita artigo feminino. Reescreva a frase com um substantivo masculino equivalente para testar se aparece a combinação ao.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "sao-luis-montes-belos-professor-pedagogia-2027": {
+    "faq": [
+      {
+        "q": "O que revisar para Professor de Pedagogia em São Luís de Montes Belos, GO?",
+        "a": "Combine os temas locais de Goiás e do município com o estudo do projeto pedagógico. Ao ler um caso escolar, separe o objetivo previsto no currículo, a atividade proposta e o critério usado para avaliar a aprendizagem.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como estudar inclusão e alfabetização na mesma questão?",
+        "a": "Descreva uma tarefa de leitura e pense em duas formas de participação da turma. Confira se ambas permitem observar o mesmo objetivo de aprendizagem e como o professor registraria o avanço.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "petrolina-de-goias-professor-pedagogo-2027": {
+    "faq": [
+      {
+        "q": "Como organizar conhecimentos gerais para Professor Pedagogo de Petrolina de Goiás?",
+        "a": "Separe referências a Petrolina de Goiás, ao estado e ao Brasil. Ao pesquisar informações locais, use o nome completo do município para evitar confusão com Petrolina, em Pernambuco.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como treinar avaliação na Educação Infantil para a prova de Pedagogo?",
+        "a": "Escolha uma atividade de brincadeira coletiva. Escreva o que observar na interação das crianças, como registrar a participação e qual atividade poderia dar continuidade ao que foi observado.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "faina-professor-pedagogo-2027": {
+    "faq": [
+      {
+        "q": "Como estudar para Professor Pedagogo de Faina, em Goiás, com pouco tempo?",
+        "a": "Faça blocos curtos de Matemática e Português. Em outro bloco, reveze conhecimentos de Faina e informática. Termine cada sessão com uma questão de didática e explique por que descartou uma alternativa.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar alfabetização e prática docente para o concurso de Faina?",
+        "a": "Parta de uma tentativa de escrita de uma criança. Descreva o que ela já reconhece e escolha uma atividade que permita testar a hipótese seguinte. Use esse raciocínio para comparar intervenções nas alternativas.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "uirapuru-professor-pedagogo-2027": {
+    "faq": [
+      {
+        "q": "Como revisar Uirapuru e Goiás para o concurso de Professor Pedagogo?",
+        "a": "Faça um quadro com três escalas, município, estado e país. Relacione cada informação ao lugar correto e crie uma pergunta que exija distinguir Uirapuru de outros municípios goianos.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como relacionar currículo e didática em uma questão para Pedagogo?",
+        "a": "Selecione uma habilidade e proponha uma atividade curta. Pergunte o que o aluno precisa fazer para demonstrar aquela habilidade. Elimine respostas que descrevem uma atividade sem relação com o objetivo.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "campo-limpo-de-goias-professor-2027": {
+    "faq": [
+      {
+        "q": "Como treinar redação para Professor de Campo Limpo de Goiás?",
+        "a": "Escolha um tema educacional e escreva uma tese em uma frase. Planeje dois argumentos com exemplos de sala de aula e confira se a conclusão responde ao recorte pedido na proposta.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como incluir conhecimentos locais no estudo para Campo Limpo de Goiás?",
+        "a": "Organize uma revisão específica sobre o município e outra sobre Goiás e Brasil. Ao buscar documentos, acrescente GO ao nome da cidade e confira se o órgão responsável é o indicado no edital.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "sao-francisco-de-goias-professor-2027": {
+    "faq": [
+      {
+        "q": "Como preparar uma aula para a prova didática de Professor em São Francisco de Goiás?",
+        "a": "Escolha um objetivo, planeje uma atividade que os alunos possam realizar e feche com uma pergunta para observar o aprendizado. Cronometre o ensaio de acordo com as regras da etapa no edital.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como estudar desenho geométrico junto com Matemática para Professor?",
+        "a": "Faça a construção de uma figura em papel. Anote as medidas conhecidas e explique cada passo em voz alta. Depois altere uma medida e verifique quais propriedades permanecem.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-auxiliar-de-secretaria-2026": {
+    "faq": [
+      {
+        "q": "O que estudar sobre arquivo e protocolo para Auxiliar de Secretaria em Aparecida de Goiânia?",
+        "a": "Acompanhe o caminho de um requerimento escolar desde o recebimento até o arquivamento. Em cada etapa, indique quem recebe, qual informação registrar e como localizar o documento depois.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como treinar atendimento e sigilo na secretaria escolar?",
+        "a": "Simule um pedido de informação sobre matrícula. Identifique o solicitante, o documento pedido e o procedimento previsto para aquela situação. Confira as normas indicadas no edital antes de decidir como responder.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "camara-santa-helena-de-goias-tecnico-legislativo-2027": {
+    "faq": [
+      {
+        "q": "Como estudar redação oficial para Técnico Legislativo da Câmara de Santa Helena de Goiás?",
+        "a": "Transforme uma solicitação longa em um expediente curto. Indique destinatário, assunto, providência e prazo. Releia para verificar se quem recebe o texto consegue identificar a ação esperada.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar protocolo e documentos eletrônicos para Técnico Legislativo?",
+        "a": "Desenhe o percurso de um documento pela Câmara, do registro inicial até o arquivamento. Para cada etapa, indique qual dado ajuda a localizar o documento e acompanhar a tramitação.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "camara-santa-helena-de-goias-analista-legislativo-2027": {
+    "faq": [
+      {
+        "q": "Como organizar processo legislativo e técnica legislativa para Analista da Câmara de Santa Helena de Goiás?",
+        "a": "Use um projeto de lei como exemplo. Em uma folha, trace a sequência de tramitação conforme as regras locais. Em outra, analise a estrutura do texto e a clareza de cada dispositivo.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como diferenciar a preparação de Analista e Técnico Legislativo em Santa Helena de Goiás?",
+        "a": "Na edição para Analista, confira os capítulos de técnica legislativa, LINDB e gestão patrimonial. A edição para Técnico trabalha rotinas como atendimento, arquivo e redação oficial. Compare o sumário com o cargo de inscrição.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-pe1-educacao-fisica-2026": {
+    "faq": [
+      {
+        "q": "Como revisar a BNCC de Educação Física para PE-I em Aparecida de Goiânia?",
+        "a": "Escolha uma prática corporal e relacione a atividade ao objetivo da aula. Pense em uma adaptação que permita a participação da turma e defina como acompanhar o progresso dos alunos.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como estudar segurança nas aulas de Educação Física para a prova?",
+        "a": "Analise o espaço, os equipamentos e a organização dos grupos em um caso de aula. Separe medidas preventivas de procedimentos de resposta e confira as referências previstas no edital.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-pe1-lingua-portuguesa-2026": {
+    "faq": [
+      {
+        "q": "Como diferenciar Português geral e conhecimentos específicos de Língua Portuguesa para PE-I em Aparecida de Goiânia?",
+        "a": "No bloco comum, resolva questões de leitura e gramática. No específico, transforme o mesmo texto em uma proposta de aula sobre gênero, coesão ou variação linguística e justifique a escolha didática.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como treinar intertextualidade para a prova de professor de Português?",
+        "a": "Compare uma notícia e uma charge sobre o mesmo fato. Marque as referências que ligam os textos e explique o efeito que a mudança de gênero produz para o leitor.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-pe1-matematica-2026": {
+    "faq": [
+      {
+        "q": "Como estudar proporcionalidade para PE-I Matemática em Aparecida de Goiânia?",
+        "a": "Resolva um problema de escala com uma tabela e depois por uma expressão algébrica. Explique como mostraria à turma a relação entre as grandezas e em qual passo um aluno poderia se confundir.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar geometrias plana, espacial e analítica na mesma atividade?",
+        "a": "Desenhe a base de uma caixa em um plano cartesiano. Calcule a área, acrescente uma altura e encontre o volume. Indique as unidades de medida usadas em cada resultado.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-pe1-geografia-2026": {
+    "faq": [
+      {
+        "q": "Como estudar cartografia escolar para Professor de Geografia em Aparecida de Goiânia?",
+        "a": "Use um mapa do município para identificar escala, orientação e legenda. Proponha um percurso e calcule a distância aproximada. Depois explique o que muda ao passar para um mapa de Goiás.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como relacionar clima, relevo e hidrografia em uma questão de Geografia?",
+        "a": "Compare um mapa de relevo com outro de drenagem da mesma área. Localize as partes mais altas e os cursos de água. Formule uma hipótese sobre o escoamento e indique que dado de chuva ajudaria a avaliá-la.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-pe1-historia-2026": {
+    "faq": [
+      {
+        "q": "Como treinar análise de fontes para PE-I História em Aparecida de Goiânia?",
+        "a": "Escolha dois registros sobre um mesmo acontecimento. Identifique autoria, data, público e finalidade de cada um. Escreva uma pergunta que os alunos consigam responder ao confrontar as fontes.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar História da África e história indígena para a prova de professor?",
+        "a": "Estude as referências curriculares junto das Leis 10.639 e 11.645 indicadas no material. Escolha uma fonte produzida pelos grupos estudados e planeje uma atividade que destaque autoria e contexto histórico.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-pe1-artes-2026": {
+    "faq": [
+      {
+        "q": "O que revisar sobre arte goiana para PE-I Artes em Aparecida de Goiânia?",
+        "a": "Escolha uma obra de Goiás e outra de contexto brasileiro diferente. Compare materiais, composição e época. Depois planeje uma atividade em que os alunos criem uma resposta visual às obras.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como praticar leitura de imagem para uma questão de didática da Arte?",
+        "a": "Separe a descrição do que está visível da interpretação da imagem. Identifique cor, forma e enquadramento e peça que cada interpretação seja sustentada por um detalhe observado.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-pe1-ciencias-2026": {
+    "faq": [
+      {
+        "q": "Como estudar ensino por investigação para Professor de Ciências em Aparecida de Goiânia?",
+        "a": "Parta de uma pergunta observável, como a influência da luz no crescimento de uma planta. Descreva os grupos de comparação, o que manter igual e como registrar os resultados da turma.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar célula e organização dos seres vivos para PE-I Ciências?",
+        "a": "Construa um esquema que relacione célula, tecido, órgão e sistema em um organismo multicelular. Use um exemplo por nível e explique a função de cada parte no conjunto.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "aparecida-de-goiania-pe1-ingles-2026": {
+    "faq": [
+      {
+        "q": "Como revisar abordagem comunicativa para PE-I Inglês em Aparecida de Goiânia?",
+        "a": "Planeje uma tarefa em que dois alunos precisem trocar informações para completar um itinerário. Liste o vocabulário de apoio e defina como observar se a mensagem foi compreendida.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como trabalhar as quatro habilidades em uma questão de metodologia de Inglês?",
+        "a": "Combine a leitura de um convite com a escuta de uma mensagem. Peça que a turma negocie uma resposta oral e escreva a confirmação. Relacione cada etapa à habilidade que pretende avaliar.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "prf-policial-rodoviario-federal-2027": {
+    "faq": [
+      {
+        "q": "Como montar um ciclo de estudos para a PRF 2027 antes do edital?",
+        "a": "Use o último edital como referência provisória. Em três sessões, alterne interpretação de texto e lógica, legislação de trânsito e Física aplicada ao trânsito. Termine cada sessão com questões e registre as normas cuja versão precisa conferir. Ajuste o ciclo ao novo edital quando estiver disponível.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar CTB e resoluções do Contran com questões antigas da PRF?",
+        "a": "Identifique o assunto da questão e o ano da prova. Localize a regra na versão oficial atualizada e anote mudanças no texto. Se o gabarito depender de uma redação anterior, use o item apenas para treinar o raciocínio.",
+        "id": "revisao-por-questoes"
+      }
+    ],
+    "title": "Apostila PRF 2027 pré-edital em PDF e áudio | Trilha Aprova",
+    "description": "Prepare-se para Policial Rodoviário Federal com questões, CTB e Física do trânsito. Veja o plano de revisão e os limites da edição pré-edital da PRF 2027."
+  },
+  "see-sp-professor-educacao-especial-tea-2027": {
+    "faq": [
+      {
+        "q": "Como preparar uma atividade de Educação Especial para a prova prática de TEA da SEE-SP?",
+        "a": "Defina o objetivo da aula, a barreira de participação que pretende reduzir e como observar o progresso. Por exemplo, apresente as etapas da tarefa em sequência visual e explique como o aluno poderá demonstrar o que aprendeu. Confira o formato de apresentação exigido pela banca.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar desenho universal para a aprendizagem em questões da FGV sobre TEA?",
+        "a": "Identifique primeiro o que a turma precisa aprender. Compare as alternativas pelo modo como apresentam a informação e permitem a participação. Verifique se a adaptação mantém o objetivo pedagógico da atividade.",
+        "id": "revisao-por-questoes"
+      }
+    ],
+    "title": "Apostila SEE-SP 2027 Educação Especial TEA | Professor FGV",
+    "description": "Prepare-se para Professor de Educação Especial na SEE-SP. Estude inclusão, desenho universal e prova prática de TEA com o PDF e o audiobook da Trilha Aprova."
+  },
+  "cetesb-tecnico-administrativo-2026": {
+    "faq": [
+      {
+        "q": "Como organizar Administração Geral e Pública para Técnico Administrativo da CETESB em São Paulo?",
+        "a": "Use uma situação de gestão como exemplo. Separe o planejamento das metas, a distribuição das tarefas e o acompanhamento dos resultados. Depois identifique quais normas e princípios da Administração Pública o enunciado pede para aplicar.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar Português da FCC para a CETESB com pouco tempo?",
+        "a": "Escolha um texto e responda a uma questão de inferência e outra de reescrita. Compare as alternativas com o trecho original, observando o alcance das negações e as relações entre as orações.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "receita-federal-analista-tributario-2027": {
+    "faq": [
+      {
+        "q": "Como começar Contabilidade Geral para Analista-Tributário da Receita Federal?",
+        "a": "Desenhe um balanço simples e registre uma compra de equipamento à vista. Acompanhe a saída de caixa e a entrada do bem. Depois refaça a operação a prazo e identifique o efeito no passivo.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como estudar estatística e fluência em dados para Analista-Tributário da FGV?",
+        "a": "Use uma tabela com valores mensais. Calcule média e mediana, identifique um valor extremo e explique como ele altera cada medida. Em seguida, escolha o gráfico que melhor responde à pergunta do exercício.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "coren-sp-assistente-administrativo-2027": {
+    "faq": [
+      {
+        "q": "Como revisar atendimento ao público para Assistente Administrativo do Coren-SP pela Quadrix?",
+        "a": "Pratique com uma solicitação de informação ao conselho. Separe o que deve ser esclarecido, o que precisa ser registrado e o que exige encaminhamento. Compare as alternativas pela clareza e pela acessibilidade da resposta.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como treinar informática e pacote Office para Assistente do Coren-SP?",
+        "a": "Monte uma planilha de protocolos fictícios com data, setor e situação. Filtre as pendências, ordene os prazos e prepare um comunicado curto no editor de texto. Confira qual versão dos programas consta do edital.",
+        "id": "revisao-por-questoes"
+      }
+    ],
+    "title": "Apostila Coren-SP 2027 Assistente Administrativo | Quadrix",
+    "description": "Estude para Assistente Administrativo do Coren-SP com questões de atendimento, informática e Português. Confira os capítulos em PDF e áudio para a Quadrix."
+  },
+  "sme-sao-joao-de-meriti-professor-ii-2026": {
+    "faq": [
+      {
+        "q": "Como estudar a Lei Orgânica de São João de Meriti para Professor II do IBAM?",
+        "a": "Use o texto oficial indicado no edital e localize as disposições sobre educação. Anote o que cabe ao município e compare com o assunto correspondente na legislação nacional. Em cada questão, identifique qual documento o comando pede.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como revisar planejamento e avaliação para Professor II em São João de Meriti, RJ?",
+        "a": "Escreva um objetivo de aula, uma atividade e uma evidência de aprendizagem. Se a atividade for leitura, por exemplo, peça ao aluno que justifique uma interpretação com uma passagem do texto.",
+        "id": "revisao-por-questoes"
+      }
+    ]
+  },
+  "guarda-municipal-sao-goncalo-2026": {
+    "faq": [
+      {
+        "q": "Como estudar a legislação da Guarda Municipal de São Gonçalo, RJ, para o Selecon?",
+        "a": "Separe a legislação nacional das normas municipais. Para cada questão, marque a norma citada, o agente responsável e a situação descrita. Confira o dispositivo na fonte oficial antes de registrar a conclusão.",
+        "id": "guia-de-estudo"
+      },
+      {
+        "q": "Como diferenciar Direito Penal e Processo Penal na preparação para a GCM de São Gonçalo?",
+        "a": "Divida o caso em duas perguntas. A primeira trata da conduta descrita e de seu enquadramento. A segunda trata do procedimento e das atribuições dos envolvidos. Identifique qual delas o enunciado realmente pede.",
+        "id": "revisao-por-questoes"
+      }
+    ],
+    "title": "Apostila Guarda Municipal de São Gonçalo RJ 2026 | Selecon",
+    "description": "Revise legislação municipal, Direito Penal e Processo Penal para a Guarda de São Gonçalo, RJ. Veja o conteúdo da edição 2026 e confira a situação do concurso."
+  },
+  "pm-sp-aluno-soldado-2027": {
+    "faq": [
+      {
+        "q": "Como revisar Português e Matemática para Soldado da PM-SP pela Vunesp?",
+        "a": "Alterne um texto curto com um problema de porcentagem. Em ambos, sublinhe a pergunta e destaque as condições que restringem a resposta. Na correção, separe erro de interpretação de erro de cálculo.",
+        "id": "guia-de-estudo"
+      }
+    ]
+  },
+  "portugues-completo-concursos": {
+    "faq": [
+      {
+        "q": "Como estudar reescrita de frases para concursos sem mudar o sentido original?",
+        "a": "Marque a relação entre as orações antes de trocar o conectivo. Depois compare quem pratica a ação, o tempo verbal e a presença de negação. Uma frase correta pode alterar a ideia do texto.",
+        "id": "guia-de-estudo"
+      }
+    ]
+  },
+  "informatica-para-concursos": {
+    "faq": [
+      {
+        "q": "Como comparar Windows e Linux para uma prova de informática de concurso?",
+        "a": "Monte uma lista de tarefas, como criar uma pasta, localizar um arquivo e consultar suas propriedades. Anote o caminho usado em cada sistema e confirme a versão indicada no edital antes de decorar atalhos.",
+        "id": "guia-de-estudo"
+      }
+    ]
+  }
+}

@@ -820,12 +820,14 @@ for (const p of products) {
   };
   delete audiobookNode.numberOfPages;
 
+  const revisao = require('../content/revisao-por-cargo.json')[p.slug];
   const faq = [
     { q: 'Quanto custa esta apostila?', a: `${brl(p.priceCents)} em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os ${p.assets.chapters.length} capítulos do audiobook.` },
     { q: 'Esta apostila serve para o meu concurso?', a: fit + ' Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.' },
     ...(orientacoes[p.slug] || []),
     // Perguntas próprias do produto (fatos conferidos no edital e na legislação), quando o catálogo as traz.
-    ...(Array.isArray(p.faqExtra) ? p.faqExtra.filter(f => f && f.q && f.a) : [])
+    ...(Array.isArray(p.faqExtra) ? p.faqExtra.filter(f => f && f.q && f.a) : []),
+    ...(revisao?.faq || [])
   ];
 
   const sfConcurso = (p.storefront && p.storefront.concurso) || {};
@@ -1008,9 +1010,9 @@ for (const p of products) {
   renderPage({
     path,
     title: p.shortName + ' com audiobook',
-    metaTitle: p.seoTitle || (p.shortName + ' com audiobook | Trilha Aprova'),
+    metaTitle: revisao?.title || p.seoTitle || (p.shortName + ' com audiobook | Trilha Aprova'),
     // A descrição do catálogo é a de venda e pode ser longa; a da SERP tem de caber.
-    description: p.seoDescription || p.description,
+    description: revisao?.description || p.seoDescription || p.description,
     kicker: `${p.edition} · ${p.category}`,
     lead: productLead,
     keyFacts,
