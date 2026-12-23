@@ -22685,9 +22685,9 @@
     "currency": "brl",
     "priceCents": 2990,
     "stripePriceEnv": "STRIPE_PRICE_GUARDA_MUNICIPAL_CAMPINAS_2026",
-    "description": "Apostila digital para Guarda Municipal – 3ª Classe de Campinas (GCM Campinas), feita pelo Edital nº 02/2026 da VUNESP, item por item do Anexo I. PDF único de 1.420 páginas com 1.594 questões comentadas de cinco alternativas no estilo VUNESP e 2 simulados de 50 questões (12 de Português, 6 de Matemática, 2 de Legislação Municipal e 30 de Conhecimentos Específicos). Conhecimentos Gerais: Língua Portuguesa (leitura, sinônimos e antônimos, sentido figurado, classes de palavras, pontuação, concordância, regência, colocação pronominal e crase), Matemática e Raciocínio Lógico (frações, MMC e MDC, porcentagem, regra de três, equações, medidas, média, geometria com Pitágoras e Tales, lógica e sequências) e Legislação Municipal (Lei nº 1.399/1955, art. 15 e arts. 184 a 204, e Decreto nº 21.019/2020). Conhecimentos Específicos completos: Geografia de Campinas e da Região Metropolitana (20 municípios, 11 vizinhos, 7 distritos e próprios públicos, com dados do IBGE), Estatuto Geral das Guardas Municipais (Lei 13.022/2014), Susp (Lei 13.675/2018), uso da força (Lei 13.060/2014 e Decreto 12.341/2024), porte de arma da guarda (Decreto 11.615/2023), DUDH, ECA, Estatuto da Pessoa Idosa, Lei Maria da Penha, Lei SP 14.187/2010, Código Penal com as penas novas da Lei 15.397/2026, Abuso de Autoridade, Crimes Ambientais, inquérito e prisão em flagrante (CPP), Código de Trânsito Brasileiro e CTN (taxas e poder de polícia). Lei seca de toda a legislação do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Guarda Municipal – 3ª Classe de Campinas (GCM Campinas), feita pelo Edital nº 02/2026 da VUNESP, item por item do Anexo I. PDF único de 1.421 páginas com 1.594 questões comentadas de cinco alternativas no estilo VUNESP e 2 simulados de 50 questões (12 de Português, 6 de Matemática, 2 de Legislação Municipal e 30 de Conhecimentos Específicos). Conhecimentos Gerais: Língua Portuguesa (leitura, sinônimos e antônimos, sentido figurado, classes de palavras, pontuação, concordância, regência, colocação pronominal e crase), Matemática e Raciocínio Lógico (frações, MMC e MDC, porcentagem, regra de três, equações, medidas, média, geometria com Pitágoras e Tales, lógica e sequências) e Legislação Municipal (Lei nº 1.399/1955, art. 15 e arts. 184 a 204, e Decreto nº 21.019/2020). Conhecimentos Específicos completos: Geografia de Campinas e da Região Metropolitana (20 municípios, 11 vizinhos, 7 distritos e próprios públicos, com dados do IBGE), Estatuto Geral das Guardas Municipais (Lei 13.022/2014), Susp (Lei 13.675/2018), uso da força (Lei 13.060/2014 e Decreto 12.341/2024), porte de arma da guarda (Decreto 11.615/2023), DUDH, ECA, Estatuto da Pessoa Idosa, Lei Maria da Penha, Lei SP 14.187/2010, Código Penal com as penas novas da Lei 15.397/2026, Abuso de Autoridade, Crimes Ambientais, inquérito e prisão em flagrante (CPP), Código de Trânsito Brasileiro e CTN (taxas e poder de polícia). Lei seca de toda a legislação do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.420 páginas, feito pelo Edital nº 02/2026 (VUNESP)",
+      "PDF único com 1.421 páginas, feito pelo Edital nº 02/2026 (VUNESP)",
       "1.594 questões comentadas com cinco alternativas, no estilo VUNESP",
       "2 simulados de 50 questões no formato exato da prova (12 + 6 + 2 + 30)",
       "Estatuto Geral das Guardas Municipais, Susp, uso da força e porte de arma explicados",
@@ -22791,7 +22791,7 @@
       }
     ],
     "seoTitle": "Apostila Guarda Municipal de Campinas 2026 GCM VUNESP | Trilha",
-    "seoDescription": "Apostila GCM Campinas 2026 (VUNESP): 1.420 págs, 1.594 questões, Estatuto das Guardas, Penal, CTB, lei seca, 2 simulados e audiobook.",
+    "seoDescription": "Apostila GCM Campinas 2026 (VUNESP): 1.421 págs, 1.594 questões, Estatuto das Guardas, Penal, CTB, lei seca, 2 simulados e audiobook.",
     "storefront": {
       "badge": "GCM CAMPINAS 2026 • GUARDA MUNICIPAL • VUNESP",
       "cover3d": "/assets/capa-guarda-municipal-campinas-2026-completa-3d.webp",
@@ -22801,7 +22801,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.420 páginas: Gerais + todos os Específicos"
+          "detalhe": "1.421 páginas: Gerais + todos os Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -22826,7 +22826,7 @@
         "inscricoes": "25/11/2026 a 08/01/2027",
         "requisito": "Ensino médio + CNH B",
         "url": "https://www.vunesp.com.br/PCAM2602",
-        "paginas": 1420,
+        "paginas": 1421,
         "questoes": 1594
       },
       "area": "seguranca"
@@ -26180,6 +26180,179 @@
         "questoes": 1904
       },
       "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
+  "seedf-professor-pedagogia-2027": {
+    "slug": "seedf-professor-pedagogia-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 68: Professor de Educação Básica – Pedagogia",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEDF 2027 Professor de Pedagogia (Quadrix) + audiobook",
+    "shortName": "SEEDF Professor: Pedagogia",
+    "edition": "Pós-edital · edição de 22/12/2026 · Edital nº 50/2026 da SEEDF (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos com licenciatura em Pedagogia ou Normal Superior que vão fazer a prova de Professor de Educação Básica – Pedagogia (cargo 68) da Secretaria de Educação do DF",
+    "currency": "brl",
+    "priceCents": 4290,
+    "stripePriceEnv": "STRIPE_PRICE_SEEDF_PROFESSOR_PEDAGOGIA_2027",
+    "description": "Apostila digital para o concurso da Secretaria de Educação do Distrito Federal (SEEDF), cargo 68: Professor de Educação Básica – Pedagogia, feita pelo Edital nº 50/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.324 páginas com 1.650 itens Certo ou Errado comentados, entre eles 2 simulados de 120 itens na divisão da prova: 30 de Conhecimentos Básicos, 40 de Conhecimentos Complementares e 50 de Conhecimentos Específicos (cada erro anula um acerto). Básicos: Língua Portuguesa, Distrito Federal e RIDE, Lei Orgânica, LC 840/2011, políticas para as mulheres e Lei Maria da Penha, primeiros socorros, SEI, Lei nº 5.105/2013 e Resolução CEDF nº 2/2023. Complementares: educação especial na perspectiva inclusiva, equidade, diversidade e direitos humanos. Específicos: CF, LDB, ECA, gestão democrática, PNE (Lei nº 15.388/2026), Currículo em Movimento, didática, avaliação, teorias de aprendizagem, Educação Infantil, EJA, alfabetização, BNCC, Educação Precoce e Estratégia de Matrícula 2026. Inclui guia da redação e do estudo de caso com textos-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.324 páginas, feito pelo Edital nº 50/2026 da SEEDF (Instituto Quadrix)",
+      "1.650 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (30 Básicos + 40 Complementares + 50 Específicos)",
+      "Normas do DF: Lei Orgânica, LC 840/2011, Lei nº 5.105/2013 e Resolução CEDF nº 2/2023",
+      "Educação especial inclusiva, equidade e direitos humanos: os 40 itens Complementares em 2 módulos",
+      "PNE de 2026 (Lei nº 15.388), LDB, ECA e Compromisso Criança Alfabetizada (Lei nº 15.247/2025)",
+      "Currículo em Movimento, BNCC, Educação Precoce e Estratégia de Matrícula 2026",
+      "Discursivas: redação e estudo de caso com método e textos-modelo",
+      "Lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seedf-professor-pedagogia-2027/images/capa.png",
+      "pdfKey": "seedf-professor-pedagogia-2027/docs/apostila-seedf-professor-pedagogia-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEDF_Professor_Pedagogia.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEDF Professor: Pedagogia (revisão da véspera)",
+        "key": "seedf-professor-pedagogia-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEDF_Professor_Pedagogia.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "seedf-professor-pedagogia-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Distrito Federal, Lei Orgânica e LC 840/2011",
+          "key": "seedf-professor-pedagogia-2027/audio/pt-br-v1/02-distrito-federal-lei-organica-e-lc-840.mp3",
+          "downloadName": "02-distrito-federal-lei-organica-e-lc-840.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Políticas para as mulheres, primeiros socorros na escola e SEI",
+          "key": "seedf-professor-pedagogia-2027/audio/pt-br-v1/03-mulheres-primeiros-socorros-e-sei.mp3",
+          "downloadName": "03-mulheres-primeiros-socorros-e-sei.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Carreira do magistério, Resolução CEDF nº 2/2023 e diretrizes",
+          "key": "seedf-professor-pedagogia-2027/audio/pt-br-v1/04-carreira-cedf-e-diretrizes.mp3",
+          "downloadName": "04-carreira-cedf-e-diretrizes.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Educação especial, equidade e direitos humanos",
+          "key": "seedf-professor-pedagogia-2027/audio/pt-br-v1/05-educacao-especial-e-equidade.mp3",
+          "downloadName": "05-educacao-especial-e-equidade.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Legislação educacional: CF, LDB, ECA e PNE",
+          "key": "seedf-professor-pedagogia-2027/audio/pt-br-v1/06-legislacao-educacional.mp3",
+          "downloadName": "06-legislacao-educacional.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Práticas pedagógicas, Currículo em Movimento e Pedagogia",
+          "key": "seedf-professor-pedagogia-2027/audio/pt-br-v1/07-praticas-pedagogicas-e-pedagogia.mp3",
+          "downloadName": "07-praticas-pedagogicas-e-pedagogia.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Educação Precoce, Estratégia de Matrícula 2026 e discursivas",
+          "key": "seedf-professor-pedagogia-2027/audio/pt-br-v1/08-educacao-precoce-matricula-e-discursivas.mp3",
+          "downloadName": "08-educacao-precoce-matricula-e-discursivas.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-05-16",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Edital nº 50/2026 da SEEDF (cronograma) — inscrições de 26/01 a 08/03/2027; prova objetiva em 16/05/2027 e provas discursivas em 01/08/2027, à tarde, para Professor de Educação Básica – Pedagogia",
+      "sourceUrl": "https://quadrix.org.br/informacoes/3081/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para professor de Pedagogia no concurso da SEEDF e qual é o salário?",
+        "a": "O edital oferece 611 vagas imediatas para Professor de Educação Básica – Pedagogia (305 de ampla concorrência, 123 para pessoas com deficiência, 122 para pessoas pretas e pardas e 61 para pessoas hipossuficientes), mais 3.658 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00."
+      },
+      {
+        "q": "Quando é a prova da SEEDF 2027 para Pedagogia?",
+        "a": "A prova objetiva está prevista para 16/05/2027 e as duas provas discursivas para 01/08/2027, as duas no turno da tarde, no Distrito Federal. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 190,00."
+      },
+      {
+        "q": "Como é a prova da SEEDF para professor de Pedagogia?",
+        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. Depois vêm a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um."
+      },
+      {
+        "q": "O que estudar para o concurso da SEEDF Pedagogia?",
+        "a": "Comece pelos Complementares: educação especial, equidade e direitos humanos somam 40 dos 120 itens. Depois estude os Específicos, com legislação educacional, práticas pedagógicas, Currículo em Movimento, teorias de aprendizagem, alfabetização, BNCC, Educação Precoce e Estratégia de Matrícula 2026. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI e as normas da carreira."
+      },
+      {
+        "q": "Quem tem complementação pedagógica pode fazer Pedagogia na SEEDF?",
+        "a": "Pelo item 2.1.32 do edital, o cargo 68 exige diploma de licenciatura em Pedagogia, com habilitação em Magistério para séries iniciais e/ou educação infantil, ou de licenciatura em Normal Superior. O edital diz que não serão aceitos diplomas ou certificados de formação ou complementação pedagógica para esse cargo."
+      },
+      {
+        "q": "A apostila da SEEDF traz provas anteriores da Quadrix?",
+        "a": "A teoria comenta itens reais das provas da SEEDF de 2022 e de 2025, feitas pelo Instituto Quadrix. Os de 2022 seguem o gabarito definitivo e os de 2025, o gabarito preliminar. Além deles, há 1.650 itens Certo ou Errado comentados e 2 simulados de 120 itens."
+      },
+      {
+        "q": "Como recebo a apostila da SEEDF depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila SEEDF 2027 Professor Pedagogia (Quadrix) | Trilha Aprova",
+    "seoDescription": "Apostila SEEDF Pedagogia (Quadrix, prova 16/05/2027): 1.650 itens Certo ou Errado, 2 simulados, LDB, PNE 2026, normas do DF, discursivas e audiobook.",
+    "storefront": {
+      "badge": "SEEDF 2027 • PROFESSOR: PEDAGOGIA • QUADRIX",
+      "cover3d": "/assets/capa-seedf-professor-pedagogia-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEDF: 611 vagas imediatas para professor de Pedagogia. Prova prevista para 16/05/2027 e 1.650 itens Certo ou Errado comentados",
+      "shortTag": "SEEDF · Pedagogia",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e Específicos, com 1.410 itens comentados"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 itens com gabarito comentado"
+        },
+        {
+          "titulo": "Lei Seca e Discursivas",
+          "detalhe": "Normas do edital no recorte da prova, redação e estudo de caso"
+        }
+      ],
+      "subheadline": "Professor de Educação Básica – Pedagogia · R$ 6.749,10 · Banca Instituto Quadrix · Prova em 16/05/2027",
+      "comboCovers": [
+        "/assets/capa-seedf-professor-pedagogia-2027-simulados-3d.webp",
+        "/assets/capa-seedf-professor-pedagogia-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Distrito Federal",
+        "cargo": "68 — Professor de Educação Básica: Pedagogia",
+        "salario": "R$ 6.749,10 + gratificações e vale-alimentação de R$ 640,00 (40 h semanais)",
+        "vagas": "611 imediatas + 3.658 de cadastro de reserva",
+        "taxa": "R$ 190,00",
+        "inscricoes": "26/01 a 08/03/2027",
+        "requisito": "Licenciatura em Pedagogia ou Normal Superior",
+        "url": "https://quadrix.org.br/informacoes/3081/",
+        "paginas": 1324,
+        "questoes": 1650
+      },
+      "area": "educacao"
     },
     "funnel": {
       "orderBump": [],

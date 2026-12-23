@@ -3247,7 +3247,10 @@
    "taxa": "R$ 80,00 a R$ 190,00",
    "inicio": "2027-01-26",
    "fim": "2027-03-08",
-   "prova": "2027-05-16"
+   "prova": "2027-05-16",
+   "produtos": [
+    "seedf-professor-pedagogia-2027"
+   ]
   },
   {
    "uf": "MG",
