@@ -187,7 +187,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['escriturário', 'cesgranrio', 'banco do brasil', 'gabarito', 'simulado'],
     },
     'receita-federal-auditor-fiscal-2027': {
-        'pages': 3958,
+        'pages': 3966,
         'topics': ['auditor-fiscal', 'fgv', 'receita federal', 'gabarito', 'simulado'],
     },
     'caixa-tecnico-bancario-novo-2027': {
@@ -379,7 +379,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['língua portuguesa', 'literatura', 'maranhão', 'gabarito', 'simulado'],
     },
     'receita-federal-analista-tributario-2027': {
-        'pages': 3648,
+        'pages': 3640,
         'topics': ['analista-tributário', 'receita federal', 'código tributário nacional', 'gabarito', 'simulado'],
     },
     'inss-tecnico-do-seguro-social-2026': {
@@ -586,6 +586,10 @@ PRODUCT_EXPECTATIONS = {
     'seedf-professor-matematica-2027': {
         'pages': 1384,
         'topics': ['seedf', 'instituto quadrix', 'lei nº 5.105', 'lei nº 15.388', 'gabarito comentado — simulado 2', 'matemática', 'de moivre', 'currículo em movimento'],
+    },
+    'seedf-professor-lingua-portuguesa-2027': {
+        'pages': 1426,
+        'topics': ['seedf', 'instituto quadrix', 'lei nº 5.105', 'lei nº 15.388', 'gabarito comentado — simulado 2', 'multiletramentos', 'conceição evaristo', 'currículo em movimento'],
     },
     'seedf-professor-pedagogia-2027': {
         'pages': 1324,

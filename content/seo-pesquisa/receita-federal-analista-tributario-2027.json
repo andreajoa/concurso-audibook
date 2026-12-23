@@ -78,23 +78,23 @@
   "lacunas": [
     {
       "pergunta": "Como é a prova de Analista-Tributário da Receita Federal?",
-      "resposta": "No último edital (FGV, 2022), 140 questões de múltipla escolha com 5 alternativas, 70 de conhecimentos básicos e 70 de específicos, com mínimo de 50% em cada módulo e nenhuma disciplina zerada, e uma discursiva de 1 questão de 30 pontos (mínimo de 15).",
-      "fonte": "Edital nº 1/2022 (FGV), itens 9 e 9.7"
+      "resposta": "140 questões de múltipla escolha com 5 alternativas, 60 de conhecimentos básicos e 80 de específicos (peso 2), com mínimo de 50% em cada bloco e nenhuma disciplina zerada, e discursiva de 1 questão de 30 pontos (mínimo de 15).",
+      "fonte": "Edital nº 1/2026 – RFB (FGV), 18/12/2026"
     },
     {
       "pergunta": "O que cai no concurso de Analista-Tributário 2027?",
-      "resposta": "Pelo programa provisório de 27/11/2026: nos básicos, Português, Inglês, Raciocínio Lógico e Estatística, Direito Constitucional, Direito Administrativo, Administração Geral e Pública e Finanças Públicas e Fluência em Dados; nos específicos, Contabilidade Geral, Direito Tributário e Previdenciário (com a LC nº 225/2026), Legislação Tributária (com CBS, Imposto Seletivo e Simples Nacional) e Legislação Aduaneira.",
-      "fonte": "Programa provisório da Receita Federal (27/11/2026)"
+      "resposta": "Pelo Edital nº 1/2026: nos básicos, Português, Inglês, Raciocínio Lógico e Estatística, Direito Constitucional, Direito Administrativo, Administração Geral e Pública e Finanças Públicas e Fluência em Dados; nos específicos, Contabilidade Geral, Direito Tributário e Previdenciário (com a LC nº 225/2026), Legislação Tributária (com CBS, Imposto Seletivo e Simples Nacional) e Legislação Aduaneira.",
+      "fonte": "Edital nº 1/2026 – RFB (FGV), conteúdo programático"
     },
     {
       "pergunta": "Quanto ganha um Analista-Tributário da Receita Federal?",
-      "resposta": "R$ 11.684,39 de remuneração inicial no edital de 2022; o novo edital pode trazer valores atualizados.",
+      "resposta": "R$ 12.735,99 de remuneração inicial, segundo o Edital nº 1/2026 da Receita Federal (FGV).",
       "fonte": "Edital nº 1/2022 (FGV)"
     },
     {
-      "pergunta": "Quando sai o edital da Receita Federal?",
-      "resposta": "Em 2/12/2026 o edital ainda não havia sido publicado. A Portaria MGI nº 5.505/2026 autorizou 146 vagas (116 de Analista-Tributário) e deu prazo até 3/1/2027 para a publicação; a FGV foi contratada em novembro de 2026.",
-      "fonte": "Portaria MGI nº 5.505, de 3/7/2026"
+      "pergunta": "O edital da Receita Federal já saiu?",
+      "resposta": "Sim. O Edital nº 1/2026 foi publicado em 18/12/2026 pela FGV, com 146 vagas, inscrições de 21/12/2026 a 04/02/2027 e provas previstas para 21/03/2027.",
+      "fonte": "https://conhecimento.fgv.br/concursos/rfb26"
     }
   ]
 }
