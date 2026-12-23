@@ -26636,7 +26636,186 @@
         "paginas": 1415,
         "questoes": 2061
       },
-      "area": "administrativa"
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
+  },
+  "seedf-monitor-gestao-educacional-2027": {
+    "slug": "seedf-monitor-gestao-educacional-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 74: Analista em Políticas Públicas e Gestão Educacional – Monitor em Gestão Educacional",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEDF 2027 Monitor em Gestão Educacional (Quadrix) + audiobook",
+    "shortName": "SEEDF Monitor em Gestão Educacional",
+    "edition": "Pós-edital · edição de 23/12/2026 · Edital nº 50/2026 da SEEDF (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos com ensino superior completo em qualquer área que vão fazer a prova de Analista em Políticas Públicas e Gestão Educacional – Monitor em Gestão Educacional (cargo 74) da Secretaria de Educação do DF",
+    "currency": "brl",
+    "priceCents": 3790,
+    "stripePriceEnv": "STRIPE_PRICE_SEEDF_MONITOR_GESTAO_EDUCACIONAL_2027",
+    "description": "Apostila digital para o concurso da Secretaria de Educação do Distrito Federal (SEEDF), cargo 74: Analista em Políticas Públicas e Gestão Educacional – Monitor em Gestão Educacional, feita pelo Edital nº 50/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.418 páginas com 1.857 itens Certo ou Errado comentados, entre eles 2 simulados de 120 itens na divisão da prova: 30 de Conhecimentos Básicos, 40 de Conhecimentos Complementares e 50 de Conhecimentos Específicos (cada erro anula um acerto). Básicos: Língua Portuguesa, Distrito Federal e RIDE, Lei Orgânica, LC 840/2011, políticas para as mulheres e Lei Maria da Penha, primeiros socorros, SEI, Lei nº 5.106/2013, acesso à informação, LGPD e Código de Ética. Complementares: noções de Direito Administrativo e de Administração Pública. Específicos: atuação do monitor, rotina e convivência escolar, desenvolvimento humano, cuidar e educar, higiene, alimentação, locomoção e segurança, educação especial e inclusiva, acessibilidade, LDB, Resolução do CEDF, Constituição, ECA e Lei Henry Borel. Inclui guia da redação com texto-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.418 páginas, feito pelo Edital nº 50/2026 da SEEDF (Instituto Quadrix)",
+      "1.857 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (30 Básicos + 40 Complementares + 50 Específicos)",
+      "Normas do DF: Lei Orgânica, LC 840/2011, Lei nº 5.106/2013, LAI distrital e Código de Ética",
+      "Direito Administrativo e Administração Pública: os 40 itens Complementares em 3 módulos",
+      "Rotina, cuidados, higiene, alimentação e segurança do estudante, com itens comentados",
+      "Educação especial: TEA, deficiências, altas habilidades, LBI e Política Nacional de Educação Especial Inclusiva",
+      "ECA, Lei Henry Borel, LDB e Constituição no texto oficial atualizado",
+      "Improbidade já com as decisões do STF de 2026",
+      "Guia da redação com método, plano de tempo e texto-modelo",
+      "Lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seedf-monitor-gestao-educacional-2027/images/capa.png",
+      "pdfKey": "seedf-monitor-gestao-educacional-2027/docs/apostila-seedf-monitor-gestao-educacional-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEDF_Monitor_Gestao_Educacional.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEDF Monitor em Gestão Educacional (revisão da véspera)",
+        "key": "seedf-monitor-gestao-educacional-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEDF_Monitor.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "seedf-monitor-gestao-educacional-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Distrito Federal, Lei Orgânica e LC 840/2011",
+          "key": "seedf-monitor-gestao-educacional-2027/audio/pt-br-v1/02-distrito-federal-lei-organica-e-lc-840.mp3",
+          "downloadName": "02-distrito-federal-lei-organica-e-lc-840.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Políticas para as mulheres, primeiros socorros na escola e SEI",
+          "key": "seedf-monitor-gestao-educacional-2027/audio/pt-br-v1/03-mulheres-primeiros-socorros-e-sei.mp3",
+          "downloadName": "03-mulheres-primeiros-socorros-e-sei.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Carreira PPGE, acesso à informação, LGPD e Código de Ética",
+          "key": "seedf-monitor-gestao-educacional-2027/audio/pt-br-v1/04-carreira-lai-lgpd-e-etica.mp3",
+          "downloadName": "04-carreira-lai-lgpd-e-etica.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Direito Administrativo e Administração Pública",
+          "key": "seedf-monitor-gestao-educacional-2027/audio/pt-br-v1/05-direito-administrativo-e-administracao-publica.mp3",
+          "downloadName": "05-direito-administrativo-e-administracao-publica.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Educação na Constituição, LDB e Resolução do CEDF",
+          "key": "seedf-monitor-gestao-educacional-2027/audio/pt-br-v1/06-constituicao-ldb-e-resolucao-cedf.mp3",
+          "downloadName": "06-constituicao-ldb-e-resolucao-cedf.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Rotina, desenvolvimento, cuidados e segurança",
+          "key": "seedf-monitor-gestao-educacional-2027/audio/pt-br-v1/07-rotina-cuidados-e-seguranca.mp3",
+          "downloadName": "07-rotina-cuidados-e-seguranca.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Educação especial, acessibilidade, ECA e redação",
+          "key": "seedf-monitor-gestao-educacional-2027/audio/pt-br-v1/08-educacao-especial-acessibilidade-e-protecao.mp3",
+          "downloadName": "08-educacao-especial-acessibilidade-e-protecao.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-06-06",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Edital nº 50/2026 da SEEDF (cronograma) — inscrições de 26/01 a 08/03/2027; provas objetiva e de redação em 06/06/2027, pela manhã, para Analista – Monitor em Gestão Educacional",
+      "sourceUrl": "https://quadrix.org.br/informacoes/3081/"
+    },
+    "faqExtra": [
+      {
+        "q": "Quantas vagas há para Monitor em Gestão Educacional no concurso da SEEDF e qual é o salário?",
+        "a": "O edital oferece 250 vagas imediatas para Analista em Políticas Públicas e Gestão Educacional – Monitor em Gestão Educacional, mais 750 de cadastro de reserva. O vencimento é de R$ 2.374,81, mais a gratificação GIC de R$ 1.662,36 e auxílio-alimentação de R$ 640,00, para 30 horas semanais."
+      },
+      {
+        "q": "Qual formação a SEEDF exige para Monitor em Gestão Educacional?",
+        "a": "O cargo 74 pede ensino superior completo em qualquer área de formação."
+      },
+      {
+        "q": "Quando é a prova da SEEDF 2027 para Monitor?",
+        "a": "As provas objetiva e de redação estão previstas para 06/06/2027, pela manhã, no mesmo turno, com 4 horas no total. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 80,00."
+      },
+      {
+        "q": "Dá para fazer Monitor e Apoio Administrativo no mesmo concurso da SEEDF?",
+        "a": "Sim. A prova de Monitor é de manhã e a de Apoio Administrativo, à tarde. São duas inscrições, com uma taxa para cada cargo."
+      },
+      {
+        "q": "Como é a prova da SEEDF para Monitor em Gestão Educacional?",
+        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. A redação tem de 20 a 30 linhas, vale 40 pontos e exige pelo menos 20."
+      },
+      {
+        "q": "O que estudar para Monitor da SEEDF?",
+        "a": "Os Específicos somam 50 itens: rotina e convivência escolar, desenvolvimento humano, cuidados de higiene, alimentação e locomoção, segurança, educação especial, acessibilidade, LDB, Constituição, ECA e Lei Henry Borel. Direito Administrativo e Administração Pública somam mais 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI, acesso à informação, LGPD e Código de Ética."
+      },
+      {
+        "q": "A apostila traz questões no estilo da Quadrix?",
+        "a": "Sim. São 1.857 itens Certo ou Errado comentados, no formato usado pelo Instituto Quadrix na SEEDF, com 2 simulados de 120 itens na divisão 30, 40 e 50 da prova."
+      },
+      {
+        "q": "Como recebo a apostila da SEEDF depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila SEEDF 2027 Monitor | Trilha Aprova",
+    "seoDescription": "Apostila SEEDF Monitor em Gestão Educacional (Quadrix, prova 06/06/2027): 1.857 itens Certo ou Errado, 2 simulados, educação especial, ECA e audiobook.",
+    "storefront": {
+      "badge": "SEEDF 2027 • MONITOR • QUADRIX",
+      "cover3d": "/assets/capa-seedf-monitor-gestao-educacional-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEDF: 250 vagas imediatas de Monitor em Gestão Educacional, superior em qualquer área. Prova prevista para 06/06/2027 e 1.857 itens Certo ou Errado comentados",
+      "shortTag": "SEEDF · Monitor",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e Específicos, com 1.617 itens comentados"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 itens com gabarito comentado"
+        },
+        {
+          "titulo": "Lei Seca e Redação",
+          "detalhe": "Normas do edital no recorte da prova e guia da redação"
+        }
+      ],
+      "subheadline": "Monitor em Gestão Educacional · R$ 4.037,17 + R$ 640,00 · Banca Instituto Quadrix · Prova em 06/06/2027",
+      "comboCovers": [
+        "/assets/capa-seedf-monitor-gestao-educacional-2027-simulados-3d.webp",
+        "/assets/capa-seedf-monitor-gestao-educacional-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Distrito Federal",
+        "cargo": "74 — Analista em Políticas Públicas e Gestão Educacional: Monitor em Gestão Educacional",
+        "salario": "R$ 2.374,81 + GIC de R$ 1.662,36 + auxílio-alimentação de R$ 640,00 (30 h semanais)",
+        "vagas": "250 imediatas + 750 de cadastro de reserva",
+        "taxa": "R$ 80,00",
+        "inscricoes": "26/01 a 08/03/2027",
+        "requisito": "Ensino superior completo em qualquer área",
+        "url": "https://quadrix.org.br/informacoes/3081/",
+        "paginas": 1418,
+        "questoes": 1857
+      },
+      "area": "educacao"
     },
     "funnel": {
       "orderBump": [],
