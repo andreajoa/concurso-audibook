@@ -1,4 +1,4 @@
-name: SEEDF Professor Pedagogia (nova) - portoes, PDF e audiobook Faber na nuvem
+name: SEEDF Apoio Administrativo (nova) - portoes, PDF e audiobook Faber na nuvem
 on:
   push:
     branches: [claude/seedf-nuvem]
@@ -10,10 +10,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 924800469
-  SRC_SIZE: 11042782
-  RES_ASSET: 924800469
-  RES_SIZE: 11042782
+  SRC_ASSET: 927206365
+  SRC_SIZE: 4497032
+  RES_ASSET: 927206365
+  RES_SIZE: 4497032
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: seedf-professor-pedagogia-2027, PASTA: 'SEEDF Professor Pedagogia 2027', MINPAG: 650, VIVO: 0, DEVE: 'SEEDF|Pedagogia|Gabarito comentado — Simulado 2|Lei nº 5.105|Lei nº 9.394|Lei nº 8.069|Lei nº 15.247|Lei nº 15.388|Lei seca no recorte do edital', NAO: 'CONFEF|Coren|Cofen|Museólogo|Vigência encerrada|§ § 1|Lei no 9|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)'}
+          - {SLUG: seedf-analista-apoio-administrativo-2027, PASTA: 'SEEDF Analista Apoio Administrativo 2027', MINPAG: 650, VIVO: 0, DEVE: 'SEEDF|Apoio Administrativo|Gabarito comentado — Simulado 2|Lei nº 9.394|Lei nº 14.133|Lei nº 4.320|cargo 73', NAO: 'CONFEF|Coren|Cofen|Museólogo|Professor de Educação Básica – Pedagogia|Vigência encerrada|§ § 1|Lei no 9|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -109,15 +109,15 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: seedf-professor-pedagogia-2027, nome: 01-a-prova-e-o-portugues}
-          - {SLUG: seedf-professor-pedagogia-2027, nome: 02-distrito-federal-lei-organica-e-lc-840}
-          - {SLUG: seedf-professor-pedagogia-2027, nome: 03-mulheres-primeiros-socorros-e-sei}
-          - {SLUG: seedf-professor-pedagogia-2027, nome: 04-carreira-cedf-e-diretrizes}
-          - {SLUG: seedf-professor-pedagogia-2027, nome: 05-educacao-especial-e-equidade}
-          - {SLUG: seedf-professor-pedagogia-2027, nome: 06-legislacao-educacional}
-          - {SLUG: seedf-professor-pedagogia-2027, nome: 07-praticas-pedagogicas-e-pedagogia}
-          - {SLUG: seedf-professor-pedagogia-2027, nome: 08-educacao-precoce-matricula-e-discursivas}
-          - {SLUG: seedf-professor-pedagogia-2027, nome: resumo}
+          - {SLUG: seedf-analista-apoio-administrativo-2027, nome: 01-a-prova-e-o-portugues}
+          - {SLUG: seedf-analista-apoio-administrativo-2027, nome: 02-distrito-federal-lei-organica-e-lc-840}
+          - {SLUG: seedf-analista-apoio-administrativo-2027, nome: 03-mulheres-primeiros-socorros-e-sei}
+          - {SLUG: seedf-analista-apoio-administrativo-2027, nome: 04-carreira-lai-lgpd-e-etica}
+          - {SLUG: seedf-analista-apoio-administrativo-2027, nome: 05-direito-administrativo}
+          - {SLUG: seedf-analista-apoio-administrativo-2027, nome: 06-administracao-publica-e-legislacao-educacional}
+          - {SLUG: seedf-analista-apoio-administrativo-2027, nome: 07-rotinas-redacao-oficial-materiais-e-arquivo}
+          - {SLUG: seedf-analista-apoio-administrativo-2027, nome: 08-orcamento-contratacoes-informatica-e-redacao}
+          - {SLUG: seedf-analista-apoio-administrativo-2027, nome: resumo}
     env:
       N: ${{ matrix.nome }}
       SLUG: ${{ matrix.SLUG }}
