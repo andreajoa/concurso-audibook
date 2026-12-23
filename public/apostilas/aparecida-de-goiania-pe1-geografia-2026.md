@@ -51,8 +51,20 @@
 O material é voltado a Profissional da Educação I – Geografia, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-pe1-geografia-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Profissional da Educação I – Geografia, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar cartografia escolar para Professor de Geografia em Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-geografia-2026#guia-de-estudo)
+
+Use um mapa do município para identificar escala, orientação e legenda. Proponha um percurso e calcule a distância aproximada. Depois explique o que muda ao passar para um mapa de Goiás.
+
+### Como relacionar clima, relevo e hidrografia em uma questão de Geografia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-geografia-2026#revisao-por-questoes)
+
+Compare um mapa de relevo com outro de drenagem da mesma área. Localize as partes mais altas e os cursos de água. Formule uma hipótese sobre o escoamento e indique que dado de chuva ajudaria a avaliá-la.

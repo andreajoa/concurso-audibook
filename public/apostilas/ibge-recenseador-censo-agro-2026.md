@@ -53,8 +53,20 @@
 O material é voltado a Recenseador (ensino fundamental) do 12º Censo Agropecuário, Florestal e Aquícola do IBGE, 27.279 vagas temporárias em todo o Brasil. A seleção dos assuntos segue o conteúdo programático do edital de IBGE - Processo Seletivo Simplificado Edital 03/2026 - Recenseador do 12º Censo Agropecuário, Florestal e Aquícola. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/ibge-recenseador-censo-agro-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Recenseador (ensino fundamental) do 12º Censo Agropecuário, Florestal e Aquícola do IBGE, 27.279 vagas temporárias em todo o Brasil. A seleção dos assuntos segue o conteúdo programático do edital de IBGE - Processo Seletivo Simplificado Edital 03/2026 - Recenseador do 12º Censo Agropecuário, Florestal e Aquícola. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar Matemática para Recenseador do IBGE no Censo Agropecuário?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ibge-recenseador-censo-agro-2026#guia-de-estudo)
+
+Crie uma tabela de visitas concluídas, pendentes e reagendadas. Calcule a proporção de visitas concluídas, confira o total e explique qual quantidade usou como denominador.
+
+### Como treinar interpretação de texto com instruções de coleta do IBGE?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ibge-recenseador-censo-agro-2026#revisao-por-questoes)
+
+Leia um procedimento e marque as condições que mudam a próxima ação. Escreva um exemplo para cada caminho possível e volte ao texto para confirmar se respeitou as exceções.

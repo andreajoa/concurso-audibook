@@ -41,8 +41,20 @@
 Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Matemática e Raciocínio Lógico para Concursos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/matematica-raciocinio-logico-concursos.pdf)
+
 ### Quanto custa esta apostila?
 R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Matemática e Raciocínio Lógico para Concursos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como saber se uma questão de concurso pede MMC ou MDC?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/matematica-raciocinio-logico-concursos#guia-de-estudo)
+
+Para descobrir quando dois ciclos coincidem novamente, liste os múltiplos e encontre o menor positivo em comum. Para repartir quantidades em grupos iguais do maior tamanho possível, procure o maior divisor comum.
+
+### Como identificar regra de três inversa em prova de concurso?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/matematica-raciocinio-logico-concursos#revisao-por-questoes)
+
+Mantenha a tarefa fixa e imagine o dobro de trabalhadores com a mesma produtividade. Se o tempo necessário cai pela metade, as grandezas são inversamente proporcionais. Faça esse teste antes de montar a conta.

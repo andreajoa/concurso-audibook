@@ -58,6 +58,8 @@
 O material é voltado a Candidatos a Professor de Educação Especial na área de Transtorno do Espectro Autista (TEA) da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Transtorno do Espectro Autista (TEA). Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/see-sp-professor-educacao-especial-tea-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
@@ -90,3 +92,13 @@ No guia do concurso por região (concurso-professor-see-sp-2027), com as vagas d
 
 ### Quais livros caem na parte específica de TEA?
 Autismo na escola, de Eugênio Cunha; Desenho Universal para a Aprendizagem, de Sebastián-Heredero, Prais e Vitaliano; Altas habilidades/superdotação: um diálogo pedagógico urgente, de Angela Virgolim; e os cinco documentos orientadores da Resolução SEDUC nº 129/2025.
+
+### Como preparar uma atividade de Educação Especial para a prova prática de TEA da SEE-SP?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/see-sp-professor-educacao-especial-tea-2027#guia-de-estudo)
+
+Defina o objetivo da aula, a barreira de participação que pretende reduzir e como observar o progresso. Por exemplo, apresente as etapas da tarefa em sequência visual e explique como o aluno poderá demonstrar o que aprendeu. Confira o formato de apresentação exigido pela banca.
+
+### Como revisar desenho universal para a aprendizagem em questões da FGV sobre TEA?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/see-sp-professor-educacao-especial-tea-2027#revisao-por-questoes)
+
+Identifique primeiro o que a turma precisa aprender. Compare as alternativas pelo modo como apresentam a informação e permitem a participação. Verifique se a adaptação mantém o objetivo pedagógico da atividade.

@@ -52,6 +52,8 @@
 Esta é uma edição pré-edital para Policial Rodoviário Federal, organizada pelo conteúdo do último edital (Edital nº 1 – PRF, de 18/1/2021, Cebraspe) e pela legislação vigente em 1º/12/2026. Até a data desta edição, o novo concurso ainda aguardava autorização e edital. Quando o edital sair, confira o conteúdo programático e a banca. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/prf-policial-rodoviario-federal-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 63,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
@@ -75,3 +77,13 @@ A PEC da Segurança Pública virou a Emenda Constitucional nº 142, em vigor des
 
 ### Qual é o salário de Policial Rodoviário Federal?
 O subsídio inicial é de R$ 12.253,84 desde maio de 2026, para jornada de 40 horas semanais. No edital de 2021 era de R$ 9.899,88.
+
+### Como montar um ciclo de estudos para a PRF 2027 antes do edital?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/prf-policial-rodoviario-federal-2027#guia-de-estudo)
+
+Use o último edital como referência provisória. Em três sessões, alterne interpretação de texto e lógica, legislação de trânsito e Física aplicada ao trânsito. Termine cada sessão com questões e registre as normas cuja versão precisa conferir. Ajuste o ciclo ao novo edital quando estiver disponível.
+
+### Como revisar CTB e resoluções do Contran com questões antigas da PRF?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/prf-policial-rodoviario-federal-2027#revisao-por-questoes)
+
+Identifique o assunto da questão e o ano da prova. Localize a regra na versão oficial atualizada e anote mudanças no texto. Se o gabarito depender de uma redação anterior, use o item apenas para treinar o raciocínio.

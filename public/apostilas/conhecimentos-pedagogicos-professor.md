@@ -41,8 +41,20 @@
 Este material transversal foi elaborado para Candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor, reunindo os tópicos recorrentes de Conhecimentos Pedagógicos para Professor cobrados pelas principais bancas organizadoras em concursos de professor e pedagogo. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/conhecimentos-pedagogicos-professor.pdf)
+
 ### Quanto custa esta apostila?
 R$ 19,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 Este material transversal foi elaborado para Candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor, reunindo os tópicos recorrentes de Conhecimentos Pedagógicos para Professor cobrados pelas principais bancas organizadoras em concursos de professor e pedagogo. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar LDB e ECA para concurso de professor com questões comentadas?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/conhecimentos-pedagogicos-professor#guia-de-estudo)
+
+Escolha um caso escolar, como faltas recorrentes. Anote a questão que precisa resolver e consulte os textos atualizados da LDB e do ECA indicados no edital. Compare as alternativas pelo responsável, pela ação e pelo momento de agir.
+
+### Como diferenciar tendências pedagógicas em questões de concurso municipal?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/conhecimentos-pedagogicos-professor#revisao-por-questoes)
+
+Compare o papel do professor, a atividade do aluno e a forma de avaliar em cada abordagem. Depois descreva como duas tendências tratariam a mesma aula e destaque qual pista do enunciado muda a resposta.

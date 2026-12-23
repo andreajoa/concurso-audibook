@@ -51,8 +51,20 @@
 O material é voltado a Profissional da Educação I (PE-I) - Pedagogia, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-pe1-pedagogia-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 33,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Profissional da Educação I (PE-I) - Pedagogia, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar conhecimentos locais para PE-I Pedagogia em Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-pedagogia-2026#guia-de-estudo)
+
+Ao revisar Goiás e Aparecida de Goiânia, faça duas colunas. Registre em uma os fatos estaduais e na outra as referências municipais. Transforme cada anotação em uma pergunta que identifique o território correto.
+
+### Como treinar questões pedagógicas do Instituto Verbena para Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-pedagogia-2026#revisao-por-questoes)
+
+Leia a situação de sala de aula e identifique a aprendizagem em jogo. Antes de olhar as opções, escreva o que o professor observaria e qual intervenção faria. Compare sua proposta com o gabarito comentado.

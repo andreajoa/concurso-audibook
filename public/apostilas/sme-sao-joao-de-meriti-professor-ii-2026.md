@@ -54,6 +54,8 @@
 O material é voltado a Candidatos a Professor II da Prefeitura de São João de Meriti (RJ): 400 vagas na Educação Infantil e nos anos iniciais do Ensino Fundamental, com formação Normal de nível médio, Pedagogia ou Normal Superior. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público da Prefeitura Municipal de São João de Meriti (RJ) — Edital nº 01/2026 (IBAM): Professor II, Educação Infantil e anos iniciais do Ensino Fundamental. Os exercícios consideram o perfil da banca IBAM (Instituto Brasileiro de Administração Municipal). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/sme-sao-joao-de-meriti-professor-ii-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
@@ -74,3 +76,13 @@ O vencimento inicial é de R$ 3.078,38 para 24 horas semanais. O requisito é o 
 
 ### Onde comprar a apostila em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.
+
+### Como estudar a Lei Orgânica de São João de Meriti para Professor II do IBAM?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/sme-sao-joao-de-meriti-professor-ii-2026#guia-de-estudo)
+
+Use o texto oficial indicado no edital e localize as disposições sobre educação. Anote o que cabe ao município e compare com o assunto correspondente na legislação nacional. Em cada questão, identifique qual documento o comando pede.
+
+### Como revisar planejamento e avaliação para Professor II em São João de Meriti, RJ?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/sme-sao-joao-de-meriti-professor-ii-2026#revisao-por-questoes)
+
+Escreva um objetivo de aula, uma atividade e uma evidência de aprendizagem. Se a atividade for leitura, por exemplo, peça ao aluno que justifique uma interpretação com uma passagem do texto.

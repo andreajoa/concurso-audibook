@@ -94,3 +94,13 @@ R$ 110,90 em pagamento único, com PDF de 3.640 páginas, 4.027 questões coment
 
 ### Onde comprar a apostila em PDF?
 Aqui mesmo, no site da Trilha Aprova: o pagamento é único, por Pix ou cartão, e o PDF e o audiobook são liberados na hora, na área individual do comprador, sem frete e para todo o Brasil.
+
+### Como começar Contabilidade Geral para Analista-Tributário da Receita Federal?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027#guia-de-estudo)
+
+Desenhe um balanço simples e registre uma compra de equipamento à vista. Acompanhe a saída de caixa e a entrada do bem. Depois refaça a operação a prazo e identifique o efeito no passivo.
+
+### Como estudar estatística e fluência em dados para Analista-Tributário da FGV?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027#revisao-por-questoes)
+
+Use uma tabela com valores mensais. Calcule média e mediana, identifique um valor extremo e explique como ele altera cada medida. Em seguida, escolha o gráfico que melhor responde à pergunta do exercício.

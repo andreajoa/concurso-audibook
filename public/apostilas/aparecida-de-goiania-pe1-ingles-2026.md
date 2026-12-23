@@ -51,8 +51,20 @@
 O material é voltado a Profissional da Educação I – Inglês, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-pe1-ingles-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Profissional da Educação I – Inglês, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como revisar abordagem comunicativa para PE-I Inglês em Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-ingles-2026#guia-de-estudo)
+
+Planeje uma tarefa em que dois alunos precisem trocar informações para completar um itinerário. Liste o vocabulário de apoio e defina como observar se a mensagem foi compreendida.
+
+### Como trabalhar as quatro habilidades em uma questão de metodologia de Inglês?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-ingles-2026#revisao-por-questoes)
+
+Combine a leitura de um convite com a escuta de uma mensagem. Peça que a turma negocie uma resposta oral e escreva a confirmação. Relacione cada etapa à habilidade que pretende avaliar.

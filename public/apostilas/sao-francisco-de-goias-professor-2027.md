@@ -51,8 +51,20 @@
 O material é voltado a Professor(a) da Prefeitura de São Francisco de Goiás (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de São Francisco de Goiás (GO) - Concurso Público 001/2026. Os exercícios consideram o perfil da banca Versátil. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/sao-francisco-de-goias-professor-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 42,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Professor(a) da Prefeitura de São Francisco de Goiás (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de São Francisco de Goiás (GO) - Concurso Público 001/2026. Os exercícios consideram o perfil da banca Versátil. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como preparar uma aula para a prova didática de Professor em São Francisco de Goiás?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/sao-francisco-de-goias-professor-2027#guia-de-estudo)
+
+Escolha um objetivo, planeje uma atividade que os alunos possam realizar e feche com uma pergunta para observar o aprendizado. Cronometre o ensaio de acordo com as regras da etapa no edital.
+
+### Como estudar desenho geométrico junto com Matemática para Professor?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/sao-francisco-de-goias-professor-2027#revisao-por-questoes)
+
+Faça a construção de uma figura em papel. Anote as medidas conhecidas e explique cada passo em voz alta. Depois altere uma medida e verifique quais propriedades permanecem.

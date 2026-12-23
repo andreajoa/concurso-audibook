@@ -54,6 +54,8 @@
 O material é voltado a Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/cetesb-tecnico-administrativo-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 42,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
@@ -74,3 +76,13 @@ Noções de Direito Administrativo, Administração Geral (teorias, gestão estr
 
 ### Por que a CETESB cobra a Lei 13.303/2016 e não a Lei 14.133/2021?
 Porque a CETESB é uma empresa estatal paulista, e as licitações e os contratos das empresas públicas e sociedades de economia mista seguem o Estatuto das Estatais, a Lei nº 13.303/2016. Por isso o edital pede os arts. 28 a 90: dispensa e inexigibilidade, procedimento licitatório, contratos, garantias, alterações e sanções.
+
+### Como organizar Administração Geral e Pública para Técnico Administrativo da CETESB em São Paulo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cetesb-tecnico-administrativo-2026#guia-de-estudo)
+
+Use uma situação de gestão como exemplo. Separe o planejamento das metas, a distribuição das tarefas e o acompanhamento dos resultados. Depois identifique quais normas e princípios da Administração Pública o enunciado pede para aplicar.
+
+### Como revisar Português da FCC para a CETESB com pouco tempo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cetesb-tecnico-administrativo-2026#revisao-por-questoes)
+
+Escolha um texto e responda a uma questão de inferência e outra de reescrita. Compare as alternativas com o trecho original, observando o alcance das negações e as relações entre as orações.

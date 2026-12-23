@@ -51,8 +51,20 @@
 O material é voltado a Técnico Legislativo e Agente Administrativo (nível médio), Câmara Municipal de Santa Helena de Goiás/GO. A seleção dos assuntos segue o conteúdo programático do edital de Câmara Municipal de Santa Helena de Goiás - Concurso Público 01/2026. Os exercícios consideram o perfil da banca ITAME. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/camara-santa-helena-de-goias-tecnico-legislativo-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 29,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Técnico Legislativo e Agente Administrativo (nível médio), Câmara Municipal de Santa Helena de Goiás/GO. A seleção dos assuntos segue o conteúdo programático do edital de Câmara Municipal de Santa Helena de Goiás - Concurso Público 01/2026. Os exercícios consideram o perfil da banca ITAME. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar redação oficial para Técnico Legislativo da Câmara de Santa Helena de Goiás?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/camara-santa-helena-de-goias-tecnico-legislativo-2027#guia-de-estudo)
+
+Transforme uma solicitação longa em um expediente curto. Indique destinatário, assunto, providência e prazo. Releia para verificar se quem recebe o texto consegue identificar a ação esperada.
+
+### Como revisar protocolo e documentos eletrônicos para Técnico Legislativo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/camara-santa-helena-de-goias-tecnico-legislativo-2027#revisao-por-questoes)
+
+Desenhe o percurso de um documento pela Câmara, do registro inicial até o arquivamento. Para cada etapa, indique qual dado ajuda a localizar o documento e acompanhar a tramitação.

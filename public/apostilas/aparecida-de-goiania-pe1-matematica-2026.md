@@ -51,8 +51,20 @@
 O material é voltado a Profissional da Educação I – Matemática, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-pe1-matematica-2026.pdf)
+
 ### Quanto custa esta apostila?
 R$ 31,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Profissional da Educação I – Matemática, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar proporcionalidade para PE-I Matemática em Aparecida de Goiânia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-matematica-2026#guia-de-estudo)
+
+Resolva um problema de escala com uma tabela e depois por uma expressão algébrica. Explique como mostraria à turma a relação entre as grandezas e em qual passo um aluno poderia se confundir.
+
+### Como revisar geometrias plana, espacial e analítica na mesma atividade?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-matematica-2026#revisao-por-questoes)
+
+Desenhe a base de uma caixa em um plano cartesiano. Calcule a área, acrescente uma altura e encontre o volume. Indique as unidades de medida usadas em cada resultado.

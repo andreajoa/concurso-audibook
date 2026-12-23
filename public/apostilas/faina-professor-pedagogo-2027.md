@@ -50,8 +50,20 @@
 O material é voltado a Professor(a) – Pedagogo da Prefeitura de Faina (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Faina (GO) - Concurso Público 01/2024 (Edital 02/2024 e Complementar 01). Os exercícios consideram o perfil da banca ITAME. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/faina-professor-pedagogo-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 37,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Professor(a) – Pedagogo da Prefeitura de Faina (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Faina (GO) - Concurso Público 01/2024 (Edital 02/2024 e Complementar 01). Os exercícios consideram o perfil da banca ITAME. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como estudar para Professor Pedagogo de Faina, em Goiás, com pouco tempo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/faina-professor-pedagogo-2027#guia-de-estudo)
+
+Faça blocos curtos de Matemática e Português. Em outro bloco, reveze conhecimentos de Faina e informática. Termine cada sessão com uma questão de didática e explique por que descartou uma alternativa.
+
+### Como revisar alfabetização e prática docente para o concurso de Faina?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/faina-professor-pedagogo-2027#revisao-por-questoes)
+
+Parta de uma tentativa de escrita de uma criança. Descreva o que ela já reconhece e escolha uma atividade que permita testar a hipótese seguinte. Use esse raciocínio para comparar intervenções nas alternativas.

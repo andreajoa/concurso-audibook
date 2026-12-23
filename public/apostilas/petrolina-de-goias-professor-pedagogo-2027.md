@@ -51,8 +51,20 @@
 O material é voltado a Professor Pedagogo Nível 1 da Prefeitura de Petrolina de Goiás (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Petrolina de Goiás (GO) - Edital 001/2026. Os exercícios consideram o perfil da banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/petrolina-de-goias-professor-pedagogo-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 50,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Professor Pedagogo Nível 1 da Prefeitura de Petrolina de Goiás (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Petrolina de Goiás (GO) - Edital 001/2026. Os exercícios consideram o perfil da banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como organizar conhecimentos gerais para Professor Pedagogo de Petrolina de Goiás?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/petrolina-de-goias-professor-pedagogo-2027#guia-de-estudo)
+
+Separe referências a Petrolina de Goiás, ao estado e ao Brasil. Ao pesquisar informações locais, use o nome completo do município para evitar confusão com Petrolina, em Pernambuco.
+
+### Como treinar avaliação na Educação Infantil para a prova de Pedagogo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/petrolina-de-goias-professor-pedagogo-2027#revisao-por-questoes)
+
+Escolha uma atividade de brincadeira coletiva. Escreva o que observar na interação das crianças, como registrar a participação e qual atividade poderia dar continuidade ao que foi observado.

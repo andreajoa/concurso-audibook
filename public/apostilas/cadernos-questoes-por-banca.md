@@ -41,8 +41,20 @@
 Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Cadernos de Questões por Banca cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/cadernos-questoes-por-banca.pdf)
+
 ### Quanto custa esta apostila?
 R$ 19,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Cadernos de Questões por Banca cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como usar cadernos de questões por banca para estudar para a Vunesp?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cadernos-questoes-por-banca#guia-de-estudo)
+
+Escolha uma matéria e resolva um bloco sem ver os comentários. Marque as respostas certas dadas por dúvida. Na correção, registre quais palavras do comando eliminaram as demais opções.
+
+### Como comparar provas de duas bancas sem misturar os resultados?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cadernos-questoes-por-banca#revisao-por-questoes)
+
+Selecione o mesmo assunto e igual número de questões por banca. Compare o tempo e a proporção de acertos em cada bloco. Separe erros de leitura dos que exigem voltar à teoria.

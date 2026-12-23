@@ -41,8 +41,20 @@
 Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Kit Base + Plano de Estudos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/kit-base-plano-de-estudos.pdf)
+
 ### Quanto custa esta apostila?
 R$ 49,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Kit Base + Plano de Estudos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Como montar um ciclo de estudos para concursos com uma hora por dia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/kit-base-plano-de-estudos#guia-de-estudo)
+
+Reserve 25 minutos para uma matéria, 25 para outra e 10 para conferir erros. No dia seguinte, retome o próximo bloco do ciclo. Se perder um dia, continue do ponto onde parou.
+
+### Como definir prioridades no plano de estudos antes do edital?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/kit-base-plano-de-estudos#revisao-por-questoes)
+
+Faça um diagnóstico curto por disciplina. Dê mais espaço aos temas em que você erra com frequência e reserve revisões para os acertos inseguros. Recalcule o ciclo quando conhecer o peso das matérias.

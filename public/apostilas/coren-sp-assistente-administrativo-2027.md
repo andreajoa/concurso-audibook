@@ -55,6 +55,8 @@
 O material é voltado a Candidatos ao cargo de Assistente Administrativo do Conselho Regional de Enfermagem de São Paulo, nível médio. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/coren-sp-assistente-administrativo-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 32,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
@@ -75,3 +77,13 @@ Administração Pública e ética (Resoluções Cofen 507/2016 e 768/2024), aten
 
 ### Qual é o requisito para Assistente Administrativo do Coren-SP?
 Diploma ou certificado de conclusão do ensino médio, fornecido por instituição de ensino regularmente autorizada.
+
+### Como revisar atendimento ao público para Assistente Administrativo do Coren-SP pela Quadrix?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-assistente-administrativo-2027#guia-de-estudo)
+
+Pratique com uma solicitação de informação ao conselho. Separe o que deve ser esclarecido, o que precisa ser registrado e o que exige encaminhamento. Compare as alternativas pela clareza e pela acessibilidade da resposta.
+
+### Como treinar informática e pacote Office para Assistente do Coren-SP?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-assistente-administrativo-2027#revisao-por-questoes)
+
+Monte uma planilha de protocolos fictícios com data, setor e situação. Filtre as pendências, ordene os prazos e prepare um comunicado curto no editor de texto. Confira qual versão dos programas consta do edital.
