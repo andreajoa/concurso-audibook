@@ -10,10 +10,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 928143877
-  SRC_SIZE: 30794297
-  RES_ASSET: 928143877
-  RES_SIZE: 30794297
+  SRC_ASSET: 928251328
+  SRC_SIZE: 30794328
+  RES_ASSET: 928251328
+  RES_SIZE: 30794328
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: receita-federal-analista-tributario-2027, PASTA: 'Receita Federal Analista-Tributário 2027', MINPAG: 3100, VIVO: 0, DEVE: 'Receita Federal|Analista-Tributário|Edital nº 1/2026|21/03/2027|60 de conhecimentos básicos|Gabarito comentado — Simulado 2|168-A|225/2026', NAO: 'pré-edital|Pré-edital|PRÉ-EDITAL|edital-base|edital novo|programa provisório|Vigência encerrada|(Vigência)|§ §|Lei no 9|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)|Revogado pela'}
+          - {SLUG: receita-federal-analista-tributario-2027, PASTA: 'Receita Federal Analista-Tributário 2027', MINPAG: 3100, VIVO: 0, DEVE: 'Receita Federal|Analista-Tributário|Edital nº 1/2026|21/03/2027|60 de conhecimentos básicos|Gabarito comentado — Simulado 2|168-A|225/2026', NAO: 'pré-edital|Pré-edital|PRÉ-EDITAL|edital-base|edital novo|programa provisório|Vigência encerrada|(Vigência)|§ §|Lei no 9|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)|Revogado pela|ajustada ao recorte'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -109,15 +109,7 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: receita-federal-analista-tributario-2027, nome: 01-prova-portugues-e-ingles}
-          - {SLUG: receita-federal-analista-tributario-2027, nome: 02-logica-estatistica-e-fluencia-em-dados}
-          - {SLUG: receita-federal-analista-tributario-2027, nome: 03-direito-constitucional-e-administrativo}
-          - {SLUG: receita-federal-analista-tributario-2027, nome: 04-administracao-e-financas-publicas}
           - {SLUG: receita-federal-analista-tributario-2027, nome: 05-contabilidade-geral}
-          - {SLUG: receita-federal-analista-tributario-2027, nome: 06-direito-tributario-e-previdenciario}
-          - {SLUG: receita-federal-analista-tributario-2027, nome: 07-legislacao-tributaria}
-          - {SLUG: receita-federal-analista-tributario-2027, nome: 08-legislacao-aduaneira-e-discursiva}
-          - {SLUG: receita-federal-analista-tributario-2027, nome: resumo}
     env:
       N: ${{ matrix.nome }}
       SLUG: ${{ matrix.SLUG }}

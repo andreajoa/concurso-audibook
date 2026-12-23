@@ -10,10 +10,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 928143885
-  SRC_SIZE: 35642815
-  RES_ASSET: 928143885
-  RES_SIZE: 35642815
+  SRC_ASSET: 928251406
+  SRC_SIZE: 35642846
+  RES_ASSET: 928251406
+  RES_SIZE: 35642846
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: receita-federal-auditor-fiscal-2027, PASTA: 'Receita Federal Auditor-Fiscal 2027', MINPAG: 3400, VIVO: 0, DEVE: 'Receita Federal|Auditor-Fiscal|Edital nº 1/2026|21/03/2027|60 de conhecimentos básicos|Gabarito comentado — Simulado 2|interposição fraudulenta|225/2026', NAO: 'pré-edital|Pré-edital|PRÉ-EDITAL|edital-base|edital novo|programa provisório|Vigência encerrada|(Vigência)|§ §|Lei no 9|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)|Revogado pela'}
+          - {SLUG: receita-federal-auditor-fiscal-2027, PASTA: 'Receita Federal Auditor-Fiscal 2027', MINPAG: 3400, VIVO: 0, DEVE: 'Receita Federal|Auditor-Fiscal|Edital nº 1/2026|21/03/2027|60 de conhecimentos básicos|Gabarito comentado — Simulado 2|interposição fraudulenta|225/2026', NAO: 'pré-edital|Pré-edital|PRÉ-EDITAL|edital-base|edital novo|programa provisório|Vigência encerrada|(Vigência)|§ §|Lei no 9|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)|Revogado pela|ajustada ao recorte'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -109,15 +109,7 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: receita-federal-auditor-fiscal-2027, nome: 01-prova-portugues-e-ingles}
-          - {SLUG: receita-federal-auditor-fiscal-2027, nome: 02-logica-estatistica-e-economia}
-          - {SLUG: receita-federal-auditor-fiscal-2027, nome: 03-direito-constitucional-e-administrativo}
-          - {SLUG: receita-federal-auditor-fiscal-2027, nome: 04-administracao-e-fluencia-em-dados}
           - {SLUG: receita-federal-auditor-fiscal-2027, nome: 05-contabilidade-e-auditoria}
-          - {SLUG: receita-federal-auditor-fiscal-2027, nome: 06-direito-tributario-e-previdenciario}
-          - {SLUG: receita-federal-auditor-fiscal-2027, nome: 07-legislacao-tributaria-e-comercio-internacional}
-          - {SLUG: receita-federal-auditor-fiscal-2027, nome: 08-legislacao-aduaneira-e-discursiva}
-          - {SLUG: receita-federal-auditor-fiscal-2027, nome: resumo}
     env:
       N: ${{ matrix.nome }}
       SLUG: ${{ matrix.SLUG }}
