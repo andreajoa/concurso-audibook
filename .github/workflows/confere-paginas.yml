@@ -1,0 +1,23 @@
+name: Confere páginas de todos os PDFs
+on:
+  push:
+    branches: [claude/confere-paginas]
+jobs:
+  paginas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip -q install boto3 requests pypdf pymupdf
+      - env:
+          R2_ACCOUNT_ID: dbad4dc0550693a69d5956df7344e001
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: apostila
+        run: python scripts/confere-paginas.py ${{ matrix.parte }} 6
