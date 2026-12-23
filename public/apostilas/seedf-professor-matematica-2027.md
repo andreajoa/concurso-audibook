@@ -56,11 +56,28 @@
 O material é voltado a Candidatos com licenciatura em Matemática, ou outra formação aceita no edital, que vão fazer a prova de Professor de Educação Básica – Matemática (cargo 27) da Secretaria de Educação do DF. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 27: Professor de Educação Básica – Matemática. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
+[Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/seedf-professor-matematica-2027.pdf)
+
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
 O material é voltado a Candidatos com licenciatura em Matemática, ou outra formação aceita no edital, que vão fazer a prova de Professor de Educação Básica – Matemática (cargo 27) da Secretaria de Educação do DF. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 27: Professor de Educação Básica – Matemática. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+
+### Onde ver uma amostra grátis em PDF da apostila SEEDF 2027 para Professor de Matemática?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-professor-matematica-2027#apostila-pdf)
+
+Na página de Professor de Educação Básica em Matemática da Trilha Aprova, abra “Experimente antes de comprar” e selecione “Ler a amostra em PDF”. A prévia gratuita é do cargo 27 da SEEDF. A edição completa inclui a Matemática do edital, educação matemática, BNCC e estudo de caso, dois simulados e oito capítulos de audiobook.
+
+### Como treinar os itens de Matemática da Quadrix para a SEEDF 2027?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-professor-matematica-2027#questoes-matematica)
+
+Leia todos os itens ligados à mesma situação antes de calcular, pois uma conta pode responder a vários deles. Depois confira se o item pede raio ou diâmetro, variância ou desvio-padrão. Os módulos 10 a 13 da apostila trazem a teoria e os itens comentados de números, funções, matrizes, geometria, estatística e finanças.
+
+### Como treinar o estudo de caso da SEEDF 2027 para Professor de Matemática?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-professor-matematica-2027#estudo-de-caso)
+
+Use o módulo 15 da apostila. Antes de ler a resposta-modelo, analise o erro da turma, proponha duas intervenções em sala, diga como vai acompanhar os avanços e com quem vai trabalhar na escola. Depois compare a sua resposta com o modelo e com a folha de autocorreção.
 
 ### Quantas vagas há para professor de Matemática no concurso da SEEDF e qual é o salário?
 O edital oferece 283 vagas imediatas para Professor de Educação Básica – Matemática (141 de ampla concorrência, 57 para pessoas com deficiência, 57 para pessoas pretas e pardas e 28 para pessoas hipossuficientes), mais 400 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00.
