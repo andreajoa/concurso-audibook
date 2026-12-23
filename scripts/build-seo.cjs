@@ -451,7 +451,7 @@ const keyFactsHtml = facts => !facts || !facts.length ? '' :
 
 const formatFormula = (text, wrap) => text.replace(/=[A-Z]+[0-9]+\*\$[A-Z]+\$[0-9]+|\$[A-Z]+\$[0-9]+/g, wrap);
 const faqHtml = faq => !faq || !faq.length ? '' :
-  `<section class="faq-block"><h2>Perguntas frequentes</h2>${faq.map((f, i) => `<details class="faq-item"${f.id ? ` id="${esc(f.id)}"` : ""}${i === 0 ? ' open' : ''}><summary><h3>${esc(f.q)}</h3></summary><p>${f.formulas ? formatFormula(esc(f.a), value => '<code>' + value + '</code>') : esc(f.a)}</p></details>`).join('')}</section>`;
+  `<section class="faq-block"><h2>Perguntas frequentes</h2>${faq.map((f, i) => `<details class="faq-item"${f.id ? ` id="${esc(f.id)}"` : ""}${i === 0 || f.id ? ' open' : ''}><summary><h3>${esc(f.q)}</h3></summary><p>${f.formulas ? formatFormula(esc(f.a), value => '<code>' + value + '</code>') : esc(f.a)}</p></details>`).join('')}</section>`;
 
 const crumbsHtml = trail => `<nav class="crumbs" aria-label="Trilha de navegação">${
   trail.map((t, i) => i === trail.length - 1
