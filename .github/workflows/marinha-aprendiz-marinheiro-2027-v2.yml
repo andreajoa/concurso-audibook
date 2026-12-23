@@ -10,10 +10,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 930140185
-  SRC_SIZE: 17451008
-  RES_ASSET: 930140185
-  RES_SIZE: 17451008
+  SRC_ASSET: 930143694
+  SRC_SIZE: 17451004
+  RES_ASSET: 930143694
+  RES_SIZE: 17451004
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -110,14 +110,6 @@ jobs:
       matrix:
         include:
           - {SLUG: marinha-aprendiz-marinheiro-2027, nome: 01-o-concurso-e-lingua-portuguesa}
-          - {SLUG: marinha-aprendiz-marinheiro-2027, nome: 02-aritmetica-conjuntos-e-funcoes}
-          - {SLUG: marinha-aprendiz-marinheiro-2027, nome: 03-contagem-matrizes-e-trigonometria}
-          - {SLUG: marinha-aprendiz-marinheiro-2027, nome: 04-geometria}
-          - {SLUG: marinha-aprendiz-marinheiro-2027, nome: 05-fisica-movimento-forcas-e-energia}
-          - {SLUG: marinha-aprendiz-marinheiro-2027, nome: 06-fisica-calor-optica-ondas-e-eletricidade}
-          - {SLUG: marinha-aprendiz-marinheiro-2027, nome: 07-quimica}
-          - {SLUG: marinha-aprendiz-marinheiro-2027, nome: 08-ingles}
-          - {SLUG: marinha-aprendiz-marinheiro-2027, nome: resumo}
     env:
       N: ${{ matrix.nome }}
       SLUG: ${{ matrix.SLUG }}
