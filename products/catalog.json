@@ -26868,5 +26868,194 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "seedf-professor-matematica-2027": {
+    "slug": "seedf-professor-matematica-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 27: Professor de Educação Básica – Matemática",
+    "examBoard": "Instituto Quadrix",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEDF 2027 Professor de Matemática (Quadrix) + audiobook",
+    "shortName": "SEEDF Professor: Matemática",
+    "edition": "Pós-edital · edição de 23/12/2026 · Edital nº 50/2026 da SEEDF (Instituto Quadrix)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos com licenciatura em Matemática, ou outra formação aceita no edital, que vão fazer a prova de Professor de Educação Básica – Matemática (cargo 27) da Secretaria de Educação do DF",
+    "currency": "brl",
+    "priceCents": 3490,
+    "stripePriceEnv": "STRIPE_PRICE_SEEDF_PROFESSOR_MATEMATICA_2027",
+    "description": "Apostila digital para o concurso da Secretaria de Educação do Distrito Federal (SEEDF), cargo 27: Professor de Educação Básica – Matemática, feita pelo Edital nº 50/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.384 páginas com 2.331 itens Certo ou Errado comentados, entre eles 2 simulados de 120 itens na divisão da prova: 30 de Conhecimentos Básicos, 40 de Conhecimentos Complementares e 50 de Conhecimentos Específicos (cada erro anula um acerto). Básicos: Língua Portuguesa, Distrito Federal e RIDE, Lei Orgânica, LC 840/2011, políticas para as mulheres e Lei Maria da Penha, primeiros socorros, SEI, Lei nº 5.105/2013 e Resolução CEDF nº 2/2023. Complementares: educação especial na perspectiva inclusiva, equidade, diversidade e direitos humanos. Específicos: conjuntos numéricos, números complexos, funções, equações, matrizes, sistemas, sequências, trigonometria, geometria plana, espacial e analítica, estatística, contagem, probabilidade, matemática financeira, história e metodologia do ensino de Matemática, BNCC e Currículo em Movimento, além de legislação educacional e práticas pedagógicas. Inclui guia da redação e do estudo de caso com textos-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.384 páginas, feito pelo Edital nº 50/2026 da SEEDF (Instituto Quadrix)",
+      "2.331 itens Certo ou Errado comentados, no formato da prova",
+      "2 simulados de 120 itens (30 Básicos + 40 Complementares + 50 Específicos)",
+      "Matemática do edital inteira: de números complexos a cônicas, probabilidade e matemática financeira",
+      "Itens de cálculo resolvidos passo a passo no comentário",
+      "Educação matemática: BNCC, Currículo em Movimento, história e metodologia do ensino",
+      "Normas do DF: Lei Orgânica, LC 840/2011, Lei nº 5.105/2013 e Resolução CEDF nº 2/2023",
+      "Educação especial inclusiva, equidade e direitos humanos: os 40 itens Complementares em 2 módulos",
+      "Discursivas: redação e estudo de caso com método e textos-modelo",
+      "Lei seca das normas do edital e audiobook em 8 capítulos + resumo",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seedf-professor-matematica-2027/images/capa.png",
+      "pdfKey": "seedf-professor-matematica-2027/docs/apostila-seedf-professor-matematica-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEDF_Professor_Matematica.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEDF Professor: Matemática (revisão da véspera)",
+        "key": "seedf-professor-matematica-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEDF_Professor_Matematica.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Instituto Quadrix e a Língua Portuguesa",
+          "key": "seedf-professor-matematica-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Distrito Federal, Lei Orgânica e LC 840/2011",
+          "key": "seedf-professor-matematica-2027/audio/pt-br-v1/02-distrito-federal-lei-organica-e-lc-840.mp3",
+          "downloadName": "02-distrito-federal-lei-organica-e-lc-840.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Políticas para as mulheres, primeiros socorros na escola e SEI",
+          "key": "seedf-professor-matematica-2027/audio/pt-br-v1/03-mulheres-primeiros-socorros-e-sei.mp3",
+          "downloadName": "03-mulheres-primeiros-socorros-e-sei.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Carreira do magistério, Resolução CEDF nº 2/2023 e diretrizes",
+          "key": "seedf-professor-matematica-2027/audio/pt-br-v1/04-carreira-cedf-e-diretrizes.mp3",
+          "downloadName": "04-carreira-cedf-e-diretrizes.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Educação especial, equidade e direitos humanos",
+          "key": "seedf-professor-matematica-2027/audio/pt-br-v1/05-educacao-especial-e-equidade.mp3",
+          "downloadName": "05-educacao-especial-e-equidade.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Legislação educacional: CF, LDB, ECA e PNE",
+          "key": "seedf-professor-matematica-2027/audio/pt-br-v1/06-legislacao-educacional.mp3",
+          "downloadName": "06-legislacao-educacional.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Práticas pedagógicas e educação matemática",
+          "key": "seedf-professor-matematica-2027/audio/pt-br-v1/07-praticas-pedagogicas-e-educacao-matematica.mp3",
+          "downloadName": "07-praticas-pedagogicas-e-educacao-matematica.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Matemática e provas discursivas",
+          "key": "seedf-professor-matematica-2027/audio/pt-br-v1/08-matematica-e-discursivas.mp3",
+          "downloadName": "08-matematica-e-discursivas.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-05-16",
+      "confirmed": false,
+      "source": "Instituto Quadrix, Edital nº 50/2026 da SEEDF (cronograma) — inscrições de 26/01 a 08/03/2027; prova objetiva em 16/05/2027 e provas discursivas em 01/08/2027, pela manhã, para Professor de Educação Básica – Matemática",
+      "sourceUrl": "https://quadrix.org.br/informacoes/3081/"
+    },
+    "faqExtra": [
+      {
+        "id": "apostila-pdf",
+        "q": "Onde ver uma amostra grátis em PDF da apostila SEEDF 2027 para Professor de Matemática?",
+        "a": "Na página de Professor de Educação Básica em Matemática da Trilha Aprova, abra “Experimente antes de comprar” e selecione “Ler a amostra em PDF”. A prévia gratuita é do cargo 27 da SEEDF. A edição completa inclui a Matemática do edital, educação matemática, BNCC e estudo de caso, dois simulados e oito capítulos de audiobook."
+      },
+      {
+        "id": "questoes-matematica",
+        "q": "Como treinar os itens de Matemática da Quadrix para a SEEDF 2027?",
+        "a": "Leia todos os itens ligados à mesma situação antes de calcular, pois uma conta pode responder a vários deles. Depois confira se o item pede raio ou diâmetro, variância ou desvio-padrão. Os módulos 10 a 13 da apostila trazem a teoria e os itens comentados de números, funções, matrizes, geometria, estatística e finanças."
+      },
+      {
+        "id": "estudo-de-caso",
+        "q": "Como treinar o estudo de caso da SEEDF 2027 para Professor de Matemática?",
+        "a": "Use o módulo 15 da apostila. Antes de ler a resposta-modelo, analise o erro da turma, proponha duas intervenções em sala, diga como vai acompanhar os avanços e com quem vai trabalhar na escola. Depois compare a sua resposta com o modelo e com a folha de autocorreção."
+      },
+      {
+        "q": "Quantas vagas há para professor de Matemática no concurso da SEEDF e qual é o salário?",
+        "a": "O edital oferece 283 vagas imediatas para Professor de Educação Básica – Matemática (141 de ampla concorrência, 57 para pessoas com deficiência, 57 para pessoas pretas e pardas e 28 para pessoas hipossuficientes), mais 400 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00."
+      },
+      {
+        "q": "Quando é a prova da SEEDF 2027 para Matemática?",
+        "a": "A prova objetiva está prevista para 16/05/2027 e as duas provas discursivas para 01/08/2027, pela manhã, no Distrito Federal. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 190,00."
+      },
+      {
+        "q": "Como é a prova da SEEDF para professor de Matemática?",
+        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. Depois vêm a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um."
+      },
+      {
+        "q": "O que estudar para o concurso da SEEDF Matemática?",
+        "a": "Os Específicos somam 50 itens: Matemática (funções, matrizes, trigonometria, geometria, estatística, probabilidade e finanças), ensino de Matemática, BNCC, Currículo em Movimento e legislação educacional. Nos Complementares, educação especial, equidade e direitos humanos somam 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI e as normas da carreira."
+      },
+      {
+        "q": "Quem pode fazer a prova de Matemática da SEEDF?",
+        "a": "Pelo item 2.1.27 do edital, vale a licenciatura em Matemática e também licenciaturas em Física, Ciências, Ciências Naturais ou Química com habilitação em Matemática. O edital aceita ainda bacharelado em Matemática com formação pedagógica e, com as condições que ele descreve, bacharelado em Engenharia. Confira o item completo antes de se inscrever."
+      },
+      {
+        "q": "A apostila da SEEDF traz provas anteriores da Quadrix?",
+        "a": "A teoria comenta itens reais das provas de Matemática da SEEDF de 2022 e de 2025, feitas pelo Instituto Quadrix. Os de 2022 seguem o gabarito definitivo e os de 2025, o gabarito preliminar. Além deles, há 2.331 itens Certo ou Errado comentados, contando os 2 simulados de 120 itens."
+      },
+      {
+        "q": "Como recebo a apostila da SEEDF depois de pagar?",
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+      }
+    ],
+    "seoTitle": "Apostila SEEDF 2027 Professor de Matemática em PDF | Quadrix",
+    "seoDescription": "Apostila SEEDF Matemática (Quadrix, prova 16/05/2027): 2.331 itens Certo ou Errado, 2 simulados, funções, geometria, probabilidade, BNCC e audiobook.",
+    "storefront": {
+      "badge": "SEEDF 2027 • PROFESSOR: MATEMÁTICA • QUADRIX",
+      "cover3d": "/assets/capa-seedf-professor-matematica-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEDF: 283 vagas imediatas para professor de Matemática. Prova prevista para 16/05/2027 e 2.331 itens Certo ou Errado comentados",
+      "shortTag": "SEEDF · Matemática",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "Básicos, Complementares e Específicos, com 2.091 itens comentados"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 itens com gabarito comentado"
+        },
+        {
+          "titulo": "Lei Seca e Discursivas",
+          "detalhe": "Normas do edital no recorte da prova, redação e estudo de caso"
+        }
+      ],
+      "subheadline": "Professor de Educação Básica – Matemática · R$ 6.749,10 · Banca Instituto Quadrix · Prova em 16/05/2027",
+      "comboCovers": [
+        "/assets/capa-seedf-professor-matematica-2027-simulados-3d.webp",
+        "/assets/capa-seedf-professor-matematica-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Distrito Federal",
+        "cargo": "27 — Professor de Educação Básica: Matemática",
+        "salario": "R$ 6.749,10 + gratificações e vale-alimentação de R$ 640,00 (40 h semanais)",
+        "vagas": "283 imediatas + 400 de cadastro de reserva",
+        "taxa": "R$ 190,00",
+        "inscricoes": "26/01 a 08/03/2027",
+        "requisito": "Licenciatura em Matemática ou outra formação aceita no item 2.1.27 do edital",
+        "url": "https://quadrix.org.br/informacoes/3081/",
+        "paginas": 1384,
+        "questoes": 2331
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }
