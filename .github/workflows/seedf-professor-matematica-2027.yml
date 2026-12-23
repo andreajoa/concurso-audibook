@@ -1,19 +1,19 @@
-name: SEEDF Analista Monitor Gestão Educacional 2027 - portoes, PDF e audiobook Faber na nuvem
+name: SEEDF Professor Matemática 2027 - portoes, PDF e audiobook Faber na nuvem
 on:
   push:
-    branches: [claude/seedf-monitor-nuvem]
-    paths: ['.github/workflows/seedf-monitor-gestao-educacional-2027.yml']
+    branches: [claude/seedf-matematica-nuvem]
+    paths: ['.github/workflows/seedf-professor-matematica-2027.yml']
 permissions:
   contents: write
 concurrency:
-  group: seedf-monitor-gestao-educacional-2027
+  group: seedf-professor-matematica-2027
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 927621507
-  SRC_SIZE: 20088661
-  RES_ASSET: 927621507
-  RES_SIZE: 20088661
+  SRC_ASSET: 927793538
+  SRC_SIZE: 20944699
+  RES_ASSET: 927793538
+  RES_SIZE: 20944699
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: seedf-monitor-gestao-educacional-2027, PASTA: 'SEEDF Analista Monitor Gestão Educacional 2027', MINPAG: 650, VIVO: 0, DEVE: 'SEEDF|Monitor em|Gabarito comentado — Simulado 2|Lei nº 9.394|Lei nº 8.069|Lei nº 14.344|Lei nº 7.853|cargo 74', NAO: 'CONFEF|Coren|Cofen|Museólogo|Professor de Educação Básica – Pedagogia|Vigência encerrada|(Vigência)|§ § 1|Lei no 9|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)|Revogado pela'}
+          - {SLUG: seedf-professor-matematica-2027, PASTA: 'SEEDF Professor Matemática 2027', MINPAG: 900, VIVO: 0, DEVE: 'SEEDF|Matemática|Gabarito comentado — Simulado 2|Lei nº 9.394|Lei nº 8.069|cargo 27|De Moivre', NAO: 'CONFEF|Coren|Cofen|Museólogo|Professor de Educação Básica – Pedagogia|Professor: Pedagogia|cargo 68|Monitor em Gestão Educacional 2027|Vigência encerrada|(Vigência)|§ §|Lei no 9|Redação pela Lei|Incluído pela|Redação dada|Suprimido pelo|(VETADO)|Revogado pela'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -47,7 +47,7 @@ jobs:
       - name: Alternativas (a correta não pode ser sempre a mais longa)
         run: cd w && python -u _Operação/conferir_alternativas.py "$PASTA" --detalhe
       - name: Lei seca contra o texto oficial
-        run: cd w && python -u _Operação/conferir_lei_seca.py "$PASTA" | tee ls.txt && ! grep -q "sem lei seca" ls.txt
+        run: set -o pipefail; cd w && python -u _Operação/ordinal_colado.py "$PASTA" && python -u _Operação/conferir_lei_seca.py "$PASTA" | tee ls.txt && ! grep -q "sem lei seca" ls.txt
       - name: Leitura do roteiro do audiobook
         run: cd w && python -u _Operação/auditar_leitura.py "$PASTA" && python -u _Operação/rotulo_colado.py "$PASTA"
       - name: Montar PDF (Chrome headless)
@@ -109,15 +109,15 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: seedf-monitor-gestao-educacional-2027, nome: 01-a-prova-e-o-portugues}
-          - {SLUG: seedf-monitor-gestao-educacional-2027, nome: 02-distrito-federal-lei-organica-e-lc-840}
-          - {SLUG: seedf-monitor-gestao-educacional-2027, nome: 03-mulheres-primeiros-socorros-e-sei}
-          - {SLUG: seedf-monitor-gestao-educacional-2027, nome: 04-carreira-lai-lgpd-e-etica}
-          - {SLUG: seedf-monitor-gestao-educacional-2027, nome: 05-direito-administrativo-e-administracao-publica}
-          - {SLUG: seedf-monitor-gestao-educacional-2027, nome: 06-constituicao-ldb-e-resolucao-cedf}
-          - {SLUG: seedf-monitor-gestao-educacional-2027, nome: 07-rotina-cuidados-e-seguranca}
-          - {SLUG: seedf-monitor-gestao-educacional-2027, nome: 08-educacao-especial-acessibilidade-e-protecao}
-          - {SLUG: seedf-monitor-gestao-educacional-2027, nome: resumo}
+          - {SLUG: seedf-professor-matematica-2027, nome: 01-a-prova-e-o-portugues}
+          - {SLUG: seedf-professor-matematica-2027, nome: 02-distrito-federal-lei-organica-e-lc-840}
+          - {SLUG: seedf-professor-matematica-2027, nome: 03-mulheres-primeiros-socorros-e-sei}
+          - {SLUG: seedf-professor-matematica-2027, nome: 04-carreira-cedf-e-diretrizes}
+          - {SLUG: seedf-professor-matematica-2027, nome: 05-educacao-especial-e-equidade}
+          - {SLUG: seedf-professor-matematica-2027, nome: 06-legislacao-educacional}
+          - {SLUG: seedf-professor-matematica-2027, nome: 07-praticas-pedagogicas-e-educacao-matematica}
+          - {SLUG: seedf-professor-matematica-2027, nome: 08-matematica-e-discursivas}
+          - {SLUG: seedf-professor-matematica-2027, nome: resumo}
     env:
       N: ${{ matrix.nome }}
       SLUG: ${{ matrix.SLUG }}
