@@ -131,7 +131,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['cofen', 'analista de sistemas', 'gabarito', 'simulado', 'bpmn'],
     },
     'cofen-contador-2027': {
-        'pages': 1533,
+        'pages': 1534,
         'topics': ['cofen', 'contador', 'gabarito', 'simulado', 'lei nº 4.320/1964'],
     },
     'cofen-arquivista-2027': {
@@ -177,6 +177,10 @@ PRODUCT_EXPECTATIONS = {
     'coren-sp-contador-2027': {
         'pages': 1052,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'mcasp', '1.234/2012'],
+    },
+    'coren-sp-auditor-2027': {
+        'pages': 1073,
+        'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'raint', '8.443/1992'],
     },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 826,
@@ -476,7 +480,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['informática', 'excel', 'gabarito', 'simulado'],
     },
     'seplan-ma-analista-financas-controle-2027': {
-        'pages': 2182,
+        'pages': 2183,
         'topics': ['seplan-ma', 'auditoria', 'gabarito', 'simulado', 'controle interno', 'redação'],
     },
     'seplan-ma-analista-planejamento-orcamento-2027': {
@@ -492,7 +496,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['stc-ma', 'auditoria', 'gabarito', 'simulado', 'responsabilidade fiscal', 'estudo de caso'],
     },
     'sead-ma-tecnico-em-contabilidade-2027': {
-        'pages': 1449,
+        'pages': 1450,
         'topics': ['sead-ma', 'contabilidade', 'gabarito', 'simulado', 'nbc tsp', 'orçamento'],
     },
     'sead-ma-assistente-de-administracao-2027': {

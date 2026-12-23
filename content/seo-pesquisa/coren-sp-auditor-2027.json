@@ -1,0 +1,61 @@
+{
+  "slug": "coren-sp-auditor-2027",
+  "data": "2026-12-23",
+  "consultaPrincipal": "apostila coren sp auditor",
+  "concorrentes": [
+    {
+      "url": "https://dominaconcursos.com.br/produto/apostila-auditor-coren-sp-2027/",
+      "titulo": "Domina Concursos: Apostila Auditor COREN SP 2027",
+      "cobre": [
+        "digital R$ 64,99"
+      ]
+    },
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/coren-sp-analista-suporte-gestao-pdf",
+      "titulo": "Apostilas Opção: Coren-SP só em outros cargos (sem Auditor em 23/12/2026)",
+      "cobre": [
+        "digital R$ 42,97 em outro cargo"
+      ]
+    }
+  ],
+  "precoRegra": "menor apostila PDF de Auditor do Coren-SP nos concorrentes em 23/12/2026: Domina Concursos, R$ 64,99; menos R$ 2,00 = R$ 62,99, arredondado para baixo até ,90: R$ 62,90",
+  "caudaLonga": [
+    {
+      "consulta": "concurso coren sp 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso coren sp 2026 inscrição",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso coren sp 2026 quadrix",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso coren sp 2026 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila auditoria governamental pdf",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Auditor do Coren-SP?",
+      "resposta": "R$ 8.440,59 de salário-base, mais vale-alimentação de R$ 756,38 por mês e vale-refeição de R$ 69,27 por dia trabalhado, pela CLT, em São Paulo, 40 horas.",
+      "fonte": "Edital nº 01/2026 do Coren-SP (Instituto Quadrix)"
+    },
+    {
+      "pergunta": "O concurso do Coren-SP tem vaga imediata para Auditor?",
+      "resposta": "Sim, 1 vaga imediata. As outras 5 são de cadastro de reserva: 2 de ampla concorrência, 1 para pessoas com deficiência e 2 para pessoas negras.",
+      "fonte": "Edital nº 01/2026 do Coren-SP"
+    },
+    {
+      "pergunta": "Qual é a diferença entre PAINT e RAINT?",
+      "resposta": "O PAINT é o plano anual com as auditorias que serão feitas. O RAINT é o relatório anual que mostra o que foi executado, os resultados e os fatos que afetaram o plano.",
+      "fonte": "Instrução Normativa SFC/CGU nº 5/2021"
+    }
+  ]
+}
