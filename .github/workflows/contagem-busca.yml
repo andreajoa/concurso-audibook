@@ -1,0 +1,26 @@
+name: Gerar e validar páginas de Contagem
+on:
+  push:
+    branches: ['codex/contagem-301-busca-2212']
+permissions:
+  contents: write
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    env:
+      SITE_UPDATED: '2026-12-22'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund --ignore-scripts
+      - run: node scripts/build-seo.cjs && npm run verify && npm run verify:seo
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/contagem-busca.yml
+          git add public/apostilas/prefeitura-contagem-assistente-administrativo-2027.{html,md} public/llms-full.txt public/llms.txt
+          git diff --stat | tail -10
+          git diff --cached --stat
+          git commit -m "Atualiza página, espelho e índices de leitura de Contagem"
+          git push origin HEAD:codex/contagem-301-busca-2212

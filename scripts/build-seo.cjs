@@ -451,7 +451,7 @@ const keyFactsHtml = facts => !facts || !facts.length ? '' :
 
 const formatFormula = (text, wrap) => text.replace(/=[A-Z]+[0-9]+\*\$[A-Z]+\$[0-9]+|\$[A-Z]+\$[0-9]+/g, wrap);
 const faqHtml = faq => !faq || !faq.length ? '' :
-  `<section class="faq-block"><h2>Perguntas frequentes</h2>${faq.map((f, i) => `<details class="faq-item"${i === 0 ? ' open' : ''}><summary><h3>${esc(f.q)}</h3></summary><p>${f.formulas ? formatFormula(esc(f.a), value => '<code>' + value + '</code>') : esc(f.a)}</p></details>`).join('')}</section>`;
+  `<section class="faq-block"><h2>Perguntas frequentes</h2>${faq.map((f, i) => `<details class="faq-item"${f.id ? ` id="${esc(f.id)}"` : ""}${i === 0 ? ' open' : ''}><summary><h3>${esc(f.q)}</h3></summary><p>${f.formulas ? formatFormula(esc(f.a), value => '<code>' + value + '</code>') : esc(f.a)}</p></details>`).join('')}</section>`;
 
 const crumbsHtml = trail => `<nav class="crumbs" aria-label="Trilha de navegação">${
   trail.map((t, i) => i === trail.length - 1
@@ -685,7 +685,9 @@ function renderPage(opts) {
   fs.writeFileSync('public' + path + '.html', semOfuscarEmail(html));
 
   if (!noindex) addUrl(path, { lastmod: updated, priority, images });
-  corpus.push({ path, title: metaTitle || title, description, updated, text: plain(lead + ' ' + body + ' ' + faq.map(f => f.q + ' ' + f.a).join(' ')) });
+  corpus.push({ path, title: metaTitle || title, description, updated, text: faq.some(f => f.id)
+    ? plain(lead + ' ' + body) + faq.map(f => `\n\n### ${plain(f.q)}\n${plain(f.a)}\nFonte: ${url}${f.id ? '#' + f.id : ''}`).join('')
+    : plain(lead + ' ' + body + ' ' + faq.map(f => f.q + ' ' + f.a).join(' ')) });
 }
 
 /* ------------------------------------------------------------------ *
@@ -910,6 +912,11 @@ for (const p of products) {
     (p.exam && p.exam.suspended ? `<div class="combo-countdown combo-suspenso" role="note"><strong>${esc(p.exam.suspendedTitle || 'Concurso suspenso')}</strong> · ${esc(p.exam.suspendedNote || 'Inscrições e provas aguardam nova data.')}</div>`
       : examIso ? `<div class="combo-countdown" data-exam="${esc(examIso)}"><strong>Prova prevista para ${esc(examBr)}</strong> <span class="combo-days"></span> · comece hoje e chegue revisado.</div>` : '');
 
+  const topics = faq.filter(f => f.id);
+  const topicLinks = topics.length
+    ? '<nav class="combo-section" aria-label="Guia de estudo"><h2>Guia de estudo</h2><ul>' +
+      topics.map(f => `<li><a href="#${esc(f.id)}">${esc(f.q)}</a></li>`).join('') + '</ul></nav>'
+    : '';
   const body =
     fichaHtml(p, 'Ficha do concurso: ' + ((p.storefront.concurso || {}).cargo || p.shortName), keyFacts) +
     `<section class="combo-section"><h2>${p.kind === 'curso' ? 'Curso, modelos e correção Trilha Aprova + audiobook incluso' : '3 cadernos em 1 PDF + audiobook incluso'}</h2>` +
@@ -928,6 +935,7 @@ for (const p of products) {
     pratica +
     `<section class="combo-section"><h2>Conteúdo da apostila</h2><ul class="combo-list">${p.proofPoints.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
     `<p class="combo-desc">${esc(p.description)}</p></section>` +
+    topicLinks +
     `<section class="combo-section"><h2>O que revisar no audiobook em ${nCap} capítulos</h2><ol class="chapter-list">${p.assets.chapters.map(c => `<li><strong>${esc(c.title)}</strong>${c.subtitle ? `<p>${esc(c.subtitle)}</p>` : ''}</li>`).join('')}</ol></section>` +
     `<section class="combo-section"><h2>Este material serve para o meu concurso?</h2><p>${esc(fit)} Confira o conteúdo programático e as retificações no site oficial antes de comprar.</p></section>` +
     `<section class="combo-pack"><p class="combo-perks combo-perks-dark"><span>${PERK}</span><span>+ Audiobook incluso</span></p><h2>O pacote completo</h2><ul class="combo-list">` +
@@ -993,7 +1001,8 @@ for (const p of products) {
     `${fit} Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.`,
     '',
     '## Perguntas frequentes',
-    ...faq.flatMap(f => [`### ${f.q}`, f.formulas ? formatFormula(f.a, value => '`' + value + '`') : f.a, ''])
+    ...(topics.length && hasSample ? [`[Amostra grátis em PDF](${ORIGIN}${sampleBase}.pdf)`, ''] : []),
+    ...faq.flatMap(f => [`### ${f.q}`, ...(f.id ? [`[Fonte na página da apostila](${url}#${f.id})`, ''] : []), f.formulas ? formatFormula(f.a, value => '`' + value + '`') : f.a, ''])
   ].join('\n'));
 
   renderPage({
