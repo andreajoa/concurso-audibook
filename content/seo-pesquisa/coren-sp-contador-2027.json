@@ -1,0 +1,61 @@
+{
+  "slug": "coren-sp-contador-2027",
+  "data": "2026-12-23",
+  "consultaPrincipal": "apostila coren sp contador",
+  "concorrentes": [
+    {
+      "url": "https://dominaconcursos.com.br/?s=coren+sp&post_type=product",
+      "titulo": "Domina Concursos: Apostila Contador COREN SP 2027",
+      "cobre": [
+        "digital R$ 44,99"
+      ]
+    },
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/coren-sp-analista-suporte-gestao-pdf",
+      "titulo": "Apostilas Opção: Coren-SP só para Analista Suporte à Gestão (sem Contador em 23/12/2026)",
+      "cobre": [
+        "digital R$ 42,97 em outro cargo"
+      ]
+    }
+  ],
+  "precoRegra": "menor apostila PDF de Contador do Coren-SP nos concorrentes em 23/12/2026: Domina Concursos, R$ 44,99; menos R$ 2,00 = R$ 42,99, arredondado para baixo até ,90: R$ 42,90",
+  "caudaLonga": [
+    {
+      "consulta": "concurso coren sp 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso coren sp 2026 inscrição",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso coren sp 2026 quadrix",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso coren sp 2026 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "coren sp concurso quadrix",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Quanto ganha um Contador do Coren-SP?",
+      "resposta": "R$ 8.440,59 de salário-base, mais vale-alimentação de R$ 756,38 por mês e vale-refeição de R$ 69,27 por dia trabalhado, pela CLT, em São Paulo, 40 horas.",
+      "fonte": "Edital nº 01/2026 do Coren-SP (Instituto Quadrix)"
+    },
+    {
+      "pergunta": "O concurso do Coren-SP tem vaga imediata para Contador?",
+      "resposta": "Não. As 6 vagas de Contador são de cadastro de reserva: 3 de ampla concorrência, 1 para pessoas com deficiência e 2 para pessoas negras.",
+      "fonte": "Edital nº 01/2026 do Coren-SP"
+    },
+    {
+      "pergunta": "Como fica a retenção na fonte feita por autarquia federal em 2027?",
+      "resposta": "A partir de 1º/01/2027, a retenção do art. 64 da Lei 9.430/1996 abrange só IR e CSLL, porque a Cofins e o PIS/Pasep são extintos.",
+      "fonte": "Lei Complementar nº 214/2025, arts. 542 e 544, III, com a redação da Lei Complementar nº 227/2026"
+    }
+  ]
+}

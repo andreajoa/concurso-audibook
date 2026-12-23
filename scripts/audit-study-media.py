@@ -174,6 +174,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 4192,
         'topics': ['dpdf', 'defensoria', 'gabarito', 'simulado', 'lodf'],
     },
+    'coren-sp-contador-2027': {
+        'pages': 1052,
+        'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'mcasp', '1.234/2012'],
+    },
     'coren-sp-analista-suporte-gestao-2027': {
         'pages': 826,
         'topics': ['coren-sp', 'cofen', 'gabarito', 'simulado', 'lei 14.133'],
