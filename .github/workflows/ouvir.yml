@@ -14,10 +14,10 @@ jobs:
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && python -m pip install -q faster-whisper "av==14.4.0" boto3
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && python -m pip install -q faster-whisper numpy boto3
       - run: |
           python - <<'PY'
-          import boto3, os, subprocess
+          import boto3, os, subprocess, wave, numpy as np
           from faster_whisper import WhisperModel
           s=os.environ['S']; s3=boto3.client('s3',endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'],aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'],region_name='auto')
           m=WhisperModel('small',compute_type='int8')
@@ -27,5 +27,5 @@ jobs:
               print('FAIXA',k.split('/')[-1],round(d/60,1),'min',flush=True)
               for ini in (0,d*0.55,d-45):
                   subprocess.run(['ffmpeg','-y','-v','error','-ss',str(ini),'-t','75','-i','a.mp3','-ar','16000','-ac','1','x.wav'],check=True)
-                  print('  T',round(ini),' '.join(x.text.strip() for x in m.transcribe('x.wav',language='pt')[0]),flush=True)
+                  print('  T',round(ini),' '.join(x.text.strip() for x in m.transcribe(np.frombuffer(wave.open('x.wav').readframes(10**9),dtype=np.int16).astype('float32')/32768,language='pt')[0]),flush=True)
           PY
