@@ -1,4 +1,4 @@
-name: Ouvir amostras do audiobook SEEDF Apoio (transcrição)
+name: Teste da voz (r depois de consoante)
 on:
   push:
     branches: [claude/seedf-ouvir]
@@ -10,22 +10,34 @@ jobs:
     env:
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-      S: seedf-analista-apoio-administrativo-2027
     steps:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && python -m pip install -q faster-whisper numpy boto3
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && python -m pip install -q faster-whisper numpy boto3 piper-tts==1.4.2
       - run: |
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL -o v.onnx $B/pt_BR-faber-medium.onnx && curl -fsSL -o v.onnx.json $B/pt_BR-faber-medium.onnx.json
           python - <<'PY'
-          import boto3, os, subprocess, wave, numpy as np
+          import boto3, os, subprocess, wave, json, numpy as np
           from faster_whisper import WhisperModel
-          s=os.environ['S']; s3=boto3.client('s3',endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'],aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'],region_name='auto')
-          m=WhisperModel('small',compute_type='int8')
-          ks=sorted(o['Key'] for o in s3.list_objects_v2(Bucket='apostila',Prefix=s+'/audio/')['Contents']); print(len(ks),'faixas')
-          for k in ks:
-              s3.download_file('apostila',k,'a.mp3'); d=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','a.mp3']))
-              print('FAIXA',k.split('/')[-1],round(d/60,1),'min',flush=True)
-              for ini in (0,d*0.55,d-45):
-                  subprocess.run(['ffmpeg','-y','-v','error','-ss',str(ini),'-t','75','-i','a.mp3','-ar','16000','-ac','1','x.wav'],check=True)
-                  print('  T',round(ini),' '.join(x.text.strip() for x in m.transcribe(np.frombuffer(wave.open('x.wav').readframes(10**9),dtype=np.int16).astype('float32')/32768,language='pt')[0]),flush=True)
+          from piper import PiperVoice
+          F='Trilha Aprova. A prova do Instituto Quadrix tem três etapas. O trabalho do professor exige critério, prática e respeito ao próximo. O livro grande está sobre a mesa branca, perto da porta. Primeiro, abra o processo administrativo e registre o prazo de trinta dias.'
+          v=PiperVoice.load('v.onnx'); c=json.load(open('v.onnx.json')); m=c['phoneme_id_map']
+          for s in v.phonemize(F): print('FONEMAS',''.join(s)); print('FALTAM',sorted({x for x in s if x not in m}))
+          print('ESPEAK',c.get('espeak'),c.get('piper_version'))
+          with wave.open('t.wav','wb') as w: v.synthesize_wav(F,w)
+          subprocess.run(['ffmpeg','-y','-v','error','-i','t.wav','-b:a','64k','teste.mp3'],check=True)
+          s3=boto3.client('s3',endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'],aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'],region_name='auto')
+          K=[('teste.mp3','teste.mp3')]
+          for s in ('seedf-analista-apoio-administrativo-2027','confef-assistente-administrativo-2027','inss-tecnico-do-seguro-social-2026','prf-policial-rodoviario-federal-2027','camara-dos-deputados-analista-legislativo-museologo-2027'):
+              o=sorted(s3.list_objects_v2(Bucket='apostila',Prefix=s+'/audio/pt-br-v1/01')['Contents'],key=lambda o:o['Key'])[0]
+              f=s[:12]+'.mp3'; s3.download_file('apostila',o['Key'],f); K.append((f,s+' '+str(o['LastModified'])[:10]))
+          for nome in ('small','large-v3'):
+              w=WhisperModel(nome,compute_type='int8')
+              for f,r in K:
+                  subprocess.run(['ffmpeg','-y','-v','error','-t','40','-i',f,'-ar','16000','-ac','1','x.wav'],check=True)
+                  a=np.frombuffer(wave.open('x.wav').readframes(10**9),dtype=np.int16).astype('float32')/32768
+                  print('OUVI',nome,'|',r,'|',' '.join(x.text.strip() for x in w.transcribe(a,language='pt')[0]),flush=True)
           PY
+      - uses: actions/upload-artifact@v4
+        with: { name: teste, path: teste.mp3 }
