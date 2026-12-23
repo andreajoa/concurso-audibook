@@ -162,7 +162,7 @@ SPEC = {
    simulados=['2 simulados de 40 questões com gabarito comentado', 'múltipla escolha e itens de Certo ou Errado', '1.949 questões em 11 módulos de treino'],
    terceiro=('SEGURANÇA DIGITAL', ['vírus, worm, trojan, ransomware e golpes de phishing', 'backup completo, incremental e diferencial', 'criptografia, assinatura e certificado digital'])),
  'direito-constitucional-administrativo-concursos': dict(sim_t1='SIMULADOS', sigla='DIREITO', cobre='PARA TODOS OS CONCURSOS • NÍVEIS MÉDIO E SUPERIOR', ed='LEI VIGENTE • LEI 14.133 • LEI 14.230', lomb=['DIREITO', 'CONSTITUCIONAL', 'E ADMINISTRATIVO'],
-   completa=('DIREITO CONST.', 'E ADMINISTRATIVO', ['807 páginas • 1.759 questões comentadas • todas as bancas', 'princípios • art. 5º • organização do Estado • art. 37 • Poderes', 'atos administrativos • 9.784 • 14.133 • 8.112 • improbidade • LAI']),
+   completa=('DIREITO CONST.', 'E ADMINISTRATIVO', ['808 páginas • 1.759 questões comentadas • todas as bancas', 'princípios • art. 5º • organização do Estado • art. 37 • Poderes', 'atos administrativos • 9.784 • 14.133 • 8.112 • improbidade • LAI']),
    simulados=['2 simulados de 40 questões com gabarito comentado', 'múltipla escolha e itens de Certo ou Errado', '1.759 questões em 11 módulos de treino'],
    terceiro=('LETRA DA LEI', ['texto oficial e vigente: Constituição e leis federais', 'complete a lacuna • redação correta do artigo', 'gabarito com o dispositivo literal'])),
  'cadernos-questoes-por-banca': dict(sim_t1='SIMULADOS', sigla='CADERNOS', cobre='VUNESP • FGV • FCC • CEBRASPE', ed='4 BANCAS • QUESTÕES COMENTADAS', lomb=['CADERNOS', 'POR BANCA', 'VUNESP • FGV'],

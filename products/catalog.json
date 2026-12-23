@@ -1172,9 +1172,9 @@
     "currency": "brl",
     "priceCents": 5390,
     "stripePriceEnv": "STRIPE_PRICE_SEPLAN_MA_ANALISTA_FINANCAS_CONTROLE_2027",
-    "description": "Apostila digital para Analista de Planejamento e Finanças Públicas – Finanças e Controle (cargo 30) da Secretaria de Estado do Planejamento e Orçamento (SEPLAN) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas). PDF de 2.166 páginas com 2.662 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Auditoria Governamental (NBC TA, IPPF do IIA, três linhas, IA-CM, planejamento baseado em riscos, evidências, achados, relatório e monitoramento, Referencial Técnico da Portaria SCGE nº 39/2020); Controle Interno (CF, arts. 70 e 74, controladoria, COSO I e COSO ERM, transparência e accountability); Administração Financeira e Orçamentária; Finanças Públicas (funções do Estado, tributação, federalismo fiscal, resultados fiscais, LRF e crimes contra as finanças públicas); Contabilidade Geral (Lei nº 6.404/1976, demonstrações e análise); Contabilidade Aplicada ao Setor Público (NBC TSP, MCASP, PCASP e DCASP); Direito Administrativo (atos, poderes, organização, agentes, improbidade e Lei nº 14.133/2021); e Avaliação de Políticas Públicas. Traz o método da Redação da FCC com redações-modelo, o caderno de lei seca (CF arts. 165 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Planejamento e Finanças Públicas – Finanças e Controle (cargo 30) da Secretaria de Estado do Planejamento e Orçamento (SEPLAN) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas). PDF de 2.182 páginas com 2.662 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Auditoria Governamental (NBC TA, IPPF do IIA, três linhas, IA-CM, planejamento baseado em riscos, evidências, achados, relatório e monitoramento, Referencial Técnico da Portaria SCGE nº 39/2020); Controle Interno (CF, arts. 70 e 74, controladoria, COSO I e COSO ERM, transparência e accountability); Administração Financeira e Orçamentária; Finanças Públicas (funções do Estado, tributação, federalismo fiscal, resultados fiscais, LRF e crimes contra as finanças públicas); Contabilidade Geral (Lei nº 6.404/1976, demonstrações e análise); Contabilidade Aplicada ao Setor Público (NBC TSP, MCASP, PCASP e DCASP); Direito Administrativo (atos, poderes, organização, agentes, improbidade e Lei nº 14.133/2021); e Avaliação de Políticas Públicas. Traz o método da Redação da FCC com redações-modelo, o caderno de lei seca (CF arts. 165 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 2.166 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 30",
+      "PDF único com 2.182 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 30",
       "2.662 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "Auditoria governamental: NBC TA, IPPF, três linhas e Referencial Técnico SCGE nº 39/2020",
@@ -1257,7 +1257,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Analista de Finanças e Controle da SEPLAN-MA?",
-        "a": "R$ 53,90 em pagamento único, com PDF de 2.166 páginas, 2.662 questões comentadas, 2 simulados de 50 questões, método da Redação, lei seca (CF arts. 165 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão) e audiobook em 8 capítulos + resumo."
+        "a": "R$ 53,90 em pagamento único, com PDF de 2.182 páginas, 2.662 questões comentadas, 2 simulados de 50 questões, método da Redação, lei seca (CF arts. 165 a 169, LRF, Lei nº 4.320/1964 e Constituição do Maranhão) e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Analista de Finanças e Controle da SEPLAN-MA?",
@@ -1287,7 +1287,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "2.166 páginas: Gerais + todos os Específicos + Redação"
+          "detalhe": "2.182 páginas: Gerais + todos os Específicos + Redação"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -1312,7 +1312,7 @@
         "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Graduação em Administração, Contabilidade, Direito ou Economia e pós-graduação em Orçamento Público e Finanças Públicas ou equivalente",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 2166,
+        "paginas": 2182,
         "questoes": 2662
       },
       "area": "administrativo"
@@ -1671,9 +1671,9 @@
     "currency": "brl",
     "priceCents": 4290,
     "stripePriceEnv": "STRIPE_PRICE_STC_MA_AUDITOR_AREA_GERAL_2027",
-    "description": "Apostila digital para Auditor – Área Geral (cargo 31) da Secretaria de Estado de Transparência e Controle (STC) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.309 páginas com 2.549 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 80 questões na distribuição do edital: 30 de Conhecimentos Gerais (peso 1) e 50 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico com estatística, Geografia e História do Maranhão e Noções de Informática com LGPD. Conhecimentos Específicos: Auditoria (tipos, NBASP e ISSAI, Normas Globais do IIA, independência e ceticismo, planejamento, materialidade, amostragem, risco de auditoria, COSO e três linhas, técnicas, evidências, papéis de trabalho, matriz de achados, relatório, monitoramento, auditoria baseada em riscos, fraudes, sobrepreço e superfaturamento); Auditoria Governamental (controle interno e externo, governança, accountability, auditoria de conformidade, operacional e financeira, avaliação, consultoria e apuração, PGMQ e IA-CM); Administração Pública, modelos de administração e Direito Administrativo; Contabilidade Aplicada ao Setor Público (MCASP, PCASP e DCASP); Orçamento, Finanças Públicas e LRF; Licitações e Contratos (Lei nº 14.133/2021); Controle e Responsabilização (Tribunais de Contas, LINDB, improbidade); Transparência, Integridade e Acesso à Informação (LAI, Lei Anticorrupção, Lei nº 13.460/2017); e Avaliação de Políticas Públicas (ciclo, modelo lógico, monitoramento e desenhos de avaliação). Traz o método da Prova Discursiva – Estudo de Caso com cinco casos resolvidos, o caderno de lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, Lei de Improbidade, Lei Anticorrupção e LAI, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Auditor – Área Geral (cargo 31) da Secretaria de Estado de Transparência e Controle (STC) no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.326 páginas com 2.549 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 80 questões na distribuição do edital: 30 de Conhecimentos Gerais (peso 1) e 50 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico com estatística, Geografia e História do Maranhão e Noções de Informática com LGPD. Conhecimentos Específicos: Auditoria (tipos, NBASP e ISSAI, Normas Globais do IIA, independência e ceticismo, planejamento, materialidade, amostragem, risco de auditoria, COSO e três linhas, técnicas, evidências, papéis de trabalho, matriz de achados, relatório, monitoramento, auditoria baseada em riscos, fraudes, sobrepreço e superfaturamento); Auditoria Governamental (controle interno e externo, governança, accountability, auditoria de conformidade, operacional e financeira, avaliação, consultoria e apuração, PGMQ e IA-CM); Administração Pública, modelos de administração e Direito Administrativo; Contabilidade Aplicada ao Setor Público (MCASP, PCASP e DCASP); Orçamento, Finanças Públicas e LRF; Licitações e Contratos (Lei nº 14.133/2021); Controle e Responsabilização (Tribunais de Contas, LINDB, improbidade); Transparência, Integridade e Acesso à Informação (LAI, Lei Anticorrupção, Lei nº 13.460/2017); e Avaliação de Políticas Públicas (ciclo, modelo lógico, monitoramento e desenhos de avaliação). Traz o método da Prova Discursiva – Estudo de Caso com cinco casos resolvidos, o caderno de lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, Lei de Improbidade, Lei Anticorrupção e LAI, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 2.309 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 31",
+      "PDF único com 2.326 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 31",
       "2.549 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 80 questões: 30 Gerais + 50 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "Auditoria completa: normas, planejamento, riscos, COSO, evidências, achados e fraudes",
@@ -1755,7 +1755,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Auditor – Área Geral da STC-MA?",
-        "a": "R$ 42,90 em pagamento único, com PDF de 2.309 páginas, 2.549 questões comentadas, 2 simulados de 80 questões, método do Estudo de Caso, lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI) e audiobook em 8 capítulos + resumo."
+        "a": "R$ 42,90 em pagamento único, com PDF de 2.326 páginas, 2.549 questões comentadas, 2 simulados de 80 questões, método do Estudo de Caso, lei seca (LRF, Lei nº 4.320/1964, Lei nº 14.133/2021, improbidade, anticorrupção e LAI) e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Auditor – Área Geral da STC-MA?",
@@ -1785,7 +1785,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "2.309 páginas: Gerais + todos os Específicos + Estudo de Caso"
+          "detalhe": "2.326 páginas: Gerais + todos os Específicos + Estudo de Caso"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -1810,7 +1810,7 @@
         "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Graduação em Ciências Contábeis, Economia, Direito, TI ou Engenharia Civil e registro profissional",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 2309,
+        "paginas": 2326,
         "questoes": 2549
       },
       "area": "administrativo"
@@ -2168,9 +2168,9 @@
     "currency": "brl",
     "priceCents": 4290,
     "stripePriceEnv": "STRIPE_PRICE_DETRAN_MA_ANALISTA_TRANSITO_2027",
-    "description": "Apostila digital para Analista de Trânsito (cargo 4) do Detran-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.360 páginas com 2.403 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática com LGPD. Conhecimentos Específicos: Legislação de Trânsito pelo Código de Trânsito Brasileiro em texto vigente (Sistema Nacional de Trânsito, competências, circulação e conduta, sinalização, habilitação, registro e licenciamento, infrações, penalidades, medidas administrativas, processo e recursos); Normas e Regulamentação de Trânsito com as resoluções do CONTRAN vigentes (formação de condutores e CNH pela Resolução nº 1.020/2025, exames médico e psicológico e credenciamento, reciclagem, Auto de Infração, notificações, defesa prévia e recursos, suspensão e cassação, RENAINF, RENAEST, remoção, guarda e leilão pela Resolução nº 1.025/2026, placas PIV, vistoria de identificação veicular pela Resolução nº 1.032/2026, registro, licenciamento e transferência pela Resolução nº 1.027/2026 e integração dos municípios ao SNT); Direito Constitucional e Administrativo (direitos fundamentais, organização do Estado, princípios, administração direta e indireta, poderes e atos, agentes públicos, responsabilidade civil, controle e processo administrativo); e Lei de Licitações e Contratos (Lei nº 14.133/2021). Traz também o curso completo de Redação para a prova discursiva da FCC, com a grade de correção do edital, o caderno de lei seca (CTB com o Anexo I, Lei nº 14.133/2021 e LGPD, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Trânsito (cargo 4) do Detran-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.361 páginas com 2.403 questões comentadas de múltipla escolha (A a E, no estilo da FCC) e 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática com LGPD. Conhecimentos Específicos: Legislação de Trânsito pelo Código de Trânsito Brasileiro em texto vigente (Sistema Nacional de Trânsito, competências, circulação e conduta, sinalização, habilitação, registro e licenciamento, infrações, penalidades, medidas administrativas, processo e recursos); Normas e Regulamentação de Trânsito com as resoluções do CONTRAN vigentes (formação de condutores e CNH pela Resolução nº 1.020/2025, exames médico e psicológico e credenciamento, reciclagem, Auto de Infração, notificações, defesa prévia e recursos, suspensão e cassação, RENAINF, RENAEST, remoção, guarda e leilão pela Resolução nº 1.025/2026, placas PIV, vistoria de identificação veicular pela Resolução nº 1.032/2026, registro, licenciamento e transferência pela Resolução nº 1.027/2026 e integração dos municípios ao SNT); Direito Constitucional e Administrativo (direitos fundamentais, organização do Estado, princípios, administração direta e indireta, poderes e atos, agentes públicos, responsabilidade civil, controle e processo administrativo); e Lei de Licitações e Contratos (Lei nº 14.133/2021). Traz também o curso completo de Redação para a prova discursiva da FCC, com a grade de correção do edital, o caderno de lei seca (CTB com o Anexo I, Lei nº 14.133/2021 e LGPD, sem trechos revogados) e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 2.360 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 4",
+      "PDF único com 2.361 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 4",
       "2.403 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "Código de Trânsito Brasileiro em texto vigente, com a tabela completa de infrações",
@@ -2253,7 +2253,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Analista de Trânsito do Detran-MA?",
-        "a": "R$ 42,90 em pagamento único, com PDF de 2.360 páginas, 2.403 questões comentadas, 2 simulados de 50 questões, curso de redação, lei seca (CTB, Lei nº 14.133/2021 e LGPD) e audiobook em 8 capítulos + resumo."
+        "a": "R$ 42,90 em pagamento único, com PDF de 2.361 páginas, 2.403 questões comentadas, 2 simulados de 50 questões, curso de redação, lei seca (CTB, Lei nº 14.133/2021 e LGPD) e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Analista de Trânsito do Detran-MA?",
@@ -2283,7 +2283,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "2.360 páginas: Gerais + todos os Específicos + Redação"
+          "detalhe": "2.361 páginas: Gerais + todos os Específicos + Redação"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -2308,7 +2308,7 @@
         "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em qualquer área",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 2360,
+        "paginas": 2361,
         "questoes": 2403
       },
       "area": "administrativo"
@@ -3666,9 +3666,9 @@
     "currency": "brl",
     "priceCents": 5590,
     "stripePriceEnv": "STRIPE_PRICE_FASE_MA_ESPECIALISTA_SOCIOEDUCATIVO_DIREITO_2027",
-    "description": "Apostila digital para Especialista Socioeducativo – Direito (cargo 25) da FASE-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.462 páginas com 2.448 questões comentadas de múltipla escolha (A a E, no estilo da FCC), incluindo 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: doutrina da proteção integral e Sistema de Garantia de Direitos (Resolução CONANDA nº 113/2006); ECA (Lei nº 8.069/1990) — direitos fundamentais, política e entidades de atendimento, medidas de proteção, ato infracional, medidas socioeducativas, apuração, crimes e infrações administrativas, com as súmulas do STJ e as Regras de Beijing, Riad e Havana; Lei nº 13.431/2017 (escuta especializada e depoimento especial); SINASE (Lei nº 12.594/2012), PIA, Resoluções CONANDA nº 119/2006, 160/2013 e 252/2024, Central de Vagas (Resolução CNJ nº 367/2021) e HC nº 143.988, Lei de Tortura (nº 9.455/1997) e Lei nº 12.847/2013, e a Lei estadual nº 12.900/2026 (FASE-MA); Direito Constitucional — aplicabilidade das normas, controle de constitucionalidade, direitos e garantias, organização do Estado, Administração Pública e servidores, Poderes, processo legislativo, Judiciário, funções essenciais à Justiça, ordem social (arts. 226 a 230) e a Constituição do Estado do Maranhão; Direito Administrativo — princípios, LINDB, poderes e abuso de autoridade (Lei nº 13.869/2019), organização administrativa, atos, processo administrativo (Lei nº 11.781/2000 e Lei maranhense nº 8.959/2009), controle, improbidade (Lei nº 8.429/1992 com a Lei nº 14.230/2021), licitações e contratos (Lei nº 14.133/2021), convênios, consórcios, concessões e PPP, agentes públicos, Estatuto dos Servidores Públicos Civis do Maranhão (Lei nº 6.107/1994), responsabilidade do Estado e bens públicos; Direito Civil e Processual Civil — pessoas, bens, negócios jurídicos, prescrição, posse, propriedade, responsabilidade civil, CPC (competência, tutela provisória, procedimento comum, provas, sentença, cumprimento, execução, recursos e ação rescisória), mandado de segurança, ação civil pública, ação popular, Juizados Especiais Cíveis, Criminais e da Fazenda Pública e a Fazenda Pública em juízo (remessa necessária, precatórios e RPV, Leis nº 8.437/1992 e 9.494/1997). Inclui o curso de redação no modelo FCC, o caderno de lei seca com 25 normas em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Especialista Socioeducativo – Direito (cargo 25) da FASE-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.464 páginas com 2.448 questões comentadas de múltipla escolha (A a E, no estilo da FCC), incluindo 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: doutrina da proteção integral e Sistema de Garantia de Direitos (Resolução CONANDA nº 113/2006); ECA (Lei nº 8.069/1990) — direitos fundamentais, política e entidades de atendimento, medidas de proteção, ato infracional, medidas socioeducativas, apuração, crimes e infrações administrativas, com as súmulas do STJ e as Regras de Beijing, Riad e Havana; Lei nº 13.431/2017 (escuta especializada e depoimento especial); SINASE (Lei nº 12.594/2012), PIA, Resoluções CONANDA nº 119/2006, 160/2013 e 252/2024, Central de Vagas (Resolução CNJ nº 367/2021) e HC nº 143.988, Lei de Tortura (nº 9.455/1997) e Lei nº 12.847/2013, e a Lei estadual nº 12.900/2026 (FASE-MA); Direito Constitucional — aplicabilidade das normas, controle de constitucionalidade, direitos e garantias, organização do Estado, Administração Pública e servidores, Poderes, processo legislativo, Judiciário, funções essenciais à Justiça, ordem social (arts. 226 a 230) e a Constituição do Estado do Maranhão; Direito Administrativo — princípios, LINDB, poderes e abuso de autoridade (Lei nº 13.869/2019), organização administrativa, atos, processo administrativo (Lei nº 11.781/2000 e Lei maranhense nº 8.959/2009), controle, improbidade (Lei nº 8.429/1992 com a Lei nº 14.230/2021), licitações e contratos (Lei nº 14.133/2021), convênios, consórcios, concessões e PPP, agentes públicos, Estatuto dos Servidores Públicos Civis do Maranhão (Lei nº 6.107/1994), responsabilidade do Estado e bens públicos; Direito Civil e Processual Civil — pessoas, bens, negócios jurídicos, prescrição, posse, propriedade, responsabilidade civil, CPC (competência, tutela provisória, procedimento comum, provas, sentença, cumprimento, execução, recursos e ação rescisória), mandado de segurança, ação civil pública, ação popular, Juizados Especiais Cíveis, Criminais e da Fazenda Pública e a Fazenda Pública em juízo (remessa necessária, precatórios e RPV, Leis nº 8.437/1992 e 9.494/1997). Inclui o curso de redação no modelo FCC, o caderno de lei seca com 25 normas em texto vigente, sem trechos revogados, e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 2.462 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 25",
+      "PDF único com 2.464 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 25",
       "2.448 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "ECA comentado, Lei nº 13.431/2017, SINASE, PIA e Resoluções CONANDA nº 113, 119, 160 e 252",
@@ -3750,7 +3750,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Direito da FASE-MA?",
-        "a": "R$ 55,90 em pagamento único, com PDF de 2.462 páginas, 2.448 questões comentadas (incluindo 2 simulados de 50 questões), curso de redação no modelo FCC, lei seca das 25 normas do Anexo V e audiobook em 8 capítulos + resumo."
+        "a": "R$ 55,90 em pagamento único, com PDF de 2.464 páginas, 2.448 questões comentadas (incluindo 2 simulados de 50 questões), curso de redação no modelo FCC, lei seca das 25 normas do Anexo V e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Especialista Socioeducativo – Direito da FASE-MA?",
@@ -3780,7 +3780,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "2.462 páginas: Gerais, Específicos e redação"
+          "detalhe": "2.464 páginas: Gerais, Específicos e redação"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -3805,7 +3805,7 @@
         "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Graduação em Direito (sem exigência de OAB)",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 2462,
+        "paginas": 2464,
         "questoes": 2448
       },
       "area": "administrativo"
@@ -4330,9 +4330,9 @@
     "currency": "brl",
     "priceCents": 4290,
     "stripePriceEnv": "STRIPE_PRICE_IPREV_MA_TECNICO_PREVIDENCIARIO_2027",
-    "description": "Apostila digital para Técnico Previdenciário (cargo 38) do IPREV-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.185 páginas com 2.391 questões comentadas de múltipla escolha (A a E, no estilo da FCC), incluindo 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Direito Constitucional (com Poderes e seguridade social), Direito Administrativo, improbidade (Lei nº 8.429) e licitações (Lei nº 14.133), Estatuto dos Servidores do Maranhão (Lei nº 6.107/1994), Direito Previdenciário (RGPS, RPPS, EC nº 103/2019, Lei nº 9.717, previdência complementar das LCs nº 108 e 109, sistema previdenciário do Maranhão e proteção social dos militares), orçamento público, Lei nº 4.320 e LRF, administração financeira e contabilidade, e Gestão de Pessoas com jornada, férias, licenças, saúde e segurança e assédio. Inclui lei seca de 11 normas em texto vigente e audiobook em 8 capítulos + resumo para a véspera.",
+    "description": "Apostila digital para Técnico Previdenciário (cargo 38) do IPREV-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 02/2026 da FCC (Fundação Carlos Chagas), item por item do Anexo V. PDF de 2.187 páginas com 2.391 questões comentadas de múltipla escolha (A a E, no estilo da FCC), incluindo 2 simulados de 50 questões na distribuição do edital: 20 de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2). Conhecimentos Gerais: Língua Portuguesa com redação oficial, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos: Direito Constitucional (com Poderes e seguridade social), Direito Administrativo, improbidade (Lei nº 8.429) e licitações (Lei nº 14.133), Estatuto dos Servidores do Maranhão (Lei nº 6.107/1994), Direito Previdenciário (RGPS, RPPS, EC nº 103/2019, Lei nº 9.717, previdência complementar das LCs nº 108 e 109, sistema previdenciário do Maranhão e proteção social dos militares), orçamento público, Lei nº 4.320 e LRF, administração financeira e contabilidade, e Gestão de Pessoas com jornada, férias, licenças, saúde e segurança e assédio. Inclui lei seca de 11 normas em texto vigente e audiobook em 8 capítulos + resumo para a véspera.",
     "proofPoints": [
-      "PDF único com 2.185 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 38",
+      "PDF único com 2.187 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 38",
       "2.391 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "Direito Previdenciário completo: RGPS, RPPS, EC nº 103/2019, Lei nº 9.717 e o sistema do Maranhão",
@@ -4414,7 +4414,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Técnico Previdenciário do IPREV-MA?",
-        "a": "R$ 42,90 em pagamento único, com PDF de 2.185 páginas, 2.391 questões comentadas (incluindo 2 simulados de 50 questões), lei seca das 11 normas do Anexo V e audiobook em 8 capítulos + resumo."
+        "a": "R$ 42,90 em pagamento único, com PDF de 2.187 páginas, 2.391 questões comentadas (incluindo 2 simulados de 50 questões), lei seca das 11 normas do Anexo V e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Técnico Previdenciário do IPREV-MA?",
@@ -4444,7 +4444,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "2.185 páginas: Conhecimentos Gerais e Específicos"
+          "detalhe": "2.187 páginas: Conhecimentos Gerais e Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -4469,7 +4469,7 @@
         "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 05/01/2027 a 04/02/2027)",
         "requisito": "Ensino médio completo",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 2185,
+        "paginas": 2187,
         "questoes": 2391
       },
       "area": "administrativo"
@@ -5168,9 +5168,9 @@
       "currency": "brl",
       "priceCents": 5290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_JORNALISMO_2027",
-      "description": "Apostila digital para Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.288 páginas com 2.741 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Jornalismo: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Jornalismo (gêneros, noticiabilidade, pauta, apuração e checagem, redação, edição, rádio, TV, podcasts, assessoria de imprensa, gestão de audiência, radiodifusão pública e TV 3.0, ética e legislação profissional), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
+      "description": "Apostila digital para Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.289 páginas com 2.741 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Jornalismo: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Jornalismo (gêneros, noticiabilidade, pauta, apuração e checagem, redação, edição, rádio, TV, podcasts, assessoria de imprensa, gestão de audiência, radiodifusão pública e TV 3.0, ética e legislação profissional), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
       "proofPoints": [
-        "PDF único com 1.288 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 2",
+        "PDF único com 1.289 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 2",
         "2.741 questões comentadas, quase todas Certo ou Errado, no estilo do Cebraspe",
         "2 simulados de 180 itens: P1 com 90 Conhecimentos Básicos e P2 com 90 Específicos, com o cálculo da nota (errado desconta um certo)",
         "Jornalismo completo: gêneros, noticiabilidade, apuração e checagem, lide e pirâmide invertida, rádio, TV, podcasts e assessoria de imprensa",
@@ -5254,7 +5254,7 @@
       "faqExtra": [
         {
           "q": "Quanto custa a apostila de Analista Legislativo – Jornalismo da Câmara dos Deputados?",
-          "a": "R$ 52,90 em pagamento único, com PDF de 1.288 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
+          "a": "R$ 52,90 em pagamento único, com PDF de 1.289 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
         },
         {
           "q": "O que cai na prova de Jornalismo da Câmara dos Deputados?",
@@ -5284,7 +5284,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "1.288 páginas: P1, P2 e discursiva"
+            "detalhe": "1.289 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -5309,7 +5309,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Comunicação Social – Jornalismo + registro no MTE",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 1288,
+          "paginas": 1289,
           "questoes": 2741
         },
         "area": "administrativo"
@@ -5336,9 +5336,9 @@
       "currency": "brl",
       "priceCents": 5290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_RELACOES_PUBLICAS_2027",
-      "description": "Apostila digital para Analista Legislativo – Comunicação Social – Relações Públicas (cargo 3) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.338 páginas com 2.849 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos de Relações Públicas: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Relações Públicas (conceitos, mapeamento de públicos, comunicação dirigida, planejamento, marketing de relacionamento, visitação institucional – Ato da Mesa nº 77/2013 e Ato Conjunto nº 5/2014 –, pesquisa de opinião, RP governamentais e comunitárias, eventos, cerimonial e protocolo, precedência – Decreto nº 70.274/1972 e Ato da Mesa nº 70/2013 –, símbolos nacionais – Lei nº 5.700/1971 – e gestão de equipes), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota, modelos de roteiro de cerimonial, projeto de evento e projeto de pesquisa, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
+      "description": "Apostila digital para Analista Legislativo – Comunicação Social – Relações Públicas (cargo 3) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.339 páginas com 2.849 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos de Relações Públicas: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Relações Públicas (conceitos, mapeamento de públicos, comunicação dirigida, planejamento, marketing de relacionamento, visitação institucional – Ato da Mesa nº 77/2013 e Ato Conjunto nº 5/2014 –, pesquisa de opinião, RP governamentais e comunitárias, eventos, cerimonial e protocolo, precedência – Decreto nº 70.274/1972 e Ato da Mesa nº 70/2013 –, símbolos nacionais – Lei nº 5.700/1971 – e gestão de equipes), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota, modelos de roteiro de cerimonial, projeto de evento e projeto de pesquisa, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
       "proofPoints": [
-        "PDF único com 1.338 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 3",
+        "PDF único com 1.339 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 3",
         "2.849 questões comentadas, quase todas Certo ou Errado, no estilo do Cebraspe",
         "2 simulados de 180 itens: P1 com 90 Conhecimentos Básicos e P2 com 90 Específicos, com o cálculo da nota (errado desconta um certo)",
         "Relações Públicas completo: conceitos, públicos, comunicação dirigida, planejamento, marketing de relacionamento, pesquisa de opinião e auditorias",
@@ -5423,7 +5423,7 @@
       "faqExtra": [
         {
           "q": "Quanto custa a apostila de Analista Legislativo – Relações Públicas da Câmara dos Deputados?",
-          "a": "R$ 52,90 em pagamento único, com PDF de 1.338 páginas, 2.849 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
+          "a": "R$ 52,90 em pagamento único, com PDF de 1.339 páginas, 2.849 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
         },
         {
           "q": "O que cai na prova de Relações Públicas da Câmara dos Deputados?",
@@ -5453,7 +5453,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "1.338 páginas: P1, P2 e discursiva"
+            "detalhe": "1.339 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -5478,7 +5478,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Comunicação Social – Relações Públicas ou Comunicação Organizacional + registro no Conrerp",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 1338,
+          "paginas": 1339,
           "questoes": 2849
         },
         "area": "administrativo"
@@ -5674,9 +5674,9 @@
       "currency": "brl",
       "priceCents": 4690,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_ARQUIVOLOGIA_2027",
-      "description": "Material de estudo para o arquivista que quer a vaga de Arquivologia (cargo 4) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7 e o Edital nº 5 (que exige registro no MTE). São 1.100 páginas em PDF e 2.322 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: teoria arquivística, gestão de documentos e legislação (Lei nº 8.159/1991, Conarq, Sinar e Siga, Decreto nº 12.939/2026, digitalização, assinaturas eletrônicas e as normas da Câmara: Ato da Mesa nº 62/1985, SIARQ-CD e Resolução nº 29/1993); tratamento, descrição, preservação digital (OAIS, PREMIS, RDC-Arq e Hipátia), memória e patrimônio; Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de parecer técnico, projeto de gestão de documentos, plano de preservação digital e nota sobre acesso; a lei seca reúne 23 normas em texto vigente; o audiobook tem 10 capítulos e um resumo.",
+      "description": "Material de estudo para o arquivista que quer a vaga de Arquivologia (cargo 4) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7 e o Edital nº 5 (que exige registro no MTE). São 1.101 páginas em PDF e 2.322 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: teoria arquivística, gestão de documentos e legislação (Lei nº 8.159/1991, Conarq, Sinar e Siga, Decreto nº 12.939/2026, digitalização, assinaturas eletrônicas e as normas da Câmara: Ato da Mesa nº 62/1985, SIARQ-CD e Resolução nº 29/1993); tratamento, descrição, preservação digital (OAIS, PREMIS, RDC-Arq e Hipátia), memória e patrimônio; Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de parecer técnico, projeto de gestão de documentos, plano de preservação digital e nota sobre acesso; a lei seca reúne 23 normas em texto vigente; o audiobook tem 10 capítulos e um resumo.",
       "proofPoints": [
-        "1.100 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 4 – Arquivologia",
+        "1.101 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 4 – Arquivologia",
         "2.322 itens comentados no padrão Certo ou Errado do Cebraspe",
         "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
         "Teoria arquivística, ciclo vital, classificação, avaliação, tabela de temporalidade e eliminação",
@@ -5772,7 +5772,7 @@
       "faqExtra": [
         {
           "q": "Qual o preço da apostila de Arquivologia da Câmara dos Deputados?",
-          "a": "R$ 46,90, pago uma vez só. Você recebe o PDF de 1.100 páginas com 2.322 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 10 capítulos com resumo."
+          "a": "R$ 46,90, pago uma vez só. Você recebe o PDF de 1.101 páginas com 2.322 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 23 normas e o audiobook em 10 capítulos com resumo."
         },
         {
           "q": "O que cai na prova de Arquivologia da Câmara dos Deputados?",
@@ -5802,7 +5802,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "1.100 páginas: P1, P2 e discursiva"
+            "detalhe": "1.101 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -5827,7 +5827,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Arquivologia + registro profissional no MTE",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 1100,
+          "paginas": 1101,
           "questoes": 2322
         },
         "area": "administrativo"
@@ -5854,9 +5854,9 @@
       "currency": "brl",
       "priceCents": 5290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_ENGENHARIA_CIVIL_2027",
-      "description": "Material de estudo para o engenheiro civil que quer a vaga de Engenharia Civil (cargo 6) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 974 páginas em PDF e 2.389 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos seis itens do edital: projetos de fundações, contenções e estruturas de concreto armado, aço e madeira (NBR 6118, NBR 6122, análise de estruturas, fôrmas, escoramentos, materiais, CAD e BIM); instalações hidrossanitárias, especificação, levantamento de quantidades e projetos complementares (elétrica, elevadores, ar-condicionado, incêndio, acessibilidade); orçamento de obras (custos diretos e indiretos, BDI, SINAPI, Decreto nº 7.983/2013, composições, cronograma físico-financeiro e PERT-CPM); execução de obras (sondagens, canteiro, alvenaria, impermeabilização, revestimentos, pinturas e NRs); manutenção predial, patologia e recuperação de estruturas; e fiscalização de contratos pela Lei nº 14.133/2021 (medição, recebimento, controle do concreto e dos materiais). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de engenharia com padrão de resposta; a lei seca reúne 14 normas em texto vigente, com as Leis nº 5.194/1966 e nº 6.496/1977 (profissão e ART) e o Decreto nº 7.983/2013; o audiobook tem 10 capítulos e um resumo.",
+      "description": "Material de estudo para o engenheiro civil que quer a vaga de Engenharia Civil (cargo 6) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 973 páginas em PDF e 2.389 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos seis itens do edital: projetos de fundações, contenções e estruturas de concreto armado, aço e madeira (NBR 6118, NBR 6122, análise de estruturas, fôrmas, escoramentos, materiais, CAD e BIM); instalações hidrossanitárias, especificação, levantamento de quantidades e projetos complementares (elétrica, elevadores, ar-condicionado, incêndio, acessibilidade); orçamento de obras (custos diretos e indiretos, BDI, SINAPI, Decreto nº 7.983/2013, composições, cronograma físico-financeiro e PERT-CPM); execução de obras (sondagens, canteiro, alvenaria, impermeabilização, revestimentos, pinturas e NRs); manutenção predial, patologia e recuperação de estruturas; e fiscalização de contratos pela Lei nº 14.133/2021 (medição, recebimento, controle do concreto e dos materiais). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de engenharia com padrão de resposta; a lei seca reúne 14 normas em texto vigente, com as Leis nº 5.194/1966 e nº 6.496/1977 (profissão e ART) e o Decreto nº 7.983/2013; o audiobook tem 10 capítulos e um resumo.",
       "proofPoints": [
-        "974 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 6 – Engenharia Civil",
+        "973 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 6 – Engenharia Civil",
         "2.389 itens comentados no padrão Certo ou Errado do Cebraspe",
         "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
         "Fundações e contenções: sondagem SPT, sapatas, estacas, radier, muros de arrimo e cortinas",
@@ -5953,7 +5953,7 @@
       "faqExtra": [
         {
           "q": "Qual o preço da apostila de Engenharia Civil da Câmara dos Deputados?",
-          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 974 páginas com 2.389 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca de 14 normas e o audiobook em 10 capítulos com resumo."
+          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 973 páginas com 2.389 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca de 14 normas e o audiobook em 10 capítulos com resumo."
         },
         {
           "q": "O que cai na prova de Engenharia Civil da Câmara dos Deputados?",
@@ -5983,7 +5983,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "974 páginas: P1, P2 e discursiva"
+            "detalhe": "973 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -6008,7 +6008,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Engenharia Civil (ou Engenharia com grade equivalente) + registro no Crea",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 974,
+          "paginas": 973,
           "questoes": 2389
         },
         "area": "tecnico"
@@ -6035,9 +6035,9 @@
       "currency": "brl",
       "priceCents": 5290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_ENGENHARIA_ELETRICA_2027",
-      "description": "Material de estudo para o engenheiro eletricista que quer a vaga de Engenharia Elétrica (cargo 7) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 990 páginas em PDF e 2.161 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos 14 itens do edital: circuitos elétricos em CA e CC, sistemas trifásicos e fator de potência; medidas elétricas e instrumentação; instalações de baixa e média tensão (entrada de energia, proteção, seccionamento e comando, luminotécnica, SPDA, aterramento, cálculo de demanda e choques elétricos), com NBR 5410, NBR 5419 e a Resolução Normativa ANEEL nº 1.000/2021; geradores e motores, grupos motores-geradores de emergência, nobreaks e materiais elétricos; manutenção preventiva e corretiva, CAD e BIM e a NR 10; e fiscalização de obras e serviços pela Lei nº 14.133/2021. A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de engenharia elétrica com padrão de resposta; a lei seca reúne a NR 10 vigente item a item (com o alerta da nova redação de 2026), os artigos centrais da REN ANEEL nº 1.000/2021 e as Leis nº 5.194/1966 e nº 6.496/1977 (profissão e ART); o audiobook tem 10 capítulos e um resumo.",
+      "description": "Material de estudo para o engenheiro eletricista que quer a vaga de Engenharia Elétrica (cargo 7) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 994 páginas em PDF e 2.161 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos 14 itens do edital: circuitos elétricos em CA e CC, sistemas trifásicos e fator de potência; medidas elétricas e instrumentação; instalações de baixa e média tensão (entrada de energia, proteção, seccionamento e comando, luminotécnica, SPDA, aterramento, cálculo de demanda e choques elétricos), com NBR 5410, NBR 5419 e a Resolução Normativa ANEEL nº 1.000/2021; geradores e motores, grupos motores-geradores de emergência, nobreaks e materiais elétricos; manutenção preventiva e corretiva, CAD e BIM e a NR 10; e fiscalização de obras e serviços pela Lei nº 14.133/2021. A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de engenharia elétrica com padrão de resposta; a lei seca reúne a NR 10 vigente item a item (com o alerta da nova redação de 2026), os artigos centrais da REN ANEEL nº 1.000/2021 e as Leis nº 5.194/1966 e nº 6.496/1977 (profissão e ART); o audiobook tem 10 capítulos e um resumo.",
       "proofPoints": [
-        "990 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 7 – Engenharia Elétrica",
+        "994 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 7 – Engenharia Elétrica",
         "2.161 itens comentados no padrão Certo ou Errado do Cebraspe",
         "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
         "Circuitos CA e CC, sistemas trifásicos equilibrados e desequilibrados, potências e correção do fator de potência",
@@ -6135,7 +6135,7 @@
       "faqExtra": [
         {
           "q": "Qual o preço da apostila de Engenharia Elétrica da Câmara dos Deputados?",
-          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 990 páginas com 2.161 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca com a NR 10 e a REN ANEEL 1.000 e o audiobook em 10 capítulos com resumo."
+          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 994 páginas com 2.161 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca com a NR 10 e a REN ANEEL 1.000 e o audiobook em 10 capítulos com resumo."
         },
         {
           "q": "O que cai na prova de Engenharia Elétrica da Câmara dos Deputados?",
@@ -6169,7 +6169,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "990 páginas: P1, P2 e discursiva"
+            "detalhe": "994 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -6194,7 +6194,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Engenharia Elétrica (ou Engenharia com grade equivalente) + registro no Crea",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 990,
+          "paginas": 994,
           "questoes": 2161
         },
         "area": "tecnico"
@@ -6221,9 +6221,9 @@
       "currency": "brl",
       "priceCents": 5290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_ENGENHARIA_ELETRONICA_TELECOMUNICACOES_2027",
-      "description": "Apostila Trilha Aprova para o engenheiro eletrônico ou de telecomunicações que quer a vaga de Engenharia Eletrônica/Telecomunicações (cargo 8) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, de 02/10/2026, com a retificação nº 7, de 18/11/2026. São 932 páginas em PDF e 2.111 itens comentados no padrão Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos 5 blocos do edital: eletrônica (circuitos, semicondutores, amplificadores operacionais, conversores AD e DA, sistemas digitais, microcontroladores e sistemas embarcados); acústica e áudio (acústica de salas, eletroacústica, transdutores, sistemas de áudio e processamento digital); redes de telecomunicações (TCP/IP, redes convergentes, QoS, gerenciamento, segurança e telefonia IP); sistemas de comunicação digital (codificação, modulação, propagação e antenas, múltiplo acesso, satélite, fibra óptica e troncalizados); e sistemas digitais de radiodifusão (compressão, transporte, ISDB-Tb, SBTVD, interatividade e TV 3.0). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de telecomunicações com padrão de resposta; a lei seca reúne o Decreto nº 5.820/2006 (SBTVD-T) e o Decreto nº 12.595/2025 (TV 3.0); o audiobook tem 10 capítulos e um resumo.",
+      "description": "Apostila Trilha Aprova para o engenheiro eletrônico ou de telecomunicações que quer a vaga de Engenharia Eletrônica/Telecomunicações (cargo 8) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, de 02/10/2026, com a retificação nº 7, de 18/11/2026. São 937 páginas em PDF e 2.111 itens comentados no padrão Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos 5 blocos do edital: eletrônica (circuitos, semicondutores, amplificadores operacionais, conversores AD e DA, sistemas digitais, microcontroladores e sistemas embarcados); acústica e áudio (acústica de salas, eletroacústica, transdutores, sistemas de áudio e processamento digital); redes de telecomunicações (TCP/IP, redes convergentes, QoS, gerenciamento, segurança e telefonia IP); sistemas de comunicação digital (codificação, modulação, propagação e antenas, múltiplo acesso, satélite, fibra óptica e troncalizados); e sistemas digitais de radiodifusão (compressão, transporte, ISDB-Tb, SBTVD, interatividade e TV 3.0). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de telecomunicações com padrão de resposta; a lei seca reúne o Decreto nº 5.820/2006 (SBTVD-T) e o Decreto nº 12.595/2025 (TV 3.0); o audiobook tem 10 capítulos e um resumo.",
       "proofPoints": [
-        "932 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 8 – Engenharia Eletrônica/Telecomunicações",
+        "937 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 8 – Engenharia Eletrônica/Telecomunicações",
         "2.111 itens comentados no padrão Certo ou Errado do Cebraspe",
         "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
         "Eletrônica: circuitos, diodos e transistores, amplificadores operacionais, conversores AD e DA, lógica digital, microcontroladores e sistemas embarcados",
@@ -6318,7 +6318,7 @@
       "faqExtra": [
         {
           "q": "Qual o preço da apostila de Engenharia Eletrônica e Telecomunicações da Câmara dos Deputados?",
-          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 932 páginas com 2.111 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca com os decretos da TV digital e o audiobook em 10 capítulos com resumo."
+          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 937 páginas com 2.111 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca com os decretos da TV digital e o audiobook em 10 capítulos com resumo."
         },
         {
           "q": "O que cai na prova de Engenharia Eletrônica/Telecomunicações da Câmara dos Deputados?",
@@ -6352,7 +6352,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "932 páginas: P1, P2 e discursiva"
+            "detalhe": "937 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -6377,7 +6377,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Engenharia Eletrônica ou de Telecomunicações (ou Engenharia com grade equivalente) + registro no Crea",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 932,
+          "paginas": 937,
           "questoes": 2111
         },
         "area": "tecnico"
@@ -6404,9 +6404,9 @@
       "currency": "brl",
       "priceCents": 3290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_ENGENHARIA_MECANICA_2027",
-      "description": "Apostila Trilha Aprova para o engenheiro mecânico que quer a vaga de Engenharia Mecânica (cargo 9) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, de 02/10/2026, com a retificação nº 7, de 18/11/2026. São 937 páginas em PDF e 2.098 itens comentados no padrão Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos blocos do edital: tópicos gerais de engenharia mecânica (instrumentação, mecânica aplicada, elementos de máquinas, mecânica dos fluidos, termodinâmica, sistemas fluidomecânicos, GLP, manutenção, confiabilidade, CAD e BIM); ar-condicionado, ventilação e exaustão (sistemas, carga térmica, psicrometria, hidráulica, dutos, controle, normas e PMOC); prevenção e combate a incêndio (chuveiros automáticos, detecção e alarme, hidrantes); e transporte vertical e horizontal (elevadores, escadas e esteiras rolantes). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de engenharia mecânica com padrão de resposta; a lei seca traz a Lei nº 13.589/2018 (PMOC) e os artigos da Lei nº 14.133/2021 que o fiscal usa; o audiobook tem 10 capítulos e um resumo.",
+      "description": "Apostila Trilha Aprova para o engenheiro mecânico que quer a vaga de Engenharia Mecânica (cargo 9) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, de 02/10/2026, com a retificação nº 7, de 18/11/2026. São 942 páginas em PDF e 2.098 itens comentados no padrão Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos blocos do edital: tópicos gerais de engenharia mecânica (instrumentação, mecânica aplicada, elementos de máquinas, mecânica dos fluidos, termodinâmica, sistemas fluidomecânicos, GLP, manutenção, confiabilidade, CAD e BIM); ar-condicionado, ventilação e exaustão (sistemas, carga térmica, psicrometria, hidráulica, dutos, controle, normas e PMOC); prevenção e combate a incêndio (chuveiros automáticos, detecção e alarme, hidrantes); e transporte vertical e horizontal (elevadores, escadas e esteiras rolantes). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de engenharia mecânica com padrão de resposta; a lei seca traz a Lei nº 13.589/2018 (PMOC) e os artigos da Lei nº 14.133/2021 que o fiscal usa; o audiobook tem 10 capítulos e um resumo.",
       "proofPoints": [
-        "937 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 9 – Engenharia Mecânica",
+        "942 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 9 – Engenharia Mecânica",
         "2.098 itens comentados no padrão Certo ou Errado do Cebraspe",
         "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
         "Instrumentação e máquinas: medição de pressão, vazão e temperatura, tensões, torção e flexão, engrenagens, rolamentos, parafusos e vibração",
@@ -6502,7 +6502,7 @@
       "faqExtra": [
         {
           "q": "Qual o preço da apostila de Engenharia Mecânica da Câmara dos Deputados?",
-          "a": "R$ 32,90, pago uma vez só. Você recebe o PDF de 937 páginas com 2.098 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca com a Lei do PMOC e o audiobook em 10 capítulos com resumo."
+          "a": "R$ 32,90, pago uma vez só. Você recebe o PDF de 942 páginas com 2.098 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca com a Lei do PMOC e o audiobook em 10 capítulos com resumo."
         },
         {
           "q": "O que cai na prova de Engenharia Mecânica da Câmara dos Deputados?",
@@ -6536,7 +6536,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "937 páginas: P1, P2 e discursiva"
+            "detalhe": "942 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -6561,7 +6561,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Engenharia Mecânica (ou Engenharia com grade equivalente) + registro no Crea",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 937,
+          "paginas": 942,
           "questoes": 2098
         },
         "area": "tecnico"
@@ -6772,9 +6772,9 @@
       "currency": "brl",
       "priceCents": 5290,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_BIBLIOTECONOMIA_2027",
-      "description": "Material de estudo para o bibliotecário que quer a vaga de Biblioteconomia (cargo 5) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 1.071 páginas em PDF e 2.288 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: Biblioteconomia – fundamentos, organização e representação da informação (IFLA LRM, RDA, MARC 21, BIBFRAME, CDD, CDU, tesauros e SKOS, desenvolvimento de coleções, direito autoral e normas da ABNT); sistemas, serviços e métricas (Koha e FOLIO, descoberta, Z39.50, SRU e OAI-PMH, repositórios com DSpace, OAIS e PREMIS, LexML e fontes legislativas, serviço de referência, DSI, bibliometria, Lotka, Bradford, Zipf, índice h e altmetria); Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de política de coleções, parecer sobre base de dados, projeto de repositório e relatório de pesquisa; a lei seca reúne 17 normas em texto vigente, com as Leis nº 4.084/1962 e nº 9.674/1998 da profissão; o audiobook tem 10 capítulos e um resumo.",
+      "description": "Material de estudo para o bibliotecário que quer a vaga de Biblioteconomia (cargo 5) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, com a retificação nº 7. São 1.072 páginas em PDF e 2.288 itens comentados, em sua maioria Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos cinco blocos do edital: Biblioteconomia – fundamentos, organização e representação da informação (IFLA LRM, RDA, MARC 21, BIBFRAME, CDD, CDU, tesauros e SKOS, desenvolvimento de coleções, direito autoral e normas da ABNT); sistemas, serviços e métricas (Koha e FOLIO, descoberta, Z39.50, SRU e OAI-PMH, repositórios com DSpace, OAIS e PREMIS, LexML e fontes legislativas, serviço de referência, DSI, bibliometria, Lotka, Bradford, Zipf, índice h e altmetria); Ciência da Informação, governança de dados e metadados; sistemas, ciência de dados, recuperação da informação e segurança; tecnologia e inteligência artificial (SQL, expressões regulares, APIs, OCR, LLM e RAG). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz modelos de política de coleções, parecer sobre base de dados, projeto de repositório e relatório de pesquisa; a lei seca reúne 17 normas em texto vigente, com as Leis nº 4.084/1962 e nº 9.674/1998 da profissão; o audiobook tem 10 capítulos e um resumo.",
       "proofPoints": [
-        "1.071 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 5 – Biblioteconomia",
+        "1.072 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 5 – Biblioteconomia",
         "2.288 itens comentados no padrão Certo ou Errado do Cebraspe",
         "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
         "Representação descritiva: IFLA LRM, RDA, AACR2, MARC 21, BIBFRAME e identificadores",
@@ -6871,7 +6871,7 @@
       "faqExtra": [
         {
           "q": "Qual o preço da apostila de Biblioteconomia da Câmara dos Deputados?",
-          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.071 páginas com 2.288 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 17 normas e o audiobook em 10 capítulos com resumo."
+          "a": "R$ 52,90, pago uma vez só. Você recebe o PDF de 1.072 páginas com 2.288 itens comentados e 2 simulados de 180 itens, os modelos da discursiva, a lei seca de 17 normas e o audiobook em 10 capítulos com resumo."
         },
         {
           "q": "O que cai na prova de Biblioteconomia da Câmara dos Deputados?",
@@ -6901,7 +6901,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "1.071 páginas: P1, P2 e discursiva"
+            "detalhe": "1.072 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -6926,7 +6926,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em Biblioteconomia + registro no CRB",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 1071,
+          "paginas": 1072,
           "questoes": 2288
         },
         "area": "administrativo"
@@ -6953,9 +6953,9 @@
       "currency": "brl",
       "priceCents": 4490,
       "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_REGISTRO_E_REDACAO_2027",
-      "description": "Apostila digital para Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.181 páginas com 2.669 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Registro e Redação: linguística (signo, semântica, enunciação, discurso, retórica e oratória parlamentar), gêneros e retextualização da fala para a escrita, variação linguística, comunicações oficiais e técnica legislativa (LC nº 95/1998), reconhecimento automático de fala, transcrição e inteligência artificial, processo legislativo (Regimento Interno, arts. 25 a 64 e 95 a 200, e Regimento Comum) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 13 normas em texto vigente e audiobook em 8 capítulos + resumo.",
+      "description": "Apostila digital para Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.183 páginas com 2.669 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Registro e Redação: linguística (signo, semântica, enunciação, discurso, retórica e oratória parlamentar), gêneros e retextualização da fala para a escrita, variação linguística, comunicações oficiais e técnica legislativa (LC nº 95/1998), reconhecimento automático de fala, transcrição e inteligência artificial, processo legislativo (Regimento Interno, arts. 25 a 64 e 95 a 200, e Regimento Comum) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 13 normas em texto vigente e audiobook em 8 capítulos + resumo.",
       "proofPoints": [
-        "PDF único com 1.181 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 11",
+        "PDF único com 1.183 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 11",
         "2.669 questões comentadas, quase todas Certo ou Errado, no estilo do Cebraspe",
         "2 simulados de 180 itens: P1 com 90 Conhecimentos Básicos e P2 com 90 Específicos, com o cálculo da nota (errado desconta um certo)",
         "Regimento Interno da Câmara (Resolução nº 17/1989, até a Resolução nº 34/2026) e Regimento Comum em texto vigente",
@@ -7039,7 +7039,7 @@
       "faqExtra": [
         {
           "q": "Quanto custa a apostila de Analista Legislativo – Registro e Redação da Câmara dos Deputados?",
-          "a": "R$ 44,90 em pagamento único, com PDF de 1.181 páginas, 2.669 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 13 normas e audiobook em 8 capítulos + resumo."
+          "a": "R$ 44,90 em pagamento único, com PDF de 1.183 páginas, 2.669 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 13 normas e audiobook em 8 capítulos + resumo."
         },
         {
           "q": "O que cai na prova de Registro e Redação da Câmara dos Deputados?",
@@ -7069,7 +7069,7 @@
         "combo": [
           {
             "titulo": "Apostila Completa",
-            "detalhe": "1.181 páginas: P1, P2 e discursiva"
+            "detalhe": "1.183 páginas: P1, P2 e discursiva"
           },
           {
             "titulo": "Caderno de Simulados",
@@ -7094,7 +7094,7 @@
           "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
           "requisito": "Graduação em qualquer área",
           "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-          "paginas": 1181,
+          "paginas": 1183,
           "questoes": 2669
         },
         "area": "administrativo"
@@ -7807,9 +7807,9 @@
     "currency": "brl",
     "priceCents": 5690,
     "stripePriceEnv": "STRIPE_PRICE_PC_AC_OFICIAL_INVESTIGADOR_2026",
-    "description": "Apostila digital para Oficial Investigador de Polícia da Polícia Civil do Acre (PC-AC), feita pelo Edital nº 001/2026 SEAD/PCAC (Idecan, 74 vagas, R$ 6.342,07). PDF único de 1.962 páginas com 2.650 questões comentadas de cinco alternativas, 2 simulados de 100 questões na ordem do edital (24 Básicos, 16 Jurídicos e 60 Específicos com peso 2) e lei seca. Conhecimentos Básicos: Língua Portuguesa (com gêneros digitais e IA), Raciocínio Lógico, Noções de Informática (Windows 11, Linux Ubuntu, Word, Writer, Excel e Calc) e a realidade étnica, social, geográfica, cultural, política e econômica do Acre. Conhecimentos Jurídicos: Direito Constitucional (com o art. 144 e a Constituição do Acre), Direito Administrativo e improbidade, Direito Penal e Processual Penal (fé pública, crimes contra a administração, tortura, abuso de autoridade, identificação criminal, inquérito, provas, cadeia de custódia e prisões) e Legislação Institucional (Lei nº 14.735/2023, LC nº 129/2004 e PCCR). Todos os Conhecimentos Específicos: Contabilidade Geral e Análise Financeira (extratos, PIX, TED e movimentações atípicas), Estatística, Arquivologia, Tecnologia e Segurança da Informação, Análise de Dados e Informações (vínculos, linha do tempo, registros de comunicação e análise geográfica) e Noções de Administração. Inclui guia da redação técnica com modelos comentados e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Oficial Investigador de Polícia da Polícia Civil do Acre (PC-AC), feita pelo Edital nº 001/2026 SEAD/PCAC (Idecan, 74 vagas, R$ 6.342,07). PDF único de 1.969 páginas com 2.650 questões comentadas de cinco alternativas, 2 simulados de 100 questões na ordem do edital (24 Básicos, 16 Jurídicos e 60 Específicos com peso 2) e lei seca. Conhecimentos Básicos: Língua Portuguesa (com gêneros digitais e IA), Raciocínio Lógico, Noções de Informática (Windows 11, Linux Ubuntu, Word, Writer, Excel e Calc) e a realidade étnica, social, geográfica, cultural, política e econômica do Acre. Conhecimentos Jurídicos: Direito Constitucional (com o art. 144 e a Constituição do Acre), Direito Administrativo e improbidade, Direito Penal e Processual Penal (fé pública, crimes contra a administração, tortura, abuso de autoridade, identificação criminal, inquérito, provas, cadeia de custódia e prisões) e Legislação Institucional (Lei nº 14.735/2023, LC nº 129/2004 e PCCR). Todos os Conhecimentos Específicos: Contabilidade Geral e Análise Financeira (extratos, PIX, TED e movimentações atípicas), Estatística, Arquivologia, Tecnologia e Segurança da Informação, Análise de Dados e Informações (vínculos, linha do tempo, registros de comunicação e análise geográfica) e Noções de Administração. Inclui guia da redação técnica com modelos comentados e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.962 páginas, feito pelo Edital nº 001/2026 SEAD/PCAC (Idecan)",
+      "PDF único com 1.969 páginas, feito pelo Edital nº 001/2026 SEAD/PCAC (Idecan)",
       "2.650 questões comentadas com cinco alternativas, no formato da banca",
       "2 simulados de 100 questões na ordem do edital, com o cálculo da nota (peso 2 nos Específicos)",
       "Todos os Específicos: Contabilidade e Análise Financeira, Estatística, Arquivologia, TI, Análise de Dados e Administração",
@@ -7884,7 +7884,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila da PC-AC 2026 para Oficial Investigador?",
-        "a": "R$ 56,90 em pagamento único, com PDF de 1.962 páginas, 2.650 questões comentadas, 2 simulados de 100 questões, lei seca, guia da redação técnica e audiobook em 8 capítulos."
+        "a": "R$ 56,90 em pagamento único, com PDF de 1.969 páginas, 2.650 questões comentadas, 2 simulados de 100 questões, lei seca, guia da redação técnica e audiobook em 8 capítulos."
       },
       {
         "q": "O que cai na prova de Oficial Investigador da Polícia Civil do Acre?",
@@ -7914,7 +7914,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.962 páginas: Básicos, Jurídicos e Específicos"
+          "detalhe": "1.969 páginas: Básicos, Jurídicos e Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -7939,7 +7939,7 @@
         "inscricoes": "11/11/2026 a 14/01/2027",
         "requisito": "Nível superior em qualquer área + CNH categoria AB",
         "url": "https://www.idecan.org.br/",
-        "paginas": 1962,
+        "paginas": 1969,
         "questoes": 2650
       },
       "area": "seguranca"
@@ -10870,9 +10870,9 @@
     "currency": "brl",
     "priceCents": 3490,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ENFERMEIRO_FISCAL_2027",
-    "description": "Apostila digital para Enfermeiro Fiscal do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 1/2026 do Instituto Quadrix, item por item do conteúdo programático do cargo 412. PDF de 1.429 páginas com 3.103 itens Certo ou Errado comentados (a prova do Cofen tem 120 itens Certo ou Errado, e cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Complementares: Noções de Direito Constitucional (CF, art. 5º e arts. 196 a 200), Noções de Direito Administrativo (Conselhos de Fiscalização Profissional, empregado público, PAD pela Res. Cofen 645/2020) e legislação específica (Lei 5.905/1973, Lei 14.133/2021, Res. Cofen 507/2016, 726/2023 e 751/2024, LAI, LGPD, Leis 8.429/1992, 9.784/1999 e 12.846/2013). Específicos: exercício profissional (Lei 7.498/1986 e Decreto 94.406/1987), Código de Ética (Res. 564/2017) e resoluções de atuação; inscrição, registro de empresa, ART e consultório (Res. 769/2024, 721/2023, 782/2025); fiscalização: poder de polícia, Res. 725/2023 e anexo, interdição ética (Res. 565/2017), Força Nacional de Fiscalização (Res. 755/2024), relatórios, Portal da Transparência e Pró-Fiscalize; dimensionamento (Parecer Normativo Cofen 1/2024), conciliação (Res. 810/2026), Código de Processo Ético (Res. 706/2022), desagravo e assédio; Processo de Enfermagem (Res. 736/2024), registros, segurança do paciente (RDC 36/2013 e Política Nacional de Qualidade e Segurança do Paciente), RDC 63/2011, SUS (Leis 8.080 e 8.142/1990) e políticas de saúde; biossegurança, IRAS, resíduos, NR-32, gerenciamento, documentos técnicos, compliance e Ouvidoria. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática (com Microsoft 365, Google Workspace e Inteligência Artificial). Inclui discursiva com resposta-modelo, lei seca das normas cobradas e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Enfermeiro Fiscal do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 1/2026 do Instituto Quadrix, item por item do conteúdo programático do cargo 412. PDF de 1.430 páginas com 3.103 itens Certo ou Errado comentados (a prova do Cofen tem 120 itens Certo ou Errado, e cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Complementares: Noções de Direito Constitucional (CF, art. 5º e arts. 196 a 200), Noções de Direito Administrativo (Conselhos de Fiscalização Profissional, empregado público, PAD pela Res. Cofen 645/2020) e legislação específica (Lei 5.905/1973, Lei 14.133/2021, Res. Cofen 507/2016, 726/2023 e 751/2024, LAI, LGPD, Leis 8.429/1992, 9.784/1999 e 12.846/2013). Específicos: exercício profissional (Lei 7.498/1986 e Decreto 94.406/1987), Código de Ética (Res. 564/2017) e resoluções de atuação; inscrição, registro de empresa, ART e consultório (Res. 769/2024, 721/2023, 782/2025); fiscalização: poder de polícia, Res. 725/2023 e anexo, interdição ética (Res. 565/2017), Força Nacional de Fiscalização (Res. 755/2024), relatórios, Portal da Transparência e Pró-Fiscalize; dimensionamento (Parecer Normativo Cofen 1/2024), conciliação (Res. 810/2026), Código de Processo Ético (Res. 706/2022), desagravo e assédio; Processo de Enfermagem (Res. 736/2024), registros, segurança do paciente (RDC 36/2013 e Política Nacional de Qualidade e Segurança do Paciente), RDC 63/2011, SUS (Leis 8.080 e 8.142/1990) e políticas de saúde; biossegurança, IRAS, resíduos, NR-32, gerenciamento, documentos técnicos, compliance e Ouvidoria. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática (com Microsoft 365, Google Workspace e Inteligência Artificial). Inclui discursiva com resposta-modelo, lei seca das normas cobradas e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.429 páginas, feito pelo Concurso Público nº 1/2026 do Cofen (Instituto Quadrix), cargo 412",
+      "PDF único com 1.430 páginas, feito pelo Concurso Público nº 1/2026 do Cofen (Instituto Quadrix), cargo 412",
       "3.103 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Complementares completos: Direito Constitucional, Direito Administrativo e legislação específica do edital",
@@ -11013,7 +11013,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em Enfermagem, registro ativo no Coren, 3 anos de experiência e CNH B",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1429,
+        "paginas": 1430,
         "questoes": 3103
       },
       "area": "saude"
@@ -11040,9 +11040,9 @@
     "currency": "brl",
     "priceCents": 4590,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ADVOGADO_2027",
-    "description": "Apostila digital para Advogado (código 400) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.664 páginas com 3.504 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: Direito Constitucional (teoria da Constituição, remédios, Poderes, funções essenciais à Justiça e controle de constitucionalidade), Direito Administrativo (atos, processo administrativo, licitações e contratos da Lei 14.133/2021, agentes públicos e responsabilidade civil do Estado), Direito Civil (LINDB, Parte Geral, prescrição, obrigações e contratos), Direito Processual Civil, Direito do Trabalho e Processual do Trabalho, ética, transparência e legislação institucional dos conselhos de fiscalização profissional (natureza autárquica, anuidades da Lei 12.514/2011, processo ético) e redação jurídica (pareceres, notas técnicas, contratos, LC 95/1998 e peças). Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Advogado (código 400) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.666 páginas com 3.504 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: Direito Constitucional (teoria da Constituição, remédios, Poderes, funções essenciais à Justiça e controle de constitucionalidade), Direito Administrativo (atos, processo administrativo, licitações e contratos da Lei 14.133/2021, agentes públicos e responsabilidade civil do Estado), Direito Civil (LINDB, Parte Geral, prescrição, obrigações e contratos), Direito Processual Civil, Direito do Trabalho e Processual do Trabalho, ética, transparência e legislação institucional dos conselhos de fiscalização profissional (natureza autárquica, anuidades da Lei 12.514/2011, processo ético) e redação jurídica (pareceres, notas técnicas, contratos, LC 95/1998 e peças). Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.664 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.666 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "3.504 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Direito Constitucional e controle de constitucionalidade (ADI, ADC, ADO e ADPF)",
@@ -11178,7 +11178,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em Direito e registro ativo na OAB",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1664,
+        "paginas": 1666,
         "questoes": 3504
       },
       "area": "administrativo"
@@ -11205,9 +11205,9 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ANALISTA_TECNICO_2027",
-    "description": "Apostila digital para Analista Técnico (código 406) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.279 páginas com 2.669 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: direitos fundamentais e direitos humanos (Declaração Universal e Convenção Americana), noções de Direito Administrativo (administração indireta, atos e agentes), Administração Pública (estrutura, departamentalização, liderança, comunicação, controle e gestão da qualidade), contratos administrativos da Lei 14.133/2021, gestão e fiscalização de contratos (Decreto 11.246/2022 atualizado, recebimento, pagamento e conta vinculada), gestão de projetos (PMBOK, EAP, caminho crítico, PERT, valor agregado e riscos), organização e controle de documentos (arquivologia, Lei 8.159/1991, GED, digitalização pela Lei 12.682/2012 e pelo Decreto 10.278/2020 e assinaturas eletrônicas da Lei 14.063/2020) e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista Técnico (código 406) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.280 páginas com 2.669 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: direitos fundamentais e direitos humanos (Declaração Universal e Convenção Americana), noções de Direito Administrativo (administração indireta, atos e agentes), Administração Pública (estrutura, departamentalização, liderança, comunicação, controle e gestão da qualidade), contratos administrativos da Lei 14.133/2021, gestão e fiscalização de contratos (Decreto 11.246/2022 atualizado, recebimento, pagamento e conta vinculada), gestão de projetos (PMBOK, EAP, caminho crítico, PERT, valor agregado e riscos), organização e controle de documentos (arquivologia, Lei 8.159/1991, GED, digitalização pela Lei 12.682/2012 e pelo Decreto 10.278/2020 e assinaturas eletrônicas da Lei 14.063/2020) e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.279 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.280 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.669 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Gestão e fiscalização de contratos: Lei 14.133/2021 e Decreto 11.246/2022 atualizado",
@@ -11343,7 +11343,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação de nível superior em qualquer curso",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1279,
+        "paginas": 1280,
         "questoes": 2669
       },
       "area": "administrativo"
@@ -11535,9 +11535,9 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ANALISTA_TIC_2027",
-    "description": "Apostila digital para Analista de Tecnologia da Informação e Comunicação (código 407) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.169 páginas com 2.302 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Língua Inglesa (leitura de textos técnicos, vocabulário de TI, manuais e gramática para compreensão). Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: fundamentos de computação (arquitetura, sistemas operacionais Windows e Linux, nuvem), redes (OSI, TCP/IP, IPv4 e IPv6, protocolos, VPN), segurança da informação (criptografia, certificação digital ICP-Brasil, Lei 14.063/2020, backup, ISO/IEC 27001 e 27002), banco de dados e SQL, engenharia de software (Scrum, Kanban, UML e testes), governança e gestão de TI e de TIC (ITIL 4, COBIT 2019, SLA, indicadores e PDTIC), políticas, riscos, controles e auditoria de TIC, contratações de TIC (Lei 14.133/2021 e IN SGD/ME 94/2022), gestão e fiscalização de contratos, infraestrutura e legislação e ética. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Tecnologia da Informação e Comunicação (código 407) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.170 páginas com 2.302 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Língua Inglesa (leitura de textos técnicos, vocabulário de TI, manuais e gramática para compreensão). Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: fundamentos de computação (arquitetura, sistemas operacionais Windows e Linux, nuvem), redes (OSI, TCP/IP, IPv4 e IPv6, protocolos, VPN), segurança da informação (criptografia, certificação digital ICP-Brasil, Lei 14.063/2020, backup, ISO/IEC 27001 e 27002), banco de dados e SQL, engenharia de software (Scrum, Kanban, UML e testes), governança e gestão de TI e de TIC (ITIL 4, COBIT 2019, SLA, indicadores e PDTIC), políticas, riscos, controles e auditoria de TIC, contratações de TIC (Lei 14.133/2021 e IN SGD/ME 94/2022), gestão e fiscalização de contratos, infraestrutura e legislação e ética. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.169 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.170 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.302 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Língua Inglesa para TI: textos técnicos, vocabulário, manuais e gramática",
@@ -11673,7 +11673,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em TI, Sistemas de Informação ou Computação",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1169,
+        "paginas": 1170,
         "questoes": 2302
       },
       "area": "administrativo"
@@ -11700,9 +11700,9 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ANALISTA_SISTEMAS_2027",
-    "description": "Apostila digital para Analista de Sistemas (código 404) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.200 páginas com 2.375 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Língua Inglesa (leitura de textos técnicos, vocabulário de TI e gramática para compreensão). Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: fundamentos de computação (arquitetura, sistemas operacionais Windows e Linux, nuvem), redes (OSI, TCP/IP, IPv4 e IPv6, protocolos, VPN), segurança da informação (criptografia, certificação digital, backup, ISO/IEC 27001 e 27002), banco de dados e SQL, engenharia de software (ciclos de vida, Scrum, Kanban, UML e testes), governança e gestão de TI (ITIL, COBIT, riscos, SLA e indicadores), análise e desenvolvimento de sistemas (requisitos, análise estruturada e orientada a objetos, BPMN e viabilidade), linguagens de programação e desenvolvimento (algoritmos, estruturas de dados, orientação a objetos, HTML, CSS, JavaScript, REST, SOAP e integração), arquitetura e engenharia de software (camadas, MVC, microsserviços, padrões de projeto, qualidade e métricas, CI/CD), gestão de projetos de sistemas (PMBOK, ágil na prática, auditoria e documentação), infraestrutura aplicada ao desenvolvimento (Git, ambientes, containers e virtualização) e legislação e ética. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Sistemas (código 404) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.205 páginas com 2.375 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Língua Inglesa (leitura de textos técnicos, vocabulário de TI e gramática para compreensão). Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: fundamentos de computação (arquitetura, sistemas operacionais Windows e Linux, nuvem), redes (OSI, TCP/IP, IPv4 e IPv6, protocolos, VPN), segurança da informação (criptografia, certificação digital, backup, ISO/IEC 27001 e 27002), banco de dados e SQL, engenharia de software (ciclos de vida, Scrum, Kanban, UML e testes), governança e gestão de TI (ITIL, COBIT, riscos, SLA e indicadores), análise e desenvolvimento de sistemas (requisitos, análise estruturada e orientada a objetos, BPMN e viabilidade), linguagens de programação e desenvolvimento (algoritmos, estruturas de dados, orientação a objetos, HTML, CSS, JavaScript, REST, SOAP e integração), arquitetura e engenharia de software (camadas, MVC, microsserviços, padrões de projeto, qualidade e métricas, CI/CD), gestão de projetos de sistemas (PMBOK, ágil na prática, auditoria e documentação), infraestrutura aplicada ao desenvolvimento (Git, ambientes, containers e virtualização) e legislação e ética. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.200 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.205 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.375 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Língua Inglesa para TI: textos técnicos, vocabulário, manuais e gramática",
@@ -11838,7 +11838,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em TI, Computação, Análise ou Sistemas de Informação",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1200,
+        "paginas": 1205,
         "questoes": 2375
       },
       "area": "administrativo"
@@ -11865,9 +11865,9 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_CONTADOR_2027",
-    "description": "Apostila digital para Contador (código 410) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.532 páginas com 2.962 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: orçamento público (Lei 4.320/1964, LRF, classificações da receita e da despesa, créditos adicionais, restos a pagar e o orçamento do Cofen), contabilidade aplicada ao setor público (sistemas, balanços e regimes contábeis), contabilidade geral e societária (Lei 6.404/1976 com as Leis 10.303/2001 e 11.941/2009, DFC, DMPL, DVA e CPCs), análise das demonstrações e relatórios gerenciais, auditoria e controle interno (papéis de trabalho, testes, revisão analítica, COSO e três linhas), tributos e retenções (CTN, Lei 10.833/2003, INSS, ISS, LC 123/2006, DCTFWeb e EFD-Reinf), folha de pagamento, provisões, encargos e eSocial, conselhos profissionais (anuidades da Lei 12.514/2011 e controle do TCU), conciliação contábil e bancária e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Contador (código 410) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.533 páginas com 2.962 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: orçamento público (Lei 4.320/1964, LRF, classificações da receita e da despesa, créditos adicionais, restos a pagar e o orçamento do Cofen), contabilidade aplicada ao setor público (sistemas, balanços e regimes contábeis), contabilidade geral e societária (Lei 6.404/1976 com as Leis 10.303/2001 e 11.941/2009, DFC, DMPL, DVA e CPCs), análise das demonstrações e relatórios gerenciais, auditoria e controle interno (papéis de trabalho, testes, revisão analítica, COSO e três linhas), tributos e retenções (CTN, Lei 10.833/2003, INSS, ISS, LC 123/2006, DCTFWeb e EFD-Reinf), folha de pagamento, provisões, encargos e eSocial, conselhos profissionais (anuidades da Lei 12.514/2011 e controle do TCU), conciliação contábil e bancária e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.532 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.533 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.962 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Orçamento público: Lei 4.320/1964, LRF, créditos adicionais, restos a pagar e orçamento do Cofen",
@@ -12003,7 +12003,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em Ciências Contábeis e registro no CRC",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1532,
+        "paginas": 1533,
         "questoes": 2962
       },
       "area": "administrativo"
@@ -12030,9 +12030,9 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ARQUIVISTA_2027",
-    "description": "Apostila digital para Arquivista (código 408) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.206 páginas com 2.356 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: fundamentos da arquivística (princípios, ciclo vital, funções arquivísticas, ética e estudos de usuários), políticas e legislação arquivística (Lei 8.159/1991, Decreto 4.073/2002, Decreto 12.939/2026, que criou o Siga e as novas regras das Comissões Permanentes de Avaliação, e a Lei 6.546/1978), diagnóstico, gestão de documentos e protocolo, classificação, avaliação, tabela de temporalidade, eliminação e microfilmagem (Lei 5.433/1968 e Decreto 1.799/1996), arranjo e descrição (ISAD(G), NOBRADE, ISAAR(CPF)), instrumentos de pesquisa, acesso à informação, LGPD nos arquivos e difusão, documentos digitais, SIGAD e e-ARQ Brasil, digitalização (Lei 12.682/2012 e Decreto 10.278/2020), assinaturas eletrônicas, preservação e curadoria digital (OAIS, RDC-Arq, Modelo Hipátia, Archivematica, AtoM e princípios FAIR) e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Arquivista (código 408) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.207 páginas com 2.356 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: fundamentos da arquivística (princípios, ciclo vital, funções arquivísticas, ética e estudos de usuários), políticas e legislação arquivística (Lei 8.159/1991, Decreto 4.073/2002, Decreto 12.939/2026, que criou o Siga e as novas regras das Comissões Permanentes de Avaliação, e a Lei 6.546/1978), diagnóstico, gestão de documentos e protocolo, classificação, avaliação, tabela de temporalidade, eliminação e microfilmagem (Lei 5.433/1968 e Decreto 1.799/1996), arranjo e descrição (ISAD(G), NOBRADE, ISAAR(CPF)), instrumentos de pesquisa, acesso à informação, LGPD nos arquivos e difusão, documentos digitais, SIGAD e e-ARQ Brasil, digitalização (Lei 12.682/2012 e Decreto 10.278/2020), assinaturas eletrônicas, preservação e curadoria digital (OAIS, RDC-Arq, Modelo Hipátia, Archivematica, AtoM e princípios FAIR) e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.206 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.207 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.356 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Legislação arquivística vigente: Lei 8.159/1991, Decreto 4.073/2002 e Decreto 12.939/2026 (Siga e CPAD)",
@@ -12168,7 +12168,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em Arquivologia",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1206,
+        "paginas": 1207,
         "questoes": 2356
       },
       "area": "administrativo"
@@ -12195,9 +12195,9 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ANALISTA_GESTAO_PESSOAS_2027",
-    "description": "Apostila digital para Analista de Gestão de Pessoas (código 402) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.349 páginas com 2.568 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: Administração Geral (planejamento, projetos, processos, qualidade e indicadores) e Administração Pública, fundamentos e gestão estratégica de pessoas (modelos, indicadores de turnover e absenteísmo, competências), recrutamento e seleção, cargos e salários, avaliação de desempenho, treinamento e desenvolvimento (Kirkpatrick, andragogia, educação corporativa), desenvolvimento organizacional, cultura, clima, motivação e liderança, administração de pessoal (contrato de trabalho, eSocial, folha de pagamento, férias, 13º, jornada com a EC 141/2026, ponto eletrônico, licenças e a nova licença-paternidade da Lei 15.371/2026), sistemas de informação em RH, qualidade de vida no trabalho, NRs e riscos psicossociais (NR-1), relações sindicais e negociação coletiva, Reforma Trabalhista, terceirização e trabalho temporário (Lei 6.019/1974), teletrabalho, inclusão da pessoa com deficiência (Lei 8.213/1991 e LBI), igualdade salarial (Lei 14.611/2023), Emprega + Mulheres (Lei 14.457/2022), estágio (Lei 11.788/2008), LGPD no RH e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Gestão de Pessoas (código 402) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.351 páginas com 2.568 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: Administração Geral (planejamento, projetos, processos, qualidade e indicadores) e Administração Pública, fundamentos e gestão estratégica de pessoas (modelos, indicadores de turnover e absenteísmo, competências), recrutamento e seleção, cargos e salários, avaliação de desempenho, treinamento e desenvolvimento (Kirkpatrick, andragogia, educação corporativa), desenvolvimento organizacional, cultura, clima, motivação e liderança, administração de pessoal (contrato de trabalho, eSocial, folha de pagamento, férias, 13º, jornada com a EC 141/2026, ponto eletrônico, licenças e a nova licença-paternidade da Lei 15.371/2026), sistemas de informação em RH, qualidade de vida no trabalho, NRs e riscos psicossociais (NR-1), relações sindicais e negociação coletiva, Reforma Trabalhista, terceirização e trabalho temporário (Lei 6.019/1974), teletrabalho, inclusão da pessoa com deficiência (Lei 8.213/1991 e LBI), igualdade salarial (Lei 14.611/2023), Emprega + Mulheres (Lei 14.457/2022), estágio (Lei 11.788/2008), LGPD no RH e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.349 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.351 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.568 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Jornada já com a EC 141/2026 (42 h em 16/12/2026, 40 h em 16/12/2027) e licença-paternidade da Lei 15.371/2026",
@@ -12333,7 +12333,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em Administração, Pedagogia, Psicologia ou RH + CRA/CRP",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1349,
+        "paginas": 1351,
         "questoes": 2568
       },
       "area": "administrativo"
@@ -12360,9 +12360,9 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ANALISTA_PESSOAL_2027",
-    "description": "Apostila digital para Analista de Pessoal (código 403) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.417 páginas com 2.752 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: Administração Geral (planejamento, projetos, processos, qualidade e indicadores) e Administração Pública, fundamentos e gestão estratégica de pessoas (modelos, indicadores de turnover e absenteísmo, competências), processos gerais de gestão de pessoas (recrutamento e seleção, cargos e salários, treinamento e avaliação de desempenho), administração de pessoal (admissão e desligamento, documentação funcional e prazos, aviso prévio proporcional, verbas rescisórias por modalidade, cálculo da folha com INSS 2026, IRRF, FGTS, horas extras, férias, 13º e encargos), obrigações digitais (eSocial, EFD-Reinf, DCTFWeb e FGTS Digital, que substituíram RAIS, CAGED e DIRF), jornada com a EC 141/2026, ponto eletrônico, adicional noturno, escalas, banco de horas, benefícios (vale-transporte, auxílio-alimentação e PAT) e sua concessão, alteração, suspensão e cancelamento, atuação como preposto em audiências trabalhistas, rotinas e fluxos do departamento pessoal, indicadores de folha e frequência, licenças e a nova licença-paternidade da Lei 15.371/2026, sistemas de informação em RH, qualidade de vida no trabalho, NRs e riscos psicossociais (NR-1), relações sindicais e negociação coletiva, Reforma Trabalhista, terceirização e trabalho temporário (Lei 6.019/1974), teletrabalho, inclusão da pessoa com deficiência (Lei 8.213/1991 e LBI), igualdade salarial (Lei 14.611/2023), Emprega + Mulheres (Lei 14.457/2022), estágio (Lei 11.788/2008), LGPD no RH e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Pessoal (código 403) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.418 páginas com 2.752 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: Administração Geral (planejamento, projetos, processos, qualidade e indicadores) e Administração Pública, fundamentos e gestão estratégica de pessoas (modelos, indicadores de turnover e absenteísmo, competências), processos gerais de gestão de pessoas (recrutamento e seleção, cargos e salários, treinamento e avaliação de desempenho), administração de pessoal (admissão e desligamento, documentação funcional e prazos, aviso prévio proporcional, verbas rescisórias por modalidade, cálculo da folha com INSS 2026, IRRF, FGTS, horas extras, férias, 13º e encargos), obrigações digitais (eSocial, EFD-Reinf, DCTFWeb e FGTS Digital, que substituíram RAIS, CAGED e DIRF), jornada com a EC 141/2026, ponto eletrônico, adicional noturno, escalas, banco de horas, benefícios (vale-transporte, auxílio-alimentação e PAT) e sua concessão, alteração, suspensão e cancelamento, atuação como preposto em audiências trabalhistas, rotinas e fluxos do departamento pessoal, indicadores de folha e frequência, licenças e a nova licença-paternidade da Lei 15.371/2026, sistemas de informação em RH, qualidade de vida no trabalho, NRs e riscos psicossociais (NR-1), relações sindicais e negociação coletiva, Reforma Trabalhista, terceirização e trabalho temporário (Lei 6.019/1974), teletrabalho, inclusão da pessoa com deficiência (Lei 8.213/1991 e LBI), igualdade salarial (Lei 14.611/2023), Emprega + Mulheres (Lei 14.457/2022), estágio (Lei 11.788/2008), LGPD no RH e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.417 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.418 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.752 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Jornada já com a EC 141/2026 (42 h em 16/12/2026, 40 h em 16/12/2027) e licença-paternidade da Lei 15.371/2026",
@@ -12500,7 +12500,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em Administração ou RH + CRA",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1417,
+        "paginas": 1418,
         "questoes": 2752
       },
       "area": "administrativo"
@@ -12527,9 +12527,9 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ANALISTA_SUPORTE_TECNICO_2027",
-    "description": "Apostila digital para Analista de Suporte Técnico (código 405) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.188 páginas com 2.485 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Língua Inglesa (textos técnicos de TI). Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: fundamentos de computação e sistemas operacionais, redes (OSI, TCP/IP, IPv4 e IPv6, DNS, DHCP, VPN), segurança da informação (criptografia, certificados, ameaças, backup e continuidade, ISO/IEC 27001 e 27002), banco de dados (modelagem, normalização, SQL, SQL aplicado ao suporte, backup completo, diferencial, incremental e de log, RPO e RTO, manutenção de índices e estatísticas, configuração de instâncias de SGBD), engenharia de software (ciclos de vida, Scrum e Kanban, UML, testes), governança e gestão de TI (ITIL 4, COBIT 2019, gestão de riscos, SLA e indicadores), atendimento e suporte ao usuário (service desk, registro, priorização por impacto e urgência, escalonamento, incidente, requisição e problema no ITIL, troubleshooting), sistemas operacionais e ambientes corporativos (Active Directory, GPO, permissões NTFS e de compartilhamento, administração de Linux, usuários e perfis, configuração de rede, instalação e atualização de softwares), infraestrutura (servidores, RAID, NAS e SAN, virtualização, falhas de hardware, impressoras e scanners, suporte a aplicações corporativas), monitoramento e melhoria contínua (SNMP, linha de base, disponibilidade, PDCA, relatórios e indicadores de atendimento) e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Suporte Técnico (código 405) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.193 páginas com 2.485 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Língua Inglesa (textos técnicos de TI). Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos: fundamentos de computação e sistemas operacionais, redes (OSI, TCP/IP, IPv4 e IPv6, DNS, DHCP, VPN), segurança da informação (criptografia, certificados, ameaças, backup e continuidade, ISO/IEC 27001 e 27002), banco de dados (modelagem, normalização, SQL, SQL aplicado ao suporte, backup completo, diferencial, incremental e de log, RPO e RTO, manutenção de índices e estatísticas, configuração de instâncias de SGBD), engenharia de software (ciclos de vida, Scrum e Kanban, UML, testes), governança e gestão de TI (ITIL 4, COBIT 2019, gestão de riscos, SLA e indicadores), atendimento e suporte ao usuário (service desk, registro, priorização por impacto e urgência, escalonamento, incidente, requisição e problema no ITIL, troubleshooting), sistemas operacionais e ambientes corporativos (Active Directory, GPO, permissões NTFS e de compartilhamento, administração de Linux, usuários e perfis, configuração de rede, instalação e atualização de softwares), infraestrutura (servidores, RAID, NAS e SAN, virtualização, falhas de hardware, impressoras e scanners, suporte a aplicações corporativas), monitoramento e melhoria contínua (SNMP, linha de base, disponibilidade, PDCA, relatórios e indicadores de atendimento) e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.188 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.193 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.485 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Service desk, chamados, impacto × urgência, escalonamento e indicadores (FCR, SLA, backlog)",
@@ -12667,7 +12667,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em TI, Computação, Sistemas ou Engenharia de Software/Computação",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1188,
+        "paginas": 1193,
         "questoes": 2485
       },
       "area": "administrativo"
@@ -12694,9 +12694,9 @@
     "currency": "brl",
     "priceCents": 3990,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_BIBLIOTECARIO_2027",
-    "description": "Apostila digital para Bibliotecário (código 409) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.158 páginas com 2.374 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos (Conhecimentos Técnicos): documentação, Biblioteconomia e Ciência da Informação, as cinco leis de Ranganathan, fontes jurídicas de informação, bibliografia e estudos de usuários; normas da ABNT (NBR 6023 referências, NBR 6028 resumos, NBR 6027 sumário, NBR 6034 índice, NBR 6032 abreviação de títulos de periódicos e guias de bibliotecas), indexação, resumos e índices; sistemas de classificação, CDU (tabelas, sinais e auxiliares) e tesauro; catalogação descritiva e de multimeios, catálogos, AACR2r, RDA, MARC 21, dados de autoridade, metadados, conversão e interoperabilidade (Z39.50 e OAI-PMH); organização e administração de bibliotecas, marketing da informação, centros de documentação, redes e sistemas e desenvolvimento de coleções; serviço de referência, alerta e DSI, estratégia de busca, bases de dados, metabuscador e automação (formatos de intercâmbio, XML, OPAC e documentos eletrônicos); bibliotecas digitais, segurança da informação, Web Semântica e ontologias, Catálogo Pinakes, BrCris, BDTD, repositórios institucionais e Rede Cariniana; e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Bibliotecário (código 409) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 01/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 1.161 páginas com 2.374 itens Certo ou Errado comentados (a prova do Cofen é de 120 itens Certo ou Errado, em que cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Legislação Específica (Lei 5.905/1973, normas do Cofen, LAI, LGPD, Lei 14.133/2021, improbidade e Lei 9.784/1999), Noções de Direito Constitucional e de Direito Administrativo. Específicos (Conhecimentos Técnicos): documentação, Biblioteconomia e Ciência da Informação, as cinco leis de Ranganathan, fontes jurídicas de informação, bibliografia e estudos de usuários; normas da ABNT (NBR 6023 referências, NBR 6028 resumos, NBR 6027 sumário, NBR 6034 índice, NBR 6032 abreviação de títulos de periódicos e guias de bibliotecas), indexação, resumos e índices; sistemas de classificação, CDU (tabelas, sinais e auxiliares) e tesauro; catalogação descritiva e de multimeios, catálogos, AACR2r, RDA, MARC 21, dados de autoridade, metadados, conversão e interoperabilidade (Z39.50 e OAI-PMH); organização e administração de bibliotecas, marketing da informação, centros de documentação, redes e sistemas e desenvolvimento de coleções; serviço de referência, alerta e DSI, estratégia de busca, bases de dados, metabuscador e automação (formatos de intercâmbio, XML, OPAC e documentos eletrônicos); bibliotecas digitais, segurança da informação, Web Semântica e ontologias, Catálogo Pinakes, BrCris, BDTD, repositórios institucionais e Rede Cariniana; e legislação e ética na Administração Pública. Inclui a prova discursiva com resposta-modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.158 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
+      "PDF único com 1.161 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)",
       "2.374 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Normas da ABNT vigentes: NBR 6023:2018, NBR 6028:2021, sumário, índice e abreviação de títulos",
@@ -12832,7 +12832,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em Biblioteconomia e registro no CRB",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1158,
+        "paginas": 1161,
         "questoes": 2374
       },
       "area": "administrativo"
@@ -13523,9 +13523,9 @@
     "currency": "brl",
     "priceCents": 7790,
     "stripePriceEnv": "STRIPE_PRICE_DPDF_ANALISTA_DIREITO_2027",
-    "description": "Apostila digital para Analista de Apoio à Assistência Judiciária — Direito e Legislação (cargo 1) da Defensoria Pública do Distrito Federal (DPDF), feita pelo Edital nº 1-DPDF, de 26/10/2026, do Instituto ACCESS, item por item do conteúdo programático. PDF de 4.186 páginas com 3.909 questões comentadas de múltipla escolha (A a E, no formato da prova) e 2 simulados de 70 questões na distribuição exata do edital: 21 de Conhecimentos Básicos (peso 1) e 49 de Conhecimentos Específicos (peso 2). Básicos: Língua Portuguesa, Lei Orgânica do Distrito Federal e Lei Complementar distrital nº 828/2010 (Defensoria Pública do DF), Lei Complementar nº 840/2011 (regime jurídico dos servidores do DF), conhecimentos sobre o Distrito Federal e a RIDE, Plano Distrital de Política para Mulheres e Lei distrital nº 7.462/2024, Lei Maria da Penha, Noções de Informática (com LGPD e processo eletrônico) e Noções de Primeiros Socorros. Específicos: Direito Constitucional (controle de constitucionalidade, processo legislativo na LODF e Defensoria Pública), Direito Administrativo, Direito Civil, Direito Processual Civil (gratuidade da justiça e prerrogativas da Defensoria), Direito Penal, Direito Processual Penal (juiz das garantias, audiência de custódia e ANPP), Direito da Criança e do Adolescente, Direito do Consumidor (com superendividamento), Direitos Difusos e Coletivos (ação civil pública, ação popular e coisa julgada coletiva), Direitos Humanos (sistemas global e interamericano) e Normas Institucionais da Defensoria Pública e da DPDF (LC 80/1994, Lei distrital nº 4.516/2010 e resoluções do Conselho Superior, inclusive a Resolução nº 271/2023, sobre a comprovação da necessidade). Inclui a prova discursiva (dissertação de 30 linhas e 3 questões de 20 linhas) com respostas-modelo, a lei seca das normas do edital em texto vigente e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Apoio à Assistência Judiciária — Direito e Legislação (cargo 1) da Defensoria Pública do Distrito Federal (DPDF), feita pelo Edital nº 1-DPDF, de 26/10/2026, do Instituto ACCESS, item por item do conteúdo programático. PDF de 4.192 páginas com 3.909 questões comentadas de múltipla escolha (A a E, no formato da prova) e 2 simulados de 70 questões na distribuição exata do edital: 21 de Conhecimentos Básicos (peso 1) e 49 de Conhecimentos Específicos (peso 2). Básicos: Língua Portuguesa, Lei Orgânica do Distrito Federal e Lei Complementar distrital nº 828/2010 (Defensoria Pública do DF), Lei Complementar nº 840/2011 (regime jurídico dos servidores do DF), conhecimentos sobre o Distrito Federal e a RIDE, Plano Distrital de Política para Mulheres e Lei distrital nº 7.462/2024, Lei Maria da Penha, Noções de Informática (com LGPD e processo eletrônico) e Noções de Primeiros Socorros. Específicos: Direito Constitucional (controle de constitucionalidade, processo legislativo na LODF e Defensoria Pública), Direito Administrativo, Direito Civil, Direito Processual Civil (gratuidade da justiça e prerrogativas da Defensoria), Direito Penal, Direito Processual Penal (juiz das garantias, audiência de custódia e ANPP), Direito da Criança e do Adolescente, Direito do Consumidor (com superendividamento), Direitos Difusos e Coletivos (ação civil pública, ação popular e coisa julgada coletiva), Direitos Humanos (sistemas global e interamericano) e Normas Institucionais da Defensoria Pública e da DPDF (LC 80/1994, Lei distrital nº 4.516/2010 e resoluções do Conselho Superior, inclusive a Resolução nº 271/2023, sobre a comprovação da necessidade). Inclui a prova discursiva (dissertação de 30 linhas e 3 questões de 20 linhas) com respostas-modelo, a lei seca das normas do edital em texto vigente e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 4.186 páginas, feito pelo Edital nº 1-DPDF (Instituto ACCESS)",
+      "PDF único com 4.192 páginas, feito pelo Edital nº 1-DPDF (Instituto ACCESS)",
       "3.909 questões comentadas de múltipla escolha (A a E), no formato da prova",
       "2 simulados de 70 questões (21 Básicos com peso 1 + 49 Específicos com peso 2)",
       "LODF, LC distrital nº 828/2010 e LC nº 840/2011 em texto vigente, conferido no SINJ-DF",
@@ -13661,7 +13661,7 @@
         "inscricoes": "03/12/2026 a 07/01/2027",
         "requisito": "Graduação em Direito (sem exigência de OAB)",
         "url": "https://concursos.access.org.br/informacoes/172/",
-        "paginas": 4186,
+        "paginas": 4192,
         "questoes": 3909
       },
       "area": "administrativo"
@@ -13688,9 +13688,9 @@
     "currency": "brl",
     "priceCents": 3490,
     "stripePriceEnv": "STRIPE_PRICE_COFEN_ENFERMEIRO_2027",
-    "description": "Apostila digital para Enfermeiro (cargo 411) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 1/2026 do Instituto Quadrix, item por item do conteúdo programático do cargo. PDF de 1.650 páginas com 3.039 itens Certo ou Errado comentados (a prova do Cofen tem 120 itens Certo ou Errado, e cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Complementares: Noções de Direito Constitucional (CF, art. 5º e arts. 196 a 200), Noções de Direito Administrativo (Conselhos de Fiscalização Profissional, empregado público, PAD pela Res. Cofen 645/2020) e legislação específica (Lei 5.905/1973, Lei 14.133/2021, Res. Cofen 507/2016, 726/2023 e 751/2024, LAI, LGPD, Leis 8.429/1992, 9.784/1999 e 12.846/2013). Específicos do cargo 411: exercício profissional (Lei 7.498/1986 e Decreto 94.406/1987, Lei 2.604/1955, Código Penal, CTN art. 78, estágio e Estatuto dos Direitos do Paciente), Código de Ética (Res. 564/2017) e resoluções de atuação, inclusive telenfermagem (Res. 696/2022); regularidade inscricional, registro de empresa, ART, consultório e especialidades (Res. 769/2024, 721/2023, 782/2025, 568/2018, 581/2018) e anuidades (Lei 12.514/2011, na redação da Lei 14.195/2021); relatórios, Portal da Transparência (Res. 785/2025), atividades finalísticas (Res. 798/2025), Pró-Ética, porte dos Regionais, educação corporativa (Res. 778/2025) e educação permanente em saúde; planejamento da força de trabalho (Parecer Normativo Cofen 1/2024), PN 3/2017, Código de Processo Ético (Res. 706/2022), Comissões de Ética, desagravo e assédio; Processo de Enfermagem (Res. 736/2024), registros (Res. 514/2016 e 754/2024), segurança do paciente (Política Nacional de Qualidade e Segurança do Paciente), RDC 63/2011, SUS (Leis 8.080 e 8.142/1990) e políticas de saúde; biossegurança, IRAS, resíduos, segurança do trabalho, gerenciamento, documentos técnicos, compliance e Ouvidoria (Res. 796/2025). Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática (com Microsoft 365, Google Workspace e Inteligência Artificial). Inclui discursiva com resposta-modelo, lei seca das normas cobradas e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Enfermeiro (cargo 411) do Conselho Federal de Enfermagem (Cofen), feita pelo Concurso Público nº 1/2026 do Instituto Quadrix, item por item do conteúdo programático do cargo. PDF de 1.651 páginas com 3.039 itens Certo ou Errado comentados (a prova do Cofen tem 120 itens Certo ou Errado, e cada erro anula um acerto) e 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos. Complementares: Noções de Direito Constitucional (CF, art. 5º e arts. 196 a 200), Noções de Direito Administrativo (Conselhos de Fiscalização Profissional, empregado público, PAD pela Res. Cofen 645/2020) e legislação específica (Lei 5.905/1973, Lei 14.133/2021, Res. Cofen 507/2016, 726/2023 e 751/2024, LAI, LGPD, Leis 8.429/1992, 9.784/1999 e 12.846/2013). Específicos do cargo 411: exercício profissional (Lei 7.498/1986 e Decreto 94.406/1987, Lei 2.604/1955, Código Penal, CTN art. 78, estágio e Estatuto dos Direitos do Paciente), Código de Ética (Res. 564/2017) e resoluções de atuação, inclusive telenfermagem (Res. 696/2022); regularidade inscricional, registro de empresa, ART, consultório e especialidades (Res. 769/2024, 721/2023, 782/2025, 568/2018, 581/2018) e anuidades (Lei 12.514/2011, na redação da Lei 14.195/2021); relatórios, Portal da Transparência (Res. 785/2025), atividades finalísticas (Res. 798/2025), Pró-Ética, porte dos Regionais, educação corporativa (Res. 778/2025) e educação permanente em saúde; planejamento da força de trabalho (Parecer Normativo Cofen 1/2024), PN 3/2017, Código de Processo Ético (Res. 706/2022), Comissões de Ética, desagravo e assédio; Processo de Enfermagem (Res. 736/2024), registros (Res. 514/2016 e 754/2024), segurança do paciente (Política Nacional de Qualidade e Segurança do Paciente), RDC 63/2011, SUS (Leis 8.080 e 8.142/1990) e políticas de saúde; biossegurança, IRAS, resíduos, segurança do trabalho, gerenciamento, documentos técnicos, compliance e Ouvidoria (Res. 796/2025). Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática (com Microsoft 365, Google Workspace e Inteligência Artificial). Inclui discursiva com resposta-modelo, lei seca das normas cobradas e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.650 páginas, feito pelo Concurso Público nº 1/2026 do Cofen (Instituto Quadrix), cargo 411",
+      "PDF único com 1.651 páginas, feito pelo Concurso Público nº 1/2026 do Cofen (Instituto Quadrix), cargo 411",
       "3.039 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Complementares completos: Direito Constitucional, Direito Administrativo e legislação específica do edital",
@@ -13832,7 +13832,7 @@
         "inscricoes": "26/11/2026 a 11/01/2027",
         "requisito": "Graduação em Enfermagem, registro ativo no Coren e 6 meses de experiência",
         "url": "https://www.quadrix.org.br/informacoes/3002/",
-        "paginas": 1650,
+        "paginas": 1651,
         "questoes": 3039
       },
       "area": "saude"
@@ -15936,9 +15936,9 @@
     "currency": "brl",
     "priceCents": 2790,
     "stripePriceEnv": "STRIPE_PRICE_DIREITO_CONSTITUCIONAL_ADMINISTRATIVO_CONCURSOS",
-    "description": "Apostila de Direito Constitucional e Direito Administrativo para qualquer concurso: 13 módulos em 807 páginas, com teoria direta, tabelas de revisão e as pegadinhas das bancas. Princípios fundamentais, direitos e garantias (art. 5º) e remédios constitucionais, direitos sociais, nacionalidade e direitos políticos, organização do Estado e competências, Administração Pública e servidores na Constituição (arts. 37 a 41), Poderes e processo legislativo, princípios, organização, poderes e atos administrativos, responsabilidade civil do Estado, processo administrativo (Lei nº 9.784/1999), licitações e contratos (Lei nº 14.133/2021), servidores federais (Lei nº 8.112/1990), improbidade (Lei nº 8.429/1992, com a Lei nº 14.230/2021) e Lei de Acesso à Informação. 1.759 questões comentadas, com letra da lei conferida no texto oficial, itens de Certo ou Errado, 2 simulados de 40 questões e audiobook em 8 capítulos com resumo narrado.",
+    "description": "Apostila de Direito Constitucional e Direito Administrativo para qualquer concurso: 13 módulos em 808 páginas, com teoria direta, tabelas de revisão e as pegadinhas das bancas. Princípios fundamentais, direitos e garantias (art. 5º) e remédios constitucionais, direitos sociais, nacionalidade e direitos políticos, organização do Estado e competências, Administração Pública e servidores na Constituição (arts. 37 a 41), Poderes e processo legislativo, princípios, organização, poderes e atos administrativos, responsabilidade civil do Estado, processo administrativo (Lei nº 9.784/1999), licitações e contratos (Lei nº 14.133/2021), servidores federais (Lei nº 8.112/1990), improbidade (Lei nº 8.429/1992, com a Lei nº 14.230/2021) e Lei de Acesso à Informação. 1.759 questões comentadas, com letra da lei conferida no texto oficial, itens de Certo ou Errado, 2 simulados de 40 questões e audiobook em 8 capítulos com resumo narrado.",
     "seoTitle": "Direito Constitucional e Administrativo | Trilha Aprova",
-    "seoDescription": "Direito Constitucional e Administrativo para concursos: 807 páginas, 1.759 questões comentadas, letra da lei vigente, 2 simulados e audiobook.",
+    "seoDescription": "Direito Constitucional e Administrativo para concursos: 808 páginas, 1.759 questões comentadas, letra da lei vigente, 2 simulados e audiobook.",
     "storefront": {
       "badge": "DIREITO CONSTITUCIONAL E ADMINISTRATIVO • TODAS AS BANCAS",
       "cover3d": "/assets/capa-direito-constitucional-administrativo-concursos-completa-3d.webp",
@@ -15948,7 +15948,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "13 módulos · 807 páginas: da CF à Lei 14.133"
+          "detalhe": "13 módulos · 808 páginas: da CF à Lei 14.133"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -15991,7 +15991,7 @@
       "downsell": []
     },
     "proofPoints": [
-      "807 páginas em 13 módulos, com leitura confortável",
+      "808 páginas em 13 módulos, com leitura confortável",
       "1.759 questões comentadas, com o texto literal da lei no gabarito",
       "Itens de Certo ou Errado no estilo Cebraspe",
       "2 simulados de 40 questões com gabarito comentado",
@@ -17755,9 +17755,9 @@
     "currency": "brl",
     "priceCents": 4090,
     "stripePriceEnv": "STRIPE_PRICE_CAMARA_SANTA_HELENA_ANALISTA_2027",
-    "description": "Apostila digital para Analista Legislativo da Câmara Municipal de Santa Helena de Goiás/GO, Concurso Público 01/2026, banca ITAME, prova em 21/02/2027. PDF único de 972 páginas com 1.787 questões comentadas de 4 alternativas, no formato da prova de nível superior: Língua Portuguesa, Matemática, Informática (com PowerPoint e Outlook), Conhecimentos Gerais e todos os Conhecimentos Específicos e Legislação (peso 3): Constituição e Município (arts. 18, 29, 29-A, 30, 31, 37 a 41 e 163 a 169) e Constituição de Goiás, processo legislativo, técnica legislativa (LC 95/1998 e Decreto 12.002/2024), LINDB, Direito Administrativo e processo administrativo, gestão de processos, projetos, pessoas e patrimônio, AFO, Lei 4.320/1964, LRF, LC 131/2009 e contabilidade pública, licitações (Lei 14.133/2021 e LC 123/2006), convênios e parcerias (Lei 13.019/2014), controle e TCM-GO (Lei 15.958/2007), LAI, Lei 13.460/2017, LGPD, improbidade, Lei Anticorrupção, governança, gestão documental, assinaturas eletrônicas, Governo Digital, indicadores e redação técnica, Lei Orgânica, Regimento Interno (Resolução 180/2020), Estatuto (Lei 1.664/1992) e as Leis 3.207 e 3.208/2023 da Câmara. 2 simulados de 40 questões e audiobook em 8 capítulos.",
+    "description": "Apostila digital para Analista Legislativo da Câmara Municipal de Santa Helena de Goiás/GO, Concurso Público 01/2026, banca ITAME, prova em 21/02/2027. PDF único de 973 páginas com 1.787 questões comentadas de 4 alternativas, no formato da prova de nível superior: Língua Portuguesa, Matemática, Informática (com PowerPoint e Outlook), Conhecimentos Gerais e todos os Conhecimentos Específicos e Legislação (peso 3): Constituição e Município (arts. 18, 29, 29-A, 30, 31, 37 a 41 e 163 a 169) e Constituição de Goiás, processo legislativo, técnica legislativa (LC 95/1998 e Decreto 12.002/2024), LINDB, Direito Administrativo e processo administrativo, gestão de processos, projetos, pessoas e patrimônio, AFO, Lei 4.320/1964, LRF, LC 131/2009 e contabilidade pública, licitações (Lei 14.133/2021 e LC 123/2006), convênios e parcerias (Lei 13.019/2014), controle e TCM-GO (Lei 15.958/2007), LAI, Lei 13.460/2017, LGPD, improbidade, Lei Anticorrupção, governança, gestão documental, assinaturas eletrônicas, Governo Digital, indicadores e redação técnica, Lei Orgânica, Regimento Interno (Resolução 180/2020), Estatuto (Lei 1.664/1992) e as Leis 3.207 e 3.208/2023 da Câmara. 2 simulados de 40 questões e audiobook em 8 capítulos.",
     "proofPoints": [
-      "PDF único com 972 páginas",
+      "PDF único com 973 páginas",
       "1.787 questões comentadas, 4 alternativas como na prova",
       "2 simulados de 40 questões com a distribuição e os pesos do nível superior",
       "Constituição e Município, técnica legislativa (LC 95/1998) e LINDB",
@@ -17842,7 +17842,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "972 páginas: todo o edital de nível superior"
+          "detalhe": "973 páginas: todo o edital de nível superior"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -17867,7 +17867,7 @@
         "inscricoes": "13/12/2026 a 13/01/2027",
         "requisito": "Curso superior completo em qualquer área",
         "url": "https://www.itame.com.br/",
-        "paginas": 972,
+        "paginas": 973,
         "questoes": 1787
       },
       "area": "administrativo"
@@ -18545,9 +18545,9 @@
     "currency": "brl",
     "priceCents": 11890,
     "stripePriceEnv": "STRIPE_PRICE_RECEITA_FEDERAL_AUDITOR_FISCAL_2027",
-    "description": "Apostila digital pré-edital para Auditor-Fiscal da Receita Federal do Brasil, organizada pelo programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e todo o conteúdo pela legislação vigente em dezembro de 2026, conferida no texto oficial. PDF único de 3.957 páginas com 4.315 questões comentadas de múltipla escolha (A a E, modelo FGV), 2 simulados de 140 questões (80 básicas + 60 específicas), módulo de discursiva com questões-modelo e caderno de lei seca. Conhecimentos básicos: Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Economia, Administração Geral e Pública e Fluência em Dados (com a Portaria RFB 647/2026 sobre inteligência artificial). Conhecimentos específicos: Contabilidade Geral e Avançada, Auditoria, Direito Tributário (CTN, reforma tributária da EC 132/2023, IBS, CBS e Imposto Seletivo, processo administrativo fiscal e Código de Defesa do Contribuinte, a LC 225/2026), Direito Previdenciário, Legislação Tributária (IR com a Lei 15.270/2025, IPI, IOF, PIS/Cofins, CSLL, Simples Nacional e Regulamento da CBS), Comércio Internacional e Legislação Aduaneira (Regulamento Aduaneiro). Audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital pré-edital para Auditor-Fiscal da Receita Federal do Brasil, organizada pelo programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e todo o conteúdo pela legislação vigente em dezembro de 2026, conferida no texto oficial. PDF único de 3.958 páginas com 4.315 questões comentadas de múltipla escolha (A a E, modelo FGV), 2 simulados de 140 questões (80 básicas + 60 específicas), módulo de discursiva com questões-modelo e caderno de lei seca. Conhecimentos básicos: Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Economia, Administração Geral e Pública e Fluência em Dados (com a Portaria RFB 647/2026 sobre inteligência artificial). Conhecimentos específicos: Contabilidade Geral e Avançada, Auditoria, Direito Tributário (CTN, reforma tributária da EC 132/2023, IBS, CBS e Imposto Seletivo, processo administrativo fiscal e Código de Defesa do Contribuinte, a LC 225/2026), Direito Previdenciário, Legislação Tributária (IR com a Lei 15.270/2025, IPI, IOF, PIS/Cofins, CSLL, Simples Nacional e Regulamento da CBS), Comércio Internacional e Legislação Aduaneira (Regulamento Aduaneiro). Audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 3.957 páginas",
+      "PDF único com 3.958 páginas",
       "4.315 questões comentadas de múltipla escolha (A a E, modelo FGV)",
       "2 simulados de 140 questões: 80 básicas + 60 específicas, na divisão do programa de 2026",
       "Segue o programa provisório de 27/11/2026, retificado em 30/11/2026",
@@ -18622,7 +18622,7 @@
     },
     "preEdital": true,
     "preEditalFit": "Esta é uma edição pré-edital para Auditor-Fiscal da Receita Federal. O conteúdo segue o programa provisório divulgado em 27/11/2026 e retificado em 30/11/2026, e a estrutura da prova é a do último edital (Edital nº 1/2022, FGV), adaptada à nova divisão das disciplinas. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo.",
-    "preEditalLead": "Comece antes do edital da Receita Federal: 3.957 páginas, 4.315 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 118,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, feita pelo programa provisório de 2026 e pela legislação de dezembro de 2026, com atualização gratuita quando o novo edital for publicado.",
+    "preEditalLead": "Comece antes do edital da Receita Federal: 3.958 páginas, 4.315 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 118,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, feita pelo programa provisório de 2026 e pela legislação de dezembro de 2026, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "O concurso de Auditor-Fiscal da Receita Federal já tem edital publicado?",
@@ -18650,7 +18650,7 @@
       },
       {
         "q": "Quanto custa a apostila da Receita Federal Auditor-Fiscal?",
-        "a": "R$ 118,90 em pagamento único, com PDF de 3.957 páginas, 4.315 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital."
+        "a": "R$ 118,90 em pagamento único, com PDF de 3.958 páginas, 4.315 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital."
       },
       {
         "q": "Onde comprar a apostila em PDF?",
@@ -18658,7 +18658,7 @@
       }
     ],
     "seoTitle": "Apostila Receita Federal Auditor-Fiscal em PDF | Trilha Aprova",
-    "seoDescription": "Comprar apostila Receita Federal Auditor-Fiscal em PDF (pré-edital FGV): 3.957 páginas, 4.315 questões, LC 225, reforma tributária e audiobook.",
+    "seoDescription": "Comprar apostila Receita Federal Auditor-Fiscal em PDF (pré-edital FGV): 3.958 páginas, 4.315 questões, LC 225, reforma tributária e audiobook.",
     "storefront": {
       "badge": "RECEITA FEDERAL • AUDITOR-FISCAL • EDIÇÃO PRÉ-EDITAL",
       "cover3d": "/assets/capa-receita-federal-auditor-fiscal-2027-completa-3d.webp",
@@ -18668,7 +18668,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "3.957 páginas: básicos + todos os específicos"
+          "detalhe": "3.958 páginas: básicos + todos os específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -18693,7 +18693,7 @@
         "inscricoes": "21/12/2026 a 04/02/2027",
         "requisito": "Curso superior completo em qualquer área",
         "url": "https://www.gov.br/receitafederal/pt-br",
-        "paginas": 3957,
+        "paginas": 3958,
         "questoes": 4315
       },
       "area": "administrativo"
@@ -18720,9 +18720,9 @@
     "currency": "brl",
     "priceCents": 11090,
     "stripePriceEnv": "STRIPE_PRICE_RECEITA_FEDERAL_ANALISTA_TRIBUTARIO_2027",
-    "description": "Apostila digital pré-edital para Analista-Tributário da Receita Federal do Brasil, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e todo o conteúdo pela legislação vigente em dezembro de 2026, conferida no texto oficial. PDF único de 3.647 páginas com 4.028 questões comentadas de múltipla escolha (A a E, modelo FGV), 2 simulados de 140 questões (86 básicas + 54 específicas), módulo de discursiva com questões-modelo e caderno de lei seca. Conhecimentos básicos: Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Administração Geral e Pública e Finanças Públicas e Fluência em Dados (com a Portaria RFB 647/2026). Conhecimentos específicos: Contabilidade Geral (Estrutura Conceitual, NBC TG 25, 27, 16 e 04, folha e demonstrações), Direito Tributário (CTN, Constituição com a reforma tributária da EC 132/2023, processo administrativo fiscal e Código de Defesa do Contribuinte, LC 225/2026), Direito Previdenciário, Legislação Tributária (IR com a Lei 15.270/2025, CSLL, PIS/Cofins, IPI, IOF, ITR, Cide-Combustíveis, CBS, Imposto Seletivo e Simples Nacional) e Legislação Aduaneira (Regulamento Aduaneiro, regimes especiais, OEA e Remessa Conforme). Audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital pré-edital para Analista-Tributário da Receita Federal do Brasil, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e todo o conteúdo pela legislação vigente em dezembro de 2026, conferida no texto oficial. PDF único de 3.648 páginas com 4.028 questões comentadas de múltipla escolha (A a E, modelo FGV), 2 simulados de 140 questões (86 básicas + 54 específicas), módulo de discursiva com questões-modelo e caderno de lei seca. Conhecimentos básicos: Língua Portuguesa, Língua Inglesa, Raciocínio Lógico-Matemático e Estatística, Direito Constitucional, Direito Administrativo, Administração Geral e Pública e Finanças Públicas e Fluência em Dados (com a Portaria RFB 647/2026). Conhecimentos específicos: Contabilidade Geral (Estrutura Conceitual, NBC TG 25, 27, 16 e 04, folha e demonstrações), Direito Tributário (CTN, Constituição com a reforma tributária da EC 132/2023, processo administrativo fiscal e Código de Defesa do Contribuinte, LC 225/2026), Direito Previdenciário, Legislação Tributária (IR com a Lei 15.270/2025, CSLL, PIS/Cofins, IPI, IOF, ITR, Cide-Combustíveis, CBS, Imposto Seletivo e Simples Nacional) e Legislação Aduaneira (Regulamento Aduaneiro, regimes especiais, OEA e Remessa Conforme). Audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 3.647 páginas",
+      "PDF único com 3.648 páginas",
       "4.028 questões comentadas de múltipla escolha (A a E, modelo FGV)",
       "Segue o programa provisório de Analista-Tributário de 27/11/2026",
       "2 simulados de 140 questões: a distribuição de 2022 (70 + 70) aplicada à divisão de 2026",
@@ -18797,7 +18797,7 @@
     },
     "preEdital": true,
     "preEditalFit": "Esta é uma edição pré-edital para Analista-Tributário da Receita Federal, organizada pelo programa provisório divulgado em 27/11/2026, com a estrutura de prova do último edital (Edital nº 1/2022, FGV) e a legislação vigente em dezembro de 2026. O concurso foi autorizado (Portaria MGI nº 5.505/2026), e o edital foi publicado em dezembro de 2026, depois do fechamento desta edição: confira o conteúdo programático no edital antes de comprar; quem comprou recebe a atualização sem custo.",
-    "preEditalLead": "Comece antes do edital da Receita Federal: 3.647 páginas no programa provisório de 27/11/2026, 4.028 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 110,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, com atualização gratuita quando o novo edital for publicado.",
+    "preEditalLead": "Comece antes do edital da Receita Federal: 3.648 páginas no programa provisório de 27/11/2026, 4.028 questões comentadas no modelo FGV, 2 simulados de 140 questões, discursiva, lei seca vigente e audiobook em 8 capítulos, por R$ 110,90 em pagamento único. Esta é uma edição pré-edital da Trilha Aprova, com atualização gratuita quando o novo edital for publicado.",
     "faqExtra": [
       {
         "q": "O concurso da Receita Federal já tem edital publicado?",
@@ -18821,7 +18821,7 @@
       },
       {
         "q": "Quanto custa a apostila da Receita Federal Analista-Tributário?",
-        "a": "R$ 110,90 em pagamento único, com PDF de 3.647 páginas, 4.028 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital."
+        "a": "R$ 110,90 em pagamento único, com PDF de 3.648 páginas, 4.028 questões comentadas, 2 simulados de 140 questões, discursiva, lei seca e audiobook, com atualização gratuita quando sair o novo edital."
       },
       {
         "q": "Onde comprar a apostila em PDF?",
@@ -18829,7 +18829,7 @@
       }
     ],
     "seoTitle": "Apostila Receita Federal Analista-Tributário em PDF | Trilha Aprova",
-    "seoDescription": "Comprar apostila Receita Federal Analista-Tributário em PDF (pré-edital FGV, programa de 27/11/2026): 3.647 páginas, 4.028 questões e audiobook.",
+    "seoDescription": "Comprar apostila Receita Federal Analista-Tributário em PDF (pré-edital FGV, programa de 27/11/2026): 3.648 páginas, 4.028 questões e audiobook.",
     "storefront": {
       "badge": "RECEITA FEDERAL • ANALISTA-TRIBUTÁRIO • EDIÇÃO PRÉ-EDITAL",
       "cover3d": "/assets/capa-receita-federal-analista-tributario-2027-completa-3d.webp",
@@ -18839,7 +18839,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "3.647 páginas: básicos + todos os específicos do programa de 2026"
+          "detalhe": "3.648 páginas: básicos + todos os específicos do programa de 2026"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -18864,7 +18864,7 @@
         "inscricoes": "21/12/2026 a 04/02/2027",
         "requisito": "Curso superior completo em qualquer área",
         "url": "https://www.gov.br/receitafederal/pt-br",
-        "paginas": 3647,
+        "paginas": 3648,
         "questoes": 4028
       },
       "area": "administrativo"
@@ -23008,9 +23008,9 @@
     "currency": "brl",
     "priceCents": 3490,
     "stripePriceEnv": "STRIPE_PRICE_GUARDA_CIVIL_MUNICIPAL_ANGRA_DOS_REIS_2026",
-    "description": "Apostila digital para Guarda Civil Municipal de Angra dos Reis (RJ), feita pelo Edital nº 01/2026 do IDIB (200 vagas + 250 de cadastro de reserva, R$ 3.872,27 + 30% de periculosidade, prova prevista para 24/01/2027). PDF de 1.694 páginas com 2.172 questões comentadas de cinco alternativas (A a E), no formato do IDIB, 2 simulados de 60 questões na proporção da prova (40 de Conhecimentos Gerais e 20 de Conhecimentos Específicos), guia da redação de 20 a 30 linhas com os critérios do edital e lei seca de todas as normas do Anexo II. Conhecimentos Específicos completos: Direitos Humanos (DUDH, Pacto de São José, Regras de Bangkok, Código de Conduta e Princípios Básicos da ONU, Portaria MJSP nº 855/2025), Direito Penal e Processual Penal (com feminicídio, vicaricídio e os crimes de 2026) e Legislação Extravagante: Estatuto Geral das Guardas, lei da GCMAR (Lei nº 2.872/2012, já com a Lei nº 4.049/2022), Estatuto do Desarmamento, Abuso de Autoridade, uso da força, Lei nº 9.099/1995, CTB e Resolução CONTRAN nº 996/2023, ECA e crimes ambientais. Direito Administrativo com o Regime Jurídico de Angra (Lei nº 412/1995) e Direito Constitucional com o setor nuclear (CNEN, ANSN, SIPRON, INB), o Livro Azul das Guardas e o Susp. Português, Raciocínio Lógico e Informática. Audiobook incluso, em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Guarda Civil Municipal de Angra dos Reis (RJ), feita pelo Edital nº 01/2026 do IDIB (200 vagas + 250 de cadastro de reserva, R$ 3.872,27 + 30% de periculosidade, prova prevista para 24/01/2027). PDF de 1.695 páginas com 2.172 questões comentadas de cinco alternativas (A a E), no formato do IDIB, 2 simulados de 60 questões na proporção da prova (40 de Conhecimentos Gerais e 20 de Conhecimentos Específicos), guia da redação de 20 a 30 linhas com os critérios do edital e lei seca de todas as normas do Anexo II. Conhecimentos Específicos completos: Direitos Humanos (DUDH, Pacto de São José, Regras de Bangkok, Código de Conduta e Princípios Básicos da ONU, Portaria MJSP nº 855/2025), Direito Penal e Processual Penal (com feminicídio, vicaricídio e os crimes de 2026) e Legislação Extravagante: Estatuto Geral das Guardas, lei da GCMAR (Lei nº 2.872/2012, já com a Lei nº 4.049/2022), Estatuto do Desarmamento, Abuso de Autoridade, uso da força, Lei nº 9.099/1995, CTB e Resolução CONTRAN nº 996/2023, ECA e crimes ambientais. Direito Administrativo com o Regime Jurídico de Angra (Lei nº 412/1995) e Direito Constitucional com o setor nuclear (CNEN, ANSN, SIPRON, INB), o Livro Azul das Guardas e o Susp. Português, Raciocínio Lógico e Informática. Audiobook incluso, em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.694 páginas, feito pelo Edital nº 01/2026 da Prefeitura de Angra dos Reis (IDIB)",
+      "PDF único com 1.695 páginas, feito pelo Edital nº 01/2026 da Prefeitura de Angra dos Reis (IDIB)",
       "2.172 questões comentadas com cinco alternativas (A a E), no formato do IDIB",
       "2 simulados de 60 questões na proporção da prova: 40 de Conhecimentos Gerais e 20 de Conhecimentos Específicos",
       "Lei da GCMAR (Lei nº 2.872/2012) consolidada com a Lei nº 4.049/2022 e o Estatuto Geral das Guardas",
@@ -23098,7 +23098,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.694 páginas: Específicos, Direito, Português, RLM e Informática"
+          "detalhe": "1.695 páginas: Específicos, Direito, Português, RLM e Informática"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -23123,7 +23123,7 @@
         "inscricoes": "18/11/2026 a 21/12/2026",
         "requisito": "Ensino médio completo e CNH categoria AB; altura mínima de 1,60 m (homens) e 1,55 m (mulheres)",
         "url": "https://www.idib.org.br/",
-        "paginas": 1694,
+        "paginas": 1695,
         "questoes": 2172
       },
       "area": "seguranca"
@@ -23137,7 +23137,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila da Guarda Civil Municipal de Angra dos Reis?",
-        "a": "R$ 34,90 em pagamento único, com PDF de 1.694 páginas, 2.172 questões comentadas de cinco alternativas, 2 simulados de 60 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 34,90 em pagamento único, com PDF de 1.695 páginas, 2.172 questões comentadas de cinco alternativas, 2 simulados de 60 questões, guia de redação, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "q": "Como é a prova do IDIB para Guarda Civil Municipal de Angra dos Reis?",
@@ -23176,9 +23176,9 @@
     "currency": "brl",
     "priceCents": 4890,
     "stripePriceEnv": "STRIPE_PRICE_GUARDA_MUNICIPAL_SAO_GONCALO_2026",
-    "description": "Apostila digital para Guarda Municipal Nível II da Prefeitura de São Gonçalo (RJ), feita pelo Edital nº 001/PMSG/2026 do Instituto Selecon (100 vagas + cadastro de reserva de até 500, vencimento inicial de R$ 3.172,96). PDF de 1.754 páginas com 2.359 questões comentadas de quatro alternativas (A a D), no formato do Selecon, 2 simulados de 80 questões na proporção da prova e caderno de lei seca. Conhecimentos Específicos completos (peso 2, 40 dos 100 pontos): Estatuto da Guarda Municipal de São Gonçalo (Lei nº 1.625/2026), Estatuto dos Servidores de São Gonçalo (Lei nº 1.416/2022), Estatuto Geral das Guardas (Lei nº 13.022/2014) e Susp (Lei nº 13.675/2018), com as duas leis municipais na íntegra. Noções de Direito Constitucional (com a Constituição do Estado do RJ, art. 77), Administrativo, Penal e Processual Penal; Legislação Extravagante (hediondos, abuso de autoridade, tortura, ECA, desarmamento, crimes ambientais, Maria da Penha, drogas, organizações criminosas, lavagem e CTB); Língua Portuguesa e Informática (Windows, Linux, Word e Writer, Excel e Calc, PowerPoint e Impress, redes e segurança). Situação do concurso atualizada: cronograma suspenso por decisão judicial em 23/11/2026, com novas datas a divulgar. Audiobook incluso, em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Guarda Municipal Nível II da Prefeitura de São Gonçalo (RJ), feita pelo Edital nº 001/PMSG/2026 do Instituto Selecon (100 vagas + cadastro de reserva de até 500, vencimento inicial de R$ 3.172,96). PDF de 1.756 páginas com 2.359 questões comentadas de quatro alternativas (A a D), no formato do Selecon, 2 simulados de 80 questões na proporção da prova e caderno de lei seca. Conhecimentos Específicos completos (peso 2, 40 dos 100 pontos): Estatuto da Guarda Municipal de São Gonçalo (Lei nº 1.625/2026), Estatuto dos Servidores de São Gonçalo (Lei nº 1.416/2022), Estatuto Geral das Guardas (Lei nº 13.022/2014) e Susp (Lei nº 13.675/2018), com as duas leis municipais na íntegra. Noções de Direito Constitucional (com a Constituição do Estado do RJ, art. 77), Administrativo, Penal e Processual Penal; Legislação Extravagante (hediondos, abuso de autoridade, tortura, ECA, desarmamento, crimes ambientais, Maria da Penha, drogas, organizações criminosas, lavagem e CTB); Língua Portuguesa e Informática (Windows, Linux, Word e Writer, Excel e Calc, PowerPoint e Impress, redes e segurança). Situação do concurso atualizada: cronograma suspenso por decisão judicial em 23/11/2026, com novas datas a divulgar. Audiobook incluso, em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.754 páginas, feito pelo Edital nº 001/PMSG/2026 da Prefeitura de São Gonçalo (Instituto Selecon)",
+      "PDF único com 1.756 páginas, feito pelo Edital nº 001/PMSG/2026 da Prefeitura de São Gonçalo (Instituto Selecon)",
       "2.359 questões comentadas com quatro alternativas (A a D), no formato do Selecon",
       "2 simulados de 80 questões na proporção da prova: Português, Direito, Legislação Extravagante, Específicos e Informática",
       "Leis Municipais nº 1.625/2026 (Estatuto da Guarda) e nº 1.416/2022 (Estatuto dos Servidores) explicadas e na íntegra",
@@ -23260,7 +23260,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.754 páginas: Específicos, Direito, Legislação Extravagante, Português e Informática"
+          "detalhe": "1.756 páginas: Específicos, Direito, Legislação Extravagante, Português e Informática"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -23285,7 +23285,7 @@
         "inscricoes": "28/09/2026 a 15/12/2026",
         "requisito": "Ensino médio completo e CNH categoria AB ou superior; 18 a 35 anos; altura mínima de 1,60 m (homens) e 1,55 m (mulheres)",
         "url": "https://selecon.selecao.net.br/informacoes/73/",
-        "paginas": 1754,
+        "paginas": 1756,
         "questoes": 2359
       },
       "area": "seguranca"
@@ -23299,7 +23299,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila da Guarda Municipal de São Gonçalo?",
-        "a": "R$ 48,90 em pagamento único, com PDF de 1.754 páginas, 2.359 questões comentadas de quatro alternativas, 2 simulados de 80 questões, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 48,90 em pagamento único, com PDF de 1.756 páginas, 2.359 questões comentadas de quatro alternativas, 2 simulados de 80 questões, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "q": "Como é a prova do Selecon para Guarda Municipal de São Gonçalo?",
@@ -24307,9 +24307,9 @@
     "currency": "brl",
     "priceCents": 2290,
     "stripePriceEnv": "STRIPE_PRICE_CONFEF_ASSISTENTE_ADMINISTRATIVO_2027",
-    "description": "Apostila digital para Assistente Administrativo do Conselho Federal de Educação Física (CONFEF), feita pelo Edital nº 1/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 905 páginas com 1.779 itens Certo ou Errado comentados, entre eles 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos (cada erro anula um acerto). Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Microsoft 365, Google Workspace e inteligência artificial; ética, improbidade administrativa (Lei 8.429/1992) e processo administrativo (Lei 9.784/1999); LAI e LGPD; Sistema CONFEF/CREFs (Lei 9.696/1998 e Regimento Interno do CONFEF). Específicos: noções de administração e atendimento ao público, redação oficial, protocolo e arquivologia (Lei 8.159/1991), licitações e contratos (Lei 14.133/2021), convênios e prestação de contas, materiais e patrimônio. Inclui guia da redação de Atualidades com modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Assistente Administrativo do Conselho Federal de Educação Física (CONFEF), feita pelo Edital nº 1/2026 do Instituto Quadrix, item por item do conteúdo programático. PDF de 907 páginas com 1.779 itens Certo ou Errado comentados, entre eles 2 simulados de 120 itens no formato exato da prova: 40 de Conhecimentos Básicos, 30 de Conhecimentos Complementares e 50 de Conhecimentos Específicos (cada erro anula um acerto). Básicos: Língua Portuguesa, Raciocínio Lógico e Matemática e Noções de Informática. Complementares: Microsoft 365, Google Workspace e inteligência artificial; ética, improbidade administrativa (Lei 8.429/1992) e processo administrativo (Lei 9.784/1999); LAI e LGPD; Sistema CONFEF/CREFs (Lei 9.696/1998 e Regimento Interno do CONFEF). Específicos: noções de administração e atendimento ao público, redação oficial, protocolo e arquivologia (Lei 8.159/1991), licitações e contratos (Lei 14.133/2021), convênios e prestação de contas, materiais e patrimônio. Inclui guia da redação de Atualidades com modelo, lei seca das normas do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 905 páginas, feito pelo Edital nº 1/2026 do CONFEF (Instituto Quadrix)",
+      "PDF único com 907 páginas, feito pelo Edital nº 1/2026 do CONFEF (Instituto Quadrix)",
       "1.779 itens Certo ou Errado comentados, no formato da prova",
       "2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)",
       "Sistema CONFEF/CREFs: Lei 9.696/1998 e Regimento Interno do CONFEF",
@@ -24445,7 +24445,7 @@
         "inscricoes": "02/12/2026 a 11/01/2027",
         "requisito": "Ensino médio completo",
         "url": "https://www.quadrix.org.br/informacoes/3077/",
-        "paginas": 905,
+        "paginas": 907,
         "questoes": 1779
       },
       "area": "administrativo"
