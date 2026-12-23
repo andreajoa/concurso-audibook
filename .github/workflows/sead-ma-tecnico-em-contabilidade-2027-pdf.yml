@@ -10,10 +10,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 928746380
-  SRC_SIZE: 17886486
-  RES_ASSET: 928746380
-  RES_SIZE: 17886486
+  SRC_ASSET: 928781661
+  SRC_SIZE: 17886478
+  RES_ASSET: 928781661
+  RES_SIZE: 17886478
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: sead-ma-tecnico-em-contabilidade-2027, PASTA: 'SEAD-MA Técnico em Contabilidade 2027', MINPAG: 1350, VIVO: 0, DEVE: 'Gabarito comentado|FCC', NAO: 'ajustada ao recorte|§ §|Redação dada pela|Incluído pela|(VETADO)'}
+          - {SLUG: sead-ma-tecnico-em-contabilidade-2027, PASTA: 'SEAD-MA Técnico em Contabilidade 2027', MINPAG: 1300, VIVO: 0, DEVE: 'Gabarito comentado|FCC', NAO: 'ajustada ao recorte|§ §|Redação dada pela|Incluído pela|(VETADO)'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}

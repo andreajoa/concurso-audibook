@@ -10,10 +10,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 928747543
-  SRC_SIZE: 18605727
-  RES_ASSET: 928747543
-  RES_SIZE: 18605727
+  SRC_ASSET: 928781857
+  SRC_SIZE: 18605721
+  RES_ASSET: 928781857
+  RES_SIZE: 18605721
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: seplan-ma-analista-financas-controle-2027, PASTA: 'SEPLAN-MA Analista Finanças e Controle 2027', MINPAG: 2050, VIVO: 0, DEVE: 'Gabarito comentado|FCC', NAO: 'ajustada ao recorte|§ §|Redação dada pela|Incluído pela|(VETADO)'}
+          - {SLUG: seplan-ma-analista-financas-controle-2027, PASTA: 'SEPLAN-MA Analista Finanças e Controle 2027', MINPAG: 2000, VIVO: 0, DEVE: 'Gabarito comentado|FCC', NAO: 'ajustada ao recorte|§ §|Redação dada pela|Incluído pela|(VETADO)'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
