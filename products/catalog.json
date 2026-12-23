@@ -27801,5 +27801,185 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "osasco-inspetor-de-alunos-2027": {
+    "slug": "osasco-inspetor-de-alunos-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Prefeitura do Município de Osasco (SP) — Concurso Público nº 03/2026 (Fundação VUNESP): Inspetor de Alunos",
+    "examBoard": "VUNESP",
+    "category": "Concursos públicos",
+    "name": "Apostila Prefeitura de Osasco 2027 Inspetor de Alunos (VUNESP) em PDF + audiobook",
+    "shortName": "Osasco — Inspetor de Alunos",
+    "edition": "Pós-edital · edição de 23/12/2026 · Edital do Concurso Público nº 03/2026 da Prefeitura de Osasco (Fundação VUNESP)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos a Inspetor de Alunos da Prefeitura de Osasco (SP): 50 vagas de nível médio nas escolas municipais",
+    "currency": "brl",
+    "priceCents": 2890,
+    "stripePriceEnv": "STRIPE_PRICE_OSASCO_INSPETOR_DE_ALUNOS_2027",
+    "description": "Apostila digital para Inspetor de Alunos da Prefeitura de Osasco (SP), feita pelo Edital do Concurso Público nº 03/2026 da Fundação VUNESP, item por item do Anexo II do cargo. PDF único de 964 páginas com 1.557 questões comentadas de cinco alternativas (A a E), no padrão VUNESP, contando os 2 simulados de 40 questões na proporção exata da prova: 10 de Língua Portuguesa, 10 de Matemática e 20 de Conhecimentos Específicos. Nos Específicos: movimentação dos alunos, normas da escola, atendimento em caso de necessidade e transporte de materiais; comportamento profissional e relações interpessoais; função social da escola, gestão democrática e desenvolvimento integral; educação inclusiva e deficiências; valorização das diferenças, mediação e combate ao bullying (Lei 13.185/2015); Constituição, ECA e LDB nos artigos do edital; Diretrizes Curriculares da Educação Básica e do Ensino Fundamental; e o Regimento Comum das escolas de Osasco explicado. Traz a teoria de Português e Matemática do programa, o texto das leis federais e resoluções do CNE no recorte do edital e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 964 páginas, feito pelo Edital nº 03/2026 de Osasco (VUNESP)",
+      "1.557 questões comentadas de cinco alternativas, no padrão VUNESP",
+      "2 simulados de 40 questões na proporção exata da prova (10 + 10 + 20)",
+      "Rotina do inspetor: entrada, recreio, corredores, saída, excursões e primeiros socorros",
+      "Educação inclusiva, com a obra de Ropoli (2010) indicada no edital",
+      "Mediação de conflitos e bullying (Leis 13.185/2015 e 14.811/2024)",
+      "Constituição, ECA e LDB comentados nos artigos do edital",
+      "Matemática do programa com contas resolvidas passo a passo",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "osasco-inspetor-de-alunos-2027/images/capa.png",
+      "pdfKey": "osasco-inspetor-de-alunos-2027/docs/apostila-osasco-inspetor-de-alunos-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Osasco_Inspetor_de_Alunos.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Osasco Inspetor de Alunos (revisão da véspera)",
+        "key": "osasco-inspetor-de-alunos-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Osasco_Inspetor_de_Alunos.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "O concurso de Inspetor de Alunos de Osasco e Língua Portuguesa",
+          "key": "osasco-inspetor-de-alunos-2027/audio/pt-br-v1/01-o-concurso-e-lingua-portuguesa.mp3",
+          "downloadName": "01-o-concurso-e-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática",
+          "key": "osasco-inspetor-de-alunos-2027/audio/pt-br-v1/02-matematica.mp3",
+          "downloadName": "02-matematica.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "A rotina do inspetor: movimentação, normas, atendimento e materiais",
+          "key": "osasco-inspetor-de-alunos-2027/audio/pt-br-v1/03-rotina-do-inspetor.mp3",
+          "downloadName": "03-rotina-do-inspetor.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Comportamento profissional, relações interpessoais e ética",
+          "key": "osasco-inspetor-de-alunos-2027/audio/pt-br-v1/04-comportamento-relacoes-e-etica.mp3",
+          "downloadName": "04-comportamento-relacoes-e-etica.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Função social da escola, gestão democrática e desenvolvimento integral",
+          "key": "osasco-inspetor-de-alunos-2027/audio/pt-br-v1/05-educacao-escola-e-sociedade.mp3",
+          "downloadName": "05-educacao-escola-e-sociedade.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Educação inclusiva, deficiências e recepção de alunos",
+          "key": "osasco-inspetor-de-alunos-2027/audio/pt-br-v1/06-educacao-inclusiva-e-deficiencias.mp3",
+          "downloadName": "06-educacao-inclusiva-e-deficiencias.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Diferenças, desigualdade, mediação e combate ao bullying",
+          "key": "osasco-inspetor-de-alunos-2027/audio/pt-br-v1/07-diferencas-mediacao-e-bullying.mp3",
+          "downloadName": "07-diferencas-mediacao-e-bullying.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Constituição, ECA, LDB, diretrizes curriculares e Regimento Comum",
+          "key": "osasco-inspetor-de-alunos-2027/audio/pt-br-v1/08-legislacao-diretrizes-e-regimento.mp3",
+          "downloadName": "08-legislacao-diretrizes-e-regimento.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-03-07",
+      "confirmed": false,
+      "source": "Fundação VUNESP, Edital do Concurso Público nº 03/2026 da Prefeitura de Osasco, de 23/11/2026 — inscrições das 10h de 09/12/2026 às 23h59 de 18/01/2027; prova objetiva de Inspetor de Alunos prevista para 07/03/2027, à tarde",
+      "sourceUrl": "https://www.vunesp.com.br/"
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila de Inspetor de Alunos da Prefeitura de Osasco?",
+        "a": "R$ 28,90 em pagamento único, com PDF de 964 páginas, 1.557 questões comentadas de cinco alternativas, 2 simulados de 40 questões, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Inspetor de Alunos em Osasco e qual é o salário?",
+        "a": "O edital abre 50 vagas: 37 de ampla concorrência, 10 para pessoas negras e indígenas e 3 para pessoas com deficiência. A jornada é de 40 horas semanais e o salário é de R$ 1.770,15, mais cesta básica mensal, vale-cesta de Natal anual e auxílio-transporte, conforme o edital."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova de Inspetor de Alunos de Osasco e qual é a banca?",
+        "a": "A banca é a Fundação VUNESP. As inscrições vão das 10h de 09/12/2026 às 23h59 de 18/01/2027, com taxa de R$ 71,00. A prova objetiva está prevista para 07/03/2027, no período da tarde, com 3 horas de duração."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova de Inspetor de Alunos de Osasco?",
+        "a": "São 40 questões de cinco alternativas: 10 de Língua Portuguesa, 10 de Matemática e 20 de Conhecimentos Específicos. A nota é acertos × 100 ÷ 40. Passa quem faz 50 pontos ou mais (20 acertos) e não zera nenhuma disciplina. Não há redação, prova prática nem títulos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai nos Conhecimentos Específicos de Inspetor de Alunos?",
+        "a": "Movimentação dos alunos, ordem e normas da escola, atendimento em caso de necessidade, transporte de materiais, comportamento profissional, relações interpessoais, função social da escola, gestão democrática, educação inclusiva, valorização das diferenças, mediação, bullying, artigos da Constituição, do ECA e da LDB, diretrizes curriculares e o Regimento Comum das escolas de Osasco."
+      },
+      {
+        "id": "requisito",
+        "q": "Qual é o requisito para Inspetor de Alunos em Osasco?",
+        "a": "Ensino médio completo."
+      },
+      {
+        "id": "regimento",
+        "q": "A apostila traz o Regimento Comum das escolas de Osasco?",
+        "a": "Ela explica os pontos do Regimento Comum (Decreto Municipal nº 10.941/2014) que envolvem o trabalho do inspetor e indica o endereço oficial do texto integral, o mesmo citado no edital. O decreto completo não está reproduzido no PDF."
+      }
+    ],
+    "seoTitle": "Apostila Osasco 2027 Inspetor de Alunos VUNESP em PDF",
+    "seoDescription": "Apostila Prefeitura de Osasco Inspetor de Alunos (VUNESP, prova 07/03/2027): 1.557 questões, 2 simulados de 40, lei seca e audiobook. R$ 28,90.",
+    "storefront": {
+      "badge": "OSASCO 2027 • INSPETOR DE ALUNOS • VUNESP",
+      "cover3d": "/assets/capa-osasco-inspetor-de-alunos-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Osasco: 50 vagas de Inspetor de Alunos (nível médio, R$ 1.770,15). Programa completo, lei seca e 1.557 questões",
+      "shortTag": "Osasco · Inspetor de Alunos",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "964 páginas: Específicos, Português e Matemática"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 40 + 1.477 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "CF, ECA, LDB, Lei do Bullying, inclusão e Resoluções CNE/CEB 4 e 7/2010"
+        }
+      ],
+      "subheadline": "Inspetor de Alunos · Ensino médio · Banca VUNESP · Prova em 07/03/2027",
+      "comboCovers": [
+        "/assets/capa-osasco-inspetor-de-alunos-2027-simulados-3d.webp",
+        "/assets/capa-osasco-inspetor-de-alunos-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Prefeitura do Município de Osasco (SP)",
+        "cargo": "Inspetor de Alunos",
+        "salario": "R$ 1.770,15 (40h)",
+        "vagas": 50,
+        "taxa": "R$ 71,00",
+        "inscricoes": "09/12/2026 a 18/01/2027",
+        "requisito": "Ensino médio completo",
+        "url": "https://www.vunesp.com.br/",
+        "paginas": 964,
+        "questoes": 1557
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }

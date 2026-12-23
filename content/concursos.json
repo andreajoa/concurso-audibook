@@ -44,6 +44,43 @@
   "capturedAt": "2026-11-26"
  },
  {
+  "id": "sp-osasco-prefeitura-03-2026",
+  "orgao": "Prefeitura do Município de Osasco (SP)",
+  "municipio": "Osasco",
+  "uf": "SP",
+  "banca": "Fundação VUNESP",
+  "edital": "Concurso Público nº 03/2026",
+  "status": "inscricoes_abertas",
+  "inscricaoInicio": "2026-12-09",
+  "inscricaoFim": "2027-01-18",
+  "dataProva": "2027-03-07",
+  "dataProvaConfirmada": false,
+  "vagas": 107,
+  "salarioMin": 1770.15,
+  "salarioMax": 8856.7,
+  "escolaridade": [
+   "fundamental",
+   "medio",
+   "superior"
+  ],
+  "cargos": [
+   "Inspetor de Alunos",
+   "Técnico em Farmácia",
+   "Fiscal Tributário",
+   "Agente Fiscal de Meio Ambiente",
+   "Auxiliar de Necropsia",
+   "Bibliotecário"
+  ],
+  "taxaInscricao": 71.0,
+  "sourceUrl": "https://www.vunesp.com.br/",
+  "editalUrl": "https://www.vunesp.com.br/",
+  "produtos": [
+   "osasco-inspetor-de-alunos-2027"
+  ],
+  "resumo": "Concurso da Prefeitura de Osasco com 107 vagas de níveis fundamental, médio, técnico e superior, organizado pela Fundação VUNESP. O cargo com mais vagas é Inspetor de Alunos: 50 vagas, ensino médio, R$ 1.770,15 por 40 horas semanais e taxa de R$ 71,00. Inscrições das 10h de 09/12/2026 às 23h59 de 18/01/2027. A prova objetiva de Inspetor de Alunos está prevista para 07/03/2027, à tarde.",
+  "capturedAt": "2026-12-23"
+ },
+ {
   "id": "df-cofen-01-2026",
   "orgao": "Conselho Federal de Enfermagem (Cofen)",
   "municipio": "Brasília",
