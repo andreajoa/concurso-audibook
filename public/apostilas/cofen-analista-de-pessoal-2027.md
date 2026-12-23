@@ -1,11 +1,11 @@
 # Apostila Cofen Analista de Pessoal (Quadrix) — PDF + Audiobook
 
-> Apostila Cofen 2027 Analista de Pessoal (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 1.417 páginas e 2.752 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao cargo de Analista de Pessoal do Conselho Federal de Enfermagem, graduados em Administração ou Recursos Humanos, em Brasília/DF. Referências para a seleção dos assuntos e o treino de questões: Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 403: Analista de Pessoal e a banca Instituto Quadrix.
+> Apostila Cofen 2027 Analista de Pessoal (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 1.418 páginas e 2.752 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao cargo de Analista de Pessoal do Conselho Federal de Enfermagem, graduados em Administração ou Recursos Humanos, em Brasília/DF. Referências para a seleção dos assuntos e o treino de questões: Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 403: Analista de Pessoal e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cofen-analista-de-pessoal-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cofen-analista-de-pessoal-2027.md
 - **Preço:** R$ 39,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.417 páginas e 2.752 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.418 páginas e 2.752 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos ao cargo de Analista de Pessoal do Conselho Federal de Enfermagem, graduados em Administração ou Recursos Humanos, em Brasília/DF
 - **Concurso / referência:** Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 403: Analista de Pessoal · Banca Instituto Quadrix · Pós-edital · edição de 03/12/2026 · Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)
 - **Autoria editorial:** Trilha Aprova
@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.417 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)
+- PDF único com 1.418 páginas, feito pelo Concurso Público nº 01/2026 do Cofen (Instituto Quadrix)
 - 2.752 itens Certo ou Errado comentados, no formato da prova
 - 2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)
 - Jornada já com a EC 141/2026 (42 h em 16/12/2026, 40 h em 16/12/2027) e licença-paternidade da Lei 15.371/2026

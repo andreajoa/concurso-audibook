@@ -1,11 +1,11 @@
 # Apostila FASE-MA Direito — Concurso Unificado MA (FCC) — PDF + Audiobook
 
-> Apostila FASE-MA 2027 Especialista Socioeducativo Direito · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 55,90, em pagamento único, que reúne 2.462 páginas e 2.448 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Especialista Socioeducativo – Direito da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 25 do Concurso Unificado MA, com graduação em Direito. Referências para a seleção dos assuntos e o treino de questões: Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 25: Especialista Socioeducativo – Direito e a banca FCC (Fundação Carlos Chagas).
+> Apostila FASE-MA 2027 Especialista Socioeducativo Direito · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 55,90, em pagamento único, que reúne 2.464 páginas e 2.448 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Especialista Socioeducativo – Direito da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 25 do Concurso Unificado MA, com graduação em Direito. Referências para a seleção dos assuntos e o treino de questões: Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 25: Especialista Socioeducativo – Direito e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/fase-ma-especialista-socioeducativo-direito-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/fase-ma-especialista-socioeducativo-direito-2027.md
 - **Preço:** R$ 55,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 2.462 páginas e 2.448 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 2.464 páginas e 2.448 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Especialista Socioeducativo – Direito da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 25 do Concurso Unificado MA, com graduação em Direito
 - **Concurso / referência:** Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 25: Especialista Socioeducativo – Direito · Banca FCC (Fundação Carlos Chagas) · Pós-edital · edição de 12/12/2026 · Edital nº 02/2026 (FCC), publicado em 01/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 50 + 2.348 questões comentadas
-2. **Apostila Completa** — 2.462 páginas: Gerais, Específicos e redação
+2. **Apostila Completa** — 2.464 páginas: Gerais, Específicos e redação
 3. **Lei Seca Socioeducativa e Jurídica** — 25 normas: ECA, SINASE, Estatuto MA, Juizados, MS, ACP
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 2.462 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 25
+- PDF único com 2.464 páginas, feito pelo Edital nº 02/2026 (FCC), cargo 25
 - 2.448 questões comentadas com cinco alternativas, no estilo FCC
 - 2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2
 - ECA comentado, Lei nº 13.431/2017, SINASE, PIA e Resoluções CONANDA nº 113, 119, 160 e 252
@@ -63,7 +63,7 @@ R$ 55,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o r
 O material é voltado a Especialista Socioeducativo – Direito da Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), cargo 25 do Concurso Unificado MA, com graduação em Direito. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — Fundação de Atendimento Socioeducativo do Maranhão (FASE-MA), Edital nº 02/2026 (FCC), cargo 25: Especialista Socioeducativo – Direito. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Direito da FASE-MA?
-R$ 55,90 em pagamento único, com PDF de 2.462 páginas, 2.448 questões comentadas (incluindo 2 simulados de 50 questões), curso de redação no modelo FCC, lei seca das 25 normas do Anexo V e audiobook em 8 capítulos + resumo.
+R$ 55,90 em pagamento único, com PDF de 2.464 páginas, 2.448 questões comentadas (incluindo 2 simulados de 50 questões), curso de redação no modelo FCC, lei seca das 25 normas do Anexo V e audiobook em 8 capítulos + resumo.
 
 ### O que cai na prova de Especialista Socioeducativo – Direito da FASE-MA?
 Pelo Edital nº 02/2026 (FCC), cargo 25: 20 questões de Conhecimentos Gerais (Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática), com peso 1, e 30 de Conhecimentos Específicos, com peso 2: ECA, Lei nº 13.431/2017, SINASE e resoluções do CONANDA e do CNJ, Lei de Tortura, Lei estadual nº 12.900/2026, Direito Constitucional com a Constituição do Maranhão, Direito Administrativo com o Estatuto dos servidores (Lei nº 6.107/1994) e Direito Civil e Processual Civil, com Juizados e Fazenda Pública em juízo. Há ainda uma redação dissertativo-argumentativa.

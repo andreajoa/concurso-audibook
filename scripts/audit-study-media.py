@@ -575,6 +575,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 672,
         'topics': ['eags 2028', 'sargento da', 'eletrônica (bet)', 'thévenin', 'kirchhoff', 'flip-flop', 'gussow', 'malvino', 'gabarito comentado — simulado 2'],
     },
+    'seedf-analista-apoio-administrativo-2027': {
+        'pages': 1415,
+        'topics': ['seedf', 'apoio administrativo', 'instituto quadrix', 'lei nº 14.133', 'lei nº 4.320', 'redação oficial', 'patrimônio', 'gabarito comentado — simulado 2'],
+    },
     'seedf-professor-pedagogia-2027': {
         'pages': 1324,
         'topics': ['seedf', 'pedagogia', 'instituto quadrix', 'lei nº 5.105', 'lei nº 15.388', 'currículo em movimento', 'estratégia de matrícula', 'gabarito comentado — simulado 2'],

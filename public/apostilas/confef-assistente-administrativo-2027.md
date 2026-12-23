@@ -1,11 +1,11 @@
 # Apostila CONFEF Assistente Administrativo (Quadrix) — PDF + Audiobook
 
-> Apostila CONFEF 2026 Assistente Administrativo (Quadrix) + audiobook é um material digital de R$ 22,90, em pagamento único, que reúne 905 páginas e 1.779 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao cargo de Assistente Administrativo do Conselho Federal de Educação Física, nível médio, com lotação em Brasília. Referências para a seleção dos assuntos e o treino de questões: Conselho Federal de Educação Física (CONFEF) — Concurso Público, Edital nº 1/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo e a banca Instituto Quadrix.
+> Apostila CONFEF 2026 Assistente Administrativo (Quadrix) + audiobook é um material digital de R$ 22,90, em pagamento único, que reúne 907 páginas e 1.779 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao cargo de Assistente Administrativo do Conselho Federal de Educação Física, nível médio, com lotação em Brasília. Referências para a seleção dos assuntos e o treino de questões: Conselho Federal de Educação Física (CONFEF) — Concurso Público, Edital nº 1/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/confef-assistente-administrativo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/confef-assistente-administrativo-2027.md
 - **Preço:** R$ 22,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 905 páginas e 1.779 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 907 páginas e 1.779 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos ao cargo de Assistente Administrativo do Conselho Federal de Educação Física, nível médio, com lotação em Brasília
 - **Concurso / referência:** Conselho Federal de Educação Física (CONFEF) — Concurso Público, Edital nº 1/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo · Banca Instituto Quadrix · Pós-edital · edição de 18/12/2026 · Edital nº 1/2026 do CONFEF (Instituto Quadrix)
 - **Autoria editorial:** Trilha Aprova
@@ -19,7 +19,7 @@
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 905 páginas, feito pelo Edital nº 1/2026 do CONFEF (Instituto Quadrix)
+- PDF único com 907 páginas, feito pelo Edital nº 1/2026 do CONFEF (Instituto Quadrix)
 - 1.779 itens Certo ou Errado comentados, no formato da prova
 - 2 simulados de 120 itens (40 Básicos + 30 Complementares + 50 Específicos)
 - Sistema CONFEF/CREFs: Lei 9.696/1998 e Regimento Interno do CONFEF

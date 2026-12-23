@@ -1,11 +1,11 @@
 # Apostila Câmara dos Deputados — Engenharia Civil (Cebraspe) — PDF + Audiobook
 
-> Apostila Câmara dos Deputados 2027 Analista Legislativo Engenharia Civil (Cebraspe) + audiobook é um material digital de R$ 52,90, em pagamento único, que reúne 974 páginas e 2.389 questões comentadas, resumo em áudio e 10 capítulos de audiobook. O estudo é direcionado a Engenheiros civis que vão disputar o cargo de Analista Legislativo – Engenharia Civil (cargo 6) da Câmara dos Deputados: formados em Engenharia Civil (ou em outro bacharelado em Engenharia com grade curricular equivalente), com registro no Crea, que farão a prova do Cebraspe em 17/01/2027. Referências para a seleção dos assuntos e o treino de questões: Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 6: Analista Legislativo – Especialidade: Engenheiro – Área: Engenharia Civil e a banca Cebraspe.
+> Apostila Câmara dos Deputados 2027 Analista Legislativo Engenharia Civil (Cebraspe) + audiobook é um material digital de R$ 52,90, em pagamento único, que reúne 973 páginas e 2.389 questões comentadas, resumo em áudio e 10 capítulos de audiobook. O estudo é direcionado a Engenheiros civis que vão disputar o cargo de Analista Legislativo – Engenharia Civil (cargo 6) da Câmara dos Deputados: formados em Engenharia Civil (ou em outro bacharelado em Engenharia com grade curricular equivalente), com registro no Crea, que farão a prova do Cebraspe em 17/01/2027. Referências para a seleção dos assuntos e o treino de questões: Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 6: Analista Legislativo – Especialidade: Engenheiro – Área: Engenharia Civil e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-engenharia-civil-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-engenharia-civil-2027.md
 - **Preço:** R$ 52,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 974 páginas e 2.389 questões comentadas + resumo em áudio + 10 capítulos de audiobook
+- **Formatos incluídos:** 973 páginas e 2.389 questões comentadas + resumo em áudio + 10 capítulos de audiobook
 - **Indicado para:** Engenheiros civis que vão disputar o cargo de Analista Legislativo – Engenharia Civil (cargo 6) da Câmara dos Deputados: formados em Engenharia Civil (ou em outro bacharelado em Engenharia com grade curricular equivalente), com registro no Crea, que farão a prova do Cebraspe em 17/01/2027
 - **Concurso / referência:** Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 6: Analista Legislativo – Especialidade: Engenheiro – Área: Engenharia Civil · Banca Cebraspe · Pós-edital · edição de 16/12/2026 · Edital nº 1/2026 (Cebraspe), de 02/10/2026, consolidado até a retificação nº 7 (18/11/2026)
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 180 + 2.029 questões comentadas
-2. **Apostila Completa** — 974 páginas: P1, P2 e discursiva
+2. **Apostila Completa** — 973 páginas: P1, P2 e discursiva
 3. **Lei Seca** — 14 normas: Lei 5.194/1966 (profissão), Lei 6.496/1977 (ART), Decreto 7.983/2013 (orçamento de obras), Lei 14.133/2021, Regimento Interno, Constituição, LAI e LGPD
 - **Audiobook (10 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- 974 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 6 – Engenharia Civil
+- 973 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 6 – Engenharia Civil
 - 2.389 itens comentados no padrão Certo ou Errado do Cebraspe
 - 2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo
 - Fundações e contenções: sondagem SPT, sapatas, estacas, radier, muros de arrimo e cortinas
@@ -68,7 +68,7 @@ R$ 52,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o r
 O material é voltado a Engenheiros civis que vão disputar o cargo de Analista Legislativo – Engenharia Civil (cargo 6) da Câmara dos Deputados: formados em Engenharia Civil (ou em outro bacharelado em Engenharia com grade curricular equivalente), com registro no Crea, que farão a prova do Cebraspe em 17/01/2027. A seleção dos assuntos segue o conteúdo programático do edital de Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 6: Analista Legislativo – Especialidade: Engenheiro – Área: Engenharia Civil. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Qual o preço da apostila de Engenharia Civil da Câmara dos Deputados?
-R$ 52,90, pago uma vez só. Você recebe o PDF de 974 páginas com 2.389 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca de 14 normas e o audiobook em 10 capítulos com resumo.
+R$ 52,90, pago uma vez só. Você recebe o PDF de 973 páginas com 2.389 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca de 14 normas e o audiobook em 10 capítulos com resumo.
 
 ### O que cai na prova de Engenharia Civil da Câmara dos Deputados?
 A P2 do cargo 6 tem seis itens: projetos (fundações, contenções, estruturas de concreto armado, aço e madeira, materiais, CAD e BIM); noções de projetos complementares e de arquitetura; orçamento de obras (BDI, composições de custo, cronograma físico-financeiro e PERT-CPM); acompanhamento e execução de obras; manutenção predial e patologia; e fiscalização de obras e serviços contratados. A P1 traz os Conhecimentos Básicos, com Regimento Interno da Câmara.
