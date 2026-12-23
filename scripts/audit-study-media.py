@@ -263,7 +263,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['policial penal', 'pernambuco', 'execução penal', 'cebraspe', 'gabarito', 'simulado'],
     },
     'guarda-municipal-campinas-2026': {
-        'pages': 1420,
+        'pages': 1421,
         'topics': ['guarda municipal', 'campinas', '13.022', 'gabarito', 'simulado'],
     },
     'cetesb-tecnico-administrativo-2026': {
@@ -574,6 +574,10 @@ PRODUCT_EXPECTATIONS = {
     'eags-2028-eletronica': {
         'pages': 672,
         'topics': ['eags 2028', 'sargento da', 'eletrônica (bet)', 'thévenin', 'kirchhoff', 'flip-flop', 'gussow', 'malvino', 'gabarito comentado — simulado 2'],
+    },
+    'seedf-professor-pedagogia-2027': {
+        'pages': 1324,
+        'topics': ['seedf', 'pedagogia', 'instituto quadrix', 'lei nº 5.105', 'lei nº 15.388', 'currículo em movimento', 'estratégia de matrícula', 'gabarito comentado — simulado 2'],
     },
     'confef-assistente-administrativo-2027': {
         'pages': 905,
