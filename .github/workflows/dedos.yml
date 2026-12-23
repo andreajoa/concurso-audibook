@@ -1,0 +1,230 @@
+name: Correção 22/12 - RCP em bebê, "til" no áudio e EC 138
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/dedos.yml']
+permissions:
+  contents: write
+concurrency:
+  group: dedos
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { slug: aparecida-de-goiania-agente-educativo-2026, asset: 924746732, size: 1691532 }
+          - { slug: aparecida-de-goiania-pe1-educacao-fisica-2026, asset: 924746726, size: 1635240 }
+          - { slug: conhecimentos-pedagogicos-professor, asset: 924746722, size: 1716727 }
+          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027, asset: 924746760, size: 2431073 }
+          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027, asset: 924746838, size: 2428299 }
+          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027, asset: 924746853, size: 2467257 }
+          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027, asset: 924746855, size: 2513137 }
+          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, asset: 924746892, size: 2998736 }
+    env:
+      SLUG: ${{ matrix.slug }}
+      KEY: ${{ matrix.slug }}/docs/apostila-${{ matrix.slug }}.pdf
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || python - <<'PY'
+          import fitz
+          d = fitz.open('apostila.pdf'); v = [i + 1 for i, p in enumerate(d) if len(p.get_text().split()) < 40]
+          print('só a última página curta é aceita:', v, len(d)); assert v == [len(d)]
+          PY
+      - name: Comparar com o PDF à venda, guardar a volta e enviar
+        run: |
+          python - <<'PY'
+          import os, re, fitz, collections, boto3
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key, slug = os.environ['KEY'], os.environ['SLUG']
+          s3.download_file('apostila', key, 'live.pdf')
+          d, v = fitz.open('v1/apostila.pdf'), fitz.open('live.pdf')
+          def W(x):
+              c = collections.Counter()
+              for p in x:
+                  for l in p.get_text().splitlines():
+                      if l.startswith('T R I L H A') or re.fullmatch(r'\s*\d+\s*', l): continue
+                      c.update(l.split())
+              return c
+          a, b = W(v), W(d); mais, menos = b - a, a - b
+          print(f'PAGINAS novo {len(d)} | à venda {len(v)} | PALAVRAS {sum(b.values())} x {sum(a.values())}', flush=True)
+          print('ENTROU', dict(mais.most_common(70)), flush=True); print('SAIU', dict(menos.most_common(70)), flush=True)
+          t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
+          assert not re.search(r'(?i)(?:dois|2) dedos', t), 'sobrou dois dedos'
+          assert re.search(r'base de uma das mãos', t), 'correção não entrou'
+          assert sum(mais.values()) + sum(menos.values()) <= 130, 'o PDF à venda tem outras diferenças: conferir antes'
+          assert abs(len(d) - len(v)) <= 0, 'páginas mudaram demais'
+          s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/backup-2212d/{os.path.basename(key)}', CopySource={'Bucket': 'apostila', 'Key': key})
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { SLUG: aged-ma-engenheiro-agronomo-2027, nome: 05-pragas-mip-e-controle-alternativo, palavras: 3845 }
+          - { SLUG: aged-ma-engenheiro-agronomo-2027, nome: resumo, palavras: 5056 }
+          - { SLUG: aged-ma-engenheiro-florestal-2027, nome: 05-pragas-e-protecao-florestal, palavras: 8816 }
+          - { SLUG: aged-ma-engenheiro-florestal-2027, nome: resumo, palavras: 5055 }
+          - { SLUG: aparecida-de-goiania-agente-educativo-2026, nome: 07-primeiros-socorros, palavras: 1748 }
+          - { SLUG: aparecida-de-goiania-pe1-educacao-fisica-2026, nome: 04-seguranca-primeiros-socorros, palavras: 2146 }
+          - { SLUG: camara-santa-helena-de-goias-tecnico-legislativo-2027, nome: 03-gerais-e-informatica, palavras: 9792 }
+          - { SLUG: camara-santa-helena-de-goias-tecnico-legislativo-2027, nome: resumo, palavras: 938 }
+          - { SLUG: camara-santa-helena-de-goias-analista-legislativo-2027, nome: 03-gerais-e-informatica, palavras: 10769 }
+          - { SLUG: camara-santa-helena-de-goias-analista-legislativo-2027, nome: resumo, palavras: 1977 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 05-projetos-estruturas-e-fundacoes, palavras: 6965 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 08-execucao-de-obras, palavras: 6018 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 09-manutencao-patologia-e-fiscalizacao, palavras: 6067 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: resumo, palavras: 7592 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: 09-incendio-e-transporte-vertical, palavras: 4186 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: 05-instrumentacao-e-elementos-de-maquinas, palavras: 4081 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: 06-fluidos-termodinamica-e-glp, palavras: 3799 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: resumo, palavras: 7116 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: 08-ar-condicionado-ventilacao-e-pmoc, palavras: 7882 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 06-museologia-aplicada-e-conservacao, palavras: 6109 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: 06-fala-transcricao-e-ia, palavras: 4176 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: resumo, palavras: 7362 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 19987 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-contabilidade-2027, nome: resumo, palavras: 3118 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 19986 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-banco-de-dados-2027, nome: resumo, palavras: 3044 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 19986 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-desenvolvimento-de-sistemas-2027, nome: resumo, palavras: 3044 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027, nome: 06-seguranca-monitoramento-e-governanca, palavras: 19771 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027, nome: 05-hardware-armazenamento-nuvem-e-dados, palavras: 19046 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027, nome: 04-redes-e-sistemas-operacionais, palavras: 20826 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 20031 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-informatica-redes-2027, nome: resumo, palavras: 3047 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, nome: 03-maria-penha-informatica-e-socorros, palavras: 19985 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, nome: resumo, palavras: 10319 }
+          - { SLUG: eags-2028-informatica, nome: 07-redes-e-criptografia, palavras: 16094 }
+          - { SLUG: eags-2028-informatica, nome: 06-manutencao-de-computadores, palavras: 7691 }
+          - { SLUG: eags-2028-informatica, nome: resumo, palavras: 5470 }
+          - { SLUG: eags-2028-pavimentacao, nome: 03-cimento-agregados-e-concreto, palavras: 8400 }
+          - { SLUG: eags-2028-pavimentacao, nome: 08-pavimento-de-concreto, palavras: 3180 }
+          - { SLUG: eags-2028-pavimentacao, nome: 05-misturas-asfalticas-e-agregados, palavras: 3416 }
+          - { SLUG: eags-2028-pavimentacao, nome: 07-pavimentos-flexiveis-2, palavras: 3179 }
+          - { SLUG: eags-2028-pavimentacao, nome: 02-mecanica-dos-solos, palavras: 10329 }
+          - { SLUG: eags-2028-pavimentacao, nome: resumo, palavras: 3057 }
+          - { SLUG: jandira-atendente-desenvolvimento-educacional-2027, nome: resumo, palavras: 2793 }
+          - { SLUG: jandira-atendente-desenvolvimento-educacional-2027, nome: 07-recreacao-e-educacao-inclusiva, palavras: 4759 }
+          - { SLUG: pc-pe-delegado-de-policia-2026, nome: resumo, palavras: 10971 }
+          - { SLUG: seduc-ma-professor-biologia-2026, nome: 07-fisiologia-e-ecologia, palavras: 6509 }
+          - { SLUG: seduc-ma-professor-biologia-2026, nome: resumo, palavras: 4100 }
+          - { SLUG: sema-ma-analista-ambiental-biologo-2027, nome: 07-ecossistemas-aquaticos-e-agua, palavras: 12085 }
+          - { SLUG: sema-ma-analista-ambiental-biologo-2027, nome: resumo, palavras: 5325 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-florestal-2027, nome: 04-ecologia-e-poluicao, palavras: 15240 }
+          - { SLUG: sema-ma-analista-ambiental-engenheiro-florestal-2027, nome: 07-prad-restauracao-e-psa, palavras: 3270 }
+          - { SLUG: sema-ma-tecnico-ambiental-2027, nome: 04-ecologia-e-conservacao, palavras: 6826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16793 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16836 }
+          - { SLUG: seplan-ma-analista-financas-controle-2027, nome: 07-direito-administrativo-e-politicas-publicas, palavras: 15369 }
+          - { SLUG: pc-pe-delegado-de-policia-2026, nome: 02-direito-administrativo-e-legislacao-de-pernambuco, palavras: 22559 }
+    env:
+      SLUG: ${{ matrix.SLUG }}
+      N: ${{ matrix.nome }}
+      PALAVRAS: ${{ matrix.palavras }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3 faster-whisper
+      - name: Voz aprovada e roteiro
+        run: |
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx "$B/pt_BR-faber-medium.onnx"
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
+          python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
+          sha256sum v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/924746589 > t1.zip
+          test "$(stat -c%s t1.zip)" -eq 1227248 && unzip -q t1.zip
+          cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+          python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None
+          for txt, pausa in partes:
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+          w.close()
+          PY
+          ls b/*.txt | sed 's/\.txt$//' | xargs -P 2 -I{} timeout 900 python s.py {}.txt {}.wav || { echo FALHOU; exit 1; }
+          test "$(ls b/*.wav | wc -l)" -eq "$(ls b/*.txt | wc -l)"
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          import re, wave, numpy as np
+          from faster_whisper import WhisperModel
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'velho.mp3'); vs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1','velho.mp3'], text=True))
+          print('DURACAO velho', round(vs), 'novo', round(secs)); assert 0.62 < secs / vs < 1.35, 'roteiro local nao bate com o audio no ar'
+          import glob
+          m = WhisperModel('large-v3-turbo', compute_type='int8'); ouviu = 0
+          import difflib
+          MARCA = r"cerca de \d|dois polegares|base de uma das mãos|qualquer outro cargo, regra"
+          bl = [f for f in sorted(glob.glob('b/*.txt')) if re.search(MARCA, open(f, encoding='utf-8').read(), re.I)]; assert bl, 'sem trecho'
+          pal = lambda s: re.findall(r'[a-zà-ú]{3,}', s.lower())
+          for f in bl[:3]:
+              subprocess.run(['ffmpeg','-v','error','-y','-i',f[:-3]+'wav','-ac','1','-ar','16000','c.wav'], check=True)
+              w = wave.open('c.wav'); x = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+              r = ' '.join(z.text for z in m.transcribe(x, language='pt', beam_size=5, condition_on_previous_text=False)[0]); o = open(f, encoding='utf-8').read()
+              g = re.search(MARCA, o, re.I); i0 = len(pal(o[:g.start()])); A, B = pal(o), pal(r)
+              q = difflib.SequenceMatcher(None, A, B, autojunk=False); tot = q.ratio(); perto = A[max(0, i0-12):i0+14]
+              p0 = max(0, int(i0*len(B)/max(1, len(A)))-60); loc = sum(b.size for b in difflib.SequenceMatcher(None, perto, B[p0:p0+140], autojunk=False).get_matching_blocks())/max(1, len(perto))
+              bom = tot > .62 and loc > .55 and not re.search(r'\btil \d|dois dedos', r, re.I); ouviu += bom
+              print('ESCUTA', f, bom, round(tot, 2), round(loc, 2), ' '.join(perto), '=>', ' '.join(B[max(0, p0+40):p0+100]))
+          assert ouviu == len(bl[:3]), 'trecho corrigido não confere com o roteiro'
+          s3.copy_object(Bucket='apostila', Key=key.replace('/audio/', '/audio/_antes_20261222d/'), CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
