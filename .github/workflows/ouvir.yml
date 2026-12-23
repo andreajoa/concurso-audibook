@@ -1,0 +1,31 @@
+name: Ouvir amostras do audiobook SEEDF Apoio (transcrição)
+on:
+  push:
+    branches: [claude/seedf-ouvir]
+    paths: ['.github/workflows/ouvir.yml']
+jobs:
+  ouvir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      S: seedf-analista-apoio-administrativo-2027
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && python -m pip install -q faster-whisper boto3
+      - run: |
+          python - <<'PY'
+          import boto3, os, subprocess
+          from faster_whisper import WhisperModel
+          s=os.environ['S']; s3=boto3.client('s3',endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'],aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'],region_name='auto')
+          m=WhisperModel('small',compute_type='int8')
+          ks=sorted(o['Key'] for o in s3.list_objects_v2(Bucket='apostila',Prefix=s+'/audio/')['Contents']); print(len(ks),'faixas')
+          for k in ks:
+              s3.download_file('apostila',k,'a.mp3'); d=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','a.mp3']))
+              print('FAIXA',k.split('/')[-1],round(d/60,1),'min',flush=True)
+              for ini in (0,d*0.55,d-45):
+                  subprocess.run(['ffmpeg','-y','-v','error','-ss',str(ini),'-t','75','-i','a.mp3','-ar','16000','-ac','1','x.wav'],check=True)
+                  print('  T',round(ini),' '.join(x.text.strip() for x in m.transcribe('x.wav',language='pt')[0]),flush=True)
+          PY
