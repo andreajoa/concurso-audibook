@@ -1,0 +1,87 @@
+name: Correção 23/12 - Constituição (ECs 141, 142 e 143 de 2026) - 16 PDFs
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/ecpdf.yml']
+permissions:
+  contents: write
+concurrency:
+  group: ecpdf
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { slug: camara-dos-deputados-analista-legislativo-arquivologia-2027, asset: 927375655, size: 2144601, key: camara-dos-deputados-analista-legislativo-arquivologia-2027/docs/apostila-camara-dos-deputados-analista-legislativo-arquivologia-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, asset: 927375653, size: 2130864, key: camara-dos-deputados-analista-legislativo-biblioteconomia-2027/docs/apostila-camara-dos-deputados-analista-legislativo-biblioteconomia-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, asset: 927375675, size: 2302316, key: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027/docs/apostila-camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, asset: 927375657, size: 2078926, key: camara-dos-deputados-analista-legislativo-engenharia-civil-2027/docs/apostila-camara-dos-deputados-analista-legislativo-engenharia-civil-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, asset: 927375656, size: 2051771, key: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027/docs/apostila-camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, asset: 927375781, size: 2081965, key: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027/docs/apostila-camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, asset: 927375845, size: 2057573, key: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027/docs/apostila-camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-jornalismo-2027, asset: 927375918, size: 2274951, key: camara-dos-deputados-analista-legislativo-jornalismo-2027/docs/apostila-camara-dos-deputados-analista-legislativo-jornalismo-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-museologo-2027, asset: 927375915, size: 2117858, key: camara-dos-deputados-analista-legislativo-museologo-2027/docs/apostila-camara-dos-deputados-analista-legislativo-museologo-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, asset: 927375926, size: 2176576, key: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/docs/apostila-camara-dos-deputados-analista-legislativo-registro-e-redacao-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, asset: 927376044, size: 2306809, key: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/docs/apostila-camara-dos-deputados-analista-legislativo-relacoes-publicas-2027.pdf }
+          - { slug: iprev-ma-tecnico-previdenciario-2027, asset: 927376046, size: 2296626, key: iprev-ma-tecnico-previdenciario-2027/docs/apostila-iprev-ma-tecnico-previdenciario-2027.pdf }
+          - { slug: ministerio-saude-gestor-2026, asset: 927376116, size: 2089406, key: ministerio-saude-gestor-2026/docs/apostila-ministerio-saude-gestor-2026.pdf }
+          - { slug: ministerio-saude-tecnico-analista-2026, asset: 927376129, size: 1979381, key: ministerio-saude-tecnico-analista-2026/docs/apostila-ministerio-saude-tecnico-analista-2026.pdf }
+          - { slug: prf-policial-rodoviario-federal-2027, asset: 927376214, size: 2285562, key: prf-policial-rodoviario-federal-2027/docs/apostila-prf-policial-rodoviario-federal-2027.pdf }
+          - { slug: tjsp-oficial-de-justica-2027, asset: 927376227, size: 2139269, key: tjsp-oficial-de-justica-2027/docs/apostila-tjsp-oficial-de-justica-2027.pdf }
+    env:
+      SLUG: ${{ matrix.slug }}
+      KEY: ${{ matrix.key }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || python - <<'PY'
+          import fitz
+          d = fitz.open('apostila.pdf'); v = [i + 1 for i, p in enumerate(d) if len(p.get_text().split()) < 40]
+          print('só a última página curta é aceita:', v, len(d)); assert v == [len(d)]
+          PY
+      - name: Comparar com o PDF à venda, guardar a volta e enviar
+        run: |
+          python - <<'PY'
+          import os, re, fitz, collections, boto3
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key, slug = os.environ['KEY'], os.environ['SLUG']
+          s3.download_file('apostila', key, 'live.pdf')
+          d, v = fitz.open('v1/apostila.pdf'), fitz.open('live.pdf')
+          def W(x):
+              c = collections.Counter()
+              for p in x:
+                  for l in p.get_text().splitlines():
+                      if l.startswith('T R I L H A') or re.fullmatch(r'\s*\d+\s*', l): continue
+                      c.update(l.split())
+              return c
+          a, b = W(v), W(d); mais, menos = b - a, a - b
+          print(f'PAGINAS novo {len(d)} | à venda {len(v)} | PALAVRAS {sum(b.values())} x {sum(a.values())}', flush=True)
+          print('ENTROU', dict(mais.most_common(70)), flush=True); print('SAIU', dict(menos.most_common(70)), flush=True)
+          t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
+          ok = 'repouso semanal remunerado de 2 (dois) dias' in t or 'policiamento ostensivo das rodovias, ferrovias e hidrovias' in t
+          assert ok, 'correção não entrou'
+          if slug.startswith(('camara', 'iprev')): assert not re.search(r'repouso semanal remunerado, preferencialmente aos domingos;', t), 'texto antigo ainda aparece'
+          tira = sum(menos.values()); print('RESUMO', slug, 'pag', len(v), '->', len(d), '| sai', tira, '| entra', sum(mais.values()))
+          assert tira <= (1500 if slug.startswith('prf') else 400), 'o PDF à venda tem outras diferenças: conferir antes'
+          assert 0 <= len(d) - len(v) <= 12, 'páginas mudaram demais'
+          if len(d) != len(v):
+              s3.upload_file('v1/apostila.pdf', 'apostila', f'{slug}/docs/espera-2312e.pdf', ExtraArgs={'ContentType': 'application/pdf'}); print('ESPERA_CATALOGO', slug, len(v), len(d)); raise SystemExit
+          s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/backup-2312e/{os.path.basename(key)}', CopySource={'Bucket': 'apostila', 'Key': key})
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
