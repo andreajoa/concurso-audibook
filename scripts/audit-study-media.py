@@ -599,6 +599,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1426,
         'topics': ['seedf', 'instituto quadrix', 'lei nº 5.105', 'lei nº 15.388', 'gabarito comentado — simulado 2', 'multiletramentos', 'conceição evaristo', 'currículo em movimento'],
     },
+    'seedf-professor-educacao-fisica-2027': {
+        'pages': 1119,
+        'topics': ['seedf', 'instituto quadrix', 'lei nº 5.105', 'lei nº 15.388', 'gabarito comentado — simulado 2', 'cultura corporal', 'goalball', 'currículo em movimento'],
+    },
     'seedf-professor-pedagogia-2027': {
         'pages': 1324,
         'topics': ['seedf', 'pedagogia', 'instituto quadrix', 'lei nº 5.105', 'lei nº 15.388', 'currículo em movimento', 'estratégia de matrícula', 'gabarito comentado — simulado 2'],
