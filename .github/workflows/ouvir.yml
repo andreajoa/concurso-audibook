@@ -21,23 +21,39 @@ jobs:
           import boto3, os, subprocess, wave, json, numpy as np
           from faster_whisper import WhisperModel
           from piper import PiperVoice
-          F='Trilha Aprova. A prova do Instituto Quadrix tem três etapas. O trabalho do professor exige critério, prática e respeito ao próximo. O livro grande está sobre a mesa branca, perto da porta. Primeiro, abra o processo administrativo e registre o prazo de trinta dias.'
-          v=PiperVoice.load('v.onnx'); c=json.load(open('v.onnx.json')); m=c['phoneme_id_map']
-          for s in v.phonemize(F): print('FONEMAS',''.join(s)); print('FALTAM',sorted({x for x in s if x not in m}))
-          print('ESPEAK',c.get('espeak'),c.get('piper_version'))
-          with wave.open('t.wav','wb') as w: v.synthesize_wav(F,w)
-          subprocess.run(['ffmpeg','-y','-v','error','-i','t.wav','-b:a','64k','teste.mp3'],check=True)
-          s3=boto3.client('s3',endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'],aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'],region_name='auto')
-          K=[('teste.mp3','teste.mp3')]
-          for s in ('seedf-analista-apoio-administrativo-2027','confef-assistente-administrativo-2027','inss-tecnico-do-seguro-social-2026','prf-policial-rodoviario-federal-2027','camara-dos-deputados-analista-legislativo-museologo-2027'):
-              o=sorted(s3.list_objects_v2(Bucket='apostila',Prefix=s+'/audio/pt-br-v1/01')['Contents'],key=lambda o:o['Key'])[0]
-              f=s[:12]+'.mp3'; s3.download_file('apostila',o['Key'],f); K.append((f,s+' '+str(o['LastModified'])[:10]))
-          for nome in ('small','large-v3'):
-              w=WhisperModel(nome,compute_type='int8')
-              for f,r in K:
-                  subprocess.run(['ffmpeg','-y','-v','error','-t','40','-i',f,'-ar','16000','-ac','1','x.wav'],check=True)
-                  a=np.frombuffer(wave.open('x.wav').readframes(10**9),dtype=np.int16).astype('float32')/32768
-                  print('OUVI',nome,'|',r,'|',' '.join(x.text.strip() for x in w.transcribe(a,language='pt')[0]),flush=True)
+          import re, difflib, unicodedata
+          from piper import SynthesisConfig
+          F=['Trilha Aprova. A prova do Instituto Quadrix tem três etapas e a língua portuguesa abre o caderno.','O trabalho do professor exige critério, prática e respeito ao próximo.','O livro grande está sobre a mesa branca, perto da porta.','Primeiro, abra o processo administrativo e registre o prazo de trinta dias.','O órgão público presta contas ao Tribunal de Contas do Distrito Federal.','A criança brinca, aprende, escreve e entrega o trabalho escrito.','É proibido cobrar do estudante preço, produto ou crédito.','O servidor cumpre três anos de estágio probatório e adquire estabilidade.']
+          v=PiperVoice.load('v.onnx'); m=json.load(open('v.onnx.json'))['phoneme_id_map']; w=WhisperModel('large-v3',compute_type='int8')
+          C='pbtdkɡgfvʃʒ'
+          def v0(x): return x
+          def v1(x): return re.sub(f'(?<=[{C}])r','ɾ',x)
+          def v2(x): return x.replace('r','ɾ')
+          def v3(x): return re.sub(f'(?<=[{C}])ɾ','r',x)
+          def v4(x): return v1(x).replace('x','ʁ')
+          def v5(x): return v1(x).replace('x','h')
+          def v6(x): return re.sub(f'(?<=[{C}])r','ɹ',x)
+          N=lambda s: re.sub('[^a-z0-9 ]','',unicodedata.normalize('NFD',s.lower()).encode('ascii','ignore').decode()).split()
+          V={'hoje':(v0,None),'r_toque':(v1,None),'todo_r_toque':(v2,None),'r_toque_x_ʁ':(v4,None),'r_toque_x_h':(v5,None),'r_aprox':(v6,None),'hoje_lento':(v0,1.12),'r_toque_lento':(v1,1.12)}
+          print('NO_MAPA',{k:k in m for k in 'rɾʁhxɹɣ'})
+          for nome,(f,ls) in V.items():
+              ok=tot=0; ouv=[]
+              with wave.open(f'v_{nome}.wav','wb') as wf:
+                  pr=True
+                  for t in F:
+                      a=[]
+                      for ph in v.phonemize(t):
+                          s=list(f(''.join(ph))); s=[q for q in s if q in m]
+                          r=v.phoneme_ids_to_audio(v.phonemes_to_ids(s),SynthesisConfig(length_scale=ls) if ls else None)
+                          a.append(r[0] if isinstance(r,tuple) else r)
+                      a=np.concatenate(a+[np.zeros(6000,dtype='float32')]); i=(np.clip(a,-1,1)*32767).astype(np.int16)
+                      if pr: wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(v.config.sample_rate); pr=False
+                      wf.writeframes(i.tobytes())
+                      n=int(len(a)*16000/v.config.sample_rate); z=np.interp(np.linspace(0,len(a)-1,n),np.arange(len(a)),a).astype('float32')
+                      h=' '.join(x.text.strip() for x in w.transcribe(z,language='pt',condition_on_previous_text=False)[0]); ouv.append(h)
+                      A,B=N(t),N(h); ok+=sum(b.size for b in difflib.SequenceMatcher(None,A,B).get_matching_blocks()); tot+=len(A)
+              print('NOTA',nome,f'{ok}/{tot}',' / '.join(ouv),flush=True)
+              subprocess.run(['ffmpeg','-y','-v','error','-i',f'v_{nome}.wav','-b:a','64k',f'v_{nome}.mp3'],check=True)
           PY
       - uses: actions/upload-artifact@v4
-        with: { name: teste, path: teste.mp3 }
+        with: { name: teste, path: "v_*.mp3" }
