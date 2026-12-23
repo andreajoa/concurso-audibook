@@ -1,0 +1,182 @@
+name: Correção 23/12 - Lei de Improbidade (STF) - 59 faixas
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/stftts.yml']
+permissions:
+  contents: write
+concurrency:
+  group: simb_lote
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        include:
+          - { SLUG: aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027, nome: 04-direito-administrativo, palavras: 4846, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16848, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-arquivologia-2027, nome: resumo, palavras: 6863, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16825, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, nome: resumo, palavras: 6882, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16856, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, nome: resumo, palavras: 7841, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16821, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, nome: resumo, palavras: 7716, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16845, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, nome: resumo, palavras: 7505, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16862, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, nome: resumo, palavras: 7091, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16867, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, nome: resumo, palavras: 7131, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-jornalismo-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16796, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-jornalismo-2027, nome: resumo, palavras: 8018, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16868, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-museologo-2027, nome: resumo, palavras: 5336, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16741, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, nome: resumo, palavras: 7341, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, nome: 03-direito-administrativo-e-gestao, palavras: 16808, asset: 926002147, size: 1694826 }
+          - { SLUG: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, nome: resumo, palavras: 8272, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-advogado-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18509, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-advogado-2027, nome: resumo, palavras: 3623, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-comunicacao-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18299, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-comunicacao-2027, nome: resumo, palavras: 2092, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-gestao-de-pessoas-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18309, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-gestao-de-pessoas-2027, nome: resumo, palavras: 2932, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-pessoal-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18303, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-pessoal-2027, nome: resumo, palavras: 3738, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-sistemas-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18299, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-sistemas-2027, nome: resumo, palavras: 3236, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-suporte-tecnico-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18300, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-suporte-tecnico-2027, nome: resumo, palavras: 3095, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-tic-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18307, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-de-tic-2027, nome: resumo, palavras: 2773, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-tecnico-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18296, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-analista-tecnico-2027, nome: resumo, palavras: 1863, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-arquivista-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18293, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-arquivista-2027, nome: resumo, palavras: 2738, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-bibliotecario-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18292, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-bibliotecario-2027, nome: resumo, palavras: 3113, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-contador-2027, nome: 03-direito-e-legislacao-especifica, palavras: 18299, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-contador-2027, nome: resumo, palavras: 2465, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-enfermeiro-2027, nome: 03-direito-e-legislacao-especifica, palavras: 17942, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-enfermeiro-2027, nome: resumo, palavras: 4138, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-enfermeiro-fiscal-2027, nome: 03-direito-e-legislacao-especifica, palavras: 17943, asset: 926002147, size: 1694826 }
+          - { SLUG: cofen-enfermeiro-fiscal-2027, nome: resumo, palavras: 4150, asset: 926002147, size: 1694826 }
+          - { SLUG: detran-ma-analista-de-transito-2027, nome: 03-direito-constitucional-e-administrativo, palavras: 9371, asset: 926002147, size: 1694826 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, nome: 04-constitucional-e-administrativo, palavras: 29836, asset: 926002147, size: 1694826 }
+          - { SLUG: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, nome: resumo, palavras: 10324, asset: 926002147, size: 1694826 }
+          - { SLUG: fase-ma-especialista-socioeducativo-direito-2027, nome: 07-direito-administrativo, palavras: 31638, asset: 926002147, size: 1694826 }
+          - { SLUG: iprev-ma-tecnico-previdenciario-2027, nome: 04-direito-administrativo, palavras: 11361, asset: 926002147, size: 1694826 }
+          - { SLUG: pc-pe-delegado-de-policia-2026, nome: 02-direito-administrativo-e-legislacao-de-pernambuco, palavras: 22582, asset: 926002147, size: 1694826 }
+          - { SLUG: pc-pe-delegado-de-policia-2026, nome: resumo, palavras: 10978, asset: 926002147, size: 1694826 }
+          - { SLUG: seplan-ma-analista-financas-controle-2027, nome: 04-controle-interno, palavras: 5176, asset: 926002147, size: 1694826 }
+          - { SLUG: stc-ma-auditor-area-geral-2027, nome: 07-licitacoes-e-controle, palavras: 7273, asset: 926002147, size: 1694826 }
+          - { SLUG: tce-go-tecnico-controle-externo-2027, nome: 07-direito-constitucional-e-administrativo, palavras: 22534, asset: 926002147, size: 1694826 }
+    env:
+      SLUG: ${{ matrix.SLUG }}
+      N: ${{ matrix.nome }}
+      PALAVRAS: ${{ matrix.palavras }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3 faster-whisper
+      - name: Voz aprovada e roteiro
+        run: |
+          B=https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx "$B/pt_BR-faber-medium.onnx"
+          curl -fsSL --retry 8 --retry-delay 30 --retry-all-errors -o v.onnx.json "$B/pt_BR-faber-medium.onnx.json"
+          python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
+          sha256sum v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > t1.zip
+          test "$(stat -c%s t1.zip)" -eq ${{ matrix.size }} && unzip -q t1.zip
+          cp "tts/$SLUG/$N.txt" "tts/$N.txt" && test -s "tts/$N.txt"
+          python -c "import os,sys; n=len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()); sys.exit(0 if n==int(os.environ['PALAVRAS']) else 'palavras %d != plano' % n)"
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None; mapa = []; import json
+          for txt, pausa in partes:
+              ini = w.getnframes() / sr if w is not None else 0.0
+              for c in v.synthesize(txt):
+                  if w is None:
+                      w = wave.open(sys.argv[2], 'wb'); w.setnchannels(c.sample_channels); w.setsampwidth(c.sample_width); w.setframerate(c.sample_rate); sr = c.sample_rate
+                  w.writeframes(c.audio_int16_bytes)
+              if w is not None and pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+              mapa.append([txt, ini, w.getnframes() / sr])
+          w.close(); json.dump(mapa, open(sys.argv[2][:-3] + 'json', 'w'), ensure_ascii=False)
+          PY
+          ls b/*.txt | sed 's/\.txt$//' | xargs -P 2 -I{} timeout 900 python s.py {}.txt {}.wav || { echo FALHOU; exit 1; }
+          test "$(ls b/*.wav | wc -l)" -eq "$(ls b/*.txt | wc -l)"
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          import re, wave, numpy as np
+          from faster_whisper import WhisperModel
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file('apostila', key, 'velho.mp3'); vs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1','velho.mp3'], text=True))
+          print('DURACAO velho', round(vs), 'novo', round(secs)); assert 0.62 < secs / vs < 1.35, 'roteiro local nao bate com o audio no ar'
+          import glob
+          m = WhisperModel('large-v3-turbo', compute_type='int8'); 
+          import json, difflib
+          ALVO = re.compile(r'por inteiro|teto (?:total )?de 20 anos|fortes indícios|direto ou indireto|todos os vínculos públicos|volta pela metade|declarou inconstitucional essa', re.I)
+          def norma(x):
+              x = x.lower(); x = re.sub(r'r\$ ?([\d.,]+)( mil(?!h)| milh\w+| bilh\w+)?', lambda k: k[1] + ((k[2] + (' reais' if k[2] == ' mil' else ' de reais')) if k[2] else ' reais'), x)
+              for a, b in [('km/h','quilômetros por hora'),('m/s','metros por segundo'),('%',' por cento'),('²',' ao quadrado'),('³',' ao cubo'),('≥','maior ou igual a'),('≤','menor ou igual a')]: x = x.replace(a, b)
+              return re.sub(r'[^a-zà-ú0-9]', '', x)
+          partes = [(f, x, a, z) for f in sorted(glob.glob('b/*.txt')) for x, a, z in json.load(open(f[:-3] + 'json')) if ALVO.search(x)]
+          assert partes, 'sem trecho'; passo = max(1, len(partes) / 14); partes = [partes[int(i * passo)] for i in range(min(14, len(partes)))]
+          bons = 0; atual = None
+          for f, x, a, z in partes:
+              if f != atual:
+                  subprocess.run(['ffmpeg','-v','error','-y','-i',f[:-3]+'wav','-ac','1','-ar','16000','c.wav'], check=True); atual = f
+                  w = wave.open('c.wav'); au = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
+              nota, melhor = 0, ''
+              for folga in (0.15, 1.5):
+                  c = au[max(0, int((a - folga) * 16000)):int((z + folga) * 16000)]
+                  r = ' '.join(k.text for i in range(0, max(1, len(c) - 4*16000), 24*16000) for k in m.transcribe(c[i:i+28*16000], language='pt', beam_size=5, condition_on_previous_text=False)[0])
+                  A, C = norma(x), norma(r); g = sum(b.size for b in difflib.SequenceMatcher(None, A, C, autojunk=False).get_matching_blocks()) / max(1, len(A))
+                  if g > nota: nota, melhor = g, r
+                  if nota >= .72: break
+              bons += nota >= .6; print('ESCUTA', nota >= .6, round(nota, 2), x[:220], '=>', melhor[:260])
+          print('FRASES_OUVIDAS', bons, 'de', len(partes)); assert bons >= .75 * len(partes), 'trecho corrigido não confere com o roteiro'
+          s3.copy_object(Bucket='apostila', Key=key.replace('/audio/', '/audio/_antes_20261223s/'), CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY

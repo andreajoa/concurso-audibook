@@ -1,0 +1,115 @@
+name: Correção 23/12 - Lei de Improbidade (STF, ADIs 7156 e 7236) - 46 PDFs
+on:
+  push:
+    branches: [claude/vicaria]
+    paths: ['.github/workflows/stfpdf.yml']
+permissions:
+  contents: write
+concurrency:
+  group: stfpdf
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { slug: aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027, asset: 926002281, size: 1967749, key: aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027/docs/apostila-aged-ma-auxiliar-de-fiscalizacao-agropecuaria-2027.pdf }
+          - { slug: confef-assistente-administrativo-2027, asset: 926002267, size: 1862420, key: confef-assistente-administrativo-2027/docs/apostila-confef-assistente-administrativo-2027.pdf }
+          - { slug: cadernos-questoes-por-banca, asset: 926002271, size: 1702083, key: cadernos-questoes-por-banca/docs/apostila-cadernos-questoes-por-banca.pdf }
+          - { slug: cofen-advogado-2027, asset: 926002290, size: 2205537, key: cofen-advogado-2027/docs/apostila-cofen-advogado-2027.pdf }
+          - { slug: cofen-analista-tecnico-2027, asset: 926002279, size: 1996297, key: cofen-analista-tecnico-2027/docs/apostila-cofen-analista-tecnico-2027.pdf }
+          - { slug: cofen-analista-de-comunicacao-2027, asset: 926002355, size: 1958812, key: cofen-analista-de-comunicacao-2027/docs/apostila-cofen-analista-de-comunicacao-2027.pdf }
+          - { slug: cofen-analista-de-gestao-de-pessoas-2027, asset: 926002398, size: 2043462, key: cofen-analista-de-gestao-de-pessoas-2027/docs/apostila-cofen-analista-de-gestao-de-pessoas-2027.pdf }
+          - { slug: cofen-analista-de-pessoal-2027, asset: 926002412, size: 2074836, key: cofen-analista-de-pessoal-2027/docs/apostila-cofen-analista-de-pessoal-2027.pdf }
+          - { slug: cofen-analista-de-sistemas-2027, asset: 926002450, size: 1995584, key: cofen-analista-de-sistemas-2027/docs/apostila-cofen-analista-de-sistemas-2027.pdf }
+          - { slug: cofen-analista-de-suporte-tecnico-2027, asset: 926002454, size: 1988258, key: cofen-analista-de-suporte-tecnico-2027/docs/apostila-cofen-analista-de-suporte-tecnico-2027.pdf }
+          - { slug: cofen-analista-de-tic-2027, asset: 926002526, size: 1973663, key: cofen-analista-de-tic-2027/docs/apostila-cofen-analista-de-tic-2027.pdf }
+          - { slug: cofen-arquivista-2027, asset: 926002542, size: 1999713, key: cofen-arquivista-2027/docs/apostila-cofen-arquivista-2027.pdf }
+          - { slug: cofen-bibliotecario-2027, asset: 926002564, size: 1963285, key: cofen-bibliotecario-2027/docs/apostila-cofen-bibliotecario-2027.pdf }
+          - { slug: cofen-contador-2027, asset: 926002576, size: 2089834, key: cofen-contador-2027/docs/apostila-cofen-contador-2027.pdf }
+          - { slug: cofen-enfermeiro-2027, asset: 926002652, size: 2173075, key: cofen-enfermeiro-2027/docs/apostila-cofen-enfermeiro-2027.pdf }
+          - { slug: cofen-enfermeiro-fiscal-2027, asset: 926002675, size: 2200413, key: cofen-enfermeiro-fiscal-2027/docs/apostila-cofen-enfermeiro-fiscal-2027.pdf }
+          - { slug: camara-santa-helena-de-goias-analista-legislativo-2027, asset: 926002697, size: 1774867, key: camara-santa-helena-de-goias-analista-legislativo-2027/docs/apostila-camara-santa-helena-de-goias-analista-legislativo-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-arquivologia-2027, asset: 926002714, size: 2144162, key: camara-dos-deputados-analista-legislativo-arquivologia-2027/docs/apostila-camara-dos-deputados-analista-legislativo-arquivologia-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-biblioteconomia-2027, asset: 926002729, size: 2130430, key: camara-dos-deputados-analista-legislativo-biblioteconomia-2027/docs/apostila-camara-dos-deputados-analista-legislativo-biblioteconomia-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027, asset: 926002781, size: 2301835, key: camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027/docs/apostila-camara-dos-deputados-analista-legislativo-divulgacao-institucional-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-civil-2027, asset: 926002790, size: 2078491, key: camara-dos-deputados-analista-legislativo-engenharia-civil-2027/docs/apostila-camara-dos-deputados-analista-legislativo-engenharia-civil-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027, asset: 926002833, size: 2051332, key: camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027/docs/apostila-camara-dos-deputados-analista-legislativo-engenharia-eletronica-telecomunicacoes-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027, asset: 926002859, size: 2081534, key: camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027/docs/apostila-camara-dos-deputados-analista-legislativo-engenharia-eletrica-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027, asset: 926002878, size: 2057128, key: camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027/docs/apostila-camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-jornalismo-2027, asset: 926002924, size: 2274470, key: camara-dos-deputados-analista-legislativo-jornalismo-2027/docs/apostila-camara-dos-deputados-analista-legislativo-jornalismo-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-museologo-2027, asset: 926002923, size: 2117425, key: camara-dos-deputados-analista-legislativo-museologo-2027/docs/apostila-camara-dos-deputados-analista-legislativo-museologo-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027, asset: 926002946, size: 2176100, key: camara-dos-deputados-analista-legislativo-registro-e-redacao-2027/docs/apostila-camara-dos-deputados-analista-legislativo-registro-e-redacao-2027.pdf }
+          - { slug: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027, asset: 926003020, size: 2306336, key: camara-dos-deputados-analista-legislativo-relacoes-publicas-2027/docs/apostila-camara-dos-deputados-analista-legislativo-relacoes-publicas-2027.pdf }
+          - { slug: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027, asset: 926003043, size: 2999690, key: dpdf-analista-de-apoio-a-assistencia-judiciaria-2027/docs/apostila-dpdf-analista-de-apoio-a-assistencia-judiciaria-2027.pdf }
+          - { slug: detran-ma-analista-de-transito-2027, asset: 926003100, size: 2208846, key: detran-ma-analista-de-transito-2027/docs/apostila-detran-ma-analista-de-transito-2027.pdf }
+          - { slug: detran-ma-assistente-de-transito-2027, asset: 926003112, size: 2054635, key: detran-ma-assistente-de-transito-2027/docs/apostila-detran-ma-assistente-de-transito-2027.pdf }
+          - { slug: direito-constitucional-administrativo-concursos, asset: 926003127, size: 1667145, key: direito-constitucional-administrativo-concursos/docs/apostila-direito-constitucional-administrativo-concursos.pdf }
+          - { slug: fase-ma-especialista-socioeducativo-direito-2027, asset: 926003162, size: 2452905, key: fase-ma-especialista-socioeducativo-direito-2027/docs/apostila-fase-ma-especialista-socioeducativo-direito-2027.pdf }
+          - { slug: guarda-civil-municipal-angra-dos-reis-2026, asset: 926003185, size: 2045281, key: guarda-civil-municipal-angra-dos-reis-2026/docs/apostila-guarda-civil-municipal-angra-dos-reis-2026.pdf }
+          - { slug: guarda-municipal-sao-goncalo-2026, asset: 926003219, size: 2160109, key: guarda-municipal-sao-goncalo-2026/docs/apostila-guarda-municipal-sao-goncalo-2026.pdf }
+          - { slug: ifg-assistente-administracao-2027, asset: 926003231, size: 1741273, key: ifg-assistente-administracao-2027/docs/apostila-ifg-assistente-administracao-2027.pdf }
+          - { slug: inss-tecnico-do-seguro-social-2026, asset: 926003254, size: 1930182, key: inss-tecnico-do-seguro-social-2026/docs/apostila-inss-tecnico-do-seguro-social-2026.pdf }
+          - { slug: iprev-ma-tecnico-previdenciario-2027, asset: 926003303, size: 2296615, key: iprev-ma-tecnico-previdenciario-2027/docs/apostila-iprev-ma-tecnico-previdenciario-2027.pdf }
+          - { slug: pc-ac-oficial-investigador-2026, asset: 926003333, size: 2171151, key: pc-ac-oficial-investigador-2026/docs/apostila-pc-ac-oficial-investigador-2026.pdf }
+          - { slug: pc-pe-delegado-de-policia-2026, asset: 926003358, size: 2336236, key: pc-pe-delegado-de-policia-2026/docs/apostila-pc-pe-delegado-de-policia-2026.pdf }
+          - { slug: policia-penal-pe-2026, asset: 926003385, size: 2183431, key: policia-penal-pe-2026/docs/apostila-policia-penal-pe-2026.pdf }
+          - { slug: receita-federal-analista-tributario-2027, asset: 926003407, size: 2521298, key: receita-federal-analista-tributario-2027/docs/apostila-receita-federal-analista-tributario-2027.pdf }
+          - { slug: receita-federal-auditor-fiscal-2027, asset: 926003539, size: 2626866, key: receita-federal-auditor-fiscal-2027/docs/apostila-receita-federal-auditor-fiscal-2027.pdf }
+          - { slug: seplan-ma-analista-financas-controle-2027, asset: 926003575, size: 2179292, key: seplan-ma-analista-financas-controle-2027/docs/apostila-seplan-ma-analista-financas-controle-2027.pdf }
+          - { slug: stc-ma-auditor-area-geral-2027, asset: 926003574, size: 2201182, key: stc-ma-auditor-area-geral-2027/docs/apostila-stc-ma-auditor-area-geral-2027.pdf }
+          - { slug: tce-go-tecnico-controle-externo-2027, asset: 926003579, size: 2248039, key: tce-go-tecnico-controle-externo-2027/docs/apostila-tce-go-tecnico-controle-externo-2027.pdf }
+    env:
+      SLUG: ${{ matrix.slug }}
+      KEY: ${{ matrix.key }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacote
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${{ matrix.asset }} > b.zip
+          test "$(stat -c%s b.zip)" -eq ${{ matrix.size }} && mkdir v1 && unzip -q b.zip -d v1
+      - name: Montar PDF
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || python - <<'PY'
+          import fitz
+          d = fitz.open('apostila.pdf'); v = [i + 1 for i, p in enumerate(d) if len(p.get_text().split()) < 40]
+          print('só a última página curta é aceita:', v, len(d)); assert v == [len(d)]
+          PY
+      - name: Comparar com o PDF à venda, guardar a volta e enviar
+        run: |
+          python - <<'PY'
+          import os, re, fitz, collections, boto3
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key, slug = os.environ['KEY'], os.environ['SLUG']
+          s3.download_file('apostila', key, 'live.pdf')
+          d, v = fitz.open('v1/apostila.pdf'), fitz.open('live.pdf')
+          def W(x):
+              c = collections.Counter()
+              for p in x:
+                  for l in p.get_text().splitlines():
+                      if l.startswith('T R I L H A') or re.fullmatch(r'\s*\d+\s*', l): continue
+                      c.update(l.split())
+              return c
+          a, b = W(v), W(d); mais, menos = b - a, a - b
+          print(f'PAGINAS novo {len(d)} | à venda {len(v)} | PALAVRAS {sum(b.values())} x {sum(a.values())}', flush=True)
+          print('ENTROU', dict(mais.most_common(70)), flush=True); print('SAIU', dict(menos.most_common(70)), flush=True)
+          t = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in d))
+          tv = re.sub(r'\s+', ' ', ' '.join(p.get_text() for p in v)); V = r'ADIs 7156 e 7236'; cv, cn = len(re.findall(V, tv)), len(re.findall(V, t)); print('NOTAS_STF à venda', cv, 'novo', cn)
+          assert cn > cv, 'correção não entrou'
+          velho = [x for x in re.findall(r'[^.]{0,90}pela metade[^.]{0,120}', t) if re.search('prescri|interromp|recome', x, re.I) and not re.search('STF|do prazo|§ 5º', x)]; print('SOBRA', velho[:5])
+          tira = sum(menos.values()); print('RESUMO', slug, 'pag', len(v), '->', len(d), '| sai', tira, '| entra', sum(mais.values()))
+          assert tira <= 160, 'o PDF à venda tem outras diferenças: conferir antes'
+          assert 0 <= len(d) - len(v) <= 8, 'páginas mudaram demais'
+          s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/backup-2312s/{os.path.basename(key)}', CopySource={'Bucket': 'apostila', 'Key': key})
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
