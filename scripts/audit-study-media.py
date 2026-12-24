@@ -290,6 +290,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1696,
         'topics': ['sp águas', 'recursos hídricos', 'outorga', 'gabarito', 'simulado'],
     },
+    'pge-ba-analista-apoio-calculista-2027': {
+        'pages': 1891,
+        'topics': ['pge-ba', 'procuradoria', 'apoio calculista', 'bahia', 'gabarito', 'simulado'],
+    },
     'pge-ba-analista-apoio-juridico-2027': {
         'pages': 3773,
         'topics': ['pge-ba', 'procuradoria', 'apoio jurídico', 'bahia', 'gabarito', 'simulado'],

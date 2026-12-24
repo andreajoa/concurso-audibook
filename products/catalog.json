@@ -28964,6 +28964,242 @@
     },
     "guia": "concurso-pge-ba-2027"
   },
+  "pge-ba-analista-apoio-calculista-2027": {
+    "slug": "pge-ba-analista-apoio-calculista-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Analista de Procuradoria, Apoio Calculista",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila PGE-BA 2027 Analista de Procuradoria – Apoio Calculista (FCC) em PDF + audiobook",
+    "shortName": "PGE-BA — Analista Apoio Calculista",
+    "edition": "Pós-edital · edição de 24/12/2026 · edital de 19/12/2026 da PGE-BA (FCC)",
+    "author": "Trilha Aprova",
+    "audience": "Graduados em Ciências Contábeis, Economia, Administração, Engenharia ou Matemática que disputam as 26 vagas de Analista de Procuradoria, área de Apoio Calculista, da PGE-BA",
+    "currency": "brl",
+    "priceCents": 12790,
+    "stripePriceEnv": "STRIPE_PRICE_PGE_BA_ANALISTA_APOIO_CALCULISTA_2027",
+    "description": "Apostila digital para Analista de Procuradoria, área de Apoio Calculista, da Procuradoria Geral do Estado da Bahia (PGE-BA), feita pelo edital de 19/12/2026, da FCC, item por item do programa. PDF único de 1.891 páginas com 1.767 questões comentadas de cinco alternativas, contando os 2 simulados de 100 questões na divisão da prova. Traz Matemática Financeira, Estatística, análise de dados, planilhas e inteligência artificial, cálculos contra a Fazenda Pública (índices, juros, precatórios e RPV), Direito Constitucional e Constituição da Bahia, Administrativo, licitações, Estatuto dos Servidores e previdência estadual, processo administrativo, Lei Orgânica da PGE (LC nº 59/2025), Civil e Tributário, além de Português, raciocínio lógico e relações étnico-raciais. Inclui guia da discursiva da FCC, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.891 páginas, feito pelo edital de 19/12/2026 da PGE-BA (FCC)",
+      "1.767 questões comentadas com cinco alternativas, no formato da prova",
+      "2 simulados de 100 questões na divisão da prova: 40 gerais e 60 específicas",
+      "Cálculos contra a Fazenda Pública passo a passo: IPCA-E, poupança, Selic, IPCA mais 2% e precatórios",
+      "Imposto de Renda sobre valores acumulados (RRA) e INSS com as tabelas de 2026",
+      "Matemática Financeira e Estatística com os modelos de conta que a FCC já cobrou neste cargo",
+      "Análise de dados, planilhas e inteligência artificial aplicada a cálculos",
+      "Normas da Bahia: LC 59/2025 (PGE), Estatuto, previdência estadual e processo administrativo",
+      "Guia da discursiva da FCC, lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "pge-ba-analista-apoio-calculista-2027/images/capa.png",
+      "pdfKey": "pge-ba-analista-apoio-calculista-2027/docs/apostila-pge-ba-analista-apoio-calculista-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_PGE_BA_Analista_Apoio_Calculista.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PGE-BA Analista Apoio Calculista (revisão da véspera)",
+        "key": "pge-ba-analista-apoio-calculista-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_PGE_BA_Analista_Apoio_Calculista.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova, Língua Portuguesa e redação oficial",
+          "key": "pge-ba-analista-apoio-calculista-2027/audio/pt-br-v1/01-a-prova-portugues-e-redacao-oficial.mp3",
+          "downloadName": "01-a-prova-portugues-e-redacao-oficial.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, igualdade étnico-racial e de gênero",
+          "key": "pge-ba-analista-apoio-calculista-2027/audio/pt-br-v1/02-raciocinio-logico-igualdade-racial-e-genero.mp3",
+          "downloadName": "02-raciocinio-logico-igualdade-racial-e-genero.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Matemática Financeira e Estatística",
+          "key": "pge-ba-analista-apoio-calculista-2027/audio/pt-br-v1/03-matematica-financeira-e-estatistica.mp3",
+          "downloadName": "03-matematica-financeira-e-estatistica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Análise de dados e inteligência artificial",
+          "key": "pge-ba-analista-apoio-calculista-2027/audio/pt-br-v1/04-analise-de-dados-e-inteligencia-artificial.mp3",
+          "downloadName": "04-analise-de-dados-e-inteligencia-artificial.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Constitucional, Constituição da Bahia, Administrativo e licitações",
+          "key": "pge-ba-analista-apoio-calculista-2027/audio/pt-br-v1/05-direito-constitucional-e-administrativo.mp3",
+          "downloadName": "05-direito-constitucional-e-administrativo.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Estatuto, previdência, processo administrativo e Lei da PGE",
+          "key": "pge-ba-analista-apoio-calculista-2027/audio/pt-br-v1/06-estatuto-processo-e-pge.mp3",
+          "downloadName": "06-estatuto-processo-e-pge.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Obrigações, juros, prescrição, Imposto de Renda e contribuições",
+          "key": "pge-ba-analista-apoio-calculista-2027/audio/pt-br-v1/07-direito-civil-e-tributario.mp3",
+          "downloadName": "07-direito-civil-e-tributario.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Cálculos contra a Fazenda Pública e discursiva",
+          "key": "pge-ba-analista-apoio-calculista-2027/audio/pt-br-v1/08-calculos-contra-a-fazenda-e-discursiva.mp3",
+          "downloadName": "08-calculos-contra-a-fazenda-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da PGE-BA para Analista de Procuradoria, Apoio Calculista?",
+        "a": "R$ 127,90 em pagamento único, com PDF de 1.891 páginas, 1.767 questões comentadas, 2 simulados de 100 questões, guia da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Qual é o salário do Analista Calculista da PGE-BA?",
+        "a": "A remuneração inicial é de R$ 5.534,14: vencimento de R$ 2.796,77 mais a gratificação GEAP de R$ 2.737,37."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Apoio Calculista no concurso da PGE da Bahia?",
+        "a": "São 26 vagas: 17 de ampla concorrência, 8 para candidatos negros e 1 para pessoa com deficiência."
+      },
+      {
+        "id": "requisitos",
+        "q": "Contador, economista, engenheiro ou administrador pode fazer o concurso da PGE-BA?",
+        "a": "Sim. O cargo de Analista de Procuradoria, área de Apoio Calculista, aceita diploma de nível superior em Ciências Contábeis, Economia, Administração, Engenharia ou Matemática."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova de Analista Calculista da PGE-BA em Salvador?",
+        "a": "Está prevista para 25/04/2027, em Salvador, com objetiva de manhã e discursiva à tarde. As inscrições vão de 11/01/2027 a 19/02/2027, no site da FCC, com taxa de R$ 190,00."
+      },
+      {
+        "id": "o-que-faz",
+        "q": "O que faz um calculista na Procuradoria do Estado da Bahia?",
+        "a": "Faz levantamentos, cálculos e avaliações nos processos em que o Estado é parte. Na prática, é preciso dominar juros, correção monetária, precatórios, Imposto de Renda e conferência de planilhas."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova objetiva para calculista da PGE-BA?",
+        "a": "São 100 questões de A a E: 40 de conhecimentos gerais e 60 de conhecimentos específicos, em 4 horas. Cada uma vale 1 ponto e a nota mínima é 70."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai na prova de Apoio Calculista da PGE da Bahia?",
+        "a": "Português, raciocínio lógico e relações étnico-raciais nos conhecimentos gerais. Nos específicos: Matemática Financeira, Estatística, análise de dados e inteligência artificial, Constitucional, Administrativo, Civil e Tributário, com foco em juros, correção monetária, Imposto de Renda e débitos da Fazenda Pública."
+      },
+      {
+        "id": "indices",
+        "q": "Qual índice corrige precatório do Estado da Bahia?",
+        "a": "Depois de expedido o precatório ou a RPV, vale o IPCA mais juros simples de 2% ao ano desde 01/08/2025, com teto na Selic, pela Emenda Constitucional nº 136/2025. Para o período anterior à expedição, o STF ainda vai julgar o Tema 1.484. A apostila mostra a conta período a período."
+      },
+      {
+        "id": "prova-anterior",
+        "q": "Já teve prova da FCC para calculista da PGE-BA?",
+        "a": "Sim, em 2013, com 100 questões. A apostila traz um raio-x dessa prova: o que caiu, o que continua no edital atual e os modelos de conta refeitos com outros números."
+      },
+      {
+        "id": "leis-bahia",
+        "q": "Quais leis da Bahia estudar para Apoio Calculista?",
+        "a": "A Lei Complementar nº 59/2025 (organização da PGE), a Lei nº 6.677/1994 (Estatuto dos Servidores), a Lei nº 11.357/2009 (previdência estadual), a Lei nº 12.209/2011 (processo administrativo), a Lei nº 13.182/2014 (Igualdade Racial) e a Constituição do Estado."
+      },
+      {
+        "id": "discursiva-corrigida",
+        "q": "Quantas discursivas serão corrigidas para Apoio Calculista?",
+        "a": "As dos 85 primeiros da ampla concorrência, dos 85 primeiros candidatos negros e de todas as pessoas com deficiência habilitadas na objetiva."
+      },
+      {
+        "id": "isencao",
+        "q": "Quem tem direito à isenção da taxa no concurso da PGE da Bahia?",
+        "a": "Quem está inscrito no CadÚnico, com cadastro atualizado há no máximo 24 meses, e faz parte de família de baixa renda. O pedido é feito pela internet, no site da FCC, de 11/01/2027 a 15/01/2027."
+      },
+      {
+        "id": "local-prova",
+        "q": "Onde será a prova da PGE-BA? Tem prova no interior da Bahia?",
+        "a": "O edital prevê as provas somente em Salvador. Quem mora em Feira de Santana, Juazeiro, Vitória da Conquista, Ilhéus ou outra cidade precisa se organizar para passar o dia na capital: a objetiva é de manhã e a discursiva é à tarde."
+      },
+      {
+        "id": "discursiva",
+        "q": "Como é a prova discursiva da PGE-BA?",
+        "a": "É uma redação de 20 a 30 linhas, aplicada à tarde, no mesmo dia da objetiva, com 4 horas de duração. É eliminatória: a nota mínima é 70 em 100."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da PGE-BA?",
+        "a": "Dois anos, contados da homologação, com uma prorrogação possível por igual período, a critério da Administração."
+      },
+      {
+        "id": "lei-nova",
+        "q": "Lei publicada depois do edital cai na prova da PGE-BA?",
+        "a": "Não. O edital, de 19/12/2026, exclui da prova a legislação e as alterações que entrarem em vigor depois da sua publicação."
+      }
+    ],
+    "seoTitle": "Apostila PGE-BA 2027 Analista Calculista (FCC) em PDF",
+    "seoDescription": "Apostila PGE-BA Apoio Calculista (Salvador, prova 25/04/2027): 1.767 questões comentadas, cálculos judiciais, 2 simulados e audiobook. R$ 127,90.",
+    "storefront": {
+      "badge": "PGE-BA 2027 • ANALISTA • APOIO CALCULISTA • FCC",
+      "cover3d": "/assets/capa-pge-ba-analista-apoio-calculista-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PGE-BA: 26 vagas para contadores, economistas, administradores, engenheiros e matemáticos em Salvador. 1.767 questões",
+      "shortTag": "PGE-BA · Analista Calculista",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.891 páginas: todo o programa e a discursiva"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 + 1.567 questões comentadas"
+        },
+        {
+          "titulo": "Cálculos e Lei Seca",
+          "detalhe": "Juros, índices, precatórios, IR e leis da Bahia"
+        }
+      ],
+      "subheadline": "Analista de Procuradoria, Apoio Calculista · Nível superior · Banca FCC · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-pge-ba-analista-apoio-calculista-2027-simulados-3d.webp",
+        "/assets/capa-pge-ba-analista-apoio-calculista-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Procuradoria Geral do Estado da Bahia (PGE-BA)",
+        "cargo": "Analista de Procuradoria – Apoio Calculista",
+        "salario": "R$ 5.534,14",
+        "vagas": 26,
+        "taxa": "R$ 190,00",
+        "inscricoes": "11/01/2027 a 19/02/2027",
+        "requisito": "Ciências Contábeis, Economia, Administração, Engenharia ou Matemática",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 1891,
+        "questoes": 1767
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "FCC, edital da PGE-BA publicado em 19/12/2026 — inscrições de 11/01/2027 a 19/02/2027; provas objetiva (manhã) e discursiva (tarde) previstas para 25/04/2027, em Salvador",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "regiao": {
+      "uf": "BA",
+      "estado": "Bahia",
+      "cidade": "Salvador"
+    },
+    "guia": "concurso-pge-ba-2027"
+  },
   "pge-ba-analista-apoio-juridico-2027": {
     "slug": "pge-ba-analista-apoio-juridico-2027",
     "active": true,
