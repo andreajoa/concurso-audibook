@@ -74,6 +74,42 @@
     {
       "consulta": "edital pc to cebraspe",
       "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso policia civil palmas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso da polícia civil palmas tocantins",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso policia civil araguaina",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso polícia civil tocantins 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso policia civil tocantins vagas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso policia civil tocantins idade maxima",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "salario policia civil tocantins",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "salario investigador policia civil tocantins",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "salario oficial investigador policia civil tocantins",
+      "fonte": "autocomplete"
     }
   ],
   "lacunas": [
@@ -92,5 +128,10 @@
       "resposta": "Sim. É um texto dissertativo de até 15 linhas, que vale 20 pontos, com mínimo de 10.",
       "fonte": "Edital nº 1 da PC-TO (Cebraspe)"
     }
-  ]
+  ],
+  "regiao": {
+    "uf": "TO",
+    "estado": "Tocantins",
+    "cidade": "Palmas"
+  }
 }

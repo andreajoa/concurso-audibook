@@ -746,6 +746,17 @@ function fichaHtml(p, titulo, reserva = []) {
     (/^https:\/\//.test(k.url || '') ? `<p>Edital, retificações e resultados: <a href="${esc(k.url)}" target="_blank" rel="noopener">página oficial do concurso</a>.</p>` : '') +
     '</section>';
 }
+/* Cauda longa regional (24/12/2026): cidade e estado do concurso no JSON-LD, sem tirar o Brasil (a entrega é digital). */
+function regiaoDoProduto(p) {
+  const brasil = { '@type': 'Country', name: 'Brasil' };
+  const r = p.regiao;
+  if (!r) return brasil;
+  return [{ '@type': 'City', name: r.cidade, containedInPlace: { '@type': 'State', name: r.estado, containedInPlace: brasil } }, { '@type': 'State', name: r.estado }, brasil];
+}
+function guiaDoProduto(p) {
+  const g = p.guia && guides.find(x => x.slug === p.guia);
+  return g ? { path: '/' + g.slug, title: g.title, description: g.description } : null;
+}
 function fichaMd(p, titulo) {
   const rows = fichaConcurso(p);
   return rows.length < 4 ? [] : [`## ${titulo}`, ...rows.map(([a, b]) => `- **${a}:** ${b}`), ''];
@@ -794,7 +805,7 @@ for (const p of products) {
       priceCurrency: 'BRL',
       availability: 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',
-      areaServed: { '@type': 'Country', name: 'Brasil' },
+      areaServed: regiaoDoProduto(p),
       eligibleRegion: { '@type': 'Country', name: 'Brasil' },
       seller: { '@id': ORIGIN + '/#organization' },
       shippingDetails: DIGITAL_SHIPPING,
@@ -935,6 +946,7 @@ for (const p of products) {
       (hasAudioSample ? `<div class="combo-sample-audio"><span>Ouça 1 minuto e meio do audiobook</span><audio controls preload="none" src="${sampleBase}.mp3?v=${ASSET_VERSION}"></audio></div>` : '') +
       '</div></section>' : '') +
     pratica +
+    (guiaDoProduto(p) ? `<section class="combo-section"><h2>Guia do concurso em ${esc(p.regiao ? p.regiao.cidade + ' (' + p.regiao.uf + ')' : 'detalhes')}</h2><p>${esc(guiaDoProduto(p).description)}</p><p><a href="${guiaDoProduto(p).path}">${esc(guiaDoProduto(p).title)}</a>${p.regiao ? ` · <a href="/concursos/${p.regiao.uf.toLowerCase()}">Concursos em ${esc(p.regiao.estado)}</a>` : ''}</p></section>` : '') +
     `<section class="combo-section"><h2>Conteúdo da apostila</h2><ul class="combo-list">${p.proofPoints.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
     `<p class="combo-desc">${esc(p.description)}</p></section>` +
     topicLinks +
@@ -999,6 +1011,7 @@ for (const p of products) {
     ...p.assets.chapters.map((c, i) => `${i + 1}. **${c.title}**${c.subtitle ? ` — ${c.subtitle}` : ''}`),
     '',
     ...fichaMd(p, 'Ficha do concurso'),
+    ...(p.regiao ? ['## Região do concurso', `Concurso do estado de ${p.regiao.estado}, com prova em ${p.regiao.cidade} (${p.regiao.uf}). A apostila é digital e o acesso é imediato em qualquer cidade.` + (guiaDoProduto(p) ? ` Guia completo: [${guiaDoProduto(p).title}](${ORIGIN}${guiaDoProduto(p).path}).` : ''), ''] : []),
     '## Adequação ao concurso',
     `${fit} Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.`,
     '',

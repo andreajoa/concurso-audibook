@@ -92,5 +92,10 @@
       "resposta": "Sim. É um texto de 20 a 30 linhas, no mesmo dia, à tarde, com mínimo de 70 pontos em 100.",
       "fonte": "Edital da PGE-BA (FCC)"
     }
-  ]
+  ],
+  "regiao": {
+    "uf": "BA",
+    "estado": "Bahia",
+    "cidade": "Salvador"
+  }
 }

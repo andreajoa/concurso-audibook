@@ -1,0 +1,134 @@
+{
+  "slug": "pge-ba-analista-apoio-juridico-2027",
+  "data": "2026-12-24",
+  "regiao": {
+    "uf": "BA",
+    "estado": "Bahia",
+    "cidade": "Salvador"
+  },
+  "consultaPrincipal": "concurso pge ba analista de procuradoria",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/pge-ba-analista-procuradoria-area-apoio-juridico-pdf",
+      "titulo": "Apostilas Opção: PGE-BA 2027 Analista – Apoio Jurídico (PDF)",
+      "cobre": [
+        "digital R$ 130,85"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/pge-ba-analista-procuradoria-area-apoio-juridico-pdf",
+      "titulo": "Editora Solução: PGE-BA 2027 Analista – Apoio Jurídico (PDF)",
+      "cobre": [
+        "digital R$ 136,42"
+      ]
+    }
+  ],
+  "precoRegra": "menor PDF do mesmo cargo e edital em 24/12/2026: Apostilas Opção, R$ 130,85; menos R$ 2,00 = R$ 128,85, arredondado para baixo = R$ 127,90",
+  "caudaLonga": [
+    {
+      "consulta": "pge ba analista de procuradoria",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba analista de procuradoria",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "analista de procuradoria pge ba salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "analista de procuradoria pge ba edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba analista salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba vagas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba inscrição",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba 2026 inscrição",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso salvador 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso 2027 salvador bahia",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso prefeitura salvador 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concursos bahia 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concursos previstos bahia 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concursos salvador bahia 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "lei orgânica da pge bahia",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "nova lei organica da pge bahia",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "estatuto do servidor público do estado da bahia lei 6677 94",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "analista de procuradoria bahia salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso analista juridico 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso direito salvador",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila pge ba",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Tem prova da PGE-BA no interior?",
+      "resposta": "Não. O edital prevê as provas somente em Salvador.",
+      "fonte": "Edital SAEB nº 06/2026, item 11.1"
+    },
+    {
+      "pergunta": "Quais leis da Bahia caem para Apoio Jurídico?",
+      "resposta": "LC 59/2025, Leis 6.677/1994, 12.209/2011, 12.618/2012, 13.182/2014, 14.634/2023, Código Tributário, ICMS, IPVA e ITD.",
+      "fonte": "Anexo do conteúdo programático"
+    },
+    {
+      "pergunta": "Quantas discursivas são corrigidas?",
+      "resposta": "105 da ampla concorrência, 105 de candidatos negros e todas as de pessoas com deficiência habilitadas.",
+      "fonte": "Edital, item 9.5"
+    }
+  ]
+}
