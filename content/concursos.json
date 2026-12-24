@@ -1,5 +1,35 @@
 [
  {
+  "id": "ba-pgeba-01-2026",
+  "orgao": "Procuradoria Geral do Estado da Bahia (PGE-BA)",
+  "municipio": "Salvador",
+  "uf": "BA",
+  "banca": "FCC",
+  "edital": "Edital de 19/12/2026 (servidores)",
+  "status": "previsto",
+  "inscricaoInicio": "2027-01-11",
+  "inscricaoFim": "2027-02-19",
+  "dataProva": "2027-04-25",
+  "dataProvaConfirmada": false,
+  "vagas": 50,
+  "salarioMin": 1950.4,
+  "salarioMax": 1950.4,
+  "escolaridade": [
+   "medio"
+  ],
+  "cargos": [
+   "Assistente de Procuradoria"
+  ],
+  "taxaInscricao": 120.0,
+  "sourceUrl": "https://www.concursosfcc.com.br/",
+  "editalUrl": "https://www.concursosfcc.com.br/",
+  "produtos": [
+   "pge-ba-assistente-procuradoria-2027"
+  ],
+  "resumo": "Concurso da Procuradoria Geral do Estado da Bahia para Assistente de Procuradoria, de nível médio, organizado pela FCC: 50 vagas, com remuneração inicial de R$ 1.950,40 e taxa de R$ 120,00. Inscrições de 11/01/2027 a 19/02/2027. Provas objetiva (100 questões) e discursiva previstas para 25/04/2027, em Salvador. O mesmo edital tem 65 vagas de Analista de Procuradoria, de nível superior.",
+  "capturedAt": "2026-12-24"
+ },
+ {
   "id": "to-pcto-01-2026",
   "orgao": "Polícia Civil do Estado do Tocantins (PC-TO)",
   "municipio": "Palmas",
