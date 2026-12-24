@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: osasco-tecnico-em-farmacia-2027, PASTA: 'Osasco Técnico em Farmácia 2027', MINPAG: 957, VIVO: 1, DEVE: 'Osasco|Técnico em Farmácia|1.697 questões|Portaria|Gabarito comentado — Simulado 2|Módulo 12|0,2%|AF-Onco', NAO: 'pré-edital|Inspetor de Alunos|Jandira|Marinha do Brasil|FCC|§ §|(VETADO)|Redação dada pela'}
+          - {SLUG: osasco-tecnico-em-farmacia-2027, PASTA: 'Osasco Técnico em Farmácia 2027', MINPAG: 957, VIVO: 1, DEVE: 'Osasco|Técnico em Farmácia|1.697 questões|Portaria|Gabarito comentado — Simulado 2|Módulo 12|0,2%|tratamento do câncer', NAO: 'pré-edital|Inspetor de Alunos|Jandira|Marinha do Brasil|FCC|§ §|(VETADO)|Redação dada pela'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
