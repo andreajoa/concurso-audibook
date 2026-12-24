@@ -1,0 +1,96 @@
+{
+  "slug": "pc-to-oficial-investigador-2027",
+  "data": "2026-12-24",
+  "consultaPrincipal": "apostila pc to",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/pc-to-oficial-investigador-policia-pdf",
+      "titulo": "Apostilas Opção: PC-TO 2027 Oficial Investigador (PDF)",
+      "cobre": [
+        "digital R$ 72,26"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/pc-to-oficial-investigador-policia",
+      "titulo": "Editora Solução: PC-TO 2027 Oficial Investigador (PDF)",
+      "cobre": [
+        "digital R$ 75,94"
+      ]
+    },
+    {
+      "url": "https://www.novaconcursos.com.br/apostila/pc-to-oficial-investigador-policia-civil",
+      "titulo": "Nova Concursos: PC-TO 2026 Oficial Investigador (PDF)",
+      "cobre": [
+        "digital R$ 84,00"
+      ]
+    }
+  ],
+  "precoRegra": "menor PDF do mesmo cargo e edital em 24/12/2026: Apostilas Opção, R$ 72,26; menos R$ 2,00 = R$ 70,26, arredondado para baixo = R$ 69,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila pc to",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila pc tocantins",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila pc to 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pc to 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso policia civil tocantins",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso policia civil tocantins edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso polícia civil tocantins inscrição",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso polícia civil tocantins nível medio",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "pc to cebraspe",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital pc to",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital pc to perito",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital pc to cebraspe",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Questão errada desconta ponto na prova da PC-TO?",
+      "resposta": "Não. As 80 questões são de múltipla escolha, valem 1 ponto cada e o erro não desconta.",
+      "fonte": "Edital nº 1 da PC-TO (Cebraspe)"
+    },
+    {
+      "pergunta": "Qual disciplina tem mais questões na prova da PC-TO?",
+      "resposta": "Informática, com 17 das 80 questões. Parte do programa é de investigação digital.",
+      "fonte": "Edital nº 1 da PC-TO (Cebraspe)"
+    },
+    {
+      "pergunta": "Oficial Investigador da PC-TO tem prova discursiva?",
+      "resposta": "Sim. É um texto dissertativo de até 15 linhas, que vale 20 pontos, com mínimo de 10.",
+      "fonte": "Edital nº 1 da PC-TO (Cebraspe)"
+    }
+  ]
+}

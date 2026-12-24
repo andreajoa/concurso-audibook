@@ -290,6 +290,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1696,
         'topics': ['sp águas', 'recursos hídricos', 'outorga', 'gabarito', 'simulado'],
     },
+    'pc-to-oficial-investigador-2027': {
+        'pages': 1998,
+        'topics': ['pc-to', 'investigador', 'cebraspe', 'tocantins', 'gabarito', 'simulado'],
+    },
     'pc-ac-oficial-investigador-2026': {
         'pages': 1969,
         'topics': ['pc-ac', 'oficial investigador', 'acre', 'gabarito', 'simulado'],

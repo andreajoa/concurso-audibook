@@ -28526,5 +28526,185 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "pc-to-oficial-investigador-2027": {
+    "slug": "pc-to-oficial-investigador-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Polícia Civil do Estado do Tocantins (PC-TO) — Edital nº 1, de 17/12/2026 (Cebraspe): Oficial Investigador de Polícia Civil",
+    "examBoard": "Cebraspe",
+    "category": "Concursos públicos",
+    "name": "Apostila PC-TO 2027 Oficial Investigador (Cebraspe) em PDF + audiobook",
+    "shortName": "PC-TO — Oficial Investigador",
+    "edition": "Pós-edital · edição de 24/12/2026 · Edital nº 1, de 17/12/2026, da PC-TO (Cebraspe)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos às 323 vagas de Oficial Investigador da Polícia Civil do Tocantins (nível superior em qualquer área)",
+    "currency": "brl",
+    "priceCents": 6990,
+    "stripePriceEnv": "STRIPE_PRICE_PC_TO_OFICIAL_INVESTIGADOR_2027",
+    "description": "Apostila digital para Oficial Investigador da Polícia Civil do Tocantins (PC-TO), feita pelo Edital nº 1, de 17/12/2026, do Cebraspe, item por item do programa. PDF único de 1.998 páginas com 1.860 questões comentadas de cinco alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Língua Portuguesa e redação oficial, Informática e investigação digital (17 das 80 questões), Matemática e raciocínio lógico, Contabilidade, Estatística, Direitos Humanos, História e Geografia do Tocantins, Estatuto da Polícia Civil (Lei nº 3.461/2019) e Lei Orgânica Nacional, e noções de Direito Constitucional, Administrativo, Penal e Processual Penal, com as leis penais especiais. As mudanças de 2026 estão no texto: segurança pública na Constituição (EC 142), penas de furto e roubo, estelionato e crimes contra a fauna. Inclui guia da prova discursiva de 15 linhas, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.998 páginas, feito pelo Edital nº 1/2026 da PC-TO (Cebraspe)",
+      "1.860 questões comentadas com cinco alternativas, no formato da prova",
+      "2 simulados de 80 questões na divisão exata do edital",
+      "Informática e investigação digital: 17 das 80 questões da prova",
+      "Estatuto da Polícia Civil do Tocantins (Lei 3.461/2019) e Lei Orgânica Nacional (Lei 14.735/2023)",
+      "Leis penais atualizadas até dezembro de 2026, data do edital",
+      "História e Geografia do Tocantins com dados do IBGE",
+      "Guia da discursiva de 15 linhas, com modelos",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "pc-to-oficial-investigador-2027/images/capa.png",
+      "pdfKey": "pc-to-oficial-investigador-2027/docs/apostila-pc-to-oficial-investigador-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_PC_TO_Oficial_Investigador.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PC-TO Oficial Investigador (revisão da véspera)",
+        "key": "pc-to-oficial-investigador-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_PC_TO_Oficial_Investigador.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova, Língua Portuguesa e redação oficial",
+          "key": "pc-to-oficial-investigador-2027/audio/pt-br-v1/01-a-prova-portugues-e-redacao-oficial.mp3",
+          "downloadName": "01-a-prova-portugues-e-redacao-oficial.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Informática e investigação digital",
+          "key": "pc-to-oficial-investigador-2027/audio/pt-br-v1/02-informatica-e-investigacao-digital.mp3",
+          "downloadName": "02-informatica-e-investigacao-digital.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Matemática, raciocínio lógico e Estatística",
+          "key": "pc-to-oficial-investigador-2027/audio/pt-br-v1/03-matematica-raciocinio-logico-e-estatistica.mp3",
+          "downloadName": "03-matematica-raciocinio-logico-e-estatistica.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Contabilidade geral",
+          "key": "pc-to-oficial-investigador-2027/audio/pt-br-v1/04-contabilidade-geral.mp3",
+          "downloadName": "04-contabilidade-geral.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Direitos Humanos, Tocantins e Estatuto da Polícia Civil",
+          "key": "pc-to-oficial-investigador-2027/audio/pt-br-v1/05-direitos-humanos-tocantins-e-estatuto.mp3",
+          "downloadName": "05-direitos-humanos-tocantins-e-estatuto.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Direito Constitucional e Administrativo",
+          "key": "pc-to-oficial-investigador-2027/audio/pt-br-v1/06-constitucional-e-administrativo.mp3",
+          "downloadName": "06-constitucional-e-administrativo.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Direito Penal e leis penais especiais",
+          "key": "pc-to-oficial-investigador-2027/audio/pt-br-v1/07-penal-e-leis-penais-especiais.mp3",
+          "downloadName": "07-penal-e-leis-penais-especiais.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Processo Penal e prova discursiva",
+          "key": "pc-to-oficial-investigador-2027/audio/pt-br-v1/08-processo-penal-e-discursiva.mp3",
+          "downloadName": "08-processo-penal-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da PC-TO para Oficial Investigador?",
+        "a": "R$ 69,90 em pagamento único, com PDF de 1.998 páginas, 1.860 questões comentadas, 2 simulados de 80 questões, guia da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Oficial Investigador da PC-TO e qual é o salário?",
+        "a": "São 323 vagas: 226 de ampla concorrência, 33 para pessoas com deficiência, 32 para negros, 16 para indígenas e 16 para quilombolas. A remuneração é de R$ 7.917,97 por 40 horas semanais."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da PC-TO e qual é a banca?",
+        "a": "A banca é o Cebraspe. As inscrições vão de 11/01/2027 a 01/02/2027, com taxa de R$ 220,00. As provas objetiva e discursiva para Oficial Investigador estão previstas para 25/04/2027, pela manhã."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova de Oficial Investigador da PC-TO?",
+        "a": "São 80 questões de múltipla escolha, de A a E, valendo 1 ponto cada, com mínimo de 40 pontos. Há também uma prova discursiva de até 15 linhas, que vale 20 pontos, com mínimo de 10. As duas são feitas no mesmo dia, em 4h30."
+      },
+      {
+        "id": "erro-desconta",
+        "q": "Uma questão errada desconta ponto na prova da PC-TO?",
+        "a": "Não. A prova é de múltipla escolha e o erro não desconta ponto. Não vale a pena deixar questão em branco."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai na prova de Oficial Investigador da PC-TO?",
+        "a": "Informática (17 questões), Língua Portuguesa (10), Matemática e raciocínio lógico (10), Contabilidade (5), Estatística (5), Direitos Humanos (5), Direito Constitucional (5), Administrativo (5), Penal (5), Processual Penal (5), História e Geografia do Tocantins (4) e legislação especial (4)."
+      },
+      {
+        "id": "requisito",
+        "q": "Qual é o requisito para Oficial Investigador da PC-TO?",
+        "a": "Curso superior completo em qualquer área, reconhecido pelo MEC, e Carteira Nacional de Habilitação na categoria B, comprovados na posse."
+      }
+    ],
+    "seoTitle": "Apostila PC-TO 2027 Oficial Investigador (Cebraspe) em PDF",
+    "seoDescription": "Apostila PC-TO Oficial Investigador (prova 25/04/2027): 1.860 questões comentadas, 2 simulados, discursiva, lei seca e audiobook. R$ 69,90.",
+    "storefront": {
+      "badge": "PC-TO 2027 • OFICIAL INVESTIGADOR • CEBRASPE",
+      "cover3d": "/assets/capa-pc-to-oficial-investigador-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PC-TO: 323 vagas de Oficial Investigador (R$ 7.917,97). Programa completo, lei seca e 1.860 questões",
+      "shortTag": "PC-TO · Oficial Investigador",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.998 páginas: as 12 disciplinas e a discursiva"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 + 1.700 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "Estatuto da PC-TO, Lei 14.735, Constituição, CP, CPP e leis penais"
+        }
+      ],
+      "subheadline": "Oficial Investigador · Nível superior em qualquer área · Banca Cebraspe · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-pc-to-oficial-investigador-2027-simulados-3d.webp",
+        "/assets/capa-pc-to-oficial-investigador-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Polícia Civil do Estado do Tocantins (PC-TO)",
+        "cargo": "Oficial Investigador de Polícia Civil",
+        "salario": "R$ 7.917,97",
+        "vagas": 323,
+        "taxa": "R$ 220,00",
+        "inscricoes": "11/01/2027 a 01/02/2027",
+        "requisito": "Nível superior em qualquer área + CNH categoria B",
+        "url": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+        "paginas": 1998,
+        "questoes": 1860
+      },
+      "area": "seguranca"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "Cebraspe, Edital nº 1 da PC-TO, de 17/12/2026 — inscrições de 11/01/2027 a 01/02/2027; provas objetiva e discursiva previstas para 25/04/2027, pela manhã",
+      "sourceUrl": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial"
+    }
   }
 }
