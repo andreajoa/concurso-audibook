@@ -10,10 +10,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 935734317
-  SRC_SIZE: 21659202
-  RES_ASSET: 935734317
-  RES_SIZE: 21659202
+  SRC_ASSET: 935779317
+  SRC_SIZE: 21660177
+  RES_ASSET: 935779317
+  RES_SIZE: 21660177
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: pge-ba-analista-apoio-administrativo-2027, PASTA: 'PGE-BA Analista Apoio Administrativo 2027', MINPAG: 1300, VIVO: 0, DEVE: 'PGE-BA|Apoio Administrativo|1.733 questões|Estatuto|Gabarito comentado — Simulado 2|MÓDULO 22', NAO: 'PC-TO|Osasco|Procuradoria · Apoio Calculista'}
+          - {SLUG: pge-ba-analista-apoio-administrativo-2027, PASTA: 'PGE-BA Analista Apoio Administrativo 2027', MINPAG: 1300, VIVO: 0, DEVE: 'PGE-BA|Apoio Administrativo|1.733 questões|Estatuto|Gabarito comentado — Simulado 2|MÓDULO 22', NAO: 'PC-TO|Osasco|Procuradoria · Apoio Calculista|pelaLei|desteartigo'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
