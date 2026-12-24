@@ -3093,7 +3093,10 @@
    "taxa": "R$ 120,00 a R$ 190,00",
    "inicio": "2027-01-11",
    "fim": "2027-02-19",
-   "prova": "2027-04-25"
+   "prova": "2027-04-25",
+   "produtos": [
+    "pge-ba-assistente-procuradoria-2027"
+   ]
   },
   {
    "uf": "SP",

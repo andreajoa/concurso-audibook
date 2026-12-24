@@ -28706,5 +28706,180 @@
       "source": "Cebraspe, Edital nº 1 da PC-TO, de 17/12/2026 — inscrições de 11/01/2027 a 01/02/2027; provas objetiva e discursiva previstas para 25/04/2027, pela manhã",
       "sourceUrl": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial"
     }
+  },
+  "pge-ba-assistente-procuradoria-2027": {
+    "slug": "pge-ba-assistente-procuradoria-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Assistente de Procuradoria",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila PGE-BA 2027 Assistente de Procuradoria (FCC) em PDF + audiobook",
+    "shortName": "PGE-BA — Assistente de Procuradoria",
+    "edition": "Pós-edital · edição de 24/12/2026 · edital de 19/12/2026 da PGE-BA (FCC)",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos às 50 vagas de Assistente de Procuradoria da PGE-BA (nível médio)",
+    "currency": "brl",
+    "priceCents": 5990,
+    "stripePriceEnv": "STRIPE_PRICE_PGE_BA_ASSISTENTE_PROCURADORIA_2027",
+    "description": "Apostila digital para Assistente de Procuradoria da Procuradoria Geral do Estado da Bahia (PGE-BA), feita pelo edital de 19/12/2026, da FCC, item por item do programa. PDF único de 1.828 páginas com 1.820 questões comentadas de cinco alternativas, contando os 2 simulados de 100 questões na divisão da prova. Traz Língua Portuguesa e redação oficial, raciocínio lógico-matemático, relações étnico-raciais e de gênero, Direito Constitucional, Constituição da Bahia, Direito Administrativo, licitações, Estatuto dos Servidores da Bahia (Lei nº 6.677/1994), processo administrativo estadual, a nova organização da PGE (Lei Complementar nº 59/2025), acesso à informação e LGPD, gestão de documentos e materiais, tecnologia e inteligência artificial. Inclui guia da prova discursiva da FCC, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.828 páginas, feito pelo edital de 19/12/2026 da PGE-BA (FCC)",
+      "1.820 questões comentadas com cinco alternativas, no formato da prova",
+      "2 simulados de 100 questões na divisão da prova: 40 gerais e 60 específicas",
+      "Lei Complementar nº 59/2025: a organização atual da PGE da Bahia",
+      "Estatuto dos Servidores da Bahia (Lei 6.677/1994) com as mudanças de 2024 e 2025",
+      "Relações étnico-raciais e de gênero, com o Estatuto baiano (Lei 13.182/2014)",
+      "Tecnologia e inteligência artificial no serviço público",
+      "Guia da discursiva da FCC, com redações-modelo comentadas",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "pge-ba-assistente-procuradoria-2027/images/capa.png",
+      "pdfKey": "pge-ba-assistente-procuradoria-2027/docs/apostila-pge-ba-assistente-procuradoria-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_PGE_BA_Assistente_de_Procuradoria.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PGE-BA Assistente de Procuradoria (revisão da véspera)",
+        "key": "pge-ba-assistente-procuradoria-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_PGE_BA_Assistente_de_Procuradoria.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e Língua Portuguesa",
+          "key": "pge-ba-assistente-procuradoria-2027/audio/pt-br-v1/01-a-prova-e-portugues.mp3",
+          "downloadName": "01-a-prova-e-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Gramática e redação oficial",
+          "key": "pge-ba-assistente-procuradoria-2027/audio/pt-br-v1/02-gramatica-e-redacao-oficial.mp3",
+          "downloadName": "02-gramatica-e-redacao-oficial.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Raciocínio lógico-matemático",
+          "key": "pge-ba-assistente-procuradoria-2027/audio/pt-br-v1/03-raciocinio-logico-matematico.mp3",
+          "downloadName": "03-raciocinio-logico-matematico.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Relações étnico-raciais, gênero e estatutos",
+          "key": "pge-ba-assistente-procuradoria-2027/audio/pt-br-v1/04-relacoes-raciais-genero-e-estatutos.mp3",
+          "downloadName": "04-relacoes-raciais-genero-e-estatutos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Constituição Federal e Constituição da Bahia",
+          "key": "pge-ba-assistente-procuradoria-2027/audio/pt-br-v1/05-constituicao-federal-e-da-bahia.mp3",
+          "downloadName": "05-constituicao-federal-e-da-bahia.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Direito Administrativo e licitações",
+          "key": "pge-ba-assistente-procuradoria-2027/audio/pt-br-v1/06-direito-administrativo-e-licitacoes.mp3",
+          "downloadName": "06-direito-administrativo-e-licitacoes.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Estatuto, processo administrativo, PGE e acesso à informação",
+          "key": "pge-ba-assistente-procuradoria-2027/audio/pt-br-v1/07-estatuto-processo-pge-e-informacao.mp3",
+          "downloadName": "07-estatuto-processo-pge-e-informacao.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Gestão de documentos, tecnologia e prova discursiva",
+          "key": "pge-ba-assistente-procuradoria-2027/audio/pt-br-v1/08-gestao-documental-tecnologia-e-discursiva.mp3",
+          "downloadName": "08-gestao-documental-tecnologia-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da PGE-BA para Assistente de Procuradoria?",
+        "a": "R$ 59,90 em pagamento único, com PDF de 1.828 páginas, 1.820 questões comentadas, 2 simulados de 100 questões, guia da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Assistente de Procuradoria da PGE-BA e qual é o salário?",
+        "a": "São 50 vagas: 33 de ampla concorrência, 2 para pessoas com deficiência e 15 para candidatos negros. A remuneração inicial é de R$ 1.950,40: vencimento de R$ 1.532,58 mais gratificação de R$ 417,82."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da PGE-BA e qual é a banca?",
+        "a": "A banca é a FCC (Fundação Carlos Chagas). As inscrições vão de 11/01/2027 a 19/02/2027, com taxa de R$ 120,00. As provas estão previstas para 25/04/2027, em Salvador: objetiva pela manhã e discursiva à tarde."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova de Assistente de Procuradoria da PGE-BA?",
+        "a": "A objetiva tem 100 questões de A a E, 40 de conhecimentos gerais e 60 de específicos, em 4 horas. A nota mínima é 70. À tarde há uma prova discursiva de 20 a 30 linhas, também com 4 horas e mínimo de 70 pontos em 100."
+      },
+      {
+        "id": "requisito",
+        "q": "Qual é a escolaridade para Assistente de Procuradoria da PGE-BA?",
+        "a": "Ensino médio completo ou curso profissionalizante com habilitação de ensino médio, reconhecido pelo MEC."
+      },
+      {
+        "id": "lei-pge",
+        "q": "Qual lei da PGE da Bahia estudar para o concurso de 2027?",
+        "a": "A Lei Complementar nº 59/2025, que reorganizou a Procuradoria. Ela revogou por etapas boa parte da Lei Complementar nº 34/2009. A apostila explica o que mudou e o que ainda vale."
+      }
+    ],
+    "seoTitle": "Apostila PGE-BA 2027 Assistente de Procuradoria (FCC) PDF",
+    "seoDescription": "Apostila PGE-BA Assistente de Procuradoria (prova 25/04/2027): 1.820 questões comentadas, 2 simulados, discursiva, lei seca e audiobook. R$ 59,90.",
+    "storefront": {
+      "badge": "PGE-BA 2027 • ASSISTENTE DE PROCURADORIA • FCC",
+      "cover3d": "/assets/capa-pge-ba-assistente-procuradoria-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PGE-BA: 50 vagas de nível médio para Assistente de Procuradoria. Programa completo, lei seca e 1.820 questões",
+      "shortTag": "PGE-BA · Assistente",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.828 páginas: todo o programa e a discursiva"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 + 1.620 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "LC 59/2025, Estatuto da Bahia, Constituições, Lei 14.133 e LGPD"
+        }
+      ],
+      "subheadline": "Assistente de Procuradoria · Nível médio · Banca FCC · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-pge-ba-assistente-procuradoria-2027-simulados-3d.webp",
+        "/assets/capa-pge-ba-assistente-procuradoria-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Procuradoria Geral do Estado da Bahia (PGE-BA)",
+        "cargo": "Assistente de Procuradoria",
+        "salario": "R$ 1.950,40",
+        "vagas": 50,
+        "taxa": "R$ 120,00",
+        "inscricoes": "11/01/2027 a 19/02/2027",
+        "requisito": "Ensino médio completo",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 1828,
+        "questoes": 1820
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "FCC, edital da PGE-BA publicado em 19/12/2026 — inscrições de 11/01/2027 a 19/02/2027; provas objetiva (manhã) e discursiva (tarde) previstas para 25/04/2027, em Salvador",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    }
   }
 }

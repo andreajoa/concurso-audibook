@@ -1,0 +1,96 @@
+{
+  "slug": "pge-ba-assistente-procuradoria-2027",
+  "data": "2026-12-24",
+  "consultaPrincipal": "concurso pge ba assistente de procuradoria",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/pge-ba-assistente-procuradoria-pdf",
+      "titulo": "Apostilas Opção: PGE-BA 2027 Assistente de Procuradoria (PDF)",
+      "cobre": [
+        "digital R$ 62,50"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/pge-ba-assistente-procuradoria",
+      "titulo": "Editora Solução: PGE-BA 2027 Assistente de Procuradoria (PDF)",
+      "cobre": [
+        "digital R$ 65,86"
+      ]
+    },
+    {
+      "url": "https://www.novaconcursos.com.br/apostila/pge-ba-assistente-procuradoria",
+      "titulo": "Nova Concursos: PGE-BA Assistente de Procuradoria (PDF)",
+      "cobre": [
+        "digital R$ 70,00"
+      ]
+    }
+  ],
+  "precoRegra": "menor PDF do mesmo cargo e edital em 24/12/2026: Apostilas Opção, R$ 62,50; menos R$ 2,00 = R$ 60,50, arredondado para baixo = R$ 59,90",
+  "caudaLonga": [
+    {
+      "consulta": "pge ba assistente de procuradoria",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "pge ba assistente de procuradoria salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba assistente de procuradoria",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba assistente de procuradoria salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge bahia",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge bahia edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge bahia ultimo edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila pge ba",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital pge bahia",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital pge bahia 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "edital pge bahia procurador",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Qual lei organiza a PGE da Bahia hoje?",
+      "resposta": "A Lei Complementar nº 59/2025, que revogou por etapas boa parte da Lei Complementar nº 34/2009.",
+      "fonte": "Lei Complementar nº 59/2025 da Bahia"
+    },
+    {
+      "pergunta": "Qual é a nota mínima na prova objetiva da PGE-BA?",
+      "resposta": "70 pontos em 100. São 100 questões de 1 ponto.",
+      "fonte": "Edital da PGE-BA (FCC)"
+    },
+    {
+      "pergunta": "Assistente de Procuradoria da PGE-BA tem prova discursiva?",
+      "resposta": "Sim. É um texto de 20 a 30 linhas, no mesmo dia, à tarde, com mínimo de 70 pontos em 100.",
+      "fonte": "Edital da PGE-BA (FCC)"
+    }
+  ]
+}

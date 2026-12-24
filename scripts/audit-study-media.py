@@ -290,6 +290,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1696,
         'topics': ['sp águas', 'recursos hídricos', 'outorga', 'gabarito', 'simulado'],
     },
+    'pge-ba-assistente-procuradoria-2027': {
+        'pages': 1828,
+        'topics': ['pge-ba', 'procuradoria', 'assistente', 'bahia', 'gabarito', 'simulado'],
+    },
     'pc-to-oficial-investigador-2027': {
         'pages': 1998,
         'topics': ['pc-to', 'investigador', 'cebraspe', 'tocantins', 'gabarito', 'simulado'],
