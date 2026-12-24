@@ -10,10 +10,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 932620499
-  SRC_SIZE: 20487296
-  RES_ASSET: 932620499
-  RES_SIZE: 20487296
+  SRC_ASSET: 932642758
+  SRC_SIZE: 20487432
+  RES_ASSET: 932642758
+  RES_SIZE: 20487432
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: pc-to-oficial-investigador-2027, PASTA: 'PC-TO Oficial Investigador 2027', MINPAG: 500, VIVO: 0, DEVE: 'PC-TO|Investigador|1.860 questões|Estatuto|Gabarito comentado — Simulado 2|Módulo 19', NAO: 'pré-edital|SEEDF|SES-DF|PC-PE|Quadrix|Osasco|Farmacêutico|§ §|(VETADO)|(Vetado)|Redação dada pela|Certo ou Errado)'}
+          - {SLUG: pc-to-oficial-investigador-2027, PASTA: 'PC-TO Oficial Investigador 2027', MINPAG: 1990, VIVO: 0, DEVE: 'PC-TO|Investigador|1.860 questões|Estatuto|Gabarito comentado — Simulado 2|Módulo 19|categoria B', NAO: 'SES-DF|Osasco'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -110,14 +110,6 @@ jobs:
       matrix:
         include:
           - {SLUG: pc-to-oficial-investigador-2027, nome: 01-a-prova-portugues-e-redacao-oficial}
-          - {SLUG: pc-to-oficial-investigador-2027, nome: 02-informatica-e-investigacao-digital}
-          - {SLUG: pc-to-oficial-investigador-2027, nome: 03-matematica-raciocinio-logico-e-estatistica}
-          - {SLUG: pc-to-oficial-investigador-2027, nome: 04-contabilidade-geral}
-          - {SLUG: pc-to-oficial-investigador-2027, nome: 05-direitos-humanos-tocantins-e-estatuto}
-          - {SLUG: pc-to-oficial-investigador-2027, nome: 06-constitucional-e-administrativo}
-          - {SLUG: pc-to-oficial-investigador-2027, nome: 07-penal-e-leis-penais-especiais}
-          - {SLUG: pc-to-oficial-investigador-2027, nome: 08-processo-penal-e-discursiva}
-          - {SLUG: pc-to-oficial-investigador-2027, nome: resumo}
     env:
       N: ${{ matrix.nome }}
       SLUG: ${{ matrix.SLUG }}
