@@ -51,6 +51,9 @@
 - **Inscrições:** 11/01/2027 a 19/02/2027
 - **Data da prova:** 25/04/2027
 
+## Região do concurso
+Concurso do estado de Bahia, com prova em Salvador (BA). A apostila é digital e o acesso é imediato em qualquer cidade. Guia completo: [Concurso PGE-BA 2027: cargos, salários, datas e o que estudar](https://www.concursotrilhaaprova.online/concurso-pge-ba-2027).
+
 ## Adequação ao concurso
 O material é voltado a Candidatos às 50 vagas de Assistente de Procuradoria da PGE-BA (nível médio). A seleção dos assuntos segue o conteúdo programático do edital de Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Assistente de Procuradoria. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -92,3 +95,38 @@ Ensino médio completo ou curso profissionalizante com habilitação de ensino m
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027#lei-pge)
 
 A Lei Complementar nº 59/2025, que reorganizou a Procuradoria. Ela revogou por etapas boa parte da Lei Complementar nº 34/2009. A apostila explica o que mudou e o que ainda vale.
+
+### Quem tem direito à isenção da taxa no concurso da PGE da Bahia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027#isencao)
+
+Quem está inscrito no CadÚnico, com cadastro atualizado há no máximo 24 meses, e faz parte de família de baixa renda. O pedido é feito pela internet, no site da FCC, de 11/01/2027 a 15/01/2027.
+
+### Onde será a prova da PGE-BA? Tem prova no interior da Bahia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027#local-prova)
+
+O edital prevê as provas somente em Salvador. Quem mora em Feira de Santana, Juazeiro, Vitória da Conquista, Ilhéus ou outra cidade precisa se organizar para passar o dia na capital: a objetiva é de manhã e a discursiva é à tarde.
+
+### Como é a prova discursiva da PGE-BA?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027#discursiva)
+
+É uma redação de 20 a 30 linhas, aplicada à tarde, no mesmo dia da objetiva, com 4 horas de duração. É eliminatória: a nota mínima é 70 em 100.
+
+### Qual é a validade do concurso da PGE-BA?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027#validade)
+
+Dois anos, contados da homologação, com uma prorrogação possível por igual período, a critério da Administração.
+
+### Lei publicada depois do edital cai na prova da PGE-BA?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027#lei-nova)
+
+Não. O edital, de 19/12/2026, exclui da prova a legislação e as alterações que entrarem em vigor depois da sua publicação.
+
+### Tem concurso de nível médio aberto na Bahia em 2027?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027#nivel-medio-bahia)
+
+Sim. A PGE da Bahia tem 50 vagas de Assistente de Procuradoria, de nível médio, com inscrições de 11/01/2027 a 19/02/2027 e prova em Salvador.
+
+### Quantas discursivas serão corrigidas para Assistente de Procuradoria?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027#discursivas-corrigidas)
+
+As dos 165 primeiros da ampla concorrência, dos 165 primeiros candidatos negros e de todas as pessoas com deficiência habilitadas na objetiva.

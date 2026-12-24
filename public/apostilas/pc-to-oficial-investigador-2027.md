@@ -51,6 +51,9 @@
 - **Inscrições:** 11/01/2027 a 01/02/2027
 - **Data da prova:** 25/04/2027
 
+## Região do concurso
+Concurso do estado de Tocantins, com prova em Palmas (TO). A apostila é digital e o acesso é imediato em qualquer cidade. Guia completo: [Concurso da Polícia Civil do Tocantins 2027: vagas, salário, provas e fases](https://www.concursotrilhaaprova.online/concurso-policia-civil-tocantins-2027).
+
 ## Adequação ao concurso
 O material é voltado a Candidatos às 323 vagas de Oficial Investigador da Polícia Civil do Tocantins (nível superior em qualquer área). A seleção dos assuntos segue o conteúdo programático do edital de Polícia Civil do Estado do Tocantins (PC-TO) — Edital nº 1, de 17/12/2026 (Cebraspe): Oficial Investigador de Polícia Civil. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -97,3 +100,38 @@ Informática (17 questões), Língua Portuguesa (10), Matemática e raciocínio 
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027#requisito)
 
 Curso superior completo em qualquer área, reconhecido pelo MEC, e Carteira Nacional de Habilitação na categoria B, comprovados na posse.
+
+### Em quais cidades do Tocantins será a prova da Polícia Civil?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027#local-prova)
+
+Em Araguaína, Gurupi e Palmas. As fases seguintes (exames médicos, teste físico, avaliação psicológica e curso de formação) acontecem somente em Palmas.
+
+### Tem teste físico no concurso da Polícia Civil do Tocantins?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027#tem-taf)
+
+Sim, em Palmas, com quatro testes eliminatórios. Homens: 25 flexões de braço, 35 abdominais, corrida de ir e vir em até 14 segundos e 2.200 metros em 12 minutos. Mulheres: 20 flexões com seis apoios, 28 abdominais, ir e vir no tempo do edital e 1.800 metros em 12 minutos.
+
+### Quem tem isenção da taxa no concurso da PC do Tocantins?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027#isencao)
+
+Entre os casos previstos em leis do Tocantins estão eleitores que trabalharam para a Justiça Eleitoral no Estado, pessoas com deficiência, jurados do Tribunal do Júri do Tocantins e doadores regulares de sangue, com pelo menos três doações nos 18 meses antes do edital. O pedido vai de 11/01/2027 a 01/02/2027, no site do Cebraspe.
+
+### Quantas provas discursivas serão corrigidas na PC-TO?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027#discursivas-corrigidas)
+
+As dos candidatos com pelo menos 40 pontos na objetiva e dentro destes limites: 1.130 da ampla concorrência, 165 com deficiência, 160 negros, 80 indígenas e 80 quilombolas, respeitados os empates na última posição.
+
+### O aprovado na PC-TO pode escolher a cidade onde vai trabalhar?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027#lotacao)
+
+A Administração define quais unidades terão vaga. Entre as localidades oferecidas, escolhe primeiro quem tem a maior nota final.
+
+### Onde é o curso de formação da Polícia Civil do Tocantins?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027#curso-formacao)
+
+Em Palmas, na Escola Superior de Polícia, em tempo integral e com no mínimo 450 horas-aula. Pode haver aulas à noite, nos fins de semana e em outros municípios do Estado.
+
+### Lei publicada depois do edital cai na prova da PC-TO?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027#lei-nova)
+
+O edital prevê a cobrança das alterações de legislação em vigor até a data da sua publicação. Por isso a apostila traz as mudanças penais de 2026 vigentes até ali.
