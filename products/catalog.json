@@ -29200,6 +29200,242 @@
     },
     "guia": "concurso-pge-ba-2027"
   },
+  "pge-ba-analista-apoio-administrativo-2027": {
+    "slug": "pge-ba-analista-apoio-administrativo-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Analista de Procuradoria, Apoio Administrativo",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila PGE-BA 2027 Analista de Procuradoria – Apoio Administrativo (FCC) em PDF + audiobook",
+    "shortName": "PGE-BA — Analista Apoio Administrativo",
+    "edition": "Pós-edital · edição de 24/12/2026 · edital de 19/12/2026 da PGE-BA (FCC)",
+    "author": "Trilha Aprova",
+    "audience": "Graduados em qualquer curso superior que disputam as 6 vagas e o cadastro de reserva de Analista de Procuradoria, área de Apoio Administrativo, da PGE-BA",
+    "currency": "brl",
+    "priceCents": 12790,
+    "stripePriceEnv": "STRIPE_PRICE_PGE_BA_ANALISTA_APOIO_ADMINISTRATIVO_2027",
+    "description": "Apostila digital para Analista de Procuradoria, área de Apoio Administrativo, da Procuradoria Geral do Estado da Bahia (PGE-BA), feita pelo edital de 19/12/2026, da FCC, item por item do programa. PDF único de 2.205 páginas com 1.733 questões comentadas de cinco alternativas, contando os 2 simulados de 100 questões na divisão da prova. Traz Administração geral e pública, projetos, processos, riscos, gestão de pessoas, materiais e documentos, dados, transformação digital e inteligência artificial, Direito Constitucional e Constituição da Bahia, Administrativo, licitações e contratos, Estatuto dos Servidores e previdência estadual, processo administrativo, Lei Orgânica da PGE (LC nº 59/2025), acesso à informação e LGPD, Direito Financeiro e Contabilidade Pública, além de Português, raciocínio lógico e relações étnico-raciais. Inclui guia da discursiva da FCC, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.205 páginas, feito pelo edital de 19/12/2026 da PGE-BA (FCC)",
+      "1.733 questões comentadas com cinco alternativas, no formato da prova",
+      "2 simulados de 100 questões na divisão da prova: 40 gerais e 60 específicas",
+      "Administração completa: gestão pública, projetos, processos, riscos, pessoas, materiais e arquivo",
+      "Orçamento, LRF e Contabilidade Pública com contas resolvidas passo a passo",
+      "Licitações na Bahia: Lei 14.133/2021, Lei 14.634/2023 e Decretos 22.885 e 22.886/2024",
+      "Acesso à informação com o Decreto estadual nº 24.375/2026 e proteção de dados na Bahia",
+      "Teoria calibrada pela prova da FCC de 2013 para este mesmo cargo",
+      "Guia da discursiva da FCC, lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "pge-ba-analista-apoio-administrativo-2027/images/capa.png",
+      "pdfKey": "pge-ba-analista-apoio-administrativo-2027/docs/apostila-pge-ba-analista-apoio-administrativo-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_PGE_BA_Analista_Apoio_Administrativo.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PGE-BA Analista Apoio Administrativo (revisão da véspera)",
+        "key": "pge-ba-analista-apoio-administrativo-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_PGE_BA_Analista_Apoio_Administrativo.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova, Língua Portuguesa e redação oficial",
+          "key": "pge-ba-analista-apoio-administrativo-2027/audio/pt-br-v1/01-a-prova-portugues-e-redacao-oficial.mp3",
+          "downloadName": "01-a-prova-portugues-e-redacao-oficial.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, igualdade étnico-racial e de gênero",
+          "key": "pge-ba-analista-apoio-administrativo-2027/audio/pt-br-v1/02-raciocinio-logico-igualdade-racial-e-genero.mp3",
+          "downloadName": "02-raciocinio-logico-igualdade-racial-e-genero.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Administração geral e pública, projetos, processos e riscos",
+          "key": "pge-ba-analista-apoio-administrativo-2027/audio/pt-br-v1/03-administracao-projetos-processos-e-riscos.mp3",
+          "downloadName": "03-administracao-projetos-processos-e-riscos.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Gestão de pessoas, materiais, patrimônio e documentos",
+          "key": "pge-ba-analista-apoio-administrativo-2027/audio/pt-br-v1/04-pessoas-materiais-patrimonio-e-documentos.mp3",
+          "downloadName": "04-pessoas-materiais-patrimonio-e-documentos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Dados, inteligência artificial e Direito Constitucional",
+          "key": "pge-ba-analista-apoio-administrativo-2027/audio/pt-br-v1/05-dados-ia-e-direito-constitucional.mp3",
+          "downloadName": "05-dados-ia-e-direito-constitucional.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Direito Administrativo, licitações e contratos",
+          "key": "pge-ba-analista-apoio-administrativo-2027/audio/pt-br-v1/06-direito-administrativo-e-licitacoes.mp3",
+          "downloadName": "06-direito-administrativo-e-licitacoes.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Normas da Bahia, Lei da PGE, acesso à informação e LGPD",
+          "key": "pge-ba-analista-apoio-administrativo-2027/audio/pt-br-v1/07-normas-da-bahia-pge-lai-e-lgpd.mp3",
+          "downloadName": "07-normas-da-bahia-pge-lai-e-lgpd.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Direito Financeiro, Contabilidade Pública e discursiva",
+          "key": "pge-ba-analista-apoio-administrativo-2027/audio/pt-br-v1/08-direito-financeiro-contabilidade-e-discursiva.mp3",
+          "downloadName": "08-direito-financeiro-contabilidade-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da PGE-BA para Analista de Procuradoria, Apoio Administrativo?",
+        "a": "R$ 127,90 em pagamento único, com PDF de 2.205 páginas, 1.733 questões comentadas, 2 simulados de 100 questões, guia da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Qual é o salário do Analista Administrativo da PGE-BA?",
+        "a": "A remuneração inicial é de R$ 5.534,14: vencimento de R$ 2.796,77 mais a gratificação GEAP de R$ 2.737,37."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Apoio Administrativo no concurso da PGE da Bahia?",
+        "a": "São 6 vagas: 4 de ampla concorrência e 2 para candidatos negros. O concurso vale por 2 anos e pode ser prorrogado uma vez."
+      },
+      {
+        "id": "requisitos",
+        "q": "Quem tem qualquer faculdade pode fazer o concurso da PGE-BA?",
+        "a": "Sim, para Analista de Procuradoria, área de Apoio Administrativo. É a única das três áreas de analista que aceita diploma de qualquer curso superior."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova de Analista Administrativo da PGE-BA em Salvador?",
+        "a": "Está prevista para 25/04/2027, em Salvador, com objetiva de manhã e discursiva à tarde. As inscrições vão de 11/01/2027 a 19/02/2027, no site da FCC, com taxa de R$ 190,00."
+      },
+      {
+        "id": "o-que-faz",
+        "q": "O que faz o Analista de Procuradoria da área administrativa na Bahia?",
+        "a": "Planeja, acompanha e executa planos, projetos e programas de recursos humanos, materiais, patrimônio, orçamento e finanças da Procuradoria, além de dar apoio bibliotecário aos Procuradores."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova objetiva para Apoio Administrativo da PGE-BA?",
+        "a": "São 100 questões de A a E: 40 de conhecimentos gerais e 60 de conhecimentos específicos, em 4 horas. Cada uma vale 1 ponto e a nota mínima é 70."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai na prova de Apoio Administrativo da PGE da Bahia?",
+        "a": "Português, raciocínio lógico e relações étnico-raciais nos conhecimentos gerais. Nos específicos: Administração, dados, transformação digital e inteligência artificial, Direito Constitucional e Constituição da Bahia, Administrativo com as leis estaduais, Direito Financeiro e Contabilidade Pública."
+      },
+      {
+        "id": "contabilidade",
+        "q": "Precisa saber contabilidade para a prova administrativa da PGE-BA?",
+        "a": "Precisa do básico de Contabilidade Pública: plano de contas, demonstrações e enfoques orçamentário e patrimonial. A apostila começa do zero e resolve as contas passo a passo."
+      },
+      {
+        "id": "prova-anterior",
+        "q": "Já teve prova da FCC para Analista Administrativo da PGE-BA?",
+        "a": "Sim, em agosto de 2013, com 100 questões. A apostila traz um raio-x dessa prova: o que caiu e o que continua no edital atual."
+      },
+      {
+        "id": "leis-bahia",
+        "q": "Quais leis da Bahia estudar para Apoio Administrativo?",
+        "a": "A Lei Complementar nº 59/2025 (organização da PGE), a Lei nº 6.677/1994 (Estatuto), a Lei nº 11.357/2009 (previdência), a Lei nº 12.209/2011 (processo administrativo), a Lei nº 14.634/2023 (licitações), a Lei nº 12.618/2012 e o Decreto nº 24.375/2026 (acesso à informação), o Decreto nº 24.105/2025 (proteção de dados), a Lei nº 13.182/2014 (Igualdade Racial) e a Constituição do Estado."
+      },
+      {
+        "id": "discursiva-corrigida",
+        "q": "Quantas discursivas serão corrigidas para Apoio Administrativo?",
+        "a": "As dos 20 primeiros da ampla concorrência, dos 20 primeiros candidatos negros e de todas as pessoas com deficiência habilitadas na objetiva."
+      },
+      {
+        "id": "isencao",
+        "q": "Quem tem direito à isenção da taxa no concurso da PGE da Bahia?",
+        "a": "Quem está inscrito no CadÚnico, com cadastro atualizado há no máximo 24 meses, e faz parte de família de baixa renda. O pedido é feito pela internet, no site da FCC, de 11/01/2027 a 15/01/2027."
+      },
+      {
+        "id": "local-prova",
+        "q": "Onde será a prova da PGE-BA? Tem prova no interior da Bahia?",
+        "a": "O edital prevê as provas somente em Salvador. Quem mora em Feira de Santana, Juazeiro, Vitória da Conquista, Ilhéus ou outra cidade precisa se organizar para passar o dia na capital: a objetiva é de manhã e a discursiva é à tarde."
+      },
+      {
+        "id": "discursiva",
+        "q": "Como é a prova discursiva da PGE-BA?",
+        "a": "É uma redação de 20 a 30 linhas, aplicada à tarde, no mesmo dia da objetiva, com 4 horas de duração. É eliminatória: a nota mínima é 70 em 100."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da PGE-BA?",
+        "a": "Dois anos, contados da homologação, com uma prorrogação possível por igual período, a critério da Administração."
+      },
+      {
+        "id": "lei-nova",
+        "q": "Lei publicada depois do edital cai na prova da PGE-BA?",
+        "a": "Não. O edital, de 19/12/2026, exclui da prova a legislação e as alterações que entrarem em vigor depois da sua publicação."
+      }
+    ],
+    "seoTitle": "Apostila PGE-BA 2027 Analista Administrativo (FCC) PDF",
+    "seoDescription": "Apostila PGE-BA Apoio Administrativo (Salvador, prova 25/04/2027): 1.733 questões comentadas, 2 simulados e audiobook. R$ 127,90.",
+    "storefront": {
+      "badge": "PGE-BA 2027 • ANALISTA • APOIO ADMINISTRATIVO • FCC",
+      "cover3d": "/assets/capa-pge-ba-analista-apoio-administrativo-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PGE-BA: a vaga de analista em Salvador para quem tem qualquer curso superior. 1.733 questões comentadas",
+      "shortTag": "PGE-BA · Analista Administrativo",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "2.205 páginas: todo o programa e a discursiva"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 + 1.533 questões comentadas"
+        },
+        {
+          "titulo": "Leis da Bahia e Lei Seca",
+          "detalhe": "PGE, Estatuto, licitações, LAI, LRF e Lei 4.320"
+        }
+      ],
+      "subheadline": "Analista de Procuradoria, Apoio Administrativo · Nível superior · Banca FCC · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-pge-ba-analista-apoio-administrativo-2027-simulados-3d.webp",
+        "/assets/capa-pge-ba-analista-apoio-administrativo-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Procuradoria Geral do Estado da Bahia (PGE-BA)",
+        "cargo": "Analista de Procuradoria – Apoio Administrativo",
+        "salario": "R$ 5.534,14",
+        "vagas": 6,
+        "taxa": "R$ 190,00",
+        "inscricoes": "11/01/2027 a 19/02/2027",
+        "requisito": "Diploma de qualquer curso superior",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 2205,
+        "questoes": 1733
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "FCC, edital da PGE-BA publicado em 19/12/2026 — inscrições de 11/01/2027 a 19/02/2027; provas objetiva (manhã) e discursiva (tarde) previstas para 25/04/2027, em Salvador",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "regiao": {
+      "uf": "BA",
+      "estado": "Bahia",
+      "cidade": "Salvador"
+    },
+    "guia": "concurso-pge-ba-2027"
+  },
   "pge-ba-analista-apoio-juridico-2027": {
     "slug": "pge-ba-analista-apoio-juridico-2027",
     "active": true,
