@@ -44,7 +44,7 @@
 - **Remuneração:** R$ 3.181,39 + benefícios
 - **Requisito:** Ensino médio profissionalizante, ou médio completo + 12 meses de experiência
 - **Taxa de inscrição:** R$ 160,00
-- **Inscrições:** 24/11 a 23/12/2026
+- **Inscrições:** encerradas em 23/12/2026
 - **Data da prova:** 14/02/2027
 
 ## Adequação ao concurso
