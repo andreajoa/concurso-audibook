@@ -86,3 +86,4 @@ jobs:
           git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
           git commit -q -m "PC-TO Oficial Investigador: capas, amostra e páginas do site geradas na nuvem (build-seo)"
           git push -q origin HEAD:claude/pc-to-oficial-site
+# 2a rodada: links em https
