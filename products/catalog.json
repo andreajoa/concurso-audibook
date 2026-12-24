@@ -28688,7 +28688,7 @@
         "taxa": "R$ 220,00",
         "inscricoes": "11/01/2027 a 01/02/2027",
         "requisito": "Nível superior em qualquer área + CNH categoria B",
-        "url": "http://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+        "url": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial",
         "paginas": 1998,
         "questoes": 1860
       },
@@ -28704,7 +28704,7 @@
       "date": "2027-04-25",
       "confirmed": false,
       "source": "Cebraspe, Edital nº 1 da PC-TO, de 17/12/2026 — inscrições de 11/01/2027 a 01/02/2027; provas objetiva e discursiva previstas para 25/04/2027, pela manhã",
-      "sourceUrl": "http://www.cebraspe.org.br/concursos/pc_to_26_oficial"
+      "sourceUrl": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial"
     }
   }
 }
