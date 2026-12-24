@@ -28346,5 +28346,185 @@
       "crossSell": [],
       "downsell": []
     }
+  },
+  "ses-df-farmaceutico-2027": {
+    "slug": "ses-df-farmaceutico-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Saúde do Distrito Federal (SES-DF) — Edital nº 1, de 15/12/2026 (Cebraspe): Especialista em Saúde – Farmacêutico Bioquímico – Farmácia",
+    "examBoard": "Cebraspe",
+    "category": "Concursos públicos",
+    "name": "Apostila SES-DF 2027 Farmacêutico (Cebraspe) em PDF + audiobook",
+    "shortName": "SES-DF — Farmacêutico",
+    "edition": "Pós-edital · edição de 23/12/2026 · Edital nº 1, de 15/12/2026, da SES-DF (Cebraspe)",
+    "author": "Trilha Aprova",
+    "audience": "Farmacêuticos que vão disputar as 20 vagas imediatas e as 185 de cadastro de reserva da SES-DF (cargo 12)",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_SES_DF_FARMACEUTICO_2027",
+    "description": "Apostila digital para Especialista em Saúde – Farmacêutico Bioquímico – Farmácia (cargo 12) da SES-DF, feita pelo Edital nº 1, de 15/12/2026, do Cebraspe, item por item do programa. PDF único de 1.327 páginas com 1.739 itens Certo ou Errado comentados, contando os 2 simulados de 120 itens na divisão da prova: 50 de conhecimentos gerais e 70 de conhecimentos específicos. Nos gerais: Língua Portuguesa, Distrito Federal, Lei Orgânica, políticas para as mulheres, primeiros socorros, SUS, políticas de saúde, vigilância, ética, LC 840/2011, segurança do paciente e LGPD. Nos específicos: legislação farmacêutica, medicamentos controlados, políticas farmacêuticas, farmacotécnica e cálculos, farmacologia, assistência farmacêutica, toxicologia, farmacovigilância, controle de qualidade, infecção e resíduos. Traz guia da prova discursiva, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.327 páginas, feito pelo Edital nº 1/2026 da SES-DF (Cebraspe)",
+      "1.739 itens Certo ou Errado comentados, no padrão Cebraspe",
+      "2 simulados de 120 itens na divisão exata da prova (50 gerais + 70 específicos)",
+      "69 itens reais do Cebraspe para farmacêutico (prova da FUB, 2025), com comentário",
+      "Portaria 344 e RDC 471 com listas, cores, prazos e quantidades",
+      "Farmacotécnica com cálculos resolvidos passo a passo",
+      "LC 840, Lei Orgânica e políticas do DF para as mulheres",
+      "Guia da prova discursiva, com folha de autocorreção",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "ses-df-farmaceutico-2027/images/capa.png",
+      "pdfKey": "ses-df-farmaceutico-2027/docs/apostila-ses-df-farmaceutico-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SES_DF_Farmaceutico.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SES-DF Farmacêutico (revisão da véspera)",
+        "key": "ses-df-farmaceutico-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SES_DF_Farmaceutico.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova do Cebraspe e a Língua Portuguesa",
+          "key": "ses-df-farmaceutico-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Distrito Federal, Lei Orgânica, políticas para as mulheres e primeiros socorros",
+          "key": "ses-df-farmaceutico-2027/audio/pt-br-v1/02-distrito-federal-mulheres-e-primeiros-socorros.mp3",
+          "downloadName": "02-distrito-federal-mulheres-e-primeiros-socorros.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "SUS, políticas de saúde e vigilância",
+          "key": "ses-df-farmaceutico-2027/audio/pt-br-v1/03-sus-politicas-e-vigilancia.mp3",
+          "downloadName": "03-sus-politicas-e-vigilancia.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Ética, LC 840, segurança do paciente e LGPD",
+          "key": "ses-df-farmaceutico-2027/audio/pt-br-v1/04-etica-lc-840-seguranca-do-paciente-e-lgpd.mp3",
+          "downloadName": "04-etica-lc-840-seguranca-do-paciente-e-lgpd.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Leis da farmácia, medicamentos controlados e políticas farmacêuticas",
+          "key": "ses-df-farmaceutico-2027/audio/pt-br-v1/05-leis-da-farmacia-controlados-e-politicas.mp3",
+          "downloadName": "05-leis-da-farmacia-controlados-e-politicas.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Farmacotécnica e cálculos",
+          "key": "ses-df-farmaceutico-2027/audio/pt-br-v1/06-farmacotecnica-e-calculos.mp3",
+          "downloadName": "06-farmacotecnica-e-calculos.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Farmacologia geral e dos sistemas",
+          "key": "ses-df-farmaceutico-2027/audio/pt-br-v1/07-farmacologia.mp3",
+          "downloadName": "07-farmacologia.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Assistência farmacêutica, toxicologia, controle de qualidade e discursiva",
+          "key": "ses-df-farmaceutico-2027/audio/pt-br-v1/08-assistencia-toxicologia-qualidade-e-discursiva.mp3",
+          "downloadName": "08-assistencia-toxicologia-qualidade-e-discursiva.mp3"
+        }
+      ]
+    },
+    "exam": {
+      "date": "2027-05-02",
+      "confirmed": false,
+      "source": "Cebraspe, Edital nº 1 da SES-DF, de 15/12/2026 — inscrições de 17/02/2027 a 09/03/2027; provas objetivas e discursiva previstas para 02/05/2027, à tarde",
+      "sourceUrl": "https://www.cebraspe.org.br/concursos/ses_df_26_especialista"
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila de Farmacêutico da SES-DF?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.327 páginas, 1.739 itens Certo ou Errado comentados, 2 simulados de 120 itens, guia da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Farmacêutico na SES-DF e qual é o salário?",
+        "a": "Para Farmacêutico Bioquímico – Farmácia (cargo 12), são 20 vagas imediatas e 185 de cadastro de reserva. A remuneração é de R$ 4.191,37 por 20 horas semanais."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SES-DF e qual é a banca?",
+        "a": "A banca é o Cebraspe. As inscrições vão de 17/02/2027 a 09/03/2027, com taxa de R$ 108,00. As provas objetivas e a discursiva estão previstas para 02/05/2027, à tarde."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova de Farmacêutico da SES-DF?",
+        "a": "São 120 itens Certo ou Errado: 50 de conhecimentos gerais e 70 de específicos. Cada acerto vale +1 e cada erro vale −1; item em branco vale zero. É preciso fazer pelo menos 10 pontos nos gerais, 21 nos específicos e 36 no conjunto. Há ainda uma prova discursiva de 30 pontos, com até 30 linhas."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai nos conhecimentos específicos de Farmacêutico da SES-DF?",
+        "a": "Legislação e ética farmacêutica, medicamentos controlados e antimicrobianos, SUS e políticas farmacêuticas, farmacotécnica e cálculos, farmacologia, assistência farmacêutica, toxicologia, farmacovigilância, controle de qualidade, controle de infecção e resíduos de serviços de saúde."
+      },
+      {
+        "id": "requisito",
+        "q": "Qual é o requisito para Farmacêutico na SES-DF?",
+        "a": "Diploma de graduação em Farmácia reconhecido pelo MEC e registro no conselho de classe."
+      },
+      {
+        "id": "laboratorio",
+        "q": "A apostila serve para Farmacêutico Bioquímico – Laboratório?",
+        "a": "Não. O programa específico de Laboratório (cargo 13) é outro. Esta apostila segue o programa de Farmácia (cargo 12)."
+      }
+    ],
+    "seoTitle": "Apostila SES-DF 2027 Farmacêutico (Cebraspe) em PDF",
+    "seoDescription": "Apostila SES-DF Farmacêutico (Cebraspe, prova 02/05/2027): 1.739 itens comentados, 2 simulados, discursiva, lei seca e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "SES-DF 2027 • FARMACÊUTICO • CEBRASPE",
+      "cover3d": "/assets/capa-ses-df-farmaceutico-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SES-DF: 205 oportunidades para Farmacêutico (R$ 4.191,37 por 20h). Programa completo, lei seca e 1.739 itens",
+      "shortTag": "SES-DF · Farmacêutico",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.327 páginas: gerais, específicos e discursiva"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 120 + 1.499 itens comentados"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "Lei 8.080, Portaria 344, RDC 44, RDC 471, RDC 222, LC 840 e Lei Orgânica"
+        }
+      ],
+      "subheadline": "Farmacêutico – Farmácia (cargo 12) · Nível superior · Banca Cebraspe · Prova em 02/05/2027",
+      "comboCovers": [
+        "/assets/capa-ses-df-farmaceutico-2027-simulados-3d.webp",
+        "/assets/capa-ses-df-farmaceutico-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Saúde do Distrito Federal (SES-DF)",
+        "cargo": "Especialista em Saúde – Farmacêutico Bioquímico – Farmácia",
+        "salario": "R$ 4.191,37 (20h)",
+        "vagas": 20,
+        "taxa": "R$ 108,00",
+        "inscricoes": "17/02/2027 a 09/03/2027",
+        "requisito": "Graduação em Farmácia e registro no CRF",
+        "url": "https://www.cebraspe.org.br/concursos/ses_df_26_especialista",
+        "paginas": 1327,
+        "questoes": 1739
+      },
+      "area": "saude"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    }
   }
 }

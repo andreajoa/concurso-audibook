@@ -1,0 +1,90 @@
+{
+  "slug": "ses-df-farmaceutico-2027",
+  "data": "2026-12-23",
+  "consultaPrincipal": "apostila ses df farmacêutico",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/ses-df-especialista-saude-especialidade-direito-legislacao-pdf",
+      "titulo": "Apostilas Opção: SES-DF 2027 Especialista em Saúde - Direito e Legislação (PDF)",
+      "cobre": [
+        "digital R$ 42,97"
+      ]
+    },
+    {
+      "url": "https://www.novaconcursos.com.br/apostila/ses-df-pdf-especialista-saude-conhecimentos-gerais",
+      "titulo": "Nova Concursos: SES-DF Especialista em Saúde - Conhecimentos Gerais (PDF)",
+      "cobre": [
+        "só conhecimentos gerais",
+        "digital R$ 51,90"
+      ]
+    }
+  ],
+  "precoRegra": "não há PDF específico de Farmacêutico à venda em 23/12/2026; menor PDF do mesmo edital: Apostilas Opção, R$ 42,97; menos R$ 2,00 = R$ 40,97, arredondado para baixo = R$ 40,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila ses df farmaceutico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso ses df farmaceutico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso ses df 2026 farmaceutico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "ultimo concurso ses df farmaceutico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso ses df 2025 farmaceutico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso ses df especialista em saúde",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso ses df especialista em saúde 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso ses df especialista em saúde 2025",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso especialista em saude ses df 2018",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso ses df 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso ses df 2027 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso ses df 2027 cebraspe",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Um item errado desconta ponto na prova da SES-DF?",
+      "resposta": "Sim. Cada item errado vale −1 ponto e cada item em branco vale zero.",
+      "fonte": "Edital nº 1 da SES-DF (Cebraspe), item 9"
+    },
+    {
+      "pergunta": "Quais RDCs caem para Farmacêutico da SES-DF?",
+      "resposta": "Entre outras, a RDC 44/2009, a RDC 471/2021, a RDC 222/2018, a RDC 406/2020 e as que atualizam a Portaria 344/1998 (RDC 936/2024 e RDC 1.023/2026).",
+      "fonte": "Edital nº 1 da SES-DF, programa do cargo 12"
+    },
+    {
+      "pergunta": "Farmacêutico da SES-DF tem prova discursiva?",
+      "resposta": "Sim. Vale 30 pontos, com texto de até 30 linhas e nota mínima de 15.",
+      "fonte": "Edital nº 1 da SES-DF"
+    }
+  ]
+}

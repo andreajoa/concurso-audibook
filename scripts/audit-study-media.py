@@ -314,6 +314,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 657,
         'topics': ['jandira', 'peb i', 'vunesp', 'magda soares', 'gabarito', 'simulado'],
     },
+    'ses-df-farmaceutico-2027': {
+        'pages': 1327,
+        'topics': ['ses-df', 'farmacêutico', 'cebraspe', '344/1998', 'gabarito', 'simulado'],
+    },
     'osasco-tecnico-em-farmacia-2027': {
         'pages': 957,
         'topics': ['osasco', 'técnico em farmácia', 'vunesp', '344/1998', 'gabarito', 'simulado'],

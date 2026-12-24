@@ -1,5 +1,46 @@
 [
  {
+  "id": "df-ses-01-2026",
+  "orgao": "Secretaria de Estado de Saúde do Distrito Federal (SES-DF)",
+  "municipio": "Brasília",
+  "uf": "DF",
+  "banca": "Cebraspe",
+  "edital": "Edital nº 1, de 15/12/2026",
+  "status": "previsto",
+  "inscricaoInicio": "2027-02-17",
+  "inscricaoFim": "2027-03-09",
+  "dataProva": "2027-05-02",
+  "dataProvaConfirmada": false,
+  "vagas": 322,
+  "salarioMin": 4191.37,
+  "salarioMax": 4191.37,
+  "escolaridade": [
+   "superior"
+  ],
+  "cargos": [
+   "Farmacêutico Bioquímico – Farmácia",
+   "Farmacêutico Bioquímico – Laboratório",
+   "Psicólogo",
+   "Nutricionista",
+   "Fisioterapeuta",
+   "Fonoaudiólogo",
+   "Assistente Social",
+   "Terapeuta Ocupacional",
+   "Biomédico",
+   "Administrador",
+   "Contador",
+   "Direito e Legislação"
+  ],
+  "taxaInscricao": 108.0,
+  "sourceUrl": "https://www.cebraspe.org.br/concursos/ses_df_26_especialista",
+  "editalUrl": "https://www.cebraspe.org.br/concursos/ses_df_26_especialista",
+  "produtos": [
+   "ses-df-farmaceutico-2027"
+  ],
+  "resumo": "Concurso da Secretaria de Estado de Saúde do Distrito Federal para Especialista em Saúde, em 25 especialidades de nível superior, organizado pelo Cebraspe: 322 vagas imediatas e 2.057 de cadastro de reserva, com remuneração de R$ 4.191,37 por 20 horas semanais e taxa de R$ 108,00. Inscrições de 17/02/2027 a 09/03/2027. Provas objetivas (120 itens Certo ou Errado) e discursiva previstas para 02/05/2027, à tarde. Farmacêutico Bioquímico – Farmácia tem 20 vagas imediatas e 185 de cadastro de reserva.",
+  "capturedAt": "2026-12-23"
+ },
+ {
   "id": "sp-coren-01-2026",
   "orgao": "Conselho Regional de Enfermagem de São Paulo (Coren-SP)",
   "municipio": "São Paulo",
