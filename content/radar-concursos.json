@@ -2608,7 +2608,10 @@
    "taxa": "R$ 220,00 a R$ 320,00",
    "inicio": "2027-01-11",
    "fim": "2027-02-01",
-   "prova": "2027-04-18"
+   "prova": "2027-04-18",
+   "produtos": [
+    "pc-to-oficial-investigador-2027"
+   ]
   },
   {
    "uf": "SC",

@@ -1,5 +1,35 @@
 [
  {
+  "id": "to-pcto-01-2026",
+  "orgao": "Polícia Civil do Estado do Tocantins (PC-TO)",
+  "municipio": "Palmas",
+  "uf": "TO",
+  "banca": "Cebraspe",
+  "edital": "Edital nº 1, de 17/12/2026",
+  "status": "previsto",
+  "inscricaoInicio": "2027-01-11",
+  "inscricaoFim": "2027-02-01",
+  "dataProva": "2027-04-25",
+  "dataProvaConfirmada": false,
+  "vagas": 323,
+  "salarioMin": 7917.97,
+  "salarioMax": 7917.97,
+  "escolaridade": [
+   "superior"
+  ],
+  "cargos": [
+   "Oficial Investigador de Polícia Civil"
+  ],
+  "taxaInscricao": 220.0,
+  "sourceUrl": "http://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+  "editalUrl": "http://www.cebraspe.org.br/concursos/pc_to_26_oficial",
+  "produtos": [
+   "pc-to-oficial-investigador-2027"
+  ],
+  "resumo": "Concurso da Polícia Civil do Tocantins para Oficial Investigador, de nível superior em qualquer área, organizado pelo Cebraspe: 323 vagas, com remuneração de R$ 7.917,97 por 40 horas semanais e taxa de R$ 220,00. Inscrições de 11/01/2027 a 01/02/2027. Prova objetiva (80 questões de múltipla escolha) e discursiva previstas para 25/04/2027, pela manhã.",
+  "capturedAt": "2026-12-24"
+ },
+ {
   "id": "df-ses-01-2026",
   "orgao": "Secretaria de Estado de Saúde do Distrito Federal (SES-DF)",
   "municipio": "Brasília",
