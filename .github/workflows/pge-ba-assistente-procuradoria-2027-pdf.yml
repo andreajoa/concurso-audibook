@@ -10,10 +10,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 933914995
-  SRC_SIZE: 19106427
-  RES_ASSET: 933914995
-  RES_SIZE: 19106427
+  SRC_ASSET: 933933221
+  SRC_SIZE: 19116161
+  RES_ASSET: 933933221
+  RES_SIZE: 19116161
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: pge-ba-assistente-procuradoria-2027, PASTA: 'PGE-BA Assistente de Procuradoria 2027', MINPAG: 1700, VIVO: 0, DEVE: 'PGE-BA|Assistente|1.784 questões|Estatuto|Gabarito comentado — Simulado 2|Módulo 18', NAO: 'PC-TO|Tocantins|Osasco'}
+          - {SLUG: pge-ba-assistente-procuradoria-2027, PASTA: 'PGE-BA Assistente de Procuradoria 2027', MINPAG: 1700, VIVO: 0, DEVE: 'PGE-BA|Assistente|1.820 questões|Estatuto|Gabarito comentado — Simulado 2|Módulo 18', NAO: 'PC-TO|Tocantins|Osasco'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
