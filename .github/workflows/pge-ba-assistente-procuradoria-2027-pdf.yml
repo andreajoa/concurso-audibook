@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: pge-ba-assistente-procuradoria-2027, PASTA: 'PGE-BA Assistente de Procuradoria 2027', MINPAG: 1700, VIVO: 0, DEVE: 'PGE-BA|Assistente|1.820 questões|Estatuto|Gabarito comentado — Simulado 2|Módulo 18', NAO: 'PC-TO|Tocantins|Osasco'}
+          - {SLUG: pge-ba-assistente-procuradoria-2027, PASTA: 'PGE-BA Assistente de Procuradoria 2027', MINPAG: 1700, VIVO: 0, DEVE: 'PGE-BA|Assistente|1.820 questões|Estatuto|Gabarito comentado — Simulado 2|MÓDULO 18', NAO: 'PC-TO|Tocantins|Osasco'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
