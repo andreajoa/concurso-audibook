@@ -484,5 +484,36 @@ if (!keyFile) {
   if (!read('public/sobre.html').includes('conteúdo programático do cargo')) fail('Falta indicar a base da apostila');
 }
 
+// ---------------------------------------- cauda longa regional (24/12/2026)
+// Toda apostila pesquisada a partir de 24/12/2026 só passa com buscas reais, perguntas próprias, região e guia do concurso.
+{
+  const cat = JSON.parse(read('products/catalog.json'));
+  const guiasSlugs = new Set(JSON.parse(read('content/search-guides.json')).map((g) => g.slug));
+  const concursosTxt = JSON.parse(read('content/concursos.json'));
+  let conferidas = 0;
+  for (const arq of fs.readdirSync(path.join(root, 'content/seo-pesquisa')).filter((f) => f.endsWith('.json'))) {
+    const q = JSON.parse(read('content/seo-pesquisa/' + arq)); const p = cat[q.slug];
+    if (!p || String(q.data || '') < '2026-12-24') continue;
+    conferidas++;
+    const falta = [];
+    const fq = Array.isArray(p.faqExtra) ? p.faqExtra : [];
+    if ((q.caudaLonga || []).length < 8) falta.push('8 buscas reais de cauda longa');
+    if (fq.length < 12) falta.push('12 perguntas próprias');
+    if (new Set(fq.map((f) => f.id)).size !== fq.length || fq.some((f) => !f.id)) falta.push('âncora única por pergunta');
+    if (!p.regiao || !p.regiao.uf || !p.regiao.estado || !p.regiao.cidade) falta.push('região (uf, estado, cidade)');
+    else {
+      if (fq.filter((f) => (f.q + ' ' + f.a).includes(p.regiao.cidade)).length < 2) falta.push('2 perguntas com a cidade');
+      if (!fq.some((f) => f.q.includes(p.regiao.estado) || f.q.includes(p.regiao.cidade))) falta.push('pergunta com a região no enunciado');
+      const html = read('public/apostilas/' + q.slug + '.html');
+      if (!html.includes('"State"') || !html.includes(p.regiao.estado)) falta.push('região no JSON-LD');
+      if (!read('public/apostilas/' + q.slug + '.md').includes('## Região do concurso')) falta.push('região no espelho Markdown');
+    }
+    if (!guiasSlugs.has(p.guia)) falta.push('guia do concurso');
+    if (!concursosTxt.some((c) => (c.produtos || []).includes(q.slug))) falta.push('ficha em concursos.json');
+    if (falta.length) fail(`apostila ${q.slug} sem: ${falta.join('; ')}`);
+  }
+  ok(`${conferidas} apostila(s) com cauda longa, região, guia e perguntas próprias`);
+}
+
 if (failed) process.exit(1);
 console.log('\nVerificação de SEO/GEO aprovada: indexação, dados estruturados e camada para IAs.');

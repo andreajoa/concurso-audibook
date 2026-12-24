@@ -28826,6 +28826,41 @@
         "id": "lei-pge",
         "q": "Qual lei da PGE da Bahia estudar para o concurso de 2027?",
         "a": "A Lei Complementar nº 59/2025, que reorganizou a Procuradoria. Ela revogou por etapas boa parte da Lei Complementar nº 34/2009. A apostila explica o que mudou e o que ainda vale."
+      },
+      {
+        "id": "isencao",
+        "q": "Quem tem direito à isenção da taxa no concurso da PGE da Bahia?",
+        "a": "Quem está inscrito no CadÚnico, com cadastro atualizado há no máximo 24 meses, e faz parte de família de baixa renda. O pedido é feito pela internet, no site da FCC, de 11/01/2027 a 15/01/2027."
+      },
+      {
+        "id": "local-prova",
+        "q": "Onde será a prova da PGE-BA? Tem prova no interior da Bahia?",
+        "a": "O edital prevê as provas somente em Salvador. Quem mora em Feira de Santana, Juazeiro, Vitória da Conquista, Ilhéus ou outra cidade precisa se organizar para passar o dia na capital: a objetiva é de manhã e a discursiva é à tarde."
+      },
+      {
+        "id": "discursiva",
+        "q": "Como é a prova discursiva da PGE-BA?",
+        "a": "É uma redação de 20 a 30 linhas, aplicada à tarde, no mesmo dia da objetiva, com 4 horas de duração. É eliminatória: a nota mínima é 70 em 100."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da PGE-BA?",
+        "a": "Dois anos, contados da homologação, com uma prorrogação possível por igual período, a critério da Administração."
+      },
+      {
+        "id": "lei-nova",
+        "q": "Lei publicada depois do edital cai na prova da PGE-BA?",
+        "a": "Não. O edital, de 19/12/2026, exclui da prova a legislação e as alterações que entrarem em vigor depois da sua publicação."
+      },
+      {
+        "id": "nivel-medio-bahia",
+        "q": "Tem concurso de nível médio aberto na Bahia em 2027?",
+        "a": "Sim. A PGE da Bahia tem 50 vagas de Assistente de Procuradoria, de nível médio, com inscrições de 11/01/2027 a 19/02/2027 e prova em Salvador."
+      },
+      {
+        "id": "discursivas-corrigidas",
+        "q": "Quantas discursivas serão corrigidas para Assistente de Procuradoria?",
+        "a": "As dos 165 primeiros da ampla concorrência, dos 165 primeiros candidatos negros e de todas as pessoas com deficiência habilitadas na objetiva."
       }
     ],
     "seoTitle": "Apostila PGE-BA 2027 Assistente de Procuradoria (FCC) PDF",
@@ -28880,6 +28915,238 @@
       "confirmed": false,
       "source": "FCC, edital da PGE-BA publicado em 19/12/2026 — inscrições de 11/01/2027 a 19/02/2027; provas objetiva (manhã) e discursiva (tarde) previstas para 25/04/2027, em Salvador",
       "sourceUrl": "https://www.concursosfcc.com.br/"
-    }
+    },
+    "regiao": {
+      "uf": "BA",
+      "estado": "Bahia",
+      "cidade": "Salvador"
+    },
+    "guia": "concurso-pge-ba-2027"
+  },
+  "pge-ba-analista-apoio-juridico-2027": {
+    "slug": "pge-ba-analista-apoio-juridico-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Analista de Procuradoria, Apoio Jurídico",
+    "examBoard": "FCC (Fundação Carlos Chagas)",
+    "category": "Concursos públicos",
+    "name": "Apostila PGE-BA 2027 Analista de Procuradoria – Apoio Jurídico (FCC) em PDF + audiobook",
+    "shortName": "PGE-BA — Analista Apoio Jurídico",
+    "edition": "Pós-edital · edição de 24/12/2026 · edital de 19/12/2026 da PGE-BA (FCC)",
+    "author": "Trilha Aprova",
+    "audience": "Bacharéis em Direito que disputam as 33 vagas de Analista de Procuradoria, área de Apoio Jurídico, da PGE-BA",
+    "currency": "brl",
+    "priceCents": 12790,
+    "stripePriceEnv": "STRIPE_PRICE_PGE_BA_ANALISTA_APOIO_JURIDICO_2027",
+    "description": "Apostila digital para Analista de Procuradoria, área de Apoio Jurídico, da Procuradoria Geral do Estado da Bahia (PGE-BA), feita pelo edital de 19/12/2026, da FCC, item por item do programa. PDF único de 3.773 páginas com 2.442 questões comentadas de cinco alternativas, contando os 2 simulados de 100 questões na divisão da prova. Traz Direito Constitucional e Constituição da Bahia, Administrativo, licitações, Estatuto dos Servidores e previdência estadual, processo administrativo, Lei Orgânica da PGE (LC nº 59/2025), Civil, Processual Civil, Tributário e tributos da Bahia, Empresarial, Financeiro e Econômico, Trabalho e Direito Digital, além de Português, raciocínio lógico e relações étnico-raciais. Inclui guia da discursiva da FCC, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 3.773 páginas, feito pelo edital de 19/12/2026 da PGE-BA (FCC)",
+      "2.442 questões comentadas com cinco alternativas, no formato da prova",
+      "2 simulados de 100 questões na divisão da prova: 40 gerais e 60 específicas",
+      "Normas da Bahia: LC 59/2025 (PGE), Estatuto, processo administrativo, ICMS, IPVA, ITD e Código Tributário estadual",
+      "Processo Civil com foco na Fazenda Pública e nas mudanças do CPC até 2026",
+      "Reforma tributária: IBS, CBS e Imposto Seletivo explicados",
+      "Direito Digital, LGPD e inteligência artificial na Justiça",
+      "Guia da discursiva da FCC, com redações-modelo comentadas",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "pge-ba-analista-apoio-juridico-2027/images/capa.png",
+      "pdfKey": "pge-ba-analista-apoio-juridico-2027/docs/apostila-pge-ba-analista-apoio-juridico-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_PGE_BA_Analista_Apoio_Juridico.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - PGE-BA Analista Apoio Jurídico (revisão da véspera)",
+        "key": "pge-ba-analista-apoio-juridico-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_PGE_BA_Analista_Apoio_Juridico.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova, Língua Portuguesa e redação oficial",
+          "key": "pge-ba-analista-apoio-juridico-2027/audio/pt-br-v1/01-a-prova-portugues-e-redacao-oficial.mp3",
+          "downloadName": "01-a-prova-portugues-e-redacao-oficial.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, igualdade étnico-racial e de gênero",
+          "key": "pge-ba-analista-apoio-juridico-2027/audio/pt-br-v1/02-raciocinio-logico-igualdade-racial-e-genero.mp3",
+          "downloadName": "02-raciocinio-logico-igualdade-racial-e-genero.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Constituição Federal e Constituição da Bahia",
+          "key": "pge-ba-analista-apoio-juridico-2027/audio/pt-br-v1/03-constituicao-federal-e-da-bahia.mp3",
+          "downloadName": "03-constituicao-federal-e-da-bahia.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Direito Administrativo, licitações e contratos",
+          "key": "pge-ba-analista-apoio-juridico-2027/audio/pt-br-v1/04-direito-administrativo-e-licitacoes.mp3",
+          "downloadName": "04-direito-administrativo-e-licitacoes.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Estatuto, previdência, processo administrativo, PGE e acesso à informação",
+          "key": "pge-ba-analista-apoio-juridico-2027/audio/pt-br-v1/05-estatuto-processo-pge-e-informacao.mp3",
+          "downloadName": "05-estatuto-processo-pge-e-informacao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Direito Civil e Direito Processual Civil",
+          "key": "pge-ba-analista-apoio-juridico-2027/audio/pt-br-v1/06-direito-civil-e-processual-civil.mp3",
+          "downloadName": "06-direito-civil-e-processual-civil.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Direito Tributário, tributos da Bahia e Direito Empresarial",
+          "key": "pge-ba-analista-apoio-juridico-2027/audio/pt-br-v1/07-direito-tributario-e-empresarial.mp3",
+          "downloadName": "07-direito-tributario-e-empresarial.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Direito Financeiro, Trabalho, Digital e prova discursiva",
+          "key": "pge-ba-analista-apoio-juridico-2027/audio/pt-br-v1/08-financeiro-trabalho-digital-e-discursiva.mp3",
+          "downloadName": "08-financeiro-trabalho-digital-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da PGE-BA para Analista de Procuradoria, Apoio Jurídico?",
+        "a": "R$ 127,90 em pagamento único, com PDF de 3.773 páginas, 2.442 questões comentadas, 2 simulados de 100 questões, guia da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Qual é o salário do Analista de Procuradoria da PGE-BA?",
+        "a": "A remuneração inicial é de R$ 5.534,14: vencimento de R$ 2.796,77 mais a gratificação GEAP de R$ 2.737,37."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Analista de Procuradoria na área de Apoio Jurídico?",
+        "a": "São 33 vagas: 21 de ampla concorrência, 10 para candidatos negros e 2 para pessoas com deficiência. O edital tem ainda 26 vagas de Apoio Calculista e 6 de Apoio Administrativo."
+      },
+      {
+        "id": "requisitos",
+        "q": "Quais são os requisitos para Analista de Procuradoria, Apoio Jurídico, da PGE-BA?",
+        "a": "Diploma de bacharel em Direito. A área de Apoio Calculista aceita Contábeis, Economia, Administração, Engenharia ou Matemática, e a de Apoio Administrativo aceita qualquer curso superior."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é o concurso da PGE da Bahia em Salvador e qual é a banca?",
+        "a": "A banca é a FCC (Fundação Carlos Chagas). As inscrições vão de 11/01/2027 a 19/02/2027, com taxa de R$ 190,00 para analista. As provas estão previstas para 25/04/2027, em Salvador."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova objetiva de Analista Jurídico da PGE-BA?",
+        "a": "São 100 questões de A a E: 40 de conhecimentos gerais e 60 de conhecimentos específicos, em 4 horas. Cada uma vale 1 ponto e a nota mínima é 70."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai na prova de Apoio Jurídico da PGE da Bahia?",
+        "a": "Português, raciocínio lógico e relações étnico-raciais nos conhecimentos gerais. Nos específicos: Constitucional, Administrativo, Civil, Processual Civil, Tributário, Empresarial, Financeiro e Econômico, Trabalho, Direito Digital e as normas da Bahia."
+      },
+      {
+        "id": "leis-bahia",
+        "q": "Quais leis da Bahia estudar para o concurso da PGE-BA?",
+        "a": "As principais são a Lei Complementar nº 59/2025 (organização da PGE), a Lei nº 6.677/1994 (Estatuto dos Servidores), a Lei nº 12.209/2011 (processo administrativo), a Lei nº 14.634/2023 (licitações), o Código Tributário (Lei nº 3.956/1981) e a lei do ICMS (Lei nº 7.014/1996)."
+      },
+      {
+        "id": "discursiva-corrigida",
+        "q": "Quantas discursivas serão corrigidas para Apoio Jurídico?",
+        "a": "As dos 105 primeiros da ampla concorrência, dos 105 primeiros candidatos negros e de todas as pessoas com deficiência habilitadas na objetiva."
+      },
+      {
+        "id": "procurador",
+        "q": "A apostila de Apoio Jurídico serve para Procurador do Estado da Bahia?",
+        "a": "Não substitui. O cargo de Procurador tem outro edital, com 20 vagas, prova em 24/04/2027 e etapas próprias. Vários ramos do Direito são comuns, mas a profundidade e o programa são diferentes."
+      },
+      {
+        "id": "isencao",
+        "q": "Quem tem direito à isenção da taxa no concurso da PGE da Bahia?",
+        "a": "Quem está inscrito no CadÚnico, com cadastro atualizado há no máximo 24 meses, e faz parte de família de baixa renda. O pedido é feito pela internet, no site da FCC, de 11/01/2027 a 15/01/2027."
+      },
+      {
+        "id": "local-prova",
+        "q": "Onde será a prova da PGE-BA? Tem prova no interior da Bahia?",
+        "a": "O edital prevê as provas somente em Salvador. Quem mora em Feira de Santana, Juazeiro, Vitória da Conquista, Ilhéus ou outra cidade precisa se organizar para passar o dia na capital: a objetiva é de manhã e a discursiva é à tarde."
+      },
+      {
+        "id": "discursiva",
+        "q": "Como é a prova discursiva da PGE-BA?",
+        "a": "É uma redação de 20 a 30 linhas, aplicada à tarde, no mesmo dia da objetiva, com 4 horas de duração. É eliminatória: a nota mínima é 70 em 100."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da PGE-BA?",
+        "a": "Dois anos, contados da homologação, com uma prorrogação possível por igual período, a critério da Administração."
+      },
+      {
+        "id": "lei-nova",
+        "q": "Lei publicada depois do edital cai na prova da PGE-BA?",
+        "a": "Não. O edital, de 19/12/2026, exclui da prova a legislação e as alterações que entrarem em vigor depois da sua publicação."
+      }
+    ],
+    "seoTitle": "Apostila PGE-BA 2027 Analista Apoio Jurídico (FCC) PDF",
+    "seoDescription": "Apostila PGE-BA Analista Apoio Jurídico (Salvador, prova 25/04/2027): 2.442 questões comentadas, 2 simulados, lei seca e audiobook. R$ 127,90.",
+    "storefront": {
+      "badge": "PGE-BA 2027 • ANALISTA • APOIO JURÍDICO • FCC",
+      "cover3d": "/assets/capa-pge-ba-analista-apoio-juridico-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "PGE-BA: 33 vagas para bacharéis em Direito em Salvador. Programa completo, lei seca e 2.442 questões",
+      "shortTag": "PGE-BA · Analista Jurídico",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "3.773 páginas: todo o programa e a discursiva"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 100 + 2.242 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca",
+          "detalhe": "Leis da Bahia, Constituições, CPC, CC, CTN e CLT"
+        }
+      ],
+      "subheadline": "Analista de Procuradoria, Apoio Jurídico · Nível superior · Banca FCC · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-pge-ba-analista-apoio-juridico-2027-simulados-3d.webp",
+        "/assets/capa-pge-ba-analista-apoio-juridico-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Procuradoria Geral do Estado da Bahia (PGE-BA)",
+        "cargo": "Analista de Procuradoria – Apoio Jurídico",
+        "salario": "R$ 5.534,14",
+        "vagas": 33,
+        "taxa": "R$ 190,00",
+        "inscricoes": "11/01/2027 a 19/02/2027",
+        "requisito": "Bacharelado em Direito",
+        "url": "https://www.concursosfcc.com.br/",
+        "paginas": 3773,
+        "questoes": 2442
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "FCC, edital da PGE-BA publicado em 19/12/2026 — inscrições de 11/01/2027 a 19/02/2027; provas objetiva (manhã) e discursiva (tarde) previstas para 25/04/2027, em Salvador",
+      "sourceUrl": "https://www.concursosfcc.com.br/"
+    },
+    "regiao": {
+      "uf": "BA",
+      "estado": "Bahia",
+      "cidade": "Salvador"
+    },
+    "guia": "concurso-pge-ba-2027"
   }
 }

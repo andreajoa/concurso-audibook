@@ -5,28 +5,33 @@
   "municipio": "Salvador",
   "uf": "BA",
   "banca": "FCC",
-  "edital": "Edital de 19/12/2026 (servidores)",
+  "edital": "Edital SAEB nº 06/2026, de 19/12/2026 (servidores)",
   "status": "previsto",
   "inscricaoInicio": "2027-01-11",
   "inscricaoFim": "2027-02-19",
   "dataProva": "2027-04-25",
   "dataProvaConfirmada": false,
-  "vagas": 50,
+  "vagas": 115,
   "salarioMin": 1950.4,
-  "salarioMax": 1950.4,
+  "salarioMax": 5534.14,
   "escolaridade": [
-   "medio"
+   "medio",
+   "superior"
   ],
   "cargos": [
+   "Analista de Procuradoria – Apoio Jurídico",
+   "Analista de Procuradoria – Apoio Calculista",
+   "Analista de Procuradoria – Apoio Administrativo",
    "Assistente de Procuradoria"
   ],
-  "taxaInscricao": 120.0,
+  "taxaInscricao": 190.0,
   "sourceUrl": "https://www.concursosfcc.com.br/",
   "editalUrl": "https://www.concursosfcc.com.br/",
   "produtos": [
+   "pge-ba-analista-apoio-juridico-2027",
    "pge-ba-assistente-procuradoria-2027"
   ],
-  "resumo": "Concurso da Procuradoria Geral do Estado da Bahia para Assistente de Procuradoria, de nível médio, organizado pela FCC: 50 vagas, com remuneração inicial de R$ 1.950,40 e taxa de R$ 120,00. Inscrições de 11/01/2027 a 19/02/2027. Provas objetiva (100 questões) e discursiva previstas para 25/04/2027, em Salvador. O mesmo edital tem 65 vagas de Analista de Procuradoria, de nível superior.",
+  "resumo": "Concurso da Procuradoria Geral do Estado da Bahia organizado pela FCC, com 115 vagas: 65 de Analista de Procuradoria (33 de Apoio Jurídico, 26 de Apoio Calculista e 6 de Apoio Administrativo), com remuneração de R$ 5.534,14 e taxa de R$ 190,00, e 50 de Assistente de Procuradoria, de nível médio, com remuneração de R$ 1.950,40 e taxa de R$ 120,00. Inscrições de 11/01/2027 a 19/02/2027. Provas objetiva e discursiva previstas para 25/04/2027, em Salvador.",
   "capturedAt": "2026-12-24"
  },
  {
@@ -1047,7 +1052,9 @@
   "taxaInscricao": null,
   "sourceUrl": "https://www.ibamsp-concursos.org.br/informacoes/204/",
   "editalUrl": "https://anexos-r2.selecao.net.br/uploads/810/concursos/204/anexos/3d35a29b-63ba-43f8-b47a-5b8fc568ed99.pdf",
-  "produtos": ["matao-sp-assistente-administrativo-2026"],
+  "produtos": [
+   "matao-sp-assistente-administrativo-2026"
+  ],
   "resumo": "Concurso municipal com 44 vagas no quadro da banca, incluindo 10 vagas de Agente de Gestão Pública — Assistente Administrativo (ensino médio, R$ 2.588,00, taxa R$ 76,50). Inscrições até 29/10/2026; prova objetiva prevista para 06/12/2026, sujeita a confirmação pelo IBAM.",
   "capturedAt": "2026-10-21"
  },
@@ -1335,12 +1342,18 @@
   "vagas": 2000,
   "salarioMin": 5482.51,
   "salarioMax": 5482.51,
-  "escolaridade": ["medio"],
-  "cargos": ["Aluno-Soldado PM"],
+  "escolaridade": [
+   "medio"
+  ],
+  "cargos": [
+   "Aluno-Soldado PM"
+  ],
   "taxaInscricao": 110.0,
   "sourceUrl": "https://doe.sp.gov.br/executivo/secretaria-da-seguranca-publica/comunicado-n-dp-34-321-26-20261126133616191662315606",
   "editalUrl": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-4-321-26-concurso-para-aluno-soldado-pm/",
-  "produtos": ["pm-sp-aluno-soldado-2027"],
+  "produtos": [
+   "pm-sp-aluno-soldado-2027"
+  ],
   "resumo": "Concurso da Polícia Militar do Estado de São Paulo para 2.000 vagas de Aluno-Soldado PM, nível médio, organizado pela Fundação VUNESP, com taxa de R$ 110,00. As inscrições abriram em 09/11/2026 no site da VUNESP e foram prorrogadas até 07/01/2027, às 23h59, com pagamento da taxa até 08/01/2027, pelo Comunicado nº DP-34/321/26 (Diário Oficial do Estado de 27/11/2026), que também passou a permitir a participação de pessoas com deficiência. O edital previa os exames de conhecimentos para 28/02/2027; a data ainda não foi confirmada.",
   "capturedAt": "2026-12-18"
  }
