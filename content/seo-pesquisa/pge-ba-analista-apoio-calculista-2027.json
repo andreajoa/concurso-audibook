@@ -1,0 +1,150 @@
+{
+  "slug": "pge-ba-analista-apoio-calculista-2027",
+  "data": "2026-12-24",
+  "regiao": {
+    "uf": "BA",
+    "estado": "Bahia",
+    "cidade": "Salvador"
+  },
+  "consultaPrincipal": "concurso pge ba analista de procuradoria",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/apostila/pge-ba-analista-procuradoria-area-apoio-juridico-pdf",
+      "titulo": "Apostilas Opção: PGE-BA 2027 Analista de Procuradoria (PDF; só a área de Apoio Jurídico)",
+      "cobre": [
+        "digital R$ 130,85"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/pge-ba-analista-procuradoria-area-apoio-juridico-pdf",
+      "titulo": "Editora Solução: PGE-BA 2027 Analista de Procuradoria (PDF; só a área de Apoio Jurídico)",
+      "cobre": [
+        "digital R$ 136,42"
+      ]
+    }
+  ],
+  "precoRegra": "em 24/12/2026 nenhuma editora vendia PDF da área de Apoio Calculista; referência = menor PDF do mesmo cargo e edital (Analista de Procuradoria): Apostilas Opção, R$ 130,85; menos R$ 2,00 = R$ 128,85, arredondado para baixo = R$ 127,90",
+  "caudaLonga": [
+    {
+      "consulta": "pge ba analista de procuradoria",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba analista de procuradoria",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "analista de procuradoria pge ba salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba analista salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba vagas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba inscrição",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso pge ba 2026 inscrição",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concursos bahia 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concursos previstos bahia 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso salvador 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso 2027 salvador bahia",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "calculista judicial",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "calculista judicial vagas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "calculista judicial trabalhista",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso contador salvador",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso contador 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "correção de precatórios",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "correção de precatórios inss",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "correção de precatórios federais",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cálculo de precatório inss",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cálculo de precatório",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "calculo de precatorio tjsp",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso engenheiro civil salvador",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso prefeitura salvador engenheiro civil",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila pge ba",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Contador ou engenheiro pode fazer a PGE-BA?",
+      "resposta": "Sim, na área de Apoio Calculista, que aceita Ciências Contábeis, Economia, Administração, Engenharia ou Matemática.",
+      "fonte": "Edital SAEB nº 06/2026, quadro de cargos"
+    },
+    {
+      "pergunta": "Qual índice corrige precatório do Estado?",
+      "resposta": "IPCA mais juros simples de 2% ao ano desde 01/08/2025, com teto na Selic.",
+      "fonte": "ADCT, art. 97, §§ 16 e 16-A (EC nº 136/2025)"
+    },
+    {
+      "pergunta": "Já teve prova para calculista da PGE-BA?",
+      "resposta": "Sim, da FCC, em 2013, com 100 questões.",
+      "fonte": "Caderno de prova B02, FCC, 2013"
+    }
+  ]
+}
