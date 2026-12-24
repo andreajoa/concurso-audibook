@@ -1,0 +1,212 @@
+name: SES-DF Farmacêutico 2027 - portoes, PDF e audiobook Faber na nuvem
+on:
+  push:
+    branches: [claude/coren-nuvem]
+    paths: ['.github/workflows/ses-df-farmaceutico-2027.yml']
+permissions:
+  contents: write
+concurrency:
+  group: ses-df-farmaceutico-2027
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  SRC_ASSET: 931307241
+  SRC_SIZE: 21868421
+  RES_ASSET: 931307241
+  RES_SIZE: 21868421
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {SLUG: ses-df-farmaceutico-2027, PASTA: 'SES-DF Farmacêutico 2027', MINPAG: 400, VIVO: 0, DEVE: 'SES-DF|Farmacêutico|1.739 itens|Portaria|Gabarito comentado — Simulado 2|Módulo 21', NAO: 'pré-edital|SEEDF|Quadrix|Osasco|§ §|(VETADO)|(Vetado)|Redação dada pela'}
+    env:
+      SLUG: ${{ matrix.SLUG }}
+      PASTA: ${{ matrix.PASTA }}
+      MINPAG: ${{ matrix.MINPAG }}
+      DEVE: ${{ matrix.DEVE }}
+      NAO: ${{ matrix.NAO }}
+      VIVO: ${{ matrix.VIVO }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pymupdf boto3
+      - name: Baixar pacotes (fontes + resultado da montagem na nuvem)
+        run: |
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$SRC_ASSET > src.zip && test "$(stat -c%s src.zip)" -eq $SRC_SIZE
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$RES_ASSET > res.zip && test "$(stat -c%s res.zip)" -eq $RES_SIZE
+          mkdir w && unzip -q src.zip -d w && unzip -q -o res.zip -d w
+          ln -s "w/$PASTA/v1" v1 && test -f v1/build_cloud.py && ls v1/modulos | wc -l
+      - name: Portão de conteúdo
+        run: cd w && python -u _Operação/auditar_conteudo.py "$PASTA"
+      - name: Alternativas (a correta não pode ser sempre a mais longa)
+        run: cd w && python -u _Operação/conferir_alternativas.py "$PASTA" --detalhe
+      - name: Lei seca contra o texto oficial
+        run: set -o pipefail; cd w && python -u _Operação/ordinal_colado.py "$PASTA" && python -u _Operação/conferir_lei_seca.py "$PASTA" | tee ls.txt && ! grep -q "sem lei seca" ls.txt
+      - name: Leitura do roteiro do audiobook
+        run: cd w && python -u _Operação/auditar_leitura.py "$PASTA" && python -u _Operação/rotulo_colado.py "$PASTA"
+      - name: Montar PDF (Chrome headless)
+        run: |
+          cd v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py || {
+          python - <<'PY'
+          import pymupdf as fitz
+          d = fitz.open('apostila.pdf')
+          for i, p in enumerate(d):
+              t = p.get_text().split()
+              if len(t) < 40:
+                  for j in range(max(0, i - 1), min(len(d), i + 2)):
+                      print('=== PAGINA', j + 1, len(d[j].get_text().split()), 'palavras:', ' '.join(d[j].get_text().split())[:1500], flush=True)
+          PY
+          exit 1; }
+      - name: Conferir PDF (páginas, letra, textos obrigatórios e proibidos)
+        run: |
+          python - <<'PY'
+          import os, collections
+          import pymupdf as fitz
+          d = fitz.open('v1/apostila.pdf'); n = len(d); print('PAGINAS', n, flush=True)
+          assert n >= int(os.environ['MINPAG']), 'poucas páginas'
+          t = ' '.join(' '.join(p.get_text().split()) for p in d)
+          for s in os.environ['DEVE'].split('|'): assert s in t, ('faltou', s)
+          for s in os.environ['NAO'].split('|'): assert s not in t, ('sobrou', s)
+          print('CAPA', ' '.join(d[0].get_text().split())[:600], flush=True)
+          print('PAG2', ' '.join(d[1].get_text().split())[:300], flush=True)
+          c = collections.Counter()
+          for p in list(d)[20:60]:
+              for b in p.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
+          corpo = c.most_common(1)[0][0]; print('LETRA_CORPO', corpo, 'pt', flush=True)
+          assert corpo >= 10.5, 'letra pequena demais'
+          print('PDF_OK', os.environ['SLUG'], n, 'páginas', len(t.split()), 'palavras', flush=True)
+          PY
+      - name: Guardar PDF no rascunho
+        run: |
+          cp v1/apostila.pdf pdf_${SLUG}.pdf  # rascunho
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=pdf_${SLUG}-$(date +%H%M%S).pdf" -H 'Content-Type: application/pdf' --input pdf_${SLUG}.pdf --jq .id
+      - name: Enviar PDF ao R2 (privado)
+        run: |
+          python - <<'PY'
+          import boto3, os
+          slug = os.environ['SLUG']
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          key = f'{slug}/docs/apostila-{slug}.pdf'
+          if os.environ['VIVO'] == '1':
+              s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/_antes_20261216/apostila-{slug}.pdf', CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
+          PY
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        include:
+          - {SLUG: ses-df-farmaceutico-2027, nome: 01-a-prova-e-o-portugues}
+          - {SLUG: ses-df-farmaceutico-2027, nome: 02-distrito-federal-mulheres-e-primeiros-socorros}
+          - {SLUG: ses-df-farmaceutico-2027, nome: 03-sus-politicas-e-vigilancia}
+          - {SLUG: ses-df-farmaceutico-2027, nome: 04-etica-lc-840-seguranca-do-paciente-e-lgpd}
+          - {SLUG: ses-df-farmaceutico-2027, nome: 05-leis-da-farmacia-controlados-e-politicas}
+          - {SLUG: ses-df-farmaceutico-2027, nome: 06-farmacotecnica-e-calculos}
+          - {SLUG: ses-df-farmaceutico-2027, nome: 07-farmacologia}
+          - {SLUG: ses-df-farmaceutico-2027, nome: 08-assistencia-toxicologia-qualidade-e-discursiva}
+          - {SLUG: ses-df-farmaceutico-2027, nome: resumo}
+    env:
+      N: ${{ matrix.nome }}
+      SLUG: ${{ matrix.SLUG }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3 4 5; do sudo dpkg --configure -a || true; sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg && break; sleep 30; done
+          command -v ffmpeg >/dev/null || { echo 'ffmpeg não instalou'; exit 1; }
+          python -m pip install -q piper-tts==1.4.2 boto3 faster-whisper
+      - name: Voz aprovada e roteiro
+        run: |
+          for i in 1 2 3 4 5; do gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/927889905 > v.onnx && echo '75e913eb463db0b6ac7ddf68d3e4c9ac19ace36dc3b710a81039b448352b8ffc  v.onnx' | sha256sum -c && break; sleep 20; done
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/927890560 > v.onnx.json
+          echo '75e913eb463db0b6ac7ddf68d3e4c9ac19ace36dc3b710a81039b448352b8ffc  v.onnx' | sha256sum -c
+          python -c "import json; d=json.load(open('v.onnx.json')); assert d['dataset']=='faber', d['dataset']; print('VOZ', d['dataset'], d['audio'])"
+          sha256sum v.onnx
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$RES_ASSET > res.zip && test "$(stat -c%s res.zip)" -eq $RES_SIZE
+          mkdir -p tts && unzip -q -j res.zip "*/publicacao/tts/$N.txt" -d tts && test -s "tts/$N.txt"
+          python -c "import os; print('PALAVRAS', len(open('tts/'+os.environ['N']+'.txt',encoding='utf-8').read().split()))"
+      - name: Sintetizar em blocos de ~400 palavras, validar ritmo e enviar ao R2
+        run: |
+          python - <<'PY'
+          import re, os
+          t = open(f"tts/{os.environ['N']}.txt", encoding='utf-8').read()
+          s = re.split(r'(?<=[.!?])\s+', t); os.makedirs('b', exist_ok=True)
+          blocos, cur = [], []
+          for x in s:
+              cur.append(x)
+              if sum(len(y.split()) for y in cur) >= 400: blocos.append(' '.join(cur)); cur = []
+          if cur: blocos.append(' '.join(cur))
+          for i, b in enumerate(blocos): open(f'b/{i:03d}.txt', 'w', encoding='utf-8').write(b)
+          print('BLOCOS', len(blocos), 'PALAVRAS', len(t.split()))
+          PY
+          cat > s.py <<'PY'
+          import sys, wave, re
+          from piper import PiperVoice
+          v = PiperVoice.load('v.onnx'); t = open(sys.argv[1], encoding='utf-8').read()
+          partes = []
+          for f in re.split(r'(?<=[.!?])\s+', t):
+              if len(f.split()) > 30: partes += [(x, 0.0) for x in re.split(r'(?<=;)\s+', f) if x.strip()]; partes[-1] = (partes[-1][0], 0.2)
+              elif f.strip(): partes.append((f, 0.2))
+          w = None
+          import json, numpy as np
+          IDS = json.load(open('v.onnx.json'))['phoneme_id_map']; sr = v.config.sample_rate; mapa = []
+          def fala(txt):
+              for ph in v.phonemize(txt):
+                  s = [q for q in re.sub('(?<=[pbtdkɡgfvʃʒ])r', 'ɾ', ''.join(ph)) if q in IDS]
+                  if not s: continue
+                  r = v.phoneme_ids_to_audio(v.phonemes_to_ids(s)); a = r[0] if isinstance(r, tuple) else r
+                  yield (np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes()
+          w = wave.open(sys.argv[2], 'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+          for txt, pausa in partes:
+              ini = w.getnframes() / sr
+              for c in fala(txt): w.writeframes(c)
+              if pausa: w.writeframes(b'\x00\x00' * int(sr * pausa))
+              mapa.append([txt, ini, w.getnframes() / sr])
+          w.close(); json.dump(mapa, open(sys.argv[2][:-3] + 'json', 'w'), ensure_ascii=False)
+          PY
+          ls b/*.txt | sed 's/\.txt$//' | xargs -P 2 -I{} timeout 900 python s.py {}.txt {}.wav || { echo FALHOU; exit 1; }
+          test "$(ls b/*.wav | wc -l)" -eq "$(ls b/*.txt | wc -l)"
+          for f in b/*.wav; do echo "file '$PWD/$f'"; done > lista.txt
+          ffmpeg -hide_banner -y -v error -f concat -safe 0 -i lista.txt -c:a libmp3lame -b:a 128k -ac 1 -ar 44100 $N.mp3
+          ffmpeg -v error -xerror -i $N.mp3 -f null -
+          python - <<'PY'
+          import subprocess, os, boto3
+          n = os.environ['N']; secs = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',f'{n}.mp3'], text=True))
+          words = len(open(f'tts/{n}.txt', encoding='utf-8').read().split()); print(n, round(secs), 's', words, 'palavras', round(words/secs, 2), 'pal/s')
+          assert secs > 60 and 1.2 < words / secs < 3.6, 'ritmo estranho'
+          import glob, json, re, wave, difflib, numpy as np
+          from faster_whisper import WhisperModel
+          m = WhisperModel('large-v3-turbo', compute_type='int8')
+          norma = lambda x: re.sub(r'[^a-zà-ú]', '', x.lower())
+          P = [(f, x, a, z) for f in sorted(glob.glob('b/*.txt')) for x, a, z in json.load(open(f[:-3] + 'json')) if 8 <= len(x.split()) <= 30 and re.search(r'(?i)[pbtdcgfv]r', x) and not re.search(r'\d', x)]
+          passo = max(1, len(P) / 16); P = [P[int(i * passo)] for i in range(min(16, len(P)))]; bons = 0
+          for f, x, a, z in P:
+              subprocess.run(['ffmpeg','-v','error','-y','-i',f[:-3]+'wav','-ac','1','-ar','16000','c.wav'], check=True)
+              w = wave.open('c.wav'); au = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768; g = 0; r = ''
+              for folga in (0.15, 1.2):
+                  c = au[max(0, int((a - folga) * 16000)):int((z + folga) * 16000)]
+                  r1 = ' '.join(k.text for k in m.transcribe(c, language='pt', beam_size=5, condition_on_previous_text=False)[0]); A, C = norma(x), norma(r1)
+                  g1 = sum(b.size for b in difflib.SequenceMatcher(None, A, C, autojunk=False).get_matching_blocks()) / max(1, len(A))
+                  if g1 > g: g, r = g1, r1
+                  if g >= .9: break
+              bons += g >= .8; print('ESCUTA', g >= .8, round(g, 2), x[:200], '=>', r[:220], flush=True)
+          print('FRASES_OUVIDAS', bons, 'de', len(P), flush=True); assert len(P) >= 8 and bons >= .85 * len(P), 'voz não confere com o roteiro'
+          slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
+          h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
+          PY
