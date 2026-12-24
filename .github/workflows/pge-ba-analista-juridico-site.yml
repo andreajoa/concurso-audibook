@@ -1,5 +1,5 @@
 name: PGE-BA Analista Apoio Jurídico - capas, amostra e páginas do site na nuvem
-# 24/12/2026: apostila nova da PGE-BA
+# 24/12/2026: apostila nova da PGE-BA + padrão regional na PC-TO
 on:
   push:
     branches: [claude/pge-ba-analista-juridico-site]

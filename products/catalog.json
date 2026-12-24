@@ -28651,6 +28651,41 @@
         "id": "requisito",
         "q": "Qual é o requisito para Oficial Investigador da PC-TO?",
         "a": "Curso superior completo em qualquer área, reconhecido pelo MEC, e Carteira Nacional de Habilitação na categoria B, comprovados na posse."
+      },
+      {
+        "id": "local-prova",
+        "q": "Em quais cidades do Tocantins será a prova da Polícia Civil?",
+        "a": "Em Araguaína, Gurupi e Palmas. As fases seguintes (exames médicos, teste físico, avaliação psicológica e curso de formação) acontecem somente em Palmas."
+      },
+      {
+        "id": "tem-taf",
+        "q": "Tem teste físico no concurso da Polícia Civil do Tocantins?",
+        "a": "Sim, em Palmas, com quatro testes eliminatórios. Homens: 25 flexões de braço, 35 abdominais, corrida de ir e vir em até 14 segundos e 2.200 metros em 12 minutos. Mulheres: 20 flexões com seis apoios, 28 abdominais, ir e vir no tempo do edital e 1.800 metros em 12 minutos."
+      },
+      {
+        "id": "isencao",
+        "q": "Quem tem isenção da taxa no concurso da PC do Tocantins?",
+        "a": "Entre os casos previstos em leis do Tocantins estão eleitores que trabalharam para a Justiça Eleitoral no Estado, pessoas com deficiência, jurados do Tribunal do Júri do Tocantins e doadores regulares de sangue, com pelo menos três doações nos 18 meses antes do edital. O pedido vai de 11/01/2027 a 01/02/2027, no site do Cebraspe."
+      },
+      {
+        "id": "discursivas-corrigidas",
+        "q": "Quantas provas discursivas serão corrigidas na PC-TO?",
+        "a": "As dos candidatos com pelo menos 40 pontos na objetiva e dentro destes limites: 1.130 da ampla concorrência, 165 com deficiência, 160 negros, 80 indígenas e 80 quilombolas, respeitados os empates na última posição."
+      },
+      {
+        "id": "lotacao",
+        "q": "O aprovado na PC-TO pode escolher a cidade onde vai trabalhar?",
+        "a": "A Administração define quais unidades terão vaga. Entre as localidades oferecidas, escolhe primeiro quem tem a maior nota final."
+      },
+      {
+        "id": "curso-formacao",
+        "q": "Onde é o curso de formação da Polícia Civil do Tocantins?",
+        "a": "Em Palmas, na Escola Superior de Polícia, em tempo integral e com no mínimo 450 horas-aula. Pode haver aulas à noite, nos fins de semana e em outros municípios do Estado."
+      },
+      {
+        "id": "lei-nova",
+        "q": "Lei publicada depois do edital cai na prova da PC-TO?",
+        "a": "O edital prevê a cobrança das alterações de legislação em vigor até a data da sua publicação. Por isso a apostila traz as mudanças penais de 2026 vigentes até ali."
       }
     ],
     "seoTitle": "Apostila PC-TO 2027 Oficial Investigador (Cebraspe) em PDF",
@@ -28705,7 +28740,13 @@
       "confirmed": false,
       "source": "Cebraspe, Edital nº 1 da PC-TO, de 17/12/2026 — inscrições de 11/01/2027 a 01/02/2027; provas objetiva e discursiva previstas para 25/04/2027, pela manhã",
       "sourceUrl": "https://www.cebraspe.org.br/concursos/pc_to_26_oficial"
-    }
+    },
+    "regiao": {
+      "uf": "TO",
+      "estado": "Tocantins",
+      "cidade": "Palmas"
+    },
+    "guia": "concurso-policia-civil-tocantins-2027"
   },
   "pge-ba-assistente-procuradoria-2027": {
     "slug": "pge-ba-assistente-procuradoria-2027",
