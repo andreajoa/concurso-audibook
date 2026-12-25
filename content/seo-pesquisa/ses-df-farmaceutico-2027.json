@@ -68,6 +68,61 @@
     {
       "consulta": "concurso ses df 2027 cebraspe",
       "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso ses df",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso ses df 2026 edital",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso ses df cargos",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso ses df inscrição",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso ses df último edital",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso ses df especialista",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso ses df 2026 inscrição",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "ses df farmacêutico concurso",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "farmacêutico ses df",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "ses df farmaceutico salario",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "apostila ses df farmacêutico",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
     }
   ],
   "lacunas": [
@@ -86,5 +141,22 @@
       "resposta": "Sim. Vale 30 pontos, com texto de até 30 linhas e nota mínima de 15.",
       "fonte": "Edital nº 1 da SES-DF"
     }
+  ],
+  "revisaoRegional": "2026-12-25",
+  "fonteRegional": "https://www.cebraspe.org.br/concursos/ses_df_26_especialista",
+  "criterioRegional": "Perguntas editoriais da página baseadas no edital e no material. Sem estimativa de volume.",
+  "intencoesEditoriais": [
+    "Quanto custa a apostila de Farmacêutico da SES-DF?",
+    "Quantas vagas há para Farmacêutico na SES-DF e qual é o salário?",
+    "Quando é a prova da SES-DF e qual é a banca?",
+    "Como é a prova de Farmacêutico da SES-DF?",
+    "O que cai nos conhecimentos específicos de Farmacêutico da SES-DF?",
+    "Qual é o requisito para Farmacêutico na SES-DF?",
+    "A apostila serve para Farmacêutico Bioquímico – Laboratório?",
+    "Como estudar assistência farmacêutica para SES-DF Farmacêutico em Brasília?",
+    "Como confirmar o local de prova de SES-DF Farmacêutico?",
+    "Como combinar PDF e áudio para SES-DF Farmacêutico?",
+    "Onde consultar uma amostra em PDF de SES-DF Farmacêutico?",
+    "Qual documento orienta a preparação para SES-DF Farmacêutico?"
   ]
 }

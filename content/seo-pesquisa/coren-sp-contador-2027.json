@@ -39,6 +39,41 @@
     {
       "consulta": "coren sp concurso quadrix",
       "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso coren sp",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso coren sp 2027",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso coren sp quadrix",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso coren sp inscrição",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso coren sp edital",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "coren sp quadrix",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "edital coren sp quadrix",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
     }
   ],
   "lacunas": [
@@ -57,5 +92,22 @@
       "resposta": "A partir de 1º/01/2027, a retenção do art. 64 da Lei 9.430/1996 abrange só IR e CSLL, porque a Cofins e o PIS/Pasep são extintos.",
       "fonte": "Lei Complementar nº 214/2025, arts. 542 e 544, III, com a redação da Lei Complementar nº 227/2026"
     }
+  ],
+  "revisaoRegional": "2026-12-25",
+  "fonteRegional": "https://www.quadrix.org.br/informacoes/3075/",
+  "criterioRegional": "Perguntas editoriais da página baseadas no edital e no material. Sem estimativa de volume.",
+  "intencoesEditoriais": [
+    "Quantas vagas há para Contador no Coren-SP e qual é o salário?",
+    "Quando é a prova do Coren-SP para Contador e qual é a banca?",
+    "Como é a prova de Contador do Coren-SP?",
+    "O que cai nos Conhecimentos Específicos de Contador do Coren-SP?",
+    "Qual é o requisito para Contador do Coren-SP?",
+    "A apostila já traz a mudança nas retenções na fonte em 2027?",
+    "Como estudar contabilidade pública para Coren-SP Contador em São Paulo?",
+    "Como confirmar o local de prova de Coren-SP Contador?",
+    "Como combinar PDF e áudio para Coren-SP Contador?",
+    "Onde consultar uma amostra em PDF de Coren-SP Contador?",
+    "Qual documento orienta a preparação para Coren-SP Contador?",
+    "Como revisar os erros de contabilidade pública em Coren-SP Contador?"
   ]
 }

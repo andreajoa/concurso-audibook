@@ -67,6 +67,51 @@
     {
       "consulta": "concurso osasco vunesp 2026",
       "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso osasco",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso osasco 2026",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso osasco 2027",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco 2026",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco 2027",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco concurso",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco educação",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco sp",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
     }
   ],
   "lacunas": [
@@ -85,5 +130,22 @@
       "resposta": "Constituição (arts. 205 a 214 e 227), ECA (arts. 15 a 18-A e 53 a 59), LDB (arts. 1º a 3º, 8º a 14, 21, 22 e 29 a 34), Lei 13.185/2015 e o Decreto Municipal 10.941/2014.",
       "fonte": "Edital nº 03/2026, Anexo II"
     }
+  ],
+  "revisaoRegional": "2026-12-25",
+  "fonteRegional": "https://www.vunesp.com.br/PMOS2605",
+  "criterioRegional": "Perguntas editoriais da página baseadas no edital e no material. Sem estimativa de volume.",
+  "intencoesEditoriais": [
+    "Quanto custa a apostila de Inspetor de Alunos da Prefeitura de Osasco?",
+    "Quantas vagas há para Inspetor de Alunos em Osasco e qual é o salário?",
+    "Quando é a prova de Inspetor de Alunos de Osasco e qual é a banca?",
+    "Como é a prova de Inspetor de Alunos de Osasco?",
+    "O que cai nos Conhecimentos Específicos de Inspetor de Alunos?",
+    "Qual é o requisito para Inspetor de Alunos em Osasco?",
+    "A apostila traz o Regimento Comum das escolas de Osasco?",
+    "Como revisar regimento escolar para Osasco Inspetor de Alunos?",
+    "Como confirmar o local de prova de Osasco Inspetor de Alunos?",
+    "Como combinar PDF e áudio para Osasco Inspetor de Alunos?",
+    "Onde consultar uma amostra em PDF de Osasco Inspetor de Alunos?",
+    "Qual documento orienta a preparação para Osasco Inspetor de Alunos?"
   ]
 }

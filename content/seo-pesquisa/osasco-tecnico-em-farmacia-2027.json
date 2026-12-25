@@ -67,6 +67,51 @@
     {
       "consulta": "concurso vunesp osasco 2024",
       "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso osasco",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso osasco 2026",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso osasco 2027",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco 2026",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco 2027",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco concurso",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco educação",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "vunesp osasco sp",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
     }
   ],
   "lacunas": [
@@ -85,5 +130,22 @@
       "resposta": "Sim. Na prova de 08/02/2026, 3 das 20 questões específicas eram de cálculo: gotas, redução de dose e estoque máximo.",
       "fonte": "Prova da Prefeitura de Osasco, VUNESP, 08/02/2026"
     }
+  ],
+  "revisaoRegional": "2026-12-25",
+  "fonteRegional": "https://www.vunesp.com.br/PMOS2605",
+  "criterioRegional": "Perguntas editoriais da página baseadas no edital e no material. Sem estimativa de volume.",
+  "intencoesEditoriais": [
+    "Quanto custa a apostila de Técnico em Farmácia da Prefeitura de Osasco?",
+    "Quantas vagas há para Técnico em Farmácia em Osasco e qual é o salário?",
+    "Quando é a prova de Técnico em Farmácia de Osasco e qual é a banca?",
+    "Como é a prova de Técnico em Farmácia de Osasco?",
+    "O que cai nos Conhecimentos Específicos de Técnico em Farmácia?",
+    "Qual é o requisito para Técnico em Farmácia em Osasco?",
+    "A Portaria 344 da apostila está atualizada?",
+    "Como revisar cálculos farmacêuticos para Osasco Técnico em Farmácia?",
+    "Como confirmar o local de prova de Osasco Técnico em Farmácia?",
+    "Como combinar PDF e áudio para Osasco Técnico em Farmácia?",
+    "Onde consultar uma amostra em PDF de Osasco Técnico em Farmácia?",
+    "Qual documento orienta a preparação para Osasco Técnico em Farmácia?"
   ]
 }

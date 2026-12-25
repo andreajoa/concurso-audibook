@@ -24517,27 +24517,67 @@
     "faqExtra": [
       {
         "q": "Quantas vagas há para Assistente Administrativo no CONFEF e qual é o salário?",
-        "a": "O edital oferece 100 vagas de Assistente Administrativo: 10 imediatas (6 de ampla concorrência, 1 para pessoa com deficiência e 3 para pessoas negras) e 90 de cadastro de reserva, com lotação em Brasília e jornada de 40 horas. O salário-base é de R$ 4.240,00, mais vale-refeição de R$ 78,30 por dia trabalhado, vale-alimentação de R$ 1.155,60 por mês, plano de saúde e vale-transporte. A contratação é pela CLT."
+        "a": "O edital oferece 100 vagas de Assistente Administrativo: 10 imediatas (6 de ampla concorrência, 1 para pessoa com deficiência e 3 para pessoas negras) e 90 de cadastro de reserva, com lotação em Brasília e jornada de 40 horas. O salário-base é de R$ 4.240,00, mais vale-refeição de R$ 78,30 por dia trabalhado, vale-alimentação de R$ 1.155,60 por mês, plano de saúde e vale-transporte. A contratação é pela CLT.",
+        "id": "duvida-1"
       },
       {
         "q": "Quando é a prova do CONFEF e qual é a banca?",
-        "a": "A banca é o Instituto Quadrix. As inscrições vão de 02/12/2026 a 11/01/2027, até as 23h, com taxa de R$ 60,00. As provas objetiva e discursiva estão previstas para 07/03/2027, no turno da tarde para Assistente Administrativo, com duração total de 4 horas."
+        "a": "A banca é o Instituto Quadrix. As inscrições vão de 02/12/2026 a 11/01/2027, até as 23h, com taxa de R$ 60,00. As provas objetiva e discursiva estão previstas para 07/03/2027, no turno da tarde para Assistente Administrativo, com duração total de 4 horas.",
+        "id": "duvida-2"
       },
       {
         "q": "Como é a prova de Assistente Administrativo do CONFEF?",
-        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é uma redação dissertativa de Atualidades, de 20 a 30 linhas, valendo 10 pontos, com aprovação a partir de 5."
+        "a": "A prova objetiva tem 120 itens Certo ou Errado: 40 de Conhecimentos Básicos (mínimo de 10 pontos), 30 de Conhecimentos Complementares (mínimo de 8) e 50 de Conhecimentos Específicos (mínimo de 12), com mínimo total de 34 pontos. Cada item certo vale +1 e cada item errado vale −1. A discursiva é uma redação dissertativa de Atualidades, de 20 a 30 linhas, valendo 10 pontos, com aprovação a partir de 5.",
+        "id": "duvida-3"
       },
       {
         "q": "O que cai nos Conhecimentos Específicos de Assistente Administrativo do CONFEF?",
-        "a": "Noções de administração (funções, estrutura, rotinas, POP, indicadores e relatórios), atendimento ao público, redação oficial, protocolo e arquivologia (Lei 8.159/1991), licitações e contratos (Lei 14.133/2021), convênios, patrocínios e prestação de contas, e administração de materiais e patrimônio. Nos Complementares entram ética, improbidade, processo administrativo, LAI, LGPD, a Lei 9.696/1998 e o Regimento Interno do CONFEF."
+        "a": "Noções de administração (funções, estrutura, rotinas, POP, indicadores e relatórios), atendimento ao público, redação oficial, protocolo e arquivologia (Lei 8.159/1991), licitações e contratos (Lei 14.133/2021), convênios, patrocínios e prestação de contas, e administração de materiais e patrimônio. Nos Complementares entram ética, improbidade, processo administrativo, LAI, LGPD, a Lei 9.696/1998 e o Regimento Interno do CONFEF.",
+        "id": "duvida-4"
       },
       {
         "q": "Como recebo a apostila do CONFEF depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-5"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar regimento do CONFEF para CONFEF Assistente Administrativo em Brasília?",
+        "a": "Separe as competências do plenário e da presidência e identifique quem pode praticar cada ato. Depois, resolva uma questão de CONFEF Assistente Administrativo sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de CONFEF Assistente Administrativo?",
+        "a": "O Assistente Administrativo tem lotação em Brasília. Separe as vagas imediatas do cadastro de reserva ao consultar a classificação. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para CONFEF Assistente Administrativo?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de regimento do CONFEF e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de CONFEF Assistente Administrativo?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para Quadrix."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para CONFEF Assistente Administrativo?",
+        "a": "Consulte Edital nº 1/2026 na página de Quadrix. Confira eventuais retificações e marque no programa os itens de regimento do CONFEF antes de escolher os exercícios."
+      },
+      {
+        "id": "regional-erros",
+        "q": "Como revisar os erros de regimento do CONFEF em CONFEF Assistente Administrativo?",
+        "a": "Anote o trecho da questão que mudou a resposta. Refaça o exercício no dia seguinte e confira o raciocínio no comentário da apostila de CONFEF Assistente Administrativo."
+      },
+      {
+        "id": "regional-plano",
+        "q": "Como dividir uma hora de estudo para CONFEF Assistente Administrativo?",
+        "a": "Reserve 15 minutos para revisar regimento do CONFEF, 30 para questões sem consulta e 15 para corrigir. Na próxima sessão, comece pelos erros que conseguir explicar com menos segurança."
       }
     ],
-    "seoTitle": "Apostila CONFEF 2026 Assistente Administrativo | Trilha Aprova",
-    "seoDescription": "Apostila CONFEF Assistente Administrativo (Quadrix): 1.779 itens Certo ou Errado, Lei 9.696, Regimento, Lei 14.133, LAI, LGPD, lei seca e audiobook.",
+    "seoTitle": "Apostila CONFEF Assistente Administrativo em Brasília 2027 | Quadrix",
+    "seoDescription": "CONFEF Assistente Administrativo em Brasília (Quadrix). Prova prevista para 07/03/2027. PDF com 1.779 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "CONFEF 2026 • ASSISTENTE ADMINISTRATIVO • QUADRIX",
       "cover3d": "/assets/capa-confef-assistente-administrativo-2027-completa-3d.webp",
@@ -24582,7 +24622,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "O Assistente Administrativo tem lotação em Brasília. Separe as vagas imediatas do cadastro de reserva ao consultar a classificação."
+    },
+    "guia": "confef-brasilia"
   },
   "eags-2028-administracao": {
     "slug": "eags-2028-administracao",
@@ -24682,23 +24729,63 @@
     "faqExtra": [
       {
         "q": "Quantas vagas há para Administração (SAD) no EAGS 2028?",
-        "a": "O EAGS 2028 oferece 173 vagas no total. Para Administração (SAD) são 30: 20 de ampla concorrência, 8 para pretos e pardos, 1 para indígenas e 1 para quilombolas, pela reserva da Lei nº 15.142/2025. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Administração (SAD) são 30: 20 de ampla concorrência, 8 para pretos e pardos, 1 para indígenas e 1 para quilombolas, pela reserva da Lei nº 15.142/2025. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica.",
+        "id": "duvida-1"
       },
       {
         "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
-        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SAD é preciso ter Ensino Médio e Curso Técnico em Administração (ou Contabilidade), com no mínimo 800 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SAD é preciso ter Ensino Médio e Curso Técnico em Administração (ou Contabilidade), com no mínimo 800 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028.",
+        "id": "duvida-2"
       },
       {
         "q": "Como é calculada a nota do EAGS?",
-        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade e validação documental."
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade e validação documental.",
+        "id": "duvida-3"
       },
       {
         "q": "O que cai em Conhecimentos Especializados de Administração (SAD)?",
-        "a": "Teoria Geral da Administração (Chiavenato), Contabilidade Geral (Osni Moura Ribeiro), Contabilidade Pública com Licitações e Contratos (Lei 14.133/2021), orçamento, receita, despesa, restos a pagar e dívida pública (Kohama e Lei 4.320/1964), Noções de Direito Constitucional e Noções de Direito Administrativo, com a Lei 9.784/1999 e a Lei de Improbidade."
+        "a": "Teoria Geral da Administração (Chiavenato), Contabilidade Geral (Osni Moura Ribeiro), Contabilidade Pública com Licitações e Contratos (Lei 14.133/2021), orçamento, receita, despesa, restos a pagar e dívida pública (Kohama e Lei 4.320/1964), Noções de Direito Constitucional e Noções de Direito Administrativo, com a Lei 9.784/1999 e a Lei de Improbidade.",
+        "id": "duvida-4"
       },
       {
         "q": "Como recebo a apostila do EAGS depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-5"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar contabilidade pública para EAGS 2028 Administração (SAD) em Guaratinguetá?",
+        "a": "Classifique uma despesa por etapa e explique a diferença entre empenho, liquidação e pagamento. Depois, resolva uma questão de EAGS 2028 Administração (SAD) sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de EAGS 2028 Administração (SAD)?",
+        "a": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Consulte a página oficial de EEAR para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para EAGS 2028 Administração (SAD)?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de contabilidade pública e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de EAGS 2028 Administração (SAD)?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para EEAR."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para EAGS 2028 Administração (SAD)?",
+        "a": "Consulte IE/EA EAGS 2028 na página de EEAR. Confira eventuais retificações e marque no programa os itens de contabilidade pública antes de escolher os exercícios."
+      },
+      {
+        "id": "regional-erros",
+        "q": "Como revisar os erros de contabilidade pública em EAGS 2028 Administração (SAD)?",
+        "a": "Anote o trecho da questão que mudou a resposta. Refaça o exercício no dia seguinte e confira o raciocínio no comentário da apostila de EAGS 2028 Administração (SAD)."
+      },
+      {
+        "id": "regional-plano",
+        "q": "Como dividir uma hora de estudo para EAGS 2028 Administração (SAD)?",
+        "a": "Reserve 15 minutos para revisar contabilidade pública, 30 para questões sem consulta e 15 para corrigir. Na próxima sessão, comece pelos erros que conseguir explicar com menos segurança."
       }
     ],
     "seoTitle": "Apostila EAGS 2028 Administração (SAD) | Trilha Aprova",
@@ -24747,7 +24834,15 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Guaratinguetá",
+      "texto": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação.",
+      "nacional": true
+    },
+    "guia": "eags-2028-especialidades"
   },
   "eags-2028-informatica": {
     "slug": "eags-2028-informatica",
@@ -24847,27 +24942,63 @@
     "faqExtra": [
       {
         "q": "Quantas vagas há para Informática (SIN) no EAGS 2028?",
-        "a": "O EAGS 2028 oferece 173 vagas no total. Para Informática (SIN) são 40: 28 de ampla concorrência, 10 para pretos e pardos, 1 para indígenas e 1 para quilombolas, pela reserva da Lei nº 15.142/2025. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Informática (SIN) são 40: 28 de ampla concorrência, 10 para pretos e pardos, 1 para indígenas e 1 para quilombolas, pela reserva da Lei nº 15.142/2025. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica.",
+        "id": "duvida-1"
       },
       {
         "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
-        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SIN é preciso ter Ensino Médio e Curso Técnico em Informática, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SIN é preciso ter Ensino Médio e Curso Técnico em Informática, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028.",
+        "id": "duvida-2"
       },
       {
         "q": "Como é calculada a nota do EAGS?",
-        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental."
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental.",
+        "id": "duvida-3"
       },
       {
         "q": "O que cai em Conhecimentos Especializados de Informática (SIN)?",
-        "a": "Lógica de programação (Manzano), linguagens PHP e Java, sistemas operacionais com administração Linux e shell, banco de dados (MySQL e PostgreSQL), orientação a objetos, manutenção de computadores, redes de computadores (Tanenbaum) e segurança da informação pela Cartilha do CERT.br, com o Marco Civil da Internet e a LGPD."
+        "a": "Lógica de programação (Manzano), linguagens PHP e Java, sistemas operacionais com administração Linux e shell, banco de dados (MySQL e PostgreSQL), orientação a objetos, manutenção de computadores, redes de computadores (Tanenbaum) e segurança da informação pela Cartilha do CERT.br, com o Marco Civil da Internet e a LGPD.",
+        "id": "duvida-4"
       },
       {
         "q": "A apostila explica a Prova Prática de Especialidade de SIN?",
-        "a": "Sim, do jeito que a IE permite: ela traz as regras da PPE de SIN (só eliminatória, grau mínimo 6, correção por procedimento feito ou não feito). A IE não descreve o conteúdo da prática de SIN: pelo calendário da IE, a EEAR divulga as informações sobre os procedimentos da PPE pela internet em 09/09/2027, e a PPE é em 09/10/2027. Enquanto isso, a apostila indica o treino prático com terminal Linux, SQL, montagem de PC e configuração de rede."
+        "a": "Sim, do jeito que a IE permite: ela traz as regras da PPE de SIN (só eliminatória, grau mínimo 6, correção por procedimento feito ou não feito). A IE não descreve o conteúdo da prática de SIN: pelo calendário da IE, a EEAR divulga as informações sobre os procedimentos da PPE pela internet em 09/09/2027, e a PPE é em 09/10/2027. Enquanto isso, a apostila indica o treino prático com terminal Linux, SQL, montagem de PC e configuração de rede.",
+        "id": "duvida-5"
       },
       {
         "q": "Como recebo a apostila do EAGS depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-6"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar SQL para EAGS 2028 Informática (SIN) em Guaratinguetá?",
+        "a": "Escreva duas consultas com os mesmos dados, uma com INNER JOIN e outra com LEFT JOIN. Confira quais registros desapareceram. Depois, resolva uma questão de EAGS 2028 Informática (SIN) sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de EAGS 2028 Informática (SIN)?",
+        "a": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Consulte a página oficial de EEAR para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para EAGS 2028 Informática (SIN)?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de SQL e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de EAGS 2028 Informática (SIN)?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para EEAR."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para EAGS 2028 Informática (SIN)?",
+        "a": "Consulte IE/EA EAGS 2028 na página de EEAR. Confira eventuais retificações e marque no programa os itens de SQL antes de escolher os exercícios."
+      },
+      {
+        "id": "regional-erros",
+        "q": "Como revisar os erros de SQL em EAGS 2028 Informática (SIN)?",
+        "a": "Anote o trecho da questão que mudou a resposta. Refaça o exercício no dia seguinte e confira o raciocínio no comentário da apostila de EAGS 2028 Informática (SIN)."
       }
     ],
     "seoTitle": "Apostila EAGS 2028 Informática (SIN) | Trilha Aprova",
@@ -24916,7 +25047,15 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Guaratinguetá",
+      "texto": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação.",
+      "nacional": true
+    },
+    "guia": "eags-2028-especialidades"
   },
   "eags-2028-eletronica": {
     "slug": "eags-2028-eletronica",
@@ -25016,27 +25155,63 @@
     "faqExtra": [
       {
         "q": "Quantas vagas há para Eletrônica (BET) no EAGS 2028?",
-        "a": "O EAGS 2028 oferece 173 vagas no total. Para Eletrônica (BET) são 50, a especialidade com mais vagas: 34 de ampla concorrência, 13 para pretos e pardos, 2 para indígenas e 1 para quilombolas, pela reserva da Lei nº 15.142/2025. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Eletrônica (BET) são 50, a especialidade com mais vagas: 34 de ampla concorrência, 13 para pretos e pardos, 2 para indígenas e 1 para quilombolas, pela reserva da Lei nº 15.142/2025. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica.",
+        "id": "duvida-1"
       },
       {
         "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
-        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para BET é preciso ter Ensino Médio e Curso Técnico de Nível Médio em Eletrônica, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para BET é preciso ter Ensino Médio e Curso Técnico de Nível Médio em Eletrônica, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028.",
+        "id": "duvida-2"
       },
       {
         "q": "Como é calculada a nota do EAGS?",
-        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental."
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental.",
+        "id": "duvida-3"
       },
       {
         "q": "Posso usar calculadora na prova de Eletrônica?",
-        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso as questões de cálculo da apostila usam valores que dão para resolver à mão, e cada comentário mostra a conta passo a passo, com potências de dez e prefixos."
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso as questões de cálculo da apostila usam valores que dão para resolver à mão, e cada comentário mostra a conta passo a passo, com potências de dez e prefixos.",
+        "id": "duvida-4"
       },
       {
         "q": "A apostila explica a Prova Prática de Especialidade de BET?",
-        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; a banca fornece os equipamentos e instrumentos, cuja lista sai na página do exame (art. 204, § 5º); cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. Pelo calendário da IE, a EEAR divulga as informações sobre os procedimentos da PPE pela internet em 09/09/2027, e a PPE é em 09/10/2027."
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; a banca fornece os equipamentos e instrumentos, cuja lista sai na página do exame (art. 204, § 5º); cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. Pelo calendário da IE, a EEAR divulga as informações sobre os procedimentos da PPE pela internet em 09/09/2027, e a PPE é em 09/10/2027.",
+        "id": "duvida-5"
       },
       {
         "q": "Como recebo a apostila do EAGS depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-6"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar diodos para EAGS 2028 Eletrônica (BET) em Guaratinguetá?",
+        "a": "Marque a polaridade da fonte e desenhe o caminho da corrente antes de calcular as tensões. Depois, resolva uma questão de EAGS 2028 Eletrônica (BET) sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de EAGS 2028 Eletrônica (BET)?",
+        "a": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Consulte a página oficial de EEAR para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para EAGS 2028 Eletrônica (BET)?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de diodos e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de EAGS 2028 Eletrônica (BET)?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para EEAR."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para EAGS 2028 Eletrônica (BET)?",
+        "a": "Consulte IE/EA EAGS 2028 na página de EEAR. Confira eventuais retificações e marque no programa os itens de diodos antes de escolher os exercícios."
+      },
+      {
+        "id": "regional-erros",
+        "q": "Como revisar os erros de diodos em EAGS 2028 Eletrônica (BET)?",
+        "a": "Anote o trecho da questão que mudou a resposta. Refaça o exercício no dia seguinte e confira o raciocínio no comentário da apostila de EAGS 2028 Eletrônica (BET)."
       }
     ],
     "seoTitle": "Apostila EAGS 2028 Eletrônica (BET) | Trilha Aprova",
@@ -25085,7 +25260,15 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Guaratinguetá",
+      "texto": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação.",
+      "nacional": true
+    },
+    "guia": "eags-2028-especialidades"
   },
   "eags-2028-obras": {
     "slug": "eags-2028-obras",
@@ -25185,31 +25368,63 @@
     "faqExtra": [
       {
         "q": "Quantas vagas há para Obras (SOB) no EAGS 2028?",
-        "a": "O EAGS 2028 oferece 173 vagas no total. Para Obras (SOB) são 4: 3 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas nesta especialidade). Com tão poucas vagas, cada questão de especialidade pesa muito. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Obras (SOB) são 4: 3 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas nesta especialidade). Com tão poucas vagas, cada questão de especialidade pesa muito. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica.",
+        "id": "duvida-1"
       },
       {
         "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
-        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SOB é preciso ter Ensino Médio e Curso Técnico em Edificações (ou Construção Civil), com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SOB é preciso ter Ensino Médio e Curso Técnico em Edificações (ou Construção Civil), com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028.",
+        "id": "duvida-2"
       },
       {
         "q": "Como é calculada a nota do EAGS?",
-        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental."
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental.",
+        "id": "duvida-3"
       },
       {
         "q": "Posso usar calculadora nas questões de cálculo de Obras?",
-        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz centenas de questões de cálculo — traço e consumo de cimento, blocos e argamassa, empolamento, índices físicos do solo, escalas, azimute e rumo, nivelamento, reações e momentos, vazões e potência — com valores que dão para resolver à mão e a conta completa no comentário."
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz centenas de questões de cálculo — traço e consumo de cimento, blocos e argamassa, empolamento, índices físicos do solo, escalas, azimute e rumo, nivelamento, reações e momentos, vazões e potência — com valores que dão para resolver à mão e a conta completa no comentário.",
+        "id": "duvida-4"
       },
       {
         "q": "A apostila cobre as normas regulamentadoras do edital?",
-        "a": "Sim. O Módulo 11 da apostila (capítulo 8 do audiobook) traz a NR-6 (EPI), a NR-10 (eletricidade), a NR-18 (construção) e a NR-35 (trabalho em altura) conferidas no texto oficial vigente, com os números que mais caem: escavação acima de 1,25 m, guarda-corpo de 1,2 m, áreas de vivência, treinamentos de 4 h e 8 h, desenergização em 6 etapas, 6 kN e fator de queda."
+        "a": "Sim. O Módulo 11 da apostila (capítulo 8 do audiobook) traz a NR-6 (EPI), a NR-10 (eletricidade), a NR-18 (construção) e a NR-35 (trabalho em altura) conferidas no texto oficial vigente, com os números que mais caem: escavação acima de 1,25 m, guarda-corpo de 1,2 m, áreas de vivência, treinamentos de 4 h e 8 h, desenergização em 6 etapas, 6 kN e fator de queda.",
+        "id": "duvida-5"
       },
       {
         "q": "A apostila explica a Prova Prática de Especialidade de SOB?",
-        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Obras: pelo calendário (Anexo VI), a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar leitura de plantas, quantitativos, locação e o uso de trena, nível e prumo."
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Obras: pelo calendário (Anexo VI), a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar leitura de plantas, quantitativos, locação e o uso de trena, nível e prumo.",
+        "id": "duvida-6"
       },
       {
         "q": "Como recebo a apostila do EAGS depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-7"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar solos e fundações para EAGS 2028 Obras (SOB) em Guaratinguetá?",
+        "a": "Compare os dados de uma sondagem com as condições de apoio descritas na questão. Depois, resolva uma questão de EAGS 2028 Obras (SOB) sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de EAGS 2028 Obras (SOB)?",
+        "a": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Consulte a página oficial de EEAR para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para EAGS 2028 Obras (SOB)?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de solos e fundações e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de EAGS 2028 Obras (SOB)?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para EEAR."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para EAGS 2028 Obras (SOB)?",
+        "a": "Consulte IE/EA EAGS 2028 na página de EEAR. Confira eventuais retificações e marque no programa os itens de solos e fundações antes de escolher os exercícios."
       }
     ],
     "seoTitle": "Apostila EAGS 2028 Obras (SOB) | Trilha Aprova",
@@ -25258,7 +25473,15 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Guaratinguetá",
+      "texto": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação.",
+      "nacional": true
+    },
+    "guia": "eags-2028-especialidades"
   },
   "eags-2028-topografia": {
     "slug": "eags-2028-topografia",
@@ -25357,31 +25580,63 @@
     "faqExtra": [
       {
         "q": "Quantas vagas há para Topografia (STP) no EAGS 2028?",
-        "a": "O EAGS 2028 oferece 173 vagas no total. Para Topografia (STP) são 2: 1 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas nesta especialidade). Com só 2 vagas, cada questão de especialidade pesa muito. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Topografia (STP) são 2: 1 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas nesta especialidade). Com só 2 vagas, cada questão de especialidade pesa muito. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica.",
+        "id": "duvida-1"
       },
       {
         "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
-        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para STP é preciso ter Ensino Médio e Curso Técnico em Topografia ou em Geodésia e Cartografia (mínimo de 1.200 horas), ou em Geoprocessamento ou Agrimensura (mínimo de 1.000 horas), e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para STP é preciso ter Ensino Médio e Curso Técnico em Topografia ou em Geodésia e Cartografia (mínimo de 1.200 horas), ou em Geoprocessamento ou Agrimensura (mínimo de 1.000 horas), e não ter menos de 17 anos nem completar 25 anos até 31/12/2028.",
+        "id": "duvida-2"
       },
       {
         "q": "Como é calculada a nota do EAGS?",
-        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental."
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental.",
+        "id": "duvida-3"
       },
       {
         "q": "Posso usar calculadora nas questões de cálculo de Topografia?",
-        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324, V). Por isso a apostila traz centenas de questões de cálculo — escala, correções de trena, diferença de nível e fechamento de nivelamento, conversão de azimute e rumo, fechamento angular e linear de poligonal, área por coordenadas, coordenadas UTM e elementos de curva — com valores que dão para resolver à mão e a conta completa no comentário."
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324, V). Por isso a apostila traz centenas de questões de cálculo — escala, correções de trena, diferença de nível e fechamento de nivelamento, conversão de azimute e rumo, fechamento angular e linear de poligonal, área por coordenadas, coordenadas UTM e elementos de curva — com valores que dão para resolver à mão e a conta completa no comentário.",
+        "id": "duvida-4"
       },
       {
         "q": "A apostila cobre as normas e a legislação do edital?",
-        "a": "Sim. Os módulos explicam as normas ABNT da bibliografia (NBR 13133, 14166, 15777, 16752, 17047, 17058 e 17082), as especificações do IBGE e o georreferenciamento de imóveis rurais do INCRA no nível do técnico. As leis do cadastro e do registro de imóveis — Lei 6.015/1973, Lei 6.766/1979, Lei 10.267/2001, Lei 13.465/2017 e o Decreto 4.449/2002, entre outras — foram conferidas no texto vigente publicado no Planalto."
+        "a": "Sim. Os módulos explicam as normas ABNT da bibliografia (NBR 13133, 14166, 15777, 16752, 17047, 17058 e 17082), as especificações do IBGE e o georreferenciamento de imóveis rurais do INCRA no nível do técnico. As leis do cadastro e do registro de imóveis — Lei 6.015/1973, Lei 6.766/1979, Lei 10.267/2001, Lei 13.465/2017 e o Decreto 4.449/2002, entre outras — foram conferidas no texto vigente publicado no Planalto.",
+        "id": "duvida-5"
       },
       {
         "q": "A apostila explica a Prova Prática de Especialidade de STP?",
-        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Topografia: pelo calendário (Anexo VI), a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar o manuseio do nível e da estação total, a caderneta de campo e as contas feitas à mão."
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Topografia: pelo calendário (Anexo VI), a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar o manuseio do nível e da estação total, a caderneta de campo e as contas feitas à mão.",
+        "id": "duvida-6"
       },
       {
         "q": "Como recebo a apostila do EAGS depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-7"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar nivelamento para EAGS 2028 Topografia (STP) em Guaratinguetá?",
+        "a": "Monte uma caderneta de campo e recalcule as cotas com as leituras de ré e de vante. Depois, resolva uma questão de EAGS 2028 Topografia (STP) sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de EAGS 2028 Topografia (STP)?",
+        "a": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Consulte a página oficial de EEAR para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para EAGS 2028 Topografia (STP)?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de nivelamento e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de EAGS 2028 Topografia (STP)?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para EEAR."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para EAGS 2028 Topografia (STP)?",
+        "a": "Consulte IE/EA EAGS 2028 na página de EEAR. Confira eventuais retificações e marque no programa os itens de nivelamento antes de escolher os exercícios."
       }
     ],
     "seoTitle": "Apostila EAGS 2028 Topografia (STP) | Trilha Aprova",
@@ -25430,7 +25685,15 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Guaratinguetá",
+      "texto": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação.",
+      "nacional": true
+    },
+    "guia": "eags-2028-especialidades"
   },
   "eags-2028-musica": {
     "slug": "eags-2028-musica",
@@ -25529,31 +25792,63 @@
     "faqExtra": [
       {
         "q": "Quantas vagas há para Música (SMU) no EAGS 2028?",
-        "a": "O EAGS 2028 oferece 173 vagas no total. Para Música são 4, todas na subespecialidade SMU-10 Clarinete Bb (clarinete soprano): 3 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas). As vagas e a classificação são por subespecialidade. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Música são 4, todas na subespecialidade SMU-10 Clarinete Bb (clarinete soprano): 3 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas). As vagas e a classificação são por subespecialidade. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica.",
+        "id": "duvida-1"
       },
       {
         "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever em Música?",
-        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Música é a única especialidade dispensada do Curso Técnico: basta o Ensino Médio (art. 293, IV), além de não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Música é a única especialidade dispensada do Curso Técnico: basta o Ensino Médio (art. 293, IV), além de não ter menos de 17 anos nem completar 25 anos até 31/12/2028.",
+        "id": "duvida-2"
       },
       {
         "q": "Como é calculada a nota do EAGS?",
-        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental."
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental.",
+        "id": "duvida-3"
       },
       {
         "q": "Como é a Prova Prática de Música (clarinete)?",
-        "a": "A PPE é só eliminatória e exige grau 6 ou mais, de 0 a 10. É feita no clarinete em si bemol, com o instrumento do próprio candidato, e tem duas partes (art. 204, § 6º): a Música de Confronto, divulgada antes na página do exame para o candidato estudar, vale de 0 a 3; a Música à Primeira Vista, apresentada na hora, vale de 0 a 7. Pelo calendário (Anexo VI), as informações saem em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027."
+        "a": "A PPE é só eliminatória e exige grau 6 ou mais, de 0 a 10. É feita no clarinete em si bemol, com o instrumento do próprio candidato, e tem duas partes (art. 204, § 6º): a Música de Confronto, divulgada antes na página do exame para o candidato estudar, vale de 0 a 3; a Música à Primeira Vista, apresentada na hora, vale de 0 a 7. Pelo calendário (Anexo VI), as informações saem em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027.",
+        "id": "duvida-4"
       },
       {
         "q": "A apostila segue a bibliografia do edital?",
-        "a": "Sim. A teoria segue a escola de Maria Luisa de Mattos Priolli (Princípios básicos da música para a juventude, volumes 1 e 2) e de Bohumil Med (Teoria da música): escala geral com dó central = dó³, tom de 9 comas, acordes de quinta perfeito maior, perfeito menor, de quinta diminuta e de quinta aumentada. A história da música segue Roy Bennett (Uma breve história da música): o período clássico e a música do século XX. Os módulos explicam os conceitos com as próprias palavras, sem copiar os livros."
+        "a": "Sim. A teoria segue a escola de Maria Luisa de Mattos Priolli (Princípios básicos da música para a juventude, volumes 1 e 2) e de Bohumil Med (Teoria da música): escala geral com dó central = dó³, tom de 9 comas, acordes de quinta perfeito maior, perfeito menor, de quinta diminuta e de quinta aumentada. A história da música segue Roy Bennett (Uma breve história da música): o período clássico e a música do século XX. Os módulos explicam os conceitos com as próprias palavras, sem copiar os livros.",
+        "id": "duvida-5"
       },
       {
         "q": "A apostila treina transposição para instrumentos transpositores?",
-        "a": "Sim. O Módulo 9 e as questões de conta treinam a transposição para clarinete em si♭ (que soa uma 2ª maior abaixo), clarinete em lá, requinta em mi♭, trompa em fá e saxofones, tanto de notas quanto de armaduras e melodias, com o caminho completo no comentário."
+        "a": "Sim. O Módulo 9 e as questões de conta treinam a transposição para clarinete em si♭ (que soa uma 2ª maior abaixo), clarinete em lá, requinta em mi♭, trompa em fá e saxofones, tanto de notas quanto de armaduras e melodias, com o caminho completo no comentário.",
+        "id": "duvida-6"
       },
       {
         "q": "Como recebo a apostila do EAGS depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-7"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar teoria musical e clarinete para EAGS 2028 Música (SMU) em Guaratinguetá?",
+        "a": "Identifique a tonalidade do trecho, marque os intervalos e confira a transposição do clarinete em si bemol. Depois, resolva uma questão de EAGS 2028 Música (SMU) sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de EAGS 2028 Música (SMU)?",
+        "a": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Consulte a página oficial de EEAR para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para EAGS 2028 Música (SMU)?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de teoria musical e clarinete e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de EAGS 2028 Música (SMU)?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para EEAR."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para EAGS 2028 Música (SMU)?",
+        "a": "Consulte IE/EA EAGS 2028 na página de EEAR. Confira eventuais retificações e marque no programa os itens de teoria musical e clarinete antes de escolher os exercícios."
       }
     ],
     "seoTitle": "Apostila EAGS 2028 Música (SMU) Clarinete | Trilha Aprova",
@@ -25602,7 +25897,15 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Guaratinguetá",
+      "texto": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação.",
+      "nacional": true
+    },
+    "guia": "eags-2028-especialidades"
   },
   "eags-2028-pavimentacao": {
     "slug": "eags-2028-pavimentacao",
@@ -25701,31 +26004,63 @@
     "faqExtra": [
       {
         "q": "Quantas vagas há para Pavimentação (SPV) no EAGS 2028?",
-        "a": "O EAGS 2028 oferece 173 vagas no total. Para Pavimentação (SPV) são 3: 2 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas nesta especialidade). Com tão poucas vagas, cada questão de especialidade pesa muito. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Pavimentação (SPV) são 3: 2 de ampla concorrência e 1 para pretos e pardos, pela reserva da Lei nº 15.142/2025 (não há vaga para indígenas nem para quilombolas nesta especialidade). Com tão poucas vagas, cada questão de especialidade pesa muito. Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica.",
+        "id": "duvida-1"
       },
       {
         "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
-        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SPV é preciso ter Ensino Médio e Curso Técnico em Estradas, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SPV é preciso ter Ensino Médio e Curso Técnico em Estradas, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028.",
+        "id": "duvida-2"
       },
       {
         "q": "Como é calculada a nota do EAGS?",
-        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental."
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, Teste de Avaliação do Condicionamento Físico (TACF), Prova Prática de Especialidade, confirmação da autodeclaração (para quem concorre às vagas reservadas) e validação documental.",
+        "id": "duvida-3"
       },
       {
         "q": "Posso usar calculadora nas questões de cálculo de Pavimentação?",
-        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz centenas de questões de cálculo — umidade e índices físicos, limites de Atterberg, grau de compactação, Índice de Suporte Califórnia, granulometria, dosagem do concreto, volume de vazios, VAM e RBV de misturas asfálticas, estabilidade Marshall e desgaste Los Angeles — com valores que dão para resolver à mão e a conta completa no comentário."
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz centenas de questões de cálculo — umidade e índices físicos, limites de Atterberg, grau de compactação, Índice de Suporte Califórnia, granulometria, dosagem do concreto, volume de vazios, VAM e RBV de misturas asfálticas, estabilidade Marshall e desgaste Los Angeles — com valores que dão para resolver à mão e a conta completa no comentário.",
+        "id": "duvida-4"
       },
       {
         "q": "A apostila usa as normas DNER e DNIT do edital?",
-        "a": "Sim. A bibliografia de SPV tem 31 normas DNER e DNIT, além do Petrucci e do Senço. Os módulos explicam cada ensaio e cada especificação com os valores conferidos no texto oficial da coletânea do IPR/DNIT: concreto asfáltico (DNIT 031/2024), pavimento rígido (DNIT 047/2004), ensaio Marshall (DNIT 447/2024), Los Angeles (DNIT 451/2024), compactação, ISC, frasco de areia, regularização do subleito e as demais. As duas normas que saíram da coletânea (DNER-ME 004/94 e 148/94) são ensinadas pelo conceito do ensaio."
+        "a": "Sim. A bibliografia de SPV tem 31 normas DNER e DNIT, além do Petrucci e do Senço. Os módulos explicam cada ensaio e cada especificação com os valores conferidos no texto oficial da coletânea do IPR/DNIT: concreto asfáltico (DNIT 031/2024), pavimento rígido (DNIT 047/2004), ensaio Marshall (DNIT 447/2024), Los Angeles (DNIT 451/2024), compactação, ISC, frasco de areia, regularização do subleito e as demais. As duas normas que saíram da coletânea (DNER-ME 004/94 e 148/94) são ensinadas pelo conceito do ensaio.",
+        "id": "duvida-5"
       },
       {
         "q": "A apostila explica a Prova Prática de Especialidade de SPV?",
-        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Pavimentação: pelo calendário (Anexo VI), a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar os ensaios de rotina do laboratório de pavimentação e as contas de campo feitas à mão."
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Pavimentação: pelo calendário (Anexo VI), a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, a relação dos convocados em 22/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar os ensaios de rotina do laboratório de pavimentação e as contas de campo feitas à mão.",
+        "id": "duvida-6"
       },
       {
         "q": "Como recebo a apostila do EAGS depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-7"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar pavimentação asfáltica para EAGS 2028 Pavimentação (SPV) em Guaratinguetá?",
+        "a": "Associe cada resultado do ensaio Marshall à propriedade medida e compare estabilidade e fluência. Depois, resolva uma questão de EAGS 2028 Pavimentação (SPV) sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de EAGS 2028 Pavimentação (SPV)?",
+        "a": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Consulte a página oficial de EEAR para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para EAGS 2028 Pavimentação (SPV)?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de pavimentação asfáltica e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de EAGS 2028 Pavimentação (SPV)?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para EEAR."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para EAGS 2028 Pavimentação (SPV)?",
+        "a": "Consulte IE/EA EAGS 2028 na página de EEAR. Confira eventuais retificações e marque no programa os itens de pavimentação asfáltica antes de escolher os exercícios."
       }
     ],
     "seoTitle": "Apostila EAGS 2028 Pavimentação (SPV) | Trilha Aprova",
@@ -25774,7 +26109,15 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Guaratinguetá",
+      "texto": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação.",
+      "nacional": true
+    },
+    "guia": "eags-2028-especialidades"
   },
   "eags-2028-enfermagem": {
     "slug": "eags-2028-enfermagem",
@@ -25874,27 +26217,63 @@
     "faqExtra": [
       {
         "q": "Quantas vagas há para Enfermagem (SEF) no EAGS 2028?",
-        "a": "O EAGS 2028 oferece 173 vagas no total. Para Enfermagem (SEF) são 20: 14 de ampla concorrência, 5 para pretos e pardos e 1 para indígenas, pela reserva da Lei nº 15.142/2025 (não há vaga para quilombolas nesta especialidade). Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Enfermagem (SEF) são 20: 14 de ampla concorrência, 5 para pretos e pardos e 1 para indígenas, pela reserva da Lei nº 15.142/2025 (não há vaga para quilombolas nesta especialidade). Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica.",
+        "id": "duvida-1"
       },
       {
         "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
-        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SEF é preciso ter Ensino Médio e Curso Técnico em Enfermagem, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SEF é preciso ter Ensino Médio e Curso Técnico em Enfermagem, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028.",
+        "id": "duvida-2"
       },
       {
         "q": "Como é calculada a nota do EAGS?",
-        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental."
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental.",
+        "id": "duvida-3"
       },
       {
         "q": "Posso usar calculadora nos cálculos de medicação?",
-        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz 142 questões de cálculo de dose, diluição, transformação de soluções e gotejamento com valores que dão para resolver à mão, e cada comentário mostra a regra de três passo a passo."
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz 142 questões de cálculo de dose, diluição, transformação de soluções e gotejamento com valores que dão para resolver à mão, e cada comentário mostra a regra de três passo a passo.",
+        "id": "duvida-4"
       },
       {
         "q": "A apostila explica a Prova Prática de Especialidade de SEF?",
-        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Enfermagem: pelo calendário, a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar as técnicas básicas do Módulo 12."
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Enfermagem: pelo calendário, a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar as técnicas básicas do Módulo 12.",
+        "id": "duvida-5"
       },
       {
         "q": "Como recebo a apostila do EAGS depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-6"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar cálculo de medicação para EAGS 2028 Enfermagem (SEF) em Guaratinguetá?",
+        "a": "Nos exercícios, identifique as unidades, converta os valores para uma mesma escala e confira a ordem de grandeza do resultado. Depois, resolva uma questão de EAGS 2028 Enfermagem (SEF) sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de EAGS 2028 Enfermagem (SEF)?",
+        "a": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Consulte a página oficial de EEAR para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para EAGS 2028 Enfermagem (SEF)?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de cálculo de medicação e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de EAGS 2028 Enfermagem (SEF)?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para EEAR."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para EAGS 2028 Enfermagem (SEF)?",
+        "a": "Consulte IE/EA EAGS 2028 na página de EEAR. Confira eventuais retificações e marque no programa os itens de cálculo de medicação antes de escolher os exercícios."
+      },
+      {
+        "id": "regional-erros",
+        "q": "Como revisar os erros de cálculo de medicação em EAGS 2028 Enfermagem (SEF)?",
+        "a": "Anote o trecho da questão que mudou a resposta. Refaça o exercício no dia seguinte e confira o raciocínio no comentário da apostila de EAGS 2028 Enfermagem (SEF)."
       }
     ],
     "seoTitle": "Apostila EAGS 2028 Enfermagem (SEF) | Trilha Aprova",
@@ -25943,7 +26322,15 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Guaratinguetá",
+      "texto": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação.",
+      "nacional": true
+    },
+    "guia": "eags-2028-especialidades"
   },
   "eags-2028-eletricidade": {
     "slug": "eags-2028-eletricidade",
@@ -26043,31 +26430,63 @@
     "faqExtra": [
       {
         "q": "Quantas vagas há para Eletricidade (SEL) no EAGS 2028?",
-        "a": "O EAGS 2028 oferece 173 vagas no total. Para Eletricidade (SEL) são 20: 14 de ampla concorrência, 5 para pretos e pardos e 1 para indígenas, pela reserva da Lei nº 15.142/2025 (não há vaga para quilombolas nesta especialidade). Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica."
+        "a": "O EAGS 2028 oferece 173 vagas no total. Para Eletricidade (SEL) são 20: 14 de ampla concorrência, 5 para pretos e pardos e 1 para indígenas, pela reserva da Lei nº 15.142/2025 (não há vaga para quilombolas nesta especialidade). Quem conclui o estágio com aproveitamento é promovido a 3º Sargento da Aeronáutica.",
+        "id": "duvida-1"
       },
       {
         "q": "Quando é a prova do EAGS 2028 e quem pode se inscrever?",
-        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SEL é preciso ter Ensino Médio e Curso Técnico em Eletroeletrônica, Eletrotécnica, Mecatrônica ou Eletromecânica, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028."
+        "a": "As inscrições vão de 15/12/2026 (10h) a 05/01/2027 (15h), horário de Brasília, pela página da EEAR, com taxa de R$ 100,00. A prova escrita é em 11/04/2027, começa às 9h40 e dura 4h20. Para SEL é preciso ter Ensino Médio e Curso Técnico em Eletroeletrônica, Eletrotécnica, Mecatrônica ou Eletromecânica, com no mínimo 1.200 horas, e não ter menos de 17 anos nem completar 25 anos até 31/12/2028.",
+        "id": "duvida-2"
       },
       {
         "q": "Como é calculada a nota do EAGS?",
-        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental."
+        "a": "A prova escrita tem Língua Portuguesa e Conhecimentos Especializados, com 4 alternativas por questão. Cada disciplina vale de 0 a 10 e é preciso tirar no mínimo 5 em cada uma. A média final é (LP + 2 × CE) ÷ 3: os Conhecimentos Especializados valem o dobro. Depois vêm inspeção de saúde, exame psicológico, teste físico, Prova Prática de Especialidade, confirmação da autodeclaração (PCCA ou PVDoc, para quem concorre às vagas reservadas) e validação documental.",
+        "id": "duvida-3"
       },
       {
         "q": "Posso usar calculadora nas contas de eletricidade?",
-        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz 444 questões de cálculo (lei de Ohm, Kirchhoff, reatâncias, potência trifásica, motores, iluminação, queda de tensão, fator de potência, curto-circuito) com valores que dão para resolver à mão, e cada comentário mostra a conta passo a passo."
+        "a": "Não. A IE proíbe calculadora na prova escrita e na Prova Prática (art. 324). Por isso a apostila traz 444 questões de cálculo (lei de Ohm, Kirchhoff, reatâncias, potência trifásica, motores, iluminação, queda de tensão, fator de potência, curto-circuito) com valores que dão para resolver à mão, e cada comentário mostra a conta passo a passo.",
+        "id": "duvida-4"
       },
       {
         "q": "A apostila cobre a NBR 5410, a NBR 14039 e a NR-10?",
-        "a": "Sim. As normas da ABNT são explicadas pelos conceitos e valores que caem na prova (esquemas de aterramento, seções mínimas, queda de tensão, DR, previsão de cargas, proteção em média tensão), sem reproduzir o texto da norma, que é protegido por direito autoral. A NR-10 vem na redação vigente da Portaria SEPRT nº 915/2019, com o texto literal dos itens mais cobrados. A nova redação aprovada pela Portaria MTE nº 737/2026 só entra em vigor em 01/06/2027, depois da prova."
+        "a": "Sim. As normas da ABNT são explicadas pelos conceitos e valores que caem na prova (esquemas de aterramento, seções mínimas, queda de tensão, DR, previsão de cargas, proteção em média tensão), sem reproduzir o texto da norma, que é protegido por direito autoral. A NR-10 vem na redação vigente da Portaria SEPRT nº 915/2019, com o texto literal dos itens mais cobrados. A nova redação aprovada pela Portaria MTE nº 737/2026 só entra em vigor em 01/06/2027, depois da prova.",
+        "id": "duvida-5"
       },
       {
         "q": "A apostila explica a Prova Prática de Especialidade de SEL?",
-        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Eletricidade: pelo calendário, a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar medições, comandos de motores e circuitos de iluminação, sempre com a sequência de desenergização da NR-10."
+        "a": "Sim, as regras da IE: a PPE é só eliminatória e exige grau 6 ou mais; cada avaliador usa a sua ficha e os resultados são consolidados; cada procedimento vale 1 (feito corretamente) ou 0. A IE não descreve as tarefas da PPE de Eletricidade: pelo calendário, a EEAR divulga as informações sobre os procedimentos pela internet em 09/09/2027, e a PPE é em 09/10/2027. Até lá, o Módulo 0 sugere treinar medições, comandos de motores e circuitos de iluminação, sempre com a sequência de desenergização da NR-10.",
+        "id": "duvida-6"
       },
       {
         "q": "Como recebo a apostila do EAGS depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-7"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar instalações elétricas para EAGS 2028 Eletricidade (SEL) em Guaratinguetá?",
+        "a": "Organize os dados de potência, tensão e corrente e identifique o critério de dimensionamento pedido. Depois, resolva uma questão de EAGS 2028 Eletricidade (SEL) sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de EAGS 2028 Eletricidade (SEL)?",
+        "a": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Consulte a página oficial de EEAR para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para EAGS 2028 Eletricidade (SEL)?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de instalações elétricas e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de EAGS 2028 Eletricidade (SEL)?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para EEAR."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para EAGS 2028 Eletricidade (SEL)?",
+        "a": "Consulte IE/EA EAGS 2028 na página de EEAR. Confira eventuais retificações e marque no programa os itens de instalações elétricas antes de escolher os exercícios."
       }
     ],
     "seoTitle": "Apostila EAGS 2028 Eletricidade (SEL) | Trilha Aprova",
@@ -26116,7 +26535,15 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Guaratinguetá",
+      "texto": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação.",
+      "nacional": true
+    },
+    "guia": "eags-2028-especialidades"
   },
   "prefeitura-contagem-assistente-administrativo-2027": {
     "slug": "prefeitura-contagem-assistente-administrativo-2027",
@@ -26239,35 +26666,52 @@
       },
       {
         "q": "Quando é a prova do concurso da Prefeitura de Contagem para Assistente Administrativo?",
-        "a": "A prova objetiva é em 24/01/2027 (domingo) e dura 3 horas. O Cartão Definitivo de Inscrição (CDI), com o local e o horário, sai em 15/01/2027 na área do candidato da IBGP. O gabarito preliminar sai no mesmo dia da prova. As inscrições foram de 19/10 a 03/12/2026 e já estão encerradas."
+        "a": "A prova objetiva é em 24/01/2027 (domingo) e dura 3 horas. O Cartão Definitivo de Inscrição (CDI), com o local e o horário, sai em 15/01/2027 na área do candidato da IBGP. O gabarito preliminar sai no mesmo dia da prova. As inscrições foram de 19/10 a 03/12/2026 e já estão encerradas.",
+        "id": "duvida-6"
       },
       {
         "q": "Quantas vagas e qual o salário de Assistente Administrativo em Contagem?",
-        "a": "São 150 vagas no cargo 301 (89 de ampla concorrência, 16 para pessoas com deficiência, 37 para pessoas negras, 5 para indígenas e 3 para quilombolas), de um total de 269 no concurso. O vencimento é de R$ 2.698,73 mais auxílio-alimentação, para 40 horas semanais. O requisito é o Ensino Médio completo."
+        "a": "São 150 vagas no cargo 301 (89 de ampla concorrência, 16 para pessoas com deficiência, 37 para pessoas negras, 5 para indígenas e 3 para quilombolas), de um total de 269 no concurso. O vencimento é de R$ 2.698,73 mais auxílio-alimentação, para 40 horas semanais. O requisito é o Ensino Médio completo.",
+        "id": "duvida-7"
       },
       {
         "q": "Como é a prova de Assistente Administrativo da IBGP em Contagem?",
-        "a": "São 45 questões de 4 alternativas que somam 100 pontos: Língua Portuguesa 10 questões de 2 pontos, Raciocínio Lógico 5 de 2 pontos, Noções de Informática 5 de 1 ponto, Conhecimentos Gerais do Município 5 de 1 ponto e Conhecimentos Específicos 20 de 3 pontos. É aprovado quem faz 60 pontos. Os Específicos valem 60 dos 100 pontos, por isso a apostila dá mais espaço a eles. Não há prova discursiva nem de títulos para o nível médio."
+        "a": "São 45 questões de 4 alternativas que somam 100 pontos: Língua Portuguesa 10 questões de 2 pontos, Raciocínio Lógico 5 de 2 pontos, Noções de Informática 5 de 1 ponto, Conhecimentos Gerais do Município 5 de 1 ponto e Conhecimentos Específicos 20 de 3 pontos. É aprovado quem faz 60 pontos. Os Específicos valem 60 dos 100 pontos, por isso a apostila dá mais espaço a eles. Não há prova discursiva nem de títulos para o nível médio.",
+        "id": "duvida-8"
       },
       {
         "q": "Onde vai ser a prova do concurso de Contagem?",
-        "a": "Pelo item 9.1.2 do edital, as provas são em Minas Gerais, preferencialmente na cidade de Contagem. Se faltar espaço, a IBGP pode alocar candidatos em cidades próximas. O endereço exato de cada candidato aparece no CDI, publicado em 15/01/2027."
+        "a": "Pelo item 9.1.2 do edital, as provas são em Minas Gerais, preferencialmente na cidade de Contagem. Se faltar espaço, a IBGP pode alocar candidatos em cidades próximas. O endereço exato de cada candidato aparece no CDI, publicado em 15/01/2027.",
+        "id": "duvida-9"
       },
       {
         "q": "O que estudar em Conhecimentos Gerais do Município de Contagem?",
-        "a": "O edital cobra a história, a geografia, a economia e os símbolos de Contagem, a Lei Orgânica do Município, o Estatuto dos Servidores (Lei nº 2.160/1990) e o Plano de Cargos, Carreiras e Vencimentos (Lei Complementar nº 105/2011). A IBGP publicou um Material de Estudo do Município em 10/09/2026, e o Módulo 5 da apostila segue esse material, com questões de 4 alternativas e as três leis no caderno de lei seca."
+        "a": "O edital cobra a história, a geografia, a economia e os símbolos de Contagem, a Lei Orgânica do Município, o Estatuto dos Servidores (Lei nº 2.160/1990) e o Plano de Cargos, Carreiras e Vencimentos (Lei Complementar nº 105/2011). A IBGP publicou um Material de Estudo do Município em 10/09/2026, e o Módulo 5 da apostila segue esse material, com questões de 4 alternativas e as três leis no caderno de lei seca.",
+        "id": "duvida-10"
       },
       {
         "q": "A apostila tem provas anteriores e gabarito da IBGP?",
-        "a": "A apostila traz questões de 4 alternativas no estilo da IBGP sobre cada item do edital, todas com gabarito comentado, e 2 simulados completos de 45 questões com os pesos da prova. O gabarito oficial do concurso de 2027 só sai em 24/01/2027, no site da IBGP."
+        "a": "A apostila traz questões de 4 alternativas no estilo da IBGP sobre cada item do edital, todas com gabarito comentado, e 2 simulados completos de 45 questões com os pesos da prova. O gabarito oficial do concurso de 2027 só sai em 24/01/2027, no site da IBGP.",
+        "id": "duvida-11"
       },
       {
         "q": "Como recebo a apostila de Contagem depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-12"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como revisar legislação municipal para Contagem Assistente Administrativo?",
+        "a": "Compare as competências dos órgãos municipais e marque os prazos mais confundidos no simulado. Depois, resolva uma questão de Contagem Assistente Administrativo sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de Contagem Assistente Administrativo?",
+        "a": "Em Contagem (MG), confira o cargo 301 do edital municipal de 2026. A prova está prevista para janeiro de 2027. Consulte a página oficial de IBGP para verificar o endereço e a sala da sua convocação."
       }
     ],
-    "seoTitle": "Apostila Prefeitura de Contagem Assistente Administrativo IBGP 2026",
-    "seoDescription": "Apostila em PDF para Assistente Administrativo da Prefeitura de Contagem-MG (IBGP 2026). Veja a amostra grátis, 1.904 questões, 2 simulados e audiobook.",
+    "seoTitle": "Apostila Contagem Assistente Administrativo 2027 | IBGP",
+    "seoDescription": "Contagem Assistente Administrativo (IBGP). Prova prevista para 24/01/2027. PDF com 1.904 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "CONTAGEM-MG • ASSISTENTE ADMINISTRATIVO • IBGP",
       "cover3d": "/assets/capa-prefeitura-contagem-assistente-administrativo-2027-completa-3d.webp",
@@ -26312,7 +26756,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "MG",
+      "estado": "Minas Gerais",
+      "cidade": "Contagem",
+      "texto": "Em Contagem (MG), confira o cargo 301 do edital municipal de 2026. A prova está prevista para janeiro de 2027."
+    },
+    "guia": "contagem-assistente-ibgp"
   },
   "seedf-professor-pedagogia-2027": {
     "slug": "seedf-professor-pedagogia-2027",
@@ -26427,35 +26878,52 @@
       },
       {
         "q": "Quantas vagas há para professor de Pedagogia no concurso da SEEDF e qual é o salário?",
-        "a": "O edital oferece 611 vagas imediatas para Professor de Educação Básica – Pedagogia (305 de ampla concorrência, 123 para pessoas com deficiência, 122 para pessoas pretas e pardas e 61 para pessoas hipossuficientes), mais 3.658 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00."
+        "a": "O edital oferece 611 vagas imediatas para Professor de Educação Básica – Pedagogia (305 de ampla concorrência, 123 para pessoas com deficiência, 122 para pessoas pretas e pardas e 61 para pessoas hipossuficientes), mais 3.658 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00.",
+        "id": "duvida-4"
       },
       {
         "q": "Quando é a prova da SEEDF 2027 para Pedagogia?",
-        "a": "A prova objetiva está prevista para 16/05/2027 e as duas provas discursivas para 01/08/2027, as duas no turno da tarde, no Distrito Federal. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 190,00."
+        "a": "A prova objetiva está prevista para 16/05/2027 e as duas provas discursivas para 01/08/2027, as duas no turno da tarde, no Distrito Federal. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 190,00.",
+        "id": "duvida-5"
       },
       {
         "q": "Como é a prova da SEEDF para professor de Pedagogia?",
-        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. Depois vêm a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um."
+        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. Depois vêm a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um.",
+        "id": "duvida-6"
       },
       {
         "q": "O que estudar para o concurso da SEEDF Pedagogia?",
-        "a": "Comece pelos Complementares: educação especial, equidade e direitos humanos somam 40 dos 120 itens. Depois estude os Específicos, com legislação educacional, práticas pedagógicas, Currículo em Movimento, teorias de aprendizagem, alfabetização, BNCC, Educação Precoce e Estratégia de Matrícula 2026. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI e as normas da carreira."
+        "a": "Comece pelos Complementares: educação especial, equidade e direitos humanos somam 40 dos 120 itens. Depois estude os Específicos, com legislação educacional, práticas pedagógicas, Currículo em Movimento, teorias de aprendizagem, alfabetização, BNCC, Educação Precoce e Estratégia de Matrícula 2026. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI e as normas da carreira.",
+        "id": "duvida-7"
       },
       {
         "q": "Quem tem complementação pedagógica pode fazer Pedagogia na SEEDF?",
-        "a": "Pelo item 2.1.32 do edital, o cargo 68 exige diploma de licenciatura em Pedagogia, com habilitação em Magistério para séries iniciais e/ou educação infantil, ou de licenciatura em Normal Superior. O edital diz que não serão aceitos diplomas ou certificados de formação ou complementação pedagógica para esse cargo."
+        "a": "Pelo item 2.1.32 do edital, o cargo 68 exige diploma de licenciatura em Pedagogia, com habilitação em Magistério para séries iniciais e/ou educação infantil, ou de licenciatura em Normal Superior. O edital diz que não serão aceitos diplomas ou certificados de formação ou complementação pedagógica para esse cargo.",
+        "id": "duvida-8"
       },
       {
         "q": "A apostila da SEEDF traz provas anteriores da Quadrix?",
-        "a": "A teoria comenta itens reais das provas da SEEDF de 2022 e de 2025, feitas pelo Instituto Quadrix. Os de 2022 seguem o gabarito definitivo e os de 2025, o gabarito preliminar. Além deles, há 1.650 itens Certo ou Errado comentados e 2 simulados de 120 itens."
+        "a": "A teoria comenta itens reais das provas da SEEDF de 2022 e de 2025, feitas pelo Instituto Quadrix. Os de 2022 seguem o gabarito definitivo e os de 2025, o gabarito preliminar. Além deles, há 1.650 itens Certo ou Errado comentados e 2 simulados de 120 itens.",
+        "id": "duvida-9"
       },
       {
         "q": "Como recebo a apostila da SEEDF depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-10"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar avaliação formativa para SEEDF Professor Pedagogia em Brasília?",
+        "a": "Descreva uma dificuldade observada em sala e proponha uma intervenção com critério de acompanhamento. Depois, resolva uma questão de SEEDF Professor Pedagogia sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de SEEDF Professor Pedagogia?",
+        "a": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação."
       }
     ],
-    "seoTitle": "Apostila SEEDF 2027 Professor de Pedagogia em PDF | Quadrix",
-    "seoDescription": "Apostila SEEDF Pedagogia (Quadrix, prova 16/05/2027): 1.650 itens Certo ou Errado, 2 simulados, LDB, PNE 2026, normas do DF, discursivas e audiobook.",
+    "seoTitle": "Apostila SEEDF Professor Pedagogia em Brasília 2027 | Quadrix",
+    "seoDescription": "SEEDF Professor Pedagogia em Brasília (Quadrix). Prova prevista para 16/05/2027. PDF com 1.650 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "SEEDF 2027 • PROFESSOR: PEDAGOGIA • QUADRIX",
       "cover3d": "/assets/capa-seedf-professor-pedagogia-2027-completa-3d.webp",
@@ -26500,7 +26968,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova."
+    },
+    "guia": "seedf-brasilia-cargos"
   },
   "seedf-analista-apoio-administrativo-2027": {
     "slug": "seedf-analista-apoio-administrativo-2027",
@@ -26616,35 +27091,52 @@
       },
       {
         "q": "Quantas vagas há para Apoio Administrativo no concurso da SEEDF e qual é o salário?",
-        "a": "O edital oferece 300 vagas imediatas para Analista em Políticas Públicas e Gestão Educacional – Apoio Administrativo, mais 900 de cadastro de reserva. O vencimento é de R$ 3.166,42, mais a gratificação GIC de R$ 2.216,49 e auxílio-alimentação de R$ 640,00, para 40 horas semanais."
+        "a": "O edital oferece 300 vagas imediatas para Analista em Políticas Públicas e Gestão Educacional – Apoio Administrativo, mais 900 de cadastro de reserva. O vencimento é de R$ 3.166,42, mais a gratificação GIC de R$ 2.216,49 e auxílio-alimentação de R$ 640,00, para 40 horas semanais.",
+        "id": "duvida-4"
       },
       {
         "q": "Qual formação a SEEDF exige para Analista de Apoio Administrativo?",
-        "a": "O cargo 73 pede ensino superior completo em qualquer área de formação."
+        "a": "O cargo 73 pede ensino superior completo em qualquer área de formação.",
+        "id": "duvida-5"
       },
       {
         "q": "Quando é a prova da SEEDF 2027 para Apoio Administrativo?",
-        "a": "As provas objetiva e de redação estão previstas para 06/06/2027, à tarde, no mesmo turno, com 4 horas no total. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 100,00."
+        "a": "As provas objetiva e de redação estão previstas para 06/06/2027, à tarde, no mesmo turno, com 4 horas no total. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 100,00.",
+        "id": "duvida-6"
       },
       {
         "q": "Como é a prova da SEEDF para Apoio Administrativo?",
-        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. A redação tem de 20 a 30 linhas, vale 40 pontos e exige pelo menos 20."
+        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. A redação tem de 20 a 30 linhas, vale 40 pontos e exige pelo menos 20.",
+        "id": "duvida-7"
       },
       {
         "q": "O que estudar para Analista de Apoio Administrativo da SEEDF?",
-        "a": "Os Específicos somam 50 itens: legislação educacional, rotinas e controles, redação oficial, atendimento, materiais e patrimônio, arquivo, orçamento, contratações e informática. Direito Administrativo e Administração Pública somam mais 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI, acesso à informação, LGPD e Código de Ética."
+        "a": "Os Específicos somam 50 itens: legislação educacional, rotinas e controles, redação oficial, atendimento, materiais e patrimônio, arquivo, orçamento, contratações e informática. Direito Administrativo e Administração Pública somam mais 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI, acesso à informação, LGPD e Código de Ética.",
+        "id": "duvida-8"
       },
       {
         "q": "A apostila traz questões no estilo da Quadrix?",
-        "a": "Sim. São 2.061 itens Certo ou Errado comentados, no formato usado pelo Instituto Quadrix na SEEDF, com 2 simulados de 120 itens na divisão 30, 40 e 50 da prova."
+        "a": "Sim. São 2.061 itens Certo ou Errado comentados, no formato usado pelo Instituto Quadrix na SEEDF, com 2 simulados de 120 itens na divisão 30, 40 e 50 da prova.",
+        "id": "duvida-9"
       },
       {
         "q": "Como recebo a apostila da SEEDF depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-10"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar gestão documental para SEEDF Analista Apoio Administrativo em Brasília?",
+        "a": "Classifique um documento pelo uso e justifique a passagem do arquivo corrente ao intermediário. Depois, resolva uma questão de SEEDF Analista Apoio Administrativo sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de SEEDF Analista Apoio Administrativo?",
+        "a": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação."
       }
     ],
-    "seoTitle": "Apostila SEEDF 2027 Analista de Apoio Administrativo em PDF | Quadrix",
-    "seoDescription": "Apostila SEEDF Apoio Administrativo (Quadrix, prova 06/06/2027): 2.061 itens Certo ou Errado, 2 simulados, Lei 14.133, normas do DF, redação e audiobook.",
+    "seoTitle": "Apostila SEEDF Analista Apoio Administrativo em Brasília 2027",
+    "seoDescription": "SEEDF Analista Apoio Administrativo em Brasília (Quadrix). Prova prevista para 06/06/2027. PDF com 2.061 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "SEEDF 2027 • APOIO ADMINISTRATIVO • QUADRIX",
       "cover3d": "/assets/capa-seedf-analista-apoio-administrativo-2027-completa-3d.webp",
@@ -26689,7 +27181,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova."
+    },
+    "guia": "seedf-brasilia-cargos"
   },
   "seedf-monitor-gestao-educacional-2027": {
     "slug": "seedf-monitor-gestao-educacional-2027",
@@ -26806,39 +27305,57 @@
       },
       {
         "q": "Quantas vagas há para Monitor em Gestão Educacional no concurso da SEEDF e qual é o salário?",
-        "a": "O edital oferece 250 vagas imediatas para Analista em Políticas Públicas e Gestão Educacional – Monitor em Gestão Educacional, mais 750 de cadastro de reserva. O vencimento é de R$ 2.374,81, mais a gratificação GIC de R$ 1.662,36 e auxílio-alimentação de R$ 640,00, para 30 horas semanais."
+        "a": "O edital oferece 250 vagas imediatas para Analista em Políticas Públicas e Gestão Educacional – Monitor em Gestão Educacional, mais 750 de cadastro de reserva. O vencimento é de R$ 2.374,81, mais a gratificação GIC de R$ 1.662,36 e auxílio-alimentação de R$ 640,00, para 30 horas semanais.",
+        "id": "duvida-4"
       },
       {
         "q": "Qual formação a SEEDF exige para Monitor em Gestão Educacional?",
-        "a": "O cargo 74 pede ensino superior completo em qualquer área de formação."
+        "a": "O cargo 74 pede ensino superior completo em qualquer área de formação.",
+        "id": "duvida-5"
       },
       {
         "q": "Quando é a prova da SEEDF 2027 para Monitor?",
-        "a": "As provas objetiva e de redação estão previstas para 06/06/2027, pela manhã, no mesmo turno, com 4 horas no total. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 80,00."
+        "a": "As provas objetiva e de redação estão previstas para 06/06/2027, pela manhã, no mesmo turno, com 4 horas no total. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 80,00.",
+        "id": "duvida-6"
       },
       {
         "q": "Dá para fazer Monitor e Apoio Administrativo no mesmo concurso da SEEDF?",
-        "a": "Sim. A prova de Monitor é de manhã e a de Apoio Administrativo, à tarde. São duas inscrições, com uma taxa para cada cargo."
+        "a": "Sim. A prova de Monitor é de manhã e a de Apoio Administrativo, à tarde. São duas inscrições, com uma taxa para cada cargo.",
+        "id": "duvida-7"
       },
       {
         "q": "Como é a prova da SEEDF para Monitor em Gestão Educacional?",
-        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. A redação tem de 20 a 30 linhas, vale 40 pontos e exige pelo menos 20."
+        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. A redação tem de 20 a 30 linhas, vale 40 pontos e exige pelo menos 20.",
+        "id": "duvida-8"
       },
       {
         "q": "O que estudar para Monitor da SEEDF?",
-        "a": "Os Específicos somam 50 itens: rotina e convivência escolar, desenvolvimento humano, cuidados de higiene, alimentação e locomoção, segurança, educação especial, acessibilidade, LDB, Constituição, ECA e Lei Henry Borel. Direito Administrativo e Administração Pública somam mais 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI, acesso à informação, LGPD e Código de Ética."
+        "a": "Os Específicos somam 50 itens: rotina e convivência escolar, desenvolvimento humano, cuidados de higiene, alimentação e locomoção, segurança, educação especial, acessibilidade, LDB, Constituição, ECA e Lei Henry Borel. Direito Administrativo e Administração Pública somam mais 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI, acesso à informação, LGPD e Código de Ética.",
+        "id": "duvida-9"
       },
       {
         "q": "A apostila traz questões no estilo da Quadrix?",
-        "a": "Sim. São 1.857 itens Certo ou Errado comentados, no formato usado pelo Instituto Quadrix na SEEDF, com 2 simulados de 120 itens na divisão 30, 40 e 50 da prova."
+        "a": "Sim. São 1.857 itens Certo ou Errado comentados, no formato usado pelo Instituto Quadrix na SEEDF, com 2 simulados de 120 itens na divisão 30, 40 e 50 da prova.",
+        "id": "duvida-10"
       },
       {
         "q": "Como recebo a apostila da SEEDF depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-11"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar inclusão escolar para SEEDF Monitor em Gestão Educacional em Brasília?",
+        "a": "Leia uma situação de recreio e identifique qual barreira dificulta a participação do aluno e que apoio cabe ao monitor. Depois, resolva uma questão de SEEDF Monitor em Gestão Educacional sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de SEEDF Monitor em Gestão Educacional?",
+        "a": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação."
       }
     ],
-    "seoTitle": "Apostila SEEDF 2027 Monitor em Gestão Educacional em PDF | Quadrix",
-    "seoDescription": "Apostila SEEDF Monitor em Gestão Educacional (Quadrix, prova 06/06/2027): 1.857 itens Certo ou Errado, 2 simulados, educação especial, ECA e audiobook.",
+    "seoTitle": "Apostila SEEDF Monitor em Gestão Educacional em Brasília 2027",
+    "seoDescription": "SEEDF Monitor em Gestão Educacional em Brasília (Quadrix). Prova prevista para 06/06/2027. PDF com 1.857 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "SEEDF 2027 • MONITOR • QUADRIX",
       "cover3d": "/assets/capa-seedf-monitor-gestao-educacional-2027-completa-3d.webp",
@@ -26883,7 +27400,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova."
+    },
+    "guia": "seedf-brasilia-cargos"
   },
   "seedf-professor-matematica-2027": {
     "slug": "seedf-professor-matematica-2027",
@@ -26999,35 +27523,52 @@
       },
       {
         "q": "Quantas vagas há para professor de Matemática no concurso da SEEDF e qual é o salário?",
-        "a": "O edital oferece 283 vagas imediatas para Professor de Educação Básica – Matemática (141 de ampla concorrência, 57 para pessoas com deficiência, 57 para pessoas pretas e pardas e 28 para pessoas hipossuficientes), mais 400 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00."
+        "a": "O edital oferece 283 vagas imediatas para Professor de Educação Básica – Matemática (141 de ampla concorrência, 57 para pessoas com deficiência, 57 para pessoas pretas e pardas e 28 para pessoas hipossuficientes), mais 400 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00.",
+        "id": "duvida-4"
       },
       {
         "q": "Quando é a prova da SEEDF 2027 para Matemática?",
-        "a": "A prova objetiva está prevista para 16/05/2027 e as duas provas discursivas para 01/08/2027, pela manhã, no Distrito Federal. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 190,00."
+        "a": "A prova objetiva está prevista para 16/05/2027 e as duas provas discursivas para 01/08/2027, pela manhã, no Distrito Federal. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 190,00.",
+        "id": "duvida-5"
       },
       {
         "q": "Como é a prova da SEEDF para professor de Matemática?",
-        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. Depois vêm a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um."
+        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. Depois vêm a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um.",
+        "id": "duvida-6"
       },
       {
         "q": "O que estudar para o concurso da SEEDF Matemática?",
-        "a": "Os Específicos somam 50 itens: Matemática (funções, matrizes, trigonometria, geometria, estatística, probabilidade e finanças), ensino de Matemática, BNCC, Currículo em Movimento e legislação educacional. Nos Complementares, educação especial, equidade e direitos humanos somam 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI e as normas da carreira."
+        "a": "Os Específicos somam 50 itens: Matemática (funções, matrizes, trigonometria, geometria, estatística, probabilidade e finanças), ensino de Matemática, BNCC, Currículo em Movimento e legislação educacional. Nos Complementares, educação especial, equidade e direitos humanos somam 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI e as normas da carreira.",
+        "id": "duvida-7"
       },
       {
         "q": "Quem pode fazer a prova de Matemática da SEEDF?",
-        "a": "Pelo item 2.1.27 do edital, vale a licenciatura em Matemática e também licenciaturas em Física, Ciências, Ciências Naturais ou Química com habilitação em Matemática. O edital aceita ainda bacharelado em Matemática com formação pedagógica e, com as condições que ele descreve, bacharelado em Engenharia. Confira o item completo antes de se inscrever."
+        "a": "Pelo item 2.1.27 do edital, vale a licenciatura em Matemática e também licenciaturas em Física, Ciências, Ciências Naturais ou Química com habilitação em Matemática. O edital aceita ainda bacharelado em Matemática com formação pedagógica e, com as condições que ele descreve, bacharelado em Engenharia. Confira o item completo antes de se inscrever.",
+        "id": "duvida-8"
       },
       {
         "q": "A apostila da SEEDF traz provas anteriores da Quadrix?",
-        "a": "A teoria comenta itens reais das provas de Matemática da SEEDF de 2022 e de 2025, feitas pelo Instituto Quadrix. Os de 2022 seguem o gabarito definitivo e os de 2025, o gabarito preliminar. Além deles, há 2.331 itens Certo ou Errado comentados, contando os 2 simulados de 120 itens."
+        "a": "A teoria comenta itens reais das provas de Matemática da SEEDF de 2022 e de 2025, feitas pelo Instituto Quadrix. Os de 2022 seguem o gabarito definitivo e os de 2025, o gabarito preliminar. Além deles, há 2.331 itens Certo ou Errado comentados, contando os 2 simulados de 120 itens.",
+        "id": "duvida-9"
       },
       {
         "q": "Como recebo a apostila da SEEDF depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-10"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar funções e gráficos para SEEDF Professor Matemática em Brasília?",
+        "a": "Trace o gráfico a partir da expressão e explique como ajudar um aluno que confunde a raiz com o valor inicial. Depois, resolva uma questão de SEEDF Professor Matemática sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de SEEDF Professor Matemática?",
+        "a": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação."
       }
     ],
-    "seoTitle": "Apostila SEEDF 2027 Professor de Matemática em PDF | Quadrix",
-    "seoDescription": "Apostila SEEDF Matemática (Quadrix, prova 16/05/2027): 2.331 itens Certo ou Errado, 2 simulados, funções, geometria, probabilidade, BNCC e audiobook.",
+    "seoTitle": "Apostila SEEDF Professor Matemática em Brasília 2027 | Quadrix",
+    "seoDescription": "SEEDF Professor Matemática em Brasília (Quadrix). Prova prevista para 16/05/2027. PDF com 2.331 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "SEEDF 2027 • PROFESSOR: MATEMÁTICA • QUADRIX",
       "cover3d": "/assets/capa-seedf-professor-matematica-2027-completa-3d.webp",
@@ -27072,7 +27613,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova."
+    },
+    "guia": "seedf-brasilia-cargos"
   },
   "seedf-professor-lingua-portuguesa-2027": {
     "slug": "seedf-professor-lingua-portuguesa-2027",
@@ -27188,35 +27736,52 @@
       },
       {
         "q": "Quantas vagas há para professor de Língua Portuguesa no concurso da SEEDF e qual é o salário?",
-        "a": "O edital oferece 208 vagas imediatas para Professor de Educação Básica – Língua Portuguesa (103 de ampla concorrência, 42 para pessoas com deficiência, 42 para pessoas pretas e pardas e 21 para pessoas hipossuficientes), mais 295 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00."
+        "a": "O edital oferece 208 vagas imediatas para Professor de Educação Básica – Língua Portuguesa (103 de ampla concorrência, 42 para pessoas com deficiência, 42 para pessoas pretas e pardas e 21 para pessoas hipossuficientes), mais 295 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00.",
+        "id": "duvida-4"
       },
       {
         "q": "Quando é a prova da SEEDF 2027 para Língua Portuguesa?",
-        "a": "A prova objetiva está prevista para 16/05/2027 e as duas provas discursivas para 01/08/2027, pela manhã, no Distrito Federal. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 190,00."
+        "a": "A prova objetiva está prevista para 16/05/2027 e as duas provas discursivas para 01/08/2027, pela manhã, no Distrito Federal. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 190,00.",
+        "id": "duvida-5"
       },
       {
         "q": "Como é a prova da SEEDF para professor de Língua Portuguesa?",
-        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. Depois vêm a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um."
+        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. Depois vêm a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um.",
+        "id": "duvida-6"
       },
       {
         "q": "O que estudar para o concurso da SEEDF Língua Portuguesa?",
-        "a": "Os Específicos somam 50 itens: Língua Portuguesa (morfologia, sintaxe, semântica, variação, leitura e produção de textos), literatura, ensino de Língua Portuguesa, BNCC, Currículo em Movimento e legislação educacional. Nos Complementares, educação especial, equidade e direitos humanos somam 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI e as normas da carreira."
+        "a": "Os Específicos somam 50 itens: Língua Portuguesa (morfologia, sintaxe, semântica, variação, leitura e produção de textos), literatura, ensino de Língua Portuguesa, BNCC, Currículo em Movimento e legislação educacional. Nos Complementares, educação especial, equidade e direitos humanos somam 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI e as normas da carreira.",
+        "id": "duvida-7"
       },
       {
         "q": "Quem pode fazer a prova de Língua Portuguesa da SEEDF?",
-        "a": "Pelo item 2.1.26 do edital, vale a licenciatura em Letras com habilitação em Língua Portuguesa, ou o bacharelado em Língua Portuguesa com formação pedagógica para graduados não licenciados. A formação pedagógica pode ser suprida por diploma de outra licenciatura. Confira o item completo antes de se inscrever."
+        "a": "Pelo item 2.1.26 do edital, vale a licenciatura em Letras com habilitação em Língua Portuguesa, ou o bacharelado em Língua Portuguesa com formação pedagógica para graduados não licenciados. A formação pedagógica pode ser suprida por diploma de outra licenciatura. Confira o item completo antes de se inscrever.",
+        "id": "duvida-8"
       },
       {
         "q": "A apostila da SEEDF traz provas anteriores da Quadrix?",
-        "a": "A teoria comenta itens reais da prova de Língua Portuguesa da SEEDF de 2022, feita pelo Instituto Quadrix, com o gabarito definitivo. Além deles, há 1.968 itens Certo ou Errado comentados, contando os 2 simulados de 120 itens."
+        "a": "A teoria comenta itens reais da prova de Língua Portuguesa da SEEDF de 2022, feita pelo Instituto Quadrix, com o gabarito definitivo. Além deles, há 1.968 itens Certo ou Errado comentados, contando os 2 simulados de 120 itens.",
+        "id": "duvida-9"
       },
       {
         "q": "Como recebo a apostila da SEEDF depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-10"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar coesão textual para SEEDF Professor Língua Portuguesa em Brasília?",
+        "a": "Substitua um conectivo e mostre se a nova frase mantém a relação de causa, oposição ou conclusão. Depois, resolva uma questão de SEEDF Professor Língua Portuguesa sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de SEEDF Professor Língua Portuguesa?",
+        "a": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação."
       }
     ],
-    "seoTitle": "Apostila SEEDF 2027 Professor de Língua Portuguesa em PDF | Quadrix",
-    "seoDescription": "Apostila SEEDF Língua Portuguesa (Quadrix, prova 16/05/2027): 1.968 itens Certo ou Errado, 2 simulados, literatura, BNCC, estudo de caso e audiobook.",
+    "seoTitle": "Apostila SEEDF Professor Língua Portuguesa em Brasília 2027 | Quadrix",
+    "seoDescription": "SEEDF Professor Língua Portuguesa em Brasília (Quadrix). Prova prevista para 16/05/2027. PDF com 1.968 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "SEEDF 2027 • PROFESSOR: LÍNGUA PORTUGUESA • QUADRIX",
       "cover3d": "/assets/capa-seedf-professor-lingua-portuguesa-2027-completa-3d.webp",
@@ -27261,7 +27826,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova."
+    },
+    "guia": "seedf-brasilia-cargos"
   },
   "coren-sp-contador-2027": {
     "slug": "coren-sp-contador-2027",
@@ -27388,10 +27960,40 @@
         "id": "retencao-2027",
         "q": "A apostila já traz a mudança nas retenções na fonte em 2027?",
         "a": "Sim. O módulo de tributação mostra a regra válida até 31/12/2026 (IR, CSLL, Cofins e PIS/Pasep) e a que vale a partir de 1º/01/2027, quando a retenção federal do art. 64 da Lei 9.430/1996 fica só com IR e CSLL. Traz tabela com os percentuais e exemplos resolvidos."
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar contabilidade pública para Coren-SP Contador em São Paulo?",
+        "a": "Registre um fato, identifique as contas movimentadas e confira o impacto no balanço. Depois, resolva uma questão de Coren-SP Contador sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de Coren-SP Contador?",
+        "a": "Para o Coren-SP em São Paulo, confira o requisito de formação de cada cargo antes de escolher entre Contador e Auditor. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para Coren-SP Contador?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de contabilidade pública e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de Coren-SP Contador?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para Quadrix."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para Coren-SP Contador?",
+        "a": "Consulte Edital nº 01/2026 na página de Quadrix. Confira eventuais retificações e marque no programa os itens de contabilidade pública antes de escolher os exercícios."
+      },
+      {
+        "id": "regional-erros",
+        "q": "Como revisar os erros de contabilidade pública em Coren-SP Contador?",
+        "a": "Anote o trecho da questão que mudou a resposta. Refaça o exercício no dia seguinte e confira o raciocínio no comentário da apostila de Coren-SP Contador."
       }
     ],
-    "seoTitle": "Apostila Coren-SP 2027 Contador em PDF | Instituto Quadrix",
-    "seoDescription": "Apostila Coren-SP Contador (Quadrix, prova 07/03/2027): 2.377 itens Certo ou Errado, contabilidade pública, Lei 4.320, retenções e audiobook.",
+    "seoTitle": "Apostila Coren-SP Contador em São Paulo 2027 | Quadrix",
+    "seoDescription": "Coren-SP Contador em São Paulo (Quadrix). Prova prevista para 07/03/2027. PDF com 2.377 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "COREN-SP 2027 • CONTADOR • QUADRIX",
       "cover3d": "/assets/capa-coren-sp-contador-2027-completa-3d.webp",
@@ -27436,7 +28038,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "São Paulo",
+      "texto": "Para o Coren-SP em São Paulo, confira o requisito de formação de cada cargo antes de escolher entre Contador e Auditor."
+    },
+    "guia": "coren-sp-contador-auditor"
   },
   "coren-sp-auditor-2027": {
     "slug": "coren-sp-auditor-2027",
@@ -27563,10 +28172,40 @@
         "id": "formacao",
         "q": "Quem não é formado em Contabilidade pode fazer a prova de Auditor?",
         "a": "Sim. O edital aceita também graduação em Administração ou em Economia. A apostila explica a parte contábil desde o começo, com exemplos e contas resolvidas."
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar auditoria interna para Coren-SP Auditor em São Paulo?",
+        "a": "Para cada achado, registre o critério, a evidência disponível e o procedimento que falta executar. Depois, resolva uma questão de Coren-SP Auditor sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de Coren-SP Auditor?",
+        "a": "Para o Coren-SP em São Paulo, confira o requisito de formação de cada cargo antes de escolher entre Contador e Auditor. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para Coren-SP Auditor?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de auditoria interna e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de Coren-SP Auditor?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para Quadrix."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para Coren-SP Auditor?",
+        "a": "Consulte Edital nº 01/2026 na página de Quadrix. Confira eventuais retificações e marque no programa os itens de auditoria interna antes de escolher os exercícios."
+      },
+      {
+        "id": "regional-erros",
+        "q": "Como revisar os erros de auditoria interna em Coren-SP Auditor?",
+        "a": "Anote o trecho da questão que mudou a resposta. Refaça o exercício no dia seguinte e confira o raciocínio no comentário da apostila de Coren-SP Auditor."
       }
     ],
-    "seoTitle": "Apostila Coren-SP 2027 Auditor em PDF | Instituto Quadrix",
-    "seoDescription": "Apostila Coren-SP Auditor (Quadrix, prova 07/03/2027): 2.422 itens Certo ou Errado, auditoria interna, Lei 8.443, Lei 14.133 e audiobook.",
+    "seoTitle": "Apostila Coren-SP Auditor em São Paulo 2027 | Quadrix",
+    "seoDescription": "Coren-SP Auditor em São Paulo (Quadrix). Prova prevista para 07/03/2027. PDF com 2.422 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "COREN-SP 2027 • AUDITOR • QUADRIX",
       "cover3d": "/assets/capa-coren-sp-auditor-2027-completa-3d.webp",
@@ -27611,7 +28250,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "São Paulo",
+      "texto": "Para o Coren-SP em São Paulo, confira o requisito de formação de cada cargo antes de escolher entre Contador e Auditor."
+    },
+    "guia": "coren-sp-contador-auditor"
   },
   "seedf-professor-educacao-fisica-2027": {
     "slug": "seedf-professor-educacao-fisica-2027",
@@ -27727,35 +28373,52 @@
       },
       {
         "q": "Quantas vagas há para professor de Educação Física no concurso da SEEDF e qual é o salário?",
-        "a": "O edital oferece 198 vagas imediatas para Professor de Educação Básica – Educação Física (98 de ampla concorrência, 40 para pessoas com deficiência, 40 para pessoas pretas e pardas e 20 para pessoas hipossuficientes), mais 399 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00."
+        "a": "O edital oferece 198 vagas imediatas para Professor de Educação Básica – Educação Física (98 de ampla concorrência, 40 para pessoas com deficiência, 40 para pessoas pretas e pardas e 20 para pessoas hipossuficientes), mais 399 de cadastro de reserva. O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais gratificações conforme a lotação e vale-alimentação de R$ 640,00.",
+        "id": "duvida-4"
       },
       {
         "q": "Quando é a prova da SEEDF 2027 para Educação Física?",
-        "a": "A prova objetiva está prevista para 16/05/2027 e as duas provas discursivas para 01/08/2027, pela manhã, no Distrito Federal. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 190,00."
+        "a": "A prova objetiva está prevista para 16/05/2027 e as duas provas discursivas para 01/08/2027, pela manhã, no Distrito Federal. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 190,00.",
+        "id": "duvida-5"
       },
       {
         "q": "Como é a prova da SEEDF para professor de Educação Física?",
-        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. Depois vêm a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um."
+        "a": "São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. Depois vêm a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um.",
+        "id": "duvida-6"
       },
       {
         "q": "O que estudar para o concurso da SEEDF Educação Física?",
-        "a": "Os Específicos somam 50 itens: Educação Física (cultura corporal, práticas corporais, avaliação, aprendizagem motora e saúde), Currículo em Movimento, BNCC, Educação Precoce, Estratégia de Matrícula 2026 e legislação educacional. Nos Complementares, educação especial, equidade e direitos humanos somam 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI e as normas da carreira."
+        "a": "Os Específicos somam 50 itens: Educação Física (cultura corporal, práticas corporais, avaliação, aprendizagem motora e saúde), Currículo em Movimento, BNCC, Educação Precoce, Estratégia de Matrícula 2026 e legislação educacional. Nos Complementares, educação especial, equidade e direitos humanos somam 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI e as normas da carreira.",
+        "id": "duvida-7"
       },
       {
         "q": "Quem pode fazer a prova de Educação Física da SEEDF?",
-        "a": "Pelo item 2.1.9 do edital, vale a licenciatura em Educação Física, ou o bacharelado em Educação Física com formação pedagógica para graduados não licenciados. Confira o item completo antes de se inscrever."
+        "a": "Pelo item 2.1.9 do edital, vale a licenciatura em Educação Física, ou o bacharelado em Educação Física com formação pedagógica para graduados não licenciados. Confira o item completo antes de se inscrever.",
+        "id": "duvida-8"
       },
       {
         "q": "A apostila da SEEDF traz provas anteriores da Quadrix?",
-        "a": "A teoria comenta itens reais da prova de Educação Física da SEEDF de 2022, feita pelo Instituto Quadrix, com o gabarito definitivo. Além deles, há 2.616 itens Certo ou Errado comentados, contando os 2 simulados de 120 itens."
+        "a": "A teoria comenta itens reais da prova de Educação Física da SEEDF de 2022, feita pelo Instituto Quadrix, com o gabarito definitivo. Além deles, há 2.616 itens Certo ou Errado comentados, contando os 2 simulados de 120 itens.",
+        "id": "duvida-9"
       },
       {
         "q": "Como recebo a apostila da SEEDF depois de pagar?",
-        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser."
+        "a": "O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.",
+        "id": "duvida-10"
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar cultura corporal para SEEDF Professor Educação Física em Brasília?",
+        "a": "Planeje uma atividade que permita diferentes formas de participação e defina como observar a aprendizagem. Depois, resolva uma questão de SEEDF Professor Educação Física sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de SEEDF Professor Educação Física?",
+        "a": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação."
       }
     ],
-    "seoTitle": "Apostila SEEDF 2027 Professor de Educação Física em PDF | Quadrix",
-    "seoDescription": "Apostila SEEDF Educação Física (Quadrix, prova 16/05/2027): 2.616 itens Certo ou Errado, 2 simulados, cultura corporal, BNCC, currículo do DF e audiobook.",
+    "seoTitle": "Apostila SEEDF Professor Educação Física em Brasília 2027 | Quadrix",
+    "seoDescription": "SEEDF Professor Educação Física em Brasília (Quadrix). Prova prevista para 16/05/2027. PDF com 2.616 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "SEEDF 2027 • PROFESSOR: EDUCAÇÃO FÍSICA • QUADRIX",
       "cover3d": "/assets/capa-seedf-professor-educacao-fisica-2027-completa-3d.webp",
@@ -27800,7 +28463,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova."
+    },
+    "guia": "seedf-brasilia-cargos"
   },
   "osasco-inspetor-de-alunos-2027": {
     "slug": "osasco-inspetor-de-alunos-2027",
@@ -27932,10 +28602,35 @@
         "id": "regimento",
         "q": "A apostila traz o Regimento Comum das escolas de Osasco?",
         "a": "Ela explica os pontos do Regimento Comum (Decreto Municipal nº 10.941/2014) que envolvem o trabalho do inspetor e indica o endereço oficial do texto integral, o mesmo citado no edital. O decreto completo não está reproduzido no PDF."
+      },
+      {
+        "id": "regional-local",
+        "q": "Como revisar regimento escolar para Osasco Inspetor de Alunos?",
+        "a": "Simule um conflito no intervalo e confira a quem comunicar a ocorrência e como registrá-la. Depois, resolva uma questão de Osasco Inspetor de Alunos sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de Osasco Inspetor de Alunos?",
+        "a": "O concurso municipal de Osasco (SP) inclui Inspetor de Alunos e Técnico em Farmácia. Veja o turno de cada cargo na convocação da VUNESP. Consulte a página oficial de VUNESP para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para Osasco Inspetor de Alunos?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de regimento escolar e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de Osasco Inspetor de Alunos?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para VUNESP."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para Osasco Inspetor de Alunos?",
+        "a": "Consulte Edital nº 03/2026 na página de VUNESP. Confira eventuais retificações e marque no programa os itens de regimento escolar antes de escolher os exercícios."
       }
     ],
-    "seoTitle": "Apostila Osasco 2027 Inspetor de Alunos VUNESP em PDF",
-    "seoDescription": "Apostila Prefeitura de Osasco Inspetor de Alunos (VUNESP, prova 07/03/2027): 1.557 questões, 2 simulados de 40, lei seca e audiobook. R$ 28,90.",
+    "seoTitle": "Apostila Osasco Inspetor de Alunos 2027 | VUNESP",
+    "seoDescription": "Osasco Inspetor de Alunos (VUNESP). Prova prevista para 07/03/2027. PDF com 1.557 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "OSASCO 2027 • INSPETOR DE ALUNOS • VUNESP",
       "cover3d": "/assets/capa-osasco-inspetor-de-alunos-2027-completa-3d.webp",
@@ -27980,7 +28675,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Osasco",
+      "texto": "O concurso municipal de Osasco (SP) inclui Inspetor de Alunos e Técnico em Farmácia. Veja o turno de cada cargo na convocação da VUNESP."
+    },
+    "guia": "osasco-vunesp-03-2026"
   },
   "marinha-aprendiz-marinheiro-2027": {
     "slug": "marinha-aprendiz-marinheiro-2027",
@@ -28117,6 +28819,26 @@
         "id": "taf",
         "q": "Quais são os testes físicos do concurso de Aprendiz-Marinheiro?",
         "a": "Homens: nadar 50 metros em até 1 minuto e 30 segundos e correr 2.400 metros em até 14 minutos e 30 segundos. Mulheres: nadar 50 metros em até 2 minutos e 20 segundos e correr 2.400 metros em até 16 minutos. O edital também prevê inspeção de saúde, avaliação psicológica e verificações de dados e de documentos."
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar Matemática para Marinha Aprendiz-Marinheiro 2027 em Fortaleza?",
+        "a": "Resolva uma questão de proporcionalidade por duas estratégias e confira as unidades antes de marcar a alternativa. Depois, resolva uma questão de Marinha Aprendiz-Marinheiro 2027 sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de Marinha Aprendiz-Marinheiro 2027?",
+        "a": "A seleção é nacional. Há escolas em Fortaleza (CE), Olinda (PE), Vila Velha (ES) e Florianópolis (SC). Confira separadamente a cidade da prova e a escola de formação. Consulte a página oficial de Marinha para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para Marinha Aprendiz-Marinheiro 2027?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de Matemática e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de Marinha Aprendiz-Marinheiro 2027?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para Marinha."
       }
     ],
     "seoTitle": "Apostila Marinha Aprendiz-Marinheiro 2027 em PDF",
@@ -28165,7 +28887,15 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "CE",
+      "estado": "Ceará",
+      "cidade": "Fortaleza",
+      "texto": "A seleção é nacional. Há escolas em Fortaleza (CE), Olinda (PE), Vila Velha (ES) e Florianópolis (SC). Confira separadamente a cidade da prova e a escola de formação.",
+      "nacional": true
+    },
+    "guia": "marinha-aprendiz-escolas"
   },
   "osasco-tecnico-em-farmacia-2027": {
     "slug": "osasco-tecnico-em-farmacia-2027",
@@ -28297,10 +29027,35 @@
         "id": "lei-atualizada",
         "q": "A Portaria 344 da apostila está atualizada?",
         "a": "Sim. As listas foram conferidas em dezembro de 2026 no texto vigente da Anvisa (Atualização nº 102, RDC nº 1.052/2026), e a apostila explica as regras do receituário eletrônico da RDC nº 1.000/2025."
+      },
+      {
+        "id": "regional-local",
+        "q": "Como revisar cálculos farmacêuticos para Osasco Técnico em Farmácia?",
+        "a": "Nas questões, identifique a concentração inicial e a final e indique em qual unidade o examinador pede a resposta. Depois, resolva uma questão de Osasco Técnico em Farmácia sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de Osasco Técnico em Farmácia?",
+        "a": "O concurso municipal de Osasco (SP) inclui Inspetor de Alunos e Técnico em Farmácia. Veja o turno de cada cargo na convocação da VUNESP. Consulte a página oficial de VUNESP para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para Osasco Técnico em Farmácia?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de cálculos farmacêuticos e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de Osasco Técnico em Farmácia?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para VUNESP."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para Osasco Técnico em Farmácia?",
+        "a": "Consulte Edital nº 03/2026 na página de VUNESP. Confira eventuais retificações e marque no programa os itens de cálculos farmacêuticos antes de escolher os exercícios."
       }
     ],
-    "seoTitle": "Apostila Osasco 2027 Técnico em Farmácia VUNESP em PDF",
-    "seoDescription": "Apostila Prefeitura de Osasco Técnico em Farmácia (VUNESP, prova 07/03/2027): 1.697 questões, 2 simulados, lei seca e audiobook. R$ 28,90.",
+    "seoTitle": "Apostila Osasco Técnico em Farmácia 2027 | VUNESP",
+    "seoDescription": "Osasco Técnico em Farmácia (VUNESP). Prova prevista para 07/03/2027. PDF com 1.697 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "OSASCO 2027 • TÉCNICO EM FARMÁCIA • VUNESP",
       "cover3d": "/assets/capa-osasco-tecnico-em-farmacia-2027-completa-3d.webp",
@@ -28345,7 +29100,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "Osasco",
+      "texto": "O concurso municipal de Osasco (SP) inclui Inspetor de Alunos e Técnico em Farmácia. Veja o turno de cada cargo na convocação da VUNESP."
+    },
+    "guia": "osasco-vunesp-03-2026"
   },
   "ses-df-farmaceutico-2027": {
     "slug": "ses-df-farmaceutico-2027",
@@ -28477,10 +29239,35 @@
         "id": "laboratorio",
         "q": "A apostila serve para Farmacêutico Bioquímico – Laboratório?",
         "a": "Não. O programa específico de Laboratório (cargo 13) é outro. Esta apostila segue o programa de Farmácia (cargo 12)."
+      },
+      {
+        "id": "regional-local",
+        "q": "Como estudar assistência farmacêutica para SES-DF Farmacêutico em Brasília?",
+        "a": "Organize as etapas de seleção, programação e aquisição e identifique em qual delas ocorre o problema do enunciado. Depois, resolva uma questão de SES-DF Farmacêutico sem consultar o comentário."
+      },
+      {
+        "id": "regional-cidade",
+        "q": "Como confirmar o local de prova de SES-DF Farmacêutico?",
+        "a": "Em Brasília, a seleção da Saúde do Distrito Federal distingue Farmacêutico Bioquímico na área de Farmácia da especialidade de Laboratório. Consulte a página oficial de Cebraspe para verificar o endereço e a sala da sua convocação."
+      },
+      {
+        "id": "regional-revisao",
+        "q": "Como combinar PDF e áudio para SES-DF Farmacêutico?",
+        "a": "Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de assistência farmacêutica e volte ao comentário de cada erro antes de avançar."
+      },
+      {
+        "id": "regional-amostra",
+        "q": "Onde consultar uma amostra em PDF de SES-DF Farmacêutico?",
+        "a": "Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para Cebraspe."
+      },
+      {
+        "id": "regional-edital",
+        "q": "Qual documento orienta a preparação para SES-DF Farmacêutico?",
+        "a": "Consulte Edital nº 1/2026 na página de Cebraspe. Confira eventuais retificações e marque no programa os itens de assistência farmacêutica antes de escolher os exercícios."
       }
     ],
-    "seoTitle": "Apostila SES-DF 2027 Farmacêutico (Cebraspe) em PDF",
-    "seoDescription": "Apostila SES-DF Farmacêutico (Cebraspe, prova 02/05/2027): 1.739 itens comentados, 2 simulados, discursiva, lei seca e audiobook. R$ 40,90.",
+    "seoTitle": "Apostila SES-DF Farmacêutico em Brasília 2027 | Cebraspe",
+    "seoDescription": "SES-DF Farmacêutico em Brasília (Cebraspe). Prova prevista para 02/05/2027. PDF com 1.739 questões comentadas e audiobook. Veja a amostra.",
     "storefront": {
       "badge": "SES-DF 2027 • FARMACÊUTICO • CEBRASPE",
       "cover3d": "/assets/capa-ses-df-farmaceutico-2027-completa-3d.webp",
@@ -28525,7 +29312,14 @@
       "upsell": [],
       "crossSell": [],
       "downsell": []
-    }
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "Em Brasília, a seleção da Saúde do Distrito Federal distingue Farmacêutico Bioquímico na área de Farmácia da especialidade de Laboratório."
+    },
+    "guia": "ses-df-farmacia-brasilia"
   },
   "pc-to-oficial-investigador-2027": {
     "slug": "pc-to-oficial-investigador-2027",
