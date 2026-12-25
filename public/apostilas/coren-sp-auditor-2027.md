@@ -51,6 +51,9 @@
 - **Inscrições:** 26/11/2026 a 11/01/2027
 - **Data da prova:** 07/03/2027
 
+## Região do concurso
+Para o Coren-SP em São Paulo, confira o requisito de formação de cada cargo antes de escolher entre Contador e Auditor. Guia completo: [Coren-SP — guia de estudo em São Paulo](https://www.concursotrilhaaprova.online/coren-sp-contador-auditor).
+
 ## Adequação ao concurso
 O material é voltado a Candidatos ao cargo de Auditor do Conselho Regional de Enfermagem de São Paulo, nível superior. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 404: Auditor. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -92,3 +95,33 @@ Graduação em Administração, Ciências Contábeis ou Economia e 6 meses de ex
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-auditor-2027#formacao)
 
 Sim. O edital aceita também graduação em Administração ou em Economia. A apostila explica a parte contábil desde o começo, com exemplos e contas resolvidas.
+
+### Como estudar auditoria interna para Coren-SP Auditor em São Paulo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-auditor-2027#regional-local)
+
+Para cada achado, registre o critério, a evidência disponível e o procedimento que falta executar. Depois, resolva uma questão de Coren-SP Auditor sem consultar o comentário.
+
+### Como confirmar o local de prova de Coren-SP Auditor?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-auditor-2027#regional-cidade)
+
+Para o Coren-SP em São Paulo, confira o requisito de formação de cada cargo antes de escolher entre Contador e Auditor. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação.
+
+### Como combinar PDF e áudio para Coren-SP Auditor?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-auditor-2027#regional-revisao)
+
+Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de auditoria interna e volte ao comentário de cada erro antes de avançar.
+
+### Onde consultar uma amostra em PDF de Coren-SP Auditor?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-auditor-2027#regional-amostra)
+
+Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para Quadrix.
+
+### Qual documento orienta a preparação para Coren-SP Auditor?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-auditor-2027#regional-edital)
+
+Consulte Edital nº 01/2026 na página de Quadrix. Confira eventuais retificações e marque no programa os itens de auditoria interna antes de escolher os exercícios.
+
+### Como revisar os erros de auditoria interna em Coren-SP Auditor?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-auditor-2027#regional-erros)
+
+Anote o trecho da questão que mudou a resposta. Refaça o exercício no dia seguinte e confira o raciocínio no comentário da apostila de Coren-SP Auditor.

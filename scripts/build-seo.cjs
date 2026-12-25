@@ -750,7 +750,7 @@ function fichaHtml(p, titulo, reserva = []) {
 function regiaoDoProduto(p) {
   const brasil = { '@type': 'Country', name: 'Brasil' };
   const r = p.regiao;
-  if (!r) return brasil;
+  if (!r || r.nacional) return brasil;
   return [{ '@type': 'City', name: r.cidade, containedInPlace: { '@type': 'State', name: r.estado, containedInPlace: brasil } }, { '@type': 'State', name: r.estado }, brasil];
 }
 function guiaDoProduto(p) {
@@ -946,7 +946,7 @@ for (const p of products) {
       (hasAudioSample ? `<div class="combo-sample-audio"><span>Ouça 1 minuto e meio do audiobook</span><audio controls preload="none" src="${sampleBase}.mp3?v=${ASSET_VERSION}"></audio></div>` : '') +
       '</div></section>' : '') +
     pratica +
-    (guiaDoProduto(p) ? `<section class="combo-section"><h2>Guia do concurso em ${esc(p.regiao ? p.regiao.cidade + ' (' + p.regiao.uf + ')' : 'detalhes')}</h2><p>${esc(guiaDoProduto(p).description)}</p><p><a href="${guiaDoProduto(p).path}">${esc(guiaDoProduto(p).title)}</a>${p.regiao ? ` · <a href="/concursos/${p.regiao.uf.toLowerCase()}">Concursos em ${esc(p.regiao.estado)}</a>` : ''}</p></section>` : '') +
+    (guiaDoProduto(p) ? `<section class="combo-section"><h2>${p.regiao?.nacional ? 'Guia da seleção nacional' : 'Guia do concurso em ' + esc(p.regiao ? p.regiao.cidade + ' (' + p.regiao.uf + ')' : 'detalhes')}</h2><p>${esc(p.regiao?.texto || guiaDoProduto(p).description)}</p><p><a href="${guiaDoProduto(p).path}">${esc(guiaDoProduto(p).title)}</a>${p.regiao && !p.regiao.nacional ? ` · <a href="/concursos/${p.regiao.uf.toLowerCase()}">Concursos em ${esc(p.regiao.estado)}</a>` : ''}</p></section>` : '') +
     `<section class="combo-section"><h2>Conteúdo da apostila</h2><ul class="combo-list">${p.proofPoints.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` +
     `<p class="combo-desc">${esc(p.description)}</p></section>` +
     topicLinks +
@@ -1011,7 +1011,7 @@ for (const p of products) {
     ...p.assets.chapters.map((c, i) => `${i + 1}. **${c.title}**${c.subtitle ? ` — ${c.subtitle}` : ''}`),
     '',
     ...fichaMd(p, 'Ficha do concurso'),
-    ...(p.regiao ? ['## Região do concurso', `Concurso do estado de ${p.regiao.estado}, com prova em ${p.regiao.cidade} (${p.regiao.uf}). A apostila é digital e o acesso é imediato em qualquer cidade.` + (guiaDoProduto(p) ? ` Guia completo: [${guiaDoProduto(p).title}](${ORIGIN}${guiaDoProduto(p).path}).` : ''), ''] : []),
+    ...(p.regiao ? ['## Região do concurso', (p.regiao.texto || guiaDoProduto(p)?.description || p.regiao.estado) + (guiaDoProduto(p) ? ` Guia completo: [${guiaDoProduto(p).title}](${ORIGIN}${guiaDoProduto(p).path}).` : ''), ''] : []),
     '## Adequação ao concurso',
     `${fit} Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.`,
     '',

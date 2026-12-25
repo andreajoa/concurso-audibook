@@ -77,6 +77,41 @@
     {
       "consulta": "prova aprendiz marinheiro 2026",
       "fonte": "autocomplete"
+    },
+    {
+      "consulta": "prova aprendiz de marinheiro 2027",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "escola de aprendizes marinheiros",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "escola de aprendizes marinheiros de pernambuco",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "escola de aprendizes marinheiros do ceará",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "escola de aprendizes marinheiros de santa catarina",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "escola de aprendizes marinheiros salario",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "escola de aprendizes marinheiros inscrições",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
     }
   ],
   "lacunas": [
@@ -95,5 +130,22 @@
       "resposta": "Matemática, depois Língua Portuguesa, Ciências, Inglês e, por fim, a idade.",
       "fonte": "Edital do CPAEAM/2027"
     }
+  ],
+  "revisaoRegional": "2026-12-25",
+  "fonteRegional": "https://www.marinha.mil.br/sspm/",
+  "criterioRegional": "Perguntas editoriais da página baseadas no edital e no material. Sem estimativa de volume.",
+  "intencoesEditoriais": [
+    "Quanto custa a apostila de Aprendiz-Marinheiro 2027?",
+    "Quantas vagas há para Aprendiz-Marinheiro em 2027?",
+    "Quando abrem as inscrições para Aprendiz-Marinheiro 2027 e quanto custa?",
+    "Quando é a prova de Aprendiz-Marinheiro 2027?",
+    "Como é a prova de Aprendiz-Marinheiro?",
+    "Qual é a idade para ser Aprendiz-Marinheiro em 2027?",
+    "Quanto ganha um Aprendiz-Marinheiro?",
+    "Quais são os testes físicos do concurso de Aprendiz-Marinheiro?",
+    "Como estudar Matemática para Marinha Aprendiz-Marinheiro 2027 em Fortaleza?",
+    "Como confirmar o local de prova de Marinha Aprendiz-Marinheiro 2027?",
+    "Como combinar PDF e áudio para Marinha Aprendiz-Marinheiro 2027?",
+    "Onde consultar uma amostra em PDF de Marinha Aprendiz-Marinheiro 2027?"
   ]
 }

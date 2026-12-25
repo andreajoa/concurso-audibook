@@ -51,6 +51,9 @@
 - **Inscrições:** 26/11/2026 a 11/01/2027
 - **Data da prova:** 07/03/2027
 
+## Região do concurso
+Para o Coren-SP em São Paulo, confira o requisito de formação de cada cargo antes de escolher entre Contador e Auditor. Guia completo: [Coren-SP — guia de estudo em São Paulo](https://www.concursotrilhaaprova.online/coren-sp-contador-auditor).
+
 ## Adequação ao concurso
 O material é voltado a Candidatos ao cargo de Contador do Conselho Regional de Enfermagem de São Paulo, nível superior. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 405: Contador. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -92,3 +95,33 @@ Graduação em Ciências Contábeis, registro ativo no CRC e 6 meses de experiê
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-contador-2027#retencao-2027)
 
 Sim. O módulo de tributação mostra a regra válida até 31/12/2026 (IR, CSLL, Cofins e PIS/Pasep) e a que vale a partir de 1º/01/2027, quando a retenção federal do art. 64 da Lei 9.430/1996 fica só com IR e CSLL. Traz tabela com os percentuais e exemplos resolvidos.
+
+### Como estudar contabilidade pública para Coren-SP Contador em São Paulo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-contador-2027#regional-local)
+
+Registre um fato, identifique as contas movimentadas e confira o impacto no balanço. Depois, resolva uma questão de Coren-SP Contador sem consultar o comentário.
+
+### Como confirmar o local de prova de Coren-SP Contador?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-contador-2027#regional-cidade)
+
+Para o Coren-SP em São Paulo, confira o requisito de formação de cada cargo antes de escolher entre Contador e Auditor. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação.
+
+### Como combinar PDF e áudio para Coren-SP Contador?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-contador-2027#regional-revisao)
+
+Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de contabilidade pública e volte ao comentário de cada erro antes de avançar.
+
+### Onde consultar uma amostra em PDF de Coren-SP Contador?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-contador-2027#regional-amostra)
+
+Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para Quadrix.
+
+### Qual documento orienta a preparação para Coren-SP Contador?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-contador-2027#regional-edital)
+
+Consulte Edital nº 01/2026 na página de Quadrix. Confira eventuais retificações e marque no programa os itens de contabilidade pública antes de escolher os exercícios.
+
+### Como revisar os erros de contabilidade pública em Coren-SP Contador?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/coren-sp-contador-2027#regional-erros)
+
+Anote o trecho da questão que mudou a resposta. Refaça o exercício no dia seguinte e confira o raciocínio no comentário da apostila de Coren-SP Contador.

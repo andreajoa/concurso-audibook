@@ -51,6 +51,9 @@
 - **Inscrições:** 25/01/2027 a 24/02/2027
 - **Data da prova:** 25/04/2027
 
+## Região do concurso
+A seleção é nacional. Há escolas em Fortaleza (CE), Olinda (PE), Vila Velha (ES) e Florianópolis (SC). Confira separadamente a cidade da prova e a escola de formação. Guia completo: [Aprendiz-Marinheiro — escolas e prova nacional](https://www.concursotrilhaaprova.online/marinha-aprendiz-escolas).
+
 ## Adequação ao concurso
 O material é voltado a Jovens de 18 a 21 anos, homens e mulheres, com ensino médio, que vão prestar o concurso de Aprendiz-Marinheiro da Marinha do Brasil. A seleção dos assuntos segue o conteúdo programático do edital de Marinha do Brasil — Concurso Público de Admissão às Escolas de Aprendizes-Marinheiros (CPAEAM/2027). Os exercícios consideram o perfil da banca Marinha do Brasil. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -102,3 +105,23 @@ Segundo o edital, R$ 1.424,26 por mês como Aprendiz-Marinheiro e R$ 1.526,92 co
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/marinha-aprendiz-marinheiro-2027#taf)
 
 Homens: nadar 50 metros em até 1 minuto e 30 segundos e correr 2.400 metros em até 14 minutos e 30 segundos. Mulheres: nadar 50 metros em até 2 minutos e 20 segundos e correr 2.400 metros em até 16 minutos. O edital também prevê inspeção de saúde, avaliação psicológica e verificações de dados e de documentos.
+
+### Como estudar Matemática para Marinha Aprendiz-Marinheiro 2027 em Fortaleza?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/marinha-aprendiz-marinheiro-2027#regional-local)
+
+Resolva uma questão de proporcionalidade por duas estratégias e confira as unidades antes de marcar a alternativa. Depois, resolva uma questão de Marinha Aprendiz-Marinheiro 2027 sem consultar o comentário.
+
+### Como confirmar o local de prova de Marinha Aprendiz-Marinheiro 2027?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/marinha-aprendiz-marinheiro-2027#regional-cidade)
+
+A seleção é nacional. Há escolas em Fortaleza (CE), Olinda (PE), Vila Velha (ES) e Florianópolis (SC). Confira separadamente a cidade da prova e a escola de formação. Consulte a página oficial de Marinha para verificar o endereço e a sala da sua convocação.
+
+### Como combinar PDF e áudio para Marinha Aprendiz-Marinheiro 2027?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/marinha-aprendiz-marinheiro-2027#regional-revisao)
+
+Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de Matemática e volte ao comentário de cada erro antes de avançar.
+
+### Onde consultar uma amostra em PDF de Marinha Aprendiz-Marinheiro 2027?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/marinha-aprendiz-marinheiro-2027#regional-amostra)
+
+Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para Marinha.

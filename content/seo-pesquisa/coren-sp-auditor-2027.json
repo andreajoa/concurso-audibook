@@ -39,6 +39,41 @@
     {
       "consulta": "apostila auditoria governamental pdf",
       "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso coren sp",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso coren sp 2027",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso coren sp quadrix",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso coren sp inscrição",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "concurso coren sp edital",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "coren sp quadrix",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
+    },
+    {
+      "consulta": "edital coren sp quadrix",
+      "fonte": "Google Autocomplete BR 25/12/2026",
+      "escopo": "concurso"
     }
   ],
   "lacunas": [
@@ -57,5 +92,22 @@
       "resposta": "O PAINT é o plano anual com as auditorias que serão feitas. O RAINT é o relatório anual que mostra o que foi executado, os resultados e os fatos que afetaram o plano.",
       "fonte": "Instrução Normativa SFC/CGU nº 5/2021"
     }
+  ],
+  "revisaoRegional": "2026-12-25",
+  "fonteRegional": "https://www.quadrix.org.br/informacoes/3075/",
+  "criterioRegional": "Perguntas editoriais da página baseadas no edital e no material. Sem estimativa de volume.",
+  "intencoesEditoriais": [
+    "Quantas vagas há para Auditor no Coren-SP e qual é o salário?",
+    "Quando é a prova do Coren-SP para Auditor e qual é a banca?",
+    "Como é a prova de Auditor do Coren-SP?",
+    "O que cai nos Conhecimentos Específicos de Auditor do Coren-SP?",
+    "Qual é o requisito para Auditor do Coren-SP?",
+    "Quem não é formado em Contabilidade pode fazer a prova de Auditor?",
+    "Como estudar auditoria interna para Coren-SP Auditor em São Paulo?",
+    "Como confirmar o local de prova de Coren-SP Auditor?",
+    "Como combinar PDF e áudio para Coren-SP Auditor?",
+    "Onde consultar uma amostra em PDF de Coren-SP Auditor?",
+    "Qual documento orienta a preparação para Coren-SP Auditor?",
+    "Como revisar os erros de auditoria interna em Coren-SP Auditor?"
   ]
 }

@@ -51,6 +51,9 @@
 - **Inscrições:** 09/12/2026 a 18/01/2027
 - **Data da prova:** 07/03/2027
 
+## Região do concurso
+O concurso municipal de Osasco (SP) inclui Inspetor de Alunos e Técnico em Farmácia. Veja o turno de cada cargo na convocação da VUNESP. Guia completo: [Prefeitura de Osasco — guia de estudo em Osasco](https://www.concursotrilhaaprova.online/osasco-vunesp-03-2026).
+
 ## Adequação ao concurso
 O material é voltado a Candidatos a Inspetor de Alunos da Prefeitura de Osasco (SP): 50 vagas de nível médio nas escolas municipais. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura do Município de Osasco (SP) — Concurso Público nº 03/2026 (Fundação VUNESP): Inspetor de Alunos. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -97,3 +100,28 @@ Ensino médio completo.
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-inspetor-de-alunos-2027#regimento)
 
 Ela explica os pontos do Regimento Comum (Decreto Municipal nº 10.941/2014) que envolvem o trabalho do inspetor e indica o endereço oficial do texto integral, o mesmo citado no edital. O decreto completo não está reproduzido no PDF.
+
+### Como revisar regimento escolar para Osasco Inspetor de Alunos?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-inspetor-de-alunos-2027#regional-local)
+
+Simule um conflito no intervalo e confira a quem comunicar a ocorrência e como registrá-la. Depois, resolva uma questão de Osasco Inspetor de Alunos sem consultar o comentário.
+
+### Como confirmar o local de prova de Osasco Inspetor de Alunos?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-inspetor-de-alunos-2027#regional-cidade)
+
+O concurso municipal de Osasco (SP) inclui Inspetor de Alunos e Técnico em Farmácia. Veja o turno de cada cargo na convocação da VUNESP. Consulte a página oficial de VUNESP para verificar o endereço e a sala da sua convocação.
+
+### Como combinar PDF e áudio para Osasco Inspetor de Alunos?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-inspetor-de-alunos-2027#regional-revisao)
+
+Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de regimento escolar e volte ao comentário de cada erro antes de avançar.
+
+### Onde consultar uma amostra em PDF de Osasco Inspetor de Alunos?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-inspetor-de-alunos-2027#regional-amostra)
+
+Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para VUNESP.
+
+### Qual documento orienta a preparação para Osasco Inspetor de Alunos?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-inspetor-de-alunos-2027#regional-edital)
+
+Consulte Edital nº 03/2026 na página de VUNESP. Confira eventuais retificações e marque no programa os itens de regimento escolar antes de escolher os exercícios.

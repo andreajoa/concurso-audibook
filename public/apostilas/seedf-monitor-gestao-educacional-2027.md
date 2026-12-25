@@ -53,6 +53,9 @@
 - **Inscrições:** 26/01 a 08/03/2027
 - **Data da prova:** 06/06/2027
 
+## Região do concurso
+A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Guia completo: [SEEDF — guia de estudo em Brasília](https://www.concursotrilhaaprova.online/seedf-brasilia-cargos).
+
 ## Adequação ao concurso
 O material é voltado a Candidatos com ensino superior completo em qualquer área que vão fazer a prova de Analista em Políticas Públicas e Gestão Educacional – Monitor em Gestão Educacional (cargo 74) da Secretaria de Educação do DF. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 74: Analista em Políticas Públicas e Gestão Educacional – Monitor em Gestão Educacional. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -81,25 +84,51 @@ O capítulo 7 do audiobook de Monitor em Gestão Educacional da SEEDF trata da r
 Comece pelo capítulo 8 do audiobook de Monitor da SEEDF, sobre educação especial, acessibilidade e ECA. No PDF, compare os tópicos sobre TEA, deficiências e altas habilidades. Escolha uma situação de sala de aula e identifique a barreira à participação do estudante antes de conferir o comentário da questão.
 
 ### Quantas vagas há para Monitor em Gestão Educacional no concurso da SEEDF e qual é o salário?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-monitor-gestao-educacional-2027#duvida-4)
+
 O edital oferece 250 vagas imediatas para Analista em Políticas Públicas e Gestão Educacional – Monitor em Gestão Educacional, mais 750 de cadastro de reserva. O vencimento é de R$ 2.374,81, mais a gratificação GIC de R$ 1.662,36 e auxílio-alimentação de R$ 640,00, para 30 horas semanais.
 
 ### Qual formação a SEEDF exige para Monitor em Gestão Educacional?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-monitor-gestao-educacional-2027#duvida-5)
+
 O cargo 74 pede ensino superior completo em qualquer área de formação.
 
 ### Quando é a prova da SEEDF 2027 para Monitor?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-monitor-gestao-educacional-2027#duvida-6)
+
 As provas objetiva e de redação estão previstas para 06/06/2027, pela manhã, no mesmo turno, com 4 horas no total. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 80,00.
 
 ### Dá para fazer Monitor e Apoio Administrativo no mesmo concurso da SEEDF?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-monitor-gestao-educacional-2027#duvida-7)
+
 Sim. A prova de Monitor é de manhã e a de Apoio Administrativo, à tarde. São duas inscrições, com uma taxa para cada cargo.
 
 ### Como é a prova da SEEDF para Monitor em Gestão Educacional?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-monitor-gestao-educacional-2027#duvida-8)
+
 São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. A redação tem de 20 a 30 linhas, vale 40 pontos e exige pelo menos 20.
 
 ### O que estudar para Monitor da SEEDF?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-monitor-gestao-educacional-2027#duvida-9)
+
 Os Específicos somam 50 itens: rotina e convivência escolar, desenvolvimento humano, cuidados de higiene, alimentação e locomoção, segurança, educação especial, acessibilidade, LDB, Constituição, ECA e Lei Henry Borel. Direito Administrativo e Administração Pública somam mais 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI, acesso à informação, LGPD e Código de Ética.
 
 ### A apostila traz questões no estilo da Quadrix?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-monitor-gestao-educacional-2027#duvida-10)
+
 Sim. São 1.857 itens Certo ou Errado comentados, no formato usado pelo Instituto Quadrix na SEEDF, com 2 simulados de 120 itens na divisão 30, 40 e 50 da prova.
 
 ### Como recebo a apostila da SEEDF depois de pagar?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-monitor-gestao-educacional-2027#duvida-11)
+
 O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.
+
+### Como estudar inclusão escolar para SEEDF Monitor em Gestão Educacional em Brasília?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-monitor-gestao-educacional-2027#regional-local)
+
+Leia uma situação de recreio e identifique qual barreira dificulta a participação do aluno e que apoio cabe ao monitor. Depois, resolva uma questão de SEEDF Monitor em Gestão Educacional sem consultar o comentário.
+
+### Como confirmar o local de prova de SEEDF Monitor em Gestão Educacional?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-monitor-gestao-educacional-2027#regional-cidade)
+
+A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação.

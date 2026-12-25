@@ -493,7 +493,7 @@ if (!keyFile) {
   let conferidas = 0;
   for (const arq of fs.readdirSync(path.join(root, 'content/seo-pesquisa')).filter((f) => f.endsWith('.json'))) {
     const q = JSON.parse(read('content/seo-pesquisa/' + arq)); const p = cat[q.slug];
-    if (!p || String(q.data || '') < '2026-12-24') continue;
+    if (!p || !p.active || (String(q.data || '') < '2026-12-24' && !q.revisaoRegional && !p.regiao)) continue;
     conferidas++;
     const falta = [];
     const fq = Array.isArray(p.faqExtra) ? p.faqExtra : [];
@@ -505,12 +505,26 @@ if (!keyFile) {
       if (fq.filter((f) => (f.q + ' ' + f.a).includes(p.regiao.cidade)).length < 2) falta.push('2 perguntas com a cidade');
       if (!fq.some((f) => f.q.includes(p.regiao.estado) || f.q.includes(p.regiao.cidade))) falta.push('pergunta com a região no enunciado');
       const html = read('public/apostilas/' + q.slug + '.html');
-      if (!html.includes('"State"') || !html.includes(p.regiao.estado)) falta.push('região no JSON-LD');
+      if (p.regiao.nacional ? !html.includes('Guia da seleção nacional') : (!html.includes('"State"') || !html.includes(p.regiao.estado))) falta.push('região no JSON-LD');
       if (!read('public/apostilas/' + q.slug + '.md').includes('## Região do concurso')) falta.push('região no espelho Markdown');
     }
     if (!guiasSlugs.has(p.guia)) falta.push('guia do concurso');
     if (!concursosTxt.some((c) => (c.produtos || []).includes(q.slug))) falta.push('ficha em concursos.json');
     if (falta.length) fail(`apostila ${q.slug} sem: ${falta.join('; ')}`);
+  }
+  // A revisão continua obrigatória mesmo se o arquivo de pesquisa for removido.
+  for (const slug of JSON.parse(read('content/revisao-regional-2026-12.json'))) {
+    const p = cat[slug];
+    if (!p) fail('Produto regional ausente: ' + slug);
+    if (!p?.active) continue;
+    const pesquisa = 'content/seo-pesquisa/' + slug + '.json';
+    if (!exists(pesquisa)) fail('Pesquisa regional ausente: ' + slug);
+    const q = JSON.parse(read(pesquisa));
+    if (q.slug !== slug || !p.regiao || !p.guia) fail('Revisão regional incompleta: ' + slug);
+    const pagina = read('public/apostilas/' + slug + '.html');
+    const guia = read('public/' + p.guia + '.html');
+    if (!pagina.includes('href="/' + p.guia + '"') || !guia.includes('href="/apostilas/' + slug + '"')) fail('Links entre guia e apostila: ' + slug);
+    if (p.regiao?.texto && !pagina.includes(p.regiao.texto)) fail('Texto regional ausente: ' + slug);
   }
   ok(`${conferidas} apostila(s) com cauda longa, região, guia e perguntas próprias`);
 }

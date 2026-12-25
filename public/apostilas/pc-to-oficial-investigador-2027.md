@@ -52,7 +52,7 @@
 - **Data da prova:** 25/04/2027
 
 ## Região do concurso
-Concurso do estado de Tocantins, com prova em Palmas (TO). A apostila é digital e o acesso é imediato em qualquer cidade. Guia completo: [Concurso da Polícia Civil do Tocantins 2027: vagas, salário, provas e fases](https://www.concursotrilhaaprova.online/concurso-policia-civil-tocantins-2027).
+Guia do concurso da PC-TO (Cebraspe): 323 vagas de Oficial Investigador, R$ 7.917,97, provas em Araguaína, Gurupi e Palmas, teste físico e isenção. Guia completo: [Concurso da Polícia Civil do Tocantins 2027: vagas, salário, provas e fases](https://www.concursotrilhaaprova.online/concurso-policia-civil-tocantins-2027).
 
 ## Adequação ao concurso
 O material é voltado a Candidatos às 323 vagas de Oficial Investigador da Polícia Civil do Tocantins (nível superior em qualquer área). A seleção dos assuntos segue o conteúdo programático do edital de Polícia Civil do Estado do Tocantins (PC-TO) — Edital nº 1, de 17/12/2026 (Cebraspe): Oficial Investigador de Polícia Civil. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.

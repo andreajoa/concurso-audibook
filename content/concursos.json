@@ -1358,5 +1358,167 @@
   ],
   "resumo": "Concurso da Polícia Militar do Estado de São Paulo para 2.000 vagas de Aluno-Soldado PM, nível médio, organizado pela Fundação VUNESP, com taxa de R$ 110,00. As inscrições abriram em 09/11/2026 no site da VUNESP e foram prorrogadas até 07/01/2027, às 23h59, com pagamento da taxa até 08/01/2027, pelo Comunicado nº DP-34/321/26 (Diário Oficial do Estado de 27/11/2026), que também passou a permitir a participação de pessoas com deficiência. O edital previa os exames de conhecimentos para 28/02/2027; a data ainda não foi confirmada.",
   "capturedAt": "2026-12-18"
+ },
+ {
+  "id": "df-confef-brasilia-0",
+  "orgao": "CONFEF",
+  "municipio": "Brasília",
+  "uf": "DF",
+  "banca": "Quadrix",
+  "edital": "Edital nº 1/2026",
+  "status": "inscricoes_abertas",
+  "inscricaoInicio": "2026-12-02",
+  "inscricaoFim": "2027-01-11",
+  "dataProva": "2027-03-07",
+  "dataProvaConfirmada": false,
+  "sourceUrl": "https://www.quadrix.org.br/informacoes/3077/",
+  "editalUrl": "https://www.quadrix.org.br/informacoes/3077/",
+  "cargos": [
+   "CONFEF Assistente Administrativo"
+  ],
+  "produtos": [
+   "confef-assistente-administrativo-2027"
+  ],
+  "resumo": "O Assistente Administrativo tem lotação em Brasília. Separe as vagas imediatas do cadastro de reserva ao consultar a classificação. Compare o regimento do conselho com a Lei 9.696. Anote qual órgão decide, quem executa e onde cabe recurso. Depois, faça um bloco de itens de certo ou errado.",
+  "capturedAt": "2026-12-25"
+ },
+ {
+  "id": "sp-eags-2028-especialidades-1",
+  "orgao": "EAGS 2028",
+  "municipio": "Guaratinguetá",
+  "uf": "SP",
+  "banca": "EEAR",
+  "edital": "IE/EA EAGS 2028",
+  "status": "inscricoes_abertas",
+  "inscricaoInicio": "2026-12-15",
+  "inscricaoFim": "2027-01-05",
+  "dataProva": "2027-04-11",
+  "dataProvaConfirmada": true,
+  "sourceUrl": "https://ingresso.eear.fab.mil.br",
+  "editalUrl": "https://ingresso.eear.fab.mil.br",
+  "cargos": [
+   "EAGS 2028 Administração (SAD)",
+   "EAGS 2028 Informática (SIN)",
+   "EAGS 2028 Eletrônica (BET)",
+   "EAGS 2028 Obras (SOB)",
+   "EAGS 2028 Topografia (STP)",
+   "EAGS 2028 Música (SMU)",
+   "EAGS 2028 Pavimentação (SPV)",
+   "EAGS 2028 Enfermagem (SEF)",
+   "EAGS 2028 Eletricidade (SEL)"
+  ],
+  "produtos": [
+   "eags-2028-administracao",
+   "eags-2028-informatica",
+   "eags-2028-eletronica",
+   "eags-2028-obras",
+   "eags-2028-topografia",
+   "eags-2028-musica",
+   "eags-2028-pavimentacao",
+   "eags-2028-enfermagem",
+   "eags-2028-eletricidade"
+  ],
+  "resumo": "A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Primeiro confira qual diploma técnico a Aeronáutica aceita para a sua sigla. Reserve blocos separados para Português e Conhecimentos Especializados e calcule a média conforme as instruções da EEAR.",
+  "capturedAt": "2026-12-25"
+ },
+ {
+  "id": "mg-contagem-assistente-ibgp-10",
+  "orgao": "Prefeitura de Contagem",
+  "municipio": "Contagem",
+  "uf": "MG",
+  "banca": "IBGP",
+  "edital": "Edital nº 01/2026",
+  "status": "prova_marcada",
+  "inscricaoInicio": "2026-10-19",
+  "inscricaoFim": "2026-12-03",
+  "dataProva": "2027-01-24",
+  "dataProvaConfirmada": true,
+  "sourceUrl": "https://portalnovo.ibgpconcursos.com.br/concurso.jsp?cod=739",
+  "editalUrl": "https://portalnovo.ibgpconcursos.com.br/concurso.jsp?cod=739",
+  "cargos": [
+   "Contagem — Assistente Administrativo"
+  ],
+  "produtos": [
+   "prefeitura-contagem-assistente-administrativo-2027"
+  ],
+  "resumo": "Em Contagem (MG), confira o cargo 301 do edital municipal de 2026. A prova está prevista para janeiro de 2027. Use o Anexo IV para montar uma lista de matérias. Ao refazer o simulado, aplique o peso de cada disciplina do cargo 301 e separe as questões de legislação municipal.",
+  "capturedAt": "2026-12-25"
+ },
+ {
+  "id": "df-seedf-brasilia-cargos-11",
+  "orgao": "SEEDF",
+  "municipio": "Brasília",
+  "uf": "DF",
+  "banca": "Quadrix",
+  "edital": "Edital nº 50/2026",
+  "status": "previsto",
+  "inscricaoInicio": "2027-01-26",
+  "inscricaoFim": "2027-03-08",
+  "dataProva": "2027-05-16",
+  "dataProvaConfirmada": false,
+  "sourceUrl": "https://quadrix.org.br/informacoes/3081/",
+  "editalUrl": "https://quadrix.org.br/informacoes/3081/",
+  "cargos": [
+   "SEEDF Professor: Pedagogia",
+   "SEEDF Professor: Matemática",
+   "SEEDF Professor: Língua Portuguesa",
+   "SEEDF Professor: Educação Física"
+  ],
+  "produtos": [
+   "seedf-professor-pedagogia-2027",
+   "seedf-professor-matematica-2027",
+   "seedf-professor-lingua-portuguesa-2027",
+   "seedf-professor-educacao-fisica-2027"
+  ],
+  "resumo": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Para professor, estude o componente curricular da sua área e pratique o estudo de caso. Para apoio administrativo, concentre a revisão nas rotinas do órgão. Para monitor, trabalhe situações de inclusão e segurança escolar.",
+  "capturedAt": "2026-12-25"
+ },
+ {
+  "id": "df-seedf-brasilia-cargos-12",
+  "orgao": "SEEDF",
+  "municipio": "Brasília",
+  "uf": "DF",
+  "banca": "Quadrix",
+  "edital": "Edital nº 50/2026",
+  "status": "previsto",
+  "inscricaoInicio": "2027-01-26",
+  "inscricaoFim": "2027-03-08",
+  "dataProva": "2027-06-06",
+  "dataProvaConfirmada": false,
+  "sourceUrl": "https://quadrix.org.br/informacoes/3081/",
+  "editalUrl": "https://quadrix.org.br/informacoes/3081/",
+  "cargos": [
+   "SEEDF Analista: Apoio Administrativo",
+   "SEEDF Monitor em Gestão Educacional"
+  ],
+  "produtos": [
+   "seedf-analista-apoio-administrativo-2027",
+   "seedf-monitor-gestao-educacional-2027"
+  ],
+  "resumo": "A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Para professor, estude o componente curricular da sua área e pratique o estudo de caso. Para apoio administrativo, concentre a revisão nas rotinas do órgão. Para monitor, trabalhe situações de inclusão e segurança escolar.",
+  "capturedAt": "2026-12-25"
+ },
+ {
+  "id": "ce-marinha-aprendiz-escolas-20",
+  "orgao": "Aprendiz-Marinheiro",
+  "municipio": "Fortaleza",
+  "uf": "CE",
+  "banca": "Marinha",
+  "edital": "CPAEAM/2027",
+  "status": "previsto",
+  "inscricaoInicio": "2027-01-25",
+  "inscricaoFim": "2027-02-24",
+  "dataProva": "2027-04-25",
+  "dataProvaConfirmada": true,
+  "sourceUrl": "https://www.marinha.mil.br/sspm/",
+  "editalUrl": "https://www.marinha.mil.br/sspm/",
+  "cargos": [
+   "Marinha — Aprendiz-Marinheiro 2027"
+  ],
+  "produtos": [
+   "marinha-aprendiz-marinheiro-2027"
+  ],
+  "resumo": "A seleção é nacional. Há escolas em Fortaleza (CE), Olinda (PE), Vila Velha (ES) e Florianópolis (SC). Confira separadamente a cidade da prova e a escola de formação. Consulte as opções de escola e as regras de classificação no edital da Marinha. Treine a prova objetiva com tempo marcado e use os erros para escolher os temas da revisão seguinte.",
+  "capturedAt": "2026-12-25"
  }
 ]
