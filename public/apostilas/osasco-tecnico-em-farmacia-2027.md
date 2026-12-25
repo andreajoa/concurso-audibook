@@ -51,6 +51,9 @@
 - **Inscrições:** 09/12/2026 a 18/01/2027
 - **Data da prova:** 07/03/2027
 
+## Região do concurso
+O concurso municipal de Osasco (SP) inclui Inspetor de Alunos e Técnico em Farmácia. Veja o turno de cada cargo na convocação da VUNESP. Guia completo: [Prefeitura de Osasco — guia de estudo em Osasco](https://www.concursotrilhaaprova.online/osasco-vunesp-03-2026).
+
 ## Adequação ao concurso
 O material é voltado a Candidatos a Técnico em Farmácia da Prefeitura de Osasco (SP): 32 vagas de nível médio com curso técnico em Farmácia. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura do Município de Osasco (SP) — Concurso Público nº 03/2026 (Fundação VUNESP): Técnico em Farmácia. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -97,3 +100,28 @@ Ensino médio completo e curso técnico em Farmácia, com as demais exigências 
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-tecnico-em-farmacia-2027#lei-atualizada)
 
 Sim. As listas foram conferidas em dezembro de 2026 no texto vigente da Anvisa (Atualização nº 102, RDC nº 1.052/2026), e a apostila explica as regras do receituário eletrônico da RDC nº 1.000/2025.
+
+### Como revisar cálculos farmacêuticos para Osasco Técnico em Farmácia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-tecnico-em-farmacia-2027#regional-local)
+
+Nas questões, identifique a concentração inicial e a final e indique em qual unidade o examinador pede a resposta. Depois, resolva uma questão de Osasco Técnico em Farmácia sem consultar o comentário.
+
+### Como confirmar o local de prova de Osasco Técnico em Farmácia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-tecnico-em-farmacia-2027#regional-cidade)
+
+O concurso municipal de Osasco (SP) inclui Inspetor de Alunos e Técnico em Farmácia. Veja o turno de cada cargo na convocação da VUNESP. Consulte a página oficial de VUNESP para verificar o endereço e a sala da sua convocação.
+
+### Como combinar PDF e áudio para Osasco Técnico em Farmácia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-tecnico-em-farmacia-2027#regional-revisao)
+
+Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de cálculos farmacêuticos e volte ao comentário de cada erro antes de avançar.
+
+### Onde consultar uma amostra em PDF de Osasco Técnico em Farmácia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-tecnico-em-farmacia-2027#regional-amostra)
+
+Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para VUNESP.
+
+### Qual documento orienta a preparação para Osasco Técnico em Farmácia?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-tecnico-em-farmacia-2027#regional-edital)
+
+Consulte Edital nº 03/2026 na página de VUNESP. Confira eventuais retificações e marque no programa os itens de cálculos farmacêuticos antes de escolher os exercícios.

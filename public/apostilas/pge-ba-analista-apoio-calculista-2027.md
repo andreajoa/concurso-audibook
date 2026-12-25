@@ -52,7 +52,7 @@
 - **Data da prova:** 25/04/2027
 
 ## Região do concurso
-Concurso do estado de Bahia, com prova em Salvador (BA). A apostila é digital e o acesso é imediato em qualquer cidade. Guia completo: [Concurso PGE-BA 2027: cargos, salários, datas e o que estudar](https://www.concursotrilhaaprova.online/concurso-pge-ba-2027).
+Guia do concurso da PGE da Bahia (FCC): cargos de analista e assistente, salários, taxa, isenção, prova em Salvador, nota mínima e leis da Bahia para estudar. Guia completo: [Concurso PGE-BA 2027: cargos, salários, datas e o que estudar](https://www.concursotrilhaaprova.online/concurso-pge-ba-2027).
 
 ## Adequação ao concurso
 O material é voltado a Graduados em Ciências Contábeis, Economia, Administração, Engenharia ou Matemática que disputam as 26 vagas de Analista de Procuradoria, área de Apoio Calculista, da PGE-BA. A seleção dos assuntos segue o conteúdo programático do edital de Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Analista de Procuradoria, Apoio Calculista. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.

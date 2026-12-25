@@ -52,6 +52,9 @@
 - **Inscrições:** 26/01 a 08/03/2027
 - **Data da prova:** 06/06/2027
 
+## Região do concurso
+A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Guia completo: [SEEDF — guia de estudo em Brasília](https://www.concursotrilhaaprova.online/seedf-brasilia-cargos).
+
 ## Adequação ao concurso
 O material é voltado a Candidatos com ensino superior completo em qualquer área que vão fazer a prova de Analista em Políticas Públicas e Gestão Educacional – Apoio Administrativo (cargo 73) da Secretaria de Educação do DF. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação do Distrito Federal (SEEDF) — Concurso Público, Edital nº 50/2026 (Instituto Quadrix), cargo 73: Analista em Políticas Públicas e Gestão Educacional – Apoio Administrativo. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -80,22 +83,46 @@ O capítulo 7 do audiobook de Apoio Administrativo da SEEDF reúne redação ofi
 Na apostila de Apoio Administrativo da SEEDF, o módulo de contratações aborda a Lei nº 14.133/2021 e o Decreto distrital nº 44.330/2023. Revise o capítulo 8 do audiobook e faça duas colunas no caderno. Para cada item comentado, anote qual norma foi usada e qual expressão decidiu o gabarito.
 
 ### Quantas vagas há para Apoio Administrativo no concurso da SEEDF e qual é o salário?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#duvida-4)
+
 O edital oferece 300 vagas imediatas para Analista em Políticas Públicas e Gestão Educacional – Apoio Administrativo, mais 900 de cadastro de reserva. O vencimento é de R$ 3.166,42, mais a gratificação GIC de R$ 2.216,49 e auxílio-alimentação de R$ 640,00, para 40 horas semanais.
 
 ### Qual formação a SEEDF exige para Analista de Apoio Administrativo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#duvida-5)
+
 O cargo 73 pede ensino superior completo em qualquer área de formação.
 
 ### Quando é a prova da SEEDF 2027 para Apoio Administrativo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#duvida-6)
+
 As provas objetiva e de redação estão previstas para 06/06/2027, à tarde, no mesmo turno, com 4 horas no total. As inscrições vão de 26/01 a 08/03/2027, no site do Instituto Quadrix, com taxa de R$ 100,00.
 
 ### Como é a prova da SEEDF para Apoio Administrativo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#duvida-7)
+
 São 120 itens Certo ou Errado: 30 de Conhecimentos Básicos (mínimo de 8 pontos), 40 de Conhecimentos Complementares (mínimo de 12) e 50 de Conhecimentos Específicos (mínimo de 16), com mínimo total de 38 pontos. Cada acerto vale +1, cada erro vale −1 e item em branco vale zero. A redação tem de 20 a 30 linhas, vale 40 pontos e exige pelo menos 20.
 
 ### O que estudar para Analista de Apoio Administrativo da SEEDF?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#duvida-8)
+
 Os Específicos somam 50 itens: legislação educacional, rotinas e controles, redação oficial, atendimento, materiais e patrimônio, arquivo, orçamento, contratações e informática. Direito Administrativo e Administração Pública somam mais 40. Nos Básicos entram Português, Lei Orgânica do DF, LC 840/2011, Lei Maria da Penha, primeiros socorros, SEI, acesso à informação, LGPD e Código de Ética.
 
 ### A apostila traz questões no estilo da Quadrix?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#duvida-9)
+
 Sim. São 2.061 itens Certo ou Errado comentados, no formato usado pelo Instituto Quadrix na SEEDF, com 2 simulados de 120 itens na divisão 30, 40 e 50 da prova.
 
 ### Como recebo a apostila da SEEDF depois de pagar?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#duvida-10)
+
 O acesso sai na hora, pago por Pix ou cartão: o PDF e os áudios ficam na sua área de aluno, com login e senha, para sempre, e você pode baixar quantas vezes quiser.
+
+### Como estudar gestão documental para SEEDF Analista Apoio Administrativo em Brasília?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#regional-local)
+
+Classifique um documento pelo uso e justifique a passagem do arquivo corrente ao intermediário. Depois, resolva uma questão de SEEDF Analista Apoio Administrativo sem consultar o comentário.
+
+### Como confirmar o local de prova de SEEDF Analista Apoio Administrativo?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seedf-analista-apoio-administrativo-2027#regional-cidade)
+
+A seleção da Secretaria de Educação do Distrito Federal reúne cargos de docência e de apoio. Em Brasília, consulte a convocação individual para confirmar onde fazer a prova. Consulte a página oficial de Quadrix para verificar o endereço e a sala da sua convocação.

@@ -51,6 +51,9 @@
 - **Inscrições:** 17/02/2027 a 09/03/2027
 - **Data da prova:** 02/05/2027
 
+## Região do concurso
+Em Brasília, a seleção da Saúde do Distrito Federal distingue Farmacêutico Bioquímico na área de Farmácia da especialidade de Laboratório. Guia completo: [SES-DF — guia de estudo em Brasília](https://www.concursotrilhaaprova.online/ses-df-farmacia-brasilia).
+
 ## Adequação ao concurso
 O material é voltado a Farmacêuticos que vão disputar as 20 vagas imediatas e as 185 de cadastro de reserva da SES-DF (cargo 12). A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Saúde do Distrito Federal (SES-DF) — Edital nº 1, de 15/12/2026 (Cebraspe): Especialista em Saúde – Farmacêutico Bioquímico – Farmácia. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
@@ -97,3 +100,28 @@ Diploma de graduação em Farmácia reconhecido pelo MEC e registro no conselho 
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ses-df-farmaceutico-2027#laboratorio)
 
 Não. O programa específico de Laboratório (cargo 13) é outro. Esta apostila segue o programa de Farmácia (cargo 12).
+
+### Como estudar assistência farmacêutica para SES-DF Farmacêutico em Brasília?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ses-df-farmaceutico-2027#regional-local)
+
+Organize as etapas de seleção, programação e aquisição e identifique em qual delas ocorre o problema do enunciado. Depois, resolva uma questão de SES-DF Farmacêutico sem consultar o comentário.
+
+### Como confirmar o local de prova de SES-DF Farmacêutico?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ses-df-farmaceutico-2027#regional-cidade)
+
+Em Brasília, a seleção da Saúde do Distrito Federal distingue Farmacêutico Bioquímico na área de Farmácia da especialidade de Laboratório. Consulte a página oficial de Cebraspe para verificar o endereço e a sala da sua convocação.
+
+### Como combinar PDF e áudio para SES-DF Farmacêutico?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ses-df-farmaceutico-2027#regional-revisao)
+
+Após ouvir um trecho, pause e explique o assunto sem consultar o PDF. Resolva três questões de assistência farmacêutica e volte ao comentário de cada erro antes de avançar.
+
+### Onde consultar uma amostra em PDF de SES-DF Farmacêutico?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ses-df-farmaceutico-2027#regional-amostra)
+
+Abra “Experimente antes de comprar” nesta página. Compare o formato das questões comentadas com o tipo de exercício que você precisa treinar para Cebraspe.
+
+### Qual documento orienta a preparação para SES-DF Farmacêutico?
+[Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ses-df-farmaceutico-2027#regional-edital)
+
+Consulte Edital nº 1/2026 na página de Cebraspe. Confira eventuais retificações e marque no programa os itens de assistência farmacêutica antes de escolher os exercícios.
