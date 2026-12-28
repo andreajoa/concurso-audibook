@@ -30230,6 +30230,232 @@
     },
     "guia": "concurso-pge-ba-2027"
   },
+  "cdhu-engenheiro-civil-2027": {
+    "slug": "cdhu-engenheiro-civil-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Engenheiro I, Engenharia Civil",
+    "examBoard": "Vunesp (Fundação Vunesp)",
+    "category": "Concursos públicos",
+    "name": "Apostila CDHU 2027 Engenheiro Civil (Vunesp) em PDF + audiobook",
+    "shortName": "CDHU — Engenheiro I (Engenharia Civil)",
+    "edition": "Pós-edital · edição de 28/12/2026 · edital nº 01/2026 com a rerratificação de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Engenheiros civis com registro no CREA que disputam as 25 vagas de Engenheiro I da CDHU em São Paulo",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_CDHU_ENGENHEIRO_CIVIL_2027",
+    "description": "Apostila digital para Engenheiro I, Engenharia Civil, da CDHU, a companhia de habitação do Estado de São Paulo, feita pelo edital nº 01/2026 da Vunesp, item por item do programa. PDF único de 1.716 páginas com 1.653 questões comentadas de cinco alternativas, contando os 2 simulados de 70 questões na divisão da prova. Traz Português, Matemática, Raciocínio Lógico, Administração Pública, Lei 14.133/2021, Lei das Estatais, acesso à informação e LGPD, habitação de interesse social e a história da CDHU, estruturas e materiais, patologia, manutenção e fiscalização, geotecnia e fundações, instalações, arquitetura, orçamento com BDI e PERT-CPM, execução de obras, NR-18, topografia, saneamento, restauro, CAD, BIM e GIS. Inclui um módulo só de cálculos resolvidos, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.716 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)",
+      "1.653 questões comentadas com cinco alternativas, no formato da prova",
+      "2 simulados de 70 questões na divisão do edital: 40 básicas e 30 de engenharia",
+      "Módulo de cálculos resolvidos: vigas, muros, BDI, quantitativos, Manning e bombas",
+      "Orçamento de obras: composições, encargos, BDI, curva ABC e PERT-CPM",
+      "Geotecnia, fundações e contenções, com áreas de risco e habitação popular",
+      "Leis paulistas da CDHU: Lei nº 905/1975, Lei nº 12.801/2008 e PPA 2024-2027",
+      "NR-18, patologia, fiscalização e recebimento de obras",
+      "Lei seca completa e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cdhu-engenheiro-civil-2027/images/capa.png",
+      "pdfKey": "cdhu-engenheiro-civil-2027/docs/apostila-cdhu-engenheiro-civil-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_CDHU_Engenheiro_Civil.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - CDHU Engenheiro Civil (revisão da véspera)",
+        "key": "cdhu-engenheiro-civil-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_CDHU_Engenheiro_Civil.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da Vunesp e a Língua Portuguesa",
+          "key": "cdhu-engenheiro-civil-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática e raciocínio lógico",
+          "key": "cdhu-engenheiro-civil-2027/audio/pt-br-v1/02-matematica-e-raciocinio-logico.mp3",
+          "downloadName": "02-matematica-e-raciocinio-logico.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Administração Pública e Lei de Licitações",
+          "key": "cdhu-engenheiro-civil-2027/audio/pt-br-v1/03-administracao-publica-e-licitacoes.mp3",
+          "downloadName": "03-administracao-publica-e-licitacoes.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Lei das Estatais, LAI, LGPD, habitação e a CDHU",
+          "key": "cdhu-engenheiro-civil-2027/audio/pt-br-v1/04-estatais-transparencia-e-habitacao.mp3",
+          "downloadName": "04-estatais-transparencia-e-habitacao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Estruturas, patologia e fiscalização de obras",
+          "key": "cdhu-engenheiro-civil-2027/audio/pt-br-v1/05-estruturas-patologia-e-fiscalizacao.mp3",
+          "downloadName": "05-estruturas-patologia-e-fiscalizacao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Geotecnia, fundações, contenções e instalações",
+          "key": "cdhu-engenheiro-civil-2027/audio/pt-br-v1/06-geotecnia-fundacoes-e-instalacoes.mp3",
+          "downloadName": "06-geotecnia-fundacoes-e-instalacoes.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Arquitetura, orçamento e execução de obras",
+          "key": "cdhu-engenheiro-civil-2027/audio/pt-br-v1/07-arquitetura-orcamento-e-execucao.mp3",
+          "downloadName": "07-arquitetura-orcamento-e-execucao.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Segurança, topografia, restauro, desenho e BIM",
+          "key": "cdhu-engenheiro-civil-2027/audio/pt-br-v1/08-seguranca-topografia-restauro-e-bim.mp3",
+          "downloadName": "08-seguranca-topografia-restauro-e-bim.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da CDHU para Engenheiro Civil?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.716 páginas, 1.653 questões comentadas, 2 simulados de 70 questões, módulo de cálculos resolvidos, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Qual é o salário de Engenheiro Civil da CDHU?",
+        "a": "R$ 13.778,50 por mês, em regime CLT, com jornada de 40 horas semanais. O valor é o da rerratificação de 21/12/2026: o edital de abertura trazia R$ 9.809,18, por isso notícias mais antigas mostram o número menor."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Engenheiro Civil no concurso da CDHU em São Paulo?",
+        "a": "São 25 vagas: 24 de ampla concorrência e 1 para pessoa com deficiência. É o cargo com mais vagas do edital, que soma 100."
+      },
+      {
+        "id": "requisitos",
+        "q": "O que precisa para ser Engenheiro I da CDHU?",
+        "a": "Diploma de bacharel em Engenharia Civil e registro no CREA. O edital não abre a vaga para outras engenharias."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da CDHU para Engenheiro Civil?",
+        "a": "Está prevista para 11/04/2027, com 4 horas de duração. As inscrições vão das 10h de 11/01/2027 às 23h59 de 18/02/2027, no site da Vunesp, com taxa de R$ 105,00 e boleto até 19/02/2027."
+      },
+      {
+        "id": "cidades-prova",
+        "q": "Tem prova da CDHU no interior de São Paulo?",
+        "a": "Sim. O edital prevê 12 cidades: Araçatuba, Araraquara, Bauru, Campinas, Marília, Presidente Prudente, Ribeirão Preto, Santos, São José do Rio Preto, São José dos Campos, São Paulo e Sorocaba. Você escolhe a cidade na inscrição."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "Onde o Engenheiro Civil da CDHU vai trabalhar?",
+        "a": "Na capital, São Paulo, na Região Metropolitana ou nas unidades regionais de Araçatuba, Araraquara, Bauru, Campinas, Ribeirão Preto, Santos, São José do Rio Preto, São José dos Campos e Sorocaba. Na admissão, a escolha segue a classificação e as vagas disponíveis."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Vunesp para Engenheiro da CDHU?",
+        "a": "São 70 questões de cinco alternativas: 15 de Língua Portuguesa, 10 de Matemática, 5 de Raciocínio Lógico, 10 de Administração Pública e 30 de Conhecimentos Específicos. Para Engenheiro, a prova objetiva é a única prova de conhecimentos."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima no concurso da CDHU?",
+        "a": "São 50 pontos em 100, o que dá pelo menos 35 acertos nas 70 questões, sem zerar nenhum dos blocos. Errar não desconta ponto."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Engenheiro Civil da CDHU?",
+        "a": "Resistência dos materiais, concreto, aço e madeira, patologia, fiscalização, geotecnia, fundações e contenções, instalações, orçamento e cronograma, execução de obras, NR-18, topografia, saneamento e pavimentação, restauro e retrofit, AutoCAD, BIM e GIS."
+      },
+      {
+        "id": "calculo",
+        "q": "Cai cálculo na prova de Engenheiro Civil da CDHU?",
+        "a": "O programa traz temas que pedem conta, como resistência dos materiais, geotecnia, BDI, quantitativos, topografia e hidráulica. Por isso a apostila tem um módulo só de cálculos resolvidos passo a passo, além de 10 questões de Matemática da prova básica."
+      },
+      {
+        "id": "leis-sp",
+        "q": "Quais leis de São Paulo estudar para a CDHU?",
+        "a": "A Lei nº 905/1975, que autorizou a companhia, a Lei nº 12.801/2008, da habitação de interesse social, a Lei nº 17.898/2024, do Plano Plurianual, e o Decreto nº 68.807/2024. As quatro estão no caderno de lei seca, ao lado do Estatuto da Cidade e da Lei das Estatais."
+      },
+      {
+        "id": "isencao",
+        "q": "Quem doa sangue tem isenção da taxa no concurso da CDHU?",
+        "a": "Sim, com pelo menos 3 doações nos 12 meses anteriores à publicação do edital. Estudante que ganha menos de 2 salários mínimos ou está desempregado pode pedir 50% de desconto. Os dois pedidos são feitos em 11 e 12/01/2027, no site da Vunesp."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da CDHU?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      },
+      {
+        "id": "lei-nova",
+        "q": "Lei publicada depois do edital pode cair na prova da CDHU?",
+        "a": "Pode, quando completar ou atualizar um tema já previsto no programa. É o que diz o edital, por isso vale acompanhar mudanças em licitações e nas normas técnicas até a prova."
+      }
+    ],
+    "seoTitle": "Apostila CDHU 2027 Engenheiro Civil (Vunesp) PDF",
+    "seoDescription": "Apostila CDHU Engenheiro Civil SP, prova 11/04/2027: 1.653 questões comentadas, cálculos resolvidos, 2 simulados e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "CDHU 2027 • ENGENHEIRO I • ENGENHARIA CIVIL • VUNESP",
+      "cover3d": "/assets/capa-cdhu-engenheiro-civil-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "CDHU: 25 vagas para engenheiro civil em São Paulo, com salário de R$ 13.778,50. 1.653 questões comentadas",
+      "shortTag": "CDHU · Engenheiro Civil",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.716 páginas: todo o programa e cálculos resolvidos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 70 + 1.513 questões comentadas"
+        },
+        {
+          "titulo": "Habitação, CDHU e Lei Seca",
+          "detalhe": "Leis paulistas, Estatuto da Cidade, 14.133 e Estatais"
+        }
+      ],
+      "subheadline": "Engenheiro I, Engenharia Civil · Nível superior com CREA · Banca Vunesp · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-cdhu-engenheiro-civil-2027-simulados-3d.webp",
+        "/assets/capa-cdhu-engenheiro-civil-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo (CDHU)",
+        "cargo": "Engenheiro I – Engenharia Civil",
+        "salario": "R$ 13.778,50",
+        "vagas": 25,
+        "taxa": "R$ 105,00",
+        "inscricoes": "11/01/2027 a 18/02/2027",
+        "requisito": "Graduação em Engenharia Civil e registro no CREA",
+        "url": "https://www.vunesp.com.br/CDHU2601",
+        "paginas": 1716,
+        "questoes": 1653
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": false,
+      "source": "Vunesp, edital nº 01/2026 da CDHU e rerratificação de 21/12/2026 — inscrições de 11/01/2027 a 18/02/2027; prova objetiva prevista para 11/04/2027, em 12 cidades de São Paulo",
+      "sourceUrl": "https://www.vunesp.com.br/CDHU2601"
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "São Paulo"
+    },
+    "guia": "concurso-cdhu-2027"
+  },
   "pge-ba-analista-apoio-juridico-2027": {
     "slug": "pge-ba-analista-apoio-juridico-2027",
     "active": true,
