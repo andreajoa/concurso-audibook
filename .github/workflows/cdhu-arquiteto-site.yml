@@ -8,7 +8,11 @@ permissions:
   contents: write
 jobs:
   site:
-    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        maquina: [macos-15-intel, macos-14, macos-15, macos-26]
+    runs-on: ${{ matrix.maquina }}
     timeout-minutes: 120
     env:
       SLUGS: 'cdhu-arquiteto-2027:1994'
@@ -16,6 +20,9 @@ jobs:
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: claude/cdhu-arquiteto-site }
+      - name: Outra máquina já fez?
+        run: if [ -f public/assets/capa-cdhu-arquiteto-2027-completa-3d.webp ]; then echo 'ja feito'; exit 1; fi
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: python -m pip install -q pillow numpy boto3 pypdf
