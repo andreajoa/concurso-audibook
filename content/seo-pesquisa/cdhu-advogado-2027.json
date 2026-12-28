@@ -1,0 +1,138 @@
+{
+  "slug": "cdhu-advogado-2027",
+  "data": "2026-12-28",
+  "regiao": {
+    "uf": "SP",
+    "estado": "São Paulo",
+    "cidade": "São Paulo"
+  },
+  "consultaPrincipal": "concurso cdhu advogado",
+  "concorrentes": [
+    {
+      "url": "https://estudeparaconcursos.com/products/apostila-cdhu-sp-2027-advogado-i",
+      "titulo": "Estude para Concursos: Apostila CDHU SP 2027 Advogado I (PDF)",
+      "cobre": [
+        "digital R$ 42,95"
+      ]
+    },
+    {
+      "url": "https://www.aprovaconcursos.com.br/concursos/cdhu-sp/advogado-i-2",
+      "titulo": "Aprova Concursos: curso CDHU SP Advogado I",
+      "cobre": [
+        "curso em vídeo, 10x de R$ 79,99"
+      ]
+    }
+  ],
+  "precoRegra": "em 28/12/2026 o menor PDF encontrado para o mesmo cargo e edital é o da Estude para Concursos, R$ 42,95; menos R$ 2,00 = R$ 40,95, arredondado para baixo = R$ 40,90. Editoras Opção, Solução e Nova não puderam ser consultadas (acesso recusado) e não apareceram na busca com material para este cargo",
+  "caudaLonga": [
+    {
+      "consulta": "concurso advogado cdhu",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "cdhu advogado",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso advogado sao paulo",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso advogado 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso para advogado",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso para advogado 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso para advogado 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso para advogado 2026 sp",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso advogado vunesp",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso juridico sao paulo",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso público são paulo juridico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso advogado estatal",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cdhu",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cdhu sp",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cdhu 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cdhu 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cdhu edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cdhu 2026 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cdhu vagas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cdhu sp 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cdhu sp edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso cdhu sp 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila cdhu",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Advogado da CDHU é procurador do Estado?",
+      "resposta": "Não. É empregado de empresa estatal, contratado pela CLT por concurso.",
+      "fonte": "Edital nº 01/2026, regime CLT; Constituição de São Paulo, arts. 98 e 99"
+    },
+    {
+      "pergunta": "Tem prova discursiva para Advogado da CDHU?",
+      "resposta": "Não, só prova objetiva: 15 de Português, 5 de Raciocínio Lógico e 50 de Direito.",
+      "fonte": "Edital nº 01/2026, quadro de provas"
+    },
+    {
+      "pergunta": "O que faz o advogado da CDHU?",
+      "resposta": "Consultas, contratação de empreiteiras, contratos, escrituras, terrenos, pareceres e defesas.",
+      "fonte": "Edital nº 01/2026, atribuições do cargo"
+    }
+  ]
+}

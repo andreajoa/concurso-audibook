@@ -30918,6 +30918,242 @@
     },
     "guia": "concurso-cdhu-2027"
   },
+  "cdhu-advogado-2027": {
+    "slug": "cdhu-advogado-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Advogado I",
+    "examBoard": "Vunesp (Fundação Vunesp)",
+    "category": "Concursos públicos",
+    "name": "Apostila CDHU 2027 Advogado (Vunesp) em PDF + audiobook",
+    "shortName": "CDHU — Advogado",
+    "edition": "Pós-edital · edição de 28/12/2026 · edital nº 01/2026 com a rerratificação de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Advogados com OAB que disputam as 9 vagas de Advogado I da CDHU, em São Paulo",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_CDHU_ADVOGADO_2027",
+    "description": "Apostila digital para Advogado I da CDHU, a companhia de habitação do Estado de São Paulo, feita pelo edital nº 01/2026 da Vunesp. PDF único de 2.954 páginas com 1.816 questões comentadas de cinco alternativas, contando os 2 simulados de 70 questões na divisão da prova. Traz Português, Raciocínio Lógico, Direito Constitucional, Administrativo, Tributário, Civil, Processual Civil, do Trabalho e Processual do Trabalho, Empresarial, Financeiro e Ambiental, Lei 14.133/2021, Lei das Estatais, locação, registros públicos, protesto, regularização fundiária, loteamento, incorporação, condomínio, consumidor, estatutos e tutela coletiva. Já inclui as mudanças de 2026 no Código Tributário (LC 236) e nas licitações para microempresas (LC 238). Tem lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.954 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)",
+      "1.816 questões comentadas com cinco alternativas, no formato da prova",
+      "2 simulados de 70 questões na divisão do edital: 15 de Português, 5 de Raciocínio Lógico e 50 de Direito",
+      "Código Tributário atualizado pela LC nº 236/2026",
+      "Microempresa nas licitações pela LC nº 238/2026, válida em 2027",
+      "Lei das Estatais e Lei 14.133/2021 em módulos próprios",
+      "Reurb, loteamento, incorporação, condomínio e registro de imóveis",
+      "CPC, Código Civil e CLT com súmulas do STF, do STJ e do TST",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cdhu-advogado-2027/images/capa.png",
+      "pdfKey": "cdhu-advogado-2027/docs/apostila-cdhu-advogado-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_CDHU_Advogado.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - CDHU Advogado (revisão da véspera)",
+        "key": "cdhu-advogado-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_CDHU_Advogado.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da Vunesp e a Língua Portuguesa",
+          "key": "cdhu-advogado-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico e Direito Constitucional",
+          "key": "cdhu-advogado-2027/audio/pt-br-v1/02-raciocinio-logico-e-constitucional.mp3",
+          "downloadName": "02-raciocinio-logico-e-constitucional.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Direito Administrativo e Lei de Licitações",
+          "key": "cdhu-advogado-2027/audio/pt-br-v1/03-administrativo-e-licitacoes.mp3",
+          "downloadName": "03-administrativo-e-licitacoes.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Lei das Estatais, LAI, LGPD e leis administrativas",
+          "key": "cdhu-advogado-2027/audio/pt-br-v1/04-estatais-transparencia-e-leis-administrativas.mp3",
+          "downloadName": "04-estatais-transparencia-e-leis-administrativas.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Direito Tributário, Empresarial e Financeiro",
+          "key": "cdhu-advogado-2027/audio/pt-br-v1/05-tributario-empresarial-e-financeiro.mp3",
+          "downloadName": "05-tributario-empresarial-e-financeiro.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Processo Civil, Trabalho e Processo do Trabalho",
+          "key": "cdhu-advogado-2027/audio/pt-br-v1/06-processo-civil-e-trabalho.mp3",
+          "downloadName": "06-processo-civil-e-trabalho.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Direito Civil, locação, cartórios e registros",
+          "key": "cdhu-advogado-2027/audio/pt-br-v1/07-civil-locacao-e-registros.mp3",
+          "downloadName": "07-civil-locacao-e-registros.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Habitação, Reurb, ambiente, tutela coletiva e estatutos",
+          "key": "cdhu-advogado-2027/audio/pt-br-v1/08-habitacao-ambiente-e-direitos-coletivos.mp3",
+          "downloadName": "08-habitacao-ambiente-e-direitos-coletivos.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da CDHU para Advogado?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 2.954 páginas, 1.816 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "requisito",
+        "q": "Precisa de OAB para o concurso de Advogado da CDHU?",
+        "a": "Sim. O edital exige bacharelado em Direito com registro na OAB."
+      },
+      {
+        "id": "salario",
+        "q": "Qual é o salário de advogado na CDHU?",
+        "a": "R$ 9.809,18 por mês, em regime CLT, com jornada de 40 horas semanais."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas a CDHU abriu para advogado?",
+        "a": "São 9 vagas: 8 de ampla concorrência e 1 para pessoa com deficiência."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da CDHU para Advogado?",
+        "a": "Está prevista para 11/04/2027, com 4 horas de duração. As inscrições vão das 10h de 11/01/2027 às 23h59 de 18/02/2027, no site da Vunesp, com taxa de R$ 105,00 e boleto até 19/02/2027."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Vunesp para Advogado da CDHU?",
+        "a": "São 70 questões de cinco alternativas: 15 de Língua Portuguesa, 5 de Raciocínio Lógico e 50 de Conhecimentos Específicos, que são as matérias de Direito."
+      },
+      {
+        "id": "discursiva",
+        "q": "Tem prova discursiva ou peça para Advogado da CDHU?",
+        "a": "Não. O edital prevê só a prova objetiva para este cargo."
+      },
+      {
+        "id": "cidades-prova",
+        "q": "Em quais cidades de São Paulo a prova é aplicada?",
+        "a": "São 12 cidades: Araçatuba, Araraquara, Bauru, Campinas, Marília, Presidente Prudente, Ribeirão Preto, Santos, São José do Rio Preto, São José dos Campos, São Paulo e Sorocaba. Você escolhe a cidade na inscrição."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "O advogado da CDHU trabalha só na cidade de São Paulo?",
+        "a": "Não necessariamente. O edital prevê trabalho na Capital, na Região Metropolitana de São Paulo ou em outras localidades do Estado, conforme a necessidade da companhia. Na admissão, o candidato pode manifestar opção entre as unidades disponíveis, pela ordem de classificação."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima no concurso da CDHU?",
+        "a": "São 50 pontos em 100, o que dá pelo menos 35 acertos nas 70 questões, sem zerar nenhum dos blocos. Errar não desconta ponto."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai de Direito na prova da CDHU?",
+        "a": "Constitucional, Administrativo, Tributário, Processual Civil, Civil, Trabalho, Processual do Trabalho, Empresarial, Financeiro, Ambiental, tutela coletiva e a legislação de habitação, locação, registros públicos, regularização fundiária, licitações, estatais e estatutos."
+      },
+      {
+        "id": "procurador",
+        "q": "Advogado da CDHU é procurador do Estado?",
+        "a": "Não. A CDHU é empresa estatal: o advogado é empregado contratado pela CLT, por concurso, e defende a companhia. A carreira de procurador do Estado é outra, com concurso próprio."
+      },
+      {
+        "id": "o-que-faz",
+        "q": "O que faz o advogado da CDHU?",
+        "a": "Responde a consultas jurídicas dos órgãos da empresa, participa da contratação de empreiteiras, prepara contratos, escrituras e compra de terrenos, cuida do trabalho nos cartórios e elabora estudos e minutas de pareceres para defesas e ações."
+      },
+      {
+        "id": "ctn-2026",
+        "q": "A apostila já tem a LC 236/2026, que mudou o Código Tributário?",
+        "a": "Sim. O módulo de Tributário traz o limite das multas, os descontos para quem paga logo, os prazos do processo administrativo fiscal e a força dos precedentes, e a lei seca já vem com o texto novo."
+      },
+      {
+        "id": "isencao",
+        "q": "Quem doa sangue tem isenção da taxa no concurso da CDHU?",
+        "a": "Sim, com pelo menos 3 doações nos 12 meses anteriores à publicação do edital. Estudante que ganha menos de 2 salários mínimos ou está desempregado pode pedir 50% de desconto. Os dois pedidos são feitos em 11 e 12/01/2027, no site da Vunesp."
+      },
+      {
+        "id": "desempate",
+        "q": "Qual é o critério de desempate para Advogado da CDHU?",
+        "a": "Nesta ordem: idade a partir de 60 anos, mais acertos em conhecimentos específicos, em Língua Portuguesa e em Raciocínio Lógico, ter sido jurado e maior idade."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da CDHU?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila CDHU 2027 Advogado (Vunesp) em PDF",
+    "seoDescription": "Apostila CDHU Advogado, prova 11/04/2027: 1.816 questões comentadas, Direito completo, 2 simulados e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "CDHU 2027 • ADVOGADO • VUNESP",
+      "cover3d": "/assets/capa-cdhu-advogado-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "CDHU: 9 vagas para advogado, com salário de R$ 9.809,18. 1.816 questões comentadas",
+      "shortTag": "CDHU · Advogado",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "2.954 páginas: Português, Raciocínio Lógico e Direito"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 70 + 1.676 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca do Advogado",
+          "detalhe": "CPC, Código Civil, CLT, CTN, 14.133, 13.303 e registros"
+        }
+      ],
+      "subheadline": "Advogado I · Direito com OAB · Banca Vunesp · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-cdhu-advogado-2027-simulados-3d.webp",
+        "/assets/capa-cdhu-advogado-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo (CDHU)",
+        "cargo": "Advogado I",
+        "salario": "R$ 9.809,18",
+        "vagas": 9,
+        "taxa": "R$ 105,00",
+        "inscricoes": "11/01/2027 a 18/02/2027",
+        "requisito": "Bacharelado em Direito, com registro na OAB",
+        "url": "https://www.vunesp.com.br/CDHU2601",
+        "paginas": 2954,
+        "questoes": 1816
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": false,
+      "source": "Vunesp, edital nº 01/2026 da CDHU e rerratificação de 21/12/2026 — inscrições de 11/01/2027 a 18/02/2027; prova objetiva prevista para 11/04/2027, em 12 cidades de São Paulo",
+      "sourceUrl": "https://www.vunesp.com.br/CDHU2601"
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "São Paulo"
+    },
+    "guia": "concurso-cdhu-2027"
+  },
   "pge-ba-analista-apoio-juridico-2027": {
     "slug": "pge-ba-analista-apoio-juridico-2027",
     "active": true,
