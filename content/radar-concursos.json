@@ -3064,7 +3064,10 @@
    "taxa": "R$ 69,50 a R$ 105,00",
    "inicio": "2027-01-11",
    "fim": "2027-02-18",
-   "prova": ""
+   "prova": "2027-04-11",
+   "produtos": [
+    "cdhu-engenheiro-civil-2027"
+   ]
   },
   {
    "uf": "BA",

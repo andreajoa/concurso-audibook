@@ -1520,5 +1520,41 @@
   ],
   "resumo": "A seleção é nacional. Há escolas em Fortaleza (CE), Olinda (PE), Vila Velha (ES) e Florianópolis (SC). Confira separadamente a cidade da prova e a escola de formação. Consulte as opções de escola e as regras de classificação no edital da Marinha. Treine a prova objetiva com tempo marcado e use os erros para escolher os temas da revisão seguinte.",
   "capturedAt": "2026-12-25"
+ },
+ {
+  "id": "sp-cdhu-01-2026",
+  "orgao": "Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo (CDHU)",
+  "municipio": "São Paulo",
+  "uf": "SP",
+  "banca": "Vunesp",
+  "edital": "Edital nº 01/2026, de 18/12/2026, com rerratificação de 21/12/2026",
+  "status": "previsto",
+  "inscricaoInicio": "2027-01-11",
+  "inscricaoFim": "2027-02-18",
+  "dataProva": "2027-04-11",
+  "dataProvaConfirmada": false,
+  "vagas": 100,
+  "salarioMin": 6580.98,
+  "salarioMax": 16388.66,
+  "escolaridade": [
+   "medio",
+   "superior"
+  ],
+  "cargos": [
+   "Engenheiro I (Engenharia Civil)",
+   "Arquiteto I",
+   "Analista de Desenvolvimento Social e Urbano I",
+   "Advogado I",
+   "Analista Contábil I",
+   "Auditor I"
+  ],
+  "taxaInscricao": 105.0,
+  "sourceUrl": "https://www.vunesp.com.br/CDHU2601",
+  "editalUrl": "https://www.vunesp.com.br/CDHU2601",
+  "produtos": [
+   "cdhu-engenheiro-civil-2027"
+  ],
+  "resumo": "Concurso da CDHU, companhia de habitação do Estado de São Paulo, organizado pela Vunesp, com 100 vagas. Engenheiro I (Engenharia Civil) tem 25 vagas e salário de R$ 13.778,50, valor corrigido pela rerratificação de 21/12/2026. Inscrições de 11/01/2027 a 18/02/2027, com taxa de R$ 105,00 para nível superior e R$ 69,50 para nível médio. Prova objetiva prevista para 11/04/2027, em 12 cidades paulistas.",
+  "capturedAt": "2026-12-28"
  }
 ]

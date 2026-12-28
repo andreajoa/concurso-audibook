@@ -290,6 +290,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1696,
         'topics': ['sp águas', 'recursos hídricos', 'outorga', 'gabarito', 'simulado'],
     },
+    'cdhu-engenheiro-civil-2027': {
+        'pages': 1716,
+        'topics': ['cdhu', 'engenheiro', 'habitação', 'geotecnia', 'gabarito', 'simulado'],
+    },
     'pge-ba-analista-apoio-administrativo-2027': {
         'pages': 2205,
         'topics': ['pge-ba', 'procuradoria', 'apoio administrativo', 'bahia', 'gabarito', 'simulado'],
