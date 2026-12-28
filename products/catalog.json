@@ -30682,6 +30682,242 @@
     },
     "guia": "concurso-cdhu-2027"
   },
+  "cdhu-desenvolvimento-social-2027": {
+    "slug": "cdhu-desenvolvimento-social-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Analista de Desenvolvimento Social e Urbano I",
+    "examBoard": "Vunesp (Fundação Vunesp)",
+    "category": "Concursos públicos",
+    "name": "Apostila CDHU 2027 Analista de Desenvolvimento Social e Urbano (Vunesp) em PDF + audiobook",
+    "shortName": "CDHU — Desenvolvimento Social e Urbano",
+    "edition": "Pós-edital · edição de 28/12/2026 · edital nº 01/2026 com a rerratificação de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Bacharéis em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia que disputam as 13 vagas de Analista de Desenvolvimento Social e Urbano I da CDHU",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_CDHU_DESENVOLVIMENTO_SOCIAL_2027",
+    "description": "Apostila digital para Analista de Desenvolvimento Social e Urbano I da CDHU, a companhia de habitação do Estado de São Paulo, feita pelo edital nº 01/2026 da Vunesp, item por item do programa. PDF único de 1.840 páginas com 1.555 questões comentadas de cinco alternativas, contando os 2 simulados de 70 questões na divisão da prova. Traz Português, Matemática, Raciocínio Lógico, Administração Pública, Lei 14.133/2021, Lei das Estatais, acesso à informação e LGPD, habitação de interesse social e a história da CDHU, trabalho técnico social, pesquisa e diagnóstico, projetos sociais, participação, condomínio, reassentamento, favelas e regularização fundiária, dados de São Paulo, estatística, financiamento habitacional, matemática financeira, Excel avançado, bancos de dados, cartografia e QGIS. Inclui lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.840 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)",
+      "1.555 questões comentadas com cinco alternativas, no formato da prova",
+      "2 simulados de 70 questões na divisão do edital: 40 básicas e 30 específicas",
+      "Trabalho Técnico Social pela Portaria MCID nº 75/2025",
+      "Reassentamento, participação e organização condominial",
+      "São Paulo em números: Censo 2022, PIB, favelas e regiões metropolitanas",
+      "Financiamento habitacional, Tabela Price e SAC com contas resolvidas",
+      "Excel avançado, bancos de dados, cartografia e QGIS",
+      "Lei seca completa e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cdhu-desenvolvimento-social-2027/images/capa.png",
+      "pdfKey": "cdhu-desenvolvimento-social-2027/docs/apostila-cdhu-desenvolvimento-social-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_CDHU_Desenvolvimento_Social.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - CDHU Desenvolvimento Social (revisão da véspera)",
+        "key": "cdhu-desenvolvimento-social-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_CDHU_Desenvolvimento_Social.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da Vunesp e a Língua Portuguesa",
+          "key": "cdhu-desenvolvimento-social-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática e raciocínio lógico",
+          "key": "cdhu-desenvolvimento-social-2027/audio/pt-br-v1/02-matematica-e-raciocinio-logico.mp3",
+          "downloadName": "02-matematica-e-raciocinio-logico.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Administração Pública e Lei de Licitações",
+          "key": "cdhu-desenvolvimento-social-2027/audio/pt-br-v1/03-administracao-publica-e-licitacoes.mp3",
+          "downloadName": "03-administracao-publica-e-licitacoes.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Lei das Estatais, LAI, LGPD, habitação e a CDHU",
+          "key": "cdhu-desenvolvimento-social-2027/audio/pt-br-v1/04-estatais-transparencia-e-habitacao.mp3",
+          "downloadName": "04-estatais-transparencia-e-habitacao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "São Paulo, saneamento, riscos, parcerias, consumidor, favelas e mobilidade",
+          "key": "cdhu-desenvolvimento-social-2027/audio/pt-br-v1/05-sao-paulo-favelas-e-politicas-setoriais.mp3",
+          "downloadName": "05-sao-paulo-favelas-e-politicas-setoriais.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Trabalho Técnico Social, pesquisa, participação e reassentamento",
+          "key": "cdhu-desenvolvimento-social-2027/audio/pt-br-v1/06-trabalho-social-pesquisa-e-participacao.mp3",
+          "downloadName": "06-trabalho-social-pesquisa-e-participacao.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Estatística, financiamento habitacional e matemática financeira",
+          "key": "cdhu-desenvolvimento-social-2027/audio/pt-br-v1/07-financiamento-estatistica-e-financas.mp3",
+          "downloadName": "07-financiamento-estatistica-e-financas.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Office, Excel avançado, bancos de dados e mapas",
+          "key": "cdhu-desenvolvimento-social-2027/audio/pt-br-v1/08-excel-bancos-de-dados-e-mapas.mp3",
+          "downloadName": "08-excel-bancos-de-dados-e-mapas.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da CDHU para Analista de Desenvolvimento Social?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.840 páginas, 1.555 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formacao",
+        "q": "Quem pode fazer o concurso da CDHU para Desenvolvimento Social e Urbano?",
+        "a": "Quem tem curso superior, com nível de bacharel, em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia. São essas as formações do edital."
+      },
+      {
+        "id": "psicologo",
+        "q": "A CDHU tem vaga para psicólogo, sociólogo, geógrafo, estatístico e pedagogo?",
+        "a": "Sim. As cinco áreas, mais Ciências Sociais, disputam as mesmas 13 vagas de Analista de Desenvolvimento Social e Urbano I. Não há reserva de vaga por formação."
+      },
+      {
+        "id": "bacharel",
+        "q": "Quem tem licenciatura pode concorrer?",
+        "a": "O edital pede curso superior com nível de bacharel. Quem tem só licenciatura deve confirmar com a Vunesp antes de pagar a taxa."
+      },
+      {
+        "id": "salario",
+        "q": "Qual é o salário do Analista de Desenvolvimento Social da CDHU?",
+        "a": "R$ 9.809,18 por mês, em regime CLT, com jornada de 40 horas semanais."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Desenvolvimento Social e Urbano na CDHU?",
+        "a": "São 13 vagas: 12 de ampla concorrência e 1 para pessoa com deficiência."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da CDHU para Desenvolvimento Social?",
+        "a": "Está prevista para 11/04/2027, com 4 horas de duração. As inscrições vão das 10h de 11/01/2027 às 23h59 de 18/02/2027, no site da Vunesp, com taxa de R$ 105,00 e boleto até 19/02/2027."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "Tem vaga da CDHU no interior de São Paulo para este cargo?",
+        "a": "Sim. O edital destina vagas deste cargo às unidades regionais: Araçatuba, Araraquara, Bauru, Campinas, Marília, Presidente Prudente, Ribeirão Preto, Santos, São José do Rio Preto, São José dos Campos e Sorocaba. Na admissão, o candidato pode manifestar opção entre as unidades disponíveis."
+      },
+      {
+        "id": "cidades-prova",
+        "q": "Em quais cidades de São Paulo a prova é aplicada?",
+        "a": "São 12 cidades: Araçatuba, Araraquara, Bauru, Campinas, Marília, Presidente Prudente, Ribeirão Preto, Santos, São José do Rio Preto, São José dos Campos, São Paulo e Sorocaba. Você escolhe a cidade na inscrição."
+      },
+      {
+        "id": "o-que-faz",
+        "q": "O que faz o Analista de Desenvolvimento Social e Urbano da CDHU?",
+        "a": "Entrevista e habilita famílias, faz trabalho social em áreas de intervenção, organiza sorteios e entrega de chaves, cuida de bancos de dados dos empreendimentos e trabalha com mapas. O edital divide as tarefas em seis áreas."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Vunesp para Desenvolvimento Social da CDHU?",
+        "a": "São 70 questões de cinco alternativas: 15 de Língua Portuguesa, 10 de Matemática, 5 de Raciocínio Lógico, 10 de Administração Pública e 30 de Conhecimentos Específicos. Não há redação para este cargo."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima no concurso da CDHU?",
+        "a": "São 50 pontos em 100, o que dá pelo menos 35 acertos nas 70 questões, sem zerar nenhum dos blocos. Errar não desconta ponto."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Desenvolvimento Social?",
+        "a": "Habitação de interesse social, trabalho técnico social, pesquisa e diagnóstico, projetos sociais, participação, condomínio, reassentamento, regularização fundiária, dados de São Paulo, estatística, financiamento habitacional, matemática financeira, Excel avançado, bancos de dados, cartografia e geoprocessamento."
+      },
+      {
+        "id": "trabalho-social",
+        "q": "A Portaria nº 75/2025 do Ministério das Cidades está na apostila?",
+        "a": "Sim. O módulo de Trabalho Técnico Social segue a Portaria MCID nº 75/2025, e os artigos dela estão na lei seca."
+      },
+      {
+        "id": "qgis",
+        "q": "Precisa saber QGIS para a prova da CDHU?",
+        "a": "O programa deste cargo cita cartografia e programas de geoprocessamento. A apostila explica escala, projeção, mapas temáticos e o uso de QGIS, TerraView e TrackMaker, com questões comentadas."
+      },
+      {
+        "id": "isencao",
+        "q": "Quem doa sangue tem isenção da taxa no concurso da CDHU?",
+        "a": "Sim, com pelo menos 3 doações nos 12 meses anteriores à publicação do edital. Estudante que ganha menos de 2 salários mínimos ou está desempregado pode pedir 50% de desconto. Os dois pedidos são feitos em 11 e 12/01/2027, no site da Vunesp."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da CDHU?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila CDHU 2027 Desenvolvimento Social (Vunesp) PDF",
+    "seoDescription": "Apostila CDHU Analista de Desenvolvimento Social, prova 11/04/2027: 1.555 questões, trabalho social, Excel, 2 simulados e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "CDHU 2027 • DESENVOLVIMENTO SOCIAL E URBANO • VUNESP",
+      "cover3d": "/assets/capa-cdhu-desenvolvimento-social-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "CDHU: 13 vagas para quem é de humanas, estatística ou geografia, com salário de R$ 9.809,18. 1.555 questões comentadas",
+      "shortTag": "CDHU · Desenvolvimento Social",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.840 páginas: todo o programa do edital"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 70 + 1.415 questões comentadas"
+        },
+        {
+          "titulo": "Trabalho Social, Dados e Lei Seca",
+          "detalhe": "Portaria 75/2025, reassentamento, Excel, mapas e 14.133"
+        }
+      ],
+      "subheadline": "Analista de Desenvolvimento Social e Urbano I · Nível superior · Banca Vunesp · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-cdhu-desenvolvimento-social-2027-simulados-3d.webp",
+        "/assets/capa-cdhu-desenvolvimento-social-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo (CDHU)",
+        "cargo": "Analista de Desenvolvimento Social e Urbano I",
+        "salario": "R$ 9.809,18",
+        "vagas": 13,
+        "taxa": "R$ 105,00",
+        "inscricoes": "11/01/2027 a 18/02/2027",
+        "requisito": "Bacharelado em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia",
+        "url": "https://www.vunesp.com.br/CDHU2601",
+        "paginas": 1840,
+        "questoes": 1555
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": false,
+      "source": "Vunesp, edital nº 01/2026 da CDHU e rerratificação de 21/12/2026 — inscrições de 11/01/2027 a 18/02/2027; prova objetiva prevista para 11/04/2027, em 12 cidades de São Paulo",
+      "sourceUrl": "https://www.vunesp.com.br/CDHU2601"
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "São Paulo"
+    },
+    "guia": "concurso-cdhu-2027"
+  },
   "pge-ba-analista-apoio-juridico-2027": {
     "slug": "pge-ba-analista-apoio-juridico-2027",
     "active": true,
