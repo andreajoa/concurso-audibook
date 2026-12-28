@@ -1,0 +1,23 @@
+name: oficina
+on:
+  push:
+    branches: [claude/oficina]
+    paths: [gatilho.txt]
+permissions: {contents: write}
+concurrency: {group: oficina, cancel-in-progress: false}
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: {GH_TOKEN: '${{ secrets.GITHUB_TOKEN }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - name: rodar o passo e devolver o resultado no rascunho
+        run: |
+          read ID SZ N < gatilho.txt
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$ID > e.zip && test "$(stat -c%s e.zip)" -eq $SZ
+          mkdir o && unzip -q e.zip -d o && cd o && touch ../marca && sleep 1
+          set +e; bash cmd.sh > log.txt 2>&1; c=$?; echo "SAIDA $c" >> log.txt; echo "saida do passo: $c"
+          find . -type f -newer ../marca -not -path '*/__pycache__/*' -not -name cmd.sh > ../l.txt; zip -q ../r.zip -@ < ../l.txt; cd ..
+          gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=oficina_res_$N.zip" -H 'Content-Type: application/zip' --input r.zip --jq .id
+          exit $c
