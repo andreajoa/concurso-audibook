@@ -290,6 +290,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1696,
         'topics': ['sp águas', 'recursos hídricos', 'outorga', 'gabarito', 'simulado'],
     },
+    'cdhu-arquiteto-2027': {
+        'pages': 1994,
+        'topics': ['cdhu', 'arquiteto', 'habitação', 'urbanismo', 'gabarito', 'simulado'],
+    },
     'cdhu-engenheiro-civil-2027': {
         'pages': 1716,
         'topics': ['cdhu', 'engenheiro', 'habitação', 'geotecnia', 'gabarito', 'simulado'],

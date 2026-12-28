@@ -30456,6 +30456,232 @@
     },
     "guia": "concurso-cdhu-2027"
   },
+  "cdhu-arquiteto-2027": {
+    "slug": "cdhu-arquiteto-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Arquiteto I",
+    "examBoard": "Vunesp (Fundação Vunesp)",
+    "category": "Concursos públicos",
+    "name": "Apostila CDHU 2027 Arquiteto (Vunesp) em PDF + audiobook",
+    "shortName": "CDHU — Arquiteto I",
+    "edition": "Pós-edital · edição de 28/12/2026 · edital nº 01/2026 com a rerratificação de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Arquitetos e urbanistas com registro no CAU que disputam as 24 vagas de Arquiteto I da CDHU em São Paulo",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_CDHU_ARQUITETO_2027",
+    "description": "Apostila digital para Arquiteto I da CDHU, a companhia de habitação do Estado de São Paulo, feita pelo edital nº 01/2026 da Vunesp, item por item do programa. PDF único de 1.994 páginas com 1.679 questões comentadas de cinco alternativas, contando os 2 simulados de 70 questões na divisão da prova. Traz Português, Matemática, Raciocínio Lógico, Administração Pública, Lei 14.133/2021, Lei das Estatais, acesso à informação e LGPD, habitação de interesse social e a história da CDHU, projeto e urbanismo, paisagismo, mobilidade, teoria e história da arquitetura, conforto, acessibilidade, favelas e regularização fundiária, loteamentos e incorporações, licenciamento ambiental, estruturas, fundações, orçamento, restauro, CAD, BIM e GIS. Inclui lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.994 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)",
+      "1.679 questões comentadas com cinco alternativas, no formato da prova",
+      "2 simulados de 70 questões na divisão do edital: 40 básicas e 30 de arquitetura e urbanismo",
+      "Projeto, urbanismo e paisagismo, com contas de índice urbanístico e escala",
+      "Favelas, Reurb, loteamentos, condomínios e incorporações",
+      "Licenciamento ambiental pela Lei nº 15.190/2025, já em vigor",
+      "Mobilidade, saneamento, clima e redução de riscos",
+      "Teoria e história da arquitetura, com a habitação social em São Paulo",
+      "Lei seca completa e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "cdhu-arquiteto-2027/images/capa.png",
+      "pdfKey": "cdhu-arquiteto-2027/docs/apostila-cdhu-arquiteto-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_CDHU_Arquiteto.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - CDHU Arquiteto (revisão da véspera)",
+        "key": "cdhu-arquiteto-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_CDHU_Arquiteto.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova da Vunesp e a Língua Portuguesa",
+          "key": "cdhu-arquiteto-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática e raciocínio lógico",
+          "key": "cdhu-arquiteto-2027/audio/pt-br-v1/02-matematica-e-raciocinio-logico.mp3",
+          "downloadName": "02-matematica-e-raciocinio-logico.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Administração Pública e Lei de Licitações",
+          "key": "cdhu-arquiteto-2027/audio/pt-br-v1/03-administracao-publica-e-licitacoes.mp3",
+          "downloadName": "03-administracao-publica-e-licitacoes.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Lei das Estatais, LAI, LGPD, habitação e a CDHU",
+          "key": "cdhu-arquiteto-2027/audio/pt-br-v1/04-estatais-transparencia-e-habitacao.mp3",
+          "downloadName": "04-estatais-transparencia-e-habitacao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Favelas, loteamentos, incorporações, meio ambiente e riscos",
+          "key": "cdhu-arquiteto-2027/audio/pt-br-v1/05-favelas-meio-ambiente-e-riscos.mp3",
+          "downloadName": "05-favelas-meio-ambiente-e-riscos.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Projeto, urbanismo, mobilidade, história e profissão",
+          "key": "cdhu-arquiteto-2027/audio/pt-br-v1/06-projeto-mobilidade-e-historia.mp3",
+          "downloadName": "06-projeto-mobilidade-e-historia.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Estruturas, fundações, orçamento e execução de obras",
+          "key": "cdhu-arquiteto-2027/audio/pt-br-v1/07-estruturas-fundacoes-e-orcamento.mp3",
+          "downloadName": "07-estruturas-fundacoes-e-orcamento.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Estatística, topografia, restauro, BIM, patologia e incêndio",
+          "key": "cdhu-arquiteto-2027/audio/pt-br-v1/08-infraestrutura-restauro-bim-e-incendio.mp3",
+          "downloadName": "08-infraestrutura-restauro-bim-e-incendio.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da CDHU para Arquiteto?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.994 páginas, 1.679 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Qual é o salário de Arquiteto da CDHU?",
+        "a": "R$ 13.778,50 por mês, em regime CLT, com jornada de 40 horas semanais. O valor é o da rerratificação de 21/12/2026. O edital de abertura trazia R$ 9.809,18, e por isso muitas notícias ainda mostram o número menor."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para Arquiteto no concurso da CDHU em São Paulo?",
+        "a": "São 24 vagas: 23 de ampla concorrência e 1 para pessoa com deficiência. É o segundo cargo com mais vagas do edital, atrás só de Engenheiro Civil."
+      },
+      {
+        "id": "requisitos",
+        "q": "O que precisa para ser Arquiteto I da CDHU?",
+        "a": "Diploma de bacharel em Arquitetura e Urbanismo e registro no CAU."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da CDHU para Arquiteto?",
+        "a": "Está prevista para 11/04/2027, com 4 horas de duração. As inscrições vão das 10h de 11/01/2027 às 23h59 de 18/02/2027, no site da Vunesp, com taxa de R$ 105,00 e boleto até 19/02/2027."
+      },
+      {
+        "id": "cidades-prova",
+        "q": "Tem prova para arquiteto da CDHU em Campinas, Santos ou no interior de São Paulo?",
+        "a": "Sim. O edital prevê 12 cidades: Araçatuba, Araraquara, Bauru, Campinas, Marília, Presidente Prudente, Ribeirão Preto, Santos, São José do Rio Preto, São José dos Campos, São Paulo e Sorocaba. Você escolhe a cidade na inscrição."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "Onde o Arquiteto da CDHU vai trabalhar?",
+        "a": "Na capital, na Região Metropolitana de São Paulo ou em outras localidades do Estado, conforme a necessidade da companhia. O edital não reserva vagas de Arquiteto a uma regional específica. Na admissão, a escolha segue a classificação e as vagas disponíveis."
+      },
+      {
+        "id": "o-que-faz",
+        "q": "O que faz um arquiteto na CDHU?",
+        "a": "O edital divide o trabalho em áreas: ação em favelas, regularização fundiária e registro de imóveis, projetos, terras e leiaute dos escritórios. Entram vistorias, análise de projetos de urbanismo, memoriais, aprovação e estudos de viabilidade de terrenos."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Vunesp para Arquiteto da CDHU?",
+        "a": "São 70 questões de cinco alternativas: 15 de Língua Portuguesa, 10 de Matemática, 5 de Raciocínio Lógico, 10 de Administração Pública e 30 de Conhecimentos Específicos. Para Arquiteto, a prova objetiva é a única prova de conhecimentos."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima no concurso da CDHU?",
+        "a": "São 50 pontos em 100, o que dá pelo menos 35 acertos nas 70 questões, sem zerar nenhum dos blocos. Errar não desconta ponto."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Arquiteto da CDHU?",
+        "a": "Projeto de arquitetura, urbanismo e paisagismo, habitação de interesse social, favelas, parcelamento do solo, incorporações, mobilidade, meio ambiente, saneamento, redução de riscos, teoria e história, conforto, acessibilidade, estruturas, orçamento, restauro, AutoCAD, BIM, GIS e legislação."
+      },
+      {
+        "id": "ambiental",
+        "q": "A nova lei do licenciamento ambiental cai na prova da CDHU?",
+        "a": "O programa de Arquiteto traz meio ambiente e licenciamento, e a Lei nº 15.190/2025 está em vigor. A apostila já usa essa lei, com a Lei Complementar nº 140/2011, o Código Florestal e o SNUC na lei seca."
+      },
+      {
+        "id": "leis-sp",
+        "q": "Quais leis de São Paulo o arquiteto deve estudar para a CDHU?",
+        "a": "A Lei nº 905/1975, a Lei nº 12.801/2008, o Plano Plurianual 2024-2027, a parte de desenvolvimento urbano e meio ambiente da Constituição paulista, o Código Sanitário do Estado e a política estadual de mudanças climáticas."
+      },
+      {
+        "id": "isencao",
+        "q": "Quem doa sangue tem isenção da taxa no concurso da CDHU?",
+        "a": "Sim, com pelo menos 3 doações nos 12 meses anteriores à publicação do edital. Estudante que ganha menos de 2 salários mínimos ou está desempregado pode pedir 50% de desconto. Os dois pedidos são feitos em 11 e 12/01/2027, no site da Vunesp."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da CDHU?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila CDHU 2027 Arquiteto (Vunesp) PDF",
+    "seoDescription": "Apostila CDHU Arquiteto SP, prova 11/04/2027: 1.679 questões comentadas, urbanismo, habitação, 2 simulados e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "CDHU 2027 • ARQUITETO I • VUNESP",
+      "cover3d": "/assets/capa-cdhu-arquiteto-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "CDHU: 24 vagas para arquiteto em São Paulo, com salário de R$ 13.778,50. 1.679 questões comentadas",
+      "shortTag": "CDHU · Arquiteto",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.994 páginas: todo o programa do edital"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 70 + 1.539 questões comentadas"
+        },
+        {
+          "titulo": "Habitação, Cidade e Lei Seca",
+          "detalhe": "Estatuto da Cidade, Reurb, licenciamento e 14.133"
+        }
+      ],
+      "subheadline": "Arquiteto I · Nível superior com CAU · Banca Vunesp · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-cdhu-arquiteto-2027-simulados-3d.webp",
+        "/assets/capa-cdhu-arquiteto-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo (CDHU)",
+        "cargo": "Arquiteto I",
+        "salario": "R$ 13.778,50",
+        "vagas": 24,
+        "taxa": "R$ 105,00",
+        "inscricoes": "11/01/2027 a 18/02/2027",
+        "requisito": "Graduação em Arquitetura e Urbanismo e registro no CAU",
+        "url": "https://www.vunesp.com.br/CDHU2601",
+        "paginas": 1994,
+        "questoes": 1679
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": false,
+      "source": "Vunesp, edital nº 01/2026 da CDHU e rerratificação de 21/12/2026 — inscrições de 11/01/2027 a 18/02/2027; prova objetiva prevista para 11/04/2027, em 12 cidades de São Paulo",
+      "sourceUrl": "https://www.vunesp.com.br/CDHU2601"
+    },
+    "regiao": {
+      "uf": "SP",
+      "estado": "São Paulo",
+      "cidade": "São Paulo"
+    },
+    "guia": "concurso-cdhu-2027"
+  },
   "pge-ba-analista-apoio-juridico-2027": {
     "slug": "pge-ba-analista-apoio-juridico-2027",
     "active": true,
