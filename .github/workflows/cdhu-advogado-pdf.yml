@@ -6,14 +6,14 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: cdhu-advogado-2027
+  group: cdhu-advogado-2027-pdf
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 960908973
-  SRC_SIZE: 23881548
-  RES_ASSET: 960908973
-  RES_SIZE: 23881548
+  SRC_ASSET: 960912315
+  SRC_SIZE: 23881605
+  RES_ASSET: 960912315
+  RES_SIZE: 23881605
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
