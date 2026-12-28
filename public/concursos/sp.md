@@ -65,7 +65,7 @@ Conferido em 22/12/2026 por levantamento em notícias publicadas pelo PCI Concur
 | Prefeitura da Estância Turística de Itu | Fundamental, Médio, Técnico, Superior | 94 | R$ 2.220,82 a R$ 18.847,36 | R$ 35,00 a R$ 74,00 | até 15/02/2027 | 21/03/2027 |
 | Prefeitura de Tatuí | Fundamental, Médio, Técnico, Superior | 40 | R$ 1.935,99 a R$ 18.960,98 | R$ 10,28 a R$ 23,99 | de 18/01/2027 a 15/02/2027 | 04/04/2027 |
 | Seduc - Secretaria da Educação do Estado de São Paulo (Professor de Ensino Fundamental e Médio) | Superior | 5000 | R$ 3.478,13 a R$ 5.565,00 | R$ 64,00 | até 15/02/2027 | 25/04/2027 |
-| CDHU - Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo | Médio, Superior | 100 | R$ 6.580,98 a R$ 16.388,66 | R$ 69,50 a R$ 105,00 | de 11/01/2027 a 18/02/2027 | ver edital |
+| CDHU - Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo | Médio, Superior | 100 | R$ 6.580,98 a R$ 16.388,66 | R$ 69,50 a R$ 105,00 | de 11/01/2027 a 18/02/2027 | 11/04/2027 |
 | Câmara de Alumínio (Contador) | Superior | 1 | R$ 6.890,00 | R$ 115,00 | de 11/01/2027 a 22/02/2027 | ver edital |
 
 ## Quais concursos em São Paulo fecham a inscrição primeiro?
