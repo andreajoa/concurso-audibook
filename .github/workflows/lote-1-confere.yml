@@ -4,12 +4,13 @@ on:
     branches: [claude/lote-1-confere]
     paths: ['.github/workflows/lote-1-confere.yml', 'ops/lote-1/**']
 permissions:
-  contents: read
+  contents: write
 jobs:
   amostra:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: python -m pip install -q boto3 pypdf
@@ -27,12 +28,15 @@ jobs:
         env:
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-      - uses: actions/upload-artifact@v4
-        with: { name: amostra, path: sai, retention-days: 3 }
+      - run: |
+          mkdir -p ops/lote-1/saida && cp sai/* ops/lote-1/saida/
+          git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add ops/lote-1/saida && git commit -qm "Lote 1: amostra [skip ci]"
+          for _ in 1 2 3; do git pull -q --rebase origin claude/lote-1-confere && git push -q origin HEAD:claude/lote-1-confere && break; sleep 5; done
   capas:
     strategy:
       fail-fast: false
-      matrix: { m: [macos-14, macos-15, macos-15-intel] }
+      matrix: { m: [macos-15-intel] }
     runs-on: ${{ matrix.m }}
     timeout-minutes: 30
     steps:
@@ -54,5 +58,8 @@ jobs:
           soc = Image.new('RGB', (1200, 630), (13, 33, 58)); soc.paste(c0, ((1200 - w) // 2, (630 - h) // 2), c0); soc.save(f'sai/{s}.jpg', 'JPEG', quality=86, optimize=True)
           PY
           done
-      - uses: actions/upload-artifact@v4
-        with: { name: 'capas-${{ matrix.m }}', path: sai, retention-days: 7 }
+      - run: |
+          mkdir -p ops/lote-1/saida && cp sai/* ops/lote-1/saida/
+          git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add ops/lote-1/saida && git commit -qm "Lote 1: capas [skip ci]"
+          for _ in 1 2 3; do git pull -q --rebase origin claude/lote-1-confere && git push -q origin HEAD:claude/lote-1-confere && break; sleep 5; done
