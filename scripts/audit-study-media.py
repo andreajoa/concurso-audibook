@@ -310,6 +310,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1510,
         'topics': ['distrito federal', 'topografia', 'poligonal', 'nivelamento', 'gabarito', 'simulado'],
     },
+    'seec-df-tecnico-agrimensura-2027': {
+        'pages': 1660,
+        'topics': ['distrito federal', 'agrimensura', 'fotointerpretação', 'parcelamento', 'gabarito', 'simulado'],
+    },
     'seec-df-tecnico-agropecuaria-2027': {
         'pages': 2968,
         'topics': ['distrito federal', 'agropecuária', 'brucelose', 'agrotóxico', 'gabarito', 'simulado'],
