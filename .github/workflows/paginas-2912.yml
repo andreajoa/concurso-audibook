@@ -1,0 +1,60 @@
+name: Páginas do site com a contagem nova dos PDFs
+# 29/12/2026: correções de conteúdo mudaram o número de páginas
+on:
+  push:
+    branches: [claude/paginas-2912]
+    paths: ['.github/workflows/paginas-2912.yml']
+permissions:
+  contents: write
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      SLUGS: 'cdhu-arquiteto-2027:1992 cdhu-engenheiro-civil-2027:1717 cdhu-desenvolvimento-social-2027:1842 seec-df-tecnico-edificacao-2027:2042 seec-df-engenharia-civil-2027:1913 seec-df-arquitetura-2027:2191 cdhu-advogado-2027:2954'
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/paginas-2912 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pillow numpy boto3 pypdf
+      - name: Amostras a partir do PDF no R2, com a contagem conferida
+        run: |
+          python - <<'PY'
+          import os, time, boto3
+          from pypdf import PdfReader, PdfWriter
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          for x in os.environ['SLUGS'].split():
+              slug, n = x.split(':')
+              for _ in range(60):
+                  s3.download_file('apostila', f'{slug}/docs/apostila-{slug}.pdf', 'full.pdf')
+                  r = PdfReader('full.pdf')
+                  if len(r.pages) == int(n): break
+                  time.sleep(45)
+              assert len(r.pages) == int(n), (slug, len(r.pages), n)
+              w = PdfWriter()
+              for i in range(11): w.add_page(r.pages[i])
+              w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+              with open(f'public/amostras/{slug}.pdf', 'wb') as fh: w.write(fh)
+              print('AMOSTRA_OK', slug, n, os.path.getsize(f'public/amostras/{slug}.pdf'))
+          os.remove('full.pdf')
+          PY
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Gerar HTML, sitemap, llms e feed
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: npm run verify && npm run verify:seo
+      - name: Gravar no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/paginas-2912.yml
+          git add -A public content products
+          git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
+          git commit -q -m "Páginas e amostras das 7 apostilas corrigidas, geradas na nuvem (build-seo)"
+          git push -q origin HEAD:claude/paginas-2912
