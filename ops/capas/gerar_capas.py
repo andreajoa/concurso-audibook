@@ -270,7 +270,7 @@ SPEC = {
    simulados=['2 simulados de 60 questões • 5 alternativas', '20 Noções de Direito + 40 Conhecimentos Específicos', 'gabarito comentado questão a questão'],
    terceiro=('LEI SECA COMPLETA', ['CE-PE • Leis 6.425 e 6.123 • LC 137 e 317', 'CP • CPP • Drogas • Hediondos • Desarmamento', 'ECA • Maria da Penha • Tortura • Lei 12.850'])),
  'pc-pe-agente-de-policia-2026': dict(sim_t1='SIMULADOS', sigla='PC-PE', cobre='POLÍCIA CIVIL DE PERNAMBUCO', ed='EDITAL Nº 1 – PCPE/2026 • CEBRASPE', lomb=['PC-PE', 'AGENTE', 'DE POLÍCIA'],
-   completa=('AGENTE', 'DE POLÍCIA', ['1.200 vagas • 1.834 questões comentadas • 5 alternativas', 'Penal • Processo Penal • Leis Especiais • Legislação de PE', 'Contabilidade • Estatística • Português • Informática • RLM']),
+   completa=('AGENTE', 'DE POLÍCIA', ['Cebraspe • 934 páginas • 2.006 questões comentadas', 'Penal • Processo Penal • Leis Especiais • Legislação de PE', 'Português • Informática • Contabilidade • 81 ilustrações']),
    simulados=['2 simulados de 60 questões • 5 alternativas', '20 Noções de Direito + 40 Conhecimentos Específicos', 'gabarito comentado questão a questão'],
    terceiro=('LEI SECA COMPLETA', ['CE-PE • Leis 6.425 e 6.123 • LC 137 e 317', 'CP • CPP • Drogas • Hediondos • Desarmamento', 'ECA • Maria da Penha • Tortura • Lei 12.850'])),
  'guarda-municipal-campinas-2026': dict(sim_t1='SIMULADOS', sigla='GCM CAMPINAS', cobre='PREFEITURA MUNICIPAL DE CAMPINAS • SP', ed='EDITAL Nº 02/2026 • VUNESP', lomb=['GCM', 'CAMPINAS', 'GUARDA MUNICIPAL'],
