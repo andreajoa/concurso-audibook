@@ -1559,5 +1559,60 @@
   ],
   "resumo": "Concurso da CDHU, companhia de habitação do Estado de São Paulo, organizado pela Vunesp, com 100 vagas. Engenheiro I (Engenharia Civil) tem 25 vagas e salário de R$ 13.778,50, valor corrigido pela rerratificação de 21/12/2026. Arquiteto I tem 24 vagas e o mesmo salário. Analista de Desenvolvimento Social e Urbano I tem 13 vagas e salário de R$ 9.809,18. Advogado I tem 9 vagas e salário de R$ 9.809,18. Inscrições de 11/01/2027 a 18/02/2027, com taxa de R$ 105,00 para nível superior e R$ 69,50 para nível médio. Prova objetiva prevista para 11/04/2027, em 12 cidades paulistas.",
   "capturedAt": "2026-12-28"
+ },
+ {
+  "id": "df-seec-001-2026",
+  "orgao": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF)",
+  "municipio": "Brasília",
+  "uf": "DF",
+  "banca": "Consulpam",
+  "edital": "Edital nº 001/2026, no DODF nº 235, de 21/12/2026",
+  "status": "previsto",
+  "inscricaoInicio": "2027-01-14",
+  "inscricaoFim": "2027-02-05",
+  "dataProva": "2027-04-25",
+  "dataProvaConfirmada": false,
+  "vagas": 217,
+  "salarioMin": 7122.26,
+  "salarioMax": 11433.75,
+  "escolaridade": [
+   "tecnico",
+   "superior"
+  ],
+  "cargos": [
+   "Arquitetura",
+   "Engenharia Civil",
+   "Engenharia Agronômica",
+   "Engenharia Ambiental",
+   "Geografia",
+   "Agente de Unidade de Conservação de Parques",
+   "Engenharia de Agrimensura",
+   "Engenharia Elétrica",
+   "Engenharia Florestal",
+   "Engenharia de Segurança do Trabalho",
+   "Engenharia Mecânica",
+   "Geologia",
+   "Geoprocessamento",
+   "Engenharia Agrícola",
+   "Engenharia Cartográfica",
+   "Engenharia de Alimentos",
+   "Engenharia de Transportes",
+   "Técnico em Segurança do Trabalho",
+   "Técnico em Agropecuária",
+   "Técnico em Topografia",
+   "Técnico em Edificação",
+   "Técnico em Desenho",
+   "Técnico de Estradas",
+   "Técnico em Agrimensura",
+   "Técnico em Eletrotécnica"
+  ],
+  "taxaInscricao": 130.0,
+  "sourceUrl": "https://www.consulpam.com.br/",
+  "editalUrl": "https://www.consulpam.com.br/",
+  "produtos": [
+   "seec-df-engenharia-civil-2027"
+  ],
+  "resumo": "Concurso da Secretaria de Economia do Distrito Federal para a carreira Planejamento Urbano e Infraestrutura, organizado pelo Instituto Consulpam: 217 vagas imediatas e cadastro de reserva. Analista-Especialista recebe R$ 11.433,75 e Analista-Técnico, R$ 7.122,26, por 40 horas semanais. Engenharia Civil tem 34 vagas e 50 de cadastro de reserva. Inscrições de 14/01 a 05/02/2027, com taxa de R$ 130,00 ou R$ 100,00. Provas objetiva e discursiva previstas para 25/04/2027, em Brasília.",
+  "capturedAt": "2026-12-28"
  }
 ]
