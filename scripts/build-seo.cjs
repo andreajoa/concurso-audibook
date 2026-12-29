@@ -1102,6 +1102,7 @@ for (const p of encerrados) {
     (abertos.length ? '<section class="combo-section combo-cross" id="abertos"><h2>Concursos abertos parecidos</h2>' +
       '<p class="combo-lead">Mesma região, área ou banca: quem estudou para este concurso aproveita boa parte da preparação nestes.</p>' +
       `<div class="ac-grid">${abertos.map(o => apostilaCard(o)).join('')}</div></section>` : '') +
+    (p.slug.startsWith('see-sp-professor-') ? '<section class="combo-section"><h2>Vagas por região e cidade de prova</h2><p>Veja como foram distribuídas as vagas nas 11 regiões de classificação: <a href="/concurso-professor-see-sp-2027">concurso professor SEE-SP 2027 por região e cidade</a>.</p></section>' : '') +
     simuladosEncerrados.filter(s => s.storefront.apostila === p.slug).map(s => `<section class="combo-section"><h2>Simulados deste concurso</h2><p><a href="/simulados/${s.slug}">${esc(s.shortName)}</a>: formato da prova e amostra em PDF.</p></section>`).join('') +
     '<section class="combo-section"><h2>Vai ter novo concurso?</h2><p>Quando o órgão publicar um novo edital, a Trilha Aprova prepara a edição atualizada. ' +
     'Entre no <a href="/membros">Clube Trilha Aprova</a> (grátis) para receber por e-mail cada apostila nova, ou acompanhe os editais abertos em <a href="/concursos">concursos por estado e cidade</a>.</p></section>' +

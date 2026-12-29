@@ -26,8 +26,8 @@ test('cupom desconhecido ou vazio é recusado', () => {
 
 test('e-mail do cupom renderiza layout da Trilha Aprova com código, preço com 10% OFF e prazo 23h', () => {
   const { couponRecoveryEmailHtml } = require('../lib/email');
-  const { getSellableProduct } = require('../lib/catalog');
-  const product = getSellableProduct('banestes-tecnico-bancario-2026');
+  const { getProduct } = require('../lib/catalog'); // o teste é do layout: não depende de a prova já ter passado
+  const product = getProduct('banestes-tecnico-bancario-2026');
   const coupon = validateCoupon('TRILHA10', new Date('2026-12-07T18:00:00-03:00'));
   const html = couponRecoveryEmailHtml({
     name: 'Andrea', product, coupon, finalCents: applyDiscount(product.priceCents, coupon),

@@ -4,7 +4,7 @@ const catalog = require('../products/catalog.json');
 const { sellable } = require('../lib/exam-watch.js');
 const { classifyProduct, productH1, buildTaxonomyHubs } = require('../lib/taxonomy.js');
 
-const products = Object.values(catalog).filter(p => p && p.active === true && sellable(p) && p.kind !== 'simulados');
+const products = Object.values(catalog).filter(p => p && p.active === true && sellable(p, new Date('2026-12-29T15:00:00Z')) && p.kind !== 'simulados');
 
 test('todo produto ativo gera H1 transacional claro (Apostila/Curso/Cadernos/Kit)', () => {
   for (const p of products) {
