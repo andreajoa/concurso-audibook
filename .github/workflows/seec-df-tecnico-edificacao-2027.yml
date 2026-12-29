@@ -10,10 +10,10 @@ concurrency:
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 962575782
-  SRC_SIZE: 19409917
-  RES_ASSET: 962575782
-  RES_SIZE: 19409917
+  SRC_ASSET: 965293555
+  SRC_SIZE: 19405691
+  RES_ASSET: 965293555
+  RES_SIZE: 19405691
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: seec-df-tecnico-edificacao-2027, PASTA: 'SEEC-DF Técnico em Edificação 2027', MINPAG: 850, VIVO: 0, DEVE: 'SEEC-DF|Técnico em Edificação|2.327 questões|Gabarito comentado — Simulado 2|MÓDULO 32', NAO: 'CDHU|Vunesp|PPGE|Engenheiro I (Civil)|Condephaat|código 024|Analista de Gestão Educacional'}
+          - {SLUG: seec-df-tecnico-edificacao-2027, PASTA: 'SEEC-DF Técnico em Edificação 2027', MINPAG: 850, VIVO: 1, DEVE: 'SEEC-DF|Técnico em Edificação|2.327 questões|Gabarito comentado — Simulado 2|MÓDULO 32', NAO: 'CDHU|Vunesp|PPGE|Engenheiro I (Civil)|Condephaat|código 024|Analista de Gestão Educacional'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -96,8 +96,10 @@ jobs:
           s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
                             aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
           key = f'{slug}/docs/apostila-{slug}.pdf'
+          import pymupdf
+          n = len(pymupdf.open('v1/apostila.pdf')); print('PAGINAS', n); assert n == 2043, n
           if os.environ['VIVO'] == '1':
-              s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/_antes_20261216/apostila-{slug}.pdf', CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+              s3.copy_object(Bucket='apostila', Key=f'{slug}/docs/_antes_20261229/apostila-{slug}.pdf', CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
           s3.upload_file('v1/apostila.pdf', 'apostila', key, ExtraArgs={'ContentType': 'application/pdf'})
           h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize('v1/apostila.pdf'); print('R2_OK', key, h['ContentLength'])
           PY
@@ -110,14 +112,6 @@ jobs:
       matrix:
         include:
           - {SLUG: seec-df-tecnico-edificacao-2027, nome: 01-a-prova-e-a-lingua-portuguesa}
-          - {SLUG: seec-df-tecnico-edificacao-2027, nome: 02-matematica-logica-e-atualidades}
-          - {SLUG: seec-df-tecnico-edificacao-2027, nome: 03-legislacao-do-df-maria-da-penha-e-socorros}
-          - {SLUG: seec-df-tecnico-edificacao-2027, nome: 04-tecnologia-licitacao-e-projeto-basico}
-          - {SLUG: seec-df-tecnico-edificacao-2027, nome: 05-normas-desenho-bim-e-urbanismo}
-          - {SLUG: seec-df-tecnico-edificacao-2027, nome: 06-execucao-de-obras-e-materiais}
-          - {SLUG: seec-df-tecnico-edificacao-2027, nome: 07-solos-instalacoes-e-orcamento}
-          - {SLUG: seec-df-tecnico-edificacao-2027, nome: 08-topografia-estabilidade-e-discursiva}
-          - {SLUG: seec-df-tecnico-edificacao-2027, nome: resumo}
     env:
       N: ${{ matrix.nome }}
       SLUG: ${{ matrix.SLUG }}
@@ -207,6 +201,7 @@ jobs:
           slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
           s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
                             aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.copy_object(Bucket='apostila', Key=f'{slug}/audio/_antes_20261229/{n}.mp3', CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
           s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
           h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
           PY
