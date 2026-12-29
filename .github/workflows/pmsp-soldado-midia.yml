@@ -1,0 +1,51 @@
+name: PM-SP Soldado - PDF da edição de 29/12/2026 no R2
+# Guarda cópia do PDF e da capa atuais e sobe os novos na MESMA chave. Não toca nos áudios.
+on:
+  push:
+    branches: [claude/pmsp-soldado-midia]
+    paths: ['.github/workflows/pmsp-soldado-midia.yml']
+permissions:
+  contents: write
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ASSET_ID: '965641642'
+      SLUG: pm-sp-aluno-soldado-2027
+      SHA256: 236b374c597afa9784c5fd595d581ba77158dc00d09c39a86dc3ac44b3e4f3bf
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q boto3 pypdf pillow
+      - run: |
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$ASSET_ID" > /tmp/novo.pdf
+          echo "$SHA256  /tmp/novo.pdf" | sha256sum -c
+      - run: |
+          python - <<'PY'
+          import os, io, boto3
+          from botocore.exceptions import ClientError
+          from pypdf import PdfReader
+          from PIL import Image
+          slug = os.environ['SLUG']; B = 'apostila'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          assert len(PdfReader('/tmp/novo.pdf').pages) == 518
+          pdf = f'{slug}/docs/apostila-{slug}.pdf'; capa = f'{slug}/images/capa.png'
+          def existe(k):
+              try: return s3.head_object(Bucket=B, Key=k)['ContentLength']
+              except ClientError: return None
+          for k, c in ((pdf, f'{slug}/docs/_antes_20261229/apostila-{slug}.pdf'), (capa, f'{slug}/images/_antes_20261229/capa.png')):
+              if existe(c) is None:   # nunca sobrescreve a cópia da edição anterior
+                  s3.copy_object(Bucket=B, Key=c, CopySource={'Bucket': B, 'Key': k})
+              assert existe(c); print('COPIA_OK', c, existe(c))
+          Image.open(f'public/assets/capa-{slug}-completa-3d.webp').save('/tmp/capa.png')
+          for f, k, t in (('/tmp/novo.pdf', pdf, 'application/pdf'), ('/tmp/capa.png', capa, 'image/png')):
+              s3.upload_file(f, B, k, ExtraArgs={'ContentType': t, 'CacheControl': 'private, no-store'})
+              assert existe(k) == os.path.getsize(f); print('R2_OK', k, existe(k))
+          b = io.BytesIO(); s3.download_fileobj(B, pdf, b); assert b.getvalue() == open('/tmp/novo.pdf', 'rb').read(); print('PDF conferido byte a byte')
+          PY
