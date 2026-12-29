@@ -49,7 +49,9 @@ def fecha():
     m = WhisperModel('large-v3-turbo', compute_type='int8'); norma = lambda x: re.sub(r'[^a-zà-ú]', '', x.lower())
     P = [(f, *x) for f in F for x in json.load(open(f[:-3] + 'json'))]; novo = set(json.load(open('novo.json'))) if os.path.exists('novo.json') else set()
     alvo = [p for p in P if any(y in p[1] or p[1] in y for y in novo)]
-    B = [p for p in P if p not in alvo and 60 < len(p[1]) < 420 and re.search(r'(?i)[pbtdcgfv]r', p[1]) and len(re.findall(r'\d|\b[A-Z]\b', p[1])) < 4]; n = 10; B = [B[int(i * len(B) / n)] for i in range(min(n, len(B)))]
+    B = [p for p in P if p not in alvo and 60 < len(p[1]) < 420 and re.search(r'(?i)[pbtdcgfv]r', p[1]) and len(re.findall(r'\d|\b[A-Z]\b', p[1])) < 4]
+    if len(B) < 8: B = [p for p in P if p not in alvo and 40 < len(p[1])]
+    n = 10; B = [B[int(i * len(B) / n)] for i in range(min(n, len(B)))]
     def ouve(p):
         f, x, a, z = p; w = wave.open(f); sr = w.getframerate(); w.setpos(int(a * sr)); au = np.frombuffer(w.readframes(int((z - a) * sr)), '<i2').astype(np.float32) / 32768
         au = np.interp(np.arange(0, len(au), sr / 16000), np.arange(len(au)), au).astype(np.float32)
