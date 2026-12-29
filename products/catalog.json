@@ -30474,6 +30474,258 @@
     },
     "guia": "concurso-seec-df-2027"
   },
+  "seec-df-tecnico-agrimensura-2027": {
+    "slug": "seec-df-tecnico-agrimensura-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Técnico de Planejamento Urbano e Infraestrutura, Técnico em Agrimensura",
+    "examBoard": "Consulpam (Instituto Consulpam)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEC-DF 2027 Técnico em Agrimensura (Consulpam) em PDF + audiobook",
+    "shortName": "SEEC-DF — Técnico em Agrimensura",
+    "edition": "Pós-edital · edição de 29/12/2026 · edital nº 001/2026, publicado no DODF nº 235, de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em agrimensura com graduação em qualquer área que disputam as 4 vagas e o cadastro de reserva da SEEC-DF, em Brasília",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_TECNICO_AGRIMENSURA_2027",
+    "description": "Apostila digital para Técnico em Agrimensura da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 1.660 páginas com 2.745 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, segue os 9 itens do edital: escalas, unidades, coordenadas, erros, azimutes e rumos; medição de distâncias; irradiação, caminhamento, poligonais e áreas; nivelamento, curvas de nível e levantamento planialtimétrico; estação total, GPS, datum, UTM e georreferenciamento; fotointerpretação nas ciências agrárias, laudo de vistoria, valor da terra e das benfeitorias e documentos cartoriais; projeto de parcelamento territorial; AutoCAD e MicroStation; e noções de projetos de obras. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.660 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "2.745 questões comentadas com quatro alternativas, no formato da prova",
+      "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de agrimensura",
+      "Módulo da prova discursiva, com método, temas e texto-modelo",
+      "Os 9 itens do programa de Agrimensura, com quadro que mostra onde está cada um",
+      "Laudo de vistoria, valor da terra e das benfeitorias e leitura de matrícula, com exemplos",
+      "Projeto de parcelamento pela Lei nº 6.766/1979 e pela Lei Complementar nº 1.027/2023, do DF",
+      "AutoCAD e MicroStation lado a lado, com a tabela de comandos equivalentes",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seec-df-tecnico-agrimensura-2027/images/capa.png",
+      "pdfKey": "seec-df-tecnico-agrimensura-2027/docs/apostila-seec-df-tecnico-agrimensura-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEC_DF_Tecnico_Agrimensura.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEC-DF Técnico em Agrimensura (revisão da véspera)",
+        "key": "seec-df-tecnico-agrimensura-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEC_DF_Tecnico_Agrimensura.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seec-df-tecnico-agrimensura-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática, lógica, atualidades e Distrito Federal",
+          "key": "seec-df-tecnico-agrimensura-2027/audio/pt-br-v1/02-matematica-logica-e-atualidades.mp3",
+          "downloadName": "02-matematica-logica-e-atualidades.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Legislação do DF, Maria da Penha e primeiros socorros",
+          "key": "seec-df-tecnico-agrimensura-2027/audio/pt-br-v1/03-legislacao-do-df-maria-da-penha-e-socorros.mp3",
+          "downloadName": "03-legislacao-do-df-maria-da-penha-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Tecnologia, normas técnicas e georreferenciamento",
+          "key": "seec-df-tecnico-agrimensura-2027/audio/pt-br-v1/04-tecnologia-normas-e-georreferenciamento.mp3",
+          "downloadName": "04-tecnologia-normas-e-georreferenciamento.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Geodésia, cartografia, fotointerpretação e drones",
+          "key": "seec-df-tecnico-agrimensura-2027/audio/pt-br-v1/05-geodesia-e-fotointerpretacao.mp3",
+          "downloadName": "05-geodesia-e-fotointerpretacao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Distâncias, ângulos, poligonais e áreas",
+          "key": "seec-df-tecnico-agrimensura-2027/audio/pt-br-v1/06-distancias-angulos-e-poligonais.mp3",
+          "downloadName": "06-distancias-angulos-e-poligonais.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Nivelamento, GNSS, AutoCAD e MicroStation",
+          "key": "seec-df-tecnico-agrimensura-2027/audio/pt-br-v1/07-nivelamento-gnss-e-desenho.mp3",
+          "downloadName": "07-nivelamento-gnss-e-desenho.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Laudos, valor da terra, parcelamento, obras e discursiva",
+          "key": "seec-df-tecnico-agrimensura-2027/audio/pt-br-v1/08-laudos-parcelamento-obras-e-discursiva.mp3",
+          "downloadName": "08-laudos-parcelamento-obras-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEEC-DF para Técnico em Agrimensura?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.660 páginas, 2.745 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um técnico em agrimensura na SEEC-DF?",
+        "a": "R$ 7.122,26 por mês, com jornada de 40 horas semanais. O cargo é de Analista-Técnico de Planejamento Urbano e Infraestrutura."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para técnico em agrimensura no concurso da SEEC-DF em Brasília?",
+        "a": "São 4 vagas imediatas: 2 de ampla concorrência, 1 para pessoas com deficiência e 1 para pessoas negras. Há mais 8 de cadastro de reserva: 4 de ampla concorrência, 2 para pessoas com deficiência, 1 para pessoas negras e 1 para hipossuficientes."
+      },
+      {
+        "id": "requisitos",
+        "q": "Precisa de faculdade para técnico em agrimensura na SEEC-DF?",
+        "a": "Sim. O edital pede graduação em qualquer área e mais o curso de Técnico em Agrimensura, com registro no conselho de classe. Só o curso técnico não basta."
+      },
+      {
+        "id": "agrimensura-ou-topografia",
+        "q": "Qual é a diferença entre Técnico em Agrimensura e Técnico em Topografia na SEEC-DF?",
+        "a": "São especialidades separadas no mesmo edital, com cursos técnicos diferentes. Agrimensura tem 4 vagas e cobra também fotointerpretação agrária, laudo de vistoria, valoração da terra, documentos cartoriais, parcelamento e MicroStation. Topografia tem 19 vagas e outro programa."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEEC-DF para Técnico em Agrimensura?",
+        "a": "Está prevista para 25/04/2027, domingo de manhã, com 4h30 para as provas objetiva e discursiva. As inscrições vão de 14/01 a 05/02/2027, no site do Instituto Consulpam, com taxa de R$ 100,00 e pagamento até 08/02/2027."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Dá para fazer a prova de Analista-Técnico e a de Analista-Especialista?",
+        "a": "O edital permite mais de uma inscrição quando os turnos não coincidem. O Analista-Técnico faz prova de manhã e o Analista-Especialista, à tarde, no mesmo dia. É preciso cumprir os requisitos de cada cargo e pagar as duas taxas."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova do concurso da SEEC-DF?",
+        "a": "Em Brasília. O edital prevê as provas objetiva e discursiva só no Distrito Federal. Quem vem de Goiás, de Minas Gerais ou de outro Estado precisa programar a viagem. O local exato sai em 22/04/2027."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "O técnico em agrimensura trabalha só na Secretaria de Economia do Distrito Federal?",
+        "a": "Não necessariamente. Os aprovados podem ser lotados em qualquer órgão da administração direta, autarquia ou fundação pública do Distrito Federal."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Consulpam para Técnico em Agrimensura?",
+        "a": "São 80 questões de quatro alternativas: 30 de conhecimentos gerais e 50 específicas. As gerais são 10 de Português, 6 de Legislação e Ética, 3 de Atualidades, 3 de Matemática e Raciocínio Lógico, 3 de Tecnologia, 3 de Lei Maria da Penha e 2 de Primeiros Socorros."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima na SEEC-DF?",
+        "a": "São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. Errar não desconta ponto."
+      },
+      {
+        "id": "discursiva",
+        "q": "Tem prova discursiva para Técnico em Agrimensura da SEEC-DF?",
+        "a": "Sim, no mesmo dia da objetiva: uma questão de 20 a 30 linhas sobre os conhecimentos específicos, valendo 40 pontos. Na ampla concorrência, são corrigidos os textos dos 23 mais bem classificados na objetiva, com os empates."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para Analista-Técnico na SEEC-DF?",
+        "a": "Não. A prova de títulos é só para Analista-Especialista. No cargo de Técnico em Agrimensura, contam a objetiva e a discursiva."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Técnico em Agrimensura da SEEC-DF?",
+        "a": "Escalas, coordenadas, erros e azimutes, medição de distâncias, irradiação, caminhamento, poligonais e áreas, nivelamento e curvas de nível, estação total, GPS, datum e UTM, fotointerpretação nas ciências agrárias, laudos de vistoria, valoração da terra e de benfeitorias, documentos cartoriais, projetos de parcelamento, AutoCAD, MicroStation e noções de projetos de obras."
+      },
+      {
+        "id": "parcelamento",
+        "q": "Cai lei de parcelamento do solo na prova de Agrimensura?",
+        "a": "O edital cobra a elaboração de projetos de parcelamento territorial. A apostila explica a Lei nº 6.766/1979 e a Lei Complementar nº 1.027/2023, do Distrito Federal, com declividade, faixas não edificáveis, quadro de áreas e prazo de registro."
+      },
+      {
+        "id": "microstation",
+        "q": "Cai MicroStation na prova da SEEC-DF?",
+        "a": "Sim. O item 8 do programa pede conhecimentos básicos de CAD, AutoCAD e MicroStation. A apostila mostra os comandos equivalentes dos dois programas, como layer e level, block e cell, xref e reference."
+      },
+      {
+        "id": "calculos",
+        "q": "Cai cálculo na prova de Técnico em Agrimensura?",
+        "a": "O programa inclui fechamento angular e linear, coordenadas parciais, áreas, nivelamento e interpolação de curvas de nível. A apostila traz um módulo só de contas resolvidas passo a passo."
+      },
+      {
+        "id": "leis-df",
+        "q": "Quais leis gerais do Distrito Federal estudar?",
+        "a": "A Lei Orgânica do DF, a Lei Complementar nº 840/2011, o Decreto nº 37.297/2016, do Código de Ética, e o Decreto nº 42.590/2021, da política para as mulheres. Todas estão no caderno de lei seca."
+      },
+      {
+        "id": "cotas",
+        "q": "O concurso da SEEC-DF tem cota para hipossuficiente?",
+        "a": "Sim. O edital reserva 20% para pessoas com deficiência, 20% para pessoas negras e 10% para hipossuficientes."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEEC-DF?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEEC-DF 2027 Técnico em Agrimensura PDF",
+    "seoDescription": "Apostila SEEC-DF Técnico em Agrimensura, prova 25/04/2027 em Brasília: 2.745 questões, discursiva e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "SEEC-DF 2027 • TÉCNICO EM AGRIMENSURA • CONSULPAM",
+      "cover3d": "/assets/capa-seec-df-tecnico-agrimensura-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEC-DF: 4 vagas e cadastro de reserva para técnico em agrimensura em Brasília, com salário de R$ 7.122,26. 2.745 questões comentadas",
+      "shortTag": "SEEC-DF · Técnico em Agrimensura",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.660 páginas: todo o programa, discursiva e contas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 + 2.585 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca e Parcelamento",
+          "detalhe": "Leis 6.015 e 6.766, Decreto 4.449, LC 840 e Lei Orgânica"
+        }
+      ],
+      "subheadline": "Analista-Técnico · Graduação + curso técnico · Banca Consulpam · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-seec-df-tecnico-agrimensura-2027-simulados-3d.webp",
+        "/assets/capa-seec-df-tecnico-agrimensura-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF)",
+        "cargo": "Analista-Técnico – Técnico em Agrimensura",
+        "salario": "R$ 7.122,26",
+        "vagas": 4,
+        "taxa": "R$ 100,00",
+        "inscricoes": "14/01/2027 a 05/02/2027",
+        "requisito": "Graduação em qualquer área, curso de Técnico em Agrimensura e registro no conselho",
+        "url": "https://www.consulpam.com.br/",
+        "paginas": 1660,
+        "questoes": 2745
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "Edital nº 001/2026 da SEEC-DF, DODF nº 235, de 21/12/2026 (Instituto Consulpam) — inscrições de 14/01/2027 a 05/02/2027; provas objetiva e discursiva previstas para 25/04/2027, em Brasília",
+      "sourceUrl": "https://www.consulpam.com.br/"
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "As provas da SEEC-DF são aplicadas em Brasília, e os aprovados podem trabalhar em qualquer órgão da administração direta, autarquia ou fundação do Distrito Federal."
+    },
+    "guia": "concurso-seec-df-2027"
+  },
   "seec-df-tecnico-agropecuaria-2027": {
     "slug": "seec-df-tecnico-agropecuaria-2027",
     "active": true,
