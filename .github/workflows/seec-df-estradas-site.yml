@@ -1,0 +1,89 @@
+name: SEEC-DF Estradas - capas, amostra e páginas do site na nuvem
+# 29/12/2026: livro 7x10 em preto e branco
+on:
+  push:
+    branches: [claude/seec-df-estradas-site]
+    paths: ['.github/workflows/seec-df-estradas-site.yml']
+permissions:
+  contents: write
+jobs:
+  site:
+    runs-on: macos-15-intel
+    timeout-minutes: 120
+    env:
+      SLUGS: 'seec-df-tecnico-estradas-2027:874'
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q pillow numpy boto3 pypdf pymupdf
+      - name: PDF aprovado pelo conferir.py vai ao R2
+        env: {GH_TOKEN: '${{ secrets.GITHUB_TOKEN }}'}
+        run: |
+          mkdir x; gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/967351064 > x/r.zip; test "$(stat -f%z x/r.zip)" -eq 17224423; unzip -q x/r.zip -d x
+          grep -q 'APROVADO SEEC-DF T' x/saida/log.txt
+          python - <<'PY'
+          import os, re, boto3, pymupdf as f
+          from collections import Counter
+          p = 'x/saida/apostila.pdf'; d = f.open(p); t = '\n'.join(q.get_text() for q in d); assert len(d) == 874
+          assert {(round(q.rect.width), round(q.rect.height)) for q in d} == {(504, 720)}, 'não é 7x10'
+          for s in ('Técnico de Estradas', '2.623 questões', 'Gabarito comentado — Simulado 2', 'Lei seca'): assert s in t, s
+          for s in ('CDHU', 'Vunesp', 'PPGE', 'Condephaat', 'código 025', 'código 021', 'código 019', 'EAGS', 'Aeronáutica', 'AGED-MA', 'Técnico em Desenho', 'Técnico em Agropecuária'): assert s not in t, s
+          c = Counter()
+          for q in d:
+              for b in q.get_text('dict')['blocks']:
+                  for l in b.get('lines', []):
+                      for s in l['spans']: c[round(s['size'], 1)] += len(s['text'])
+          print('LETRA', c.most_common(4)); assert c.most_common(1)[0][0] >= 8.5
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          k = 'seec-df-tecnico-estradas-2027/docs/apostila-seec-df-tecnico-estradas-2027.pdf'
+          s3.upload_file(p, 'apostila', k, ExtraArgs={'ContentType': 'application/pdf'})
+          h = s3.head_object(Bucket='apostila', Key=k); assert h['ContentLength'] == os.path.getsize(p); print('R2_OK', k, h['ContentLength'])
+          PY
+          cp x/saida/amostra.pdf public/amostras/seec-df-tecnico-estradas-2027.pdf; rm -rf x
+      - name: Capas 3D (Georgia e Avenir do macOS), webp, imagem social e capa no R2
+        run: |
+          for x in $SLUGS; do
+          SLUG=${x%%:*} PAGS=${x##*:}; export SLUG PAGS
+          python ops/capas/gerar_capas.py "$SLUG"
+          python - <<'PY'
+          import os, boto3
+          from PIL import Image
+          slug = os.environ['SLUG']
+          for parte in ('completa', 'simulados', 'terceiro'):
+              src = f'public/assets/capa-{slug}-{parte}-3d.png'
+              im = Image.open(src).convert('RGBA'); print(parte, im.size)
+              im.thumbnail((600, 750), Image.LANCZOS)
+              canvas = Image.new('RGBA', (600, 750), (0, 0, 0, 0)); canvas.paste(im, ((600 - im.width) // 2, (750 - im.height) // 2), im)
+              canvas.save(f'public/assets/capa-{slug}-{parte}-3d.webp', 'WEBP', quality=86, method=6)
+          capa = Image.open(f'public/assets/capa-{slug}-completa-3d.png').convert('RGBA')
+          h = 627; w = round(capa.width * h / capa.height); capa = capa.resize((w, h), Image.LANCZOS)
+          soc = Image.new('RGB', (1200, 630), (13, 33, 58)); soc.paste(capa, ((1200 - w) // 2, (630 - h) // 2), capa)
+          os.makedirs('public/assets/social', exist_ok=True); soc.save(f'public/assets/social/{slug}.jpg', 'JPEG', quality=86, optimize=True)
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          f = f'public/assets/capa-{slug}-completa-3d.png'; key = f'{slug}/images/capa.png'
+          s3.upload_file(f, 'apostila', key, ExtraArgs={'ContentType': 'image/png'})
+          hd = s3.head_object(Bucket='apostila', Key=key); assert hd['ContentLength'] == os.path.getsize(f); print('R2_OK', key, hd['ContentLength'])
+          PY
+          ls -l public/assets/capa-$SLUG-*.webp public/assets/social/$SLUG.jpg public/amostras/$SLUG.pdf
+          done
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: Gerar HTML, sitemap, llms e feed
+        run: node scripts/build-seo.cjs
+      - name: Conferir SEO e páginas
+        run: npm run verify && npm run verify:seo
+      - name: Gravar no branch e retirar este workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/seec-df-estradas-site.yml
+          git add -A public content products
+          git status --short | grep -v '^ M public/apostilas/\|^M  public/apostilas/' | head -40
+          git commit -q -m "SEEC-DF Estradas: capas, amostra e páginas do site geradas na nuvem (build-seo)"
+          git push -q origin HEAD:claude/seec-df-estradas-site
