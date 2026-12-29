@@ -1,0 +1,59 @@
+name: Audiobooks em Faber - grava numa área de espera (nada é trocado)
+on:
+  push:
+    branches: [claude/audio-1]
+    paths: ['ops/audio-1/fila.json']
+permissions:
+  contents: write
+concurrency: { group: audio-1, cancel-in-progress: false }
+env:
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  ASSET_ID: '965750098'
+  ZIP_SHA: 5d3ccb1188dcd8528bb172fba6addf688cfdf17b4d0a7cbf762d6d6f56dd993b
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: { m: '${{ steps.l.outputs.m }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          C = json.load(open('products/catalog.json')); F = json.load(open('ops/audio-1/fila.json')); M = []
+          for x in F:
+              s, so = (x, None) if isinstance(x, str) else (x['slug'], x['caps'])
+              a = C[s]['assets']
+              for k in [*a['chapters'], a['summary']]:
+                  n = k['key'].split('/')[-1][:-4]
+                  if not so or n in so: M.append({'SLUG': s, 'N': n})
+          assert 0 < len(M) <= 256, len(M); print('m=' + json.dumps({'include': M}))
+          PY
+  grava:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: '${{ fromJSON(needs.lista.outputs.m) }}'
+    env: { SLUG: '${{ matrix.SLUG }}', N: '${{ matrix.N }}', R2_ACCESS_KEY_ID: '${{ secrets.R2_ACCESS_KEY_ID }}', R2_SECRET_ACCESS_KEY: '${{ secrets.R2_SECRET_ACCESS_KEY }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          for t in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 20; done; command -v ffmpeg
+          python -m pip install -q piper-tts==1.9.3 boto3 faster-whisper numpy
+      - name: Voz Faber e texto corrigido
+        run: |
+          R=repos/$GITHUB_REPOSITORY/releases/assets; cp products/catalog.json catalogo.json; cp ops/audio-1/*.py .
+          for i in 1 2 3; do gh api -H 'Accept: application/octet-stream' $R/927889905 > v.onnx && echo '75e913eb463db0b6ac7ddf68d3e4c9ac19ace36dc3b710a81039b448352b8ffc  v.onnx' | sha256sum -c && break; sleep 20; done
+          gh api -H 'Accept: application/octet-stream' $R/927890560 > v.onnx.json; python -c "import json; assert json.load(open('v.onnx.json'))['dataset'] == 'faber'"
+          for i in 1 2 3; do gh api -H 'Accept: application/octet-stream' $R/$ASSET_ID > l.zip && echo "$ZIP_SHA  l.zip" | sha256sum -c && break; sleep 20; done
+          unzip -qo l.zip "fontes/$SLUG.zip"; mkdir -p tts tts0 w; unzip -qjo "fontes/$SLUG.zip" 'publicacao/tts/*.txt' -d tts; cp tts/* tts0/; unzip -qo "fontes/$SLUG.zip" 'v1/modulos/*'
+          python corrige_fala.py "$SLUG" tts v1/modulos && python prepara.py
+      - name: Gravar
+        run: seq 0 3 | OMP_NUM_THREADS=1 xargs -P4 -I{} python -W ignore grava.py {} 4
+      - name: Conferir ouvindo e guardar na espera
+        run: python -u grava.py fecha
