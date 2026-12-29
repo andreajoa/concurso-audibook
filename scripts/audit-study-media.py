@@ -302,6 +302,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1994,
         'topics': ['cdhu', 'arquiteto', 'habitação', 'urbanismo', 'gabarito', 'simulado'],
     },
+    'seec-df-tecnico-topografia-2027': {
+        'pages': 1510,
+        'topics': ['distrito federal', 'topografia', 'poligonal', 'nivelamento', 'gabarito', 'simulado'],
+    },
     'seec-df-tecnico-edificacao-2027': {
         'pages': 2043,
         'topics': ['distrito federal', 'edificação', 'topografia', 'concreto', 'gabarito', 'simulado'],
