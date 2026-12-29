@@ -99,7 +99,9 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['técnico legislativo', 'santa helena', 'regimento', 'gabarito', 'simulado'],
     },
     'pc-pe-delegado-de-policia-2026': {
-        'pages': 1773,
+        'pages': 1140,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 16, 522],
         'topics': ['delegado de polícia', 'pernambuco', 'cebraspe', 'medicina legal', 'gabarito', 'simulado'],
     },
     'pc-pe-escrivao-de-policia-2026': {

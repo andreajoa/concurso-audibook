@@ -7304,18 +7304,19 @@
     "category": "Concursos públicos",
     "name": "Apostila PC-PE Delegado de Polícia 2026 (Cebraspe) + audiobook",
     "shortName": "PC-PE Delegado de Polícia 2026",
-    "edition": "Pós-edital · edição de 08/12/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3",
+    "edition": "Pós-edital · edição de 29/12/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3",
     "author": "Trilha Aprova",
     "audience": "Bacharéis em Direito candidatos a Delegado de Polícia da Polícia Civil de Pernambuco",
     "currency": "brl",
     "priceCents": 8190,
     "stripePriceEnv": "STRIPE_PRICE_PC_PE_DELEGADO_DE_POLICIA_2026",
-    "description": "Apostila digital para Delegado de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático do cargo 2. PDF único de 1.773 páginas com 1.281 questões comentadas de cinco alternativas (a prova objetiva da PC-PE é de múltipla escolha A a E) e 2 simulados de 100 questões na distribuição exata da P1. As 12 disciplinas da objetiva: Direito Constitucional, Administrativo, Penal e Processual Penal; Legislação Penal e Processual Penal Extravagante; Legislação Estadual de Pernambuco; Medicina Legal; Criminologia; Direito Civil e Empresarial; Direitos Humanos; Direito Tributário e Direito Ambiental. Para a prova discursiva, um módulo inteiro sobre a peça prático-profissional do Delegado, com modelos de representação por prisão preventiva e temporária, busca e apreensão, interceptação telefônica e telemática e quebra de sigilo. Inclui a lei seca da legislação central (CP, CPP, Lei 9.296, LC 105, Lei 12.830, lavagem, terrorismo, organizações criminosas, drogas e legislação de PE) e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Delegado de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático do cargo 2. PDF único de 1.140 páginas em formato de livro (17,8 × 25,4 cm), com 1.427 questões comentadas de cinco alternativas (a prova objetiva da PC-PE é de múltipla escolha A a E), 68 ilustrações em preto e branco para memorizar e 2 simulados de 100 questões na distribuição exata da P1. As 12 disciplinas da objetiva: Direito Constitucional, Administrativo, Penal e Processual Penal; Legislação Penal e Processual Penal Extravagante; Legislação Estadual de Pernambuco; Medicina Legal; Criminologia; Direito Civil e Empresarial; Direitos Humanos; Direito Tributário e Direito Ambiental. Para a prova discursiva, um módulo inteiro sobre a peça prático-profissional do Delegado, com modelos de representação por prisão preventiva e temporária, busca e apreensão, interceptação telefônica e telemática e quebra de sigilo, 8 questões discursivas com resposta, 3 peças propostas com espelho e folhas de treino. Inclui a lei seca da legislação central (CP, CPP, Lei 9.296, LC 105, Lei 12.830, lavagem, terrorismo, organizações criminosas, drogas e legislação de PE) e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.773 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Delegado",
-      "1.281 questões comentadas com cinco alternativas, no formato da P1",
+      "PDF único com 1.140 páginas em formato de livro, com sumário detalhado, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Delegado",
+      "68 ilustrações em preto e branco para memorizar",
+      "1.427 questões comentadas com cinco alternativas, no formato da P1",
       "2 simulados de 100 questões na distribuição exata da prova objetiva",
-      "Peça prático-profissional: modelos de representação do Delegado",
+      "Prova escrita: modelos de representação do Delegado, 8 questões discursivas, 3 peças com espelho e folhas de treino",
       "Medicina Legal, Criminologia, Tributário e Ambiental do zero, conferidos na lei vigente",
       "Legislação Extravagante com as leis novas e as penas atualizadas",
       "Legislação de Pernambuco: CE-PE, Leis 6.425 e 6.123, LCs 137 e 317",
@@ -7400,7 +7401,7 @@
       },
       {
         "q": "Quando é a prova de Delegado da PC-PE e qual é a banca?",
-        "a": "A banca é o Cebraspe, com participação da OAB em todas as fases. As inscrições vão de 15/10/2026 a 16/12/2026, até as 18h, pelo site cebraspe.org.br/concursos/pc_pe_26, com taxa de R$ 350,00 paga até 18/12/2026. A prova objetiva (100 questões, 5 horas) é em 14/3/2027, pela manhã, e a discursiva (4 horas), à tarde, em Arcoverde, Caruaru, Petrolina e Recife."
+        "a": "A banca é o Cebraspe, com participação da OAB em todas as fases. As inscrições foram de 15/10/2026 a 16/12/2026, pelo site cebraspe.org.br/concursos/pc_pe_26, com taxa de R$ 350,00. A prova objetiva (100 questões, 5 horas) é em 14/3/2027, pela manhã, e a discursiva (4 horas), à tarde, em Arcoverde, Caruaru, Petrolina e Recife."
       },
       {
         "q": "Como é a prova discursiva de Delegado da PC-PE?",
@@ -7412,21 +7413,21 @@
       }
     ],
     "seoTitle": "Apostila PC-PE Delegado de Polícia 2026 PDF | Trilha Aprova",
-    "seoDescription": "Apostila PC-PE Delegado de Polícia em PDF (Cebraspe): 12 disciplinas da P1, peça do Delegado, 1.281 questões, 2 simulados de 100 e audiobook.",
+    "seoDescription": "Apostila PC-PE Delegado de Polícia em PDF (Cebraspe): 12 disciplinas da P1, peça do Delegado, 1.427 questões, 2 simulados de 100 e audiobook.",
     "storefront": {
       "badge": "POLÍCIA CIVIL DE PERNAMBUCO • DELEGADO DE POLÍCIA • CEBRASPE",
       "cover3d": "/assets/capa-pc-pe-delegado-de-policia-2026-completa-3d.webp",
       "cta": "Comprar apostila com audiobook",
-      "headline": "PC-PE: 45 vagas para Delegado de Polícia. As 12 disciplinas, a peça do Delegado e 1.281 questões",
+      "headline": "PC-PE: 45 vagas para Delegado de Polícia. As 12 disciplinas, a peça do Delegado e 1.427 questões",
       "shortTag": "PC-PE · Delegado de Polícia",
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.773 páginas: as 12 disciplinas da P1 + peça do Delegado"
+          "detalhe": "1.140 páginas ilustradas: as 12 disciplinas da P1 + prova escrita"
         },
         {
           "titulo": "Caderno de Simulados",
-          "detalhe": "2 simulados de 100 + 1.081 questões comentadas"
+          "detalhe": "2 simulados de 100 + 1.227 questões comentadas"
         },
         {
           "titulo": "Lei Seca",
@@ -7447,8 +7448,8 @@
         "inscricoes": "15/10/2026 a 16/12/2026",
         "requisito": "Bacharel em Direito + 3 anos de atividade jurídica ou policial + CNH B",
         "url": "https://www.cebraspe.org.br/concursos/pc_pe_26",
-        "paginas": 1773,
-        "questoes": 1281
+        "paginas": 1140,
+        "questoes": 1427
       },
       "area": "seguranca"
     },
@@ -7485,7 +7486,7 @@
       "Legislação de Pernambuco completa: CE-PE, Leis 6.425 e 6.123, LCs 137 e 317",
       "Penal, Processo Penal e 13 leis especiais com as penas atualizadas",
       "Redação de segurança pública: como o Cebraspe calcula a nota e 3 redações-modelo",
-      "Lei seca de Noções de Direito e audiobook em 8 capítulos + resumo narrado, gravados na edição de dezembro de 2026",
+      "Lei seca de Noções de Direito e audiobook em 8 capítulos + resumo narrado, gravados com a edição de 29/12/2026",
       "Pagamento único — sem assinatura"
     ],
     "assets": {
@@ -7651,7 +7652,7 @@
       "Penal, Processo Penal e 13 leis especiais com as penas atualizadas",
       "Redação de segurança pública: como o Cebraspe calcula a nota e 3 redações-modelo",
       "Lei seca de toda a legislação de Noções de Direito do edital",
-      "Audiobook em 8 capítulos + resumo narrado, gravados na edição de novembro de 2026",
+      "Audiobook em 8 capítulos + resumo narrado, gravados com a edição de 29/12/2026",
       "Pagamento único — sem assinatura"
     ],
     "assets": {

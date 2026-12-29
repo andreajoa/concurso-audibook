@@ -28,7 +28,7 @@
 - Penal, Processo Penal e 13 leis especiais com as penas atualizadas
 - Redação de segurança pública: como o Cebraspe calcula a nota e 3 redações-modelo
 - Lei seca de toda a legislação de Noções de Direito do edital
-- Audiobook em 8 capítulos + resumo narrado, gravados na edição de novembro de 2026
+- Audiobook em 8 capítulos + resumo narrado, gravados com a edição de 29/12/2026
 - Pagamento único — sem assinatura
 
 ## Assuntos para revisar no audiobook (8 capítulos)

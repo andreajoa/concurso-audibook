@@ -262,7 +262,7 @@ SPEC = {
    simulados=['2 simulados de 60 questões • 5 alternativas', '20 Conhecimentos Gerais + 40 Específicos', 'gabarito comentado questão a questão'],
    terceiro=('LEI SECA COMPLETA', ['LEP • Código Penitenciário • LCs 106, 150, 422', 'CP • CPP • Antifacção • Lavagem • Drogas', 'Lei 6.123 • 8.112 (PAD) • Código de Ética PE'])),
  'pc-pe-delegado-de-policia-2026': dict(sim_t1='SIMULADOS', sigla='PC-PE', cobre='POLÍCIA CIVIL DE PERNAMBUCO', ed='EDITAL Nº 1 – PCPE/2026 • CEBRASPE', lomb=['PC-PE', 'DELEGADO', 'DE POLÍCIA'],
-   completa=('DELEGADO', 'DE POLÍCIA', ['45 vagas • 1.281 questões comentadas • 5 alternativas', 'Constitucional • Penal • Processo Penal • Extravagante', 'Medicina Legal • Criminologia • Peça do Delegado']),
+   completa=('DELEGADO', 'DE POLÍCIA', ['Cebraspe • 1.140 páginas • 1.427 questões comentadas', 'Constitucional • Penal • Processo Penal • Extravagante', 'Medicina Legal • Peça do Delegado • 68 ilustrações']),
    simulados=['2 simulados de 100 questões • 5 alternativas', 'na distribuição exata da prova objetiva', 'gabarito comentado questão a questão'],
    terceiro=('LEI SECA', ['CP • CPP • Lei 9.296 • LC 105 • Lei 12.830', 'Lavagem • Terrorismo • Drogas • Lei 12.850', 'CE-PE • Leis 6.425 e 6.123 • LC 137 e 317'])),
  'pc-pe-escrivao-de-policia-2026': dict(sim_t1='SIMULADOS', sigla='PC-PE', cobre='POLÍCIA CIVIL DE PERNAMBUCO', ed='EDITAL Nº 1 – PCPE/2026 • CEBRASPE', lomb=['PC-PE', 'ESCRIVÃO', 'DE POLÍCIA'],
