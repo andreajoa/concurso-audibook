@@ -12,7 +12,7 @@
 - **Entrega e garantia:** Acesso digital imediato em todo o Brasil · 7 dias de arrependimento (CDC art. 49)
 
 ## O que está incluído no combo
-1. **Caderno de Simulados** — 2 simulados de 80 + 2.463 questões comentadas, no mesmo PDF
+1. **Caderno de Simulados** — 2 simulados de 80 questões. As outras 2.463, também comentadas, ficam nos módulos
 2. **Apostila Completa** — 874 páginas ilustradas: todo o programa, discursiva e contas
 3. **Lei Seca e Custos de Obras** — Decreto 7.983, Lei 14.133, LC 840 e Lei Orgânica, no mesmo PDF
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
