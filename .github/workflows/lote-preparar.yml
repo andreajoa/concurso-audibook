@@ -1,0 +1,61 @@
+name: Lote 1 - monta os PDFs corrigidos (nada é trocado)
+# Monta cada PDF com o Chrome do runner e guarda numa área de ESPERA do R2 (_lotes/lote-1/). A chave que o comprador baixa NÃO é tocada.
+on:
+  push:
+    branches: [claude/lote-1-montagem]
+    paths: ['.github/workflows/lote-preparar.yml']
+permissions:
+  contents: write
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: { slugs: '${{ steps.l.outputs.slugs }}' }
+    env: { GH_TOKEN: '${{ secrets.GITHUB_TOKEN }}', ASSET_ID: '965750098' }
+    steps:
+      - id: l
+        run: |
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$ASSET_ID" > l.zip
+          echo "5d3ccb1188dcd8528bb172fba6addf688cfdf17b4d0a7cbf762d6d6f56dd993b  l.zip" | sha256sum -c && unzip -q l.zip
+          echo "slugs=$(jq -c keys lote.json)" >> "$GITHUB_OUTPUT"
+  pdf:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix: { slug: '${{ fromJSON(needs.lista.outputs.slugs) }}' }
+    env:
+      SLUG: ${{ matrix.slug }}
+      ASSET_ID: '965750098'
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q boto3 pymupdf
+      - run: |
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$ASSET_ID" > l.zip
+          echo "5d3ccb1188dcd8528bb172fba6addf688cfdf17b4d0a7cbf762d6d6f56dd993b  l.zip" | sha256sum -c && unzip -q l.zip && mkdir p && unzip -q "fontes/$SLUG.zip" -d p && cp -r fonts p/v1/fonts
+      - name: Montar
+        run: cd p/v1 && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py
+      - name: Conferir contra o que está no ar e guardar na espera
+        run: |
+          python - <<'PY'
+          import os, re, json, collections, boto3, pymupdf
+          slug = os.environ['SLUG']; J = json.load(open('lote.json'))[slug]; hoje, esp = J['paginas_hoje'], J['palavras_esperadas']; B = 'apostila'
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
+                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          s3.download_file(B, f'{slug}/docs/apostila-{slug}.pdf', 'vivo.pdf')
+          print('NO AR DESDE', s3.head_object(Bucket=B, Key=f'{slug}/docs/apostila-{slug}.pdf')['LastModified'], flush=True)
+          W = lambda f: collections.Counter(re.findall(r'[^\W\d_]{2,}', ' '.join(p.get_text() for p in pymupdf.open(f))))
+          a, b = W('vivo.pdf'), W('p/v1/apostila.pdf'); n = len(pymupdf.open('p/v1/apostila.pdf')); v = len(pymupdf.open('vivo.pdf'))
+          mud = sum((a - b).values()) + sum((b - a).values()); tot = sum(a.values())
+          print('RESULTADO', slug, 'páginas no ar', v, 'catálogo', hoje, 'nova', n, 'palavras que mudaram', mud, 'esperado', esp, 'de', tot, flush=True)
+          # muito além do que a correção muda = o PDF no ar é mais novo que as fontes do lote: não guardar
+          assert mud <= 3 * esp + 0.002 * tot, 'a base não é a mesma que está no ar: parar e olhar'
+          k = f'_lotes/lote-1/apostila-{slug}.pdf'
+          s3.upload_file('p/v1/apostila.pdf', B, k, ExtraArgs={'ContentType': 'application/pdf', 'CacheControl': 'private, no-store'})
+          assert s3.head_object(Bucket=B, Key=k)['ContentLength'] == os.path.getsize('p/v1/apostila.pdf'); print('ESPERA_OK', k)
+          PY
