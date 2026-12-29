@@ -25,7 +25,7 @@
 - 2 simulados de 60 questões na ordem e proporção da prova
 - Redação: os 4 critérios oficiais, as 11 causas de nota zero e redações-modelo
 - Legislação do edital em texto literal, já com a Emenda Constitucional 142/2026: CF, Constituição Paulista, LAI e Decreto 68.155/2023
-- Audiobook em 8 capítulos + resumo narrado, gravados na edição de novembro de 2026
+- Audiobook em 8 capítulos + resumo narrado, gravados com a edição de 29/12/2026
 
 ## Assuntos para revisar no audiobook (8 capítulos)
 1. **Mapa da prova e leitura de textos**
