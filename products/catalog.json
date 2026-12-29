@@ -30491,7 +30491,7 @@
     "currency": "brl",
     "priceCents": 4090,
     "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_TECNICO_ESTRADAS_2027",
-    "description": "Apostila digital para Técnico de Estradas da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF de 874 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, dividido em 3 volumes: conhecimentos gerais, conhecimentos específicos e lei seca. São 2.623 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova, e 70 ilustrações que ajudam a memorizar. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, segue os 10 itens do edital: escavação, carga, transporte, descarga e compactação, tempos de ciclo e produção mecânica; equipamentos de terraplenagem; equipamentos de pavimentação; veículos transportadores de cargas; veículos e equipamentos ferroviários; equipamentos complementares; controle tecnológico de compactação e pavimentação; controle geométrico de seções; especificações do DNIT; e custos pelo Sicro e pelo SINAPI. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Técnico de Estradas da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF de 874 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, dividido em 3 volumes: conhecimentos gerais, conhecimentos específicos e lei seca. Os simulados e a lei seca já estão nessas páginas. São 2.623 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova, e 70 ilustrações que ajudam a memorizar. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, segue os 10 itens do edital: escavação, carga, transporte, descarga e compactação, tempos de ciclo e produção mecânica; equipamentos de terraplenagem; equipamentos de pavimentação; veículos transportadores de cargas; veículos e equipamentos ferroviários; equipamentos complementares; controle tecnológico de compactação e pavimentação; controle geométrico de seções; especificações do DNIT; e custos pelo Sicro e pelo SINAPI. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
       "PDF de 874 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
       "70 ilustrações em preto e branco para memorizar: curva de compactação, camadas do pavimento, ciclo do caminhão, escolha do rolo e outras",
@@ -30625,7 +30625,7 @@
       {
         "id": "nota-minima",
         "q": "Qual é a nota mínima na SEEC-DF?",
-        "a": "São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. Errar não desconta ponto."
+        "a": "São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. O edital não prevê desconto por erro na prova objetiva. Na discursiva, cada erro de português tira 0,5 ponto, até 10."
       },
       {
         "id": "discursiva",
@@ -30693,11 +30693,11 @@
         },
         {
           "titulo": "Caderno de Simulados",
-          "detalhe": "2 simulados de 80 + 2.463 questões comentadas"
+          "detalhe": "2 simulados de 80 + 2.463 questões comentadas, no mesmo PDF"
         },
         {
           "titulo": "Lei Seca e Custos de Obras",
-          "detalhe": "Decreto 7.983, Lei 14.133, LC 840 e Lei Orgânica"
+          "detalhe": "Decreto 7.983, Lei 14.133, LC 840 e Lei Orgânica, no mesmo PDF"
         }
       ],
       "subheadline": "Analista-Técnico · Graduação + curso técnico · Banca Consulpam · Prova em 25/04/2027",
