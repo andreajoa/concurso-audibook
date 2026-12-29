@@ -304,7 +304,7 @@ PRODUCT_EXPECTATIONS = {
     },
     'seec-df-arquitetura-2027': {
         'pages': 2194,
-        'topics': ['distrito federal', 'arquitetura', 'paisagismo', 'patrimonio', 'gabarito', 'simulado'],
+        'topics': ['distrito federal', 'arquitetura', 'paisagismo', 'patrimônio', 'gabarito', 'simulado'],
     },
     'seec-df-engenharia-civil-2027': {
         'pages': 1916,
