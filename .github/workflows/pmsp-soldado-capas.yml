@@ -8,11 +8,17 @@ permissions:
   contents: write
 jobs:
   capas:
-    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix: { maquina: [macos-15-intel, macos-14, macos-15, macos-26] }
+    runs-on: ${{ matrix.maquina }}
     timeout-minutes: 30
     env: { SLUG: pm-sp-aluno-soldado-2027 }
     steps:
       - uses: actions/checkout@v4
+        with: { ref: claude/pmsp-soldado-nova }
+      - name: Outra máquina já fez?
+        run: test -f .github/workflows/pmsp-soldado-capas.yml
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: python -m pip install -q pillow numpy
