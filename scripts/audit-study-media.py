@@ -108,6 +108,8 @@ PRODUCT_EXPECTATIONS = {
     },
     'pc-pe-agente-de-policia-2026': {
         'pages': 934,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 12, 324],
         'topics': ['agente de polícia', 'pernambuco', 'cebraspe', 'gabarito', 'simulado'],
     },
     'cofen-advogado-2027': {
