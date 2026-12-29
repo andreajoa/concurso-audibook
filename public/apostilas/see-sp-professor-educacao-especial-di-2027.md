@@ -1,11 +1,11 @@
 # Apostila SEE-SP Educação Especial – DI (PEFM) (FGV) — PDF + Audiobook
 
-> Apostila SEE-SP 2027 Professor de Educação Especial – Deficiência Intelectual (PEFM · FGV) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 868 páginas e 1.546 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Professor de Educação Especial na área de Deficiência Intelectual (DI) da rede estadual de São Paulo. Referências para a seleção dos assuntos e o treino de questões: Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Deficiência Intelectual (DI) e a banca FGV.
+> Apostila SEE-SP 2027 Professor de Educação Especial – Deficiência Intelectual (PEFM · FGV) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 869 páginas e 1.546 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Professor de Educação Especial na área de Deficiência Intelectual (DI) da rede estadual de São Paulo. Referências para a seleção dos assuntos e o treino de questões: Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Deficiência Intelectual (DI) e a banca FGV.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/see-sp-professor-educacao-especial-di-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/see-sp-professor-educacao-especial-di-2027.md
 - **Preço:** R$ 34,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 868 páginas e 1.546 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 869 páginas e 1.546 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos a Professor de Educação Especial na área de Deficiência Intelectual (DI) da rede estadual de São Paulo
 - **Concurso / referência:** Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Deficiência Intelectual (DI) · Banca FGV · Pós-edital · edição de 27/11/2026 · edital de abertura da SEDUC-SP/FGV de 19/11/2026, com as retificações de 23 e 25/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 30 + 1.486 questões comentadas
-2. **Apostila Completa** — 868 páginas: Gestão de sala de aula + toda a Educação Especial – DI
+2. **Apostila Completa** — 869 páginas: Gestão de sala de aula + toda a Educação Especial – DI
 3. **Discursiva e Vídeo de AEE** — Critérios do edital, resposta-modelo e roteiros dos 2 estudos de caso
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 868 páginas, feito pelo edital da SEE-SP/FGV de 19/11/2026
+- PDF único com 869 páginas, feito pelo edital da SEE-SP/FGV de 19/11/2026
 - 1.546 questões comentadas no formato da FGV
 - 2 simulados de 30 questões no formato exato da prova (10 Gestão + 20 Educação Especial)
 - Gestão de sala de aula: Weinstein, Wiggins e McTighe, Willingham e as técnicas de Lemov

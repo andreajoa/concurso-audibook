@@ -1,11 +1,11 @@
 # Apostila Uirapuru Professor Pedagogo (Ganzaroli) — PDF + Audiobook
 
-> Professor Nível II: Pedagogo - Uirapuru + audiobook é um material digital de R$ 50,90, em pagamento único, que reúne 657 páginas e 1.431 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO). Referências para a seleção dos assuntos e o treino de questões: Prefeitura de Uirapuru (GO) - Edital 001/2026 e a banca Ganzaroli Assessoria.
+> Professor Nível II: Pedagogo - Uirapuru + audiobook é um material digital de R$ 50,90, em pagamento único, que reúne 658 páginas e 1.431 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO). Referências para a seleção dos assuntos e o treino de questões: Prefeitura de Uirapuru (GO) - Edital 001/2026 e a banca Ganzaroli Assessoria.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/uirapuru-professor-pedagogo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/uirapuru-professor-pedagogo-2027.md
 - **Preço:** R$ 50,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 657 páginas e 1.431 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 658 páginas e 1.431 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO)
 - **Concurso / referência:** Prefeitura de Uirapuru (GO) - Edital 001/2026 · Banca Ganzaroli Assessoria · Edição 2026/2027, pós-edital 001/2026, atualizada em 19/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 40 + 1.351 questões comentadas
-2. **Apostila Completa** — 657 páginas: todo o edital + redação
+2. **Apostila Completa** — 658 páginas: todo o edital + redação
 3. **Caderno de Legislação** — Estatuto do Magistério (Lei 479/2013), LDB, ECA e PNE
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF com 657 páginas, todo o edital do Professor Nível II: Pedagogo
+- PDF com 658 páginas, todo o edital do Professor Nível II: Pedagogo
 - 1.431 questões comentadas de 4 alternativas, como na prova
 - Estatuto do Magistério de Uirapuru (Lei 479/2013) explicado e com questões
 - 2 simulados de 40 questões com os pesos da prova

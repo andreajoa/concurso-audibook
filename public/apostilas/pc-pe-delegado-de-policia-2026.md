@@ -1,11 +1,11 @@
 # Apostila PC-PE Delegado de Polícia 2026 (Cebraspe) — PDF + Audiobook
 
-> Apostila PC-PE Delegado de Polícia 2026 (Cebraspe) + audiobook é um material digital de R$ 81,90, em pagamento único, que reúne 1.774 páginas e 1.281 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Bacharéis em Direito candidatos a Delegado de Polícia da Polícia Civil de Pernambuco. Referências para a seleção dos assuntos e o treino de questões: Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 2: Delegado de Polícia e a banca Cebraspe.
+> Apostila PC-PE Delegado de Polícia 2026 (Cebraspe) + audiobook é um material digital de R$ 81,90, em pagamento único, que reúne 1.773 páginas e 1.281 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Bacharéis em Direito candidatos a Delegado de Polícia da Polícia Civil de Pernambuco. Referências para a seleção dos assuntos e o treino de questões: Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 2: Delegado de Polícia e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pc-pe-delegado-de-policia-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pc-pe-delegado-de-policia-2026.md
 - **Preço:** R$ 81,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.774 páginas e 1.281 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.773 páginas e 1.281 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Bacharéis em Direito candidatos a Delegado de Polícia da Polícia Civil de Pernambuco
 - **Concurso / referência:** Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 2: Delegado de Polícia · Banca Cebraspe · Pós-edital · edição de 08/12/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 100 + 1.081 questões comentadas
-2. **Apostila Completa** — 1.774 páginas: as 12 disciplinas da P1 + peça do Delegado
+2. **Apostila Completa** — 1.773 páginas: as 12 disciplinas da P1 + peça do Delegado
 3. **Lei Seca** — CP, CPP, Lei 9.296, LC 105, leis penais especiais e legislação de PE
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.774 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Delegado
+- PDF único com 1.773 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Delegado
 - 1.281 questões comentadas com cinco alternativas, no formato da P1
 - 2 simulados de 100 questões na distribuição exata da prova objetiva
 - Peça prático-profissional: modelos de representação do Delegado
