@@ -32,7 +32,7 @@ jobs:
           import os, time, boto3, datetime as d
           s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
                             aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          alvo = d.datetime(2026, 12, 29, 14, 24, 0, tzinfo=d.timezone.utc)
+          alvo = d.datetime(2026, 12, 29, 14, 0, 0, tzinfo=d.timezone.utc)
           k = 'seec-df-tecnico-desenho-2027/docs/apostila-seec-df-tecnico-desenho-2027.pdf'
           for _ in range(150):
               h = s3.head_object(Bucket='apostila', Key=k)
