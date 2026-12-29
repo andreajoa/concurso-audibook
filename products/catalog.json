@@ -30487,9 +30487,9 @@
     "currency": "brl",
     "priceCents": 4090,
     "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_TECNICO_EDIFICACAO_2027",
-    "description": "Apostila digital para Técnico em Edificação da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 2.043 páginas com 2.327 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem normas regulamentadoras, incêndio e SPDA, desenho técnico, geometria descritiva, desenho arquitetônico, acessibilidade, BIM, PDOT, Código de Obras, canteiro, fundações, sondagem, alvenaria, cobertura, sistemas inovadores, acabamentos, materiais de construção, mecânica dos solos, instalações hidrossanitárias e elétricas, orçamento, projeto básico, licitação, topografia e estabilidade. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Técnico em Edificação da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 2.042 páginas com 2.327 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem normas regulamentadoras, incêndio e SPDA, desenho técnico, geometria descritiva, desenho arquitetônico, acessibilidade, BIM, PDOT, Código de Obras, canteiro, fundações, sondagem, alvenaria, cobertura, sistemas inovadores, acabamentos, materiais de construção, mecânica dos solos, instalações hidrossanitárias e elétricas, orçamento, projeto básico, licitação, topografia e estabilidade. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 2.043 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "PDF único com 2.042 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
       "2.327 questões comentadas com quatro alternativas, no formato da prova",
       "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de edificação",
       "Módulo da prova discursiva, com método, temas e texto-modelo",
@@ -30565,7 +30565,7 @@
       {
         "id": "preco",
         "q": "Quanto custa a apostila da SEEC-DF para Técnico em Edificação?",
-        "a": "R$ 40,90 em pagamento único, com PDF de 2.043 páginas, 2.327 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 40,90 em pagamento único, com PDF de 2.042 páginas, 2.327 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "id": "salario",
@@ -30659,7 +30659,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "2.043 páginas: todo o programa, discursiva e cálculos"
+          "detalhe": "2.042 páginas: todo o programa, discursiva e cálculos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -30684,7 +30684,7 @@
         "inscricoes": "14/01/2027 a 05/02/2027",
         "requisito": "Graduação em qualquer área, curso técnico em Edificações ou Construção Civil e registro",
         "url": "https://www.consulpam.com.br/",
-        "paginas": 2043,
+        "paginas": 2042,
         "questoes": 2327
       },
       "area": "tecnico"
@@ -30956,9 +30956,9 @@
     "currency": "brl",
     "priceCents": 4090,
     "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_ARQUITETURA_2027",
-    "description": "Apostila digital para Arquitetura da SEEC-DF, cargo de Analista-Especialista de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 2.194 páginas com 2.181 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem história da arquitetura, patrimônio e o conjunto tombado de Brasília, desenho técnico, AutoCAD, Revit, SketchUp e BIM, Estatuto da Cidade, projeto urbano, mobilidade, licenciamento ambiental, paisagismo, conforto, acessibilidade, eficiência energética, Código de Obras e Edificações do DF, instalações, estruturas, orçamento e a legislação do CAU. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Arquitetura da SEEC-DF, cargo de Analista-Especialista de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 2.191 páginas com 2.181 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem história da arquitetura, patrimônio e o conjunto tombado de Brasília, desenho técnico, AutoCAD, Revit, SketchUp e BIM, Estatuto da Cidade, projeto urbano, mobilidade, licenciamento ambiental, paisagismo, conforto, acessibilidade, eficiência energética, Código de Obras e Edificações do DF, instalações, estruturas, orçamento e a legislação do CAU. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 2.194 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "PDF único com 2.191 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
       "2.181 questões comentadas com quatro alternativas, no formato da prova",
       "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de arquitetura",
       "Módulo da prova discursiva, com método, temas e texto-modelo",
@@ -31034,7 +31034,7 @@
       {
         "id": "preco",
         "q": "Quanto custa a apostila da SEEC-DF para Arquitetura?",
-        "a": "R$ 40,90 em pagamento único, com PDF de 2.194 páginas, 2.181 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 40,90 em pagamento único, com PDF de 2.191 páginas, 2.181 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "id": "salario",
@@ -31123,7 +31123,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "2.194 páginas: todo o programa, discursiva e cálculos"
+          "detalhe": "2.191 páginas: todo o programa, discursiva e cálculos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -31148,7 +31148,7 @@
         "inscricoes": "14/01/2027 a 05/02/2027",
         "requisito": "Graduação em Arquitetura e Urbanismo e registro no CAU",
         "url": "https://www.consulpam.com.br/",
-        "paginas": 2194,
+        "paginas": 2191,
         "questoes": 2181
       },
       "area": "tecnico"
@@ -31188,9 +31188,9 @@
     "currency": "brl",
     "priceCents": 4090,
     "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_ENGENHARIA_CIVIL_2027",
-    "description": "Apostila digital para Engenharia Civil da SEEC-DF, cargo de Analista-Especialista de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 1.916 páginas com 1.926 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem planejamento e orçamento de obras, licitações, avaliação de imóveis pela NBR 14653, edificações, fundações, instalações, perícias e patologia, saneamento, pavimentação, pontes, mobilidade, urbanização e regularização fundiária, manutenção predial, meio ambiente e as normas NR. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Engenharia Civil da SEEC-DF, cargo de Analista-Especialista de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 1.913 páginas com 1.926 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem planejamento e orçamento de obras, licitações, avaliação de imóveis pela NBR 14653, edificações, fundações, instalações, perícias e patologia, saneamento, pavimentação, pontes, mobilidade, urbanização e regularização fundiária, manutenção predial, meio ambiente e as normas NR. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.916 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "PDF único com 1.913 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
       "1.926 questões comentadas com quatro alternativas, no formato da prova",
       "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de engenharia",
       "Módulo da prova discursiva, com método, temas e texto-modelo",
@@ -31266,7 +31266,7 @@
       {
         "id": "preco",
         "q": "Quanto custa a apostila da SEEC-DF para Engenharia Civil?",
-        "a": "R$ 40,90 em pagamento único, com PDF de 1.916 páginas, 1.926 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.913 páginas, 1.926 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "id": "salario",
@@ -31355,7 +31355,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.916 páginas: todo o programa, discursiva e cálculos"
+          "detalhe": "1.913 páginas: todo o programa, discursiva e cálculos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -31380,7 +31380,7 @@
         "inscricoes": "14/01/2027 a 05/02/2027",
         "requisito": "Graduação em Engenharia Civil e registro no CREA",
         "url": "https://www.consulpam.com.br/",
-        "paginas": 1916,
+        "paginas": 1913,
         "questoes": 1926
       },
       "area": "tecnico"
@@ -31420,9 +31420,9 @@
     "currency": "brl",
     "priceCents": 4090,
     "stripePriceEnv": "STRIPE_PRICE_CDHU_ENGENHEIRO_CIVIL_2027",
-    "description": "Apostila digital para Engenheiro I, Engenharia Civil, da CDHU, a companhia de habitação do Estado de São Paulo, feita pelo edital nº 01/2026 da Vunesp, item por item do programa. PDF único de 1.716 páginas com 1.653 questões comentadas de cinco alternativas, contando os 2 simulados de 70 questões na divisão da prova. Traz Português, Matemática, Raciocínio Lógico, Administração Pública, Lei 14.133/2021, Lei das Estatais, acesso à informação e LGPD, habitação de interesse social e a história da CDHU, estruturas e materiais, patologia, manutenção e fiscalização, geotecnia e fundações, instalações, arquitetura, orçamento com BDI e PERT-CPM, execução de obras, NR-18, topografia, saneamento, restauro, CAD, BIM e GIS. Inclui um módulo só de cálculos resolvidos, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Engenheiro I, Engenharia Civil, da CDHU, a companhia de habitação do Estado de São Paulo, feita pelo edital nº 01/2026 da Vunesp, item por item do programa. PDF único de 1.717 páginas com 1.653 questões comentadas de cinco alternativas, contando os 2 simulados de 70 questões na divisão da prova. Traz Português, Matemática, Raciocínio Lógico, Administração Pública, Lei 14.133/2021, Lei das Estatais, acesso à informação e LGPD, habitação de interesse social e a história da CDHU, estruturas e materiais, patologia, manutenção e fiscalização, geotecnia e fundações, instalações, arquitetura, orçamento com BDI e PERT-CPM, execução de obras, NR-18, topografia, saneamento, restauro, CAD, BIM e GIS. Inclui um módulo só de cálculos resolvidos, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.716 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)",
+      "PDF único com 1.717 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)",
       "1.653 questões comentadas com cinco alternativas, no formato da prova",
       "2 simulados de 70 questões na divisão do edital: 40 básicas e 30 de engenharia",
       "Módulo de cálculos resolvidos: vigas, muros, BDI, quantitativos, Manning e bombas",
@@ -31498,7 +31498,7 @@
       {
         "id": "preco",
         "q": "Quanto custa a apostila da CDHU para Engenheiro Civil?",
-        "a": "R$ 40,90 em pagamento único, com PDF de 1.716 páginas, 1.653 questões comentadas, 2 simulados de 70 questões, módulo de cálculos resolvidos, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.717 páginas, 1.653 questões comentadas, 2 simulados de 70 questões, módulo de cálculos resolvidos, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "id": "salario",
@@ -31582,7 +31582,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.716 páginas: todo o programa e cálculos resolvidos"
+          "detalhe": "1.717 páginas: todo o programa e cálculos resolvidos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -31607,7 +31607,7 @@
         "inscricoes": "11/01/2027 a 18/02/2027",
         "requisito": "Graduação em Engenharia Civil e registro no CREA",
         "url": "https://www.vunesp.com.br/CDHU2601",
-        "paginas": 1716,
+        "paginas": 1717,
         "questoes": 1653
       },
       "area": "tecnico"
@@ -31646,9 +31646,9 @@
     "currency": "brl",
     "priceCents": 4090,
     "stripePriceEnv": "STRIPE_PRICE_CDHU_ARQUITETO_2027",
-    "description": "Apostila digital para Arquiteto I da CDHU, a companhia de habitação do Estado de São Paulo, feita pelo edital nº 01/2026 da Vunesp, item por item do programa. PDF único de 1.994 páginas com 1.679 questões comentadas de cinco alternativas, contando os 2 simulados de 70 questões na divisão da prova. Traz Português, Matemática, Raciocínio Lógico, Administração Pública, Lei 14.133/2021, Lei das Estatais, acesso à informação e LGPD, habitação de interesse social e a história da CDHU, projeto e urbanismo, paisagismo, mobilidade, teoria e história da arquitetura, conforto, acessibilidade, favelas e regularização fundiária, loteamentos e incorporações, licenciamento ambiental, estruturas, fundações, orçamento, restauro, CAD, BIM e GIS. Inclui lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Arquiteto I da CDHU, a companhia de habitação do Estado de São Paulo, feita pelo edital nº 01/2026 da Vunesp, item por item do programa. PDF único de 1.992 páginas com 1.679 questões comentadas de cinco alternativas, contando os 2 simulados de 70 questões na divisão da prova. Traz Português, Matemática, Raciocínio Lógico, Administração Pública, Lei 14.133/2021, Lei das Estatais, acesso à informação e LGPD, habitação de interesse social e a história da CDHU, projeto e urbanismo, paisagismo, mobilidade, teoria e história da arquitetura, conforto, acessibilidade, favelas e regularização fundiária, loteamentos e incorporações, licenciamento ambiental, estruturas, fundações, orçamento, restauro, CAD, BIM e GIS. Inclui lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.994 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)",
+      "PDF único com 1.992 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)",
       "1.679 questões comentadas com cinco alternativas, no formato da prova",
       "2 simulados de 70 questões na divisão do edital: 40 básicas e 30 de arquitetura e urbanismo",
       "Projeto, urbanismo e paisagismo, com contas de índice urbanístico e escala",
@@ -31724,7 +31724,7 @@
       {
         "id": "preco",
         "q": "Quanto custa a apostila da CDHU para Arquiteto?",
-        "a": "R$ 40,90 em pagamento único, com PDF de 1.994 páginas, 1.679 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.992 páginas, 1.679 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "id": "salario",
@@ -31808,7 +31808,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.994 páginas: todo o programa do edital"
+          "detalhe": "1.992 páginas: todo o programa do edital"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -31833,7 +31833,7 @@
         "inscricoes": "11/01/2027 a 18/02/2027",
         "requisito": "Graduação em Arquitetura e Urbanismo e registro no CAU",
         "url": "https://www.vunesp.com.br/CDHU2601",
-        "paginas": 1994,
+        "paginas": 1992,
         "questoes": 1679
       },
       "area": "tecnico"
@@ -31872,9 +31872,9 @@
     "currency": "brl",
     "priceCents": 4090,
     "stripePriceEnv": "STRIPE_PRICE_CDHU_DESENVOLVIMENTO_SOCIAL_2027",
-    "description": "Apostila digital para Analista de Desenvolvimento Social e Urbano I da CDHU, a companhia de habitação do Estado de São Paulo, feita pelo edital nº 01/2026 da Vunesp, item por item do programa. PDF único de 1.840 páginas com 1.555 questões comentadas de cinco alternativas, contando os 2 simulados de 70 questões na divisão da prova. Traz Português, Matemática, Raciocínio Lógico, Administração Pública, Lei 14.133/2021, Lei das Estatais, acesso à informação e LGPD, habitação de interesse social e a história da CDHU, trabalho técnico social, pesquisa e diagnóstico, projetos sociais, participação, condomínio, reassentamento, favelas e regularização fundiária, dados de São Paulo, estatística, financiamento habitacional, matemática financeira, Excel avançado, bancos de dados, cartografia e QGIS. Inclui lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Analista de Desenvolvimento Social e Urbano I da CDHU, a companhia de habitação do Estado de São Paulo, feita pelo edital nº 01/2026 da Vunesp, item por item do programa. PDF único de 1.842 páginas com 1.555 questões comentadas de cinco alternativas, contando os 2 simulados de 70 questões na divisão da prova. Traz Português, Matemática, Raciocínio Lógico, Administração Pública, Lei 14.133/2021, Lei das Estatais, acesso à informação e LGPD, habitação de interesse social e a história da CDHU, trabalho técnico social, pesquisa e diagnóstico, projetos sociais, participação, condomínio, reassentamento, favelas e regularização fundiária, dados de São Paulo, estatística, financiamento habitacional, matemática financeira, Excel avançado, bancos de dados, cartografia e QGIS. Inclui lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.840 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)",
+      "PDF único com 1.842 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)",
       "1.555 questões comentadas com cinco alternativas, no formato da prova",
       "2 simulados de 70 questões na divisão do edital: 40 básicas e 30 específicas",
       "Trabalho Técnico Social pela Portaria MCID nº 75/2025",
@@ -31950,7 +31950,7 @@
       {
         "id": "preco",
         "q": "Quanto custa a apostila da CDHU para Analista de Desenvolvimento Social?",
-        "a": "R$ 40,90 em pagamento único, com PDF de 1.840 páginas, 1.555 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.842 páginas, 1.555 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "id": "formacao",
@@ -32044,7 +32044,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.840 páginas: todo o programa do edital"
+          "detalhe": "1.842 páginas: todo o programa do edital"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -32069,7 +32069,7 @@
         "inscricoes": "11/01/2027 a 18/02/2027",
         "requisito": "Bacharelado em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia",
         "url": "https://www.vunesp.com.br/CDHU2601",
-        "paginas": 1840,
+        "paginas": 1842,
         "questoes": 1555
       },
       "area": "tecnico"

@@ -1,11 +1,11 @@
 # Apostila CDHU — Arquiteto I (VUNESP) — PDF + Audiobook
 
-> Apostila CDHU 2027 Arquiteto (Vunesp) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.994 páginas e 1.679 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Arquitetos e urbanistas com registro no CAU que disputam as 24 vagas de Arquiteto I da CDHU em São Paulo. Referências para a seleção dos assuntos e o treino de questões: CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Arquiteto I e a banca Vunesp (Fundação Vunesp).
+> Apostila CDHU 2027 Arquiteto (Vunesp) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.992 páginas e 1.679 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Arquitetos e urbanistas com registro no CAU que disputam as 24 vagas de Arquiteto I da CDHU em São Paulo. Referências para a seleção dos assuntos e o treino de questões: CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Arquiteto I e a banca Vunesp (Fundação Vunesp).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cdhu-arquiteto-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cdhu-arquiteto-2027.md
 - **Preço:** R$ 40,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.994 páginas e 1.679 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.992 páginas e 1.679 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Arquitetos e urbanistas com registro no CAU que disputam as 24 vagas de Arquiteto I da CDHU em São Paulo
 - **Concurso / referência:** CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Arquiteto I · Banca Vunesp (Fundação Vunesp) · Pós-edital · edição de 28/12/2026 · edital nº 01/2026 com a rerratificação de 21/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 70 + 1.539 questões comentadas
-2. **Apostila Completa** — 1.994 páginas: todo o programa do edital
+2. **Apostila Completa** — 1.992 páginas: todo o programa do edital
 3. **Habitação, Cidade e Lei Seca** — Estatuto da Cidade, Reurb, licenciamento e 14.133
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.994 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)
+- PDF único com 1.992 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)
 - 1.679 questões comentadas com cinco alternativas, no formato da prova
 - 2 simulados de 70 questões na divisão do edital: 40 básicas e 30 de arquitetura e urbanismo
 - Projeto, urbanismo e paisagismo, com contas de índice urbanístico e escala
@@ -69,7 +69,7 @@ O material é voltado a Arquitetos e urbanistas com registro no CAU que disputam
 ### Quanto custa a apostila da CDHU para Arquiteto?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cdhu-arquiteto-2027#preco)
 
-R$ 40,90 em pagamento único, com PDF de 1.994 páginas, 1.679 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos.
+R$ 40,90 em pagamento único, com PDF de 1.992 páginas, 1.679 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos.
 
 ### Qual é o salário de Arquiteto da CDHU?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cdhu-arquiteto-2027#salario)

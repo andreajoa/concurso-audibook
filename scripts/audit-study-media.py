@@ -295,11 +295,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['cdhu', 'advogado', 'direito', 'habitação', 'gabarito', 'simulado'],
     },
     'cdhu-desenvolvimento-social-2027': {
-        'pages': 1840,
+        'pages': 1842,
         'topics': ['cdhu', 'trabalho social', 'habitação', 'reassentamento', 'gabarito', 'simulado'],
     },
     'cdhu-arquiteto-2027': {
-        'pages': 1994,
+        'pages': 1992,
         'topics': ['cdhu', 'arquiteto', 'habitação', 'urbanismo', 'gabarito', 'simulado'],
     },
     'seec-df-tecnico-topografia-2027': {
@@ -307,7 +307,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['distrito federal', 'topografia', 'poligonal', 'nivelamento', 'gabarito', 'simulado'],
     },
     'seec-df-tecnico-edificacao-2027': {
-        'pages': 2043,
+        'pages': 2042,
         'topics': ['distrito federal', 'edificação', 'topografia', 'concreto', 'gabarito', 'simulado'],
     },
     'seec-df-tecnico-seguranca-do-trabalho-2027': {
@@ -315,15 +315,15 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['distrito federal', 'segurança do trabalho', 'insalubridade', 'ergonomia', 'gabarito', 'simulado'],
     },
     'seec-df-arquitetura-2027': {
-        'pages': 2194,
+        'pages': 2191,
         'topics': ['distrito federal', 'arquitetura', 'paisagismo', 'patrimônio', 'gabarito', 'simulado'],
     },
     'seec-df-engenharia-civil-2027': {
-        'pages': 1916,
+        'pages': 1913,
         'topics': ['distrito federal', 'engenharia', 'saneamento', 'geotecnia', 'gabarito', 'simulado'],
     },
     'cdhu-engenheiro-civil-2027': {
-        'pages': 1716,
+        'pages': 1717,
         'topics': ['cdhu', 'engenheiro', 'habitação', 'geotecnia', 'gabarito', 'simulado'],
     },
     'pge-ba-analista-apoio-administrativo-2027': {

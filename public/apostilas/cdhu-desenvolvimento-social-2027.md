@@ -1,11 +1,11 @@
 # Apostila CDHU — Desenvolvimento Social e Urbano (VUNESP) — PDF + Audiobook
 
-> Apostila CDHU 2027 Analista de Desenvolvimento Social e Urbano (Vunesp) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.840 páginas e 1.555 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Bacharéis em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia que disputam as 13 vagas de Analista de Desenvolvimento Social e Urbano I da CDHU. Referências para a seleção dos assuntos e o treino de questões: CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Analista de Desenvolvimento Social e Urbano I e a banca Vunesp (Fundação Vunesp).
+> Apostila CDHU 2027 Analista de Desenvolvimento Social e Urbano (Vunesp) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.842 páginas e 1.555 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Bacharéis em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia que disputam as 13 vagas de Analista de Desenvolvimento Social e Urbano I da CDHU. Referências para a seleção dos assuntos e o treino de questões: CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Analista de Desenvolvimento Social e Urbano I e a banca Vunesp (Fundação Vunesp).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cdhu-desenvolvimento-social-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cdhu-desenvolvimento-social-2027.md
 - **Preço:** R$ 40,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.840 páginas e 1.555 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.842 páginas e 1.555 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Bacharéis em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia que disputam as 13 vagas de Analista de Desenvolvimento Social e Urbano I da CDHU
 - **Concurso / referência:** CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Analista de Desenvolvimento Social e Urbano I · Banca Vunesp (Fundação Vunesp) · Pós-edital · edição de 28/12/2026 · edital nº 01/2026 com a rerratificação de 21/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 70 + 1.415 questões comentadas
-2. **Apostila Completa** — 1.840 páginas: todo o programa do edital
+2. **Apostila Completa** — 1.842 páginas: todo o programa do edital
 3. **Trabalho Social, Dados e Lei Seca** — Portaria 75/2025, reassentamento, Excel, mapas e 14.133
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.840 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)
+- PDF único com 1.842 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)
 - 1.555 questões comentadas com cinco alternativas, no formato da prova
 - 2 simulados de 70 questões na divisão do edital: 40 básicas e 30 específicas
 - Trabalho Técnico Social pela Portaria MCID nº 75/2025
@@ -69,7 +69,7 @@ O material é voltado a Bacharéis em Ciências Sociais, Estatística, Geografia
 ### Quanto custa a apostila da CDHU para Analista de Desenvolvimento Social?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cdhu-desenvolvimento-social-2027#preco)
 
-R$ 40,90 em pagamento único, com PDF de 1.840 páginas, 1.555 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos.
+R$ 40,90 em pagamento único, com PDF de 1.842 páginas, 1.555 questões comentadas, 2 simulados de 70 questões, lei seca e audiobook incluso em 8 capítulos.
 
 ### Quem pode fazer o concurso da CDHU para Desenvolvimento Social e Urbano?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cdhu-desenvolvimento-social-2027#formacao)
