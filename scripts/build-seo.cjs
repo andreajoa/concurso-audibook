@@ -41,9 +41,13 @@ for (const p of Object.values(catalog)) {
   if (k && k.inscricoes) k.inscricoes = inscricoesTexto(k.inscricoes, BUILD_DATE);
 }
 const products = Object.values(catalog).filter(p => vendavel(p) && p.kind !== 'simulados');
-const taxonomy = buildTaxonomyHubs(products);
+const encerrados = Object.values(catalog).filter(p => p && p.kind !== 'simulados' && !vendavel(p) &&
+  p.storefront && p.storefront.cover3d && p.assets && Array.isArray(p.assets.chapters));
+const jaPublicada = path => fs.existsSync('public' + path + '.html');
+const taxonomy = buildTaxonomyHubs(products, encerrados, jaPublicada);
 // Cadernos de simulados avulsos (13/11/2026): produto só em PDF, com página própria em /simulados/<slug>.
 const simulados = Object.values(catalog).filter(p => vendavel(p) && p.kind === 'simulados');
+const simuladosEncerrados = Object.values(catalog).filter(p => p && !vendavel(p) && p.kind === 'simulados' && p.storefront && p.storefront.cover3d);
 const MIN_PRICE = Math.min(...products.map(p => p.priceCents));
 // Apostila em evidência na home (catálogo: storefront.destaque). Pedido do André em 26/11/2026: a PC-PE entra no lugar de Matão.
 const destaque = products.find(p => p.storefront && p.storefront.destaque) || null;
@@ -247,6 +251,9 @@ const radar = JSON.parse(fs.readFileSync('content/radar-concursos.json', 'utf8')
 const radarAtivos = rd.ativos(radar, BUILD_DATE);
 const radarPorUf = uf => radarAtivos.filter(i => i.uf === uf);
 const radarUfs = Object.keys(cn.UF_NOMES).filter(uf => radarPorUf(uf).length);
+// Página de estado já publicada continua no ar e no sitemap quando os prazos da lista vencem.
+const ufsMantidas = Object.keys(cn.UF_NOMES).filter(uf => !estadoPorUf.has(uf) && !radarUfs.includes(uf) &&
+  jaPublicada('/concursos/' + uf.toLowerCase()));
 
 /* Os destinos do menu principal. A lista é curta de propósito: cada item aqui é
    uma seção inteira do site, não uma página solta. O que ficou de fora
@@ -1048,8 +1055,6 @@ for (const p of products) {
    Depois da prova (ou quando a edição sai de venda) ela vira página de arquivo, indexável e no sitemap:
    como foi o concurso, o que caiu, nenhuma compra nem oferta no schema, e apostilas abertas parecidas
    para o tráfego antigo levar aos concursos novos. Quem comprou continua com acesso pelo catálogo completo. */
-const encerrados = Object.values(catalog).filter(p => p && p.kind !== 'simulados' && !vendavel(p) &&
-  p.storefront && p.storefront.cover3d && p.assets && Array.isArray(p.assets.chapters));
 const cortaMeta = (t, n) => t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n - 1)).replace(/[\s,.;:–-]+$/, '').replace(/\s+(de|do|da|dos|das|e|em|para|a|o|com)$/i, '') + '.';
 for (const p of encerrados) {
   const path = '/apostilas/' + p.slug;
@@ -1097,6 +1102,7 @@ for (const p of encerrados) {
     (abertos.length ? '<section class="combo-section combo-cross" id="abertos"><h2>Concursos abertos parecidos</h2>' +
       '<p class="combo-lead">Mesma região, área ou banca: quem estudou para este concurso aproveita boa parte da preparação nestes.</p>' +
       `<div class="ac-grid">${abertos.map(o => apostilaCard(o)).join('')}</div></section>` : '') +
+    simuladosEncerrados.filter(s => s.storefront.apostila === p.slug).map(s => `<section class="combo-section"><h2>Simulados deste concurso</h2><p><a href="/simulados/${s.slug}">${esc(s.shortName)}</a>: formato da prova e amostra em PDF.</p></section>`).join('') +
     '<section class="combo-section"><h2>Vai ter novo concurso?</h2><p>Quando o órgão publicar um novo edital, a Trilha Aprova prepara a edição atualizada. ' +
     'Entre no <a href="/membros">Clube Trilha Aprova</a> (grátis) para receber por e-mail cada apostila nova, ou acompanhe os editais abertos em <a href="/concursos">concursos por estado e cidade</a>.</p></section>' +
     '<p class="combo-more"><a href="/apostilas-para-concurso">Ver todas as apostilas abertas</a> · <a href="/apostilas-por-banca">Apostilas por banca</a> · <a href="/entrega-e-acesso">Já comprei: como acessar</a></p>' +
@@ -1456,6 +1462,47 @@ for (const s of simulados) {
   ].join('\n'));
 }
 
+/* Caderno de simulados depois da prova: mesmo endereço, sem compra, como as apostilas encerradas. */
+for (const s of simuladosEncerrados) {
+  const path = '/simulados/' + s.slug;
+  const sf = s.storefront;
+  const ap = catalog[sf.apostila];
+  const iso = (s.exam && s.exam.date) || '';
+  const motivo = iso && iso < BUILD_DATE ? `A prova estava marcada para ${cn.brDate(iso)}.` : 'Este caderno saiu de venda.';
+  const temAmostra = sf.sample && fs.existsSync('public' + sf.sample);
+  const lead = `${s.shortName}: ${motivo} Esta página guarda como era o caderno, com ${sf.provas} provas e ${sf.questoes} questões comentadas no formato do edital${temAmostra ? ', e a amostra grátis continua disponível' : ''}.`;
+  const situacao = [['Situação', 'Concurso encerrado — caderno fora de venda'], ['Concurso', s.contest], ['Banca', s.examBoard], ['Conteúdo', `${sf.provas} provas · ${sf.questoes} questões`]];
+  renderPage({
+    path,
+    title: s.shortName + ' — concurso encerrado',
+    metaTitle: cortaMeta(`${s.shortName} (encerrado)`, 54).replace(/\.$/, '') + ' | Trilha Aprova',
+    description: cortaMeta(`${s.shortName}: formato da prova ${s.examBoard}, ${sf.questoes} questões em ${sf.provas} simulados${temAmostra ? ' e amostra grátis em PDF' : ''}. Concurso encerrado.`, 158),
+    kicker: 'SIMULADOS · CONCURSO ENCERRADO',
+    lead,
+    keyFacts: situacao,
+    body:
+      `<section class="sim-hero"><img src="${esc(sf.cover3d)}" alt="Capa do caderno ${esc(s.shortName)}, edição encerrada" width="300" height="375" loading="eager" decoding="async">` +
+      `<div><ul class="sim-list">${s.proofPoints.filter(x => !/liberado na hora/i.test(x)).map(x => '<li>' + esc(x) + '</li>').join('')}</ul>` +
+      (temAmostra ? `<a class="ac-espiar sim-hero-sample" href="${esc(sf.sample)}" data-espiar="${esc(sf.sample)}" data-titulo="${esc(s.shortName)}">👁 Ver amostra grátis</a>` : '') + '</div></section>' +
+      (ap ? `<h2>Sobre o concurso</h2><p>Veja banca, vagas, salário e matérias em <a href="/apostilas/${ap.slug}">${esc(ap.shortName)}</a>.</p>` : '') +
+      '<p><a href="/apostilas-para-concurso">Ver apostilas de concursos abertos</a> · <a href="/entrega-e-acesso">Já comprei: como acessar</a></p>' + disclaimer,
+    faq: [
+      { q: 'Este caderno de simulados ainda está à venda?', a: `Não. ${motivo} A página continua no ar como registro.` },
+      { q: 'Quem comprou continua com acesso?', a: 'Sim. O PDF continua liberado na área individual do comprador, com download.' }
+    ],
+    nodes: [],
+    styles: ['/apostila-cards.css'],
+    scripts: ['/apostila-cards.js'],
+    trail: [['Apostilas', '/apostilas-para-concurso']],
+    image: sf.cover3d,
+    images: [sf.cover3d],
+    priority: '0.5',
+    markdownPath: path + '.md'
+  });
+  writeMarkdownMirror(path, [`# ${s.name} (concurso encerrado)`, '', `> ${lead}`, '', `- **URL canônica:** ${ORIGIN + path}`,
+    ...situacao.map(([a, b]) => `- **${a}:** ${b}`), '', '## Destaques', ...s.proofPoints.map(x => `- ${x}`)].join('\n'));
+}
+
 /* ------------------------------------------------------------------ *
  * Hub do catálogo + hubs taxonômicos (Banca, Área, Estado, Escolaridade)
  * ------------------------------------------------------------------ */
@@ -1463,8 +1510,8 @@ for (const s of simulados) {
 const hubChipList = (hubs, currentPath = '') =>
   '<ul class="hub-chips">' +
   hubs.map(h => h.path === currentPath
-    ? `<li><span class="hub-chip-active">${esc(h.label)} <small>(${h.items.length})</small></span></li>`
-    : `<li><a href="${h.path}">${esc(h.label)} <small>(${h.items.length})</small></a></li>`).join('') +
+    ? `<li><span class="hub-chip-active">${esc(h.label)}${h.items.length ? ` <small>(${h.items.length})</small>` : ''}</span></li>`
+    : `<li><a href="${h.path}">${esc(h.label)}${h.items.length ? ` <small>(${h.items.length})</small>` : ''}</a></li>`).join('') +
   '</ul>';
 
 const catalogDirectoryHtml = (currentPath = '') =>
@@ -1475,8 +1522,8 @@ const catalogDirectoryHtml = (currentPath = '') =>
   `<div class="hub-nav-group"><span class="hub-nav-label">Por escolaridade</span>${hubChipList(taxonomy.levelHubs, currentPath)}</div>` +
   '</nav>';
 
-const boardNamesSummary = taxonomy.boardHubs.map(b => b.label).join(', ');
-const stateNamesSummary = taxonomy.stateHubs.filter(s => s.slug !== 'nacional').map(s => s.label).join(', ');
+const boardNamesSummary = taxonomy.boardHubs.filter(b => b.items.length).map(b => b.label).join(', ');
+const stateNamesSummary = taxonomy.stateHubs.filter(s => s.items.length && s.slug !== 'nacional').map(s => s.label).join(', ');
 
 renderPage({
   path: '/apostilas-para-concurso',
@@ -1547,7 +1594,7 @@ renderPage({
   body:
     '<h2>Escolha a banca do seu concurso</h2>' +
     `<div class="product-grid">${taxonomy.boardHubs.map(b =>
-      `<article class="product-card"><h3><a href="${b.path}">Banca ${esc(b.fullName)}</a></h3><p>${esc(b.intro)}</p><p><strong>${b.items.length} apostilas disponíveis</strong> · <a href="${b.path}">Ver apostilas ${esc(b.label)} →</a></p></article>`
+      `<article class="product-card"><h3><a href="${b.path}">Banca ${esc(b.fullName)}</a></h3><p>${esc(b.intro)}</p><p><strong>${b.items.length ? b.items.length + ' apostilas disponíveis' : 'Edições encerradas'}</strong> · <a href="${b.path}">Ver apostilas ${esc(b.label)} →</a></p></article>`
     ).join('')}</div>` +
     '<h2>Explore também por área, estado ou escolaridade</h2>' +
     catalogDirectoryHtml('/apostilas-por-banca') +
@@ -1576,7 +1623,10 @@ renderPage({
 
 /* Hubs taxonômicos individuais: Banca, Área, Estado e Escolaridade */
 for (const hub of taxonomy.allHubs) {
-  const hubMinPrice = Math.min(...hub.items.map(p => p.priceCents));
+  // Sem apostila aberta, a página segue com as edições encerradas e as matérias básicas à venda.
+  const aVenda = hub.items.length ? hub.items : hub.complementary;
+  const arquivo = hub.arquivo || [];
+  const hubMinPrice = Math.min(...aVenda.map(p => p.priceCents));
   const siblings = hub.group === 'banca' ? taxonomy.boardHubs
     : hub.group === 'area' ? taxonomy.areaHubs
     : hub.group === 'estado' ? taxonomy.stateHubs
@@ -1592,7 +1642,9 @@ for (const hub of taxonomy.allHubs) {
   const hubFaq = [
     {
       q: `Quantas apostilas estão disponíveis em ${hub.fullName}?`,
-      a: `Atualmente esta seção reúne ${hub.items.length} ${hub.items.length === 1 ? 'apostila específica' : 'apostilas específicas'} com venda ativa, a partir de ${brl(hubMinPrice)} em pagamento único, com acesso imediato ao PDF e ao audiobook.`
+      a: !hub.items.length
+        ? `No momento não há apostila de concurso aberto nesta seção. As ${arquivo.length === 1 ? 'informações da edição encerrada' : `informações das ${arquivo.length} edições encerradas`} continuam publicadas, e as apostilas de matérias básicas custam a partir de ${brl(hubMinPrice)} em pagamento único.`
+        : `Atualmente esta seção reúne ${hub.items.length} ${hub.items.length === 1 ? 'apostila específica' : 'apostilas específicas'} com venda ativa, a partir de ${brl(hubMinPrice)} em pagamento único, com acesso imediato ao PDF e ao audiobook.`
     },
     {
       q: 'O material inclui questões comentadas e audiobook?',
@@ -1606,8 +1658,9 @@ for (const hub of taxonomy.allHubs) {
 
   const hubBody =
     (hub.tip ? `<div class="hub-tip"><strong>Como estudar para a banca ${esc(hub.label)}</strong><p>${esc(hub.tip)}</p></div>` : '') +
-    `<h2>Apostilas disponíveis (${hub.items.length})</h2>` +
-    `<div class="ac-grid">${hub.items.map(p => apostilaCard(p)).join('')}</div>` +
+    (hub.items.length ? `<h2>Apostilas disponíveis (${hub.items.length})</h2>` +
+    `<div class="ac-grid">${hub.items.map(p => apostilaCard(p)).join('')}</div>` : '') +
+    (arquivo.length ? `<h2>Edições de concursos encerrados</h2><p>Veja como foi cada concurso: banca, vagas, salário e o que caiu na prova.</p><ul>${arquivo.map(p => `<li><a href="/apostilas/${p.slug}">${esc(p.shortName)}</a></li>`).join('')}</ul>` : '') +
     (hub.complementary.length
       ? `<h2>Matérias básicas recomendadas para complementar o estudo</h2><p>Disciplinas comuns à maioria dos editais (Português, Redação, Matemática, Informática e Direito) para reforçar sua base junto com a apostila do cargo:</p><div class="ac-grid">${hub.complementary.map(p => apostilaCard(p)).join('')}</div>`
       : '') +
@@ -1636,8 +1689,8 @@ for (const hub of taxonomy.allHubs) {
       '@type': 'ItemList',
       '@id': ORIGIN + hub.path + '#list',
       name: hub.title,
-      numberOfItems: hub.items.length,
-      itemListElement: hub.items.map((p, i) => ({
+      numberOfItems: (hub.items.length ? hub.items : arquivo).length,
+      itemListElement: (hub.items.length ? hub.items : arquivo).map((p, i) => ({
         '@type': 'ListItem',
         position: i + 1,
         url: ORIGIN + '/apostilas/' + p.slug,
@@ -1647,8 +1700,8 @@ for (const hub of taxonomy.allHubs) {
     trail: groupTrail,
     styles: ['/apostila-cards.css'],
     scripts: ['/apostila-cards.js'],
-    image: hub.items[0].storefront.cover3d,
-    images: hub.items.slice(0, 6).map(p => p.storefront.cover3d),
+    image: aVenda[0].storefront.cover3d,
+    images: aVenda.slice(0, 6).map(p => p.storefront.cover3d),
     priority: '0.85'
   });
 }
@@ -2020,6 +2073,7 @@ function ufStrip(activeUf) {
     const estado = estadoPorUf.get(uf);
     const nome = cn.UF_NOMES[uf];
     if (!estado && radarUfs.includes(uf)) return `<a class="uf-chip${uf === activeUf ? ' is-active' : ''}" href="/concursos/${uf.toLowerCase()}" title="${esc(nome)}: ${radarPorUf(uf).length} na lista nacional">${uf}</a>`;
+    if (!estado && ufsMantidas.includes(uf)) return `<a class="uf-chip${uf === activeUf ? ' is-active' : ''}" href="/concursos/${uf.toLowerCase()}" title="${esc(nome)}">${uf}</a>`;
     if (!estado) return `<span class="uf-chip is-empty" title="Sem concurso mapeado em ${esc(nome)} no momento">${uf}</span>`;
     const marca = uf === activeUf ? ' is-active' : '';
     const abertos = estado.abertos ? `${estado.abertos} com inscrição aberta` : 'acompanhamento';
@@ -2274,12 +2328,16 @@ const listaNode = (url, itens) => ({
 }
 
 /* ---- página de estado ---- */
-const estadosPagina = [...estados, ...radarUfs.filter(uf => !estadoPorUf.has(uf)).map(uf => ({ uf, ufNome: cn.UF_NOMES[uf], ufSlug: uf.toLowerCase(), municipios: [], abertos: 0 }))];
+const estadosPagina = [...estados, ...[...radarUfs.filter(uf => !estadoPorUf.has(uf)), ...ufsMantidas].map(uf => ({ uf, ufNome: cn.UF_NOMES[uf], ufSlug: uf.toLowerCase(), municipios: [], abertos: 0 }))];
 for (const e of estadosPagina) {
   const path = '/concursos/' + e.ufSlug;
   const doEstado = e.municipios.flatMap(m => m.concursos);
   const noRadar = radarPorUf(e.uf), onde = rd.noEstado(e.uf);
   const nacionais = radarPorUf('BR');
+  const vazio = !doEstado.length && !noRadar.length;
+  const vencidos = vazio ? radar.itens.filter(i => i.uf === e.uf) : [];
+  const vencidosHtml = vencidos.length ? `<h2>Concursos com inscrição encerrada ${esc(onde)}</h2><ul>${vencidos.map(i =>
+    `<li><strong>${esc(rd.nome(i))}</strong>: inscrição ${esc(rd.prazo(i))}${i.prova ? `, prova prevista para ${cn.brDate(i.prova)}` : ''}${i.salario ? `, salário ${esc(i.salario)}` : ''}.</li>`).join('')}</ul>` + radarNota : '';
   const radarBloco = noRadar.length
     ? `<h2>Concursos com inscrição em janeiro e fevereiro de 2027 ${esc(onde)}</h2>` +
       `<p>${noRadar.length === 1 ? 'Há 1 concurso' : `São ${noRadar.length} concursos`} ${esc(onde)}${rd.somaVagas(noRadar) ? `, com ${rd.somaVagas(noRadar).toLocaleString('pt-BR')} ${rd.somaVagas(noRadar) === 1 ? 'vaga' : 'vagas'}` : ''}. ${noRadar.filter(i => i.inicio).length ? `Destes, ${noRadar.filter(i => i.inicio).length} ainda ${noRadar.filter(i => i.inicio).length === 1 ? 'vai abrir' : 'vão abrir'} a inscrição.` : 'Todos já estão com a inscrição aberta.'}</p>` +
@@ -2288,7 +2346,7 @@ for (const e of estadosPagina) {
     : '';
   const body =
     ufStrip(e.uf) +
-    alertaPrazo(doEstado) + radarBloco +
+    alertaPrazo(doEstado) + radarBloco + vencidosHtml +
     (!doEstado.length ? '' : '<h2>Cidades com certame mapeado em ' + esc(e.ufNome) + '</h2>' +
     '<ul class="municipio-links">' +
     e.municipios.map(m => `<li><a href="${m.path}">${esc(m.municipio)}</a> — ${m.concursos.length} certame(s), ${esc(m.concursos[0].statusLabel.toLowerCase())}</li>`).join('') +
@@ -2305,17 +2363,19 @@ for (const e of estadosPagina) {
     metaTitle: noRadar.length ? `Concursos ${onde} 2027: vagas, salários e inscrições | Trilha Aprova` : 'Concursos públicos em ' + e.ufNome + ': editais por município | Trilha Aprova',
     description: noRadar.length ? `${noRadar.length === 1 ? '1 concurso' : noRadar.length + ' concursos'} ${onde} com inscrição em janeiro e fevereiro de 2027: cargo, nível, vagas, salário, taxa, prazo e data da prova.` : `Concursos públicos em ${e.ufNome} por município: banca, edital, prazo de inscrição e data de prova, com link da página oficial de cada órgão.`,
     kicker: 'CONCURSOS / ' + e.uf,
-    lead: noRadar.length ? `Veja os concursos ${onde} com inscrição aberta ou por abrir em janeiro e fevereiro de 2027. O próximo prazo é ${cn.brDate(noRadar[0].fim)}: ${rd.nome(noRadar[0])}.` : `Certames de ${e.ufNome} acompanhados pela Trilha Aprova, agrupados por cidade. A informação vem da página oficial de cada órgão e traz a data em que foi conferida.`,
-    keyFacts: noRadar.length ? [['Concursos na lista', String(noRadar.length)], ...(rd.somaVagas(noRadar) ? [['Vagas somadas', rd.somaVagas(noRadar).toLocaleString('pt-BR')]] : []), ['Próximo prazo', cn.brDate(noRadar[0].fim)]] : [['Cidades', String(e.municipios.length)], ['Certames', String(doEstado.length)], ['Com inscrição aberta', String(e.abertos)]],
+    lead: noRadar.length ? `Veja os concursos ${onde} com inscrição aberta ou por abrir em janeiro e fevereiro de 2027. O próximo prazo é ${cn.brDate(noRadar[0].fim)}: ${rd.nome(noRadar[0])}.` : vazio ? `Não há concurso com inscrição aberta ${onde} na nossa lista neste momento. Veja os que encerraram a inscrição e consulte os outros estados.` : `Certames de ${e.ufNome} acompanhados pela Trilha Aprova, agrupados por cidade. A informação vem da página oficial de cada órgão e traz a data em que foi conferida.`,
+    keyFacts: noRadar.length ? [['Concursos na lista', String(noRadar.length)], ...(rd.somaVagas(noRadar) ? [['Vagas somadas', rd.somaVagas(noRadar).toLocaleString('pt-BR')]] : []), ['Próximo prazo', cn.brDate(noRadar[0].fim)]] : vazio ? [['Com inscrição aberta', '0'], ['Com inscrição encerrada', String(vencidos.length)]] : [['Cidades', String(e.municipios.length)], ['Certames', String(doEstado.length)], ['Com inscrição aberta', String(e.abertos)]],
     body,
     faq: [...(noRadar.length ? rd.perguntas(e.uf, noRadar) : []), ...concursoFaq],
-    ...(noRadar.length ? { markdownPath: path + '.md' } : {}),
+    ...(noRadar.length || vazio ? { markdownPath: path + '.md' } : {}),
     nodes: doEstado.length ? [listaNode(ORIGIN + path, doEstado)] : [],
     trail: [['Concursos', '/concursos']],
     styles: ['/concursos.css', '/radar.css'],
     scripts: ['/concursos.js', '/radar.js'],
     priority: '0.8'
   });
+  if (vazio) writeMarkdownMirror(path, `# Concursos públicos em ${e.ufNome}\n\nNão há concurso com inscrição aberta ${onde} na lista neste momento.\n\n` +
+    vencidos.map(i => `- ${rd.nome(i)}: inscrição ${rd.prazo(i)}${i.prova ? `, prova prevista para ${cn.brDate(i.prova)}` : ''}`).join('\n') + `\n\nPágina: ${ORIGIN}${path}`);
   if (noRadar.length) writeMarkdownMirror(path, `# Concursos ${onde} com inscrição em janeiro e fevereiro de 2027\n\nConferido em ${cn.brDate(radar.conferidoEm)} por ${radar.fonte}. Confirme no edital.\n\n| Concurso | Nível | Vagas | Salário | Taxa | Inscrição | Prova |\n|---|---|---|---|---|---|---|\n` +
     noRadar.map(i => `| ${rd.nome(i)} | ${i.nivel.join(', ')} | ${i.vagas || 'ver edital'} | ${i.salario || 'ver edital'} | ${i.taxa || 'ver edital'} | ${rd.prazo(i)} | ${i.prova ? cn.brDate(i.prova) : 'ver edital'} |`).join('\n') +
     '\n\n' + rd.perguntas(e.uf, noRadar).map(f => `## ${f.q}\n\n${f.a}`).join('\n\n') + `\n\nPágina: ${ORIGIN}${path}`);
