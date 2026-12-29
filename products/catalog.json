@@ -5237,9 +5237,9 @@
     "currency": "brl",
     "priceCents": 5290,
     "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_JORNALISMO_2027",
-    "description": "Apostila digital para Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.290 páginas com 2.741 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Jornalismo: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Jornalismo (gêneros, noticiabilidade, pauta, apuração e checagem, redação, edição, rádio, TV, podcasts, assessoria de imprensa, gestão de audiência, radiodifusão pública e TV 3.0, ética e legislação profissional), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
+    "description": "Apostila digital para Analista Legislativo – Comunicação Social – Jornalismo (cargo 2) da Câmara dos Deputados, feita pelo Edital nº 1/2026 do Cebraspe, consolidado até a retificação nº 7, item por item do conteúdo programático. PDF de 1.286 páginas com 2.741 questões comentadas, quase todas no modelo Certo ou Errado do Cebraspe, incluindo 2 simulados de 180 itens na distribuição da prova (P1 com 90 e P2 com 90). Cobre os Conhecimentos Básicos (Língua Portuguesa, Língua Inglesa, Direito Administrativo, Administração Pública e Decreto nº 9.203/2017, Lei nº 14.133/2021, LAI e LGPD, Direito Constitucional, Regimento Interno da Câmara e Regimento Comum, Tecnologia da Informação e Dados) e todos os Específicos do Jornalismo: Comunicação Social (teorias da comunicação, opinião pública, midiatização e desinformação, comunicação interna, institucional e organizacional, gestão de crises, redes sociais oficiais, comunicação pública, Política de Comunicação da Câmara – Ato da Mesa nº 218/2025 – e linguagem simples), Jornalismo (gêneros, noticiabilidade, pauta, apuração e checagem, redação, edição, rádio, TV, podcasts, assessoria de imprensa, gestão de audiência, radiodifusão pública e TV 3.0, ética e legislação profissional), processo legislativo e orçamentário (Regimento Interno, Regimento Comum, Resoluções nº 3/1990 e nº 1/2002-CN, Código de Ética, Lei nº 4.320/1964 e LRF) e Ciência Política. Inclui o guia da prova discursiva com a fórmula da nota e padrões de resposta, lei seca de 23 normas em texto vigente e audiobook em 8 capítulos + resumo.",
     "proofPoints": [
-      "PDF único com 1.290 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 2",
+      "PDF único com 1.286 páginas, feito pelo Edital nº 1/2026 (Cebraspe), cargo 2",
       "2.741 questões comentadas, quase todas Certo ou Errado, no estilo do Cebraspe",
       "2 simulados de 180 itens: P1 com 90 Conhecimentos Básicos e P2 com 90 Específicos, com o cálculo da nota (errado desconta um certo)",
       "Jornalismo completo: gêneros, noticiabilidade, apuração e checagem, lide e pirâmide invertida, rádio, TV, podcasts e assessoria de imprensa",
@@ -5323,7 +5323,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Analista Legislativo – Jornalismo da Câmara dos Deputados?",
-        "a": "R$ 52,90 em pagamento único, com PDF de 1.290 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
+        "a": "R$ 52,90 em pagamento único, com PDF de 1.286 páginas, 2.741 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 23 normas e audiobook em 8 capítulos + resumo."
       },
       {
         "q": "O que cai na prova de Jornalismo da Câmara dos Deputados?",
@@ -5353,7 +5353,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.290 páginas: P1, P2 e discursiva"
+          "detalhe": "1.286 páginas: P1, P2 e discursiva"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -5378,7 +5378,7 @@
         "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
         "requisito": "Graduação em Comunicação Social – Jornalismo + registro no MTE",
         "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-        "paginas": 1290,
+        "paginas": 1286,
         "questoes": 2741
       },
       "area": "administrativo"
@@ -6473,9 +6473,9 @@
     "currency": "brl",
     "priceCents": 3290,
     "stripePriceEnv": "STRIPE_PRICE_CAMARA_DOS_DEPUTADOS_ANALISTA_LEGISLATIVO_ENGENHARIA_MECANICA_2027",
-    "description": "Apostila Trilha Aprova para o engenheiro mecânico que quer a vaga de Engenharia Mecânica (cargo 9) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, de 02/10/2026, com a retificação nº 7, de 18/11/2026. São 942 páginas em PDF e 2.098 itens comentados no padrão Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos blocos do edital: tópicos gerais de engenharia mecânica (instrumentação, mecânica aplicada, elementos de máquinas, mecânica dos fluidos, termodinâmica, sistemas fluidomecânicos, GLP, manutenção, confiabilidade, CAD e BIM); ar-condicionado, ventilação e exaustão (sistemas, carga térmica, psicrometria, hidráulica, dutos, controle, normas e PMOC); prevenção e combate a incêndio (chuveiros automáticos, detecção e alarme, hidrantes); e transporte vertical e horizontal (elevadores, escadas e esteiras rolantes). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de engenharia mecânica com padrão de resposta; a lei seca traz a Lei nº 13.589/2018 (PMOC) e os artigos da Lei nº 14.133/2021 que o fiscal usa; o audiobook tem 10 capítulos e um resumo.",
+    "description": "Apostila Trilha Aprova para o engenheiro mecânico que quer a vaga de Engenharia Mecânica (cargo 9) da Câmara dos Deputados. Segue o Edital nº 1/2026 do Cebraspe, de 02/10/2026, com a retificação nº 7, de 18/11/2026. São 941 páginas em PDF e 2.098 itens comentados no padrão Certo ou Errado, com 2 provas simuladas de 180 itens montadas como a P1 e a P2. A P2 vem nos blocos do edital: tópicos gerais de engenharia mecânica (instrumentação, mecânica aplicada, elementos de máquinas, mecânica dos fluidos, termodinâmica, sistemas fluidomecânicos, GLP, manutenção, confiabilidade, CAD e BIM); ar-condicionado, ventilação e exaustão (sistemas, carga térmica, psicrometria, hidráulica, dutos, controle, normas e PMOC); prevenção e combate a incêndio (chuveiros automáticos, detecção e alarme, hidrantes); e transporte vertical e horizontal (elevadores, escadas e esteiras rolantes). A P1 vem inteira, de Português e Inglês a Tecnologia da Informação e Dados. A discursiva traz seis questões de engenharia mecânica com padrão de resposta; a lei seca traz a Lei nº 13.589/2018 (PMOC) e os artigos da Lei nº 14.133/2021 que o fiscal usa; o audiobook tem 10 capítulos e um resumo.",
     "proofPoints": [
-      "942 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 9 – Engenharia Mecânica",
+      "941 páginas em um só PDF, pelo Edital nº 1/2026 (Cebraspe), cargo 9 – Engenharia Mecânica",
       "2.098 itens comentados no padrão Certo ou Errado do Cebraspe",
       "2 provas simuladas de 180 itens (90 da P1 e 90 da P2), com a regra de que o item errado anula um certo",
       "Instrumentação e máquinas: medição de pressão, vazão e temperatura, tensões, torção e flexão, engrenagens, rolamentos, parafusos e vibração",
@@ -6571,7 +6571,7 @@
     "faqExtra": [
       {
         "q": "Qual o preço da apostila de Engenharia Mecânica da Câmara dos Deputados?",
-        "a": "R$ 32,90, pago uma vez só. Você recebe o PDF de 942 páginas com 2.098 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca com a Lei do PMOC e o audiobook em 10 capítulos com resumo."
+        "a": "R$ 32,90, pago uma vez só. Você recebe o PDF de 941 páginas com 2.098 itens comentados e 2 simulados de 180 itens, as questões discursivas com padrão de resposta, a lei seca com a Lei do PMOC e o audiobook em 10 capítulos com resumo."
       },
       {
         "q": "O que cai na prova de Engenharia Mecânica da Câmara dos Deputados?",
@@ -6605,7 +6605,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "942 páginas: P1, P2 e discursiva"
+          "detalhe": "941 páginas: P1, P2 e discursiva"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -6630,7 +6630,7 @@
         "inscricoes": "Encerradas (15/10 a 17/11/2026) · prova em 17/01/2027",
         "requisito": "Graduação em Engenharia Mecânica (ou Engenharia com grade equivalente) + registro no Crea",
         "url": "https://www.cebraspe.org.br/concursos/cd_26_analista",
-        "paginas": 942,
+        "paginas": 941,
         "questoes": 2098
       },
       "area": "tecnico"
@@ -7310,9 +7310,9 @@
     "currency": "brl",
     "priceCents": 8190,
     "stripePriceEnv": "STRIPE_PRICE_PC_PE_DELEGADO_DE_POLICIA_2026",
-    "description": "Apostila digital para Delegado de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático do cargo 2. PDF único de 1.774 páginas com 1.281 questões comentadas de cinco alternativas (a prova objetiva da PC-PE é de múltipla escolha A a E) e 2 simulados de 100 questões na distribuição exata da P1. As 12 disciplinas da objetiva: Direito Constitucional, Administrativo, Penal e Processual Penal; Legislação Penal e Processual Penal Extravagante; Legislação Estadual de Pernambuco; Medicina Legal; Criminologia; Direito Civil e Empresarial; Direitos Humanos; Direito Tributário e Direito Ambiental. Para a prova discursiva, um módulo inteiro sobre a peça prático-profissional do Delegado, com modelos de representação por prisão preventiva e temporária, busca e apreensão, interceptação telefônica e telemática e quebra de sigilo. Inclui a lei seca da legislação central (CP, CPP, Lei 9.296, LC 105, Lei 12.830, lavagem, terrorismo, organizações criminosas, drogas e legislação de PE) e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Delegado de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático do cargo 2. PDF único de 1.773 páginas com 1.281 questões comentadas de cinco alternativas (a prova objetiva da PC-PE é de múltipla escolha A a E) e 2 simulados de 100 questões na distribuição exata da P1. As 12 disciplinas da objetiva: Direito Constitucional, Administrativo, Penal e Processual Penal; Legislação Penal e Processual Penal Extravagante; Legislação Estadual de Pernambuco; Medicina Legal; Criminologia; Direito Civil e Empresarial; Direitos Humanos; Direito Tributário e Direito Ambiental. Para a prova discursiva, um módulo inteiro sobre a peça prático-profissional do Delegado, com modelos de representação por prisão preventiva e temporária, busca e apreensão, interceptação telefônica e telemática e quebra de sigilo. Inclui a lei seca da legislação central (CP, CPP, Lei 9.296, LC 105, Lei 12.830, lavagem, terrorismo, organizações criminosas, drogas e legislação de PE) e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.774 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Delegado",
+      "PDF único com 1.773 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Delegado",
       "1.281 questões comentadas com cinco alternativas, no formato da P1",
       "2 simulados de 100 questões na distribuição exata da prova objetiva",
       "Peça prático-profissional: modelos de representação do Delegado",
@@ -7422,7 +7422,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.774 páginas: as 12 disciplinas da P1 + peça do Delegado"
+          "detalhe": "1.773 páginas: as 12 disciplinas da P1 + peça do Delegado"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -7447,7 +7447,7 @@
         "inscricoes": "15/10/2026 a 16/12/2026",
         "requisito": "Bacharel em Direito + 3 anos de atividade jurídica ou policial + CNH B",
         "url": "https://www.cebraspe.org.br/concursos/pc_pe_26",
-        "paginas": 1774,
+        "paginas": 1773,
         "questoes": 1281
       },
       "area": "seguranca"
@@ -7474,9 +7474,9 @@
     "currency": "brl",
     "priceCents": 5990,
     "stripePriceEnv": "STRIPE_PRICE_PC_PE_ESCRIVAO_DE_POLICIA_2026",
-    "description": "Apostila digital para Escrivão de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático do cargo 3. PDF único de 1.610 páginas com 1.819 questões comentadas de cinco alternativas (a prova da PC-PE é de múltipla escolha A a E) e 2 simulados de 60 questões no formato exato da prova: 20 de Noções de Direito e 40 de Conhecimentos Específicos. Noções de Direito completas: Legislação Estadual de Pernambuco (Constituição Estadual, arts. 101 a 105-B; Estatuto do Policial Civil, Lei 6.425/1972; Estatuto do Servidor, Lei 6.123/1968; LC 137/2008 e LC 317/2015), Direito Constitucional, Direito Administrativo, Direito Penal, legislação penal especial e Direito Processual Penal. Conhecimentos Específicos: Língua Portuguesa, Informática, Raciocínio Lógico, Estatística e Noções de Arquivologia — a matéria própria do Escrivão, com os 13 itens do edital: princípios e funções arquivísticas, gestão de documentos, protocolo, classificação, tabela de temporalidade, eliminação, arranjo e descrição, Lei nº 8.159/1991, LAI e LGPD, documentos digitais, SIGAD e e-ARQ Brasil, metadados, digitalização (Lei nº 12.682/2012 e Decreto nº 10.278/2020), microfilmagem e preservação, com exemplos do cartório da delegacia. Inclui o guia da prova prática de digitação (cálculo dos toques líquidos e mínimo de 100), a redação de segurança pública, a lei seca de Noções de Direito e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Escrivão de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático do cargo 3. PDF único de 1.615 páginas com 1.819 questões comentadas de cinco alternativas (a prova da PC-PE é de múltipla escolha A a E) e 2 simulados de 60 questões no formato exato da prova: 20 de Noções de Direito e 40 de Conhecimentos Específicos. Noções de Direito completas: Legislação Estadual de Pernambuco (Constituição Estadual, arts. 101 a 105-B; Estatuto do Policial Civil, Lei 6.425/1972; Estatuto do Servidor, Lei 6.123/1968; LC 137/2008 e LC 317/2015), Direito Constitucional, Direito Administrativo, Direito Penal, legislação penal especial e Direito Processual Penal. Conhecimentos Específicos: Língua Portuguesa, Informática, Raciocínio Lógico, Estatística e Noções de Arquivologia — a matéria própria do Escrivão, com os 13 itens do edital: princípios e funções arquivísticas, gestão de documentos, protocolo, classificação, tabela de temporalidade, eliminação, arranjo e descrição, Lei nº 8.159/1991, LAI e LGPD, documentos digitais, SIGAD e e-ARQ Brasil, metadados, digitalização (Lei nº 12.682/2012 e Decreto nº 10.278/2020), microfilmagem e preservação, com exemplos do cartório da delegacia. Inclui o guia da prova prática de digitação (cálculo dos toques líquidos e mínimo de 100), a redação de segurança pública, a lei seca de Noções de Direito e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.610 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Escrivão",
+      "PDF único com 1.615 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Escrivão",
       "1.819 questões comentadas com cinco alternativas, no formato da prova da PC-PE",
       "2 simulados de 60 questões no formato exato da prova (20 de Direito + 40 Específicos)",
       "Noções de Arquivologia completa: os 13 itens do edital, com exemplos do cartório da delegacia",
@@ -7587,7 +7587,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.610 páginas: Noções de Direito + todos os Específicos"
+          "detalhe": "1.615 páginas: Noções de Direito + todos os Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -7612,7 +7612,7 @@
         "inscricoes": "15/10/2026 a 16/12/2026",
         "requisito": "Nível superior + CNH B",
         "url": "https://www.cebraspe.org.br/concursos/pc_pe_26",
-        "paginas": 1610,
+        "paginas": 1615,
         "questoes": 1819
       },
       "area": "seguranca"
@@ -9914,9 +9914,9 @@
     "currency": "brl",
     "priceCents": 3490,
     "stripePriceEnv": "STRIPE_PRICE_SEE_SP_PROFESSOR_EDUCACAO_ESPECIAL_DI_2027",
-    "description": "Apostila digital para Professor de Ensino Fundamental e Médio (PEFM) na área de Educação Especial – Deficiência Intelectual (DI) da Secretaria da Educação do Estado de São Paulo, feita pelo edital da FGV publicado em 19/11/2026, item por item do Anexo VI. PDF único de 868 páginas com 1.546 questões comentadas e 2 simulados de 30 questões no formato exato da prova: 10 de gestão de sala de aula e 20 de Educação Especial. Bloco I completo: gestão de sala de aula segundo as obras do edital (Weinstein e Novodvorsky, Wiggins e McTighe, Willingham) e as técnicas de Doug Lemov cobradas. Educação Especial – DI: fundamentos da educação inclusiva e evolução histórica do conceito de deficiência (exclusão, segregação, integração e inclusão), Sassaki e as seis dimensões de acessibilidade, Rosita Edler Carvalho, modelos médico, social e biopsicossocial, capacitismo e infantilização; marcos legais (Constituição, LDB, Salamanca, Convenção da ONU, Política Nacional de 2008, Decreto nº 7.611/2011, Resolução CNE/CEB nº 4/2009, LBI e Lei Berenice Piana); a Política de Educação Especial de São Paulo pela Resolução SEDUC nº 129/2025 e seus cinco documentos orientadores (AEE em Sala de Recursos e Modalidade Itinerante, Projeto Ensino Colaborativo, papéis e responsabilidades, comissões); Desenho Universal para a Aprendizagem (Sebastián-Heredero, Prais e Vitaliano), planejamento curricular inclusivo e avaliação formativa; práticas pedagógicas para estudantes com DI (letramento, raciocínio matemático, tecnologia assistiva de baixo custo, comunicação funcional, autonomia e transição para a vida adulta); Estudo de Caso, PAEE, PEI e Relatório de Acolhimento, com os níveis de apoio; conceito de deficiência intelectual (AAIDD, DSM-5-TR), comportamento adaptativo e causas. Inclui a prova discursiva com resposta-modelo e o vídeo de Atendimento Educacional Especializado com a rubrica de 3 dimensões e roteiros para os dois estudos de caso do edital, e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Professor de Ensino Fundamental e Médio (PEFM) na área de Educação Especial – Deficiência Intelectual (DI) da Secretaria da Educação do Estado de São Paulo, feita pelo edital da FGV publicado em 19/11/2026, item por item do Anexo VI. PDF único de 869 páginas com 1.546 questões comentadas e 2 simulados de 30 questões no formato exato da prova: 10 de gestão de sala de aula e 20 de Educação Especial. Bloco I completo: gestão de sala de aula segundo as obras do edital (Weinstein e Novodvorsky, Wiggins e McTighe, Willingham) e as técnicas de Doug Lemov cobradas. Educação Especial – DI: fundamentos da educação inclusiva e evolução histórica do conceito de deficiência (exclusão, segregação, integração e inclusão), Sassaki e as seis dimensões de acessibilidade, Rosita Edler Carvalho, modelos médico, social e biopsicossocial, capacitismo e infantilização; marcos legais (Constituição, LDB, Salamanca, Convenção da ONU, Política Nacional de 2008, Decreto nº 7.611/2011, Resolução CNE/CEB nº 4/2009, LBI e Lei Berenice Piana); a Política de Educação Especial de São Paulo pela Resolução SEDUC nº 129/2025 e seus cinco documentos orientadores (AEE em Sala de Recursos e Modalidade Itinerante, Projeto Ensino Colaborativo, papéis e responsabilidades, comissões); Desenho Universal para a Aprendizagem (Sebastián-Heredero, Prais e Vitaliano), planejamento curricular inclusivo e avaliação formativa; práticas pedagógicas para estudantes com DI (letramento, raciocínio matemático, tecnologia assistiva de baixo custo, comunicação funcional, autonomia e transição para a vida adulta); Estudo de Caso, PAEE, PEI e Relatório de Acolhimento, com os níveis de apoio; conceito de deficiência intelectual (AAIDD, DSM-5-TR), comportamento adaptativo e causas. Inclui a prova discursiva com resposta-modelo e o vídeo de Atendimento Educacional Especializado com a rubrica de 3 dimensões e roteiros para os dois estudos de caso do edital, e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 868 páginas, feito pelo edital da SEE-SP/FGV de 19/11/2026",
+      "PDF único com 869 páginas, feito pelo edital da SEE-SP/FGV de 19/11/2026",
       "1.546 questões comentadas no formato da FGV",
       "2 simulados de 30 questões no formato exato da prova (10 Gestão + 20 Educação Especial)",
       "Gestão de sala de aula: Weinstein, Wiggins e McTighe, Willingham e as técnicas de Lemov",
@@ -10042,7 +10042,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "868 páginas: Gestão de sala de aula + toda a Educação Especial – DI"
+          "detalhe": "869 páginas: Gestão de sala de aula + toda a Educação Especial – DI"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -10067,7 +10067,7 @@
         "inscricoes": "26/11/2026 a 15/02/2027",
         "requisito": "Licenciatura em Educação Especial ou formação em DI (Anexo IV)",
         "url": "https://conhecimento.fgv.br/concursos/concursoseducsp27",
-        "paginas": 868,
+        "paginas": 869,
         "questoes": 1546
       },
       "area": "educacao"
@@ -10094,9 +10094,9 @@
     "currency": "brl",
     "priceCents": 3490,
     "stripePriceEnv": "STRIPE_PRICE_SEE_SP_PROFESSOR_EDUCACAO_ESPECIAL_TEA_2027",
-    "description": "Apostila digital para Professor de Ensino Fundamental e Médio (PEFM) na área de Educação Especial – Transtorno do Espectro Autista (TEA) da Secretaria da Educação do Estado de São Paulo, feita pelo edital da FGV publicado em 19/11/2026, item por item do Anexo VI. PDF único de 860 páginas com 1.515 questões comentadas e 2 simulados de 30 questões no formato exato da prova: 10 de gestão de sala de aula e 20 de Educação Especial. Bloco I completo: gestão de sala de aula segundo as obras do edital (Weinstein e Novodvorsky, Wiggins e McTighe, Willingham) e as técnicas de Doug Lemov cobradas. Educação Especial – TEA: educação inclusiva sob a ótica da neurodiversidade, equidade, autorregulação emocional, barreiras sensoriais, ambientais e comunicacionais, ambientes livres de bullying, Eugênio Cunha (Autismo na escola); marcos legais com a Lei Berenice Piana e as normas paulistas sobre TEA; a Política de Educação Especial de São Paulo pela Resolução SEDUC nº 129/2025 e seus cinco documentos orientadores; DUA focado nas barreiras sensoriais e de engajamento (hiperfoco, suportes visuais, rotinas, transições, avaliação sem penalizar a interação social); práticas baseadas em evidências (CAA, PECS, TEACCH, histórias sociais, mediação por pares, avaliação funcional do comportamento, manejo de crises); Estudo de Caso, PAEE, PEI e Relatório de Acolhimento; o estudante com TEA no DSM-5-TR (critérios e níveis de suporte) e a dupla excepcionalidade com altas habilidades (Virgolim e Renzulli). Inclui a prova discursiva com resposta-modelo e o vídeo de Atendimento Educacional Especializado com a rubrica de 3 dimensões e roteiros para os dois estudos de caso do edital, e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Professor de Ensino Fundamental e Médio (PEFM) na área de Educação Especial – Transtorno do Espectro Autista (TEA) da Secretaria da Educação do Estado de São Paulo, feita pelo edital da FGV publicado em 19/11/2026, item por item do Anexo VI. PDF único de 861 páginas com 1.515 questões comentadas e 2 simulados de 30 questões no formato exato da prova: 10 de gestão de sala de aula e 20 de Educação Especial. Bloco I completo: gestão de sala de aula segundo as obras do edital (Weinstein e Novodvorsky, Wiggins e McTighe, Willingham) e as técnicas de Doug Lemov cobradas. Educação Especial – TEA: educação inclusiva sob a ótica da neurodiversidade, equidade, autorregulação emocional, barreiras sensoriais, ambientais e comunicacionais, ambientes livres de bullying, Eugênio Cunha (Autismo na escola); marcos legais com a Lei Berenice Piana e as normas paulistas sobre TEA; a Política de Educação Especial de São Paulo pela Resolução SEDUC nº 129/2025 e seus cinco documentos orientadores; DUA focado nas barreiras sensoriais e de engajamento (hiperfoco, suportes visuais, rotinas, transições, avaliação sem penalizar a interação social); práticas baseadas em evidências (CAA, PECS, TEACCH, histórias sociais, mediação por pares, avaliação funcional do comportamento, manejo de crises); Estudo de Caso, PAEE, PEI e Relatório de Acolhimento; o estudante com TEA no DSM-5-TR (critérios e níveis de suporte) e a dupla excepcionalidade com altas habilidades (Virgolim e Renzulli). Inclui a prova discursiva com resposta-modelo e o vídeo de Atendimento Educacional Especializado com a rubrica de 3 dimensões e roteiros para os dois estudos de caso do edital, e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 860 páginas, feito pelo edital da SEE-SP/FGV de 19/11/2026",
+      "PDF único com 861 páginas, feito pelo edital da SEE-SP/FGV de 19/11/2026",
       "1.515 questões comentadas no formato da FGV",
       "2 simulados de 30 questões no formato exato da prova (10 Gestão + 20 Educação Especial)",
       "Gestão de sala de aula: Weinstein, Wiggins e McTighe, Willingham e as técnicas de Lemov",
@@ -10226,7 +10226,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "860 páginas: Gestão de sala de aula + toda a Educação Especial – TEA"
+          "detalhe": "861 páginas: Gestão de sala de aula + toda a Educação Especial – TEA"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -10251,7 +10251,7 @@
         "inscricoes": "26/11/2026 a 15/02/2027",
         "requisito": "Licenciatura em Educação Especial ou formação em TEA/TGD (Anexo IV)",
         "url": "https://conhecimento.fgv.br/concursos/concursoseducsp27",
-        "paginas": 860,
+        "paginas": 861,
         "questoes": 1515
       },
       "area": "educacao"
@@ -15584,9 +15584,9 @@
     "currency": "brl",
     "priceCents": 1990,
     "stripePriceEnv": "STRIPE_PRICE_CONHECIMENTOS_PEDAGOGICOS_PROFESSOR",
-    "description": "Apostila de Conhecimentos Pedagógicos para qualquer concurso de professor: 16 módulos em 692 páginas, com a legislação na redação vigente. LDB, ECA e Constituição (arts. 205 a 214), novo PNE (Lei nº 15.388/2026), Fundeb e Sistema Nacional de Educação, BNCC, Piaget, Vygotsky, Wallon, Ausubel e Freire, didática, avaliação, alfabetização e letramento, educação inclusiva (LBI e AEE), gestão democrática, tendências pedagógicas, educação infantil (DCNEI), bullying e cultura de paz e estudos de caso. 1.519 questões comentadas, incluindo itens de Certo ou Errado, 2 simulados de 40 questões, leis na íntegra no anexo, audiobook em 8 capítulos e resumo narrado.",
+    "description": "Apostila de Conhecimentos Pedagógicos para qualquer concurso de professor: 16 módulos em 693 páginas, com a legislação na redação vigente. LDB, ECA e Constituição (arts. 205 a 214), novo PNE (Lei nº 15.388/2026), Fundeb e Sistema Nacional de Educação, BNCC, Piaget, Vygotsky, Wallon, Ausubel e Freire, didática, avaliação, alfabetização e letramento, educação inclusiva (LBI e AEE), gestão democrática, tendências pedagógicas, educação infantil (DCNEI), bullying e cultura de paz e estudos de caso. 1.519 questões comentadas, incluindo itens de Certo ou Errado, 2 simulados de 40 questões, leis na íntegra no anexo, audiobook em 8 capítulos e resumo narrado.",
     "seoTitle": "Conhecimentos Pedagógicos para Professor | Trilha Aprova",
-    "seoDescription": "Apostila de conhecimentos pedagógicos para concurso de professor: 692 páginas, 1.519 questões comentadas, LDB, ECA, BNCC, novo PNE e audiobook.",
+    "seoDescription": "Apostila de conhecimentos pedagógicos para concurso de professor: 693 páginas, 1.519 questões comentadas, LDB, ECA, BNCC, novo PNE e audiobook.",
     "storefront": {
       "badge": "CONCURSO DE PROFESSOR • PEDAGOGO • TODAS AS REDES",
       "cover3d": "/assets/capa-conhecimentos-pedagogicos-professor-completa-3d.webp",
@@ -15596,7 +15596,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "16 módulos · 692 páginas: da LDB aos estudos de caso"
+          "detalhe": "16 módulos · 693 páginas: da LDB aos estudos de caso"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -15621,7 +15621,7 @@
         "inscricoes": null,
         "requisito": null,
         "url": null,
-        "paginas": 692,
+        "paginas": 693,
         "questoes": 1519
       },
       "bullets": [
@@ -15639,7 +15639,7 @@
       "downsell": []
     },
     "proofPoints": [
-      "692 páginas em 16 módulos, com leitura confortável",
+      "693 páginas em 16 módulos, com leitura confortável",
       "1.519 questões comentadas no estilo das bancas de concursos de professor",
       "Itens de Certo ou Errado no estilo Cebraspe",
       "2 simulados de 40 questões com gabarito comentado",
@@ -16992,9 +16992,9 @@
     "currency": "brl",
     "priceCents": 5090,
     "stripePriceEnv": "STRIPE_PRICE_UIRAPURU_PROFESSOR_PEDAGOGO_2027",
-    "description": "Apostila digital para Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO), Edital 001/2026, banca Ganzaroli, prova objetiva e redação em 28/02/2027. PDF de 657 páginas com todo o conteúdo do edital: Língua Portuguesa, Matemática, Conhecimentos Gerais (história de Uirapuru, Goiás, Brasil, Constituição, Administração Pública e governança) e Conhecimentos Específicos: fundamentos da educação, teorias da aprendizagem, currículo, PPP, didática, educação infantil, alfabetização e letramento, avaliação, inclusão, legislação educacional (CF, LDB, ECA, PNE, BNCC, LBI) e o Estatuto e Plano de Cargos e Vencimentos do Magistério de Uirapuru (Lei 479/2013), mais a redação com os critérios do edital. 1.431 questões comentadas de 4 alternativas, 2 simulados de 40 questões e audiobook em 8 capítulos.",
+    "description": "Apostila digital para Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO), Edital 001/2026, banca Ganzaroli, prova objetiva e redação em 28/02/2027. PDF de 658 páginas com todo o conteúdo do edital: Língua Portuguesa, Matemática, Conhecimentos Gerais (história de Uirapuru, Goiás, Brasil, Constituição, Administração Pública e governança) e Conhecimentos Específicos: fundamentos da educação, teorias da aprendizagem, currículo, PPP, didática, educação infantil, alfabetização e letramento, avaliação, inclusão, legislação educacional (CF, LDB, ECA, PNE, BNCC, LBI) e o Estatuto e Plano de Cargos e Vencimentos do Magistério de Uirapuru (Lei 479/2013), mais a redação com os critérios do edital. 1.431 questões comentadas de 4 alternativas, 2 simulados de 40 questões e audiobook em 8 capítulos.",
     "proofPoints": [
-      "PDF com 657 páginas, todo o edital do Professor Nível II: Pedagogo",
+      "PDF com 658 páginas, todo o edital do Professor Nível II: Pedagogo",
       "1.431 questões comentadas de 4 alternativas, como na prova",
       "Estatuto do Magistério de Uirapuru (Lei 479/2013) explicado e com questões",
       "2 simulados de 40 questões com os pesos da prova",
@@ -17069,7 +17069,7 @@
       "sourceUrl": "https://app.ganzaroliassessoria.com.br/concurso_detalhes.aspx?conid=76"
     },
     "seoTitle": "Apostila Professor Pedagogo Uirapuru GO | Trilha Aprova",
-    "seoDescription": "Apostila Professor Pedagogo Uirapuru (Ganzaroli): 657 páginas, 1.431 questões, Estatuto do Magistério, 2 simulados e audiobook.",
+    "seoDescription": "Apostila Professor Pedagogo Uirapuru (Ganzaroli): 658 páginas, 1.431 questões, Estatuto do Magistério, 2 simulados e audiobook.",
     "storefront": {
       "badge": "UIRAPURU 2026 • PROFESSOR PEDAGOGO • GANZAROLI",
       "cover3d": "/assets/capa-uirapuru-professor-pedagogo-2027-completa-3d.webp",
@@ -17079,7 +17079,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "657 páginas: todo o edital + redação"
+          "detalhe": "658 páginas: todo o edital + redação"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -17104,7 +17104,7 @@
         "inscricoes": "09/11 a 30/11/2026",
         "requisito": "Licenciatura Plena em Pedagogia ou Normal Superior",
         "url": "https://app.ganzaroliassessoria.com.br/concurso_detalhes.aspx?conid=76",
-        "paginas": 657,
+        "paginas": 658,
         "questoes": 1431
       },
       "area": "educacao"
@@ -17270,9 +17270,9 @@
     "currency": "brl",
     "priceCents": 4290,
     "stripePriceEnv": "STRIPE_PRICE_SAO_FRANCISCO_PROFESSOR_2027",
-    "description": "Apostila digital para Professor(a) da Prefeitura de São Francisco de Goiás (GO), Concurso Público 001/2026, banca Versátil, prova objetiva prevista para 14/02/2027. PDF de 873 páginas com todo o conteúdo do edital: Língua Portuguesa, Matemática e Desenho Geométrico, Conhecimentos Gerais e Atualidades (2024 em diante), Noções de Informática, Aspectos Históricos e Geográficos de São Francisco de Goiás, Conhecimentos Específicos de Educação Infantil (desenvolvimento infantil, brincadeira, campos de experiência da BNCC, linguagem, alfabetização, inclusão, avaliação, cuidado e saúde, ECA e LDB) e a Legislação Municipal: Lei Orgânica (com as Emendas 001 e 002 de 2024) e Estatuto do Magistério (LC 300/2020, com a LC 449/2026). Capítulo da prova didática com plano de aula-modelo. 1.885 questões comentadas de 4 alternativas, 2 simulados de 45 questões e audiobook em 8 capítulos.",
+    "description": "Apostila digital para Professor(a) da Prefeitura de São Francisco de Goiás (GO), Concurso Público 001/2026, banca Versátil, prova objetiva prevista para 14/02/2027. PDF de 874 páginas com todo o conteúdo do edital: Língua Portuguesa, Matemática e Desenho Geométrico, Conhecimentos Gerais e Atualidades (2024 em diante), Noções de Informática, Aspectos Históricos e Geográficos de São Francisco de Goiás, Conhecimentos Específicos de Educação Infantil (desenvolvimento infantil, brincadeira, campos de experiência da BNCC, linguagem, alfabetização, inclusão, avaliação, cuidado e saúde, ECA e LDB) e a Legislação Municipal: Lei Orgânica (com as Emendas 001 e 002 de 2024) e Estatuto do Magistério (LC 300/2020, com a LC 449/2026). Capítulo da prova didática com plano de aula-modelo. 1.885 questões comentadas de 4 alternativas, 2 simulados de 45 questões e audiobook em 8 capítulos.",
     "proofPoints": [
-      "PDF com 873 páginas, todo o edital do cargo de Professor(a)",
+      "PDF com 874 páginas, todo o edital do cargo de Professor(a)",
       "1.885 questões comentadas de 4 alternativas, como na prova",
       "Lei Orgânica (com as emendas de 2024) e Estatuto do Magistério de São Francisco",
       "Prova didática: critérios do edital e plano de aula-modelo",
@@ -17347,7 +17347,7 @@
       "sourceUrl": "https://portal.versatilsolucoesadm.com.br/"
     },
     "seoTitle": "Apostila Professor São Francisco de Goiás GO | Trilha Aprova",
-    "seoDescription": "Apostila Professor São Francisco de Goiás (Versátil): 873 páginas, 1.885 questões, Lei Orgânica, Estatuto, prova didática e audiobook.",
+    "seoDescription": "Apostila Professor São Francisco de Goiás (Versátil): 874 páginas, 1.885 questões, Lei Orgânica, Estatuto, prova didática e audiobook.",
     "storefront": {
       "badge": "SÃO FRANCISCO DE GOIÁS 2027 • PROFESSOR • VERSÁTIL",
       "cover3d": "/assets/capa-sao-francisco-de-goias-professor-2027-completa-3d.webp",
@@ -17357,7 +17357,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "873 páginas: todo o edital"
+          "detalhe": "874 páginas: todo o edital"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -17382,7 +17382,7 @@
         "inscricoes": "07/12/2026 a 07/01/2027",
         "requisito": "Superior em Pedagogia",
         "url": "https://portal.versatilsolucoesadm.com.br/",
-        "paginas": 873,
+        "paginas": 874,
         "questoes": 1885
       },
       "area": "educacao"
@@ -19310,9 +19310,9 @@
     "currency": "brl",
     "priceCents": 3690,
     "stripePriceEnv": "STRIPE_PRICE_SEDUC_MA_SUPERVISAO_ESCOLAR_2026",
-    "description": "Apostila digital para Especialista em Educação – Supervisão Escolar da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 10, 170 vagas). PDF único de 1.152 páginas com 1.753 questões comentadas de cinco alternativas no estilo FCC, 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos) com o cálculo da nota pelos pesos do edital, e caderno de lei seca. Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos completos, com o foco socioeducativo do edital conferido no texto vigente do ECA, da Lei do Sinase (Lei nº 12.594/2012), da LOAS e do documento oficial SINASE (Conanda, 2006): Parâmetros da Gestão Pedagógica no Atendimento Socioeducativo (diretrizes, dimensões e os oito eixos: suporte institucional e pedagógico; diversidade étnico-racial, de gênero e orientação sexual; educação; esporte, cultura e lazer; saúde; abordagem familiar e comunitária; profissionalização, trabalho e previdência; segurança), Plano Individual de Atendimento (PIA), plano operativo e atividades socioeducativas, papel do pedagogo, medidas socioeducativas, políticas públicas para a infância e a adolescência, educação e vulnerabilidade, rede de proteção social (CRAS, CREAS, PAIF, PAEFI e Conselho Tutelar), escuta protegida (Lei nº 13.431/2017), fundamentos filosóficos, sociológicos e psicológicos da educação, função social da escola e direito à educação, currículo, planejamento, plano e projetos, acompanhamento e avaliação, Educação de Jovens e Adultos, educação inclusiva e processo formativo de educadores. Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Especialista em Educação – Supervisão Escolar da SEDUC-MA no Concurso Público Unificado do Estado do Maranhão, feita pelo Edital nº 01/2026 de Abertura de Inscrições (FCC, cargo 10, 170 vagas). PDF único de 1.153 páginas com 1.753 questões comentadas de cinco alternativas no estilo FCC, 2 simulados de 50 questões (20 Conhecimentos Gerais + 30 Específicos) com o cálculo da nota pelos pesos do edital, e caderno de lei seca. Conhecimentos Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do Maranhão e Noções de Informática. Conhecimentos Específicos completos, com o foco socioeducativo do edital conferido no texto vigente do ECA, da Lei do Sinase (Lei nº 12.594/2012), da LOAS e do documento oficial SINASE (Conanda, 2006): Parâmetros da Gestão Pedagógica no Atendimento Socioeducativo (diretrizes, dimensões e os oito eixos: suporte institucional e pedagógico; diversidade étnico-racial, de gênero e orientação sexual; educação; esporte, cultura e lazer; saúde; abordagem familiar e comunitária; profissionalização, trabalho e previdência; segurança), Plano Individual de Atendimento (PIA), plano operativo e atividades socioeducativas, papel do pedagogo, medidas socioeducativas, políticas públicas para a infância e a adolescência, educação e vulnerabilidade, rede de proteção social (CRAS, CREAS, PAIF, PAEFI e Conselho Tutelar), escuta protegida (Lei nº 13.431/2017), fundamentos filosóficos, sociológicos e psicológicos da educação, função social da escola e direito à educação, currículo, planejamento, plano e projetos, acompanhamento e avaliação, Educação de Jovens e Adultos, educação inclusiva e processo formativo de educadores. Inclui curso de Redação no padrão FCC e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.152 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 10",
+      "PDF único com 1.153 páginas, feito pelo Edital nº 01/2026 (FCC), cargo 10",
       "1.753 questões comentadas com cinco alternativas, no estilo FCC",
       "2 simulados de 50 questões: 20 Gerais + 30 Específicos, com o cálculo da nota pelos pesos 1 e 2",
       "Atendimento socioeducativo: SINASE, PIA, parâmetros da gestão pedagógica e papel do pedagogo",
@@ -19404,7 +19404,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.152 páginas: Gerais + todos os Específicos"
+          "detalhe": "1.153 páginas: Gerais + todos os Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -19429,7 +19429,7 @@
         "inscricoes": "Suspensas pelo TCE-MA em 11/12/2026 (no edital: 14/12/2026 a 29/01/2027)",
         "requisito": "Licenciatura plena em Pedagogia",
         "url": "https://www.concursosfcc.com.br/",
-        "paginas": 1152,
+        "paginas": 1153,
         "questoes": 1753
       },
       "area": "educacao"
@@ -19443,7 +19443,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila de Supervisão Escolar da SEDUC-MA?",
-        "a": "R$ 36,90 em pagamento único, com PDF de 1.152 páginas, 1.753 questões comentadas, 2 simulados de 50 questões, lei seca, curso de redação FCC e audiobook em 8 capítulos."
+        "a": "R$ 36,90 em pagamento único, com PDF de 1.153 páginas, 1.753 questões comentadas, 2 simulados de 50 questões, lei seca, curso de redação FCC e audiobook em 8 capítulos."
       },
       {
         "q": "O que cai na prova de Especialista em Educação – Supervisão Escolar do Concurso Unificado MA?",
@@ -22320,9 +22320,9 @@
     "currency": "brl",
     "priceCents": 2690,
     "stripePriceEnv": "STRIPE_PRICE_MINISTERIO_SAUDE_TECNICO_ANALISTA_2026",
-    "description": "Apostila digital para o Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde), Edital nº 1/2026, organizado pelo Instituto Avalia: os perfis 401 (Técnico Administrativo), 402 (Analista de Dados e Controle de Qualidade), 403 (Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde), 404 (Analista Técnico em Edificações) e 405 (Analista Técnico em Equipamentos) fazem a mesma prova de 40 questões, e esta apostila cobre todos. PDF único de 1.716 páginas com 1.737 questões comentadas de cinco alternativas, 2 simulados de 40 questões na ordem do edital (Português, Direito Administrativo, Direito Constitucional, Raciocínio Lógico e 20 de Legislação Federal do SUS) e lei seca completa. Legislação Federal do SUS, que vale metade da prova, conferida no texto vigente: Lei nº 8.080/1990 (com as mudanças de 2024 a 2026: atenção humanizada, Complexo Econômico-Industrial da Saúde, Conitec, imunoterapia e tempo de espera), Lei nº 8.142/1990, Decreto nº 7.508/2011, Decreto nº 1.232/1994 e Lei Complementar nº 141/2012 (com as LCs nº 209/2024, 227/2026 e 234/2026). Direito Constitucional com os arts. 196 a 200 e as emendas de 2024 a 2026 (EC 140/2026 dos agentes comunitários de saúde, EC 141/2026 da jornada de 40 horas e EC 138/2025). Direito Administrativo com a Lei nº 14.133/2021 e os valores de 2026, Lei nº 13.460/2017, Decreto nº 9.094/2017, Lei nº 8.745/1993 com a Lei nº 15.367/2026 e Lei nº 8.112/1990. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para o Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde), Edital nº 1/2026, organizado pelo Instituto Avalia: os perfis 401 (Técnico Administrativo), 402 (Analista de Dados e Controle de Qualidade), 403 (Analista de Requisitos Processuais, Normativos, Econômicos, Financeiros e Políticas de Saúde), 404 (Analista Técnico em Edificações) e 405 (Analista Técnico em Equipamentos) fazem a mesma prova de 40 questões, e esta apostila cobre todos. PDF único de 1.715 páginas com 1.737 questões comentadas de cinco alternativas, 2 simulados de 40 questões na ordem do edital (Português, Direito Administrativo, Direito Constitucional, Raciocínio Lógico e 20 de Legislação Federal do SUS) e lei seca completa. Legislação Federal do SUS, que vale metade da prova, conferida no texto vigente: Lei nº 8.080/1990 (com as mudanças de 2024 a 2026: atenção humanizada, Complexo Econômico-Industrial da Saúde, Conitec, imunoterapia e tempo de espera), Lei nº 8.142/1990, Decreto nº 7.508/2011, Decreto nº 1.232/1994 e Lei Complementar nº 141/2012 (com as LCs nº 209/2024, 227/2026 e 234/2026). Direito Constitucional com os arts. 196 a 200 e as emendas de 2024 a 2026 (EC 140/2026 dos agentes comunitários de saúde, EC 141/2026 da jornada de 40 horas e EC 138/2025). Direito Administrativo com a Lei nº 14.133/2021 e os valores de 2026, Lei nº 13.460/2017, Decreto nº 9.094/2017, Lei nº 8.745/1993 com a Lei nº 15.367/2026 e Lei nº 8.112/1990. Inclui audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.716 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia)",
+      "PDF único com 1.715 páginas, feito pelo Edital nº 1/2026 (Instituto Avalia)",
       "Serve para os 5 perfis com a mesma prova: Técnico Administrativo e Analistas 402 a 405",
       "1.737 questões comentadas com cinco alternativas, no formato da banca",
       "2 simulados de 40 questões na ordem do edital, com o cálculo da nota (2 pontos por acerto)",
@@ -22397,7 +22397,7 @@
     "faqExtra": [
       {
         "q": "Quanto custa a apostila do Ministério da Saúde 2026 para Técnico e Analista?",
-        "a": "R$ 26,90 em pagamento único, com PDF de 1.716 páginas, 1.737 questões comentadas, 2 simulados de 40 questões, lei seca completa e audiobook em 8 capítulos."
+        "a": "R$ 26,90 em pagamento único, com PDF de 1.715 páginas, 1.737 questões comentadas, 2 simulados de 40 questões, lei seca completa e audiobook em 8 capítulos."
       },
       {
         "q": "A apostila serve para Analista de Requisitos, Analista de Dados, Edificações e Equipamentos?",
@@ -22427,7 +22427,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.716 páginas: Gerais + toda a Legislação do SUS"
+          "detalhe": "1.715 páginas: Gerais + toda a Legislação do SUS"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -22452,7 +22452,7 @@
         "inscricoes": "12/11/2026 a 14/12/2026",
         "requisito": "Nível superior (área conforme o perfil)",
         "url": "https://www.avalia.org.br/concursos/644",
-        "paginas": 1716,
+        "paginas": 1715,
         "questoes": 1737
       },
       "area": "saude"

@@ -195,7 +195,7 @@ SPEC = {
    terceiro=('LEGISLAÇÃO', ['Lei Orgânica de Faina (revisão 2020)', 'Estatuto dos Servidores (Lei 025/1990)', 'CF arts. 1º a 6º • LDB • ECA • Fundeb']))
 ,
  'uirapuru-professor-pedagogo-2027': dict(sim_t1='SIMULADOS', sigla='UIRAPURU', cobre='UIRAPURU • GOIÁS • 2026/2027', ed='EDITAL Nº 001/2026 • GANZAROLI', lomb=['UIRAPURU', 'PEDAGOGO', 'GANZAROLI • 2027'],
-   completa=('UIRAPURU', 'PROFESSOR PEDAGOGO', ['Ganzaroli • 657 páginas • 1.431 questões comentadas', 'Português • Matemática • Conhecimentos Gerais', 'Pedagogia • Legislação • Estatuto do Magistério • Redação']),
+   completa=('UIRAPURU', 'PROFESSOR PEDAGOGO', ['Ganzaroli • 658 páginas • 1.431 questões comentadas', 'Português • Matemática • Conhecimentos Gerais', 'Pedagogia • Legislação • Estatuto do Magistério • Redação']),
    simulados=['2 simulados de 40 questões • 4 alternativas', 'pesos da prova: Português 2 • Específicos 1,5', 'gabarito comentado questão a questão'],
    terceiro=('LEGISLAÇÃO', ['Estatuto do Magistério (Lei 479/2013)', 'LDB • ECA • PNE 2026–2036 • BNCC • LBI', 'Constituição: arts. 205 a 214'])),
  'campo-limpo-de-goias-professor-2027': dict(sim_t1='SIMULADOS', sigla='CAMPO LIMPO', cobre='CAMPO LIMPO DE GOIÁS • 2026/2027', ed='CONCURSO Nº 01/2026 • ITAME', lomb=['CAMPO LIMPO', 'PROFESSOR', 'ITAME • 2027'],
@@ -204,7 +204,7 @@ SPEC = {
    terceiro=('LEGISLAÇÃO', ['Lei Orgânica de Campo Limpo (2014)', 'Estatuto dos Servidores (LC 006/2008)', 'CF arts. 1º a 6º • LDB • ECA • Fundeb']))
 ,
  'sao-francisco-de-goias-professor-2027': dict(sim_t1='SIMULADOS', sigla='SÃO FRANCISCO', cobre='SÃO FRANCISCO DE GOIÁS • 2026/2027', ed='CONCURSO Nº 001/2026 • VERSÁTIL', lomb=['SÃO FRANCISCO', 'PROFESSOR', 'VERSÁTIL • 2027'],
-   completa=('SÃO FRANCISCO', 'PROFESSOR', ['Versátil • 873 páginas • 1.885 questões comentadas', 'Português • Matemática e Desenho • Atualidades • Informática', 'Educação Infantil • Prova didática • Lei Orgânica e Estatuto']),
+   completa=('SÃO FRANCISCO', 'PROFESSOR', ['Versátil • 874 páginas • 1.885 questões comentadas', 'Português • Matemática e Desenho • Atualidades • Informática', 'Educação Infantil • Prova didática • Lei Orgânica e Estatuto']),
    simulados=['2 simulados de 45 questões • 4 alternativas', 'Específicos e Legislação: 15 questões, peso 3', 'gabarito comentado questão a questão'],
    terceiro=('LEGISLAÇÃO', ['Lei Orgânica de São Francisco (com emendas de 2024)', 'Estatuto do Magistério (LC 300/2020)', 'LDB • ECA • BNCC • DCNEI']))
 ,
@@ -516,7 +516,7 @@ SPEC = {
    terceiro=('LEGISLAÇÃO', ['Lei Orgânica e Regimento Interno', 'Estatuto (Lei 1.664/1992)', 'Leis 3.207 e 3.208/2023 da Câmara']))
 ,
  'conhecimentos-pedagogicos-professor': dict(sim_t1='SIMULADOS', sigla='PEDAGOGIA', cobre='CONCURSOS DE PROFESSOR • PEDAGOGO • COORDENADOR • DIRETOR', ed='LEGISLAÇÃO VIGENTE • NOVO PNE', lomb=['CONHECIMENTOS', 'PEDAGÓGICOS', 'PROFESSOR'],
-   completa=('CONHECIMENTOS', 'PEDAGÓGICOS', ['702 páginas • 1.519 questões comentadas • lei vigente', 'LDB • ECA • Constituição • novo PNE • BNCC • Fundeb', 'teóricos • didática • avaliação • alfabetização • inclusão • casos']),
+   completa=('CONHECIMENTOS', 'PEDAGÓGICOS', ['693 páginas • 1.519 questões comentadas • lei vigente', 'LDB • ECA • Constituição • novo PNE • BNCC • Fundeb', 'teóricos • didática • avaliação • alfabetização • inclusão • casos']),
    simulados=['2 simulados de 40 questões com gabarito comentado', 'múltipla escolha e itens de Certo ou Errado', '1.519 questões em 13 módulos de treino'],
    terceiro=('LEGISLAÇÃO', ['LDB (Lei nº 9.394/1996) na íntegra, redação vigente', 'Constituição, arts. 205 a 214 • ECA: educação e Conselho Tutelar', 'Lei Brasileira de Inclusão • Lei do Bullying (13.185/2015)'])),
  'receita-federal-auditor-fiscal-2027': dict(sim_t1='SIMULADOS', sigla='RECEITA FEDERAL', cobre='SECRETARIA ESPECIAL DA RECEITA FEDERAL DO BRASIL', ed='EDITAL Nº 1/2026 • FGV', lomb=['RECEITA FEDERAL', 'AUDITOR-FISCAL', 'FGV 2027'],

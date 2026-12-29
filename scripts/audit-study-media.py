@@ -99,11 +99,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['técnico legislativo', 'santa helena', 'regimento', 'gabarito', 'simulado'],
     },
     'pc-pe-delegado-de-policia-2026': {
-        'pages': 1774,
+        'pages': 1773,
         'topics': ['delegado de polícia', 'pernambuco', 'cebraspe', 'medicina legal', 'gabarito', 'simulado'],
     },
     'pc-pe-escrivao-de-policia-2026': {
-        'pages': 1610,
+        'pages': 1615,
         'topics': ['escrivão de polícia', 'pernambuco', 'cebraspe', 'arquivologia', 'gabarito', 'simulado'],
     },
     'pc-pe-agente-de-policia-2026': {
@@ -223,11 +223,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['coren-sp', 'interdição ética', 'dimensionamento', 'gabarito', 'simulado'],
     },
     'see-sp-professor-educacao-especial-tea-2027': {
-        'pages': 860,
+        'pages': 861,
         'topics': ['gestão de sala de aula', 'lemov', 'neurodiversidade', 'gabarito', 'simulado'],
     },
     'see-sp-professor-educacao-especial-di-2027': {
-        'pages': 868,
+        'pages': 869,
         'topics': ['gestão de sala de aula', 'lemov', 'estudo de caso', 'gabarito', 'simulado'],
     },
     'see-sp-professor-quimica-2027': {
@@ -359,7 +359,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['pc-ac', 'oficial investigador', 'acre', 'gabarito', 'simulado'],
     },
     'ministerio-saude-tecnico-analista-2026': {
-        'pages': 1716,
+        'pages': 1715,
         'topics': ['ministério da saúde', 'sus', 'lei nº 8.080', 'gabarito', 'simulado'],
     },
     'sme-sao-joao-de-meriti-professor-ii-mediador-2026': {
@@ -455,7 +455,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['atendimento educacional especializado', 'seduc-ma', 'tecnologia assistiva', 'gabarito', 'simulado'],
     },
     'seduc-ma-especialista-supervisao-escolar-2026': {
-        'pages': 1152,
+        'pages': 1153,
         'topics': ['supervisão escolar', 'seduc-ma', 'socioeducativo', 'gabarito', 'simulado'],
     },
     'seduc-ma-professor-matematica-2026': {
@@ -496,6 +496,8 @@ PRODUCT_EXPECTATIONS = {
     },
     'pm-sp-aluno-soldado-2027': {
         'pages': 518,
+        # Página 2: verso da capa, em branco (livro frente e verso).
+        'blankPages': [2],
         'topics': ['soldado', 'vunesp', 'gabarito', 'simulado'],
     },
     'portugues-completo-concursos': {
@@ -503,7 +505,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['português', 'gabarito', 'simulado', 'crase'],
     },
     'conhecimentos-pedagogicos-professor': {
-        'pages': 692,
+        'pages': 693,
         'topics': ['pedagógicos', 'ldb', 'simulado'],
     },
     'matematica-raciocinio-logico-concursos': {
@@ -536,11 +538,11 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['faina', 'pedagogo', 'itame', 'gabarito', 'simulado'],
     },
     'uirapuru-professor-pedagogo-2027': {
-        'pages': 657,
+        'pages': 658,
         'topics': ['uirapuru', 'pedagogo', 'ganzaroli', 'gabarito', 'simulado'],
     },
     'sao-francisco-de-goias-professor-2027': {
-        'pages': 873,
+        'pages': 874,
         'topics': ['são francisco', 'professor', 'versátil', 'gabarito', 'simulado'],
     },
     'campo-limpo-de-goias-professor-2027': {
@@ -600,7 +602,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['sema-ma', 'engenheiro agrônomo', 'fcc', 'código florestal', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-jornalismo-2027': {
-        'pages': 1290,
+        'pages': 1286,
         'topics': ['câmara dos deputados', 'jornalismo', 'cebraspe', 'regimento interno', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-arquivologia-2027': {
@@ -620,7 +622,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['câmara dos deputados', 'engenharia eletrônica', 'cebraspe', 'regimento interno', 'tv 3.0', 'gabarito', 'simulado', 'lei seca'],
     },
     'camara-dos-deputados-analista-legislativo-engenharia-mecanica-2027': {
-        'pages': 942,
+        'pages': 941,
         'topics': ['câmara dos deputados', 'engenharia mecânica', 'cebraspe', 'regimento interno', 'pmoc', 'gabarito', 'simulado', 'lei seca'],
     },
     'eags-2028-administracao': {

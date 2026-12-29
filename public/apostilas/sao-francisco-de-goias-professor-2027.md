@@ -1,11 +1,11 @@
 # Apostila São Francisco de Goiás Professor — PDF + Audiobook
 
-> Professor - São Francisco de Goiás + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 873 páginas e 1.885 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Professor(a) da Prefeitura de São Francisco de Goiás (GO). Referências para a seleção dos assuntos e o treino de questões: Prefeitura de São Francisco de Goiás (GO) - Concurso Público 001/2026 e a banca Versátil.
+> Professor - São Francisco de Goiás + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 874 páginas e 1.885 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Professor(a) da Prefeitura de São Francisco de Goiás (GO). Referências para a seleção dos assuntos e o treino de questões: Prefeitura de São Francisco de Goiás (GO) - Concurso Público 001/2026 e a banca Versátil.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/sao-francisco-de-goias-professor-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/sao-francisco-de-goias-professor-2027.md
 - **Preço:** R$ 42,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 873 páginas e 1.885 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 874 páginas e 1.885 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Professor(a) da Prefeitura de São Francisco de Goiás (GO)
 - **Concurso / referência:** Prefeitura de São Francisco de Goiás (GO) - Concurso Público 001/2026 · Banca Versátil · Edição 2026/2027, pós-edital, atualizada em 19/11/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 45 + 1.795 questões comentadas
-2. **Apostila Completa** — 873 páginas: todo o edital
+2. **Apostila Completa** — 874 páginas: todo o edital
 3. **Caderno de Legislação** — Lei Orgânica, Estatuto do Magistério (LC 300/2020), LDB e ECA
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF com 873 páginas, todo o edital do cargo de Professor(a)
+- PDF com 874 páginas, todo o edital do cargo de Professor(a)
 - 1.885 questões comentadas de 4 alternativas, como na prova
 - Lei Orgânica (com as emendas de 2024) e Estatuto do Magistério de São Francisco
 - Prova didática: critérios do edital e plano de aula-modelo
