@@ -302,6 +302,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1994,
         'topics': ['cdhu', 'arquiteto', 'habitação', 'urbanismo', 'gabarito', 'simulado'],
     },
+    'seec-df-tecnico-seguranca-do-trabalho-2027': {
+        'pages': 1470,
+        'topics': ['distrito federal', 'segurança do trabalho', 'insalubridade', 'ergonomia', 'gabarito', 'simulado'],
+    },
     'seec-df-arquitetura-2027': {
         'pages': 2194,
         'topics': ['distrito federal', 'arquitetura', 'paisagismo', 'patrimônio', 'gabarito', 'simulado'],

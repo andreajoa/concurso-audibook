@@ -30230,6 +30230,238 @@
     },
     "guia": "concurso-pge-ba-2027"
   },
+  "seec-df-tecnico-seguranca-do-trabalho-2027": {
+    "slug": "seec-df-tecnico-seguranca-do-trabalho-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Técnico de Planejamento Urbano e Infraestrutura, Técnico em Segurança do Trabalho",
+    "examBoard": "Consulpam (Instituto Consulpam)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEC-DF 2027 Técnico em Segurança do Trabalho (Consulpam) em PDF + audiobook",
+    "shortName": "SEEC-DF — Téc. Segurança do Trabalho",
+    "edition": "Pós-edital · edição de 29/12/2026 · edital nº 001/2026, publicado no DODF nº 235, de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em segurança do trabalho com graduação em qualquer área que disputam as 29 vagas da SEEC-DF, em Brasília",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_TECNICO_SEGURANCA_DO_TRABALHO_2027",
+    "description": "Apostila digital para Técnico em Segurança do Trabalho da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 1.470 páginas com 1.542 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem gerenciamento de riscos e PGR, SESMT, CIPA, mapa de risco, EPI, higiene ocupacional, insalubridade, periculosidade, PCMSO, biossegurança, ergonomia, NR 10, NR 12, NR 13, NR 18, NR 20, NR 23, NR 24, NR 26, NR 32, NR 33 e NR 35, acidente de trabalho, CLT, previdência, PPP e eSocial. Inclui módulo da prova discursiva, cálculos resolvidos, as normas regulamentadoras na redação que vale no dia da prova e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.470 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "1.542 questões comentadas com quatro alternativas, no formato da prova",
+      "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de segurança do trabalho",
+      "Módulo da prova discursiva, com método, temas e texto-modelo",
+      "NR 1 com riscos psicossociais e NR 24 nova, na redação que vale em 25/04/2027",
+      "NR 10, 12, 13, 18, 20, 23, 32, 33 e 35 explicadas com casos de escola, obra e oficina",
+      "Contas resolvidas de ruído, calor, CIPA, SESMT, taxa de frequência e gravidade",
+      "CLT, Lei nº 8.213/1991, PPP, LTCAT e eSocial",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seec-df-tecnico-seguranca-do-trabalho-2027/images/capa.png",
+      "pdfKey": "seec-df-tecnico-seguranca-do-trabalho-2027/docs/apostila-seec-df-tecnico-seguranca-do-trabalho-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEC_DF_Tecnico_Seguranca_do_Trabalho.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEC-DF Técnico em Segurança do Trabalho (revisão da véspera)",
+        "key": "seec-df-tecnico-seguranca-do-trabalho-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEC_DF_Tecnico_Seguranca_do_Trabalho.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seec-df-tecnico-seguranca-do-trabalho-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática, lógica, atualidades e Distrito Federal",
+          "key": "seec-df-tecnico-seguranca-do-trabalho-2027/audio/pt-br-v1/02-matematica-logica-e-atualidades.mp3",
+          "downloadName": "02-matematica-logica-e-atualidades.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Legislação do DF, Maria da Penha e primeiros socorros",
+          "key": "seec-df-tecnico-seguranca-do-trabalho-2027/audio/pt-br-v1/03-legislacao-do-df-maria-da-penha-e-socorros.mp3",
+          "downloadName": "03-legislacao-do-df-maria-da-penha-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Tecnologia, introdução à segurança do trabalho, NR 1 e PGR",
+          "key": "seec-df-tecnico-seguranca-do-trabalho-2027/audio/pt-br-v1/04-tecnologia-introducao-e-gerenciamento-de-riscos.mp3",
+          "downloadName": "04-tecnologia-introducao-e-gerenciamento-de-riscos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "SESMT, CIPA, EPI e higiene ocupacional",
+          "key": "seec-df-tecnico-seguranca-do-trabalho-2027/audio/pt-br-v1/05-sesmt-cipa-epi-e-higiene-ocupacional.mp3",
+          "downloadName": "05-sesmt-cipa-epi-e-higiene-ocupacional.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Insalubridade, periculosidade, doenças e ergonomia",
+          "key": "seec-df-tecnico-seguranca-do-trabalho-2027/audio/pt-br-v1/06-insalubridade-periculosidade-doencas-e-ergonomia.mp3",
+          "downloadName": "06-insalubridade-periculosidade-doencas-e-ergonomia.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Eletricidade, máquinas, construção e incêndio",
+          "key": "seec-df-tecnico-seguranca-do-trabalho-2027/audio/pt-br-v1/07-eletricidade-maquinas-construcao-e-incendio.mp3",
+          "downloadName": "07-eletricidade-maquinas-construcao-e-incendio.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Saúde, altura, acidentes, CLT, previdência e discursiva",
+          "key": "seec-df-tecnico-seguranca-do-trabalho-2027/audio/pt-br-v1/08-saude-altura-acidentes-legislacao-e-discursiva.mp3",
+          "downloadName": "08-saude-altura-acidentes-legislacao-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEEC-DF para Técnico em Segurança do Trabalho?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.470 páginas, 1.542 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um técnico em segurança do trabalho na SEEC-DF?",
+        "a": "R$ 7.122,26 por mês, com jornada de 40 horas semanais. O cargo é de Analista-Técnico de Planejamento Urbano e Infraestrutura."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para técnico em segurança do trabalho no concurso da SEEC-DF em Brasília?",
+        "a": "São 29 vagas imediatas: 14 de ampla concorrência, 6 para pessoas com deficiência, 6 para pessoas negras e 3 para hipossuficientes. Há mais 67 de cadastro de reserva."
+      },
+      {
+        "id": "requisitos",
+        "q": "Precisa de faculdade para técnico em segurança do trabalho na SEEC-DF?",
+        "a": "Sim. O edital pede graduação em qualquer área e mais o curso técnico em Segurança do Trabalho, com registro profissional. Só o curso técnico não basta."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEEC-DF para Técnico em Segurança do Trabalho?",
+        "a": "Está prevista para 25/04/2027, domingo à tarde, com 4h30 para as provas objetiva e discursiva. As inscrições vão de 14/01 a 05/02/2027, no site do Instituto Consulpam, com taxa de R$ 100,00 e pagamento até 08/02/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova do concurso da SEEC-DF?",
+        "a": "Em Brasília. O edital prevê as provas objetiva e discursiva só no Distrito Federal. Quem vem de Goiânia, de Minas Gerais ou de outro Estado precisa programar a viagem. O local exato sai em 22/04/2027."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "O aprovado trabalha só na Secretaria de Economia do Distrito Federal?",
+        "a": "Não necessariamente. Os aprovados podem ser lotados em qualquer órgão da administração direta, autarquia ou fundação pública do Distrito Federal."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Consulpam para Técnico em Segurança do Trabalho?",
+        "a": "São 80 questões de quatro alternativas: 30 de conhecimentos gerais e 50 específicas. As gerais são 10 de Português, 6 de Legislação e Ética, 3 de Atualidades, 3 de Matemática e Raciocínio Lógico, 3 de Tecnologia, 3 de Lei Maria da Penha e 2 de Primeiros Socorros."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima na SEEC-DF?",
+        "a": "São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. Errar não desconta ponto."
+      },
+      {
+        "id": "discursiva",
+        "q": "Tem prova discursiva para Técnico em Segurança do Trabalho da SEEC-DF?",
+        "a": "Sim, no mesmo dia da objetiva: uma questão de 20 a 30 linhas sobre os conhecimentos específicos, valendo 40 pontos. Na ampla concorrência, são corrigidos os textos dos 192 mais bem classificados na objetiva, com os empates."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para Analista-Técnico na SEEC-DF?",
+        "a": "Não. A prova de títulos é só para Analista-Especialista. No cargo de Técnico em Segurança do Trabalho, contam a objetiva e a discursiva."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Técnico em Segurança do Trabalho da SEEC-DF?",
+        "a": "Gerenciamento de riscos e PGR, SESMT, CIPA, mapa de risco, EPI e EPC, higiene ocupacional, insalubridade, periculosidade, doenças do trabalho, biossegurança, ergonomia, eletricidade, máquinas, caldeiras, construção, inflamáveis, incêndio, espaço confinado, trabalho em altura, acidente de trabalho, legislação trabalhista e previdenciária e ética."
+      },
+      {
+        "id": "nrs",
+        "q": "Quais NRs estudar para a SEEC-DF?",
+        "a": "As mais ligadas ao programa são as NRs 1, 4, 5, 6, 7, 9, 10, 11, 12, 13, 15, 16, 17, 18, 20, 23, 24, 26, 32, 33 e 35. A nova NR 24 vale a partir de 12/01/2027 e entra na prova. A nova NR 10 só começa em 01/06/2027, depois da prova."
+      },
+      {
+        "id": "leis-df",
+        "q": "Quais leis do Distrito Federal estudar?",
+        "a": "A Lei Orgânica do DF, a Lei Complementar nº 840/2011, o Decreto nº 37.297/2016, do Código de Ética, e o Decreto nº 42.590/2021, da política para as mulheres. Todas estão no caderno de lei seca."
+      },
+      {
+        "id": "cotas",
+        "q": "O concurso da SEEC-DF tem cota para hipossuficiente?",
+        "a": "Sim. O edital reserva 20% para pessoas com deficiência, 20% para pessoas negras e 10% para hipossuficientes."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEEC-DF?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEEC-DF 2027 Técnico Segurança do Trabalho PDF",
+    "seoDescription": "Apostila SEEC-DF Técnico em Segurança do Trabalho, prova 25/04/2027 em Brasília: 1.542 questões, discursiva e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "SEEC-DF 2027 • SEGURANÇA DO TRABALHO • CONSULPAM",
+      "cover3d": "/assets/capa-seec-df-tecnico-seguranca-do-trabalho-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEC-DF: 29 vagas para técnico em segurança do trabalho em Brasília, com salário de R$ 7.122,26. 1.542 questões comentadas",
+      "shortTag": "SEEC-DF · Segurança do Trabalho",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.470 páginas: todo o programa, discursiva e cálculos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 + 1.382 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca e Normas Regulamentadoras",
+          "detalhe": "NRs atualizadas, CLT, Lei 8.213, LC 840 e Lei Orgânica"
+        }
+      ],
+      "subheadline": "Analista-Técnico · Graduação + curso técnico · Banca Consulpam · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-seec-df-tecnico-seguranca-do-trabalho-2027-simulados-3d.webp",
+        "/assets/capa-seec-df-tecnico-seguranca-do-trabalho-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF)",
+        "cargo": "Analista-Técnico – Técnico em Segurança do Trabalho",
+        "salario": "R$ 7.122,26",
+        "vagas": 29,
+        "taxa": "R$ 100,00",
+        "inscricoes": "14/01/2027 a 05/02/2027",
+        "requisito": "Graduação em qualquer área, curso técnico em Segurança do Trabalho e registro",
+        "url": "https://www.consulpam.com.br/",
+        "paginas": 1470,
+        "questoes": 1542
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "Edital nº 001/2026 da SEEC-DF, DODF nº 235, de 21/12/2026 (Instituto Consulpam) — inscrições de 14/01/2027 a 05/02/2027; provas objetiva e discursiva previstas para 25/04/2027, em Brasília",
+      "sourceUrl": "https://www.consulpam.com.br/"
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "As provas da SEEC-DF são aplicadas em Brasília, e os aprovados podem trabalhar em qualquer órgão da administração direta, autarquia ou fundação do Distrito Federal."
+    },
+    "guia": "concurso-seec-df-2027"
+  },
   "seec-df-arquitetura-2027": {
     "slug": "seec-df-arquitetura-2027",
     "active": true,
