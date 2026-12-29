@@ -306,6 +306,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1510,
         'topics': ['distrito federal', 'topografia', 'poligonal', 'nivelamento', 'gabarito', 'simulado'],
     },
+    'seec-df-tecnico-desenho-2027': {
+        'pages': 1700,
+        'topics': ['distrito federal', 'desenho', 'escala', 'escada', 'gabarito', 'simulado'],
+    },
     'seec-df-tecnico-edificacao-2027': {
         'pages': 2042,
         'topics': ['distrito federal', 'edificação', 'topografia', 'concreto', 'gabarito', 'simulado'],
