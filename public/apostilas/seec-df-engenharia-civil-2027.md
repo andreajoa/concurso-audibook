@@ -1,11 +1,11 @@
 # Apostila SEEC-DF — Engenharia Civil — PDF + Audiobook
 
-> Apostila SEEC-DF 2027 Engenharia Civil (Consulpam) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.916 páginas e 1.926 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Engenheiros civis com registro no CREA que disputam as 34 vagas da SEEC-DF, em Brasília. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Especialista de Planejamento Urbano e Infraestrutura, Engenharia Civil e a banca Consulpam (Instituto Consulpam).
+> Apostila SEEC-DF 2027 Engenharia Civil (Consulpam) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.913 páginas e 1.926 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Engenheiros civis com registro no CREA que disputam as 34 vagas da SEEC-DF, em Brasília. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Especialista de Planejamento Urbano e Infraestrutura, Engenharia Civil e a banca Consulpam (Instituto Consulpam).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/seec-df-engenharia-civil-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/seec-df-engenharia-civil-2027.md
 - **Preço:** R$ 40,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.916 páginas e 1.926 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.913 páginas e 1.926 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Engenheiros civis com registro no CREA que disputam as 34 vagas da SEEC-DF, em Brasília
 - **Concurso / referência:** Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Especialista de Planejamento Urbano e Infraestrutura, Engenharia Civil · Banca Consulpam (Instituto Consulpam) · Pós-edital · edição de 28/12/2026 · edital nº 001/2026, publicado no DODF nº 235, de 21/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 80 + 1.766 questões comentadas
-2. **Apostila Completa** — 1.916 páginas: todo o programa, discursiva e cálculos
+2. **Apostila Completa** — 1.913 páginas: todo o programa, discursiva e cálculos
 3. **Lei Seca do DF e de Obras** — Lei Orgânica, LC 840, 14.133, Decreto 44.330 e Reurb
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.916 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)
+- PDF único com 1.913 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)
 - 1.926 questões comentadas com quatro alternativas, no formato da prova
 - 2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de engenharia
 - Módulo da prova discursiva, com método, temas e texto-modelo
@@ -69,7 +69,7 @@ O material é voltado a Engenheiros civis com registro no CREA que disputam as 3
 ### Quanto custa a apostila da SEEC-DF para Engenharia Civil?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seec-df-engenharia-civil-2027#preco)
 
-R$ 40,90 em pagamento único, com PDF de 1.916 páginas, 1.926 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos.
+R$ 40,90 em pagamento único, com PDF de 1.913 páginas, 1.926 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos.
 
 ### Quanto ganha um engenheiro civil na SEEC-DF?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seec-df-engenharia-civil-2027#salario)

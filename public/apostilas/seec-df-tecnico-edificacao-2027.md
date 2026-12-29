@@ -1,11 +1,11 @@
 # Apostila SEEC-DF — Técnico em Edificação — PDF + Audiobook
 
-> Apostila SEEC-DF 2027 Técnico em Edificação (Consulpam) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 2.043 páginas e 2.327 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Técnicos em edificações ou em construção civil com graduação em qualquer área que disputam as 17 vagas da SEEC-DF, em Brasília. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Técnico de Planejamento Urbano e Infraestrutura, Técnico em Edificação e a banca Consulpam (Instituto Consulpam).
+> Apostila SEEC-DF 2027 Técnico em Edificação (Consulpam) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 2.042 páginas e 2.327 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Técnicos em edificações ou em construção civil com graduação em qualquer área que disputam as 17 vagas da SEEC-DF, em Brasília. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Técnico de Planejamento Urbano e Infraestrutura, Técnico em Edificação e a banca Consulpam (Instituto Consulpam).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/seec-df-tecnico-edificacao-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/seec-df-tecnico-edificacao-2027.md
 - **Preço:** R$ 40,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 2.043 páginas e 2.327 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 2.042 páginas e 2.327 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Técnicos em edificações ou em construção civil com graduação em qualquer área que disputam as 17 vagas da SEEC-DF, em Brasília
 - **Concurso / referência:** Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Técnico de Planejamento Urbano e Infraestrutura, Técnico em Edificação · Banca Consulpam (Instituto Consulpam) · Pós-edital · edição de 29/12/2026 · edital nº 001/2026, publicado no DODF nº 235, de 21/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 80 + 2.167 questões comentadas
-2. **Apostila Completa** — 2.043 páginas: todo o programa, discursiva e cálculos
+2. **Apostila Completa** — 2.042 páginas: todo o programa, discursiva e cálculos
 3. **Lei Seca e Código de Obras** — Código de Obras do DF, Lei 14.133, NRs, LC 840 e Lei Orgânica
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 2.043 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)
+- PDF único com 2.042 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)
 - 2.327 questões comentadas com quatro alternativas, no formato da prova
 - 2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de edificação
 - Módulo da prova discursiva, com método, temas e texto-modelo
@@ -69,7 +69,7 @@ O material é voltado a Técnicos em edificações ou em construção civil com 
 ### Quanto custa a apostila da SEEC-DF para Técnico em Edificação?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seec-df-tecnico-edificacao-2027#preco)
 
-R$ 40,90 em pagamento único, com PDF de 2.043 páginas, 2.327 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos.
+R$ 40,90 em pagamento único, com PDF de 2.042 páginas, 2.327 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos.
 
 ### Quanto ganha um técnico em edificação na SEEC-DF?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seec-df-tecnico-edificacao-2027#salario)
