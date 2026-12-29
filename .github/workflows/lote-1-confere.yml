@@ -1,65 +1,19 @@
-name: Lote 1 - confere os PDFs da espera (só leitura) e gera 3 capas
+name: Lote 1 - confere o que está no ar (só leitura)
 on:
   push:
     branches: [claude/lote-1-confere]
-    paths: ['.github/workflows/lote-1-confere.yml', 'ops/lote-1/**']
+    paths: ['.github/workflows/lote-1-confere.yml']
 permissions:
-  contents: write
+  contents: read
 jobs:
-  amostra:
+  confere:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
-      - run: python -m pip install -q boto3 pypdf
-      - run: |
-          python - <<'PY'
-          import os, boto3
-          from pypdf import PdfReader, PdfWriter
-          s = 'sp-aguas-especialista-gestao-recursos-hidricos-2026'
-          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', region_name='auto',
-              aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'])
-          s3.download_file('apostila', f'_lotes/lote-1/apostila-{s}.pdf', 'f.pdf'); r = PdfReader('f.pdf'); w = PdfWriter(); assert len(r.pages) == 1696
-          for i in range(11): w.add_page(r.pages[i])
-          w.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True); os.makedirs('sai'); w.write(f'sai/{s}.pdf')
-          PY
-        env:
-          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
-          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-      - run: |
-          mkdir -p ops/lote-1/saida && cp sai/* ops/lote-1/saida/
-          git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add ops/lote-1/saida && git commit -qm "Lote 1: amostra [skip ci]"
-          for _ in 1 2 3; do git pull -q --rebase origin claude/lote-1-confere && git push -q origin HEAD:claude/lote-1-confere && break; sleep 5; done
-  capas:
-    strategy:
-      fail-fast: false
-      matrix: { m: [macos-15-intel] }
-    runs-on: ${{ matrix.m }}
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: python -m pip install -q pillow numpy
-      - run: |
-          for SLUG in conhecimentos-pedagogicos-professor sao-francisco-de-goias-professor-2027 uirapuru-professor-pedagogo-2027; do export SLUG
-          python ops/capas/gerar_capas.py "$SLUG"
-          python - <<'PY'
-          import os
-          from PIL import Image
-          s = os.environ['SLUG']; im = Image.open(f'public/assets/capa-{s}-completa-3d.png').convert('RGBA'); os.makedirs('sai', exist_ok=True)
-          im.save(f'sai/{s}.png'); c0 = im.copy(); im.thumbnail((600, 750), Image.LANCZOS)
-          c = Image.new('RGBA', (600, 750), (0, 0, 0, 0)); c.paste(im, ((600 - im.width) // 2, (750 - im.height) // 2), im)
-          c.save(f'sai/capa-{s}-completa-3d.webp', 'WEBP', quality=86, method=6)
-          h = 627; w = round(c0.width * h / c0.height); c0 = c0.resize((w, h), Image.LANCZOS)
-          soc = Image.new('RGB', (1200, 630), (13, 33, 58)); soc.paste(c0, ((1200 - w) // 2, (630 - h) // 2), c0); soc.save(f'sai/{s}.jpg', 'JPEG', quality=86, optimize=True)
-          PY
-          done
-      - run: |
-          mkdir -p ops/lote-1/saida && cp sai/* ops/lote-1/saida/
-          git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add ops/lote-1/saida && git commit -qm "Lote 1: capas [skip ci]"
-          for _ in 1 2 3; do git pull -q --rebase origin claude/lote-1-confere && git push -q origin HEAD:claude/lote-1-confere && break; sleep 5; done
+      - run: python -m pip install -q boto3 && python -u ops/lote-1/confere_vivo.py
+        env:
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}

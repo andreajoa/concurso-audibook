@@ -30474,6 +30474,510 @@
     },
     "guia": "concurso-seec-df-2027"
   },
+  "seec-df-tecnico-agropecuaria-2027": {
+    "slug": "seec-df-tecnico-agropecuaria-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Técnico de Planejamento Urbano e Infraestrutura, Técnico em Agropecuária",
+    "examBoard": "Consulpam (Instituto Consulpam)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEC-DF 2027 Técnico em Agropecuária (Consulpam) em PDF + audiobook",
+    "shortName": "SEEC-DF — Técnico em Agropecuária",
+    "edition": "Pós-edital · edição de 29/12/2026 · edital nº 001/2026, publicado no DODF nº 235, de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos agrícolas ou em agropecuária com graduação em qualquer área que disputam as 20 vagas da SEEC-DF, em Brasília",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_TECNICO_AGROPECUARIA_2027",
+    "description": "Apostila digital para Técnico em Agropecuária da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 2.968 páginas com 3.025 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem solo, calagem e adubação, culturas, hortas e frutas, irrigação, mecanização, topografia, zootecnia, saúde animal, os programas de febre aftosa, brucelose, raiva, equídeos, aves, suínos e abelhas, Suasa, RIISPOA, inspeção e defesa sanitária no Distrito Federal, pragas quarentenárias, ferrugem da soja, trânsito vegetal, agrotóxicos na lei federal e na Lei Distrital nº 6.914/2021, Código Florestal, projetos e boas práticas. Inclui módulo da prova discursiva, contas resolvidas, lei seca e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.968 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "3.025 questões comentadas com quatro alternativas, no formato da prova",
+      "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de agropecuária",
+      "Módulo da prova discursiva, com método, temas e texto-modelo",
+      "Os 51 itens do programa de Agropecuária, com quadro que mostra onde está cada um",
+      "Leis do Distrito Federal que o edital cita: defesa animal, inspeção e agrotóxicos",
+      "Calagem, adubação, semeadura, pulverização e lotação com contas resolvidas passo a passo",
+      "Quadros dos programas de saúde animal, com agente, sinais, exame e conduta",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seec-df-tecnico-agropecuaria-2027/images/capa.png",
+      "pdfKey": "seec-df-tecnico-agropecuaria-2027/docs/apostila-seec-df-tecnico-agropecuaria-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEC_DF_Tecnico_Agropecuaria.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEC-DF Técnico em Agropecuária (revisão da véspera)",
+        "key": "seec-df-tecnico-agropecuaria-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEC_DF_Tecnico_Agropecuaria.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seec-df-tecnico-agropecuaria-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática, lógica, atualidades e Distrito Federal",
+          "key": "seec-df-tecnico-agropecuaria-2027/audio/pt-br-v1/02-matematica-logica-e-atualidades.mp3",
+          "downloadName": "02-matematica-logica-e-atualidades.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Legislação do DF, Maria da Penha e primeiros socorros",
+          "key": "seec-df-tecnico-agropecuaria-2027/audio/pt-br-v1/03-legislacao-do-df-maria-da-penha-e-socorros.mp3",
+          "downloadName": "03-legislacao-do-df-maria-da-penha-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Tecnologia, solo, adubação, culturas, hortas e frutas",
+          "key": "seec-df-tecnico-agropecuaria-2027/audio/pt-br-v1/04-tecnologia-solo-culturas-e-hortas.mp3",
+          "downloadName": "04-tecnologia-solo-culturas-e-hortas.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Irrigação, máquinas, topografia, criações, Código Florestal e projetos",
+          "key": "seec-df-tecnico-agropecuaria-2027/audio/pt-br-v1/05-irrigacao-maquinas-criacoes-e-projetos.mp3",
+          "downloadName": "05-irrigacao-maquinas-criacoes-e-projetos.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Saúde animal, programas sanitários e zoonoses",
+          "key": "seec-df-tecnico-agropecuaria-2027/audio/pt-br-v1/06-saude-animal-e-programas-sanitarios.mp3",
+          "downloadName": "06-saude-animal-e-programas-sanitarios.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Suasa, defesa animal no DF, inspeção e agroindústria",
+          "key": "seec-df-tecnico-agropecuaria-2027/audio/pt-br-v1/07-suasa-inspecao-e-agroindustria.mp3",
+          "downloadName": "07-suasa-inspecao-e-agroindustria.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Sanidade vegetal, agrotóxicos e discursiva",
+          "key": "seec-df-tecnico-agropecuaria-2027/audio/pt-br-v1/08-sanidade-vegetal-agrotoxicos-e-discursiva.mp3",
+          "downloadName": "08-sanidade-vegetal-agrotoxicos-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEEC-DF para Técnico em Agropecuária?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 2.968 páginas, 3.025 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um técnico em agropecuária na SEEC-DF?",
+        "a": "R$ 7.122,26 por mês, com jornada de 40 horas semanais. O cargo é de Analista-Técnico de Planejamento Urbano e Infraestrutura."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para técnico em agropecuária no concurso da SEEC-DF em Brasília?",
+        "a": "São 20 vagas imediatas: 10 de ampla concorrência, 4 para pessoas com deficiência, 4 para pessoas negras e 2 para hipossuficientes. Há mais 45 de cadastro de reserva: 22 de ampla concorrência, 9 para pessoas com deficiência, 9 para pessoas negras e 5 para hipossuficientes."
+      },
+      {
+        "id": "requisitos",
+        "q": "Precisa de faculdade para técnico em agropecuária na SEEC-DF?",
+        "a": "Sim. O edital pede graduação em qualquer área e mais o curso de Técnico Agrícola ou em Agropecuária, com registro no conselho. Só o curso técnico não basta."
+      },
+      {
+        "id": "tecnico-agricola",
+        "q": "Quem fez técnico agrícola pode concorrer?",
+        "a": "Pode. O edital aceita o curso de Técnico Agrícola ou em Agropecuária, desde que a pessoa também tenha graduação em qualquer área e registro no conselho."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEEC-DF para Técnico em Agropecuária?",
+        "a": "Está prevista para 25/04/2027, domingo de manhã, com 4h30 para as provas objetiva e discursiva. As inscrições vão de 14/01 a 05/02/2027, no site do Instituto Consulpam, com taxa de R$ 100,00 e pagamento até 08/02/2027."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Dá para fazer a prova de Analista-Técnico e a de Analista-Especialista?",
+        "a": "O edital permite mais de uma inscrição quando os turnos não coincidem. O Analista-Técnico faz prova de manhã e o Analista-Especialista, à tarde, no mesmo dia. É preciso cumprir os requisitos de cada cargo e pagar as duas taxas."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova do concurso da SEEC-DF?",
+        "a": "Em Brasília. O edital prevê as provas objetiva e discursiva só no Distrito Federal. Quem vem de Goiás, de Minas Gerais ou de outro Estado precisa programar a viagem. O local exato sai em 22/04/2027."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "O técnico em agropecuária trabalha só na Secretaria de Economia do Distrito Federal?",
+        "a": "Não necessariamente. Os aprovados podem ser lotados em qualquer órgão da administração direta, autarquia ou fundação pública do Distrito Federal."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Consulpam para Técnico em Agropecuária?",
+        "a": "São 80 questões de quatro alternativas: 30 de conhecimentos gerais e 50 específicas. As gerais são 10 de Português, 6 de Legislação e Ética, 3 de Atualidades, 3 de Matemática e Raciocínio Lógico, 3 de Tecnologia, 3 de Lei Maria da Penha e 2 de Primeiros Socorros."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima na SEEC-DF?",
+        "a": "São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. Errar não desconta ponto."
+      },
+      {
+        "id": "discursiva",
+        "q": "Tem prova discursiva para Técnico em Agropecuária da SEEC-DF?",
+        "a": "Sim, no mesmo dia da objetiva: uma questão de 20 a 30 linhas sobre os conhecimentos específicos, valendo 40 pontos. Na ampla concorrência, são corrigidos os textos dos 130 mais bem classificados na objetiva, com os empates."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para Analista-Técnico na SEEC-DF?",
+        "a": "Não. A prova de títulos é só para Analista-Especialista. No cargo de Técnico em Agropecuária, contam a objetiva e a discursiva."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Técnico em Agropecuária da SEEC-DF?",
+        "a": "Solo e adubação, culturas, hortas e frutas, irrigação, mecanização, topografia, zootecnia, saúde animal, programas de febre aftosa, brucelose, tuberculose, raiva, equídeos, aves, suínos, ovinos e abelhas, epidemiologia e zoonoses, Suasa, inspeção de produtos de origem animal, agroindústria e boas práticas, sanidade vegetal, pragas quarentenárias, agrotóxicos, Código Florestal, projetos e economia rural."
+      },
+      {
+        "id": "leis-df-agro",
+        "q": "Quais leis de agropecuária do Distrito Federal caem na prova?",
+        "a": "O edital cita a Lei nº 5.224/2013 e o Decreto nº 36.589/2015, da defesa sanitária animal, a Lei nº 5.800/2017 e o Decreto nº 38.981/2018, da inspeção, e as leis de agrotóxicos. A Lei Distrital nº 6.914/2021 é a de agrotóxicos em vigor. A apostila traz os textos e mostra o que mudou."
+      },
+      {
+        "id": "aftosa",
+        "q": "O Distrito Federal ainda vacina contra a febre aftosa?",
+        "a": "Não. O Brasil foi reconhecido em maio de 2025 como país livre de febre aftosa sem vacinação. A prova pode cobrar sinais, notificação imediata e controle de trânsito. A apostila explica o que mudou em relação aos materiais antigos."
+      },
+      {
+        "id": "calculos",
+        "q": "Cai cálculo na prova de Técnico em Agropecuária?",
+        "a": "O programa inclui adubação, plantio, irrigação, mecanização, topografia e zootecnia, assuntos que costumam trazer contas. A apostila resolve passo a passo calagem, população de plantas, regulagem de pulverizador, lâmina de água, lotação e conversão alimentar."
+      },
+      {
+        "id": "leis-df",
+        "q": "Quais leis gerais do Distrito Federal estudar?",
+        "a": "A Lei Orgânica do DF, a Lei Complementar nº 840/2011, o Decreto nº 37.297/2016, do Código de Ética, e o Decreto nº 42.590/2021, da política para as mulheres. Todas estão no caderno de lei seca."
+      },
+      {
+        "id": "cotas",
+        "q": "O concurso da SEEC-DF tem cota para hipossuficiente?",
+        "a": "Sim. O edital reserva 20% para pessoas com deficiência, 20% para pessoas negras e 10% para hipossuficientes."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEEC-DF?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEEC-DF 2027 Técnico em Agropecuária PDF",
+    "seoDescription": "Apostila SEEC-DF Técnico em Agropecuária, prova 25/04/2027 em Brasília: 3.025 questões, discursiva e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "SEEC-DF 2027 • TÉCNICO EM AGROPECUÁRIA • CONSULPAM",
+      "cover3d": "/assets/capa-seec-df-tecnico-agropecuaria-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEC-DF: 20 vagas para técnico em agropecuária em Brasília, com salário de R$ 7.122,26. 3.025 questões comentadas",
+      "shortTag": "SEEC-DF · Técnico em Agropecuária",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "2.968 páginas: todo o programa, discursiva e contas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 + 2.865 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca do Campo e do DF",
+          "detalhe": "Defesa animal, inspeção, agrotóxicos, LC 840 e Lei Orgânica"
+        }
+      ],
+      "subheadline": "Analista-Técnico · Graduação + curso técnico · Banca Consulpam · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-seec-df-tecnico-agropecuaria-2027-simulados-3d.webp",
+        "/assets/capa-seec-df-tecnico-agropecuaria-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF)",
+        "cargo": "Analista-Técnico – Técnico em Agropecuária",
+        "salario": "R$ 7.122,26",
+        "vagas": 20,
+        "taxa": "R$ 100,00",
+        "inscricoes": "14/01/2027 a 05/02/2027",
+        "requisito": "Graduação em qualquer área, curso de Técnico Agrícola ou em Agropecuária e registro no conselho",
+        "url": "https://www.consulpam.com.br/",
+        "paginas": 2968,
+        "questoes": 3025
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "Edital nº 001/2026 da SEEC-DF, DODF nº 235, de 21/12/2026 (Instituto Consulpam) — inscrições de 14/01/2027 a 05/02/2027; provas objetiva e discursiva previstas para 25/04/2027, em Brasília",
+      "sourceUrl": "https://www.consulpam.com.br/"
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "As provas da SEEC-DF são aplicadas em Brasília, e os aprovados podem trabalhar em qualquer órgão da administração direta, autarquia ou fundação do Distrito Federal."
+    },
+    "guia": "concurso-seec-df-2027"
+  },
+  "seec-df-tecnico-desenho-2027": {
+    "slug": "seec-df-tecnico-desenho-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Técnico de Planejamento Urbano e Infraestrutura, Técnico em Desenho",
+    "examBoard": "Consulpam (Instituto Consulpam)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEC-DF 2027 Técnico em Desenho (Consulpam) em PDF + audiobook",
+    "shortName": "SEEC-DF — Técnico em Desenho",
+    "edition": "Pós-edital · edição de 29/12/2026 · edital nº 001/2026, publicado no DODF nº 235, de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em desenho ou em edificações com graduação em qualquer área que disputam as 9 vagas da SEEC-DF, em Brasília",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_TECNICO_DESENHO_2027",
+    "description": "Apostila digital para Técnico em Desenho da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 1.700 páginas com 2.195 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem NBR 6492:2021, NBR 16636, NBR 17006 e NBR 10126, papel, linhas, escalas e cotagem, projeções, cortes e perspectivas, projeto de arquitetura e de interiores, convenções gráficas, projeto de reforma, escadas, rampas e acessibilidade, coberturas de madeira e metálicas, AutoCAD, Revit, SketchUp e BIM, plantas de fôrmas e armação, instalações hidrossanitárias, elétricas, telefônicas e mecânicas, incêndio, paisagismo, fachadas, esquadrias, materiais, vocabulário técnico, áreas e volumes, orçamento e fiscalização de obras. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 1.700 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "2.195 questões comentadas com quatro alternativas, no formato da prova",
+      "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de desenho",
+      "Módulo da prova discursiva, com método, temas e texto-modelo",
+      "Os 21 itens do programa de Desenho, com quadro que mostra onde está cada um",
+      "NBR 6492 na edição de 2021: linhas, letras, símbolos e carimbo",
+      "Escadas, rampas, escalas, áreas e volumes com contas resolvidas passo a passo",
+      "AutoCAD, Revit, SketchUp e BIM explicados do zero",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seec-df-tecnico-desenho-2027/images/capa.png",
+      "pdfKey": "seec-df-tecnico-desenho-2027/docs/apostila-seec-df-tecnico-desenho-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEC_DF_Tecnico_Desenho.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEC-DF Técnico em Desenho (revisão da véspera)",
+        "key": "seec-df-tecnico-desenho-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEC_DF_Tecnico_Desenho.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seec-df-tecnico-desenho-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática, lógica, atualidades e Distrito Federal",
+          "key": "seec-df-tecnico-desenho-2027/audio/pt-br-v1/02-matematica-logica-e-atualidades.mp3",
+          "downloadName": "02-matematica-logica-e-atualidades.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Legislação do DF, Maria da Penha e primeiros socorros",
+          "key": "seec-df-tecnico-desenho-2027/audio/pt-br-v1/03-legislacao-do-df-maria-da-penha-e-socorros.mp3",
+          "downloadName": "03-legislacao-do-df-maria-da-penha-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Tecnologia, AutoCAD, Revit, SketchUp e BIM",
+          "key": "seec-df-tecnico-desenho-2027/audio/pt-br-v1/04-tecnologia-autocad-e-bim.mp3",
+          "downloadName": "04-tecnologia-autocad-e-bim.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Normas de desenho, projeto de arquitetura e interiores",
+          "key": "seec-df-tecnico-desenho-2027/audio/pt-br-v1/05-normas-desenho-e-projeto.mp3",
+          "downloadName": "05-normas-desenho-e-projeto.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Escadas, rampas, coberturas, fachadas e materiais",
+          "key": "seec-df-tecnico-desenho-2027/audio/pt-br-v1/06-escadas-coberturas-e-materiais.mp3",
+          "downloadName": "06-escadas-coberturas-e-materiais.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Instalações hidráulicas, elétricas, mecânicas e incêndio",
+          "key": "seec-df-tecnico-desenho-2027/audio/pt-br-v1/07-instalacoes-e-incendio.mp3",
+          "downloadName": "07-instalacoes-e-incendio.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Projeto estrutural, paisagismo, orçamento e discursiva",
+          "key": "seec-df-tecnico-desenho-2027/audio/pt-br-v1/08-estrutura-paisagismo-orcamento-e-discursiva.mp3",
+          "downloadName": "08-estrutura-paisagismo-orcamento-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEEC-DF para Técnico em Desenho?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 1.700 páginas, 2.195 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um técnico em desenho na SEEC-DF?",
+        "a": "R$ 7.122,26 por mês, com jornada de 40 horas semanais. O cargo é de Analista-Técnico de Planejamento Urbano e Infraestrutura."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para técnico em desenho no concurso da SEEC-DF em Brasília?",
+        "a": "São 9 vagas imediatas: 5 de ampla concorrência, 2 para pessoas com deficiência e 2 para pessoas negras. Há mais 22 de cadastro de reserva: 10 de ampla concorrência, 5 para pessoas com deficiência, 4 para pessoas negras e 3 para hipossuficientes."
+      },
+      {
+        "id": "requisitos",
+        "q": "Precisa de faculdade para técnico em desenho na SEEC-DF?",
+        "a": "Sim. O edital pede graduação em qualquer área e mais o curso técnico em Edificações ou em Desenho, com registro no conselho de classe. Só o curso técnico não basta."
+      },
+      {
+        "id": "tecnico-edificacoes",
+        "q": "Quem fez técnico em edificações pode concorrer a Técnico em Desenho?",
+        "a": "Pode. O edital aceita o curso técnico em Edificações ou em Desenho, desde que a pessoa também tenha graduação em qualquer área e registro no conselho de classe."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEEC-DF para Técnico em Desenho?",
+        "a": "Está prevista para 25/04/2027, domingo de manhã, com 4h30 para as provas objetiva e discursiva. As inscrições vão de 14/01 a 05/02/2027, no site do Instituto Consulpam, com taxa de R$ 100,00 e pagamento até 08/02/2027."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Dá para fazer a prova de Analista-Técnico e a de Analista-Especialista?",
+        "a": "O edital permite mais de uma inscrição quando os turnos não coincidem. O Analista-Técnico faz prova de manhã e o Analista-Especialista, à tarde, no mesmo dia. É preciso cumprir os requisitos de cada cargo e pagar as duas taxas."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova do concurso da SEEC-DF?",
+        "a": "Em Brasília. O edital prevê as provas objetiva e discursiva só no Distrito Federal. Quem vem de Goiânia, de Minas Gerais ou de outro Estado precisa programar a viagem. O local exato sai em 22/04/2027."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "O técnico em desenho trabalha só na Secretaria de Economia do Distrito Federal?",
+        "a": "Não necessariamente. Os aprovados podem ser lotados em qualquer órgão da administração direta, autarquia ou fundação pública do Distrito Federal."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Consulpam para Técnico em Desenho?",
+        "a": "São 80 questões de quatro alternativas: 30 de conhecimentos gerais e 50 específicas. As gerais são 10 de Português, 6 de Legislação e Ética, 3 de Atualidades, 3 de Matemática e Raciocínio Lógico, 3 de Tecnologia, 3 de Lei Maria da Penha e 2 de Primeiros Socorros."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima na SEEC-DF?",
+        "a": "São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. Errar não desconta ponto."
+      },
+      {
+        "id": "discursiva",
+        "q": "Tem prova discursiva para Técnico em Desenho da SEEC-DF?",
+        "a": "Sim, no mesmo dia da objetiva: uma questão de 20 a 30 linhas sobre os conhecimentos específicos, valendo 40 pontos. Na ampla concorrência, são corrigidos os textos dos 62 mais bem classificados na objetiva, com os empates."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para Analista-Técnico na SEEC-DF?",
+        "a": "Não. A prova de títulos é só para Analista-Especialista. No cargo de Técnico em Desenho, contam a objetiva e a discursiva."
+      },
+      {
+        "id": "prova-pratica",
+        "q": "Tem prova prática de AutoCAD para Técnico em Desenho?",
+        "a": "O edital prevê prova objetiva e prova discursiva para o cargo. AutoCAD, Revit, SketchUp e BIM entram como assunto das questões, com menus, comandos e aplicações."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Técnico em Desenho da SEEC-DF?",
+        "a": "NBR 6492:2021, NBR 16636, NBR 17006 e NBR 10126, papel, linhas, escalas e cotagem, projeções, cortes e perspectivas, projeto de arquitetura e de interiores, convenções gráficas, projeto de reforma, escadas, rampas e acessibilidade, coberturas de madeira e metálicas, AutoCAD, Revit, SketchUp e BIM, plantas de fôrmas e armação, instalações hidrossanitárias, elétricas, telefônicas e mecânicas, incêndio, paisagismo, fachadas, esquadrias, materiais, vocabulário técnico, áreas e volumes, orçamento e fiscalização de obras."
+      },
+      {
+        "id": "nbr-6492",
+        "q": "Qual edição da NBR 6492 cai na prova?",
+        "a": "O edital cita a NBR 6492:2021. Ela cancelou a de 1994, que ainda aparece em material antigo. A apostila segue a edição de 2021 em linhas, letras, símbolos, cotas e carimbo."
+      },
+      {
+        "id": "calculos",
+        "q": "Cai cálculo na prova de Técnico em Desenho?",
+        "a": "O programa inclui escalas, escadas, rampas, áreas, volumes e levantamento de quantitativos. A apostila traz um módulo só de contas resolvidas passo a passo."
+      },
+      {
+        "id": "leis-df",
+        "q": "Quais leis do Distrito Federal estudar?",
+        "a": "A Lei Orgânica do DF, a Lei Complementar nº 840/2011, o Decreto nº 37.297/2016, do Código de Ética, e o Decreto nº 42.590/2021, da política para as mulheres. Todas estão no caderno de lei seca, com o Código de Obras do DF."
+      },
+      {
+        "id": "cotas",
+        "q": "O concurso da SEEC-DF tem cota para hipossuficiente?",
+        "a": "Sim. O edital reserva 20% para pessoas com deficiência, 20% para pessoas negras e 10% para hipossuficientes."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEEC-DF?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEEC-DF 2027 Técnico em Desenho PDF",
+    "seoDescription": "Apostila SEEC-DF Técnico em Desenho, prova 25/04/2027 em Brasília: 2.195 questões, discursiva e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "SEEC-DF 2027 • TÉCNICO EM DESENHO • CONSULPAM",
+      "cover3d": "/assets/capa-seec-df-tecnico-desenho-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEC-DF: 9 vagas para técnico em desenho em Brasília, com salário de R$ 7.122,26. 2.195 questões comentadas",
+      "shortTag": "SEEC-DF · Técnico em Desenho",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "1.700 páginas: todo o programa, discursiva e cálculos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 + 2.035 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca e Código de Obras",
+          "detalhe": "Código de Obras do DF, LC 840, Lei Orgânica e LBI"
+        }
+      ],
+      "subheadline": "Analista-Técnico · Graduação + curso técnico · Banca Consulpam · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-seec-df-tecnico-desenho-2027-simulados-3d.webp",
+        "/assets/capa-seec-df-tecnico-desenho-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF)",
+        "cargo": "Analista-Técnico – Técnico em Desenho",
+        "salario": "R$ 7.122,26",
+        "vagas": 9,
+        "taxa": "R$ 100,00",
+        "inscricoes": "14/01/2027 a 05/02/2027",
+        "requisito": "Graduação em qualquer área, curso técnico em Edificações ou Desenho e registro no conselho",
+        "url": "https://www.consulpam.com.br/",
+        "paginas": 1700,
+        "questoes": 2195
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "Edital nº 001/2026 da SEEC-DF, DODF nº 235, de 21/12/2026 (Instituto Consulpam) — inscrições de 14/01/2027 a 05/02/2027; provas objetiva e discursiva previstas para 25/04/2027, em Brasília",
+      "sourceUrl": "https://www.consulpam.com.br/"
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "As provas da SEEC-DF são aplicadas em Brasília, e os aprovados podem trabalhar em qualquer órgão da administração direta, autarquia ou fundação do Distrito Federal."
+    },
+    "guia": "concurso-seec-df-2027"
+  },
   "seec-df-tecnico-edificacao-2027": {
     "slug": "seec-df-tecnico-edificacao-2027",
     "active": true,
