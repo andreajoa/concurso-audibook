@@ -30476,6 +30476,269 @@
     },
     "guia": "concurso-seec-df-2027"
   },
+  "seec-df-tecnico-estradas-2027": {
+    "slug": "seec-df-tecnico-estradas-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Técnico de Planejamento Urbano e Infraestrutura, Técnico de Estradas",
+    "examBoard": "Consulpam (Instituto Consulpam)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEC-DF 2027 Técnico de Estradas (Consulpam) em PDF + audiobook",
+    "shortName": "SEEC-DF — Técnico de Estradas",
+    "edition": "Pós-edital · edição de 29/12/2026 · edital nº 001/2026, publicado no DODF nº 235, de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos de estradas com graduação em qualquer área que disputam as 6 vagas e o cadastro de reserva da SEEC-DF, em Brasília",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_TECNICO_ESTRADAS_2027",
+    "description": "Apostila digital para Técnico de Estradas da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF de 874 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, dividido em 3 volumes: conhecimentos gerais, conhecimentos específicos e lei seca. Os simulados e a lei seca já estão nessas páginas. São 2.623 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova, e 70 ilustrações que ajudam a memorizar. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, segue os 10 itens do edital: escavação, carga, transporte, descarga e compactação, tempos de ciclo e produção mecânica; equipamentos de terraplenagem; equipamentos de pavimentação; veículos transportadores de cargas; veículos e equipamentos ferroviários; equipamentos complementares; controle tecnológico de compactação e pavimentação; controle geométrico de seções; especificações do DNIT; e custos pelo Sicro e pelo SINAPI. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 874 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "70 ilustrações em preto e branco para memorizar: curva de compactação, camadas do pavimento, ciclo do caminhão, escolha do rolo e outras",
+      "2.623 questões comentadas com quatro alternativas, no formato da prova",
+      "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de estradas",
+      "Módulo da prova discursiva, com método, temas e texto-modelo",
+      "Os 10 itens do programa de Estradas, com quadro que mostra onde está cada um",
+      "Tempo de ciclo, produção e equipe mecânica com contas resolvidas passo a passo",
+      "Especificações de serviço do DNIT conferidas na lista oficial de normas vigentes",
+      "Sicro e SINAPI explicados com exemplo de composição, BDI e transporte",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seec-df-tecnico-estradas-2027/images/capa.png",
+      "pdfKey": "seec-df-tecnico-estradas-2027/docs/apostila-seec-df-tecnico-estradas-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEC_DF_Tecnico_Estradas.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEC-DF Técnico de Estradas (revisão da véspera)",
+        "key": "seec-df-tecnico-estradas-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEC_DF_Tecnico_Estradas.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática, lógica, atualidades e Distrito Federal",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/02-matematica-logica-e-atualidades.mp3",
+          "downloadName": "02-matematica-logica-e-atualidades.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Legislação do DF, Maria da Penha e primeiros socorros",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/03-legislacao-do-df-maria-da-penha-e-socorros.mp3",
+          "downloadName": "03-legislacao-do-df-maria-da-penha-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Tecnologia da informação e custos: Sicro e SINAPI",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/04-tecnologia-da-informacao-e-custos.mp3",
+          "downloadName": "04-tecnologia-da-informacao-e-custos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Terraplenagem e controle tecnológico de solos",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/05-terraplenagem-e-solos.mp3",
+          "downloadName": "05-terraplenagem-e-solos.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Produção, equipamentos, veículos de carga e ferrovia",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/06-producao-equipamentos-e-ferrovia.mp3",
+          "downloadName": "06-producao-equipamentos-e-ferrovia.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Pavimentação asfáltica, drenagem e sinalização",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/07-pavimentacao-asfaltica-e-drenagem.mp3",
+          "downloadName": "07-pavimentacao-asfaltica-e-drenagem.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Concreto, normas do DNIT, controle geométrico e discursiva",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/08-concreto-dnit-geometria-e-discursiva.mp3",
+          "downloadName": "08-concreto-dnit-geometria-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEEC-DF para Técnico de Estradas?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 874 páginas em formato de livro 7 x 10, 70 ilustrações, 2.623 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Técnico de Estradas é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), e o miolo é todo em preto e branco. São 874 páginas em 3 volumes, com 70 ilustrações. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um técnico de estradas na SEEC-DF?",
+        "a": "R$ 7.122,26 por mês, com jornada de 40 horas semanais. O cargo é de Analista-Técnico de Planejamento Urbano e Infraestrutura."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para técnico de estradas no concurso da SEEC-DF em Brasília?",
+        "a": "O cargo é o de código 23 no edital. São 6 vagas imediatas: 3 de ampla concorrência, 2 para pessoas com deficiência e 1 para pessoas negras. Não há vaga imediata para hipossuficientes. Há mais 13 de cadastro de reserva: 6 de ampla concorrência, 2 para pessoas com deficiência, 3 para pessoas negras e 2 para hipossuficientes."
+      },
+      {
+        "id": "requisitos",
+        "q": "Precisa de faculdade para técnico de estradas na SEEC-DF?",
+        "a": "Sim. O edital pede graduação em qualquer área e mais o curso Técnico de Estradas, com registro no conselho de classe. Só o curso técnico não basta."
+      },
+      {
+        "id": "estradas-ou-edificacao",
+        "q": "Qual é a diferença entre Técnico de Estradas e Técnico em Edificação na SEEC-DF?",
+        "a": "São especialidades separadas no mesmo edital, com cursos técnicos e programas diferentes. Estradas tem 6 vagas e cobra terraplenagem, equipamentos, pavimentação, ferrovia, normas do DNIT e Sicro. Edificação tem 17 vagas e outro programa."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEEC-DF para Técnico de Estradas?",
+        "a": "Está prevista para 25/04/2027, domingo de manhã, com 4h30 para as provas objetiva e discursiva. As inscrições vão de 14/01 a 05/02/2027, no site do Instituto Consulpam, com taxa de R$ 100,00 e pagamento até 08/02/2027."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Dá para fazer a prova de Analista-Técnico e a de Analista-Especialista?",
+        "a": "O edital permite mais de uma inscrição quando os turnos não coincidem. O Analista-Técnico faz prova de manhã e o Analista-Especialista, à tarde, no mesmo dia. É preciso cumprir os requisitos de cada cargo e pagar as duas taxas."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova do concurso da SEEC-DF?",
+        "a": "Em Brasília. O edital prevê as provas objetiva e discursiva só no Distrito Federal. Quem vem de Goiás, de Minas Gerais ou de outro Estado precisa programar a viagem. O local exato sai em 22/04/2027."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "O técnico de estradas trabalha só na Secretaria de Economia do Distrito Federal?",
+        "a": "Não necessariamente. Os aprovados podem ser lotados em qualquer órgão da administração direta, autarquia ou fundação pública do Distrito Federal."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Consulpam para Técnico de Estradas?",
+        "a": "São 80 questões de quatro alternativas: 30 de conhecimentos gerais e 50 específicas. As gerais são 10 de Português, 6 de Legislação e Ética, 3 de Atualidades, 3 de Matemática e Raciocínio Lógico, 3 de Tecnologia, 3 de Lei Maria da Penha e 2 de Primeiros Socorros."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima na SEEC-DF?",
+        "a": "São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. O edital não prevê desconto por erro na prova objetiva. Na discursiva, cada erro de português tira 0,5 ponto, até 10."
+      },
+      {
+        "id": "discursiva",
+        "q": "Tem prova discursiva para Técnico de Estradas da SEEC-DF?",
+        "a": "Sim, no mesmo dia da objetiva: uma questão de 20 a 30 linhas sobre os conhecimentos específicos, valendo 40 pontos. Na ampla concorrência, são corrigidos os textos dos 37 mais bem classificados na objetiva, com os empates."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para Analista-Técnico na SEEC-DF?",
+        "a": "Não. A prova de títulos é só para Analista-Especialista. No cargo de Técnico de Estradas, contam a objetiva e a discursiva."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Técnico de Estradas da SEEC-DF?",
+        "a": "Execução e controle de obras de infraestrutura de transportes, tempos de ciclo e produção mecânica, equipamentos de terraplenagem e de pavimentação, veículos de carga, veículos e equipamentos ferroviários, equipamentos complementares, controle tecnológico de compactação e pavimentação, controle geométrico de seções, especificações do DNIT e custos pelo Sicro e pelo SINAPI."
+      },
+      {
+        "id": "ferrovia",
+        "q": "Cai ferrovia na prova de Técnico de Estradas?",
+        "a": "Sim. O item 5 do programa é de veículos e equipamentos ferroviários, e o item 4 cita vagões e vagonetas. A apostila tem um módulo só para isso, com locomotivas, vagões e máquinas de via."
+      },
+      {
+        "id": "dnit",
+        "q": "Quais normas do DNIT estudar para a SEEC-DF?",
+        "a": "O edital pede especificações de materiais e serviços do DNIT, sem listar números. A apostila explica as de terraplenagem, pavimentação, drenagem e concreto na edição vigente, com os limites que costumam virar questão."
+      },
+      {
+        "id": "sicro",
+        "q": "Cai Sicro e SINAPI na prova da SEEC-DF?",
+        "a": "Sim, no item 10 do programa. A apostila mostra a composição de custo unitário, o custo horário dos equipamentos, o transporte por tonelada e quilômetro, o BDI e a diferença entre os dois sistemas."
+      },
+      {
+        "id": "calculos",
+        "q": "Cai cálculo na prova de Técnico de Estradas?",
+        "a": "O programa inclui tempo de ciclo e produção mecânica, controle de compactação e custos. A apostila traz um módulo só de contas resolvidas passo a passo."
+      },
+      {
+        "id": "leis-df",
+        "q": "Quais leis gerais do Distrito Federal estudar?",
+        "a": "A Lei Orgânica do DF, a Lei Complementar nº 840/2011, o Decreto nº 37.297/2016, do Código de Ética, e o Decreto nº 42.590/2021, da política para as mulheres. Todas estão no caderno de lei seca."
+      },
+      {
+        "id": "cotas",
+        "q": "O concurso da SEEC-DF tem cota para hipossuficiente?",
+        "a": "Sim. O edital reserva 20% para pessoas com deficiência, 20% para pessoas negras e 10% para hipossuficientes."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEEC-DF?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEEC-DF 2027 Técnico de Estradas PDF",
+    "seoDescription": "Apostila SEEC-DF Técnico de Estradas, prova 25/04/2027 em Brasília: 2.623 questões, discursiva e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "SEEC-DF 2027 • TÉCNICO DE ESTRADAS • CONSULPAM",
+      "cover3d": "/assets/capa-seec-df-tecnico-estradas-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEC-DF: 6 vagas e cadastro de reserva para técnico de estradas em Brasília, com salário de R$ 7.122,26. 2.623 questões comentadas",
+      "shortTag": "SEEC-DF · Técnico de Estradas",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "874 páginas ilustradas: todo o programa, discursiva e contas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 questões. As outras 2.463, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Lei Seca e Custos de Obras",
+          "detalhe": "Decreto 7.983, Lei 14.133, LC 840 e Lei Orgânica, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Analista-Técnico · Graduação + curso técnico · Banca Consulpam · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-seec-df-tecnico-estradas-2027-simulados-3d.webp",
+        "/assets/capa-seec-df-tecnico-estradas-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF)",
+        "cargo": "Analista-Técnico – Técnico de Estradas",
+        "salario": "R$ 7.122,26",
+        "vagas": 6,
+        "taxa": "R$ 100,00",
+        "inscricoes": "14/01/2027 a 05/02/2027",
+        "requisito": "Graduação em qualquer área, curso Técnico de Estradas e registro no conselho",
+        "url": "https://www.consulpam.com.br/",
+        "paginas": 874,
+        "questoes": 2623
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "Edital nº 001/2026 da SEEC-DF, DODF nº 235, de 21/12/2026 (Instituto Consulpam) — inscrições de 14/01/2027 a 05/02/2027; provas objetiva e discursiva previstas para 25/04/2027, em Brasília",
+      "sourceUrl": "https://www.consulpam.com.br/"
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "As provas da SEEC-DF são aplicadas em Brasília, e os aprovados podem trabalhar em qualquer órgão da administração direta, autarquia ou fundação do Distrito Federal."
+    },
+    "guia": "concurso-seec-df-2027"
+  },
   "seec-df-tecnico-agrimensura-2027": {
     "slug": "seec-df-tecnico-agrimensura-2027",
     "active": true,

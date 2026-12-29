@@ -310,6 +310,12 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1510,
         'topics': ['distrito federal', 'topografia', 'poligonal', 'nivelamento', 'gabarito', 'simulado'],
     },
+    'seec-df-tecnico-estradas-2027': {
+        'pages': 874,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 20, 360, 784],
+        'topics': ['distrito federal', 'terraplenagem', 'pavimentação', 'sicro', 'gabarito', 'simulado'],
+    },
     'seec-df-tecnico-agrimensura-2027': {
         'pages': 1660,
         'topics': ['distrito federal', 'agrimensura', 'fotointerpretação', 'parcelamento', 'gabarito', 'simulado'],
