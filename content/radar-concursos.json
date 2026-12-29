@@ -2810,7 +2810,10 @@
    "taxa": "R$ 100,00 a R$ 130,00",
    "inicio": "2027-01-14",
    "fim": "2027-02-05",
-   "prova": "2027-04-25"
+   "prova": "2027-04-25",
+   "produtos": [
+    "seec-df-engenharia-civil-2027"
+   ]
   },
   {
    "uf": "RJ",

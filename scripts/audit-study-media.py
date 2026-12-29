@@ -302,6 +302,10 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1994,
         'topics': ['cdhu', 'arquiteto', 'habitação', 'urbanismo', 'gabarito', 'simulado'],
     },
+    'seec-df-engenharia-civil-2027': {
+        'pages': 1916,
+        'topics': ['distrito federal', 'engenharia', 'saneamento', 'geotecnia', 'gabarito', 'simulado'],
+    },
     'cdhu-engenheiro-civil-2027': {
         'pages': 1716,
         'topics': ['cdhu', 'engenheiro', 'habitação', 'geotecnia', 'gabarito', 'simulado'],
