@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: seec-df-tecnico-agropecuaria-2027, PASTA: 'SEEC-DF Técnico em Agropecuária 2027', MINPAG: 850, VIVO: 0, DEVE: 'SEEC-DF|Técnico em Agropecuária|3.025 questões|Gabarito comentado — Simulado 2|MÓDULO 32', NAO: 'CDHU|Vunesp|PPGE|Engenheiro I (Civil)|Condephaat|código 022|código 021|EAGS|Aeronáutica|AGED-MA|Técnico em Desenho|Analista de Gestão Educacional'}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, PASTA: 'SEEC-DF Técnico em Agropecuária 2027', MINPAG: 850, VIVO: 0, DEVE: 'SEEC-DF|Técnico em Agropecuária|3.025 questões|Gabarito comentado — Simulado 2|MÓDULO 32', NAO: 'CDHU|Vunesp|PPGE|Engenheiro I (Civil)|Condephaat|código 022|código 021|EAGS|AGED-MA|Técnico em Desenho|Analista de Gestão Educacional'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
