@@ -1,0 +1,21 @@
+name: SEEC-DF Estradas - regerar as páginas
+on:
+  push:
+    branches: [claude/seec-df-estradas-site]
+    paths: ['.github/workflows/seec-df-estradas-paginas.yml']
+permissions: {contents: write}
+jobs:
+  paginas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm install --no-audit --no-fund
+      - run: node scripts/build-seo.cjs
+      - run: npm test & a=$!; npm run verify & b=$!; npm run verify:seo & c=$!; wait $a && wait $b && wait $c
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/seec-df-estradas-paginas.yml; git add -A public content products
+          git commit -q -m "SEEC-DF Estradas: páginas regeradas (build-seo)"; git push -q origin HEAD:claude/seec-df-estradas-site
