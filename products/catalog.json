@@ -7468,23 +7468,24 @@
     "category": "Concursos públicos",
     "name": "Apostila PC-PE Escrivão de Polícia 2026 (Cebraspe) + audiobook",
     "shortName": "PC-PE Escrivão de Polícia 2026",
-    "edition": "Pós-edital · edição de 08/12/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3",
+    "edition": "Pós-edital · edição de 29/12/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3",
     "author": "Trilha Aprova",
     "audience": "Candidatos a Escrivão de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área",
     "currency": "brl",
     "priceCents": 5990,
     "stripePriceEnv": "STRIPE_PRICE_PC_PE_ESCRIVAO_DE_POLICIA_2026",
-    "description": "Apostila digital para Escrivão de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático do cargo 3. PDF único de 1.615 páginas com 1.819 questões comentadas de cinco alternativas (a prova da PC-PE é de múltipla escolha A a E) e 2 simulados de 60 questões no formato exato da prova: 20 de Noções de Direito e 40 de Conhecimentos Específicos. Noções de Direito completas: Legislação Estadual de Pernambuco (Constituição Estadual, arts. 101 a 105-B; Estatuto do Policial Civil, Lei 6.425/1972; Estatuto do Servidor, Lei 6.123/1968; LC 137/2008 e LC 317/2015), Direito Constitucional, Direito Administrativo, Direito Penal, legislação penal especial e Direito Processual Penal. Conhecimentos Específicos: Língua Portuguesa, Informática, Raciocínio Lógico, Estatística e Noções de Arquivologia — a matéria própria do Escrivão, com os 13 itens do edital: princípios e funções arquivísticas, gestão de documentos, protocolo, classificação, tabela de temporalidade, eliminação, arranjo e descrição, Lei nº 8.159/1991, LAI e LGPD, documentos digitais, SIGAD e e-ARQ Brasil, metadados, digitalização (Lei nº 12.682/2012 e Decreto nº 10.278/2020), microfilmagem e preservação, com exemplos do cartório da delegacia. Inclui o guia da prova prática de digitação (cálculo dos toques líquidos e mínimo de 100), a redação de segurança pública, a lei seca de Noções de Direito e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Escrivão de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático do cargo 3. PDF único de 966 páginas em formato de livro (17,8 × 25,4 cm), com 1.997 questões comentadas de cinco alternativas (a prova da PC-PE é de múltipla escolha A a E), 89 ilustrações em preto e branco para memorizar, exemplos resolvidos e 2 simulados de 60 questões no formato exato da prova: 20 de Noções de Direito e 40 de Conhecimentos Específicos. Noções de Direito completas: Legislação Estadual de Pernambuco (Constituição Estadual, arts. 101 a 105-B; Estatuto do Policial Civil, Lei 6.425/1972; Estatuto do Servidor, Lei 6.123/1968; LC 137/2008 e LC 317/2015), Direito Constitucional, Direito Administrativo, Direito Penal, legislação penal especial e Direito Processual Penal. Conhecimentos Específicos: Língua Portuguesa, Informática, Raciocínio Lógico, Estatística e Noções de Arquivologia — a matéria própria do Escrivão, com os 13 itens do edital: princípios e funções arquivísticas, gestão de documentos, protocolo, classificação, tabela de temporalidade, eliminação, arranjo e descrição, Lei nº 8.159/1991, LAI e LGPD, documentos digitais, SIGAD e e-ARQ Brasil, metadados, digitalização (Lei nº 12.682/2012 e Decreto nº 10.278/2020), microfilmagem e preservação, com exemplos do cartório da delegacia. Inclui o guia da prova prática de digitação (cálculo dos toques líquidos e mínimo de 100), a redação de segurança pública, a lei seca de Noções de Direito e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.615 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Escrivão",
-      "1.819 questões comentadas com cinco alternativas, no formato da prova da PC-PE",
+      "PDF único com 966 páginas em formato de livro, com sumário detalhado, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe), cargo de Escrivão",
+      "89 ilustrações em preto e branco para memorizar e exemplos resolvidos passo a passo",
+      "1.997 questões comentadas com cinco alternativas, no formato da prova da PC-PE",
       "2 simulados de 60 questões no formato exato da prova (20 de Direito + 40 Específicos)",
       "Noções de Arquivologia completa: os 13 itens do edital, com exemplos do cartório da delegacia",
       "Prova prática de digitação explicada: toques líquidos, erros e o mínimo de 100",
       "Legislação de Pernambuco completa: CE-PE, Leis 6.425 e 6.123, LCs 137 e 317",
       "Penal, Processo Penal e 13 leis especiais com as penas atualizadas",
       "Redação de segurança pública: como o Cebraspe calcula a nota e 3 redações-modelo",
-      "Lei seca de Noções de Direito e audiobook em 8 capítulos + resumo narrado",
+      "Lei seca de Noções de Direito e audiobook em 8 capítulos + resumo narrado, gravados na edição de dezembro de 2026",
       "Pagamento único — sem assinatura"
     ],
     "assets": {
@@ -7561,7 +7562,7 @@
       },
       {
         "q": "Quando é a prova de Escrivão da PC-PE e qual é a banca?",
-        "a": "A banca é o Cebraspe. As inscrições vão de 15/10/2026 a 16/12/2026, até as 18h, pelo site cebraspe.org.br/concursos/pc_pe_26, com taxa de R$ 250,00 paga até 18/12/2026. As provas objetivas e a discursiva de Escrivão de Polícia estão marcadas para 7/3/2027, pela manhã, em Arcoverde, Caruaru, Petrolina e Recife."
+        "a": "A banca é o Cebraspe. As inscrições foram de 15/10/2026 a 16/12/2026, pelo site cebraspe.org.br/concursos/pc_pe_26, com taxa de R$ 250,00. As provas objetivas e a discursiva de Escrivão de Polícia estão marcadas para 7/3/2027, pela manhã, em Arcoverde, Caruaru, Petrolina e Recife."
       },
       {
         "q": "O que muda da prova de Escrivão para a de Agente na PC-PE?",
@@ -7577,21 +7578,21 @@
       }
     ],
     "seoTitle": "Apostila PC-PE Escrivão de Polícia 2026 PDF | Trilha Aprova",
-    "seoDescription": "Apostila PC-PE Escrivão de Polícia em PDF (Cebraspe): Noções de Arquivologia, Direito, legislação de PE, digitação, 1.819 questões e audiobook.",
+    "seoDescription": "Apostila PC-PE Escrivão de Polícia em PDF (Cebraspe): Noções de Arquivologia, Direito, legislação de PE, digitação, 1.997 questões e audiobook.",
     "storefront": {
       "badge": "POLÍCIA CIVIL DE PERNAMBUCO • ESCRIVÃO DE POLÍCIA • CEBRASPE",
       "cover3d": "/assets/capa-pc-pe-escrivao-de-policia-2026-completa-3d.webp",
       "cta": "Comprar apostila com audiobook",
-      "headline": "PC-PE: 70 vagas para Escrivão de Polícia. Arquivologia, Direito, legislação de PE e 1.819 questões",
+      "headline": "PC-PE: 70 vagas para Escrivão de Polícia. Arquivologia, Direito, legislação de PE e 1.997 questões",
       "shortTag": "PC-PE · Escrivão de Polícia",
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.615 páginas: Noções de Direito + todos os Específicos"
+          "detalhe": "966 páginas ilustradas: Noções de Direito + todos os Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
-          "detalhe": "2 simulados de 60 + 1.699 questões comentadas"
+          "detalhe": "2 simulados de 60 + 1.877 questões comentadas"
         },
         {
           "titulo": "Lei Seca",
@@ -7612,8 +7613,8 @@
         "inscricoes": "15/10/2026 a 16/12/2026",
         "requisito": "Nível superior + CNH B",
         "url": "https://www.cebraspe.org.br/concursos/pc_pe_26",
-        "paginas": 1615,
-        "questoes": 1819
+        "paginas": 966,
+        "questoes": 1997
       },
       "area": "seguranca"
     },

@@ -103,7 +103,9 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['delegado de polícia', 'pernambuco', 'cebraspe', 'medicina legal', 'gabarito', 'simulado'],
     },
     'pc-pe-escrivao-de-policia-2026': {
-        'pages': 1615,
+        'pages': 966,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 14, 354],
         'topics': ['escrivão de polícia', 'pernambuco', 'cebraspe', 'arquivologia', 'gabarito', 'simulado'],
     },
     'pc-pe-agente-de-policia-2026': {
