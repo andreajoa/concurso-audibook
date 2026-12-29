@@ -1,0 +1,20 @@
+name: Texto dos manuais do SICRO
+on:
+  push:
+    branches: [claude/oficina]
+    paths: ['.github/workflows/sicro-texto.yml']
+permissions: { contents: write }
+jobs:
+  texto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq unar poppler-utils
+          B=https://www.gov.br/dnit/pt-br/assuntos/planejamento-e-pesquisa/custos-referenciais/sistemas-de-custos/sicro/manuais/copy_of_manuais-de-custos-de-infraestrutura-de-transportes
+          mkdir -p t; for v in volume-01-metodologia-e-conceitos volume-03-equipamentos volume-12-producoes-de-equipes-mecanicas volume01metodologiaeconceitos; do
+            for u in "$B/$v.rar/@@download/file" "$B/$v/@@download/file"; do curl -sL -m 200 -A Mozilla/5.0 -o $v.rar "$u"; file $v.rar | grep -q RAR && break; done
+            file $v.rar; mkdir $v; unar -q -o $v $v.rar || true; done
+          find . -name '*.pdf' | while read f; do o="t/$(echo "$f" | sed 's#^\./##; s/[^A-Za-z0-9]/_/g').txt"; pdftotext -layout "$f" "$o" || true; done; wc -w t/*
+          zip -q -r sicro_texto.zip t; gh api -X POST "https://uploads.github.com/repos/${{ github.repository }}/releases/474828736/assets?name=sicro_texto_$(date +%s).zip" -H 'Content-Type: application/zip' --input sicro_texto.zip --jq .id
