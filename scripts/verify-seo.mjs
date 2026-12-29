@@ -488,12 +488,16 @@ if (!keyFile) {
 // Toda apostila pesquisada a partir de 24/12/2026 só passa com buscas reais, perguntas próprias, região e guia do concurso.
 {
   const cat = JSON.parse(read('products/catalog.json'));
+  // Depois da prova a apostila vira página de arquivo, sem o bloco regional de venda: a exigência vale só para o que está à venda.
+  const { createRequire } = await import('node:module');
+  const { sellable } = createRequire(import.meta.url)('../lib/exam-watch.js');
+  const agora = process.env.SITE_UPDATED ? new Date(process.env.SITE_UPDATED + 'T12:00:00Z') : new Date();
   const guiasSlugs = new Set(JSON.parse(read('content/search-guides.json')).map((g) => g.slug));
   const concursosTxt = JSON.parse(read('content/concursos.json'));
   let conferidas = 0;
   for (const arq of fs.readdirSync(path.join(root, 'content/seo-pesquisa')).filter((f) => f.endsWith('.json'))) {
     const q = JSON.parse(read('content/seo-pesquisa/' + arq)); const p = cat[q.slug];
-    if (!p || !p.active || (String(q.data || '') < '2026-12-24' && !q.revisaoRegional && !p.regiao)) continue;
+    if (!p || !sellable(p, agora) || (String(q.data || '') < '2026-12-24' && !q.revisaoRegional && !p.regiao)) continue;
     conferidas++;
     const falta = [];
     const fq = Array.isArray(p.faqExtra) ? p.faqExtra : [];
@@ -516,7 +520,7 @@ if (!keyFile) {
   for (const slug of JSON.parse(read('content/revisao-regional-2026-12.json'))) {
     const p = cat[slug];
     if (!p) fail('Produto regional ausente: ' + slug);
-    if (!p?.active) continue;
+    if (!sellable(p, agora)) continue;
     const pesquisa = 'content/seo-pesquisa/' + slug + '.json';
     if (!exists(pesquisa)) fail('Pesquisa regional ausente: ' + slug);
     const q = JSON.parse(read(pesquisa));

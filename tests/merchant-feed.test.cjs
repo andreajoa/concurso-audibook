@@ -72,7 +72,8 @@ test('todo produto à venda está no feed do Merchant Center, e só eles', () =>
     // Páginas de arquivo (concurso encerrado, 15/12/2026) ficam no ar para o Google, mas fora do feed: não estão à venda.
     ...fs.readdirSync(path.join(ROOT, 'public/apostilas')).filter(f => f.endsWith('.html') &&
       !fs.readFileSync(path.join(ROOT, 'public/apostilas', f), 'utf8').includes('combo-hero-arquivo')),
-    ...fs.readdirSync(path.join(ROOT, 'public/simulados')).filter(f => f.endsWith('.html'))
+    ...fs.readdirSync(path.join(ROOT, 'public/simulados')).filter(f => f.endsWith('.html') &&
+      !fs.readFileSync(path.join(ROOT, 'public/simulados', f), 'utf8').includes('caderno fora de venda'))
   ].map(f => f.replace(/\.html$/, '')).sort();
   assert.deepEqual([...ids].sort(), paginas, 'feed e páginas de produto à venda divergem');
 });
