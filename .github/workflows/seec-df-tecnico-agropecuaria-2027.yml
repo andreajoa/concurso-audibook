@@ -1,19 +1,19 @@
-name: SEEC-DF Técnico em Desenho 2027 - portoes, PDF e audiobook Faber na nuvem
+name: SEEC-DF Técnico em Agropecuária 2027 - portoes, PDF e audiobook Faber na nuvem
 on:
   push:
     branches: [claude/oficina]
-    paths: ['.github/workflows/seec-df-tecnico-desenho-2027.yml']
+    paths: ['.github/workflows/seec-df-tecnico-agropecuaria-2027.yml']
 permissions:
   contents: write
 concurrency:
-  group: seec-df-tecnico-desenho-2027
+  group: seec-df-tecnico-agropecuaria-2027
   cancel-in-progress: false
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  SRC_ASSET: 965520821
-  SRC_SIZE: 19087807
-  RES_ASSET: 965520821
-  RES_SIZE: 19087807
+  SRC_ASSET: 965873014
+  SRC_SIZE: 20970726
+  RES_ASSET: 965873014
+  RES_SIZE: 20970726
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -24,7 +24,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: seec-df-tecnico-desenho-2027, PASTA: 'SEEC-DF Técnico em Desenho 2027', MINPAG: 850, VIVO: 0, DEVE: 'SEEC-DF|Técnico em Desenho|2.195 questões|Gabarito comentado — Simulado 2|MÓDULO 32', NAO: 'CDHU|Vunesp|PPGE|Engenheiro I (Civil)|Condephaat|código 022|EAGS|Aeronáutica|Analista de Gestão Educacional'}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, PASTA: 'SEEC-DF Técnico em Agropecuária 2027', MINPAG: 850, VIVO: 0, DEVE: 'SEEC-DF|Técnico em Agropecuária|3.185 questões|Gabarito comentado — Simulado 2|MÓDULO 32', NAO: 'CDHU|Vunesp|PPGE|Engenheiro I (Civil)|Condephaat|código 022|código 021|EAGS|Aeronáutica|AGED-MA|Técnico em Desenho|Analista de Gestão Educacional'}
     env:
       SLUG: ${{ matrix.SLUG }}
       PASTA: ${{ matrix.PASTA }}
@@ -109,15 +109,15 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: seec-df-tecnico-desenho-2027, nome: 01-a-prova-e-a-lingua-portuguesa}
-          - {SLUG: seec-df-tecnico-desenho-2027, nome: 02-matematica-logica-e-atualidades}
-          - {SLUG: seec-df-tecnico-desenho-2027, nome: 03-legislacao-do-df-maria-da-penha-e-socorros}
-          - {SLUG: seec-df-tecnico-desenho-2027, nome: 04-tecnologia-autocad-e-bim}
-          - {SLUG: seec-df-tecnico-desenho-2027, nome: 05-normas-desenho-e-projeto}
-          - {SLUG: seec-df-tecnico-desenho-2027, nome: 06-escadas-coberturas-e-materiais}
-          - {SLUG: seec-df-tecnico-desenho-2027, nome: 07-instalacoes-e-incendio}
-          - {SLUG: seec-df-tecnico-desenho-2027, nome: 08-estrutura-paisagismo-orcamento-e-discursiva}
-          - {SLUG: seec-df-tecnico-desenho-2027, nome: resumo}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, nome: 01-a-prova-e-a-lingua-portuguesa}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, nome: 02-matematica-logica-e-atualidades}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, nome: 03-legislacao-do-df-maria-da-penha-e-socorros}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, nome: 04-tecnologia-solo-culturas-e-hortas}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, nome: 05-irrigacao-maquinas-criacoes-e-projetos}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, nome: 06-saude-animal-e-programas-sanitarios}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, nome: 07-suasa-inspecao-e-agroindustria}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, nome: 08-sanidade-vegetal-agrotoxicos-e-discursiva}
+          - {SLUG: seec-df-tecnico-agropecuaria-2027, nome: resumo}
     env:
       N: ${{ matrix.nome }}
       SLUG: ${{ matrix.SLUG }}
