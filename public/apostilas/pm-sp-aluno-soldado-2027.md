@@ -1,30 +1,31 @@
 # Apostila Soldado PM-SP 2027 (VUNESP) — PDF + Audiobook
 
-> Soldado PM-SP 2027 (Aluno-Soldado) + audiobook é um material digital de R$ 29,90, em pagamento único, que reúne 874 páginas e 1.530 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Aluno-Soldado PM (ensino médio), Polícia Militar do Estado de São Paulo. Referências para a seleção dos assuntos e o treino de questões: Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26 e a banca Fundação VUNESP.
+> Soldado PM-SP 2027 (Aluno-Soldado) + audiobook é um material digital de R$ 29,90, em pagamento único, que reúne 518 páginas e 1.657 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Aluno-Soldado PM (ensino médio), Polícia Militar do Estado de São Paulo. Referências para a seleção dos assuntos e o treino de questões: Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26 e a banca Fundação VUNESP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pm-sp-aluno-soldado-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pm-sp-aluno-soldado-2027.md
 - **Preço:** R$ 29,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 874 páginas e 1.530 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 518 páginas e 1.657 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Aluno-Soldado PM (ensino médio), Polícia Militar do Estado de São Paulo
-- **Concurso / referência:** Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26 · Banca Fundação VUNESP · Pós-edital DP-4/321/26 (publicado em 05/11/2026), edição de 17/11/2026
+- **Concurso / referência:** Polícia Militar do Estado de São Paulo - Aluno-Soldado PM - Edital DP-4/321/26 · Banca Fundação VUNESP · Pós-edital DP-4/321/26 (publicado em 05/11/2026), edição de 29/12/2026
 - **Autoria editorial:** Trilha Aprova
 - **Entrega e garantia:** Acesso digital imediato em todo o Brasil · 7 dias de arrependimento (CDC art. 49)
 
 ## O que está incluído no combo
-1. **Caderno de Simulados** — 1.530 questões comentadas + 2 simulados de 60
+1. **Caderno de Simulados** — 1.657 questões comentadas + 2 simulados de 60
 2. **Apostila Completa** — Português, Matemática, Gerais, Informática, Administração Pública e Redação
 3. **Caderno de Legislação** — CF, Constituição Paulista, LAI e Decreto 68.155/2023
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 874 páginas
-- 1.530 questões comentadas, 5 alternativas como na VUNESP
+- PDF único com 518 páginas em formato de livro, com sumário detalhado
+- 66 ilustrações em preto e branco para memorizar e exemplos resolvidos passo a passo
+- 1.657 questões comentadas, 5 alternativas como na VUNESP
 - 2 simulados de 60 questões na ordem e proporção da prova
 - Redação: os 4 critérios oficiais, as 11 causas de nota zero e redações-modelo
-- Legislação na íntegra: CF, Constituição Paulista, LAI e Decreto 68.155/2023
-- Audiobook em 8 capítulos + resumo narrado
+- Legislação do edital em texto literal, já com a Emenda Constitucional 142/2026: CF, Constituição Paulista, LAI e Decreto 68.155/2023
+- Audiobook em 8 capítulos + resumo narrado, gravados com a edição de 29/12/2026
 
 ## Assuntos para revisar no audiobook (8 capítulos)
 1. **Mapa da prova e leitura de textos**

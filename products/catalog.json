@@ -15290,20 +15290,21 @@
     "category": "Concursos públicos",
     "name": "Soldado PM-SP 2027 (Aluno-Soldado) + audiobook",
     "shortName": "Soldado PM-SP 2027",
-    "edition": "Pós-edital DP-4/321/26 (publicado em 05/11/2026), edição de 17/11/2026",
+    "edition": "Pós-edital DP-4/321/26 (publicado em 05/11/2026), edição de 29/12/2026",
     "author": "Trilha Aprova",
     "audience": "Aluno-Soldado PM (ensino médio), Polícia Militar do Estado de São Paulo",
     "currency": "brl",
     "priceCents": 2990,
     "stripePriceEnv": "STRIPE_PRICE_PM_SP_SOLDADO_2027",
-    "description": "Apostila digital para Aluno-Soldado da Polícia Militar do Estado de São Paulo, edital DP-4/321/26, banca Fundação VUNESP. PDF único de 874 páginas com 1.530 questões comentadas de 5 alternativas, no padrão VUNESP: Língua Portuguesa, Matemática, Conhecimentos Gerais (História, Geografia e Atualidades), Noções de Informática e Noções de Administração Pública, item a item do Anexo B. Capítulo completo de redação com os critérios oficiais, dois simulados de 60 questões na ordem da prova, legislação na íntegra (CF, Constituição Paulista, LAI e Decreto 68.155/2023), oito capítulos de audiobook e resumo narrado.",
+    "description": "Apostila digital para Aluno-Soldado da Polícia Militar do Estado de São Paulo, edital DP-4/321/26, banca Fundação VUNESP. PDF único de 518 páginas em formato de livro (17,8 × 25,4 cm), com 1.657 questões comentadas de 5 alternativas, no padrão VUNESP, 66 ilustrações para memorizar e exemplos resolvidos passo a passo: Língua Portuguesa, Matemática, Conhecimentos Gerais (História, Geografia e Atualidades), Noções de Informática e Noções de Administração Pública, item a item do Anexo B. Capítulo completo de redação com os critérios oficiais, dois simulados de 60 questões na ordem da prova, legislação do edital em texto literal, com a Emenda Constitucional 142/2026 (CF, Constituição Paulista, LAI e Decreto 68.155/2023), oito capítulos de audiobook e resumo narrado.",
     "proofPoints": [
-      "PDF único com 874 páginas",
-      "1.530 questões comentadas, 5 alternativas como na VUNESP",
+      "PDF único com 518 páginas em formato de livro, com sumário detalhado",
+      "66 ilustrações em preto e branco para memorizar e exemplos resolvidos passo a passo",
+      "1.657 questões comentadas, 5 alternativas como na VUNESP",
       "2 simulados de 60 questões na ordem e proporção da prova",
       "Redação: os 4 critérios oficiais, as 11 causas de nota zero e redações-modelo",
-      "Legislação na íntegra: CF, Constituição Paulista, LAI e Decreto 68.155/2023",
-      "Audiobook em 8 capítulos + resumo narrado"
+      "Legislação do edital em texto literal, já com a Emenda Constitucional 142/2026: CF, Constituição Paulista, LAI e Decreto 68.155/2023",
+      "Audiobook em 8 capítulos + resumo narrado, gravados com a edição de 29/12/2026"
     ],
     "assets": {
       "coverKey": "pm-sp-aluno-soldado-2027/images/capa.png",
@@ -15373,7 +15374,7 @@
       "sourceUrl": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-4-321-26-concurso-para-aluno-soldado-pm/"
     },
     "seoTitle": "Apostila Soldado PM-SP 2027 VUNESP | Trilha Aprova",
-    "seoDescription": "Apostila Soldado PM-SP 2027 (VUNESP, edital DP-4/321/26): 874 páginas, 1.530 questões comentadas, 2 simulados, redação, legislação e audiobook.",
+    "seoDescription": "Apostila Soldado PM-SP 2027 (VUNESP, edital DP-4/321/26): 518 páginas ilustradas, 1.657 questões comentadas, 2 simulados, redação e audiobook.",
     "storefront": {
       "badge": "PM-SP 2027 • ALUNO-SOLDADO • VUNESP",
       "cover3d": "/assets/capa-pm-sp-aluno-soldado-2027-completa-3d.webp",
@@ -15387,7 +15388,7 @@
         },
         {
           "titulo": "Caderno de Simulados",
-          "detalhe": "1.530 questões comentadas + 2 simulados de 60"
+          "detalhe": "1.657 questões comentadas + 2 simulados de 60"
         },
         {
           "titulo": "Caderno de Legislação",
@@ -15396,9 +15397,10 @@
       ],
       "bullets": [
         "Todo o Anexo B do edital DP-4/321/26, item a item, no padrão da VUNESP",
-        "1.530 questões comentadas com 5 alternativas + 2 simulados de 60 na ordem da prova",
+        "1.657 questões comentadas com 5 alternativas + 2 simulados de 60 na ordem da prova",
+        "66 ilustrações para memorizar, exemplos resolvidos e legislação com a EC 142/2026",
         "Redação explicada pelos critérios oficiais do edital, com redações-modelo e 12 temas",
-        "Audiobook em 8 capítulos + resumo narrado"
+        "Audiobook em 8 capítulos + resumo narrado, gravados com a edição de 29/12/2026"
       ],
       "subheadline": "Aluno-Soldado PM (ensino médio) · Polícia Militar do Estado de São Paulo · Banca Fundação VUNESP · Prova prevista para 28/02/2027",
       "comboCovers": [
@@ -15414,8 +15416,8 @@
         "inscricoes": "09/11/2026 a 07/01/2027",
         "requisito": "Ensino médio completo",
         "url": "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-4-321-26-concurso-para-aluno-soldado-pm/",
-        "paginas": 874,
-        "questoes": 1530
+        "paginas": 518,
+        "questoes": 1657
       },
       "area": "seguranca"
     },
