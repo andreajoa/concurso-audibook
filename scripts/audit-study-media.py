@@ -487,7 +487,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['ibge', 'recenseador', 'cesgranrio', 'gabarito', 'simulado'],
     },
     'pm-sp-aluno-soldado-2027': {
-        'pages': 874,
+        'pages': 518,
         'topics': ['soldado', 'vunesp', 'gabarito', 'simulado'],
     },
     'portugues-completo-concursos': {
