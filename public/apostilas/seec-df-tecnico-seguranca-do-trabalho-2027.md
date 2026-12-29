@@ -89,7 +89,7 @@ Sim. O edital pede graduação em qualquer área e mais o curso técnico em Segu
 ### Quando é a prova da SEEC-DF para Técnico em Segurança do Trabalho?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seec-df-tecnico-seguranca-do-trabalho-2027#prova-data)
 
-Está prevista para 25/04/2027, domingo à tarde, com 4h30 para as provas objetiva e discursiva. As inscrições vão de 14/01 a 05/02/2027, no site do Instituto Consulpam, com taxa de R$ 100,00 e pagamento até 08/02/2027.
+Está prevista para 25/04/2027, domingo de manhã, com 4h30 para as provas objetiva e discursiva. As inscrições vão de 14/01 a 05/02/2027, no site do Instituto Consulpam, com taxa de R$ 100,00 e pagamento até 08/02/2027.
 
 ### Onde é a prova do concurso da SEEC-DF?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seec-df-tecnico-seguranca-do-trabalho-2027#cidade)

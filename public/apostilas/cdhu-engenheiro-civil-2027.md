@@ -1,11 +1,11 @@
 # Apostila CDHU — Engenheiro I (Engenharia Civil) (VUNESP) — PDF + Audiobook
 
-> Apostila CDHU 2027 Engenheiro Civil (Vunesp) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.716 páginas e 1.653 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Engenheiros civis com registro no CREA que disputam as 25 vagas de Engenheiro I da CDHU em São Paulo. Referências para a seleção dos assuntos e o treino de questões: CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Engenheiro I, Engenharia Civil e a banca Vunesp (Fundação Vunesp).
+> Apostila CDHU 2027 Engenheiro Civil (Vunesp) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.717 páginas e 1.653 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Engenheiros civis com registro no CREA que disputam as 25 vagas de Engenheiro I da CDHU em São Paulo. Referências para a seleção dos assuntos e o treino de questões: CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Engenheiro I, Engenharia Civil e a banca Vunesp (Fundação Vunesp).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cdhu-engenheiro-civil-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cdhu-engenheiro-civil-2027.md
 - **Preço:** R$ 40,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.716 páginas e 1.653 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 1.717 páginas e 1.653 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Engenheiros civis com registro no CREA que disputam as 25 vagas de Engenheiro I da CDHU em São Paulo
 - **Concurso / referência:** CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Engenheiro I, Engenharia Civil · Banca Vunesp (Fundação Vunesp) · Pós-edital · edição de 28/12/2026 · edital nº 01/2026 com a rerratificação de 21/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 70 + 1.513 questões comentadas
-2. **Apostila Completa** — 1.716 páginas: todo o programa e cálculos resolvidos
+2. **Apostila Completa** — 1.717 páginas: todo o programa e cálculos resolvidos
 3. **Habitação, CDHU e Lei Seca** — Leis paulistas, Estatuto da Cidade, 14.133 e Estatais
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.716 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)
+- PDF único com 1.717 páginas, feito pelo edital nº 01/2026 da CDHU (Vunesp)
 - 1.653 questões comentadas com cinco alternativas, no formato da prova
 - 2 simulados de 70 questões na divisão do edital: 40 básicas e 30 de engenharia
 - Módulo de cálculos resolvidos: vigas, muros, BDI, quantitativos, Manning e bombas
@@ -69,7 +69,7 @@ O material é voltado a Engenheiros civis com registro no CREA que disputam as 2
 ### Quanto custa a apostila da CDHU para Engenheiro Civil?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cdhu-engenheiro-civil-2027#preco)
 
-R$ 40,90 em pagamento único, com PDF de 1.716 páginas, 1.653 questões comentadas, 2 simulados de 70 questões, módulo de cálculos resolvidos, lei seca e audiobook incluso em 8 capítulos.
+R$ 40,90 em pagamento único, com PDF de 1.717 páginas, 1.653 questões comentadas, 2 simulados de 70 questões, módulo de cálculos resolvidos, lei seca e audiobook incluso em 8 capítulos.
 
 ### Qual é o salário de Engenheiro Civil da CDHU?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cdhu-engenheiro-civil-2027#salario)
