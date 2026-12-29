@@ -7634,23 +7634,24 @@
     "category": "Concursos públicos",
     "name": "Apostila PC-PE Agente de Polícia 2026 (Cebraspe) + audiobook",
     "shortName": "PC-PE Agente de Polícia 2026",
-    "edition": "Pós-edital · edição de 26/11/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3",
+    "edition": "Pós-edital · edição de 29/12/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3",
     "author": "Trilha Aprova",
     "audience": "Candidatos a Agente de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área",
     "currency": "brl",
     "priceCents": 3490,
     "stripePriceEnv": "STRIPE_PRICE_PC_PE_AGENTE_DE_POLICIA_2026",
-    "description": "Apostila digital para Agente de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático. PDF único de 1.660 páginas com 1.834 questões comentadas de cinco alternativas (a prova da PC-PE é de múltipla escolha A a E) e 2 simulados de 60 questões no formato exato da prova: 20 de Noções de Direito e 40 de Conhecimentos Específicos. Noções de Direito completas: Legislação Estadual de Pernambuco (Constituição Estadual, arts. 101 a 105-B; Estatuto do Policial Civil, Lei 6.425/1972; Estatuto do Servidor, Lei 6.123/1968; LC 137/2008 e LC 317/2015), Direito Constitucional, Direito Administrativo, Direito Penal (princípios, aplicação da lei penal, crimes contra a pessoa, o patrimônio, a dignidade sexual e a Administração), legislação penal especial (hediondos, racismo, abuso de autoridade, tortura, ECA, organizações criminosas, crimes de trânsito, Maria da Penha, Lei de Drogas, Lei Henry Borel, crimes ambientais, Estatuto do Desarmamento e Estatuto da Juventude) e Direito Processual Penal (inquérito, provas e cadeia de custódia, prisões, cautelares, fiança, prisão temporária, Juizados e Lei 12.830). Conhecimentos Específicos: Língua Portuguesa com redação oficial, Informática (Windows, Microsoft 365, redes, deep web e dark web, segurança e nuvem), Raciocínio Lógico, Contabilidade Geral e Estatística. Inclui módulo da redação de 30 linhas sobre segurança pública (fórmula de nota do Cebraspe e redações-modelo), lei seca de toda a legislação do edital e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Agente de Polícia da Polícia Civil de Pernambuco (PC-PE), feita pelo Edital nº 1 – PCPE/2026 do Cebraspe, item por item do conteúdo programático. PDF único de 934 páginas em formato de livro (17,8 × 25,4 cm), com 2.006 questões comentadas de cinco alternativas (a prova da PC-PE é de múltipla escolha A a E), 81 ilustrações em preto e branco para memorizar, exemplos resolvidos e 2 simulados de 60 questões no formato exato da prova: 20 de Noções de Direito e 40 de Conhecimentos Específicos. Noções de Direito completas: Legislação Estadual de Pernambuco (Constituição Estadual, arts. 101 a 105-B; Estatuto do Policial Civil, Lei 6.425/1972; Estatuto do Servidor, Lei 6.123/1968; LC 137/2008 e LC 317/2015), Direito Constitucional, Direito Administrativo, Direito Penal (princípios, aplicação da lei penal, crimes contra a pessoa, o patrimônio, a dignidade sexual e a Administração), legislação penal especial (hediondos, racismo, abuso de autoridade, tortura, ECA, organizações criminosas, crimes de trânsito, Maria da Penha, Lei de Drogas, Lei Henry Borel, crimes ambientais, Estatuto do Desarmamento e Estatuto da Juventude) e Direito Processual Penal (inquérito, provas e cadeia de custódia, prisões, cautelares, fiança, prisão temporária, Juizados e Lei 12.830). Conhecimentos Específicos: Língua Portuguesa com redação oficial, Informática (Windows, Microsoft 365, redes, deep web e dark web, segurança e nuvem), Raciocínio Lógico, Contabilidade Geral e Estatística. Inclui módulo da redação de 30 linhas sobre segurança pública (fórmula de nota do Cebraspe e redações-modelo), lei seca de toda a legislação do edital e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF único com 1.660 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe)",
-      "1.834 questões comentadas com cinco alternativas, no formato da prova da PC-PE",
+      "PDF único com 934 páginas em formato de livro, com sumário detalhado, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe)",
+      "81 ilustrações em preto e branco para memorizar e exemplos resolvidos passo a passo",
+      "2.006 questões comentadas com cinco alternativas, no formato da prova da PC-PE",
       "2 simulados de 60 questões no formato exato da prova (20 de Direito + 40 Específicos)",
       "Legislação de Pernambuco completa: CE-PE, Leis 6.425 e 6.123, LCs 137 e 317",
       "Contabilidade Geral e Estatística do zero, com exercícios resolvidos",
       "Penal, Processo Penal e 13 leis especiais com as penas atualizadas",
       "Redação de segurança pública: como o Cebraspe calcula a nota e 3 redações-modelo",
       "Lei seca de toda a legislação de Noções de Direito do edital",
-      "Audiobook em 8 capítulos + resumo narrado",
+      "Audiobook em 8 capítulos + resumo narrado, gravados na edição de novembro de 2026",
       "Pagamento único — sem assinatura"
     ],
     "assets": {
@@ -7727,7 +7728,7 @@
       },
       {
         "q": "Quando é a prova da PC-PE e qual é a banca?",
-        "a": "A banca é o Cebraspe. As inscrições vão de 15/10/2026 a 16/12/2026, até as 18h, pelo site cebraspe.org.br/concursos/pc_pe_26, com taxa de R$ 250,00 paga até 18/12/2026. As provas objetivas e a discursiva de Agente de Polícia estão marcadas para 7/3/2027, à tarde, em Arcoverde, Caruaru, Petrolina e Recife."
+        "a": "A banca é o Cebraspe. As inscrições foram de 15/10/2026 a 16/12/2026, pelo site cebraspe.org.br/concursos/pc_pe_26, com taxa de R$ 250,00. As provas objetivas e a discursiva de Agente de Polícia estão marcadas para 7/3/2027, à tarde, em Arcoverde, Caruaru, Petrolina e Recife."
       },
       {
         "q": "Quais são os requisitos para ser Agente de Polícia em Pernambuco?",
@@ -7747,21 +7748,21 @@
       }
     ],
     "seoTitle": "Apostila PC-PE Agente de Polícia 2026 Cebraspe | Trilha",
-    "seoDescription": "Apostila PC-PE Agente de Polícia (Cebraspe): 1.660 págs, 1.834 questões A–E, legislação de PE, Penal, Contabilidade, lei seca, simulados e audiobook.",
+    "seoDescription": "Apostila PC-PE Agente de Polícia (Cebraspe): 934 págs ilustradas, 2.006 questões A–E, legislação de PE, Penal, Contabilidade, lei seca, simulados e audiobook.",
     "storefront": {
       "badge": "PC-PE 2026 • AGENTE DE POLÍCIA • CEBRASPE",
       "cover3d": "/assets/capa-pc-pe-agente-de-policia-2026-completa-3d.webp",
       "cta": "Comprar apostila com audiobook",
-      "headline": "PC-PE Agente de Polícia: 1.200 vagas. Todo o edital, legislação de Pernambuco, Penal, Contabilidade, 1.834 questões e audiobook",
+      "headline": "PC-PE Agente de Polícia: 1.200 vagas. Todo o edital, legislação de Pernambuco, Penal, Contabilidade, 2.006 questões e audiobook",
       "shortTag": "PC-PE · Agente de Polícia",
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "1.660 páginas: Noções de Direito + Específicos"
+          "detalhe": "934 páginas ilustradas: Noções de Direito + Específicos"
         },
         {
           "titulo": "Caderno de Simulados",
-          "detalhe": "2 simulados de 60 + 1.714 questões comentadas"
+          "detalhe": "2 simulados de 60 + 1.886 questões comentadas"
         },
         {
           "titulo": "Lei Seca Completa",
@@ -7782,8 +7783,8 @@
         "inscricoes": "15/10/2026 a 16/12/2026",
         "requisito": "Nível superior + CNH B",
         "url": "https://www.cebraspe.org.br/concursos/pc_pe_26",
-        "paginas": 1660,
-        "questoes": 1834
+        "paginas": 934,
+        "questoes": 2006
       },
       "area": "seguranca",
       "destaque": true,
@@ -7791,7 +7792,7 @@
         "tag": "POLÍCIA CIVIL DE PERNAMBUCO • EDITAL Nº 1/2026 • CEBRASPE",
         "titulo": "Agente de Polícia",
         "tituloEm": "— PC-PE 2026",
-        "resumo": "Apostila completa para Agente de Polícia da Polícia Civil de Pernambuco: 1.660 páginas, 1.834 questões comentadas de cinco alternativas, dois simulados de 60 questões, lei seca e audiobook em português brasileiro.",
+        "resumo": "Apostila completa para Agente de Polícia da Polícia Civil de Pernambuco: 934 páginas em formato de livro, 81 ilustrações para memorizar, 2.006 questões comentadas de cinco alternativas, dois simulados de 60 questões, lei seca e audiobook em português brasileiro.",
         "conteudo": "Legislação de PE, Constitucional, Administrativo, Penal, Processo Penal, Português, Informática, Raciocínio Lógico, Contabilidade e Estatística",
         "prova": "60 questões A–E + redação; 07/03/2027 (tarde)",
         "numeros": [
@@ -7804,7 +7805,7 @@
             "questões objetivas (20 + 40)"
           ],
           [
-            "1.834",
+            "2.006",
             "questões comentadas na apostila"
           ],
           [
@@ -7828,7 +7829,7 @@
           ],
           [
             "Treino e áudio",
-            "1.834 questões comentadas, dois simulados de 60 e audiobook em oito capítulos."
+            "2.006 questões comentadas, dois simulados de 60 e audiobook em oito capítulos."
           ]
         ],
         "trilha": [
