@@ -30232,6 +30232,243 @@
     },
     "guia": "concurso-pge-ba-2027"
   },
+  "seec-df-tecnico-edificacao-2027": {
+    "slug": "seec-df-tecnico-edificacao-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Técnico de Planejamento Urbano e Infraestrutura, Técnico em Edificação",
+    "examBoard": "Consulpam (Instituto Consulpam)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEC-DF 2027 Técnico em Edificação (Consulpam) em PDF + audiobook",
+    "shortName": "SEEC-DF — Técnico em Edificação",
+    "edition": "Pós-edital · edição de 29/12/2026 · edital nº 001/2026, publicado no DODF nº 235, de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos em edificações ou em construção civil com graduação em qualquer área que disputam as 17 vagas da SEEC-DF, em Brasília",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_TECNICO_EDIFICACAO_2027",
+    "description": "Apostila digital para Técnico em Edificação da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 2.043 páginas com 2.327 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem normas regulamentadoras, incêndio e SPDA, desenho técnico, geometria descritiva, desenho arquitetônico, acessibilidade, BIM, PDOT, Código de Obras, canteiro, fundações, sondagem, alvenaria, cobertura, sistemas inovadores, acabamentos, materiais de construção, mecânica dos solos, instalações hidrossanitárias e elétricas, orçamento, projeto básico, licitação, topografia e estabilidade. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.043 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "2.327 questões comentadas com quatro alternativas, no formato da prova",
+      "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de edificação",
+      "Módulo da prova discursiva, com método, temas e texto-modelo",
+      "Desenho técnico pelas normas que valem hoje, com a tabela da norma antiga para a atual",
+      "PDOT novo, a LC nº 1.065/2026, e o Código de Obras do Distrito Federal",
+      "Materiais, solos, instalações, topografia e estabilidade com contas resolvidas",
+      "Dimensionamento de lajes e vigas passo a passo",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seec-df-tecnico-edificacao-2027/images/capa.png",
+      "pdfKey": "seec-df-tecnico-edificacao-2027/docs/apostila-seec-df-tecnico-edificacao-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEC_DF_Tecnico_Edificacao.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEC-DF Técnico em Edificação (revisão da véspera)",
+        "key": "seec-df-tecnico-edificacao-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEC_DF_Tecnico_Edificacao.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seec-df-tecnico-edificacao-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática, lógica, atualidades e Distrito Federal",
+          "key": "seec-df-tecnico-edificacao-2027/audio/pt-br-v1/02-matematica-logica-e-atualidades.mp3",
+          "downloadName": "02-matematica-logica-e-atualidades.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Legislação do DF, Maria da Penha e primeiros socorros",
+          "key": "seec-df-tecnico-edificacao-2027/audio/pt-br-v1/03-legislacao-do-df-maria-da-penha-e-socorros.mp3",
+          "downloadName": "03-legislacao-do-df-maria-da-penha-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Tecnologia, projeto básico e licitação",
+          "key": "seec-df-tecnico-edificacao-2027/audio/pt-br-v1/04-tecnologia-licitacao-e-projeto-basico.mp3",
+          "downloadName": "04-tecnologia-licitacao-e-projeto-basico.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "NRs, incêndio, desenho, BIM, PDOT e Código de Obras",
+          "key": "seec-df-tecnico-edificacao-2027/audio/pt-br-v1/05-normas-desenho-bim-e-urbanismo.mp3",
+          "downloadName": "05-normas-desenho-bim-e-urbanismo.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Execução de obras e materiais de construção",
+          "key": "seec-df-tecnico-edificacao-2027/audio/pt-br-v1/06-execucao-de-obras-e-materiais.mp3",
+          "downloadName": "06-execucao-de-obras-e-materiais.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Solos, instalações e orçamento",
+          "key": "seec-df-tecnico-edificacao-2027/audio/pt-br-v1/07-solos-instalacoes-e-orcamento.mp3",
+          "downloadName": "07-solos-instalacoes-e-orcamento.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Topografia, estabilidade e discursiva",
+          "key": "seec-df-tecnico-edificacao-2027/audio/pt-br-v1/08-topografia-estabilidade-e-discursiva.mp3",
+          "downloadName": "08-topografia-estabilidade-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEEC-DF para Técnico em Edificação?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 2.043 páginas, 2.327 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um técnico em edificação na SEEC-DF?",
+        "a": "R$ 7.122,26 por mês, com jornada de 40 horas semanais. O cargo é de Analista-Técnico de Planejamento Urbano e Infraestrutura."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para técnico em edificação no concurso da SEEC-DF em Brasília?",
+        "a": "São 17 vagas imediatas: 8 de ampla concorrência, 4 para pessoas com deficiência, 3 para pessoas negras e 2 para hipossuficientes. Há mais 40 de cadastro de reserva."
+      },
+      {
+        "id": "requisitos",
+        "q": "Precisa de faculdade para técnico em edificação na SEEC-DF?",
+        "a": "Sim. O edital pede graduação em qualquer área e mais o curso técnico em Edificações ou em Construção Civil, com registro no conselho. Só o curso técnico não basta."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEEC-DF para Técnico em Edificação?",
+        "a": "Está prevista para 25/04/2027, domingo à tarde, com 4h30 para as provas objetiva e discursiva. As inscrições vão de 14/01 a 05/02/2027, no site do Instituto Consulpam, com taxa de R$ 100,00 e pagamento até 08/02/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova do concurso da SEEC-DF?",
+        "a": "Em Brasília. O edital prevê as provas objetiva e discursiva só no Distrito Federal. Quem vem de Goiânia, de Minas Gerais ou de outro Estado precisa programar a viagem. O local exato sai em 22/04/2027."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "O aprovado trabalha só na Secretaria de Economia do Distrito Federal?",
+        "a": "Não necessariamente. Os aprovados podem ser lotados em qualquer órgão da administração direta, autarquia ou fundação pública do Distrito Federal."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Consulpam para Técnico em Edificação?",
+        "a": "São 80 questões de quatro alternativas: 30 de conhecimentos gerais e 50 específicas. As gerais são 10 de Português, 6 de Legislação e Ética, 3 de Atualidades, 3 de Matemática e Raciocínio Lógico, 3 de Tecnologia, 3 de Lei Maria da Penha e 2 de Primeiros Socorros."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima na SEEC-DF?",
+        "a": "São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. Errar não desconta ponto."
+      },
+      {
+        "id": "discursiva",
+        "q": "Tem prova discursiva para Técnico em Edificação da SEEC-DF?",
+        "a": "Sim, no mesmo dia da objetiva: uma questão de 20 a 30 linhas sobre os conhecimentos específicos, valendo 40 pontos. Na ampla concorrência, são corrigidos os textos dos 113 mais bem classificados na objetiva, com os empates."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para Analista-Técnico na SEEC-DF?",
+        "a": "Não. A prova de títulos é só para Analista-Especialista. No cargo de Técnico em Edificação, contam a objetiva e a discursiva."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Técnico em Edificação da SEEC-DF?",
+        "a": "Normas regulamentadoras, incêndio e SPDA, desenho técnico e arquitetônico, acessibilidade, BIM, Plano Diretor e Código de Obras, canteiro, fundações, alvenaria, cobertura, sistemas inovadores, acabamentos, materiais de construção, mecânica dos solos, instalações hidrossanitárias e elétricas, orçamento, projeto básico, licitação, topografia e estabilidade."
+      },
+      {
+        "id": "pdot",
+        "q": "Qual Plano Diretor do Distrito Federal estudar para a prova?",
+        "a": "O novo PDOT, aprovado pela Lei Complementar nº 1.065/2026. A apostila explica o plano novo e também o Código de Obras, a Lei nº 6.138/2018."
+      },
+      {
+        "id": "calculos",
+        "q": "Cai cálculo de viga e laje para Técnico em Edificação?",
+        "a": "Sim. O edital cobra reações de apoio, esforços seccionais, lajes e vigas à flexão e vigas ao cisalhamento. A apostila traz contas resolvidas passo a passo, com hidráulica, solos, orçamento e topografia."
+      },
+      {
+        "id": "leis-df",
+        "q": "Quais leis do Distrito Federal estudar?",
+        "a": "A Lei Orgânica do DF, a Lei Complementar nº 840/2011, o Decreto nº 37.297/2016, do Código de Ética, o Decreto nº 42.590/2021, da política para as mulheres, e o Código de Obras. Todas estão no caderno de lei seca."
+      },
+      {
+        "id": "cotas",
+        "q": "O concurso da SEEC-DF tem cota para hipossuficiente?",
+        "a": "Sim. O edital reserva 20% para pessoas com deficiência, 20% para pessoas negras e 10% para hipossuficientes."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEEC-DF?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEEC-DF 2027 Técnico em Edificação PDF",
+    "seoDescription": "Apostila SEEC-DF Técnico em Edificação, prova 25/04/2027 em Brasília: 2.327 questões, discursiva e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "SEEC-DF 2027 • TÉCNICO EM EDIFICAÇÃO • CONSULPAM",
+      "cover3d": "/assets/capa-seec-df-tecnico-edificacao-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEC-DF: 17 vagas para técnico em edificação em Brasília, com salário de R$ 7.122,26. 2.327 questões comentadas",
+      "shortTag": "SEEC-DF · Técnico em Edificação",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "2.043 páginas: todo o programa, discursiva e cálculos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 + 2.167 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca e Código de Obras",
+          "detalhe": "Código de Obras do DF, Lei 14.133, NRs, LC 840 e Lei Orgânica"
+        }
+      ],
+      "subheadline": "Analista-Técnico · Graduação + curso técnico · Banca Consulpam · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-seec-df-tecnico-edificacao-2027-simulados-3d.webp",
+        "/assets/capa-seec-df-tecnico-edificacao-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF)",
+        "cargo": "Analista-Técnico – Técnico em Edificação",
+        "salario": "R$ 7.122,26",
+        "vagas": 17,
+        "taxa": "R$ 100,00",
+        "inscricoes": "14/01/2027 a 05/02/2027",
+        "requisito": "Graduação em qualquer área, curso técnico em Edificações ou Construção Civil e registro",
+        "url": "https://www.consulpam.com.br/",
+        "paginas": 2043,
+        "questoes": 2327
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "Edital nº 001/2026 da SEEC-DF, DODF nº 235, de 21/12/2026 (Instituto Consulpam) — inscrições de 14/01/2027 a 05/02/2027; provas objetiva e discursiva previstas para 25/04/2027, em Brasília",
+      "sourceUrl": "https://www.consulpam.com.br/"
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "As provas da SEEC-DF são aplicadas em Brasília, e os aprovados podem trabalhar em qualquer órgão da administração direta, autarquia ou fundação do Distrito Federal."
+    },
+    "guia": "concurso-seec-df-2027"
+  },
   "seec-df-tecnico-seguranca-do-trabalho-2027": {
     "slug": "seec-df-tecnico-seguranca-do-trabalho-2027",
     "active": true,
