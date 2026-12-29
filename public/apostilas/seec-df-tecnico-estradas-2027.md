@@ -12,9 +12,9 @@
 - **Entrega e garantia:** Acesso digital imediato em todo o Brasil · 7 dias de arrependimento (CDC art. 49)
 
 ## O que está incluído no combo
-1. **Caderno de Simulados** — 2 simulados de 80 + 2.463 questões comentadas
+1. **Caderno de Simulados** — 2 simulados de 80 + 2.463 questões comentadas, no mesmo PDF
 2. **Apostila Completa** — 874 páginas ilustradas: todo o programa, discursiva e contas
-3. **Lei Seca e Custos de Obras** — Decreto 7.983, Lei 14.133, LC 840 e Lei Orgânica
+3. **Lei Seca e Custos de Obras** — Decreto 7.983, Lei 14.133, LC 840 e Lei Orgânica, no mesmo PDF
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
@@ -125,7 +125,7 @@ São 80 questões de quatro alternativas: 30 de conhecimentos gerais e 50 espec�
 ### Qual é a nota mínima na SEEC-DF?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seec-df-tecnico-estradas-2027#nota-minima)
 
-São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. Errar não desconta ponto.
+São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. O edital não prevê desconto por erro na prova objetiva. Na discursiva, cada erro de português tira 0,5 ponto, até 10.
 
 ### Tem prova discursiva para Técnico de Estradas da SEEC-DF?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seec-df-tecnico-estradas-2027#discursiva)
