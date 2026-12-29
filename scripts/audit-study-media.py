@@ -107,7 +107,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['escrivão de polícia', 'pernambuco', 'cebraspe', 'arquivologia', 'gabarito', 'simulado'],
     },
     'pc-pe-agente-de-policia-2026': {
-        'pages': 1660,
+        'pages': 934,
         'topics': ['agente de polícia', 'pernambuco', 'cebraspe', 'gabarito', 'simulado'],
     },
     'cofen-advogado-2027': {

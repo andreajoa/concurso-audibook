@@ -1,33 +1,34 @@
 # Apostila PC-PE Agente de Polícia 2026 (Cebraspe) — PDF + Audiobook
 
-> Apostila PC-PE Agente de Polícia 2026 (Cebraspe) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.660 páginas e 1.834 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Agente de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área. Referências para a seleção dos assuntos e o treino de questões: Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 1: Agente de Polícia e a banca Cebraspe.
+> Apostila PC-PE Agente de Polícia 2026 (Cebraspe) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 934 páginas e 2.006 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Agente de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área. Referências para a seleção dos assuntos e o treino de questões: Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 1: Agente de Polícia e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pc-pe-agente-de-policia-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pc-pe-agente-de-policia-2026.md
 - **Preço:** R$ 34,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 1.660 páginas e 1.834 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 934 páginas e 2.006 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos a Agente de Polícia da Polícia Civil de Pernambuco, nível superior em qualquer área
-- **Concurso / referência:** Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 1: Agente de Polícia · Banca Cebraspe · Pós-edital · edição de 26/11/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3
+- **Concurso / referência:** Polícia Civil de Pernambuco (PCPE) — Concurso Público 2026, Edital nº 1 – PCPE, de 2 de outubro de 2026 (Cebraspe), Cargo 1: Agente de Polícia · Banca Cebraspe · Pós-edital · edição de 29/12/2026 · Edital nº 1 – PCPE/2026 (Cebraspe), com as retificações dos Editais nº 2 e nº 3
 - **Autoria editorial:** Trilha Aprova
 - **Entrega e garantia:** Acesso digital imediato em todo o Brasil · 7 dias de arrependimento (CDC art. 49)
 
 ## O que está incluído no combo
-1. **Caderno de Simulados** — 2 simulados de 60 + 1.714 questões comentadas
-2. **Apostila Completa** — 1.660 páginas: Noções de Direito + Específicos
+1. **Caderno de Simulados** — 2 simulados de 60 + 1.886 questões comentadas
+2. **Apostila Completa** — 934 páginas ilustradas: Noções de Direito + Específicos
 3. **Lei Seca Completa** — Toda a legislação do edital em texto oficial
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF único com 1.660 páginas, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe)
-- 1.834 questões comentadas com cinco alternativas, no formato da prova da PC-PE
+- PDF único com 934 páginas em formato de livro, com sumário detalhado, feito pelo Edital nº 1 – PCPE/2026 (Cebraspe)
+- 81 ilustrações em preto e branco para memorizar e exemplos resolvidos passo a passo
+- 2.006 questões comentadas com cinco alternativas, no formato da prova da PC-PE
 - 2 simulados de 60 questões no formato exato da prova (20 de Direito + 40 Específicos)
 - Legislação de Pernambuco completa: CE-PE, Leis 6.425 e 6.123, LCs 137 e 317
 - Contabilidade Geral e Estatística do zero, com exercícios resolvidos
 - Penal, Processo Penal e 13 leis especiais com as penas atualizadas
 - Redação de segurança pública: como o Cebraspe calcula a nota e 3 redações-modelo
 - Lei seca de toda a legislação de Noções de Direito do edital
-- Audiobook em 8 capítulos + resumo narrado
+- Audiobook em 8 capítulos + resumo narrado, gravados na edição de novembro de 2026
 - Pagamento único — sem assinatura
 
 ## Assuntos para revisar no audiobook (8 capítulos)
@@ -65,7 +66,7 @@ O material é voltado a Candidatos a Agente de Polícia da Polícia Civil de Per
 O Edital nº 1 – PCPE/2026 oferece 1.200 vagas de Agente de Polícia (780 de ampla concorrência, 60 para pessoas com deficiência, 300 para pessoas pretas e pardas, 36 para indígenas e 24 para quilombolas), dentro de um total de 1.315 vagas. A remuneração inicial é de R$ 5.667,92 (Lei Complementar nº 551/2024).
 
 ### Quando é a prova da PC-PE e qual é a banca?
-A banca é o Cebraspe. As inscrições vão de 15/10/2026 a 16/12/2026, até as 18h, pelo site cebraspe.org.br/concursos/pc_pe_26, com taxa de R$ 250,00 paga até 18/12/2026. As provas objetivas e a discursiva de Agente de Polícia estão marcadas para 7/3/2027, à tarde, em Arcoverde, Caruaru, Petrolina e Recife.
+A banca é o Cebraspe. As inscrições foram de 15/10/2026 a 16/12/2026, pelo site cebraspe.org.br/concursos/pc_pe_26, com taxa de R$ 250,00. As provas objetivas e a discursiva de Agente de Polícia estão marcadas para 7/3/2027, à tarde, em Arcoverde, Caruaru, Petrolina e Recife.
 
 ### Quais são os requisitos para ser Agente de Polícia em Pernambuco?
 Diploma de nível superior em qualquer área, reconhecido pelo MEC, e Carteira Nacional de Habilitação categoria B ou superior, além de 18 anos completos na posse, quitação eleitoral e militar e aptidão física e mental.
