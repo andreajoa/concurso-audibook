@@ -30230,6 +30230,238 @@
     },
     "guia": "concurso-pge-ba-2027"
   },
+  "seec-df-arquitetura-2027": {
+    "slug": "seec-df-arquitetura-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Especialista de Planejamento Urbano e Infraestrutura, Arquitetura",
+    "examBoard": "Consulpam (Instituto Consulpam)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEC-DF 2027 Arquitetura (Consulpam) em PDF + audiobook",
+    "shortName": "SEEC-DF — Arquitetura",
+    "edition": "Pós-edital · edição de 28/12/2026 · edital nº 001/2026, publicado no DODF nº 235, de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Arquitetos e urbanistas com registro no CAU que disputam as 34 vagas da SEEC-DF, em Brasília",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_ARQUITETURA_2027",
+    "description": "Apostila digital para Arquitetura da SEEC-DF, cargo de Analista-Especialista de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF único de 2.194 páginas com 2.181 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, tem história da arquitetura, patrimônio e o conjunto tombado de Brasília, desenho técnico, AutoCAD, Revit, SketchUp e BIM, Estatuto da Cidade, projeto urbano, mobilidade, licenciamento ambiental, paisagismo, conforto, acessibilidade, eficiência energética, Código de Obras e Edificações do DF, instalações, estruturas, orçamento e a legislação do CAU. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca conferida no texto oficial e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF único com 2.194 páginas, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "2.181 questões comentadas com quatro alternativas, no formato da prova",
+      "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de arquitetura",
+      "Módulo da prova discursiva, com método, temas e texto-modelo",
+      "Código de Obras e Edificações do DF: Lei nº 6.138/2018 e Decreto nº 43.056/2022",
+      "Patrimônio e conjunto tombado de Brasília",
+      "PBE Edifica, NBR 9050, NBR 15575, carta solar e brises, com contas resolvidas",
+      "Lei nº 12.378/2010 e Resoluções CAU/BR nº 21, 52 e 91",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seec-df-arquitetura-2027/images/capa.png",
+      "pdfKey": "seec-df-arquitetura-2027/docs/apostila-seec-df-arquitetura-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEC_DF_Arquitetura.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEC-DF Arquitetura (revisão da véspera)",
+        "key": "seec-df-arquitetura-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEC_DF_Arquitetura.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seec-df-arquitetura-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática, lógica, atualidades e Distrito Federal",
+          "key": "seec-df-arquitetura-2027/audio/pt-br-v1/02-matematica-logica-e-atualidades.mp3",
+          "downloadName": "02-matematica-logica-e-atualidades.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Legislação do DF, Maria da Penha e primeiros socorros",
+          "key": "seec-df-arquitetura-2027/audio/pt-br-v1/03-legislacao-do-df-maria-da-penha-e-socorros.mp3",
+          "downloadName": "03-legislacao-do-df-maria-da-penha-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Tecnologia, licitações e orçamento público",
+          "key": "seec-df-arquitetura-2027/audio/pt-br-v1/04-tecnologia-e-licitacoes.mp3",
+          "downloadName": "04-tecnologia-e-licitacoes.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Projeto, história, patrimônio, desenho, BIM e CAU",
+          "key": "seec-df-arquitetura-2027/audio/pt-br-v1/05-projeto-historia-patrimonio-e-desenho.mp3",
+          "downloadName": "05-projeto-historia-patrimonio-e-desenho.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Planejamento urbano, mobilidade, redes e meio ambiente",
+          "key": "seec-df-arquitetura-2027/audio/pt-br-v1/06-planejamento-urbano-mobilidade-e-ambiente.mp3",
+          "downloadName": "06-planejamento-urbano-mobilidade-e-ambiente.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Conforto, energia, Código de Obras do DF e instalações",
+          "key": "seec-df-arquitetura-2027/audio/pt-br-v1/07-conforto-energia-codigo-de-obras-e-instalacoes.mp3",
+          "downloadName": "07-conforto-energia-codigo-de-obras-e-instalacoes.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Estruturas, orçamento, obras, NRs e prova discursiva",
+          "key": "seec-df-arquitetura-2027/audio/pt-br-v1/08-estruturas-obras-seguranca-e-discursiva.mp3",
+          "downloadName": "08-estruturas-obras-seguranca-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEEC-DF para Arquitetura?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 2.194 páginas, 2.181 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um arquiteto na SEEC-DF?",
+        "a": "R$ 11.433,75 por mês, com jornada de 40 horas semanais. O cargo é de Analista-Especialista de Planejamento Urbano e Infraestrutura."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para arquiteto no concurso da SEEC-DF em Brasília?",
+        "a": "São 34 vagas imediatas: 17 de ampla concorrência, 7 para pessoas com deficiência, 7 para pessoas negras e 3 para hipossuficientes. Há mais 88 de cadastro de reserva."
+      },
+      {
+        "id": "requisitos",
+        "q": "O que precisa para o cargo de Arquitetura da SEEC-DF?",
+        "a": "Diploma de graduação em Arquitetura e Urbanismo e registro no conselho de classe, que é o CAU."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEEC-DF para Arquitetura?",
+        "a": "Está prevista para 25/04/2027, domingo à tarde, com 4h30 para as provas objetiva e discursiva. As inscrições vão de 14/01 a 05/02/2027, no site do Instituto Consulpam, com taxa de R$ 130,00 e pagamento até 08/02/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova do concurso da SEEC-DF?",
+        "a": "Em Brasília. O edital prevê as provas objetiva e discursiva só no Distrito Federal. Quem vem de Goiânia, de Minas Gerais ou de outro Estado precisa programar a viagem. O local exato sai em 22/04/2027."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "O aprovado trabalha só na Secretaria de Economia do Distrito Federal?",
+        "a": "Não necessariamente. Os aprovados podem ser lotados em qualquer órgão da administração direta, autarquia ou fundação pública do Distrito Federal."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Consulpam para Arquitetura?",
+        "a": "São 80 questões de quatro alternativas: 30 de conhecimentos gerais e 50 específicas. As gerais são 10 de Português, 6 de Legislação e Ética, 3 de Atualidades, 3 de Matemática e Raciocínio Lógico, 3 de Tecnologia, 3 de Lei Maria da Penha e 2 de Primeiros Socorros."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima na SEEC-DF?",
+        "a": "São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. Errar não desconta ponto."
+      },
+      {
+        "id": "discursiva",
+        "q": "Tem prova discursiva para Arquitetura da SEEC-DF?",
+        "a": "Sim, no mesmo dia da objetiva: uma questão de 20 a 30 linhas sobre os conhecimentos específicos, valendo 40 pontos. Na ampla concorrência, são corrigidos os textos dos 243 mais bem classificados na objetiva, com os empates."
+      },
+      {
+        "id": "titulos",
+        "q": "Quanto valem os títulos no concurso da SEEC-DF?",
+        "a": "Até 5 pontos: especialização vale 0,5, mestrado 1, doutorado 1,5 e pós-doutorado 2. A etapa só classifica, não elimina."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Arquitetura da SEEC-DF?",
+        "a": "História da arquitetura, patrimônio, desenho e BIM, planejamento e projeto urbano, meio ambiente, paisagismo, comunicação visual, projeto de arquitetura, conforto, eficiência energética, Código de Obras do DF, instalações, estruturas, fiscalização, orçamento e legislação do CAU."
+      },
+      {
+        "id": "leis-df",
+        "q": "Quais leis do Distrito Federal estudar?",
+        "a": "A Lei Orgânica do DF, a Lei Complementar nº 840/2011, o Decreto nº 37.297/2016, do Código de Ética, e o Decreto nº 42.590/2021, da política para as mulheres. Na parte de Arquitetura, entra o Código de Obras e Edificações, que é a Lei nº 6.138/2018. Todas estão no caderno de lei seca."
+      },
+      {
+        "id": "cotas",
+        "q": "O concurso da SEEC-DF tem cota para hipossuficiente?",
+        "a": "Sim. O edital reserva 20% para pessoas com deficiência, 20% para pessoas negras e 10% para hipossuficientes."
+      },
+      {
+        "id": "desempate",
+        "q": "Qual é o critério de desempate na SEEC-DF?",
+        "a": "Nesta ordem: idade a partir de 60 anos, nota nos específicos, na discursiva, em Legislação e Ética e nos conhecimentos gerais, maior idade e ter sido jurado."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEEC-DF?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEEC-DF 2027 Arquitetura (Consulpam) PDF",
+    "seoDescription": "Apostila SEEC-DF Arquitetura, prova 25/04/2027 em Brasília: 2.181 questões comentadas, discursiva, 2 simulados e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "SEEC-DF 2027 • ARQUITETURA • CONSULPAM",
+      "cover3d": "/assets/capa-seec-df-arquitetura-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEC-DF: 34 vagas para arquiteto em Brasília, com salário de R$ 11.433,75. 2.181 questões comentadas",
+      "shortTag": "SEEC-DF · Arquitetura",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "2.194 páginas: todo o programa, discursiva e cálculos"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 + 2.021 questões comentadas"
+        },
+        {
+          "titulo": "Lei Seca do DF e da Arquitetura",
+          "detalhe": "Lei Orgânica, LC 840, Código de Obras, 14.133 e CAU"
+        }
+      ],
+      "subheadline": "Analista-Especialista · Arquitetura com CAU · Banca Consulpam · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-seec-df-arquitetura-2027-simulados-3d.webp",
+        "/assets/capa-seec-df-arquitetura-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF)",
+        "cargo": "Analista-Especialista – Arquitetura",
+        "salario": "R$ 11.433,75",
+        "vagas": 34,
+        "taxa": "R$ 130,00",
+        "inscricoes": "14/01/2027 a 05/02/2027",
+        "requisito": "Graduação em Arquitetura e Urbanismo e registro no CAU",
+        "url": "https://www.consulpam.com.br/",
+        "paginas": 2194,
+        "questoes": 2181
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "Edital nº 001/2026 da SEEC-DF, DODF nº 235, de 21/12/2026 (Instituto Consulpam) — inscrições de 14/01/2027 a 05/02/2027; provas objetiva e discursiva previstas para 25/04/2027, em Brasília",
+      "sourceUrl": "https://www.consulpam.com.br/"
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "As provas da SEEC-DF são aplicadas em Brasília, e os aprovados podem trabalhar em qualquer órgão da administração direta, autarquia ou fundação do Distrito Federal."
+    },
+    "guia": "concurso-seec-df-2027"
+  },
   "seec-df-engenharia-civil-2027": {
     "slug": "seec-df-engenharia-civil-2027",
     "active": true,
