@@ -316,6 +316,12 @@ PRODUCT_EXPECTATIONS = {
         'blankPages': [2, 20, 280, 464, 624],
         'topics': ['amazonas', 'matemática', 'cesgranrio', 'etnomatemática', 'gabarito', 'simulado'],
     },
+    'seduc-am-professor-lingua-portuguesa-2027': {
+        'pages': 928,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 20, 282, 468, 672],
+        'topics': ['amazonas', 'língua portuguesa', 'cesgranrio', 'hatoum', 'gabarito', 'simulado'],
+    },
     'seduc-am-pedagogo-2027': {
         'pages': 748,
         # Versos em branco (livro frente e verso).

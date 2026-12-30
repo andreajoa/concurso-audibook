@@ -19550,6 +19550,264 @@
     },
     "guia": "concurso-seduc-am-2027"
   },
+  "seduc-am-professor-lingua-portuguesa-2027": {
+    "slug": "seduc-am-professor-lingua-portuguesa-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Edital nº 01/2026 (Cesgranrio): Professor de Língua Portuguesa",
+    "examBoard": "Fundação Cesgranrio",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-AM 2027 Professor de Língua Portuguesa (Cesgranrio) em PDF + audiobook",
+    "shortName": "SEDUC-AM — Professor de Língua Portuguesa",
+    "edition": "Pós-edital · edição de 30/12/2026 · Edital nº 01/2026, de 28/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Licenciados em Letras que disputam as vagas de Professor da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas",
+    "currency": "brl",
+    "priceCents": 2590,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_AM_PROFESSOR_LINGUA_PORTUGUESA_2027",
+    "description": "Apostila digital para Professor de Língua Portuguesa da SEDUC-AM, 20 e 40 horas, feita pelo Edital nº 01/2026, da Cesgranrio. PDF de 928 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 4 volumes: conhecimentos básicos e legislação, conhecimentos pedagógicos, língua e literatura, e redação, simulados e lei seca. São 1.332 questões comentadas de cinco alternativas, contando os 3 simulados de 50 questões, e 123 ilustrações. A parte específica vai de linguagem, funções, gêneros e enunciação a variação linguística, fonologia, Acordo Ortográfico, morfossintaxe, semântica, figuras, versificação e textualidade. Em literatura, traz teoria literária, movimentos do Trovadorismo ao Modernismo, literaturas portuguesa, brasileira e africanas de língua portuguesa, autoria negra, indígena e feminina, decolonialidade e literatura amazonense. Fecha com ensino de gramática, letramentos, avaliação da escrita, BNCC, Referencial Curricular Amazonense e a Lei nº 14.945/2024. Os básicos cobrem Língua Portuguesa, Raciocínio Lógico, Geo-história do Amazonas, Informática com LGPD, LDB, ECA, Plano Nacional de Educação de 2026 e leis do Amazonas. Inclui módulo de redação, lei seca nacional e estadual e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 928 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 4 volumes, feito pelo Edital nº 01/2026 da SEDUC-AM",
+      "123 ilustrações em preto e branco: funções da linguagem, árvore da oração, linha do tempo literária, literatura do Amazonas e outras",
+      "1.332 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados de 50 questões na divisão do edital: 20 básicas, 10 pedagógicas e 20 de língua e literatura",
+      "Um módulo para cada parte do programa específico, da fonologia à literatura indígena",
+      "Literatura amazonense: de Muhuraida e do Clube da Madrugada a Milton Hatoum e Márcia Kambeba",
+      "BNCC de Língua Portuguesa, Referencial Curricular Amazonense e o novo Ensino Médio (Lei nº 14.945/2024)",
+      "Conhecimentos pedagógicos completos: didática, avaliação, currículo, gestão, inclusão e direitos humanos",
+      "Geo-história do Amazonas e legislação estadual: Lei 1.778/1987, Lei 3.951/2013 e Lei 1.762/1986",
+      "Redação com método, modelos e propostas, lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-am-professor-lingua-portuguesa-2027/images/capa.png",
+      "pdfKey": "seduc-am-professor-lingua-portuguesa-2027/docs/apostila-seduc-am-professor-lingua-portuguesa-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_AM_Professor_Lingua_Portuguesa.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-AM Professor de Língua Portuguesa (revisão da véspera)",
+        "key": "seduc-am-professor-lingua-portuguesa-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_AM_Professor_Lingua_Portuguesa.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova, a Língua Portuguesa e a redação",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, História, Geografia e cultura do Amazonas",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/02-raciocinio-logico-e-geo-historia.mp3",
+          "downloadName": "02-raciocinio-logico-e-geo-historia.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Informática, servidor público e legislação educacional",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/03-informatica-e-legislacao.mp3",
+          "downloadName": "03-informatica-e-legislacao.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Fundamentos, psicologia da aprendizagem e gestão democrática",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/04-fundamentos-psicologia-e-gestao.mp3",
+          "downloadName": "04-fundamentos-psicologia-e-gestao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Currículo, avaliação, Educação Especial, didática e direitos humanos",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/05-curriculo-avaliacao-e-inclusao.mp3",
+          "downloadName": "05-curriculo-avaliacao-e-inclusao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Linguagem, variação, sons, ortografia e morfossintaxe",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/06-linguagem-norma-e-morfossintaxe.mp3",
+          "downloadName": "06-linguagem-norma-e-morfossintaxe.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Estilística, versificação, texto e teoria literária",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/07-estilistica-texto-e-teoria-literaria.mp3",
+          "downloadName": "07-estilistica-texto-e-teoria-literaria.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Movimentos literários, vozes da literatura, literatura amazonense, ensino e BNCC",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/08-literaturas-e-ensino-da-lingua.mp3",
+          "downloadName": "08-literaturas-e-ensino-da-lingua.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEDUC-AM para Professor de Língua Portuguesa?",
+        "a": "R$ 25,90 em pagamento único, com PDF de 928 páginas em formato de livro 7 x 10, 123 ilustrações, 1.332 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Língua Portuguesa da SEDUC-AM é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 928 páginas em 4 volumes. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de professor de Português tem o concurso da SEDUC Amazonas?",
+        "a": "São 477 no Edital nº 01/2026: 445 de 20 horas e 32 de 40 horas, contando ensino regular, Educação Especial e ensino prisional."
+      },
+      {
+        "id": "vagas-manaus",
+        "q": "Quantas vagas de professor de Língua Portuguesa há em Manaus?",
+        "a": "São 224: 209 de 20 horas e 15 de 40 horas, contando o ensino regular, a Educação Especial e o ensino prisional."
+      },
+      {
+        "id": "vagas-interior",
+        "q": "Tem vaga de professor de Português da SEDUC-AM no interior do Amazonas?",
+        "a": "Sim, em todos os municípios. São 253 vagas no interior. Autazes tem 13, Manicoré 11, Itacoatiara 9, Manacapuru 9, Carauari 8 e Careiro da Várzea 8, somando as duas jornadas."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um professor de Língua Portuguesa da SEDUC-AM?",
+        "a": "R$ 2.932,18 na jornada de 20 horas e R$ 5.864,31 na de 40 horas. O edital prevê ainda auxílio-alimentação de R$ 500,00, auxílio-transporte de R$ 220,00 na capital e auxílio-localidade de R$ 80,00 ou R$ 120,00 no interior, conforme o local de trabalho."
+      },
+      {
+        "id": "requisitos",
+        "q": "Qual é o requisito para professor de Língua Portuguesa da SEDUC-AM?",
+        "a": "Licenciatura Plena em Letras com habilitação em Língua Portuguesa. Para a vaga da Educação Especial, o edital pede também certificado de curso na área com pelo menos 360 horas. O diploma é apresentado na posse, e não na inscrição."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Cesgranrio para professor da SEDUC-AM?",
+        "a": "São 50 questões de cinco alternativas: 8 de Português, 3 de Matemática e Raciocínio Lógico, 3 de Geo-história do Amazonas, 2 de Informática e 4 de Legislação, com peso 1; 10 de Conhecimentos Pedagógicos e 20 de língua e literatura, com peso 2. O total é de 80 pontos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai de Língua Portuguesa na prova de professor da SEDUC-AM?",
+        "a": "Linguagem, funções e gêneros; variação e preconceito linguístico; fonologia e Acordo Ortográfico; morfossintaxe; semântica, figuras e versificação; coesão, coerência e intertextualidade; teoria literária; literaturas portuguesa, brasileira e africanas; literatura indígena e amazonense; ensino de gramática, letramentos, avaliação da escrita, BNCC, Referencial Curricular Amazonense e Lei nº 14.945/2024."
+      },
+      {
+        "id": "literatura",
+        "q": "A apostila traz literatura amazonense?",
+        "a": "Sim. O edital cobra, e o módulo 29 trata do tema: Muhuraida, o romance da borracha, o Clube da Madrugada, Violeta Branca, Luiz Bacellar, Astrid Cabral, Thiago de Mello, Márcio Souza, Milton Hatoum e Márcia Kambeba, com questões comentadas."
+      },
+      {
+        "id": "duas-portuguesas",
+        "q": "A Língua Portuguesa dos básicos é a mesma dos específicos?",
+        "a": "Não. Nos básicos são 8 questões de interpretação e gramática, para todos os professores. Nos específicos são 20, com peso 2, sobre linguística, literatura e ensino da língua. A apostila tem módulos separados para cada parte."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima para professor da SEDUC-AM?",
+        "a": "É preciso fazer pelo menos 40 dos 80 pontos e não zerar nenhum bloco. Não existe mínimo por matéria."
+      },
+      {
+        "id": "redacao",
+        "q": "Tem redação para professor de Língua Portuguesa da SEDUC-AM?",
+        "a": "Sim, no mesmo dia da objetiva. É um texto dissertativo-argumentativo que vale 100 pontos, com mínimo de 50. A redação só elimina: a nota não entra na classificação."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para professor da SEDUC-AM?",
+        "a": "Sim, com até 10 pontos, apenas classificatória. A nota final soma a objetiva e os títulos."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEDUC-AM para professor?",
+        "a": "Está prevista para 21/03/2027, domingo de manhã, das 8h às 12h no horário de Manaus. As 4 horas valem para a objetiva e para a redação. O cartão de confirmação sai em 03/03/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova da SEDUC-AM?",
+        "a": "Em Manaus e nos outros 61 municípios do Amazonas. O endereço exato aparece no cartão de confirmação."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição para professor da SEDUC-AM?",
+        "a": "De 29/12/2026 a 25/01/2027, no site da Cesgranrio, com pagamento até 27/01/2027. O pedido de isenção da taxa vai até 08/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para professor da SEDUC-AM?",
+        "a": "R$ 73,30 para a vaga de 20 horas e R$ 146,60 para a de 40 horas."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Posso me inscrever para professor de 20 e de 40 horas na SEDUC-AM?",
+        "a": "Não nas duas ao mesmo tempo, porque as provas são no mesmo turno. Só é possível fazer duas inscrições em turnos diferentes, com uma taxa para cada uma."
+      },
+      {
+        "id": "pne-novo",
+        "q": "A apostila já traz o novo Plano Nacional de Educação?",
+        "a": "Sim. Traz a Lei nº 15.388/2026, com quadro das mudanças em relação ao plano anterior."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEDUC-AM?",
+        "a": "Dois anos, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEDUC-AM 2027 Professor de Língua Portuguesa PDF",
+    "seoDescription": "Apostila SEDUC-AM Professor de Língua Portuguesa (Cesgranrio), prova 21/03/2027 em Manaus e no interior: 1.332 questões e audiobook. R$ 25,90.",
+    "storefront": {
+      "badge": "SEDUC-AM 2027 • LÍNGUA PORTUGUESA • CESGRANRIO",
+      "cover3d": "/assets/capa-seduc-am-professor-lingua-portuguesa-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-AM: 477 vagas para professor de Língua Portuguesa em Manaus e no interior, com até R$ 5.864,31. 1.332 questões comentadas",
+      "shortTag": "SEDUC-AM · Português",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "928 páginas ilustradas: língua, literatura, pedagógicos, básicos e redação"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 50 questões. As outras 1.182, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Lei Seca e Amazonas",
+          "detalhe": "LDB, ECA, novo PNE, Lei 14.945, Constituição do Amazonas e leis do magistério, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Professor 20h e 40h · Edital 01/2026 · Banca Cesgranrio · Prova em 21/03/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-am-professor-lingua-portuguesa-2027-simulados-3d.webp",
+        "/assets/capa-seduc-am-professor-lingua-portuguesa-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+        "cargo": "Professor de Língua Portuguesa (20h e 40h)",
+        "salario": "R$ 2.932,18 (20h) e R$ 5.864,31 (40h)",
+        "vagas": 477,
+        "taxa": "R$ 73,30 (20h) e R$ 146,60 (40h)",
+        "inscricoes": "29/12/2026 a 25/01/2027",
+        "requisito": "Licenciatura Plena em Letras com habilitação em Língua Portuguesa",
+        "url": "https://www.cesgranrio.org.br/",
+        "paginas": 928,
+        "questoes": 1332
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "Edital nº 01/2026 da SEDUC-AM, publicado em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; provas objetiva e de redação previstas para 21/03/2027, de manhã, em Manaus e nos outros 61 municípios",
+      "sourceUrl": "https://www.cesgranrio.org.br/"
+    },
+    "regiao": {
+      "uf": "AM",
+      "estado": "Amazonas",
+      "cidade": "Manaus",
+      "texto": "As provas da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. Professor de Língua Portuguesa tem vaga em todos eles: são 224 em Manaus e 253 no interior, de Autazes e Manicoré a Carauari, Barreirinha e Atalaia do Norte."
+    },
+    "guia": "concurso-seduc-am-2027"
+  },
   "seduc-am-pedagogo-2027": {
     "slug": "seduc-am-pedagogo-2027",
     "active": true,
