@@ -310,6 +310,12 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1510,
         'topics': ['distrito federal', 'topografia', 'poligonal', 'nivelamento', 'gabarito', 'simulado'],
     },
+    'seduc-am-pedagogo-2027': {
+        'pages': 748,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 16, 286, 492],
+        'topics': ['amazonas', 'pedagogo', 'cesgranrio', 'sadeam', 'gabarito', 'simulado'],
+    },
     'seec-df-tecnico-estradas-2027': {
         'pages': 874,
         # Versos em branco (livro frente e verso).
