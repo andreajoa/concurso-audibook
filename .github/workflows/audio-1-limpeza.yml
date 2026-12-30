@@ -1,0 +1,18 @@
+name: Audiobooks em Faber - limpeza das cópias
+on:
+  push:
+    branches: [claude/audio-1-troca]
+    paths: ['ops/audio-1/limpeza.json']
+permissions: { contents: read }
+concurrency: { group: audio-1-troca, cancel-in-progress: false }
+jobs:
+  limpeza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { R2_ACCESS_KEY_ID: '${{ secrets.R2_ACCESS_KEY_ID }}', R2_SECRET_ACCESS_KEY: '${{ secrets.R2_SECRET_ACCESS_KEY }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: git fetch -q --depth 1 origin main && git show FETCH_HEAD:products/catalog.json > catalogo_main.json
+      - run: python -m pip install -q boto3 && python -u ops/audio-1/limpeza.py
