@@ -19297,6 +19297,274 @@
       }
     ]
   },
+  "seduc-am-pedagogo-2027": {
+    "slug": "seduc-am-pedagogo-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Pedagogo",
+    "examBoard": "Fundação Cesgranrio",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-AM 2027 Pedagogo (Cesgranrio) em PDF + audiobook",
+    "shortName": "SEDUC-AM — Pedagogo",
+    "edition": "Pós-edital · edição de 29/12/2026 · Editais nº 01/2026 e nº 02/2026, de 28/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Licenciados em Pedagogia que disputam as vagas de Pedagogo da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas",
+    "currency": "brl",
+    "priceCents": 2590,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_AM_PEDAGOGO_2027",
+    "description": "Apostila digital para Pedagogo da SEDUC-AM, 20 e 40 horas, feita pelos Editais nº 01/2026 (rede regular) e nº 02/2026 (educação escolar indígena), da Cesgranrio. PDF de 748 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 3 volumes: conhecimentos básicos e legislação, conhecimentos específicos, e simulados com lei seca. São 1.078 questões comentadas de cinco alternativas, contando os 3 simulados, dois no modelo do Edital 01 e um no do Edital 02, e 88 ilustrações que ajudam a memorizar. Traz Língua Portuguesa, Matemática e Raciocínio Lógico, Geo-história do Amazonas, Informática com LGPD, LDB, ECA, Plano Nacional de Educação de 2026, Constituição do Amazonas, Estatuto do Magistério, plano de carreira e estatuto do servidor. Nos específicos: fundamentos e história da educação, concepções pedagógicas, psicologia da aprendizagem, gestão democrática, projeto político-pedagógico, currículo, avaliação, BNCC, Referencial Curricular Amazonense, Ensino Médio, Educação Especial na perspectiva inclusiva, SADEAM e Saeb, formação docente e educação escolar indígena. Inclui módulo de redação, lei seca nacional e estadual e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 748 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelos dois editais da SEDUC-AM de 28/12/2026",
+      "88 ilustrações em preto e branco para memorizar: linha do tempo do Amazonas, encontro das águas, zona de desenvolvimento proximal, currículo oculto e outras",
+      "1.078 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados na divisão do edital: dois de 50 questões (Edital 01) e um de 40 (Edital 02, educação indígena)",
+      "Módulo de redação dissertativo-argumentativa, com método, modelos e propostas",
+      "Geo-história do Amazonas: Cabanagem, borracha, Zona Franca, rios, povos e cultura",
+      "Legislação do Amazonas: Constituição do Estado, Lei 1.778/1987, Lei 3.951/2013 e Lei 1.762/1986",
+      "Referencial Curricular Amazonense, SADEAM, Saeb e BNCC explicados com exemplos de escola",
+      "Educação Especial com as regras de 2025 e educação escolar indígena para o Edital 02",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-am-pedagogo-2027/images/capa.png",
+      "pdfKey": "seduc-am-pedagogo-2027/docs/apostila-seduc-am-pedagogo-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_AM_Pedagogo.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-AM Pedagogo (revisão da véspera)",
+        "key": "seduc-am-pedagogo-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_AM_Pedagogo.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática e raciocínio lógico",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/02-matematica-e-raciocinio-logico.mp3",
+          "downloadName": "02-matematica-e-raciocinio-logico.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "História, Geografia e cultura do Amazonas",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/03-geo-historia-do-amazonas.mp3",
+          "downloadName": "03-geo-historia-do-amazonas.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Informática, proteção de dados e servidor público",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/04-informatica-e-servidor-publico.mp3",
+          "downloadName": "04-informatica-e-servidor-publico.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Legislação educacional nacional e do Amazonas",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/05-legislacao-educacional.mp3",
+          "downloadName": "05-legislacao-educacional.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Fundamentos, psicologia da aprendizagem e gestão democrática",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/06-fundamentos-psicologia-e-gestao.mp3",
+          "downloadName": "06-fundamentos-psicologia-e-gestao.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Currículo, avaliação, diretrizes e Educação Especial",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/07-curriculo-avaliacao-e-inclusao.mp3",
+          "downloadName": "07-curriculo-avaliacao-e-inclusao.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "SADEAM, trabalho do pedagogo, educação indígena e redação",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/08-sadeam-pedagogo-indigena-e-redacao.mp3",
+          "downloadName": "08-sadeam-pedagogo-indigena-e-redacao.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEDUC-AM para Pedagogo?",
+        "a": "R$ 25,90 em pagamento único, com PDF de 748 páginas em formato de livro 7 x 10, 88 ilustrações, 1.078 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Pedagogo da SEDUC-AM é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), e o miolo é todo em preto e branco. São 748 páginas em 3 volumes. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "edital-01-02",
+        "q": "A apostila serve para o Edital 01 e para o Edital 02 da SEDUC-AM?",
+        "a": "Sim. O Edital 01 é o da rede regular e o Edital 02 é o da educação escolar indígena. O programa comum está nos módulos 1 a 20. O módulo 21 traz a Educação Escolar Indígena, bloco de 10 questões que só existe no Edital 02, e há um simulado de 40 questões nesse modelo."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um pedagogo da SEDUC-AM?",
+        "a": "R$ 2.932,18 na jornada de 20 horas e R$ 5.864,31 na de 40 horas. O edital prevê ainda auxílio-alimentação de R$ 500,00, auxílio-transporte de R$ 220,00 na capital e auxílio-localidade de R$ 80,00 ou R$ 120,00 no interior, conforme o local de trabalho."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de pedagogo tem o concurso da SEDUC Amazonas?",
+        "a": "São 396 no Edital nº 01/2026: 366 de 20 horas e 30 de 40 horas. No Edital nº 02/2026, da educação escolar indígena, são mais 37 vagas de 20 horas."
+      },
+      {
+        "id": "vagas-manaus",
+        "q": "Quantas vagas de pedagogo há em Manaus?",
+        "a": "No Edital nº 01/2026, Manaus tem 100 vagas de 20 horas, contando 1 na comunidade Três Unidos e 1 em unidades prisionais e socioeducativas, e 20 vagas de 40 horas."
+      },
+      {
+        "id": "vagas-interior",
+        "q": "Tem vaga de pedagogo da SEDUC-AM no interior do Amazonas?",
+        "a": "Sim. Há vagas de pedagogo em todos os municípios do Estado no Edital nº 01/2026. Manacapuru tem 21, Boca do Acre 15, Barreirinha 11, Borba 11, Coari 10 e Tefé 10, somando as duas jornadas."
+      },
+      {
+        "id": "requisitos",
+        "q": "Qual é o requisito para pedagogo da SEDUC-AM?",
+        "a": "Licenciatura Plena em Pedagogia. O diploma é apresentado na posse, e não na inscrição."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEDUC-AM para Pedagogo?",
+        "a": "Está prevista para 21/03/2027, domingo de manhã, das 8h às 12h no horário de Manaus. As 4 horas valem para a objetiva e para a redação. O cartão de confirmação sai em 03/03/2027."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição da SEDUC-AM?",
+        "a": "De 29/12/2026 a 25/01/2027, no site da Cesgranrio, com pagamento até 27/01/2027. O pedido de isenção da taxa vai até 08/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para pedagogo?",
+        "a": "R$ 73,30 para a vaga de 20 horas e R$ 146,60 para a de 40 horas."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova da SEDUC-AM?",
+        "a": "Em Manaus e nos outros 61 municípios do Amazonas. Quem mora no interior não precisa viajar até a capital só por causa da prova. O endereço exato aparece no cartão de confirmação."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Cesgranrio para Pedagogo da SEDUC-AM?",
+        "a": "No Edital 01 são 50 questões de cinco alternativas: 8 de Português, 3 de Matemática e Raciocínio Lógico, 3 de Geo-história do Amazonas, 2 de Informática e 4 de Legislação, com peso 1, e 30 de Conhecimentos Específicos, com peso 2. O total é de 80 pontos. No Edital 02 são 40 questões e 64 pontos."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima da SEDUC-AM?",
+        "a": "É preciso fazer pelo menos 50% do total de pontos, ou seja, 40 de 80 no Edital 01 e 32 de 64 no Edital 02, e não zerar nenhum bloco. Não existe mínimo por matéria."
+      },
+      {
+        "id": "redacao",
+        "q": "Tem redação para pedagogo da SEDUC-AM?",
+        "a": "Sim, no mesmo dia da objetiva. É um texto dissertativo-argumentativo que vale 100 pontos, com mínimo de 50. A redação só elimina: a nota não entra na classificação."
+      },
+      {
+        "id": "redacoes-corrigidas",
+        "q": "Quantas redações a SEDUC-AM vai corrigir?",
+        "a": "Na ampla concorrência, até 6 vezes o número de vagas da lista em que o candidato concorre. Por isso, passar do mínimo na objetiva não garante a correção."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para pedagogo?",
+        "a": "Sim, com até 10 pontos, apenas classificatória. A nota final soma a objetiva e os títulos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Pedagogo da SEDUC-AM?",
+        "a": "Fundamentos e história da educação, concepções pedagógicas, psicologia e teorias da aprendizagem, gestão democrática e projeto político-pedagógico, currículo, competências, projetos, avaliação e análise de erros, diretrizes curriculares, Ensino Médio, BNCC e Referencial Curricular Amazonense, Educação Especial inclusiva, SADEAM e Saeb, formação docente e EJA."
+      },
+      {
+        "id": "geo-historia",
+        "q": "O que estudar de Geo-história do Amazonas para a SEDUC-AM?",
+        "a": "Ocupação indígena, missões, Capitania do Rio Negro, Cabanagem, Província do Amazonas, ciclo da borracha, Zona Franca de Manaus, relevo, rios, clima, vegetação, população, economia e cultura. A apostila tem dois módulos só para isso."
+      },
+      {
+        "id": "leis-am",
+        "q": "Quais leis do Amazonas caem para pedagogo?",
+        "a": "A Constituição do Estado, o Estatuto do Magistério (Lei nº 1.778/1987), o plano de carreira (Lei nº 3.951/2013), o Estatuto dos Funcionários Públicos Civis (Lei nº 1.762/1986) e normas do Conselho Estadual de Educação. A lei seca vem no próprio PDF."
+      },
+      {
+        "id": "pne-novo",
+        "q": "A apostila já traz o novo Plano Nacional de Educação?",
+        "a": "Sim. Traz a Lei nº 15.388/2026, com quadro das mudanças em relação ao plano anterior."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Dá para se inscrever em dois cargos da SEDUC-AM?",
+        "a": "Só em turnos diferentes, com uma taxa para cada inscrição. Pedagogo e Professor fazem prova de manhã. Assistente Técnico e Merendeiro fazem à tarde, das 13h às 16h30."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEDUC-AM?",
+        "a": "Dois anos, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEDUC-AM 2027 Pedagogo PDF",
+    "seoDescription": "Apostila SEDUC-AM Pedagogo (Cesgranrio), prova 21/03/2027 em Manaus e no interior: 1.078 questões, redação e audiobook. R$ 25,90.",
+    "storefront": {
+      "badge": "SEDUC-AM 2027 • PEDAGOGO • CESGRANRIO",
+      "cover3d": "/assets/capa-seduc-am-pedagogo-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-AM: 433 vagas para pedagogo em Manaus e no interior, com até R$ 5.864,31. 1.078 questões comentadas",
+      "shortTag": "SEDUC-AM · Pedagogo",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "748 páginas ilustradas: todo o programa dos dois editais e redação"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados: dois de 50 questões e um de 40. As outras 938, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Lei Seca e Amazonas",
+          "detalhe": "LDB, ECA, novo PNE, Constituição do Amazonas e leis do magistério, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Pedagogo 20h e 40h · Editais 01 e 02 · Banca Cesgranrio · Prova em 21/03/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-am-pedagogo-2027-simulados-3d.webp",
+        "/assets/capa-seduc-am-pedagogo-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+        "cargo": "Pedagogo (20h e 40h)",
+        "salario": "R$ 2.932,18 (20h) e R$ 5.864,31 (40h)",
+        "vagas": 433,
+        "taxa": "R$ 73,30 (20h) e R$ 146,60 (40h)",
+        "inscricoes": "29/12/2026 a 25/01/2027",
+        "requisito": "Licenciatura Plena em Pedagogia",
+        "url": "https://www.cesgranrio.org.br/",
+        "paginas": 748,
+        "questoes": 1078
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "Editais nº 01/2026 e nº 02/2026 da SEDUC-AM, publicados em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; provas objetiva e de redação previstas para 21/03/2027, de manhã, em Manaus e nos outros 61 municípios",
+      "sourceUrl": "https://www.cesgranrio.org.br/"
+    },
+    "regiao": {
+      "uf": "AM",
+      "estado": "Amazonas",
+      "cidade": "Manaus",
+      "texto": "As provas da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As vagas de Pedagogo também estão espalhadas pelo Estado: da capital a cidades como Manacapuru, Parintins, Itacoatiara, Coari, Tefé e Tabatinga."
+    },
+    "guia": "concurso-seduc-am-2027"
+  },
   "seduc-ma-especialista-supervisao-escolar-2026": {
     "slug": "seduc-ma-especialista-supervisao-escolar-2026",
     "active": true,

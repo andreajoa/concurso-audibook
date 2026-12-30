@@ -1622,5 +1622,48 @@
   ],
   "resumo": "Concurso da Secretaria de Economia do Distrito Federal para a carreira Planejamento Urbano e Infraestrutura, organizado pelo Instituto Consulpam: 217 vagas imediatas e cadastro de reserva. Analista-Especialista recebe R$ 11.433,75 e Analista-Técnico, R$ 7.122,26, por 40 horas semanais. Engenharia Civil tem 34 vagas e 50 de cadastro de reserva. Arquitetura tem 34 vagas e 88 de cadastro de reserva. Técnico em Segurança do Trabalho tem 29 vagas e 67 de cadastro de reserva. Técnico em Edificação tem 17 vagas e 40 de cadastro de reserva. Técnico em Topografia tem 19 vagas e 44 de cadastro de reserva. Técnico em Desenho tem 9 vagas e 22 de cadastro de reserva. Técnico em Agropecuária tem 20 vagas e 45 de cadastro de reserva. Técnico em Agrimensura tem 4 vagas e 8 de cadastro de reserva. Técnico de Estradas tem 6 vagas e 13 de cadastro de reserva. Inscrições de 14/01 a 05/02/2027, com taxa de R$ 130,00 ou R$ 100,00. Provas objetiva e discursiva previstas para 25/04/2027, em Brasília.",
   "capturedAt": "2026-12-28"
+ },
+ {
+  "id": "am-seduc-01-02-2026",
+  "orgao": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+  "municipio": "Manaus",
+  "uf": "AM",
+  "banca": "Cesgranrio",
+  "edital": "Editais nº 01/2026 e nº 02/2026, de 28/12/2026",
+  "status": "inscricoes_abertas",
+  "inscricaoInicio": "2026-12-29",
+  "inscricaoFim": "2027-01-25",
+  "dataProva": "2027-03-21",
+  "dataProvaConfirmada": false,
+  "vagas": 7862,
+  "salarioMin": 2153.45,
+  "salarioMax": 5864.31,
+  "escolaridade": [
+   "fundamental",
+   "medio",
+   "superior"
+  ],
+  "cargos": [
+   "Professor",
+   "Pedagogo",
+   "Assistente Técnico",
+   "Merendeiro",
+   "Bibliotecário",
+   "Nutricionista",
+   "Psicólogo",
+   "Assistente Social",
+   "Contador",
+   "Engenheiro Civil",
+   "Engenheiro Eletricista",
+   "Estatístico"
+  ],
+  "taxaInscricao": 146.6,
+  "sourceUrl": "https://www.cesgranrio.org.br/",
+  "editalUrl": "https://www.cesgranrio.org.br/",
+  "produtos": [
+   "seduc-am-pedagogo-2027"
+  ],
+  "resumo": "Concurso da Secretaria de Educação do Amazonas, organizado pela Cesgranrio, com 7.862 vagas: 6.608 no Edital nº 01/2026, da rede regular, e 1.254 no Edital nº 02/2026, da educação escolar indígena. Professor e Pedagogo recebem R$ 2.932,18 por 20 horas ou R$ 5.864,31 por 40 horas. Pedagogo tem 396 vagas no Edital 01 e 37 no Edital 02. Inscrições de 29/12/2026 a 25/01/2027. Provas previstas para 21/03/2027, em Manaus e nos outros 61 municípios do Estado.",
+  "capturedAt": "2026-12-29"
  }
 ]
