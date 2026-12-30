@@ -51,7 +51,7 @@ def dono(k):
     return k.split('/')[0]
 venda = [k for k in cop if dono(k) in C]; alvo = sorted(k for k in venda if dono(k) not in falta); fora = [k for k in cop if k not in set(venda)]
 assert not set(alvo) & {k for _, k in V} and not set(alvo) & usado
-h = hashlib.sha256('\n'.join(alvo).encode()).hexdigest(); print('CÓPIAS à venda', G(venda), '| ALVO', G(alvo), '| sha', h, '| FORA', G(fora))
+h = hashlib.sha256('\n'.join(sorted(venda)).encode()).hexdigest(); print('MANTIDAS (produto incompleto)', G([k for k in venda if k not in set(alvo)]), sorted(falta)); print('CÓPIAS à venda', G(venda), '| ALVO', G(alvo), '| sha', h, '| FORA', G(fora))
 print('TIPOS', collections.Counter(k.rsplit('.', 1)[-1] for k in alvo)); print('PASTAS', collections.Counter(next(p for p in k.split('/') if DIR.match(p)) for k in alvo).most_common(80))
 print('com backup só no nome do arquivo (não mexo):', [k for k in T if re.search(r'(^|/)(_antes|backup|_old)', k) and not eh(k) and k not in usado][:20])
 if CFG['modo'] == 'conferir':
@@ -63,7 +63,10 @@ if CFG['modo'] == 'conferir':
         vivo = [k for k in T if k.startswith(s + '/') and not eh(k) and not k.endswith('.json')]; ig = sum(T[k][1] in nomes for k in K)
         print('FORA_ITEM', s, '|', G(K), '| no catálogo com esse nome:', s in C, '| arquivo atual no R2:', len(vivo), '| idênticos a um arquivo à venda:', ig, '| ex.:', K[0])
     print('NADA FOI ALTERADO'); raise SystemExit
-assert CFG['modo'] == 'apagar' and h == CFG['sha'] and len(alvo) == CFG['n'], 'a lista mudou; nada foi apagado'
+assert CFG['modo'] == 'apagar' and h == CFG['sha'] and len(venda) == CFG['n'], 'a lista mudou; nada foi apagado'
+with ThreadPoolExecutor(24) as ex: R = [x for x in ex.map(abre, V) if x[2]]
+assert not R, ('algo no ar não abre; nada foi apagado', R)
+print('ANTES: tudo que o cliente recebe abre:', len(V), flush=True)
 with ThreadPoolExecutor(8) as ex: list(ex.map(lambda k: s3.delete_object(Bucket=B, Key=k), alvo))
 T2 = tudo(); foi = [k for k in alvo if k not in T2]; print('APAGADAS', G(foi), '| sumiu fora do alvo:', [k for k in T if k not in T2 and k not in set(alvo)])
 ig = sum(T2.get(k) == T.get(k) and k in T2 for _, k in V); print('NO AR IGUAIS', ig, 'de', len(V), '| balde agora', len(T2), f'{sum(v[0] for v in T2.values())/1e9:.3f} GB')
