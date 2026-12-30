@@ -310,6 +310,12 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1510,
         'topics': ['distrito federal', 'topografia', 'poligonal', 'nivelamento', 'gabarito', 'simulado'],
     },
+    'seduc-am-professor-matematica-2027': {
+        'pages': 880,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 20, 280, 464, 624],
+        'topics': ['amazonas', 'matemática', 'cesgranrio', 'etnomatemática', 'gabarito', 'simulado'],
+    },
     'seduc-am-pedagogo-2027': {
         'pages': 748,
         # Versos em branco (livro frente e verso).
