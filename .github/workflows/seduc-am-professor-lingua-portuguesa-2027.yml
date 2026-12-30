@@ -7,51 +7,11 @@ permissions: {contents: write}
 concurrency: {group: seduc-am-professor-lingua-portuguesa-2027, cancel-in-progress: false}
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RES_ASSET: 973187630
-  RES_SIZE: 19995508
+  RES_ASSET: 973271166
+  RES_SIZE: 19995775
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
-  pdf:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    env: {SLUG: seduc-am-professor-lingua-portuguesa-2027, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027'}
-    steps:
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
-      - run: |
-          sudo apt-get update -qq; sudo apt-get install -y -q libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0
-          python -m pip install -q pymupdf boto3 weasyprint==70.0 markdown pillow
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$RES_ASSET > res.zip && test "$(stat -c%s res.zip)" -eq $RES_SIZE
-          mkdir w && unzip -q res.zip -d w
-      - name: Portões
-        run: |
-          cd w; for g in auditar_conteudo conferir_alternativas ordinal_colado conferir_lei_seca auditar_leitura rotulo_colado palavra_colada; do python -u "_Operação/$g.py" "$PASTA" > g.txt 2>&1 || { echo "FALHOU $g"; tail -5 g.txt; exit 1; }; echo "$g ok"; done
-      - name: Montar e conferir o livro
-        run: cd w && python -u "$PASTA/v1/build_cloud.py" > ../livro.log 2>&1 || { tail -20 ../livro.log; exit 1; }; tail -2 ../livro.log
-      - name: Conferir e enviar ao R2 (privado)
-        run: |
-          python - <<'PY'
-          import os, boto3, collections, pymupdf as fitz
-          v = 'w/' + os.environ['PASTA'] + '/v1/'; slug = os.environ['SLUG']; d = fitz.open(v + 'apostila.pdf'); n = len(d)
-          assert n == 928, n
-          t = ' '.join(' '.join(p.get_text().split()) for p in d)
-          for s in ('SEDUC-AM', 'Professor de Língua Portuguesa', '1.332 questões', 'Simulado 3', 'Cesgranrio', 'Amazonas'): assert s in t, ('faltou', s)
-          for s in ('SEEC-DF', 'Consulpam', 'CDHU', 'Maranhão — SEDUC', 'SÃO PAULO são NOVE', '7 ou menos = ZERO', '^{', '√{'): assert s not in t, ('sobrou', s)
-          print('BRANCAS', [i + 1 for i, p in enumerate(d) if not p.get_text().strip()], flush=True)
-          c = collections.Counter()
-          for p in list(d)[20:60]:
-              for b in p.get_text('dict')['blocks']:
-                  for l in b.get('lines', []):
-                      for sp in l['spans']: c[round(sp['size'], 1)] += len(sp['text'])
-          assert c.most_common(1)[0][0] >= 8.5, c.most_common(3)
-          a = len(fitz.open(v + 'amostra.pdf')); print('AMOSTRA', a)
-          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
-                            aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          for f, k in (('apostila.pdf', f'{slug}/docs/apostila-{slug}.pdf'), ('amostra.pdf', f'{slug}/docs/amostra-{slug}.pdf')):
-              s3.upload_file(v + f, 'apostila', k, ExtraArgs={'ContentType': 'application/pdf'})
-              h = s3.head_object(Bucket='apostila', Key=k); assert h['ContentLength'] == os.path.getsize(v + f); print('R2_OK', k, h['ContentLength'], n)
-          PY
   tts:
     runs-on: ubuntu-latest
     timeout-minutes: 350
@@ -60,15 +20,8 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: seduc-am-professor-lingua-portuguesa-2027, VIVO: 0, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', nome: 01-a-prova-e-a-lingua-portuguesa}
-          - {SLUG: seduc-am-professor-lingua-portuguesa-2027, VIVO: 0, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', nome: 02-raciocinio-logico-e-geo-historia}
-          - {SLUG: seduc-am-professor-lingua-portuguesa-2027, VIVO: 0, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', nome: 03-informatica-e-legislacao}
-          - {SLUG: seduc-am-professor-lingua-portuguesa-2027, VIVO: 0, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', nome: 04-fundamentos-psicologia-e-gestao}
-          - {SLUG: seduc-am-professor-lingua-portuguesa-2027, VIVO: 0, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', nome: 05-curriculo-avaliacao-e-inclusao}
           - {SLUG: seduc-am-professor-lingua-portuguesa-2027, VIVO: 0, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', nome: 06-linguagem-norma-e-morfossintaxe}
-          - {SLUG: seduc-am-professor-lingua-portuguesa-2027, VIVO: 0, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', nome: 07-estilistica-texto-e-teoria-literaria}
           - {SLUG: seduc-am-professor-lingua-portuguesa-2027, VIVO: 0, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', nome: 08-literaturas-e-ensino-da-lingua}
-          - {SLUG: seduc-am-professor-lingua-portuguesa-2027, VIVO: 0, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', nome: resumo}
     env:
       N: ${{ matrix.nome }}
       VIVO: ${{ matrix.VIVO }}
