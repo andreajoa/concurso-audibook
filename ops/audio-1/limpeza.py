@@ -31,6 +31,16 @@ if MODO == 'listar':
         r = (m.group(2) + ('/' + k.split('/')[1] if k.startswith('_lotes/') and k.count('/') > 1 else '')) if m else 'sem marca'
         g[(r, k.rsplit('.', 1)[-1].lower()[:5])].append(k)
     for (r, x), K in sorted(g.items(), key=lambda z: -soma(z[1])): print('SOBRA', r, x, len(K), G(soma(K)), '| ex.:', K[0])
+    C = set(json.loads(cat)); h = collections.defaultdict(list); MEUS = ('/_antes_lote1/', '/_antes_edicao2_20261229/', '/_antes_audio1/')
+    for k in T:
+        if k in usado or k.endswith('.json'): continue
+        p = k.split('/')
+        if k.startswith('_lotes/lote-1/') or any(z in k for z in MEUS) or (p[0] == 'pm-sp-aluno-soldado-2027' and '/_antes_20261229/' in k): r = 'TROCAS DO DIA 29 (esta tarefa)'
+        elif re.search(r'(^|/)(_antes|backups?|_backup|_old|_lotes)', k): r = 'cópia com nome de backup, produto ' + ('à venda' if p[0] in C else 'FORA do catálogo')
+        elif p[0] not in C: r = 'produto FORA do catálogo: ' + p[0]
+        else: r = 'sem nome de backup, produto à venda: ' + '/'.join(p[1:-1])
+        h[r].append(k)
+    for r, K in sorted(h.items(), key=lambda z: -soma(z[1])): print('GRUPO', r, '|', len(K), G(soma(K)), '| ex.:', K[0])
     up = [u for p in s3.get_paginator('list_multipart_uploads').paginate(Bucket=B) for u in p.get('Uploads', [])]; print('ENVIOS INCOMPLETOS', len(up))
     print('NADA FOI ALTERADO'); raise SystemExit
 assert MODO == 'apagar'
