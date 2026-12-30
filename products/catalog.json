@@ -19297,6 +19297,259 @@
       }
     ]
   },
+  "seduc-am-professor-matematica-2027": {
+    "slug": "seduc-am-professor-matematica-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Edital nº 01/2026 (Cesgranrio): Professor de Matemática",
+    "examBoard": "Fundação Cesgranrio",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-AM 2027 Professor de Matemática (Cesgranrio) em PDF + audiobook",
+    "shortName": "SEDUC-AM — Professor de Matemática",
+    "edition": "Pós-edital · edição de 30/12/2026 · Edital nº 01/2026, de 28/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Licenciados em Matemática que disputam as vagas de Professor da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas",
+    "currency": "brl",
+    "priceCents": 2590,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_AM_PROFESSOR_MATEMATICA_2027",
+    "description": "Apostila digital para Professor de Matemática da SEDUC-AM, 20 e 40 horas, feita pelo Edital nº 01/2026, da Cesgranrio. PDF de 880 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 4 volumes: conhecimentos básicos e legislação, conhecimentos pedagógicos, Matemática, e redação, simulados e lei seca. São 1.226 questões comentadas de cinco alternativas, contando os 3 simulados de 50 questões, e 126 ilustrações. A parte de Matemática vai de conjuntos, contagem e proporcionalidade a funções, trigonometria, progressões, polinômios, números complexos, matrizes, geometria plana, espacial e analítica, estatística, probabilidade e matemática financeira, com exemplos resolvidos passo a passo. Traz ainda resolução de problemas, história da Matemática, modelagem, etnomatemática, pensamento computacional, BNCC, Referencial Curricular Amazonense e a Lei nº 14.945/2024. Os básicos cobrem Língua Portuguesa, Raciocínio Lógico, Geo-história do Amazonas, Informática com LGPD, LDB, ECA, Plano Nacional de Educação de 2026 e leis do Amazonas. Inclui módulo de redação, lei seca nacional e estadual e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 880 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 4 volumes, feito pelo Edital nº 01/2026 da SEDUC-AM",
+      "126 ilustrações em preto e branco: gráficos de funções, sólidos, círculo trigonométrico, linha do tempo do Amazonas e outras",
+      "1.226 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados de 50 questões na divisão do edital: 20 básicas, 10 pedagógicas e 20 de Matemática",
+      "Os 10 módulos de Matemática têm exemplos resolvidos, com a conta escrita passo a passo",
+      "Educação matemática: resolução de problemas, modelagem, jogos, etnomatemática e pensamento computacional",
+      "BNCC de Matemática, Referencial Curricular Amazonense e o novo Ensino Médio (Lei nº 14.945/2024)",
+      "Conhecimentos pedagógicos completos: didática, avaliação, currículo, gestão, inclusão e direitos humanos",
+      "Geo-história do Amazonas e legislação estadual: Lei 1.778/1987, Lei 3.951/2013 e Lei 1.762/1986",
+      "Redação com método, modelos e propostas, lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-am-professor-matematica-2027/images/capa.png",
+      "pdfKey": "seduc-am-professor-matematica-2027/docs/apostila-seduc-am-professor-matematica-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_AM_Professor_Matematica.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-AM Professor de Matemática (revisão da véspera)",
+        "key": "seduc-am-professor-matematica-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_AM_Professor_Matematica.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova, a Língua Portuguesa e a redação",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, História, Geografia e cultura do Amazonas",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/02-raciocinio-logico-e-geo-historia.mp3",
+          "downloadName": "02-raciocinio-logico-e-geo-historia.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Informática, servidor público e legislação educacional",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/03-informatica-e-legislacao.mp3",
+          "downloadName": "03-informatica-e-legislacao.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Fundamentos, psicologia da aprendizagem e gestão democrática",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/04-fundamentos-psicologia-e-gestao.mp3",
+          "downloadName": "04-fundamentos-psicologia-e-gestao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Currículo, avaliação, Educação Especial, didática e direitos humanos",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/05-curriculo-avaliacao-e-inclusao.mp3",
+          "downloadName": "05-curriculo-avaliacao-e-inclusao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Números, equações, funções, logaritmo e trigonometria",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/06-numeros-algebra-e-funcoes.mp3",
+          "downloadName": "06-numeros-algebra-e-funcoes.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Sequências, polinômios, complexos, matrizes e geometria",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/07-sequencias-matrizes-e-geometria.mp3",
+          "downloadName": "07-sequencias-matrizes-e-geometria.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Probabilidade, estatística, finanças, educação matemática e BNCC",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/08-dados-e-ensino-da-matematica.mp3",
+          "downloadName": "08-dados-e-ensino-da-matematica.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEDUC-AM para Professor de Matemática?",
+        "a": "R$ 25,90 em pagamento único, com PDF de 880 páginas em formato de livro 7 x 10, 126 ilustrações, 1.226 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Matemática da SEDUC-AM é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 880 páginas em 4 volumes. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de professor de Matemática tem o concurso da SEDUC Amazonas?",
+        "a": "São 601 no Edital nº 01/2026: 566 de 20 horas e 26 de 40 horas no ensino regular, 8 no ensino prisional e 1 na Educação Especial, estas também de 20 horas."
+      },
+      {
+        "id": "vagas-manaus",
+        "q": "Quantas vagas de professor de Matemática há em Manaus?",
+        "a": "São 324: 309 de 20 horas e 15 de 40 horas, contando o ensino regular, a Educação Especial e o ensino prisional."
+      },
+      {
+        "id": "vagas-interior",
+        "q": "Tem vaga de professor de Matemática da SEDUC-AM no interior do Amazonas?",
+        "a": "Sim, em todos os municípios. São 277 vagas no interior. Manacapuru tem 15, Autazes 12, Carauari 10, Tefé 10 e Manicoré 9, somando as duas jornadas."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um professor de Matemática da SEDUC-AM?",
+        "a": "R$ 2.932,18 na jornada de 20 horas e R$ 5.864,31 na de 40 horas. O edital prevê ainda auxílio-alimentação de R$ 500,00, auxílio-transporte de R$ 220,00 na capital e auxílio-localidade de R$ 80,00 ou R$ 120,00 no interior, conforme o local de trabalho."
+      },
+      {
+        "id": "requisitos",
+        "q": "Qual é o requisito para professor de Matemática da SEDUC-AM?",
+        "a": "Licenciatura Plena em Matemática. Para a vaga da Educação Especial, o edital pede também certificado de curso na área com pelo menos 360 horas. O diploma é apresentado na posse, e não na inscrição."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Cesgranrio para professor da SEDUC-AM?",
+        "a": "São 50 questões de cinco alternativas: 8 de Português, 3 de Matemática e Raciocínio Lógico, 3 de Geo-história do Amazonas, 2 de Informática e 4 de Legislação, com peso 1; 10 de Conhecimentos Pedagógicos e 20 de Matemática, com peso 2. O total é de 80 pontos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai de Matemática na prova da SEDUC-AM?",
+        "a": "Conjuntos e aritmética, equações e funções, exponencial e logaritmo, trigonometria, progressões, polinômios, números complexos, matrizes, determinantes e sistemas, geometria plana, espacial e analítica, estatística, probabilidade e educação financeira. Caem também resolução de problemas, história da Matemática, modelagem, etnomatemática, pensamento computacional, BNCC e Ensino Médio."
+      },
+      {
+        "id": "nivel",
+        "q": "A Matemática da apostila é de Ensino Médio ou de faculdade?",
+        "a": "É a do programa do edital: conteúdos do Ensino Fundamental e do Ensino Médio, vistos por quem vai ensinar. Por isso, além da conta, os módulos mostram onde a turma costuma errar e como conduzir a aula."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima para professor da SEDUC-AM?",
+        "a": "É preciso fazer pelo menos 40 dos 80 pontos e não zerar nenhum bloco. Não existe mínimo por matéria."
+      },
+      {
+        "id": "redacao",
+        "q": "Tem redação para professor de Matemática da SEDUC-AM?",
+        "a": "Sim, no mesmo dia da objetiva. É um texto dissertativo-argumentativo que vale 100 pontos, com mínimo de 50. A redação só elimina: a nota não entra na classificação."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para professor da SEDUC-AM?",
+        "a": "Sim, com até 10 pontos, apenas classificatória. A nota final soma a objetiva e os títulos."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEDUC-AM para professor?",
+        "a": "Está prevista para 21/03/2027, domingo de manhã, das 8h às 12h no horário de Manaus. As 4 horas valem para a objetiva e para a redação. O cartão de confirmação sai em 03/03/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova da SEDUC-AM?",
+        "a": "Em Manaus e nos outros 61 municípios do Amazonas. O endereço exato aparece no cartão de confirmação."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição para professor da SEDUC-AM?",
+        "a": "De 29/12/2026 a 25/01/2027, no site da Cesgranrio, com pagamento até 27/01/2027. O pedido de isenção da taxa vai até 08/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para professor da SEDUC-AM?",
+        "a": "R$ 73,30 para a vaga de 20 horas e R$ 146,60 para a de 40 horas."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Posso me inscrever para professor de 20 e de 40 horas na SEDUC-AM?",
+        "a": "Não nas duas ao mesmo tempo, porque as provas são no mesmo turno. Só é possível fazer duas inscrições em turnos diferentes, com uma taxa para cada uma."
+      },
+      {
+        "id": "pne-novo",
+        "q": "A apostila já traz o novo Plano Nacional de Educação?",
+        "a": "Sim. Traz a Lei nº 15.388/2026, com quadro das mudanças em relação ao plano anterior."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEDUC-AM?",
+        "a": "Dois anos, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEDUC-AM 2027 Professor de Matemática PDF",
+    "seoDescription": "Apostila SEDUC-AM Professor de Matemática (Cesgranrio), prova 21/03/2027 em Manaus e no interior: 1.226 questões e audiobook. R$ 25,90.",
+    "storefront": {
+      "badge": "SEDUC-AM 2027 • MATEMÁTICA • CESGRANRIO",
+      "cover3d": "/assets/capa-seduc-am-professor-matematica-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-AM: 601 vagas para professor de Matemática em Manaus e no interior, com até R$ 5.864,31. 1.226 questões comentadas",
+      "shortTag": "SEDUC-AM · Matemática",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "880 páginas ilustradas: Matemática, pedagógicos, básicos e redação"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 50 questões. As outras 1.076, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Lei Seca e Amazonas",
+          "detalhe": "LDB, ECA, novo PNE, Lei 14.945, Constituição do Amazonas e leis do magistério, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Professor 20h e 40h · Edital 01/2026 · Banca Cesgranrio · Prova em 21/03/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-am-professor-matematica-2027-simulados-3d.webp",
+        "/assets/capa-seduc-am-professor-matematica-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+        "cargo": "Professor de Matemática (20h e 40h)",
+        "salario": "R$ 2.932,18 (20h) e R$ 5.864,31 (40h)",
+        "vagas": 601,
+        "taxa": "R$ 73,30 (20h) e R$ 146,60 (40h)",
+        "inscricoes": "29/12/2026 a 25/01/2027",
+        "requisito": "Licenciatura Plena em Matemática",
+        "url": "https://www.cesgranrio.org.br/",
+        "paginas": 880,
+        "questoes": 1226
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "Edital nº 01/2026 da SEDUC-AM, publicado em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; provas objetiva e de redação previstas para 21/03/2027, de manhã, em Manaus e nos outros 61 municípios",
+      "sourceUrl": "https://www.cesgranrio.org.br/"
+    },
+    "regiao": {
+      "uf": "AM",
+      "estado": "Amazonas",
+      "cidade": "Manaus",
+      "texto": "As provas da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. Professor de Matemática tem vaga em todos eles: são 324 em Manaus e 277 no interior, de Manacapuru e Autazes a Tefé, Tabatinga e São Gabriel da Cachoeira."
+    },
+    "guia": "concurso-seduc-am-2027"
+  },
   "seduc-am-pedagogo-2027": {
     "slug": "seduc-am-pedagogo-2027",
     "active": true,
