@@ -7,8 +7,8 @@ permissions: {contents: write}
 concurrency: {group: seduc-am-assistente-tecnico-2027, cancel-in-progress: false}
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RES_ASSET: 976202548
-  RES_SIZE: 18896262
+  RES_ASSET: 976211592
+  RES_SIZE: 18896843
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
