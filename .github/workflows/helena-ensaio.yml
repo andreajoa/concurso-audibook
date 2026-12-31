@@ -20,7 +20,7 @@ jobs:
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -q libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0
           python -m pip install -q pymupdf boto3 weasyprint==70.0 markdown pillow
-          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/980420635 > z.zip && test "$(stat -c%s z.zip)" -eq 2202227 && mkdir w && unzip -qo z.zip -d w
+          gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/980441601 > z.zip && test "$(stat -c%s z.zip)" -eq 2202050 && mkdir w && unzip -qo z.zip -d w
       - run: cd "w/$PASTA/v1" && set -o pipefail && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py 2>&1 | tail -8 && ls -la *.pdf
       - run: |
           python - <<'PY'
