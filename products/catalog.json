@@ -20319,6 +20319,274 @@
     },
     "guia": "concurso-seduc-am-2027"
   },
+  "seduc-am-merendeiro-2027": {
+    "slug": "seduc-am-merendeiro-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Merendeiro",
+    "examBoard": "Fundação Cesgranrio",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-AM 2027 Merendeiro (Cesgranrio) em PDF + audiobook",
+    "shortName": "SEDUC-AM — Merendeiro",
+    "edition": "Pós-edital · edição de 31/12/2026 · Editais nº 01 e nº 02/2026, de 28/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos de nível fundamental que disputam as vagas de Merendeiro da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas",
+    "currency": "brl",
+    "priceCents": 2590,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_AM_MERENDEIRO_2027",
+    "description": "Apostila digital para Merendeiro e Merendeira da SEDUC-AM, 30 horas, feita pelos Editais nº 01/2026 e nº 02/2026, da Cesgranrio. O texto usa frases curtas e palavras simples. PDF de 226 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 523 questões comentadas de cinco alternativas, contando os 3 simulados de 40 questões, e 54 ilustrações. Os Específicos, que valem 40 dos 60 pontos, trazem higiene pessoal, lavagem das mãos, limpeza da cozinha, recebimento e estoque, validade, preparo e temperatura, fogão, facas e EPI, desperdício e relacionamento na escola. Os gerais cobrem Português do dia a dia, Matemática com receitas e medidas, Geo-história do Amazonas, uso do celular e legislação, com o Estatuto do servidor e o PNAE. Um módulo prepara para a prova prática, com os cinco critérios do edital e um treino de 30 minutos. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 226 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), feito pelos Editais nº 01 e nº 02/2026 da SEDUC-AM",
+      "54 ilustrações em preto e branco: termômetro da cozinha, lavagem das mãos, etiqueta, EPI e outras",
+      "523 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados de 40 questões na divisão do edital: 20 gerais e 20 específicas",
+      "Módulo da prova prática: os cinco critérios de nota, o que vestir e um treino de 30 minutos",
+      "Matemática com receitas, quilos, litros e número de alunos",
+      "Regras da RDC nº 216 da Anvisa em linguagem simples",
+      "PNAE com as regras de 2026: Resolução nº 4 e 45% para a agricultura familiar",
+      "Alimentos do Amazonas: mandioca, tucupi, tacacá, frutas e peixes",
+      "Lei seca no mesmo PDF, e audiobook em 8 capítulos + resumo narrado para quem prefere ouvir",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-am-merendeiro-2027/images/capa.png",
+      "pdfKey": "seduc-am-merendeiro-2027/docs/apostila-seduc-am-merendeiro-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_AM_Merendeiro.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-AM Merendeiro (revisão da véspera)",
+        "key": "seduc-am-merendeiro-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_AM_Merendeiro.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e o Português do dia a dia",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática da cozinha",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/02-matematica-da-cozinha.mp3",
+          "downloadName": "02-matematica-da-cozinha.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Amazonas, alimentos regionais e celular",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/03-amazonas-e-celular.mp3",
+          "downloadName": "03-amazonas-e-celular.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Deveres do servidor e alimentação escolar",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/04-servidor-e-alimentacao-escolar.mp3",
+          "downloadName": "04-servidor-e-alimentacao-escolar.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Alimentação saudável, contaminação e higiene pessoal",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/05-alimentacao-e-higiene-pessoal.mp3",
+          "downloadName": "05-alimentacao-e-higiene-pessoal.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Limpeza, água, lixo, recebimento e estoque",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/06-limpeza-e-estoque.mp3",
+          "downloadName": "06-limpeza-e-estoque.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Preparo, temperatura e segurança na cozinha",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/07-preparo-e-seguranca.mp3",
+          "downloadName": "07-preparo-e-seguranca.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Desperdício, relacionamento e prova prática",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/08-desperdicio-relacionamento-e-prova-pratica.mp3",
+          "downloadName": "08-desperdicio-relacionamento-e-prova-pratica.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEDUC-AM para Merendeiro?",
+        "a": "R$ 25,90 em pagamento único, com PDF de 226 páginas em formato de livro 7 x 10, 54 ilustrações, 523 questões comentadas, 3 simulados, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "linguagem",
+        "q": "A apostila é fácil de ler para quem estudou pouco?",
+        "a": "Sim. As frases são curtas, as palavras são simples e os exemplos são da cozinha da escola. Quem prefere ouvir tem o audiobook completo e o resumo narrado."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Merendeiro da SEDUC-AM é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco e 226 páginas."
+      },
+      {
+        "id": "requisitos",
+        "q": "Qual escolaridade é exigida para Merendeiro da SEDUC-AM?",
+        "a": "Ensino fundamental incompleto. Basta ter concluído pelo menos o 2º ano, a antiga 1ª série, e ter conhecimento elementar de culinária. Nas vagas do Edital nº 02, só para candidatos indígenas, é preciso ainda a Ata ou Carta de Anuência da comunidade."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de Merendeiro tem o concurso da SEDUC Amazonas?",
+        "a": "São 331: 295 no Edital nº 01/2026, da rede regular, e 36 no Edital nº 02/2026, só para candidatos indígenas."
+      },
+      {
+        "id": "vagas-manaus",
+        "q": "Quantas vagas de merendeira há em Manaus?",
+        "a": "São 122, todas no Edital nº 01/2026."
+      },
+      {
+        "id": "vagas-interior",
+        "q": "Tem vaga de merendeira da SEDUC-AM no interior do Amazonas?",
+        "a": "Sim, em todos os 61 municípios do interior: são 209 vagas, somando os dois editais. São Gabriel da Cachoeira tem 17, Tefé 12, Manacapuru 10, Itacoatiara 9 e Iranduba 8. Parintins e Maués têm 5 cada."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um Merendeiro da SEDUC-AM?",
+        "a": "R$ 2.153,45 por 30 horas semanais: vencimento de R$ 1.555,71 mais GRATEDUC de R$ 597,74. O edital prevê ainda auxílio-alimentação de R$ 500,00, auxílio-transporte de R$ 220,00 na capital e auxílio-localidade de R$ 80,00 ou R$ 120,00 no interior."
+      },
+      {
+        "id": "faz",
+        "q": "O que faz um Merendeiro da SEDUC-AM?",
+        "a": "Prepara e distribui a merenda, cuida da copa, lava os utensílios e zela pela limpeza do material e do local de trabalho."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Cesgranrio para Merendeiro da SEDUC-AM?",
+        "a": "São duas etapas. A objetiva tem 40 questões de cinco alternativas em 3 horas e 30 minutos: 7 de Português, 5 de Matemática, 3 de Geo-história do Amazonas, 2 de Informática e 3 de Legislação, com peso 1; e 20 de Conhecimentos Específicos, com peso 2. O total é de 60 pontos. Depois vem a prova prática, de 100 pontos."
+      },
+      {
+        "id": "prova-pratica",
+        "q": "Como é a prova prática de merendeira da SEDUC-AM?",
+        "a": "A banca entrega uma ficha técnica e você prepara a receita em até 30 minutos. Os ingredientes, os equipamentos e os utensílios são fornecidos. A nota soma higiene pessoal e postura (20), manipulação dos alimentos e uso dos equipamentos (30), boas práticas de higiene e segurança (20), tempo (10) e produto final (20). Quem tira menos de 50 é eliminado."
+      },
+      {
+        "id": "prova-pratica-data",
+        "q": "Quando e onde é a prova prática de Merendeiro?",
+        "a": "Está prevista para 29 e 30/05/2027, nos municípios de concorrência ou em polos regionais, conforme o edital de convocação. A convocação está prevista para 24/05/2027."
+      },
+      {
+        "id": "vestir",
+        "q": "Como ir vestida para a prova prática?",
+        "a": "Com unhas curtas, limpas e sem esmalte, sem adornos, cabelo preso, calçado fechado e roupa adequada. Quem não cumpre não faz a prova."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima para Merendeiro da SEDUC-AM?",
+        "a": "Na objetiva, pelo menos 30 dos 60 pontos, sem zerar nenhum dos dois blocos, Conhecimentos Gerais e Conhecimentos Específicos. Na prática, pelo menos 50 dos 100 pontos. Não existe nota mínima por matéria."
+      },
+      {
+        "id": "nota-final",
+        "q": "Como é a nota final de Merendeiro?",
+        "a": "É duas vezes a nota da objetiva mais a nota da prática. O máximo é 220 pontos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai nos Conhecimentos Específicos de Merendeiro?",
+        "a": "Alimentação e preparo de refeições, higiene pessoal, lavagem das mãos, limpeza da cozinha, recebimento, armazenamento e validade, contaminação, cozimento e distribuição, uso de fogão, facas e panelas, prevenção de acidentes e EPI, desperdício e relacionamento na escola."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova de Merendeiro da SEDUC-AM?",
+        "a": "A objetiva está prevista para 21/03/2027, domingo à tarde, das 13h às 16h30 no horário de Manaus. O cartão de confirmação sai em 03/03/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova da SEDUC-AM?",
+        "a": "No Edital nº 01, em Manaus e nos outros 61 municípios do Amazonas. No Edital nº 02, da educação indígena, em 40 municípios do interior, sem Manaus. Você escolhe a cidade de prova na inscrição, e o endereço sai no cartão de confirmação."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição para Merendeiro da SEDUC-AM?",
+        "a": "De 29/12/2026 a 25/01/2027, no site da Cesgranrio, com pagamento até 27/01/2027. O pedido de isenção da taxa vai até 08/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para Merendeiro da SEDUC-AM?",
+        "a": "R$ 38,89."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Posso fazer a prova de Merendeiro e a de Assistente Técnico da SEDUC-AM?",
+        "a": "Não. As duas provas são no mesmo turno, à tarde."
+      },
+      {
+        "id": "indigena",
+        "q": "A apostila serve para o Edital nº 02, das vagas indígenas?",
+        "a": "Sim. O programa de Merendeiro e a divisão da prova são iguais nos dois editais."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEDUC-AM?",
+        "a": "Dois anos, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEDUC-AM 2027 Merendeiro PDF",
+    "seoDescription": "Apostila SEDUC-AM Merendeiro (Cesgranrio), prova 21/03/2027 em Manaus e no interior: 523 questões, prova prática e audiobook. R$ 25,90.",
+    "storefront": {
+      "badge": "SEDUC-AM 2027 • MERENDEIRO • CESGRANRIO",
+      "cover3d": "/assets/capa-seduc-am-merendeiro-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-AM: 331 vagas para Merendeiro em Manaus e no interior, com R$ 2.153,45 por 30 horas e só o 2º ano do fundamental. 523 questões comentadas",
+      "shortTag": "SEDUC-AM · Merendeiro",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "226 páginas ilustradas: gerais, específicos e lei seca"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 40 questões. As outras 403, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Prova Prática e Boas Práticas",
+          "detalhe": "Critérios da banca, treino de 30 minutos, higiene e temperaturas, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Fundamental incompleto · 30h · Editais 01 e 02/2026 · Banca Cesgranrio · Prova em 21/03/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-am-merendeiro-2027-simulados-3d.webp",
+        "/assets/capa-seduc-am-merendeiro-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+        "cargo": "Merendeiro (30h)",
+        "salario": "R$ 2.153,45",
+        "vagas": 331,
+        "taxa": "R$ 38,89",
+        "inscricoes": "29/12/2026 a 25/01/2027",
+        "requisito": "Ensino fundamental incompleto (2º ano concluído) e conhecimento elementar de culinária",
+        "url": "https://www.cesgranrio.org.br/",
+        "paginas": 226,
+        "questoes": 523
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "Editais nº 01/2026 e nº 02/2026 da SEDUC-AM, publicados em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; prova objetiva prevista para 21/03/2027, à tarde, em Manaus e nos outros 61 municípios (Edital nº 01) ou em 40 municípios do interior (Edital nº 02)",
+      "sourceUrl": "https://www.cesgranrio.org.br/"
+    },
+    "regiao": {
+      "uf": "AM",
+      "estado": "Amazonas",
+      "cidade": "Manaus",
+      "texto": "As provas do Edital nº 01 da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As do Edital nº 02 ficam em 40 municípios do interior. Merendeiro tem vaga em todos os 62 municípios: são 122 em Manaus e 209 no interior, de Tefé, Manacapuru e Itacoatiara a São Gabriel da Cachoeira, Barreirinha e Coari."
+    },
+    "guia": "concurso-seduc-am-2027"
+  },
   "seduc-am-pedagogo-2027": {
     "slug": "seduc-am-pedagogo-2027",
     "active": true,
