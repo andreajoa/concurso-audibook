@@ -7,8 +7,8 @@ permissions: {contents: write}
 concurrency: {group: seduc-am-blocos, cancel-in-progress: false}
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RES_ASSET: 980086729
-  RES_SIZE: 10592111
+  RES_ASSET: 980190328
+  RES_SIZE: 934533
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -19,10 +19,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {SLUG: seduc-am-assistente-tecnico-2027, PASTA: 'SEDUC-AM Assistente Técnico 2027', PG: 614, Q: '893', VIVO: 0}
-          - {SLUG: seduc-am-pedagogo-2027, PASTA: 'SEDUC-AM Pedagogo 2027', PG: 748, Q: '1.078', VIVO: 1}
-          - {SLUG: seduc-am-professor-lingua-portuguesa-2027, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', PG: 928, Q: '1.332', VIVO: 1}
-          - {SLUG: seduc-am-professor-matematica-2027, PASTA: 'SEDUC-AM Professor de Matemática 2027', PG: 880, Q: '1.226', VIVO: 1}
+          - {SLUG: seduc-am-assistente-tecnico-2027, PASTA: 'SEDUC-AM Assistente Técnico 2027', PG: 614, Q: '893', VIVO: 1}
     env: {SLUG: '${{ matrix.SLUG }}', PASTA: '${{ matrix.PASTA }}', PG: '${{ matrix.PG }}', Q: '${{ matrix.Q }}', VIVO: '${{ matrix.VIVO }}'}
     steps:
       - uses: actions/setup-python@v5
@@ -30,7 +27,7 @@ jobs:
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -q libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0
           python -m pip install -q pymupdf boto3 weasyprint==70.0 markdown pillow
-          mkdir w; for x in 976211592:18896843 976218540:18368882 980086729:10592111; do gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${x%%:*} > z.zip && test "$(stat -c%s z.zip)" -eq ${x##*:} && unzip -qo z.zip -d w; done
+          mkdir w; for x in 976211592:18896843 976218540:18368882 980086729:10592111 980190328:934533; do gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${x%%:*} > z.zip && test "$(stat -c%s z.zip)" -eq ${x##*:} && unzip -qo z.zip -d w; done
       - name: Portões
         run: |
           cd w; for g in auditar_conteudo conferir_alternativas ordinal_colado conferir_lei_seca auditar_leitura rotulo_colado palavra_colada; do python -u "_Operação/$g.py" "$PASTA" > g.txt 2>&1 || { echo "FALHOU $g"; tail -5 g.txt; exit 1; }; echo "$g ok"; done
@@ -44,9 +41,9 @@ jobs:
           print('PAGINAS', n, 'esperado', os.environ['PG']); assert n == int(os.environ['PG']), n
           t = ' '.join(' '.join(p.get_text().split()) for p in d)
           for s in ('SEDUC-AM', os.environ['Q'] + ' questões', 'Simulado 3', 'Cesgranrio', 'Amazonas'): assert s in t, ('faltou', s)
-          for s in ('SEEC-DF', 'Consulpam', 'CDHU', 'Maranhão — SEDUC', '7 ou menos = ZERO', 'abaixo de 50% elimina', 'zera o bloco e está fora', 'cada conteúdo. Como fazer'): assert s not in t, ('sobrou', s)
+          for s in ('SEEC-DF', 'Consulpam', 'CDHU', 'Maranhão — SEDUC', '7 ou menos = ZERO', 'abaixo de 50% elimina', 'zera um dos conteúdos', 'zera o bloco e está fora', 'cada conteúdo. Como fazer'): assert s not in t, ('sobrou', s)
           if 'professor' not in slug: assert 'só para candidatos indígenas' in t and 'sem Manaus' in t
-          if 'assistente' not in slug: assert 'não de cada matéria' in t
+          assert 'não de cada matéria' in t
           print('BRANCAS', [i + 1 for i, p in enumerate(d) if not p.get_text().strip()], flush=True)
           c = collections.Counter()
           for p in list(d)[20:60]:
@@ -73,11 +70,7 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: seduc-am-assistente-tecnico-2027, VIVO: 0, PASTA: 'SEDUC-AM Assistente Técnico 2027', nome: 01-a-prova-e-a-lingua-portuguesa}
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 1, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 01-a-prova-e-a-lingua-portuguesa}
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 1, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 02-matematica-e-raciocinio-logico}
-          - {SLUG: seduc-am-professor-lingua-portuguesa-2027, VIVO: 1, PASTA: 'SEDUC-AM Professor de Língua Portuguesa 2027', nome: 02-raciocinio-logico-e-geo-historia}
-          - {SLUG: seduc-am-professor-matematica-2027, VIVO: 1, PASTA: 'SEDUC-AM Professor de Matemática 2027', nome: 02-raciocinio-logico-e-geo-historia}
+          - {SLUG: seduc-am-assistente-tecnico-2027, VIVO: 1, PASTA: 'SEDUC-AM Assistente Técnico 2027', nome: 02-raciocinio-logico-e-amazonas}
     env:
       N: ${{ matrix.nome }}
       VIVO: ${{ matrix.VIVO }}
