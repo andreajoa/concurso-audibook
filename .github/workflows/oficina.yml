@@ -16,6 +16,7 @@ jobs:
         run: |
           read ID SZ N < gatilho.txt
           gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/$ID > e.zip && test "$(stat -c%s e.zip)" -eq $SZ
+          gh api -X DELETE repos/${{ github.repository }}/releases/assets/$ID  # pacote deste passo, já baixado: libera a vaga para o resultado
           mkdir o && unzip -q e.zip -d o && cd o && touch ../marca && sleep 1
           set +e; bash cmd.sh > log.txt 2>&1; c=$?; echo "SAIDA $c" >> log.txt; echo "saida do passo: $c"
           find . -type f -newer ../marca -not -path '*/__pycache__/*' -not -name cmd.sh > ../l.txt; zip -q ../r.zip -@ < ../l.txt; cd ..
