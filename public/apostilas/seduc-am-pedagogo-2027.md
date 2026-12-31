@@ -53,7 +53,7 @@
 - **Data da prova:** 21/03/2027
 
 ## Região do concurso
-As provas da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As vagas de Pedagogo também estão espalhadas pelo Estado: da capital a cidades como Manacapuru, Parintins, Itacoatiara, Coari, Tefé e Tabatinga. Guia completo: [Concurso SEDUC-AM 2027: vagas por cargo e município, salários e prova](https://www.concursotrilhaaprova.online/concurso-seduc-am-2027).
+As provas do Edital nº 01 da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As do Edital nº 02 ficam em 40 municípios do interior. As vagas de Pedagogo também estão espalhadas pelo Estado: da capital a cidades como Manacapuru, Parintins, Itacoatiara, Coari, Tefé e Tabatinga. Guia completo: [Concurso SEDUC-AM 2027: vagas por cargo e município, salários e prova](https://www.concursotrilhaaprova.online/concurso-seduc-am-2027).
 
 ## Adequação ao concurso
 O material é voltado a Licenciados em Pedagogia que disputam as vagas de Pedagogo da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Pedagogo. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
@@ -90,7 +90,7 @@ R$ 2.932,18 na jornada de 20 horas e R$ 5.864,31 na de 40 horas. O edital prevê
 ### Quantas vagas de pedagogo tem o concurso da SEDUC Amazonas?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seduc-am-pedagogo-2027#vagas)
 
-São 396 no Edital nº 01/2026: 366 de 20 horas e 30 de 40 horas. No Edital nº 02/2026, da educação escolar indígena, são mais 37 vagas de 20 horas.
+São 396 no Edital nº 01/2026: 366 de 20 horas e 30 de 40 horas. No Edital nº 02/2026, da educação escolar indígena, são mais 37 vagas de 20 horas, só para candidatos indígenas.
 
 ### Quantas vagas de pedagogo há em Manaus?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seduc-am-pedagogo-2027#vagas-manaus)
@@ -125,7 +125,7 @@ R$ 73,30 para a vaga de 20 horas e R$ 146,60 para a de 40 horas.
 ### Onde é a prova da SEDUC-AM?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seduc-am-pedagogo-2027#cidade)
 
-Em Manaus e nos outros 61 municípios do Amazonas. Quem mora no interior não precisa viajar até a capital só por causa da prova. O endereço exato aparece no cartão de confirmação.
+No Edital nº 01, em Manaus e nos outros 61 municípios do Amazonas. No Edital nº 02, da educação indígena, em 40 municípios do interior, sem Manaus. Você escolhe a cidade de prova na inscrição, e o endereço sai no cartão de confirmação.
 
 ### Como é a prova da Cesgranrio para Pedagogo da SEDUC-AM?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seduc-am-pedagogo-2027#como-e-a-prova)

@@ -20066,6 +20066,259 @@
     },
     "guia": "concurso-seduc-am-2027"
   },
+  "seduc-am-assistente-tecnico-2027": {
+    "slug": "seduc-am-assistente-tecnico-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Assistente Técnico",
+    "examBoard": "Fundação Cesgranrio",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-AM 2027 Assistente Técnico (Cesgranrio) em PDF + audiobook",
+    "shortName": "SEDUC-AM — Assistente Técnico",
+    "edition": "Pós-edital · edição de 31/12/2026 · Editais nº 01 e nº 02/2026, de 28/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos de nível médio que disputam as vagas de Assistente Técnico da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas",
+    "currency": "brl",
+    "priceCents": 2590,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_AM_ASSISTENTE_TECNICO_2027",
+    "description": "Apostila digital para Assistente Técnico da SEDUC-AM, nível médio, 30 horas, feita pelos Editais nº 01/2026 e nº 02/2026, da Cesgranrio. PDF de 614 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 3 volumes: conhecimentos gerais, conhecimentos específicos, e simulados com lei seca. São 893 questões comentadas de cinco alternativas, contando os 3 simulados de 40 questões, e 91 ilustrações. Os específicos, que valem 40 dos 60 pontos, trazem princípios da Administração Pública, descentralização, organizações e departamentalização, gestão da qualidade e de resultados, Arquivologia com protocolo e temporalidade, atendimento pessoal e telefônico, ética, Estatuto dos servidores do Amazonas (Lei nº 1.762/1986), LGPD, Lei de Acesso à Informação, redação oficial e processo eletrônico com o SIGED. Para o Edital nº 02, há um módulo sobre escola indígena e direitos dos povos indígenas. Os gerais cobrem Língua Portuguesa, Raciocínio Lógico-Matemático, Geo-história do Amazonas, Informática, LDB, ECA, Constituição do Amazonas e a carreira da SEDUC na Lei nº 3.951/2013. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 614 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelos Editais nº 01 e nº 02/2026 da SEDUC-AM",
+      "91 ilustrações em preto e branco: protocolo, três idades do arquivo, padrão ofício, prazos da Lei de Acesso e outras",
+      "893 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados de 40 questões na divisão do edital: 20 gerais e 20 específicas",
+      "Um módulo para cada parte dos Específicos, que valem dois terços da nota",
+      "Estatuto do servidor do Amazonas explicado artigo por artigo, com prazos e penas em quadros",
+      "Redação oficial pela 3ª edição do Manual da Presidência",
+      "Processo eletrônico do Amazonas: Lei nº 4.040/2014 e SIGED",
+      "Módulo de escola indígena para quem vai pelo Edital nº 02",
+      "Lei seca nacional e estadual no mesmo PDF, e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-am-assistente-tecnico-2027/images/capa.png",
+      "pdfKey": "seduc-am-assistente-tecnico-2027/docs/apostila-seduc-am-assistente-tecnico-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_AM_Assistente_Tecnico.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-AM Assistente Técnico (revisão da véspera)",
+        "key": "seduc-am-assistente-tecnico-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_AM_Assistente_Tecnico.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, História, Geografia e cultura do Amazonas",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/02-raciocinio-logico-e-amazonas.mp3",
+          "downloadName": "02-raciocinio-logico-e-amazonas.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Informática, legislação educacional e servidor público",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/03-informatica-e-legislacao.mp3",
+          "downloadName": "03-informatica-e-legislacao.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Administração Pública e organizações",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/04-administracao-publica-e-organizacoes.mp3",
+          "downloadName": "04-administracao-publica-e-organizacoes.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Gestão pública contemporânea e Arquivologia",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/05-gestao-publica-e-arquivo.mp3",
+          "downloadName": "05-gestao-publica-e-arquivo.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Atendimento, conduta e Estatuto do servidor",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/06-atendimento-e-estatuto-do-servidor.mp3",
+          "downloadName": "06-atendimento-e-estatuto-do-servidor.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Acesso à informação e proteção de dados",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/07-acesso-a-informacao-e-lgpd.mp3",
+          "downloadName": "07-acesso-a-informacao-e-lgpd.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Redação oficial, processo eletrônico e escola indígena",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/08-redacao-oficial-e-processo-eletronico.mp3",
+          "downloadName": "08-redacao-oficial-e-processo-eletronico.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEDUC-AM para Assistente Técnico?",
+        "a": "R$ 25,90 em pagamento único, com PDF de 614 páginas em formato de livro 7 x 10, 91 ilustrações, 893 questões comentadas, 3 simulados, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Assistente Técnico da SEDUC-AM é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 614 páginas em 3 volumes. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de Assistente Técnico tem o concurso da SEDUC Amazonas?",
+        "a": "São 515: 482 no Edital nº 01/2026, da rede regular, e 33 no Edital nº 02/2026, só para candidatos indígenas."
+      },
+      {
+        "id": "vagas-manaus",
+        "q": "Quantas vagas de Assistente Técnico há em Manaus?",
+        "a": "São 135, todas no Edital nº 01/2026."
+      },
+      {
+        "id": "vagas-interior",
+        "q": "Tem vaga de Assistente Técnico da SEDUC-AM no interior do Amazonas?",
+        "a": "Sim, em todos os municípios. São 380 vagas no interior, somando os dois editais. São Gabriel da Cachoeira tem 18, Parintins 13, Itacoatiara 12, Borba 11 e Tabatinga 11. Coari, Manacapuru, Maués e Barreirinha têm 10 cada."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um Assistente Técnico da SEDUC-AM?",
+        "a": "R$ 2.512,38 por 30 horas semanais: vencimento de R$ 2.020,22 mais GRATEDUC de R$ 492,16. O edital prevê ainda auxílio-alimentação de R$ 500,00, auxílio-transporte de R$ 220,00 na capital e auxílio-localidade de R$ 80,00 ou R$ 120,00 no interior."
+      },
+      {
+        "id": "requisitos",
+        "q": "Qual é o requisito para Assistente Técnico da SEDUC-AM?",
+        "a": "Ensino médio completo, ou curso técnico equivalente, e conhecimento básico em informática. As vagas do Edital nº 02 são só para candidatos indígenas, que comprovam essa condição e apresentam Ata ou Carta de Anuência da comunidade."
+      },
+      {
+        "id": "faz",
+        "q": "O que faz um Assistente Técnico da SEDUC-AM?",
+        "a": "Prepara relatórios, dá apoio técnico, redige, digita e controla processos e expedientes e atende o público na escola ou na unidade administrativa."
+      },
+      {
+        "id": "assistente-administrativo",
+        "q": "O concurso da SEDUC-AM tem vaga de assistente administrativo?",
+        "a": "O cargo com esse trabalho se chama Assistente Técnico nos editais de 2026. É de nível médio, faz a rotina administrativa das escolas e da Secretaria e tem 515 vagas. Nenhum dos dois editais traz um cargo chamado Assistente Administrativo."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Cesgranrio para Assistente Técnico da SEDUC-AM?",
+        "a": "São 40 questões de cinco alternativas em 3 horas e 30 minutos: 8 de Português, 4 de Raciocínio Lógico-Matemático, 3 de Geo-história do Amazonas, 3 de Informática e 2 de Legislação, com peso 1; e 20 de Conhecimentos Específicos, com peso 2. O total é de 60 pontos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai nos Conhecimentos Específicos de Assistente Técnico?",
+        "a": "Administração Pública, organizações, gestão da qualidade e de resultados, Arquivologia, atendimento pessoal e telefônico, conduta e ética, Estatuto dos servidores do Amazonas, LGPD, redação oficial, Lei de Acesso à Informação e processo administrativo eletrônico. No Edital nº 02 entram a escola indígena e os arts. 231 e 232 da Constituição."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima para Assistente Técnico da SEDUC-AM?",
+        "a": "É preciso fazer pelo menos 30 dos 60 pontos e não zerar nenhum dos dois blocos, Conhecimentos Gerais e Conhecimentos Específicos. Não existe nota mínima por matéria."
+      },
+      {
+        "id": "redacao",
+        "q": "Tem redação para Assistente Técnico da SEDUC-AM?",
+        "a": "Não. A prova é só objetiva. Também não há prova de títulos: a nota final é a da objetiva."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova de Assistente Técnico da SEDUC-AM?",
+        "a": "Está prevista para 21/03/2027, domingo à tarde, das 13h às 16h30 no horário de Manaus. O cartão de confirmação sai em 03/03/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova da SEDUC-AM?",
+        "a": "No Edital nº 01, em Manaus e nos outros 61 municípios do Amazonas. No Edital nº 02, da educação indígena, em 40 municípios do interior, sem Manaus. Você escolhe a cidade de prova na inscrição, e o endereço sai no cartão de confirmação."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição para Assistente Técnico da SEDUC-AM?",
+        "a": "De 29/12/2026 a 25/01/2027, no site da Cesgranrio, com pagamento até 27/01/2027. O pedido de isenção da taxa vai até 08/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para Assistente Técnico da SEDUC-AM?",
+        "a": "R$ 50,50."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Posso fazer a prova de Assistente Técnico e a de Professor da SEDUC-AM?",
+        "a": "Sim, se você tiver os requisitos dos dois cargos. A de professor é de manhã e a de Assistente Técnico é à tarde. São duas inscrições e duas taxas. Já Assistente Técnico e Merendeiro são no mesmo turno."
+      },
+      {
+        "id": "indigena",
+        "q": "A apostila serve para o Edital nº 02, das vagas indígenas?",
+        "a": "Sim. A divisão da prova é a mesma, e há um módulo sobre a organização da escola indígena e os direitos dos povos indígenas, que só esse edital cobra nos Específicos."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEDUC-AM?",
+        "a": "Dois anos, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEDUC-AM 2027 Assistente Técnico PDF",
+    "seoDescription": "Apostila SEDUC-AM Assistente Técnico (Cesgranrio), prova 21/03/2027 em Manaus e no interior: 893 questões e audiobook. R$ 25,90.",
+    "storefront": {
+      "badge": "SEDUC-AM 2027 • ASSISTENTE TÉCNICO • CESGRANRIO",
+      "cover3d": "/assets/capa-seduc-am-assistente-tecnico-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-AM: 515 vagas de nível médio para Assistente Técnico em Manaus e no interior, com R$ 2.512,38 por 30 horas. 893 questões comentadas",
+      "shortTag": "SEDUC-AM · Assistente Técnico",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "614 páginas ilustradas: gerais, específicos e lei seca"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 40 questões. As outras 773, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Estatuto e Lei Seca",
+          "detalhe": "Lei 1.762, Lei 3.951, Lei de Acesso, LGPD, LDB e Constituição do Amazonas, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Nível médio · 30h · Editais 01 e 02/2026 · Banca Cesgranrio · Prova em 21/03/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-am-assistente-tecnico-2027-simulados-3d.webp",
+        "/assets/capa-seduc-am-assistente-tecnico-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+        "cargo": "Assistente Técnico (30h)",
+        "salario": "R$ 2.512,38",
+        "vagas": 515,
+        "taxa": "R$ 50,50",
+        "inscricoes": "29/12/2026 a 25/01/2027",
+        "requisito": "Ensino médio completo ou curso técnico equivalente, e informática básica",
+        "url": "https://www.cesgranrio.org.br/",
+        "paginas": 614,
+        "questoes": 893
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "Editais nº 01/2026 e nº 02/2026 da SEDUC-AM, publicados em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; prova objetiva prevista para 21/03/2027, à tarde, em Manaus e nos outros 61 municípios (Edital nº 01) ou em 40 municípios do interior (Edital nº 02)",
+      "sourceUrl": "https://www.cesgranrio.org.br/"
+    },
+    "regiao": {
+      "uf": "AM",
+      "estado": "Amazonas",
+      "cidade": "Manaus",
+      "texto": "As provas do Edital nº 01 da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As do Edital nº 02 ficam em 40 municípios do interior. Assistente Técnico tem vaga em todos eles: são 135 em Manaus e 380 no interior, de Parintins e Itacoatiara a São Gabriel da Cachoeira, Barreirinha e Coari."
+    },
+    "guia": "concurso-seduc-am-2027"
+  },
   "seduc-am-pedagogo-2027": {
     "slug": "seduc-am-pedagogo-2027",
     "active": true,
@@ -20180,7 +20433,7 @@
       {
         "id": "vagas",
         "q": "Quantas vagas de pedagogo tem o concurso da SEDUC Amazonas?",
-        "a": "São 396 no Edital nº 01/2026: 366 de 20 horas e 30 de 40 horas. No Edital nº 02/2026, da educação escolar indígena, são mais 37 vagas de 20 horas."
+        "a": "São 396 no Edital nº 01/2026: 366 de 20 horas e 30 de 40 horas. No Edital nº 02/2026, da educação escolar indígena, são mais 37 vagas de 20 horas, só para candidatos indígenas."
       },
       {
         "id": "vagas-manaus",
@@ -20215,7 +20468,7 @@
       {
         "id": "cidade",
         "q": "Onde é a prova da SEDUC-AM?",
-        "a": "Em Manaus e nos outros 61 municípios do Amazonas. Quem mora no interior não precisa viajar até a capital só por causa da prova. O endereço exato aparece no cartão de confirmação."
+        "a": "No Edital nº 01, em Manaus e nos outros 61 municípios do Amazonas. No Edital nº 02, da educação indígena, em 40 municípios do interior, sem Manaus. Você escolhe a cidade de prova na inscrição, e o endereço sai no cartão de confirmação."
       },
       {
         "id": "como-e-a-prova",
@@ -20323,14 +20576,14 @@
     "exam": {
       "date": "2027-03-21",
       "confirmed": false,
-      "source": "Editais nº 01/2026 e nº 02/2026 da SEDUC-AM, publicados em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; provas objetiva e de redação previstas para 21/03/2027, de manhã, em Manaus e nos outros 61 municípios",
+      "source": "Editais nº 01/2026 e nº 02/2026 da SEDUC-AM, publicados em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; provas objetiva e de redação previstas para 21/03/2027, de manhã, em Manaus e nos outros 61 municípios (Edital nº 01) ou em 40 municípios do interior (Edital nº 02)",
       "sourceUrl": "https://www.cesgranrio.org.br/"
     },
     "regiao": {
       "uf": "AM",
       "estado": "Amazonas",
       "cidade": "Manaus",
-      "texto": "As provas da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As vagas de Pedagogo também estão espalhadas pelo Estado: da capital a cidades como Manacapuru, Parintins, Itacoatiara, Coari, Tefé e Tabatinga."
+      "texto": "As provas do Edital nº 01 da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As do Edital nº 02 ficam em 40 municípios do interior. As vagas de Pedagogo também estão espalhadas pelo Estado: da capital a cidades como Manacapuru, Parintins, Itacoatiara, Coari, Tefé e Tabatinga."
     },
     "guia": "concurso-seduc-am-2027"
   },
