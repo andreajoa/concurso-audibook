@@ -328,6 +328,12 @@ PRODUCT_EXPECTATIONS = {
         'blankPages': [2, 20, 282, 468, 672],
         'topics': ['amazonas', 'língua portuguesa', 'cesgranrio', 'hatoum', 'gabarito', 'simulado'],
     },
+    'seduc-am-assistente-tecnico-2027': {
+        'pages': 614,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 16, 264, 442],
+        'topics': ['amazonas', 'assistente técnico', 'cesgranrio', 'protocolo', 'gabarito', 'simulado'],
+    },
     'seduc-am-pedagogo-2027': {
         'pages': 748,
         # Versos em branco (livro frente e verso).
