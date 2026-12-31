@@ -7,8 +7,8 @@ permissions: {contents: write}
 concurrency: {group: seduc-am-pedagogo-2027, cancel-in-progress: false}
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RES_ASSET: 968400962
-  RES_SIZE: 18335507
+  RES_ASSET: 976218540
+  RES_SIZE: 18368882
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -38,6 +38,7 @@ jobs:
           t = ' '.join(' '.join(p.get_text().split()) for p in d)
           for s in ('SEDUC-AM', 'Pedagogo', '1.078 questões', 'Simulado 3', 'Cesgranrio', 'Amazonas'): assert s in t, ('faltou', s)
           for s in ('SEEC-DF', 'Consulpam', 'CDHU', 'Maranhão — SEDUC', 'SÃO PAULO são NOVE', '7 ou menos = ZERO'): assert s not in t, ('sobrou', s)
+          assert 'sem Manaus' in t and '40 municípios do interior' in t
           print('BRANCAS', [i + 1 for i, p in enumerate(d) if not p.get_text().strip()], flush=True)
           c = collections.Counter()
           for p in list(d)[20:60]:
@@ -49,6 +50,7 @@ jobs:
           s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
                             aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
           for f, k in (('apostila.pdf', f'{slug}/docs/apostila-{slug}.pdf'), ('amostra.pdf', f'{slug}/docs/amostra-{slug}.pdf')):
+              b = k.replace('/docs/', '/docs/_antes_20261231/'); s3.copy_object(Bucket='apostila', Key=b, CopySource={'Bucket': 'apostila', 'Key': k}); print('BACKUP_OK', b, s3.head_object(Bucket='apostila', Key=b)['ContentLength'])
               s3.upload_file(v + f, 'apostila', k, ExtraArgs={'ContentType': 'application/pdf'})
               h = s3.head_object(Bucket='apostila', Key=k); assert h['ContentLength'] == os.path.getsize(v + f); print('R2_OK', k, h['ContentLength'], n)
           PY
@@ -60,15 +62,7 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 0, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 01-a-prova-e-a-lingua-portuguesa}
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 0, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 02-matematica-e-raciocinio-logico}
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 0, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 03-geo-historia-do-amazonas}
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 0, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 04-informatica-e-servidor-publico}
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 0, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 05-legislacao-educacional}
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 0, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 06-fundamentos-psicologia-e-gestao}
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 0, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 07-curriculo-avaliacao-e-inclusao}
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 0, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 08-sadeam-pedagogo-indigena-e-redacao}
-          - {SLUG: seduc-am-pedagogo-2027, VIVO: 0, PASTA: 'SEDUC-AM Pedagogo 2027', nome: resumo}
+          - {SLUG: seduc-am-pedagogo-2027, VIVO: 1, PASTA: 'SEDUC-AM Pedagogo 2027', nome: 01-a-prova-e-a-lingua-portuguesa}
     env:
       N: ${{ matrix.nome }}
       VIVO: ${{ matrix.VIVO }}
@@ -162,7 +156,7 @@ jobs:
           slug = os.environ['SLUG']; key = f'{slug}/audio/resumo.mp3' if n == 'resumo' else f'{slug}/audio/pt-br-v1/{n}.mp3'
           s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com',
                             aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
-          if os.environ['VIVO'] == '1': s3.copy_object(Bucket='apostila', Key=f'{slug}/audio/_antes_20261229c/{n}.mp3', CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
+          if os.environ['VIVO'] == '1': s3.copy_object(Bucket='apostila', Key=f'{slug}/audio/_antes_20261231/{n}.mp3', CopySource={'Bucket': 'apostila', 'Key': key}); print('BACKUP_OK', key)
           s3.upload_file(f'{n}.mp3', 'apostila', key, ExtraArgs={'ContentType': 'audio/mpeg'})
           h = s3.head_object(Bucket='apostila', Key=key); assert h['ContentLength'] == os.path.getsize(f'{n}.mp3'); print('R2_OK', key, h['ContentLength'], round(secs))
           PY
