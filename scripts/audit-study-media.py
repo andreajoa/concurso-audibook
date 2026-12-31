@@ -328,6 +328,12 @@ PRODUCT_EXPECTATIONS = {
         'blankPages': [2, 20, 282, 468, 672],
         'topics': ['amazonas', 'língua portuguesa', 'cesgranrio', 'hatoum', 'gabarito', 'simulado'],
     },
+    'seduc-am-merendeiro-2027': {
+        'pages': 226,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [],
+        'topics': ['amazonas', 'merendeiro', 'cesgranrio', 'higiene', 'gabarito', 'simulado'],
+    },
     'seduc-am-assistente-tecnico-2027': {
         'pages': 614,
         # Versos em branco (livro frente e verso).
