@@ -1,0 +1,166 @@
+{
+  "slug": "banco-central-tecnico-2027",
+  "data": "2026-12-30",
+  "regiao": {
+    "uf": "DF",
+    "estado": "Distrito Federal",
+    "cidade": "Brasília",
+    "texto": "A sede do Banco Central fica em Brasília. O Técnico aprovado também pode ser lotado em Belém, Belo Horizonte, Curitiba, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador ou São Paulo, conforme a necessidade da instituição. A prova é aplicada em todas as capitais do país."
+  },
+  "consultaPrincipal": "apostila banco central tecnico",
+  "concorrentes": [
+    {
+      "url": "https://editora.millenniumconcursos.com/products/apostila-bacen-2027-tecnico-suporte-tecnico-administrativo",
+      "titulo": "Editora Millennium: Apostila Bacen 2027 Técnico",
+      "cobre": [
+        "apostila digital do mesmo cargo, R$ 32,95"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/bacen-prep-pdf-tecnico-suporte-tecnico-administrativo",
+      "titulo": "Editora Solução: BACEN Técnico em PDF",
+      "cobre": [
+        "versão digital, R$ 43,01"
+      ]
+    },
+    {
+      "url": "https://passapro.com.br/blog/editais/bacen-2026-tecnico",
+      "titulo": "PassaPro: Bacen Técnico",
+      "cobre": [
+        "PDF, R$ 69,90"
+      ]
+    }
+  ],
+  "precoRegra": "em 30/12/2026 o menor preço de apostila digital de Técnico do Banco Central encontrado na busca era o da Editora Millennium, R$ 32,95; menos R$ 2,00 = R$ 30,95, para baixo até ,90 = R$ 30,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila banco central tecnico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila banco central",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila banco central 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila bacen tecnico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila bacen tecnico administrativo",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila bacen técnico pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central tecnico",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central tecnico materias",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central tecnico 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central tecnico 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso bacen 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso bacen 2027 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso bacen 2027 nivel medio",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso bacen 2027 edital pdf",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central do brasil",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central nivel medio",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central nivel medio 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central nivel medio salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central nivel medio materias",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central salario e beneficios",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central 2026 salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso banco central ti salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso bacen edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso bacen edital 2027",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Em quais cidades o Técnico do Banco Central trabalha?",
+      "resposta": "Tabela com as dez cidades do Anexo IV no guia do concurso.",
+      "fonte": "Edital nº 2/2026, Anexo IV"
+    },
+    {
+      "pergunta": "Que horas os portões fecham na minha cidade?",
+      "resposta": "7h30 de Brasília, com a conversão por fuso no guia.",
+      "fonte": "Edital nº 2/2026"
+    },
+    {
+      "pergunta": "Existe mínimo separado para gerais e específicas?",
+      "resposta": "Sim: 15 de 30 e 25 de 50.",
+      "fonte": "Edital nº 2/2026"
+    }
+  ]
+}

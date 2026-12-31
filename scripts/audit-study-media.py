@@ -316,6 +316,12 @@ PRODUCT_EXPECTATIONS = {
         'blankPages': [2, 20, 280, 464, 624],
         'topics': ['amazonas', 'matemática', 'cesgranrio', 'etnomatemática', 'gabarito', 'simulado'],
     },
+    'banco-central-tecnico-2027': {
+        'pages': 684,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 16, 204, 432],
+        'topics': ['banco central', 'técnico', 'fgv', 'autoridade monetária', 'gabarito', 'simulado'],
+    },
     'seduc-am-professor-lingua-portuguesa-2027': {
         'pages': 928,
         # Versos em branco (livro frente e verso).

@@ -19550,6 +19550,264 @@
     },
     "guia": "concurso-seduc-am-2027"
   },
+  "banco-central-tecnico-2027": {
+    "slug": "banco-central-tecnico-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo",
+    "examBoard": "FGV (Fundação Getulio Vargas)",
+    "category": "Concursos públicos",
+    "name": "Apostila Banco Central 2027 Técnico (FGV) em PDF + audiobook",
+    "shortName": "Banco Central — Técnico",
+    "edition": "Pós-edital · edição de 30/12/2026 · Edital nº 2/2026, de 24/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais",
+    "currency": "brl",
+    "priceCents": 3090,
+    "stripePriceEnv": "STRIPE_PRICE_BANCO_CENTRAL_TECNICO_2027",
+    "description": "Apostila digital para Técnico do Banco Central, área Suporte Técnico Administrativo, feita pelo Edital nº 2/2026, da FGV. PDF de 684 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 3 volumes: conhecimentos gerais, conhecimentos específicos, e redação, simulados e lei seca. São 1.086 questões comentadas de cinco alternativas, contando os 3 simulados de 80 questões, e 89 ilustrações. Os gerais trazem Português, raciocínio lógico, matemática financeira, banco de dados com SQL, segurança da informação, LGPD, inteligência artificial e ética. Os específicos trazem Direito Constitucional, atos administrativos, Lei nº 8.112, gestão pública, gestão de pessoas, materiais e licitações, patrimônio, documentos, orçamento, execução da despesa, contratos, contabilidade pública, Lei de Responsabilidade Fiscal, custos, autonomia e orçamento do Banco Central, riscos, continuidade de negócios, fraudes e inteligência competitiva. Já traz a Emenda nº 138/2025, a Emenda nº 141/2026 e o Decreto nº 12.785/2025. Inclui módulo de redação com cinco modelos comentados, lei seca de 21 normas e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 684 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelo Edital nº 2/2026 do Banco Central",
+      "89 ilustrações em preto e branco: chaves do banco de dados, SAC e Price, ponto de pedido, estágios da despesa, matriz de risco e outras",
+      "1.086 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados de 80 questões na divisão do edital: 30 gerais e 50 específicas",
+      "Letramento em Tecnologia do zero: SQL, chaves, LGPD, aprendizado de máquina, LLM e prompt",
+      "Banco Central por dentro: Lei Complementar nº 179/2021, mandatos, OGU e OAM",
+      "Matemática financeira com contas resolvidas: descontos, SAC, Price, SAM, VPL e TIR",
+      "Orçamento, contratos e custos com base na Lei nº 14.133/2021 e na Lei de Responsabilidade Fiscal",
+      "Segurança Institucional: riscos, RTO e RPO, triângulo da fraude e inteligência competitiva",
+      "Redação com os critérios da FGV, cinco modelos comentados e folhas para treinar",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "banco-central-tecnico-2027/images/capa.png",
+      "pdfKey": "banco-central-tecnico-2027/docs/apostila-banco-central-tecnico-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Banco_Central_Tecnico.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Banco Central Técnico (revisão da véspera)",
+        "key": "banco-central-tecnico-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Banco_Central_Tecnico.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova, a Língua Portuguesa e a redação",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/01-a-prova-portugues-e-redacao.mp3",
+          "downloadName": "01-a-prova-portugues-e-redacao.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, estatística e matemática financeira",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/02-raciocinio-logico-e-matematica-financeira.mp3",
+          "downloadName": "02-raciocinio-logico-e-matematica-financeira.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Banco de dados, segurança da informação, LGPD e inteligência artificial",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/03-banco-de-dados-seguranca-e-ia.mp3",
+          "downloadName": "03-banco-de-dados-seguranca-e-ia.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Ética, improbidade, Direito Constitucional, atos administrativos e Lei nº 8.112",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/04-etica-constitucional-e-administrativo.mp3",
+          "downloadName": "04-etica-constitucional-e-administrativo.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Gestão pública e gestão de pessoas",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/05-gestao-publica-e-de-pessoas.mp3",
+          "downloadName": "05-gestao-publica-e-de-pessoas.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Materiais, licitações, patrimônio, prédios e documentos",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/06-logistica-patrimonio-e-documentos.mp3",
+          "downloadName": "06-logistica-patrimonio-e-documentos.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Orçamento, execução, contratos, contabilidade, custos e Banco Central",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/07-orcamento-contratos-e-banco-central.mp3",
+          "downloadName": "07-orcamento-contratos-e-banco-central.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Riscos, continuidade, crises, fraudes, inteligência e usuário seguro",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/08-seguranca-institucional.mp3",
+          "downloadName": "08-seguranca-institucional.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila do Banco Central para Técnico?",
+        "a": "R$ 30,90 em pagamento único, com PDF de 684 páginas em formato de livro 7 x 10, 89 ilustrações, 1.086 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila do Banco Central é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 684 páginas em 3 volumes. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de Técnico tem o concurso do Banco Central?",
+        "a": "São 50: 31 de ampla concorrência, 3 para pessoas com deficiência, 13 para pessoas pretas e pardas, 2 para indígenas e 1 para quilombolas."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um Técnico do Banco Central?",
+        "a": "A remuneração inicial é de R$ 8.300,00, com jornada de 40 horas semanais, segundo o item 3.7 do edital."
+      },
+      {
+        "id": "escolaridade",
+        "q": "Precisa de faculdade para o cargo de Técnico do Banco Central?",
+        "a": "Não. O edital pede curso de nível médio ou equivalente. O outro concurso do Banco Central aberto agora, de Auditor, tem edital e prova próprios."
+      },
+      {
+        "id": "brasilia",
+        "q": "O Técnico do Banco Central trabalha só em Brasília?",
+        "a": "Não. Brasília é a sede, mas o Anexo IV do edital lista também Belém, Belo Horizonte, Curitiba, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo."
+      },
+      {
+        "id": "escolher-cidade",
+        "q": "Dá para escolher a cidade onde vou trabalhar no Banco Central?",
+        "a": "Não. A lotação é definida na nomeação, pela necessidade da instituição. O edital avisa ainda que não aceita pedido de remoção com mudança de cidade durante o estágio probatório."
+      },
+      {
+        "id": "prova-cidade",
+        "q": "Onde é a prova do Banco Central para Técnico?",
+        "a": "Em todas as capitais do Brasil. Quem mora em Brasília, Goiânia, Manaus ou Florianópolis, por exemplo, faz a prova na própria capital. O endereço sai a partir de 05/04/2027."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova do Banco Central para Técnico?",
+        "a": "Está prevista para 11/04/2027, domingo, das 8h às 13h30. Os portões fecham às 7h30. O horário é o de Brasília: em Manaus e Cuiabá, os portões fecham às 6h30, e em Rio Branco, às 5h30."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da FGV para Técnico do Banco Central?",
+        "a": "São 80 questões de cinco alternativas. As 30 gerais valem 1 ponto cada: 10 de Português, 6 de Raciocínio Lógico Matemático, 10 de Letramento em Tecnologia e 4 de Cidadania. As 50 específicas valem 1,2 ponto cada: 10 de Direito Constitucional e Administrativo e 8 de cada uma das outras cinco matérias. O total é de 90 pontos."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é o mínimo para passar na prova objetiva do Banco Central?",
+        "a": "São dois mínimos ao mesmo tempo: 15 acertos nas 30 questões gerais e 25 acertos nas 50 específicas. Quem não alcança um deles está fora, mesmo com nota total alta."
+      },
+      {
+        "id": "redacao",
+        "q": "Tem redação para Técnico do Banco Central?",
+        "a": "Sim, no mesmo dia. É um texto dissertativo-argumentativo de 20 a 30 linhas que vale 60 pontos, com mínimo de 30. O tema sai do conteúdo programático."
+      },
+      {
+        "id": "redacoes-corrigidas",
+        "q": "Quantas redações do Banco Central serão corrigidas?",
+        "a": "As dos 155 primeiros de cada lista, com os empatados na última posição. O edital prevê ainda a inclusão de mais candidatas quando houver menos de 50% de mulheres entre os selecionados."
+      },
+      {
+        "id": "tecnologia",
+        "q": "O que é Letramento em Tecnologia na prova do Banco Central?",
+        "a": "É a matéria de banco de dados, segurança da informação e inteligência artificial. Cai tabela, chave primária, SQL, LGPD, phishing, aprendizado de máquina, modelos de linguagem e prompt. A apostila começa do zero."
+      },
+      {
+        "id": "financeira",
+        "q": "Cai matemática financeira para Técnico do Banco Central?",
+        "a": "Sim, dentro de Raciocínio Lógico: juros, taxas, descontos, séries de pagamentos, SAC, Price, SAM, VPL, TIR, payback e inflação. A apostila traz as contas resolvidas passo a passo."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição do concurso do Banco Central?",
+        "a": "Das 16h de 04/01/2027 às 18h de 04/02/2027, no site da FGV. O pedido de isenção da taxa só pode ser feito de 04/01 a 06/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para Técnico do Banco Central?",
+        "a": "R$ 70,00, com pagamento até 05/02/2027."
+      },
+      {
+        "id": "o-que-faz",
+        "q": "O que faz um Técnico do Banco Central?",
+        "a": "Apoio técnico e administrativo. O edital cita orçamento e finanças, contabilidade, licitações e contratos, materiais, patrimônio, documentação, gestão de pessoas, tecnologia, meio circulante, atendimento ao público e segurança institucional."
+      },
+      {
+        "id": "materias",
+        "q": "Quais matérias caem para Técnico do Banco Central?",
+        "a": "Língua Portuguesa, Raciocínio Lógico Matemático, Letramento em Tecnologia, Cidadania, Direito Constitucional e Administrativo, Gestão Pública, Gestão de Pessoas, Gestão Logística e Patrimonial, Gestão Orçamentária e Financeira e Segurança Institucional."
+      },
+      {
+        "id": "lei-nova",
+        "q": "Lei nova depois do edital pode cair na prova do Banco Central?",
+        "a": "Sim. O Anexo I do edital diz que alterações publicadas depois dele podem ser cobradas. A apostila segue as leis em vigor em 30/12/2026."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso do Banco Central?",
+        "a": "Seis meses, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila Banco Central 2027 Técnico PDF (FGV)",
+    "seoDescription": "Apostila Banco Central Técnico 2027 (FGV), nível médio, prova 11/04/2027 em todas as capitais: 1.086 questões e audiobook. R$ 30,90.",
+    "storefront": {
+      "badge": "BANCO CENTRAL 2027 • TÉCNICO • FGV",
+      "cover3d": "/assets/capa-banco-central-tecnico-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Banco Central: 50 vagas de Técnico, nível médio, R$ 8.300 iniciais. 1.086 questões comentadas",
+      "shortTag": "Banco Central · Técnico",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "684 páginas ilustradas: gerais, específicos, redação e lei seca"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 80 questões. As outras 846, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Lei Seca do Edital",
+          "detalhe": "Constituição, Lei 8.112, LC 179, LRF, Lei 14.133, LGPD e outras, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Suporte Técnico Administrativo · Edital 2/2026 · Banca FGV · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-banco-central-tecnico-2027-simulados-3d.webp",
+        "/assets/capa-banco-central-tecnico-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Banco Central do Brasil (BCB)",
+        "cargo": "Técnico, área Suporte Técnico Administrativo",
+        "salario": "R$ 8.300,00",
+        "vagas": 50,
+        "taxa": "R$ 70,00",
+        "inscricoes": "04/01/2027 a 04/02/2027",
+        "requisito": "Curso de nível médio ou equivalente",
+        "url": "https://conhecimento.fgv.br/concursos/bcb26",
+        "paginas": 684,
+        "questoes": 1086
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": false,
+      "source": "Edital nº 2/2026 do Banco Central, de 24/12/2026 (FGV) — inscrições de 04/01 a 04/02/2027; provas objetiva e de redação previstas para 11/04/2027, das 8h às 13h30 de Brasília, em todas as capitais",
+      "sourceUrl": "https://conhecimento.fgv.br/concursos/bcb26"
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "A sede do Banco Central fica em Brasília. O Técnico aprovado também pode ser lotado em Belém, Belo Horizonte, Curitiba, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador ou São Paulo, conforme a necessidade da instituição. A prova é aplicada em todas as capitais do país."
+    },
+    "guia": "concurso-banco-central-tecnico-2027"
+  },
   "seduc-am-professor-lingua-portuguesa-2027": {
     "slug": "seduc-am-professor-lingua-portuguesa-2027",
     "active": true,

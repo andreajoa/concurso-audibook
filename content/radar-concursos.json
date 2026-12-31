@@ -588,6 +588,23 @@
   },
   {
    "uf": "DF",
+   "orgao": "Banco Central do Brasil - Técnico (sede em Brasília e outras 9 capitais)",
+   "cargos": "Técnico, área Suporte Técnico Administrativo",
+   "nivel": [
+    "Médio"
+   ],
+   "vagas": 50,
+   "salario": "R$ 8.300,00",
+   "taxa": "R$ 70,00",
+   "inicio": "2027-01-04",
+   "fim": "2027-02-04",
+   "prova": "2027-04-11",
+   "produtos": [
+    "banco-central-tecnico-2027"
+   ]
+  },
+  {
+   "uf": "DF",
    "orgao": "DPDF - Defensoria Pública do Distrito Federal",
    "cargos": "Analista de Apoio à Assistência Judiciária",
    "nivel": [
