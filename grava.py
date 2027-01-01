@@ -46,7 +46,12 @@ def fecha():
     esp = sum(json.load(open(f[:-3] + 'json'))[-1][2] for f in F); pal = len(t.split())
     assert abs(seg - esp - .6) < 3 and 1.2 < pal / seg < 3.6 and len(sil) < 3, (seg, esp, pal, sil)
     from faster_whisper import WhisperModel
-    m = WhisperModel('large-v3-turbo', compute_type='int8'); norma = lambda x: re.sub(r'[^a-zà-ú]', '', x.lower())
+    m = WhisperModel('large-v3-turbo', compute_type='int8'); from num2words import num2words
+    def ext(x):  # algarismos viram palavras dos dois lados: o Whisper escreve 14.967 onde o roteiro diz por extenso
+        x = re.sub(r'(?<=\d)\.(?=\d{3}\b)', '', x); x = re.sub(r'(\d+) ?%', r'\1 por cento', x)
+        x = re.sub(r'\b(\d{1,2})[ºª°]', lambda m: num2words(int(m[1]), lang='pt_BR', to='ordinal') if int(m[1]) else m[0], x)
+        return re.sub(r'\d+', lambda m: ' ' + num2words(int(m[0]), lang='pt_BR') + ' ', x)
+    norma = lambda x: re.sub(r'[^a-zà-ú]', '', ext(x).lower().replace('quatorze', 'catorze'))
     P = [(f, *x) for f in F for x in json.load(open(f[:-3] + 'json'))]; novo = set(json.load(open('novo.json'))) if os.path.exists('novo.json') else set()
     alvo = [p for p in P if any(y in p[1] or p[1] in y for y in novo)]
     B = [p for p in P if p not in alvo and 60 < len(p[1]) < 420 and re.search(r'(?i)[pbtdcgfv]r', p[1]) and len(re.findall(r'\d|\b[A-Z]\b', p[1])) < 4]
