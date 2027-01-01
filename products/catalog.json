@@ -19298,6 +19298,1564 @@
       }
     ]
   },
+  "seduc-am-professor-matematica-2027": {
+    "slug": "seduc-am-professor-matematica-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Edital nº 01/2026 (Cesgranrio): Professor de Matemática",
+    "examBoard": "Fundação Cesgranrio",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-AM 2027 Professor de Matemática (Cesgranrio) em PDF + audiobook",
+    "shortName": "SEDUC-AM — Professor de Matemática",
+    "edition": "Pós-edital · edição de 30/12/2026 · Edital nº 01/2026, de 28/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Licenciados em Matemática que disputam as vagas de Professor da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas",
+    "currency": "brl",
+    "priceCents": 2590,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_AM_PROFESSOR_MATEMATICA_2027",
+    "description": "Apostila digital para Professor de Matemática da SEDUC-AM, 20 e 40 horas, feita pelo Edital nº 01/2026, da Cesgranrio. PDF de 880 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 4 volumes: conhecimentos básicos e legislação, conhecimentos pedagógicos, Matemática, e redação, simulados e lei seca. São 1.226 questões comentadas de cinco alternativas, contando os 3 simulados de 50 questões, e 126 ilustrações. A parte de Matemática vai de conjuntos, contagem e proporcionalidade a funções, trigonometria, progressões, polinômios, números complexos, matrizes, geometria plana, espacial e analítica, estatística, probabilidade e matemática financeira, com exemplos resolvidos passo a passo. Traz ainda resolução de problemas, história da Matemática, modelagem, etnomatemática, pensamento computacional, BNCC, Referencial Curricular Amazonense e a Lei nº 14.945/2024. Os básicos cobrem Língua Portuguesa, Raciocínio Lógico, Geo-história do Amazonas, Informática com LGPD, LDB, ECA, Plano Nacional de Educação de 2026 e leis do Amazonas. Inclui módulo de redação, lei seca nacional e estadual e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 880 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 4 volumes, feito pelo Edital nº 01/2026 da SEDUC-AM",
+      "126 ilustrações em preto e branco: gráficos de funções, sólidos, círculo trigonométrico, linha do tempo do Amazonas e outras",
+      "1.226 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados de 50 questões na divisão do edital: 20 básicas, 10 pedagógicas e 20 de Matemática",
+      "Os 10 módulos de Matemática têm exemplos resolvidos, com a conta escrita passo a passo",
+      "Educação matemática: resolução de problemas, modelagem, jogos, etnomatemática e pensamento computacional",
+      "BNCC de Matemática, Referencial Curricular Amazonense e o novo Ensino Médio (Lei nº 14.945/2024)",
+      "Conhecimentos pedagógicos completos: didática, avaliação, currículo, gestão, inclusão e direitos humanos",
+      "Geo-história do Amazonas e legislação estadual: Lei 1.778/1987, Lei 3.951/2013 e Lei 1.762/1986",
+      "Redação com método, modelos e propostas, lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-am-professor-matematica-2027/images/capa.png",
+      "pdfKey": "seduc-am-professor-matematica-2027/docs/apostila-seduc-am-professor-matematica-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_AM_Professor_Matematica.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-AM Professor de Matemática (revisão da véspera)",
+        "key": "seduc-am-professor-matematica-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_AM_Professor_Matematica.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova, a Língua Portuguesa e a redação",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, História, Geografia e cultura do Amazonas",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/02-raciocinio-logico-e-geo-historia.mp3",
+          "downloadName": "02-raciocinio-logico-e-geo-historia.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Informática, servidor público e legislação educacional",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/03-informatica-e-legislacao.mp3",
+          "downloadName": "03-informatica-e-legislacao.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Fundamentos, psicologia da aprendizagem e gestão democrática",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/04-fundamentos-psicologia-e-gestao.mp3",
+          "downloadName": "04-fundamentos-psicologia-e-gestao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Currículo, avaliação, Educação Especial, didática e direitos humanos",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/05-curriculo-avaliacao-e-inclusao.mp3",
+          "downloadName": "05-curriculo-avaliacao-e-inclusao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Números, equações, funções, logaritmo e trigonometria",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/06-numeros-algebra-e-funcoes.mp3",
+          "downloadName": "06-numeros-algebra-e-funcoes.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Sequências, polinômios, complexos, matrizes e geometria",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/07-sequencias-matrizes-e-geometria.mp3",
+          "downloadName": "07-sequencias-matrizes-e-geometria.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Probabilidade, estatística, finanças, educação matemática e BNCC",
+          "key": "seduc-am-professor-matematica-2027/audio/pt-br-v1/08-dados-e-ensino-da-matematica.mp3",
+          "downloadName": "08-dados-e-ensino-da-matematica.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEDUC-AM para Professor de Matemática?",
+        "a": "R$ 25,90 em pagamento único, com PDF de 880 páginas em formato de livro 7 x 10, 126 ilustrações, 1.226 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Matemática da SEDUC-AM é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 880 páginas em 4 volumes. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de professor de Matemática tem o concurso da SEDUC Amazonas?",
+        "a": "São 601 no Edital nº 01/2026: 566 de 20 horas e 26 de 40 horas no ensino regular, 8 no ensino prisional e 1 na Educação Especial, estas também de 20 horas."
+      },
+      {
+        "id": "vagas-manaus",
+        "q": "Quantas vagas de professor de Matemática há em Manaus?",
+        "a": "São 324: 309 de 20 horas e 15 de 40 horas, contando o ensino regular, a Educação Especial e o ensino prisional."
+      },
+      {
+        "id": "vagas-interior",
+        "q": "Tem vaga de professor de Matemática da SEDUC-AM no interior do Amazonas?",
+        "a": "Sim, em todos os municípios. São 277 vagas no interior. Manacapuru tem 15, Autazes 12, Carauari 10, Tefé 10 e Manicoré 9, somando as duas jornadas."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um professor de Matemática da SEDUC-AM?",
+        "a": "R$ 2.932,18 na jornada de 20 horas e R$ 5.864,31 na de 40 horas. O edital prevê ainda auxílio-alimentação de R$ 500,00, auxílio-transporte de R$ 220,00 na capital e auxílio-localidade de R$ 80,00 ou R$ 120,00 no interior, conforme o local de trabalho."
+      },
+      {
+        "id": "requisitos",
+        "q": "Qual é o requisito para professor de Matemática da SEDUC-AM?",
+        "a": "Licenciatura Plena em Matemática. Para a vaga da Educação Especial, o edital pede também certificado de curso na área com pelo menos 360 horas. O diploma é apresentado na posse, e não na inscrição."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Cesgranrio para professor da SEDUC-AM?",
+        "a": "São 50 questões de cinco alternativas: 8 de Português, 3 de Matemática e Raciocínio Lógico, 3 de Geo-história do Amazonas, 2 de Informática e 4 de Legislação, com peso 1; 10 de Conhecimentos Pedagógicos e 20 de Matemática, com peso 2. O total é de 80 pontos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai de Matemática na prova da SEDUC-AM?",
+        "a": "Conjuntos e aritmética, equações e funções, exponencial e logaritmo, trigonometria, progressões, polinômios, números complexos, matrizes, determinantes e sistemas, geometria plana, espacial e analítica, estatística, probabilidade e educação financeira. Caem também resolução de problemas, história da Matemática, modelagem, etnomatemática, pensamento computacional, BNCC e Ensino Médio."
+      },
+      {
+        "id": "nivel",
+        "q": "A Matemática da apostila é de Ensino Médio ou de faculdade?",
+        "a": "É a do programa do edital: conteúdos do Ensino Fundamental e do Ensino Médio, vistos por quem vai ensinar. Por isso, além da conta, os módulos mostram onde a turma costuma errar e como conduzir a aula."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima para professor da SEDUC-AM?",
+        "a": "É preciso fazer pelo menos 40 dos 80 pontos e não zerar nenhum bloco. Não existe mínimo por matéria."
+      },
+      {
+        "id": "redacao",
+        "q": "Tem redação para professor de Matemática da SEDUC-AM?",
+        "a": "Sim, no mesmo dia da objetiva. É um texto dissertativo-argumentativo que vale 100 pontos, com mínimo de 50. A redação só elimina: a nota não entra na classificação."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para professor da SEDUC-AM?",
+        "a": "Sim, com até 10 pontos, apenas classificatória. A nota final soma a objetiva e os títulos."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEDUC-AM para professor?",
+        "a": "Está prevista para 21/03/2027, domingo de manhã, das 8h às 12h no horário de Manaus. As 4 horas valem para a objetiva e para a redação. O cartão de confirmação sai em 03/03/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova da SEDUC-AM?",
+        "a": "Em Manaus e nos outros 61 municípios do Amazonas. O endereço exato aparece no cartão de confirmação."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição para professor da SEDUC-AM?",
+        "a": "De 29/12/2026 a 25/01/2027, no site da Cesgranrio, com pagamento até 27/01/2027. O pedido de isenção da taxa vai até 08/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para professor da SEDUC-AM?",
+        "a": "R$ 73,30 para a vaga de 20 horas e R$ 146,60 para a de 40 horas."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Posso me inscrever para professor de 20 e de 40 horas na SEDUC-AM?",
+        "a": "Não nas duas ao mesmo tempo, porque as provas são no mesmo turno. Só é possível fazer duas inscrições em turnos diferentes, com uma taxa para cada uma."
+      },
+      {
+        "id": "pne-novo",
+        "q": "A apostila já traz o novo Plano Nacional de Educação?",
+        "a": "Sim. Traz a Lei nº 15.388/2026, com quadro das mudanças em relação ao plano anterior."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEDUC-AM?",
+        "a": "Dois anos, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEDUC-AM 2027 Professor de Matemática PDF",
+    "seoDescription": "Apostila SEDUC-AM Professor de Matemática (Cesgranrio), prova 21/03/2027 em Manaus e no interior: 1.226 questões e audiobook. R$ 25,90.",
+    "storefront": {
+      "badge": "SEDUC-AM 2027 • MATEMÁTICA • CESGRANRIO",
+      "cover3d": "/assets/capa-seduc-am-professor-matematica-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-AM: 601 vagas para professor de Matemática em Manaus e no interior, com até R$ 5.864,31. 1.226 questões comentadas",
+      "shortTag": "SEDUC-AM · Matemática",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "880 páginas ilustradas: Matemática, pedagógicos, básicos e redação"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 50 questões. As outras 1.076, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Lei Seca e Amazonas",
+          "detalhe": "LDB, ECA, novo PNE, Lei 14.945, Constituição do Amazonas e leis do magistério, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Professor 20h e 40h · Edital 01/2026 · Banca Cesgranrio · Prova em 21/03/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-am-professor-matematica-2027-simulados-3d.webp",
+        "/assets/capa-seduc-am-professor-matematica-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+        "cargo": "Professor de Matemática (20h e 40h)",
+        "salario": "R$ 2.932,18 (20h) e R$ 5.864,31 (40h)",
+        "vagas": 601,
+        "taxa": "R$ 73,30 (20h) e R$ 146,60 (40h)",
+        "inscricoes": "29/12/2026 a 25/01/2027",
+        "requisito": "Licenciatura Plena em Matemática",
+        "url": "https://www.cesgranrio.org.br/",
+        "paginas": 880,
+        "questoes": 1226
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "Edital nº 01/2026 da SEDUC-AM, publicado em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; provas objetiva e de redação previstas para 21/03/2027, de manhã, em Manaus e nos outros 61 municípios",
+      "sourceUrl": "https://www.cesgranrio.org.br/"
+    },
+    "regiao": {
+      "uf": "AM",
+      "estado": "Amazonas",
+      "cidade": "Manaus",
+      "texto": "As provas da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. Professor de Matemática tem vaga em todos eles: são 324 em Manaus e 277 no interior, de Manacapuru e Autazes a Tefé, Tabatinga e São Gabriel da Cachoeira."
+    },
+    "guia": "concurso-seduc-am-2027"
+  },
+  "banco-central-tecnico-2027": {
+    "slug": "banco-central-tecnico-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo",
+    "examBoard": "FGV (Fundação Getulio Vargas)",
+    "category": "Concursos públicos",
+    "name": "Apostila Banco Central 2027 Técnico (FGV) em PDF + audiobook",
+    "shortName": "Banco Central — Técnico",
+    "edition": "Pós-edital · edição de 30/12/2026 · Edital nº 2/2026, de 24/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais",
+    "currency": "brl",
+    "priceCents": 3090,
+    "stripePriceEnv": "STRIPE_PRICE_BANCO_CENTRAL_TECNICO_2027",
+    "description": "Apostila digital para Técnico do Banco Central, área Suporte Técnico Administrativo, feita pelo Edital nº 2/2026, da FGV. PDF de 684 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 3 volumes: conhecimentos gerais, conhecimentos específicos, e redação, simulados e lei seca. São 1.086 questões comentadas de cinco alternativas, contando os 3 simulados de 80 questões, e 89 ilustrações. Os gerais trazem Português, raciocínio lógico, matemática financeira, banco de dados com SQL, segurança da informação, LGPD, inteligência artificial e ética. Os específicos trazem Direito Constitucional, atos administrativos, Lei nº 8.112, gestão pública, gestão de pessoas, materiais e licitações, patrimônio, documentos, orçamento, execução da despesa, contratos, contabilidade pública, Lei de Responsabilidade Fiscal, custos, autonomia e orçamento do Banco Central, riscos, continuidade de negócios, fraudes e inteligência competitiva. Já traz a Emenda nº 138/2025, a Emenda nº 141/2026 e o Decreto nº 12.785/2025. Inclui módulo de redação com cinco modelos comentados, lei seca de 21 normas e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 684 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelo Edital nº 2/2026 do Banco Central",
+      "89 ilustrações em preto e branco: chaves do banco de dados, SAC e Price, ponto de pedido, estágios da despesa, matriz de risco e outras",
+      "1.086 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados de 80 questões na divisão do edital: 30 gerais e 50 específicas",
+      "Letramento em Tecnologia do zero: SQL, chaves, LGPD, aprendizado de máquina, LLM e prompt",
+      "Banco Central por dentro: Lei Complementar nº 179/2021, mandatos, OGU e OAM",
+      "Matemática financeira com contas resolvidas: descontos, SAC, Price, SAM, VPL e TIR",
+      "Orçamento, contratos e custos com base na Lei nº 14.133/2021 e na Lei de Responsabilidade Fiscal",
+      "Segurança Institucional: riscos, RTO e RPO, triângulo da fraude e inteligência competitiva",
+      "Redação com os critérios da FGV, cinco modelos comentados e folhas para treinar",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "banco-central-tecnico-2027/images/capa.png",
+      "pdfKey": "banco-central-tecnico-2027/docs/apostila-banco-central-tecnico-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_Banco_Central_Tecnico.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - Banco Central Técnico (revisão da véspera)",
+        "key": "banco-central-tecnico-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_Banco_Central_Tecnico.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova, a Língua Portuguesa e a redação",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/01-a-prova-portugues-e-redacao.mp3",
+          "downloadName": "01-a-prova-portugues-e-redacao.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, estatística e matemática financeira",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/02-raciocinio-logico-e-matematica-financeira.mp3",
+          "downloadName": "02-raciocinio-logico-e-matematica-financeira.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Banco de dados, segurança da informação, LGPD e inteligência artificial",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/03-banco-de-dados-seguranca-e-ia.mp3",
+          "downloadName": "03-banco-de-dados-seguranca-e-ia.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Ética, improbidade, Direito Constitucional, atos administrativos e Lei nº 8.112",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/04-etica-constitucional-e-administrativo.mp3",
+          "downloadName": "04-etica-constitucional-e-administrativo.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Gestão pública e gestão de pessoas",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/05-gestao-publica-e-de-pessoas.mp3",
+          "downloadName": "05-gestao-publica-e-de-pessoas.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Materiais, licitações, patrimônio, prédios e documentos",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/06-logistica-patrimonio-e-documentos.mp3",
+          "downloadName": "06-logistica-patrimonio-e-documentos.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Orçamento, execução, contratos, contabilidade, custos e Banco Central",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/07-orcamento-contratos-e-banco-central.mp3",
+          "downloadName": "07-orcamento-contratos-e-banco-central.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Riscos, continuidade, crises, fraudes, inteligência e usuário seguro",
+          "key": "banco-central-tecnico-2027/audio/pt-br-v1/08-seguranca-institucional.mp3",
+          "downloadName": "08-seguranca-institucional.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila do Banco Central para Técnico?",
+        "a": "R$ 30,90 em pagamento único, com PDF de 684 páginas em formato de livro 7 x 10, 89 ilustrações, 1.086 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila do Banco Central é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 684 páginas em 3 volumes. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de Técnico tem o concurso do Banco Central?",
+        "a": "São 50: 31 de ampla concorrência, 3 para pessoas com deficiência, 13 para pessoas pretas e pardas, 2 para indígenas e 1 para quilombolas."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um Técnico do Banco Central?",
+        "a": "A remuneração inicial é de R$ 8.300,00, com jornada de 40 horas semanais, segundo o item 3.7 do edital."
+      },
+      {
+        "id": "escolaridade",
+        "q": "Precisa de faculdade para o cargo de Técnico do Banco Central?",
+        "a": "Não. O edital pede curso de nível médio ou equivalente. O outro concurso do Banco Central aberto agora, de Auditor, tem edital e prova próprios."
+      },
+      {
+        "id": "brasilia",
+        "q": "O Técnico do Banco Central trabalha só em Brasília?",
+        "a": "Não. Brasília é a sede, mas o Anexo IV do edital lista também Belém, Belo Horizonte, Curitiba, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo."
+      },
+      {
+        "id": "escolher-cidade",
+        "q": "Dá para escolher a cidade onde vou trabalhar no Banco Central?",
+        "a": "Não. A lotação é definida na nomeação, pela necessidade da instituição. O edital avisa ainda que não aceita pedido de remoção com mudança de cidade durante o estágio probatório."
+      },
+      {
+        "id": "prova-cidade",
+        "q": "Onde é a prova do Banco Central para Técnico?",
+        "a": "Em todas as capitais do Brasil. Quem mora em Brasília, Goiânia, Manaus ou Florianópolis, por exemplo, faz a prova na própria capital. O endereço sai a partir de 05/04/2027."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova do Banco Central para Técnico?",
+        "a": "Está prevista para 11/04/2027, domingo, das 8h às 13h30. Os portões fecham às 7h30. O horário é o de Brasília: em Manaus e Cuiabá, os portões fecham às 6h30, e em Rio Branco, às 5h30."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da FGV para Técnico do Banco Central?",
+        "a": "São 80 questões de cinco alternativas. As 30 gerais valem 1 ponto cada: 10 de Português, 6 de Raciocínio Lógico Matemático, 10 de Letramento em Tecnologia e 4 de Cidadania. As 50 específicas valem 1,2 ponto cada: 10 de Direito Constitucional e Administrativo e 8 de cada uma das outras cinco matérias. O total é de 90 pontos."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é o mínimo para passar na prova objetiva do Banco Central?",
+        "a": "São dois mínimos ao mesmo tempo: 15 acertos nas 30 questões gerais e 25 acertos nas 50 específicas. Quem não alcança um deles está fora, mesmo com nota total alta."
+      },
+      {
+        "id": "redacao",
+        "q": "Tem redação para Técnico do Banco Central?",
+        "a": "Sim, no mesmo dia. É um texto dissertativo-argumentativo de 20 a 30 linhas que vale 60 pontos, com mínimo de 30. O tema sai do conteúdo programático."
+      },
+      {
+        "id": "redacoes-corrigidas",
+        "q": "Quantas redações do Banco Central serão corrigidas?",
+        "a": "As dos 155 primeiros de cada lista, com os empatados na última posição. O edital prevê ainda a inclusão de mais candidatas quando houver menos de 50% de mulheres entre os selecionados."
+      },
+      {
+        "id": "tecnologia",
+        "q": "O que é Letramento em Tecnologia na prova do Banco Central?",
+        "a": "É a matéria de banco de dados, segurança da informação e inteligência artificial. Cai tabela, chave primária, SQL, LGPD, phishing, aprendizado de máquina, modelos de linguagem e prompt. A apostila começa do zero."
+      },
+      {
+        "id": "financeira",
+        "q": "Cai matemática financeira para Técnico do Banco Central?",
+        "a": "Sim, dentro de Raciocínio Lógico: juros, taxas, descontos, séries de pagamentos, SAC, Price, SAM, VPL, TIR, payback e inflação. A apostila traz as contas resolvidas passo a passo."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição do concurso do Banco Central?",
+        "a": "Das 16h de 04/01/2027 às 18h de 04/02/2027, no site da FGV. O pedido de isenção da taxa só pode ser feito de 04/01 a 06/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para Técnico do Banco Central?",
+        "a": "R$ 70,00, com pagamento até 05/02/2027."
+      },
+      {
+        "id": "o-que-faz",
+        "q": "O que faz um Técnico do Banco Central?",
+        "a": "Apoio técnico e administrativo. O edital cita orçamento e finanças, contabilidade, licitações e contratos, materiais, patrimônio, documentação, gestão de pessoas, tecnologia, meio circulante, atendimento ao público e segurança institucional."
+      },
+      {
+        "id": "materias",
+        "q": "Quais matérias caem para Técnico do Banco Central?",
+        "a": "Língua Portuguesa, Raciocínio Lógico Matemático, Letramento em Tecnologia, Cidadania, Direito Constitucional e Administrativo, Gestão Pública, Gestão de Pessoas, Gestão Logística e Patrimonial, Gestão Orçamentária e Financeira e Segurança Institucional."
+      },
+      {
+        "id": "lei-nova",
+        "q": "Lei nova depois do edital pode cair na prova do Banco Central?",
+        "a": "Sim. O Anexo I do edital diz que alterações publicadas depois dele podem ser cobradas. A apostila segue as leis em vigor em 30/12/2026."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso do Banco Central?",
+        "a": "Seis meses, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila Banco Central 2027 Técnico PDF (FGV)",
+    "seoDescription": "Apostila Banco Central Técnico 2027 (FGV), nível médio, prova 11/04/2027 em todas as capitais: 1.086 questões e audiobook. R$ 30,90.",
+    "storefront": {
+      "badge": "BANCO CENTRAL 2027 • TÉCNICO • FGV",
+      "cover3d": "/assets/capa-banco-central-tecnico-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "Banco Central: 50 vagas de Técnico, nível médio, R$ 8.300 iniciais. 1.086 questões comentadas",
+      "shortTag": "Banco Central · Técnico",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "684 páginas ilustradas: gerais, específicos, redação e lei seca"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 80 questões. As outras 846, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Lei Seca do Edital",
+          "detalhe": "Constituição, Lei 8.112, LC 179, LRF, Lei 14.133, LGPD e outras, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Suporte Técnico Administrativo · Edital 2/2026 · Banca FGV · Prova em 11/04/2027",
+      "comboCovers": [
+        "/assets/capa-banco-central-tecnico-2027-simulados-3d.webp",
+        "/assets/capa-banco-central-tecnico-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Banco Central do Brasil (BCB)",
+        "cargo": "Técnico, área Suporte Técnico Administrativo",
+        "salario": "R$ 8.300,00",
+        "vagas": 50,
+        "taxa": "R$ 70,00",
+        "inscricoes": "04/01/2027 a 04/02/2027",
+        "requisito": "Curso de nível médio ou equivalente",
+        "url": "https://conhecimento.fgv.br/concursos/bcb26",
+        "paginas": 684,
+        "questoes": 1086
+      },
+      "area": "administrativo"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-11",
+      "confirmed": false,
+      "source": "Edital nº 2/2026 do Banco Central, de 24/12/2026 (FGV) — inscrições de 04/01 a 04/02/2027; provas objetiva e de redação previstas para 11/04/2027, das 8h às 13h30 de Brasília, em todas as capitais",
+      "sourceUrl": "https://conhecimento.fgv.br/concursos/bcb26"
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "A sede do Banco Central fica em Brasília. O Técnico aprovado também pode ser lotado em Belém, Belo Horizonte, Curitiba, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador ou São Paulo, conforme a necessidade da instituição. A prova é aplicada em todas as capitais do país."
+    },
+    "guia": "concurso-banco-central-tecnico-2027"
+  },
+  "seduc-am-professor-lingua-portuguesa-2027": {
+    "slug": "seduc-am-professor-lingua-portuguesa-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Edital nº 01/2026 (Cesgranrio): Professor de Língua Portuguesa",
+    "examBoard": "Fundação Cesgranrio",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-AM 2027 Professor de Língua Portuguesa (Cesgranrio) em PDF + audiobook",
+    "shortName": "SEDUC-AM — Professor de Língua Portuguesa",
+    "edition": "Pós-edital · edição de 30/12/2026 · Edital nº 01/2026, de 28/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Licenciados em Letras que disputam as vagas de Professor da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas",
+    "currency": "brl",
+    "priceCents": 2590,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_AM_PROFESSOR_LINGUA_PORTUGUESA_2027",
+    "description": "Apostila digital para Professor de Língua Portuguesa da SEDUC-AM, 20 e 40 horas, feita pelo Edital nº 01/2026, da Cesgranrio. PDF de 928 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 4 volumes: conhecimentos básicos e legislação, conhecimentos pedagógicos, língua e literatura, e redação, simulados e lei seca. São 1.332 questões comentadas de cinco alternativas, contando os 3 simulados de 50 questões, e 123 ilustrações. A parte específica vai de linguagem, funções, gêneros e enunciação a variação linguística, fonologia, Acordo Ortográfico, morfossintaxe, semântica, figuras, versificação e textualidade. Em literatura, traz teoria literária, movimentos do Trovadorismo ao Modernismo, literaturas portuguesa, brasileira e africanas de língua portuguesa, autoria negra, indígena e feminina, decolonialidade e literatura amazonense. Fecha com ensino de gramática, letramentos, avaliação da escrita, BNCC, Referencial Curricular Amazonense e a Lei nº 14.945/2024. Os básicos cobrem Língua Portuguesa, Raciocínio Lógico, Geo-história do Amazonas, Informática com LGPD, LDB, ECA, Plano Nacional de Educação de 2026 e leis do Amazonas. Inclui módulo de redação, lei seca nacional e estadual e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 928 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 4 volumes, feito pelo Edital nº 01/2026 da SEDUC-AM",
+      "123 ilustrações em preto e branco: funções da linguagem, árvore da oração, linha do tempo literária, literatura do Amazonas e outras",
+      "1.332 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados de 50 questões na divisão do edital: 20 básicas, 10 pedagógicas e 20 de língua e literatura",
+      "Um módulo para cada parte do programa específico, da fonologia à literatura indígena",
+      "Literatura amazonense: de Muhuraida e do Clube da Madrugada a Milton Hatoum e Márcia Kambeba",
+      "BNCC de Língua Portuguesa, Referencial Curricular Amazonense e o novo Ensino Médio (Lei nº 14.945/2024)",
+      "Conhecimentos pedagógicos completos: didática, avaliação, currículo, gestão, inclusão e direitos humanos",
+      "Geo-história do Amazonas e legislação estadual: Lei 1.778/1987, Lei 3.951/2013 e Lei 1.762/1986",
+      "Redação com método, modelos e propostas, lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-am-professor-lingua-portuguesa-2027/images/capa.png",
+      "pdfKey": "seduc-am-professor-lingua-portuguesa-2027/docs/apostila-seduc-am-professor-lingua-portuguesa-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_AM_Professor_Lingua_Portuguesa.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-AM Professor de Língua Portuguesa (revisão da véspera)",
+        "key": "seduc-am-professor-lingua-portuguesa-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_AM_Professor_Lingua_Portuguesa.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova, a Língua Portuguesa e a redação",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, História, Geografia e cultura do Amazonas",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/02-raciocinio-logico-e-geo-historia.mp3",
+          "downloadName": "02-raciocinio-logico-e-geo-historia.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Informática, servidor público e legislação educacional",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/03-informatica-e-legislacao.mp3",
+          "downloadName": "03-informatica-e-legislacao.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Fundamentos, psicologia da aprendizagem e gestão democrática",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/04-fundamentos-psicologia-e-gestao.mp3",
+          "downloadName": "04-fundamentos-psicologia-e-gestao.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Currículo, avaliação, Educação Especial, didática e direitos humanos",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/05-curriculo-avaliacao-e-inclusao.mp3",
+          "downloadName": "05-curriculo-avaliacao-e-inclusao.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Linguagem, variação, sons, ortografia e morfossintaxe",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/06-linguagem-norma-e-morfossintaxe.mp3",
+          "downloadName": "06-linguagem-norma-e-morfossintaxe.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Estilística, versificação, texto e teoria literária",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/07-estilistica-texto-e-teoria-literaria.mp3",
+          "downloadName": "07-estilistica-texto-e-teoria-literaria.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Movimentos literários, vozes da literatura, literatura amazonense, ensino e BNCC",
+          "key": "seduc-am-professor-lingua-portuguesa-2027/audio/pt-br-v1/08-literaturas-e-ensino-da-lingua.mp3",
+          "downloadName": "08-literaturas-e-ensino-da-lingua.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEDUC-AM para Professor de Língua Portuguesa?",
+        "a": "R$ 25,90 em pagamento único, com PDF de 928 páginas em formato de livro 7 x 10, 123 ilustrações, 1.332 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Língua Portuguesa da SEDUC-AM é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 928 páginas em 4 volumes. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de professor de Português tem o concurso da SEDUC Amazonas?",
+        "a": "São 477 no Edital nº 01/2026: 445 de 20 horas e 32 de 40 horas, contando ensino regular, Educação Especial e ensino prisional."
+      },
+      {
+        "id": "vagas-manaus",
+        "q": "Quantas vagas de professor de Língua Portuguesa há em Manaus?",
+        "a": "São 224: 209 de 20 horas e 15 de 40 horas, contando o ensino regular, a Educação Especial e o ensino prisional."
+      },
+      {
+        "id": "vagas-interior",
+        "q": "Tem vaga de professor de Português da SEDUC-AM no interior do Amazonas?",
+        "a": "Sim, em todos os municípios. São 253 vagas no interior. Autazes tem 13, Manicoré 11, Itacoatiara 9, Manacapuru 9, Carauari 8 e Careiro da Várzea 8, somando as duas jornadas."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um professor de Língua Portuguesa da SEDUC-AM?",
+        "a": "R$ 2.932,18 na jornada de 20 horas e R$ 5.864,31 na de 40 horas. O edital prevê ainda auxílio-alimentação de R$ 500,00, auxílio-transporte de R$ 220,00 na capital e auxílio-localidade de R$ 80,00 ou R$ 120,00 no interior, conforme o local de trabalho."
+      },
+      {
+        "id": "requisitos",
+        "q": "Qual é o requisito para professor de Língua Portuguesa da SEDUC-AM?",
+        "a": "Licenciatura Plena em Letras com habilitação em Língua Portuguesa. Para a vaga da Educação Especial, o edital pede também certificado de curso na área com pelo menos 360 horas. O diploma é apresentado na posse, e não na inscrição."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Cesgranrio para professor da SEDUC-AM?",
+        "a": "São 50 questões de cinco alternativas: 8 de Português, 3 de Matemática e Raciocínio Lógico, 3 de Geo-história do Amazonas, 2 de Informática e 4 de Legislação, com peso 1; 10 de Conhecimentos Pedagógicos e 20 de língua e literatura, com peso 2. O total é de 80 pontos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai de Língua Portuguesa na prova de professor da SEDUC-AM?",
+        "a": "Linguagem, funções e gêneros; variação e preconceito linguístico; fonologia e Acordo Ortográfico; morfossintaxe; semântica, figuras e versificação; coesão, coerência e intertextualidade; teoria literária; literaturas portuguesa, brasileira e africanas; literatura indígena e amazonense; ensino de gramática, letramentos, avaliação da escrita, BNCC, Referencial Curricular Amazonense e Lei nº 14.945/2024."
+      },
+      {
+        "id": "literatura",
+        "q": "A apostila traz literatura amazonense?",
+        "a": "Sim. O edital cobra, e o módulo 29 trata do tema: Muhuraida, o romance da borracha, o Clube da Madrugada, Violeta Branca, Luiz Bacellar, Astrid Cabral, Thiago de Mello, Márcio Souza, Milton Hatoum e Márcia Kambeba, com questões comentadas."
+      },
+      {
+        "id": "duas-portuguesas",
+        "q": "A Língua Portuguesa dos básicos é a mesma dos específicos?",
+        "a": "Não. Nos básicos são 8 questões de interpretação e gramática, para todos os professores. Nos específicos são 20, com peso 2, sobre linguística, literatura e ensino da língua. A apostila tem módulos separados para cada parte."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima para professor da SEDUC-AM?",
+        "a": "É preciso fazer pelo menos 40 dos 80 pontos e não zerar nenhum bloco. Não existe mínimo por matéria."
+      },
+      {
+        "id": "redacao",
+        "q": "Tem redação para professor de Língua Portuguesa da SEDUC-AM?",
+        "a": "Sim, no mesmo dia da objetiva. É um texto dissertativo-argumentativo que vale 100 pontos, com mínimo de 50. A redação só elimina: a nota não entra na classificação."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para professor da SEDUC-AM?",
+        "a": "Sim, com até 10 pontos, apenas classificatória. A nota final soma a objetiva e os títulos."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEDUC-AM para professor?",
+        "a": "Está prevista para 21/03/2027, domingo de manhã, das 8h às 12h no horário de Manaus. As 4 horas valem para a objetiva e para a redação. O cartão de confirmação sai em 03/03/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova da SEDUC-AM?",
+        "a": "Em Manaus e nos outros 61 municípios do Amazonas. O endereço exato aparece no cartão de confirmação."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição para professor da SEDUC-AM?",
+        "a": "De 29/12/2026 a 25/01/2027, no site da Cesgranrio, com pagamento até 27/01/2027. O pedido de isenção da taxa vai até 08/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para professor da SEDUC-AM?",
+        "a": "R$ 73,30 para a vaga de 20 horas e R$ 146,60 para a de 40 horas."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Posso me inscrever para professor de 20 e de 40 horas na SEDUC-AM?",
+        "a": "Não nas duas ao mesmo tempo, porque as provas são no mesmo turno. Só é possível fazer duas inscrições em turnos diferentes, com uma taxa para cada uma."
+      },
+      {
+        "id": "pne-novo",
+        "q": "A apostila já traz o novo Plano Nacional de Educação?",
+        "a": "Sim. Traz a Lei nº 15.388/2026, com quadro das mudanças em relação ao plano anterior."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEDUC-AM?",
+        "a": "Dois anos, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEDUC-AM 2027 Professor de Língua Portuguesa PDF",
+    "seoDescription": "Apostila SEDUC-AM Professor de Língua Portuguesa (Cesgranrio), prova 21/03/2027 em Manaus e no interior: 1.332 questões e audiobook. R$ 25,90.",
+    "storefront": {
+      "badge": "SEDUC-AM 2027 • LÍNGUA PORTUGUESA • CESGRANRIO",
+      "cover3d": "/assets/capa-seduc-am-professor-lingua-portuguesa-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-AM: 477 vagas para professor de Língua Portuguesa em Manaus e no interior, com até R$ 5.864,31. 1.332 questões comentadas",
+      "shortTag": "SEDUC-AM · Português",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "928 páginas ilustradas: língua, literatura, pedagógicos, básicos e redação"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 50 questões. As outras 1.182, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Lei Seca e Amazonas",
+          "detalhe": "LDB, ECA, novo PNE, Lei 14.945, Constituição do Amazonas e leis do magistério, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Professor 20h e 40h · Edital 01/2026 · Banca Cesgranrio · Prova em 21/03/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-am-professor-lingua-portuguesa-2027-simulados-3d.webp",
+        "/assets/capa-seduc-am-professor-lingua-portuguesa-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+        "cargo": "Professor de Língua Portuguesa (20h e 40h)",
+        "salario": "R$ 2.932,18 (20h) e R$ 5.864,31 (40h)",
+        "vagas": 477,
+        "taxa": "R$ 73,30 (20h) e R$ 146,60 (40h)",
+        "inscricoes": "29/12/2026 a 25/01/2027",
+        "requisito": "Licenciatura Plena em Letras com habilitação em Língua Portuguesa",
+        "url": "https://www.cesgranrio.org.br/",
+        "paginas": 928,
+        "questoes": 1332
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "Edital nº 01/2026 da SEDUC-AM, publicado em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; provas objetiva e de redação previstas para 21/03/2027, de manhã, em Manaus e nos outros 61 municípios",
+      "sourceUrl": "https://www.cesgranrio.org.br/"
+    },
+    "regiao": {
+      "uf": "AM",
+      "estado": "Amazonas",
+      "cidade": "Manaus",
+      "texto": "As provas da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. Professor de Língua Portuguesa tem vaga em todos eles: são 224 em Manaus e 253 no interior, de Autazes e Manicoré a Carauari, Barreirinha e Atalaia do Norte."
+    },
+    "guia": "concurso-seduc-am-2027"
+  },
+  "seduc-am-assistente-tecnico-2027": {
+    "slug": "seduc-am-assistente-tecnico-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Assistente Técnico",
+    "examBoard": "Fundação Cesgranrio",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-AM 2027 Assistente Técnico (Cesgranrio) em PDF + audiobook",
+    "shortName": "SEDUC-AM — Assistente Técnico",
+    "edition": "Pós-edital · edição de 31/12/2026 · Editais nº 01 e nº 02/2026, de 28/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos de nível médio que disputam as vagas de Assistente Técnico da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas",
+    "currency": "brl",
+    "priceCents": 2590,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_AM_ASSISTENTE_TECNICO_2027",
+    "description": "Apostila digital para Assistente Técnico da SEDUC-AM, nível médio, 30 horas, feita pelos Editais nº 01/2026 e nº 02/2026, da Cesgranrio. PDF de 614 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 3 volumes: conhecimentos gerais, conhecimentos específicos, e simulados com lei seca. São 893 questões comentadas de cinco alternativas, contando os 3 simulados de 40 questões, e 91 ilustrações. Os específicos, que valem 40 dos 60 pontos, trazem princípios da Administração Pública, descentralização, organizações e departamentalização, gestão da qualidade e de resultados, Arquivologia com protocolo e temporalidade, atendimento pessoal e telefônico, ética, Estatuto dos servidores do Amazonas (Lei nº 1.762/1986), LGPD, Lei de Acesso à Informação, redação oficial e processo eletrônico com o SIGED. Para o Edital nº 02, há um módulo sobre escola indígena e direitos dos povos indígenas. Os gerais cobrem Língua Portuguesa, Raciocínio Lógico-Matemático, Geo-história do Amazonas, Informática, LDB, ECA, Constituição do Amazonas e a carreira da SEDUC na Lei nº 3.951/2013. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 614 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelos Editais nº 01 e nº 02/2026 da SEDUC-AM",
+      "91 ilustrações em preto e branco: protocolo, três idades do arquivo, padrão ofício, prazos da Lei de Acesso e outras",
+      "893 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados de 40 questões na divisão do edital: 20 gerais e 20 específicas",
+      "Um módulo para cada parte dos Específicos, que valem dois terços da nota",
+      "Estatuto do servidor do Amazonas explicado artigo por artigo, com prazos e penas em quadros",
+      "Redação oficial pela 3ª edição do Manual da Presidência",
+      "Processo eletrônico do Amazonas: Lei nº 4.040/2014 e SIGED",
+      "Módulo de escola indígena para quem vai pelo Edital nº 02",
+      "Lei seca nacional e estadual no mesmo PDF, e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-am-assistente-tecnico-2027/images/capa.png",
+      "pdfKey": "seduc-am-assistente-tecnico-2027/docs/apostila-seduc-am-assistente-tecnico-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_AM_Assistente_Tecnico.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-AM Assistente Técnico (revisão da véspera)",
+        "key": "seduc-am-assistente-tecnico-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_AM_Assistente_Tecnico.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Raciocínio lógico, História, Geografia e cultura do Amazonas",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/02-raciocinio-logico-e-amazonas.mp3",
+          "downloadName": "02-raciocinio-logico-e-amazonas.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Informática, legislação educacional e servidor público",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/03-informatica-e-legislacao.mp3",
+          "downloadName": "03-informatica-e-legislacao.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Administração Pública e organizações",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/04-administracao-publica-e-organizacoes.mp3",
+          "downloadName": "04-administracao-publica-e-organizacoes.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Gestão pública contemporânea e Arquivologia",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/05-gestao-publica-e-arquivo.mp3",
+          "downloadName": "05-gestao-publica-e-arquivo.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Atendimento, conduta e Estatuto do servidor",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/06-atendimento-e-estatuto-do-servidor.mp3",
+          "downloadName": "06-atendimento-e-estatuto-do-servidor.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Acesso à informação e proteção de dados",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/07-acesso-a-informacao-e-lgpd.mp3",
+          "downloadName": "07-acesso-a-informacao-e-lgpd.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Redação oficial, processo eletrônico e escola indígena",
+          "key": "seduc-am-assistente-tecnico-2027/audio/pt-br-v1/08-redacao-oficial-e-processo-eletronico.mp3",
+          "downloadName": "08-redacao-oficial-e-processo-eletronico.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEDUC-AM para Assistente Técnico?",
+        "a": "R$ 25,90 em pagamento único, com PDF de 614 páginas em formato de livro 7 x 10, 91 ilustrações, 893 questões comentadas, 3 simulados, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Assistente Técnico da SEDUC-AM é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 614 páginas em 3 volumes. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de Assistente Técnico tem o concurso da SEDUC Amazonas?",
+        "a": "São 515: 482 no Edital nº 01/2026, da rede regular, e 33 no Edital nº 02/2026, só para candidatos indígenas."
+      },
+      {
+        "id": "vagas-manaus",
+        "q": "Quantas vagas de Assistente Técnico há em Manaus?",
+        "a": "São 135, todas no Edital nº 01/2026."
+      },
+      {
+        "id": "vagas-interior",
+        "q": "Tem vaga de Assistente Técnico da SEDUC-AM no interior do Amazonas?",
+        "a": "Sim, em todos os municípios. São 380 vagas no interior, somando os dois editais. São Gabriel da Cachoeira tem 18, Parintins 13, Itacoatiara 12, Borba 11 e Tabatinga 11. Coari, Manacapuru, Maués e Barreirinha têm 10 cada."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um Assistente Técnico da SEDUC-AM?",
+        "a": "R$ 2.512,38 por 30 horas semanais: vencimento de R$ 2.020,22 mais GRATEDUC de R$ 492,16. O edital prevê ainda auxílio-alimentação de R$ 500,00, auxílio-transporte de R$ 220,00 na capital e auxílio-localidade de R$ 80,00 ou R$ 120,00 no interior."
+      },
+      {
+        "id": "requisitos",
+        "q": "Qual é o requisito para Assistente Técnico da SEDUC-AM?",
+        "a": "Ensino médio completo, ou curso técnico equivalente, e conhecimento básico em informática. As vagas do Edital nº 02 são só para candidatos indígenas, que comprovam essa condição e apresentam Ata ou Carta de Anuência da comunidade."
+      },
+      {
+        "id": "faz",
+        "q": "O que faz um Assistente Técnico da SEDUC-AM?",
+        "a": "Prepara relatórios, dá apoio técnico, redige, digita e controla processos e expedientes e atende o público na escola ou na unidade administrativa."
+      },
+      {
+        "id": "assistente-administrativo",
+        "q": "O concurso da SEDUC-AM tem vaga de assistente administrativo?",
+        "a": "O cargo com esse trabalho se chama Assistente Técnico nos editais de 2026. É de nível médio, faz a rotina administrativa das escolas e da Secretaria e tem 515 vagas. Nenhum dos dois editais traz um cargo chamado Assistente Administrativo."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Cesgranrio para Assistente Técnico da SEDUC-AM?",
+        "a": "São 40 questões de cinco alternativas em 3 horas e 30 minutos: 8 de Português, 4 de Raciocínio Lógico-Matemático, 3 de Geo-história do Amazonas, 3 de Informática e 2 de Legislação, com peso 1; e 20 de Conhecimentos Específicos, com peso 2. O total é de 60 pontos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai nos Conhecimentos Específicos de Assistente Técnico?",
+        "a": "Administração Pública, organizações, gestão da qualidade e de resultados, Arquivologia, atendimento pessoal e telefônico, conduta e ética, Estatuto dos servidores do Amazonas, LGPD, redação oficial, Lei de Acesso à Informação e processo administrativo eletrônico. No Edital nº 02 entram a escola indígena e os arts. 231 e 232 da Constituição."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima para Assistente Técnico da SEDUC-AM?",
+        "a": "É preciso fazer pelo menos 30 dos 60 pontos e não zerar nenhum dos dois blocos, Conhecimentos Gerais e Conhecimentos Específicos. Não existe nota mínima por matéria."
+      },
+      {
+        "id": "redacao",
+        "q": "Tem redação para Assistente Técnico da SEDUC-AM?",
+        "a": "Não. A prova é só objetiva. Também não há prova de títulos: a nota final é a da objetiva."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova de Assistente Técnico da SEDUC-AM?",
+        "a": "Está prevista para 21/03/2027, domingo à tarde, das 13h às 16h30 no horário de Manaus. O cartão de confirmação sai em 03/03/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova da SEDUC-AM?",
+        "a": "No Edital nº 01, em Manaus e nos outros 61 municípios do Amazonas. No Edital nº 02, da educação indígena, em 40 municípios do interior, sem Manaus. Você escolhe a cidade de prova na inscrição, e o endereço sai no cartão de confirmação."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição para Assistente Técnico da SEDUC-AM?",
+        "a": "De 29/12/2026 a 25/01/2027, no site da Cesgranrio, com pagamento até 27/01/2027. O pedido de isenção da taxa vai até 08/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para Assistente Técnico da SEDUC-AM?",
+        "a": "R$ 50,50."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Posso fazer a prova de Assistente Técnico e a de Professor da SEDUC-AM?",
+        "a": "Sim, se você tiver os requisitos dos dois cargos. A de professor é de manhã e a de Assistente Técnico é à tarde. São duas inscrições e duas taxas. Já Assistente Técnico e Merendeiro são no mesmo turno."
+      },
+      {
+        "id": "indigena",
+        "q": "A apostila serve para o Edital nº 02, das vagas indígenas?",
+        "a": "Sim. A divisão da prova é a mesma, e há um módulo sobre a organização da escola indígena e os direitos dos povos indígenas, que só esse edital cobra nos Específicos."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEDUC-AM?",
+        "a": "Dois anos, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEDUC-AM 2027 Assistente Técnico PDF",
+    "seoDescription": "Apostila SEDUC-AM Assistente Técnico (Cesgranrio), prova 21/03/2027 em Manaus e no interior: 893 questões e audiobook. R$ 25,90.",
+    "storefront": {
+      "badge": "SEDUC-AM 2027 • ASSISTENTE TÉCNICO • CESGRANRIO",
+      "cover3d": "/assets/capa-seduc-am-assistente-tecnico-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-AM: 515 vagas de nível médio para Assistente Técnico em Manaus e no interior, com R$ 2.512,38 por 30 horas. 893 questões comentadas",
+      "shortTag": "SEDUC-AM · Assistente Técnico",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "614 páginas ilustradas: gerais, específicos e lei seca"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 40 questões. As outras 773, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Estatuto e Lei Seca",
+          "detalhe": "Lei 1.762, Lei 3.951, Lei de Acesso, LGPD, LDB e Constituição do Amazonas, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Nível médio · 30h · Editais 01 e 02/2026 · Banca Cesgranrio · Prova em 21/03/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-am-assistente-tecnico-2027-simulados-3d.webp",
+        "/assets/capa-seduc-am-assistente-tecnico-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+        "cargo": "Assistente Técnico (30h)",
+        "salario": "R$ 2.512,38",
+        "vagas": 515,
+        "taxa": "R$ 50,50",
+        "inscricoes": "29/12/2026 a 25/01/2027",
+        "requisito": "Ensino médio completo ou curso técnico equivalente, e informática básica",
+        "url": "https://www.cesgranrio.org.br/",
+        "paginas": 614,
+        "questoes": 893
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "Editais nº 01/2026 e nº 02/2026 da SEDUC-AM, publicados em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; prova objetiva prevista para 21/03/2027, à tarde, em Manaus e nos outros 61 municípios (Edital nº 01) ou em 40 municípios do interior (Edital nº 02)",
+      "sourceUrl": "https://www.cesgranrio.org.br/"
+    },
+    "regiao": {
+      "uf": "AM",
+      "estado": "Amazonas",
+      "cidade": "Manaus",
+      "texto": "As provas do Edital nº 01 da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As do Edital nº 02 ficam em 40 municípios do interior. Assistente Técnico tem vaga em todos eles: são 135 em Manaus e 380 no interior, de Parintins e Itacoatiara a São Gabriel da Cachoeira, Barreirinha e Coari."
+    },
+    "guia": "concurso-seduc-am-2027"
+  },
+  "seduc-am-merendeiro-2027": {
+    "slug": "seduc-am-merendeiro-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Merendeiro",
+    "examBoard": "Fundação Cesgranrio",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-AM 2027 Merendeiro (Cesgranrio) em PDF + audiobook",
+    "shortName": "SEDUC-AM — Merendeiro",
+    "edition": "Pós-edital · edição de 31/12/2026 · Editais nº 01 e nº 02/2026, de 28/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Candidatos de nível fundamental que disputam as vagas de Merendeiro da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas",
+    "currency": "brl",
+    "priceCents": 2590,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_AM_MERENDEIRO_2027",
+    "description": "Apostila digital para Merendeiro e Merendeira da SEDUC-AM, 30 horas, feita pelos Editais nº 01/2026 e nº 02/2026, da Cesgranrio. O texto usa frases curtas e palavras simples. PDF de 226 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 523 questões comentadas de cinco alternativas, contando os 3 simulados de 40 questões, e 54 ilustrações. Os Específicos, que valem 40 dos 60 pontos, trazem higiene pessoal, lavagem das mãos, limpeza da cozinha, recebimento e estoque, validade, preparo e temperatura, fogão, facas e EPI, desperdício e relacionamento na escola. Os gerais cobrem Português do dia a dia, Matemática com receitas e medidas, Geo-história do Amazonas, uso do celular e legislação, com o Estatuto do servidor e o PNAE. Um módulo prepara para a prova prática, com os cinco critérios do edital e um treino de 30 minutos. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 226 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), feito pelos Editais nº 01 e nº 02/2026 da SEDUC-AM",
+      "54 ilustrações em preto e branco: termômetro da cozinha, lavagem das mãos, etiqueta, EPI e outras",
+      "523 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados de 40 questões na divisão do edital: 20 gerais e 20 específicas",
+      "Módulo da prova prática: os cinco critérios de nota, o que vestir e um treino de 30 minutos",
+      "Matemática com receitas, quilos, litros e número de alunos",
+      "Regras da RDC nº 216 da Anvisa em linguagem simples",
+      "PNAE com as regras de 2026: Resolução nº 4 e 45% para a agricultura familiar",
+      "Alimentos do Amazonas: mandioca, tucupi, tacacá, frutas e peixes",
+      "Lei seca no mesmo PDF, e audiobook em 8 capítulos + resumo narrado para quem prefere ouvir",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-am-merendeiro-2027/images/capa.png",
+      "pdfKey": "seduc-am-merendeiro-2027/docs/apostila-seduc-am-merendeiro-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_AM_Merendeiro.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-AM Merendeiro (revisão da véspera)",
+        "key": "seduc-am-merendeiro-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_AM_Merendeiro.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e o Português do dia a dia",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/01-a-prova-e-o-portugues.mp3",
+          "downloadName": "01-a-prova-e-o-portugues.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática da cozinha",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/02-matematica-da-cozinha.mp3",
+          "downloadName": "02-matematica-da-cozinha.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Amazonas, alimentos regionais e celular",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/03-amazonas-e-celular.mp3",
+          "downloadName": "03-amazonas-e-celular.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Deveres do servidor e alimentação escolar",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/04-servidor-e-alimentacao-escolar.mp3",
+          "downloadName": "04-servidor-e-alimentacao-escolar.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Alimentação saudável, contaminação e higiene pessoal",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/05-alimentacao-e-higiene-pessoal.mp3",
+          "downloadName": "05-alimentacao-e-higiene-pessoal.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Limpeza, água, lixo, recebimento e estoque",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/06-limpeza-e-estoque.mp3",
+          "downloadName": "06-limpeza-e-estoque.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Preparo, temperatura e segurança na cozinha",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/07-preparo-e-seguranca.mp3",
+          "downloadName": "07-preparo-e-seguranca.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Desperdício, relacionamento e prova prática",
+          "key": "seduc-am-merendeiro-2027/audio/pt-br-v1/08-desperdicio-relacionamento-e-prova-pratica.mp3",
+          "downloadName": "08-desperdicio-relacionamento-e-prova-pratica.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEDUC-AM para Merendeiro?",
+        "a": "R$ 25,90 em pagamento único, com PDF de 226 páginas em formato de livro 7 x 10, 54 ilustrações, 523 questões comentadas, 3 simulados, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "linguagem",
+        "q": "A apostila é fácil de ler para quem estudou pouco?",
+        "a": "Sim. As frases são curtas, as palavras são simples e os exemplos são da cozinha da escola. Quem prefere ouvir tem o audiobook completo e o resumo narrado."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Merendeiro da SEDUC-AM é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco e 226 páginas."
+      },
+      {
+        "id": "requisitos",
+        "q": "Qual escolaridade é exigida para Merendeiro da SEDUC-AM?",
+        "a": "Ensino fundamental incompleto. Basta ter concluído pelo menos o 2º ano, a antiga 1ª série, e ter conhecimento elementar de culinária. Nas vagas do Edital nº 02, só para candidatos indígenas, é preciso ainda a Ata ou Carta de Anuência da comunidade."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de Merendeiro tem o concurso da SEDUC Amazonas?",
+        "a": "São 331: 295 no Edital nº 01/2026, da rede regular, e 36 no Edital nº 02/2026, só para candidatos indígenas."
+      },
+      {
+        "id": "vagas-manaus",
+        "q": "Quantas vagas de merendeira há em Manaus?",
+        "a": "São 122, todas no Edital nº 01/2026."
+      },
+      {
+        "id": "vagas-interior",
+        "q": "Tem vaga de merendeira da SEDUC-AM no interior do Amazonas?",
+        "a": "Sim, em todos os 61 municípios do interior: são 209 vagas, somando os dois editais. São Gabriel da Cachoeira tem 17, Tefé 12, Manacapuru 10, Itacoatiara 9 e Iranduba 8. Parintins e Maués têm 5 cada."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um Merendeiro da SEDUC-AM?",
+        "a": "R$ 2.153,45 por 30 horas semanais: vencimento de R$ 1.555,71 mais GRATEDUC de R$ 597,74. O edital prevê ainda auxílio-alimentação de R$ 500,00, auxílio-transporte de R$ 220,00 na capital e auxílio-localidade de R$ 80,00 ou R$ 120,00 no interior."
+      },
+      {
+        "id": "faz",
+        "q": "O que faz um Merendeiro da SEDUC-AM?",
+        "a": "Prepara e distribui a merenda, cuida da copa, lava os utensílios e zela pela limpeza do material e do local de trabalho."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Cesgranrio para Merendeiro da SEDUC-AM?",
+        "a": "São duas etapas. A objetiva tem 40 questões de cinco alternativas em 3 horas e 30 minutos: 7 de Português, 5 de Matemática, 3 de Geo-história do Amazonas, 2 de Informática e 3 de Legislação, com peso 1; e 20 de Conhecimentos Específicos, com peso 2. O total é de 60 pontos. Depois vem a prova prática, de 100 pontos."
+      },
+      {
+        "id": "prova-pratica",
+        "q": "Como é a prova prática de merendeira da SEDUC-AM?",
+        "a": "A banca entrega uma ficha técnica e você prepara a receita em até 30 minutos. Os ingredientes, os equipamentos e os utensílios são fornecidos. A nota soma higiene pessoal e postura (20), manipulação dos alimentos e uso dos equipamentos (30), boas práticas de higiene e segurança (20), tempo (10) e produto final (20). Quem tira menos de 50 é eliminado."
+      },
+      {
+        "id": "prova-pratica-data",
+        "q": "Quando e onde é a prova prática de Merendeiro?",
+        "a": "Está prevista para 29 e 30/05/2027, nos municípios de concorrência ou em polos regionais, conforme o edital de convocação. A convocação está prevista para 24/05/2027."
+      },
+      {
+        "id": "vestir",
+        "q": "Como ir vestida para a prova prática?",
+        "a": "Com unhas curtas, limpas e sem esmalte, sem adornos, cabelo preso, calçado fechado e roupa adequada. Quem não cumpre não faz a prova."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima para Merendeiro da SEDUC-AM?",
+        "a": "Na objetiva, pelo menos 30 dos 60 pontos, sem zerar nenhum dos dois blocos, Conhecimentos Gerais e Conhecimentos Específicos. Na prática, pelo menos 50 dos 100 pontos. Não existe nota mínima por matéria."
+      },
+      {
+        "id": "nota-final",
+        "q": "Como é a nota final de Merendeiro?",
+        "a": "É duas vezes a nota da objetiva mais a nota da prática. O máximo é 220 pontos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai nos Conhecimentos Específicos de Merendeiro?",
+        "a": "Alimentação e preparo de refeições, higiene pessoal, lavagem das mãos, limpeza da cozinha, recebimento, armazenamento e validade, contaminação, cozimento e distribuição, uso de fogão, facas e panelas, prevenção de acidentes e EPI, desperdício e relacionamento na escola."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova de Merendeiro da SEDUC-AM?",
+        "a": "A objetiva está prevista para 21/03/2027, domingo à tarde, das 13h às 16h30 no horário de Manaus. O cartão de confirmação sai em 03/03/2027."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova da SEDUC-AM?",
+        "a": "No Edital nº 01, em Manaus e nos outros 61 municípios do Amazonas. No Edital nº 02, da educação indígena, em 40 municípios do interior, sem Manaus. Você escolhe a cidade de prova na inscrição, e o endereço sai no cartão de confirmação."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição para Merendeiro da SEDUC-AM?",
+        "a": "De 29/12/2026 a 25/01/2027, no site da Cesgranrio, com pagamento até 27/01/2027. O pedido de isenção da taxa vai até 08/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para Merendeiro da SEDUC-AM?",
+        "a": "R$ 38,89."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Posso fazer a prova de Merendeiro e a de Assistente Técnico da SEDUC-AM?",
+        "a": "Não. As duas provas são no mesmo turno, à tarde."
+      },
+      {
+        "id": "indigena",
+        "q": "A apostila serve para o Edital nº 02, das vagas indígenas?",
+        "a": "Sim. O programa de Merendeiro e a divisão da prova são iguais nos dois editais."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEDUC-AM?",
+        "a": "Dois anos, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEDUC-AM 2027 Merendeiro PDF",
+    "seoDescription": "Apostila SEDUC-AM Merendeiro (Cesgranrio), prova 21/03/2027 em Manaus e no interior: 523 questões, prova prática e audiobook. R$ 25,90.",
+    "storefront": {
+      "badge": "SEDUC-AM 2027 • MERENDEIRO • CESGRANRIO",
+      "cover3d": "/assets/capa-seduc-am-merendeiro-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-AM: 331 vagas para Merendeiro em Manaus e no interior, com R$ 2.153,45 por 30 horas e só o 2º ano do fundamental. 523 questões comentadas",
+      "shortTag": "SEDUC-AM · Merendeiro",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "226 páginas ilustradas: gerais, específicos e lei seca"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados de 40 questões. As outras 403, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Prova Prática e Boas Práticas",
+          "detalhe": "Critérios da banca, treino de 30 minutos, higiene e temperaturas, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Fundamental incompleto · 30h · Editais 01 e 02/2026 · Banca Cesgranrio · Prova em 21/03/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-am-merendeiro-2027-simulados-3d.webp",
+        "/assets/capa-seduc-am-merendeiro-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+        "cargo": "Merendeiro (30h)",
+        "salario": "R$ 2.153,45",
+        "vagas": 331,
+        "taxa": "R$ 38,89",
+        "inscricoes": "29/12/2026 a 25/01/2027",
+        "requisito": "Ensino fundamental incompleto (2º ano concluído) e conhecimento elementar de culinária",
+        "url": "https://www.cesgranrio.org.br/",
+        "paginas": 226,
+        "questoes": 523
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "Editais nº 01/2026 e nº 02/2026 da SEDUC-AM, publicados em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; prova objetiva prevista para 21/03/2027, à tarde, em Manaus e nos outros 61 municípios (Edital nº 01) ou em 40 municípios do interior (Edital nº 02)",
+      "sourceUrl": "https://www.cesgranrio.org.br/"
+    },
+    "regiao": {
+      "uf": "AM",
+      "estado": "Amazonas",
+      "cidade": "Manaus",
+      "texto": "As provas do Edital nº 01 da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As do Edital nº 02 ficam em 40 municípios do interior. Merendeiro tem vaga em todos os 62 municípios: são 122 em Manaus e 209 no interior, de Tefé, Manacapuru e Itacoatiara a São Gabriel da Cachoeira, Barreirinha e Coari."
+    },
+    "guia": "concurso-seduc-am-2027"
+  },
+  "seduc-am-pedagogo-2027": {
+    "slug": "seduc-am-pedagogo-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Pedagogo",
+    "examBoard": "Fundação Cesgranrio",
+    "category": "Concursos públicos",
+    "name": "Apostila SEDUC-AM 2027 Pedagogo (Cesgranrio) em PDF + audiobook",
+    "shortName": "SEDUC-AM — Pedagogo",
+    "edition": "Pós-edital · edição de 29/12/2026 · Editais nº 01/2026 e nº 02/2026, de 28/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Licenciados em Pedagogia que disputam as vagas de Pedagogo da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas",
+    "currency": "brl",
+    "priceCents": 2590,
+    "stripePriceEnv": "STRIPE_PRICE_SEDUC_AM_PEDAGOGO_2027",
+    "description": "Apostila digital para Pedagogo da SEDUC-AM, 20 e 40 horas, feita pelos Editais nº 01/2026 (rede regular) e nº 02/2026 (educação escolar indígena), da Cesgranrio. PDF de 748 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 3 volumes: conhecimentos básicos e legislação, conhecimentos específicos, e simulados com lei seca. São 1.078 questões comentadas de cinco alternativas, contando os 3 simulados, dois no modelo do Edital 01 e um no do Edital 02, e 88 ilustrações que ajudam a memorizar. Traz Língua Portuguesa, Matemática e Raciocínio Lógico, Geo-história do Amazonas, Informática com LGPD, LDB, ECA, Plano Nacional de Educação de 2026, Constituição do Amazonas, Estatuto do Magistério, plano de carreira e estatuto do servidor. Nos específicos: fundamentos e história da educação, concepções pedagógicas, psicologia da aprendizagem, gestão democrática, projeto político-pedagógico, currículo, avaliação, BNCC, Referencial Curricular Amazonense, Ensino Médio, Educação Especial na perspectiva inclusiva, SADEAM e Saeb, formação docente e educação escolar indígena. Inclui módulo de redação, lei seca nacional e estadual e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 748 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelos dois editais da SEDUC-AM de 28/12/2026",
+      "88 ilustrações em preto e branco para memorizar: linha do tempo do Amazonas, encontro das águas, zona de desenvolvimento proximal, currículo oculto e outras",
+      "1.078 questões comentadas com cinco alternativas, no formato da prova",
+      "3 simulados na divisão do edital: dois de 50 questões (Edital 01) e um de 40 (Edital 02, educação indígena)",
+      "Módulo de redação dissertativo-argumentativa, com método, modelos e propostas",
+      "Geo-história do Amazonas: Cabanagem, borracha, Zona Franca, rios, povos e cultura",
+      "Legislação do Amazonas: Constituição do Estado, Lei 1.778/1987, Lei 3.951/2013 e Lei 1.762/1986",
+      "Referencial Curricular Amazonense, SADEAM, Saeb e BNCC explicados com exemplos de escola",
+      "Educação Especial com as regras de 2025 e educação escolar indígena para o Edital 02",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seduc-am-pedagogo-2027/images/capa.png",
+      "pdfKey": "seduc-am-pedagogo-2027/docs/apostila-seduc-am-pedagogo-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEDUC_AM_Pedagogo.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEDUC-AM Pedagogo (revisão da véspera)",
+        "key": "seduc-am-pedagogo-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEDUC_AM_Pedagogo.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática e raciocínio lógico",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/02-matematica-e-raciocinio-logico.mp3",
+          "downloadName": "02-matematica-e-raciocinio-logico.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "História, Geografia e cultura do Amazonas",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/03-geo-historia-do-amazonas.mp3",
+          "downloadName": "03-geo-historia-do-amazonas.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Informática, proteção de dados e servidor público",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/04-informatica-e-servidor-publico.mp3",
+          "downloadName": "04-informatica-e-servidor-publico.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Legislação educacional nacional e do Amazonas",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/05-legislacao-educacional.mp3",
+          "downloadName": "05-legislacao-educacional.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Fundamentos, psicologia da aprendizagem e gestão democrática",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/06-fundamentos-psicologia-e-gestao.mp3",
+          "downloadName": "06-fundamentos-psicologia-e-gestao.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Currículo, avaliação, diretrizes e Educação Especial",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/07-curriculo-avaliacao-e-inclusao.mp3",
+          "downloadName": "07-curriculo-avaliacao-e-inclusao.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "SADEAM, trabalho do pedagogo, educação indígena e redação",
+          "key": "seduc-am-pedagogo-2027/audio/pt-br-v1/08-sadeam-pedagogo-indigena-e-redacao.mp3",
+          "downloadName": "08-sadeam-pedagogo-indigena-e-redacao.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEDUC-AM para Pedagogo?",
+        "a": "R$ 25,90 em pagamento único, com PDF de 748 páginas em formato de livro 7 x 10, 88 ilustrações, 1.078 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Pedagogo da SEDUC-AM é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), e o miolo é todo em preto e branco. São 748 páginas em 3 volumes. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "edital-01-02",
+        "q": "A apostila serve para o Edital 01 e para o Edital 02 da SEDUC-AM?",
+        "a": "Sim. O Edital 01 é o da rede regular e o Edital 02 é o da educação escolar indígena. O programa comum está nos módulos 1 a 20. O módulo 21 traz a Educação Escolar Indígena, bloco de 10 questões que só existe no Edital 02, e há um simulado de 40 questões nesse modelo."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um pedagogo da SEDUC-AM?",
+        "a": "R$ 2.932,18 na jornada de 20 horas e R$ 5.864,31 na de 40 horas. O edital prevê ainda auxílio-alimentação de R$ 500,00, auxílio-transporte de R$ 220,00 na capital e auxílio-localidade de R$ 80,00 ou R$ 120,00 no interior, conforme o local de trabalho."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas de pedagogo tem o concurso da SEDUC Amazonas?",
+        "a": "São 396 no Edital nº 01/2026: 366 de 20 horas e 30 de 40 horas. No Edital nº 02/2026, da educação escolar indígena, são mais 37 vagas de 20 horas, só para candidatos indígenas."
+      },
+      {
+        "id": "vagas-manaus",
+        "q": "Quantas vagas de pedagogo há em Manaus?",
+        "a": "No Edital nº 01/2026, Manaus tem 100 vagas de 20 horas, contando 1 na comunidade Três Unidos e 1 em unidades prisionais e socioeducativas, e 20 vagas de 40 horas."
+      },
+      {
+        "id": "vagas-interior",
+        "q": "Tem vaga de pedagogo da SEDUC-AM no interior do Amazonas?",
+        "a": "Sim. Há vagas de pedagogo em todos os municípios do Estado no Edital nº 01/2026. Manacapuru tem 21, Boca do Acre 15, Barreirinha 11, Borba 11, Coari 10 e Tefé 10, somando as duas jornadas."
+      },
+      {
+        "id": "requisitos",
+        "q": "Qual é o requisito para pedagogo da SEDUC-AM?",
+        "a": "Licenciatura Plena em Pedagogia. O diploma é apresentado na posse, e não na inscrição."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEDUC-AM para Pedagogo?",
+        "a": "Está prevista para 21/03/2027, domingo de manhã, das 8h às 12h no horário de Manaus. As 4 horas valem para a objetiva e para a redação. O cartão de confirmação sai em 03/03/2027."
+      },
+      {
+        "id": "inscricao",
+        "q": "Até quando vai a inscrição da SEDUC-AM?",
+        "a": "De 29/12/2026 a 25/01/2027, no site da Cesgranrio, com pagamento até 27/01/2027. O pedido de isenção da taxa vai até 08/01/2027."
+      },
+      {
+        "id": "taxa",
+        "q": "Qual é a taxa de inscrição para pedagogo?",
+        "a": "R$ 73,30 para a vaga de 20 horas e R$ 146,60 para a de 40 horas."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova da SEDUC-AM?",
+        "a": "No Edital nº 01, em Manaus e nos outros 61 municípios do Amazonas. No Edital nº 02, da educação indígena, em 40 municípios do interior, sem Manaus. Você escolhe a cidade de prova na inscrição, e o endereço sai no cartão de confirmação."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Cesgranrio para Pedagogo da SEDUC-AM?",
+        "a": "No Edital 01 são 50 questões de cinco alternativas: 8 de Português, 3 de Matemática e Raciocínio Lógico, 3 de Geo-história do Amazonas, 2 de Informática e 4 de Legislação, com peso 1, e 30 de Conhecimentos Específicos, com peso 2. O total é de 80 pontos. No Edital 02 são 40 questões e 64 pontos."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima da SEDUC-AM?",
+        "a": "É preciso fazer pelo menos 50% do total de pontos, ou seja, 40 de 80 no Edital 01 e 32 de 64 no Edital 02, e não zerar nenhum bloco. Não existe mínimo por matéria."
+      },
+      {
+        "id": "redacao",
+        "q": "Tem redação para pedagogo da SEDUC-AM?",
+        "a": "Sim, no mesmo dia da objetiva. É um texto dissertativo-argumentativo que vale 100 pontos, com mínimo de 50. A redação só elimina: a nota não entra na classificação."
+      },
+      {
+        "id": "redacoes-corrigidas",
+        "q": "Quantas redações a SEDUC-AM vai corrigir?",
+        "a": "Na ampla concorrência, até 6 vezes o número de vagas da lista em que o candidato concorre. Por isso, passar do mínimo na objetiva não garante a correção."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para pedagogo?",
+        "a": "Sim, com até 10 pontos, apenas classificatória. A nota final soma a objetiva e os títulos."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Pedagogo da SEDUC-AM?",
+        "a": "Fundamentos e história da educação, concepções pedagógicas, psicologia e teorias da aprendizagem, gestão democrática e projeto político-pedagógico, currículo, competências, projetos, avaliação e análise de erros, diretrizes curriculares, Ensino Médio, BNCC e Referencial Curricular Amazonense, Educação Especial inclusiva, SADEAM e Saeb, formação docente e EJA."
+      },
+      {
+        "id": "geo-historia",
+        "q": "O que estudar de Geo-história do Amazonas para a SEDUC-AM?",
+        "a": "Ocupação indígena, missões, Capitania do Rio Negro, Cabanagem, Província do Amazonas, ciclo da borracha, Zona Franca de Manaus, relevo, rios, clima, vegetação, população, economia e cultura. A apostila tem dois módulos só para isso."
+      },
+      {
+        "id": "leis-am",
+        "q": "Quais leis do Amazonas caem para pedagogo?",
+        "a": "A Constituição do Estado, o Estatuto do Magistério (Lei nº 1.778/1987), o plano de carreira (Lei nº 3.951/2013), o Estatuto dos Funcionários Públicos Civis (Lei nº 1.762/1986) e normas do Conselho Estadual de Educação. A lei seca vem no próprio PDF."
+      },
+      {
+        "id": "pne-novo",
+        "q": "A apostila já traz o novo Plano Nacional de Educação?",
+        "a": "Sim. Traz a Lei nº 15.388/2026, com quadro das mudanças em relação ao plano anterior."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Dá para se inscrever em dois cargos da SEDUC-AM?",
+        "a": "Só em turnos diferentes, com uma taxa para cada inscrição. Pedagogo e Professor fazem prova de manhã. Assistente Técnico e Merendeiro fazem à tarde, das 13h às 16h30."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEDUC-AM?",
+        "a": "Dois anos, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEDUC-AM 2027 Pedagogo PDF",
+    "seoDescription": "Apostila SEDUC-AM Pedagogo (Cesgranrio), prova 21/03/2027 em Manaus e no interior: 1.078 questões, redação e audiobook. R$ 25,90.",
+    "storefront": {
+      "badge": "SEDUC-AM 2027 • PEDAGOGO • CESGRANRIO",
+      "cover3d": "/assets/capa-seduc-am-pedagogo-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEDUC-AM: 433 vagas para pedagogo em Manaus e no interior, com até R$ 5.864,31. 1.078 questões comentadas",
+      "shortTag": "SEDUC-AM · Pedagogo",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "748 páginas ilustradas: todo o programa dos dois editais e redação"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "3 simulados: dois de 50 questões e um de 40. As outras 938, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Lei Seca e Amazonas",
+          "detalhe": "LDB, ECA, novo PNE, Constituição do Amazonas e leis do magistério, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Pedagogo 20h e 40h · Editais 01 e 02 · Banca Cesgranrio · Prova em 21/03/2027",
+      "comboCovers": [
+        "/assets/capa-seduc-am-pedagogo-2027-simulados-3d.webp",
+        "/assets/capa-seduc-am-pedagogo-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM)",
+        "cargo": "Pedagogo (20h e 40h)",
+        "salario": "R$ 2.932,18 (20h) e R$ 5.864,31 (40h)",
+        "vagas": 433,
+        "taxa": "R$ 73,30 (20h) e R$ 146,60 (40h)",
+        "inscricoes": "29/12/2026 a 25/01/2027",
+        "requisito": "Licenciatura Plena em Pedagogia",
+        "url": "https://www.cesgranrio.org.br/",
+        "paginas": 748,
+        "questoes": 1078
+      },
+      "area": "educacao"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-03-21",
+      "confirmed": false,
+      "source": "Editais nº 01/2026 e nº 02/2026 da SEDUC-AM, publicados em 28/12/2026 (Cesgranrio) — inscrições de 29/12/2026 a 25/01/2027; provas objetiva e de redação previstas para 21/03/2027, de manhã, em Manaus e nos outros 61 municípios (Edital nº 01) ou em 40 municípios do interior (Edital nº 02)",
+      "sourceUrl": "https://www.cesgranrio.org.br/"
+    },
+    "regiao": {
+      "uf": "AM",
+      "estado": "Amazonas",
+      "cidade": "Manaus",
+      "texto": "As provas do Edital nº 01 da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As do Edital nº 02 ficam em 40 municípios do interior. As vagas de Pedagogo também estão espalhadas pelo Estado: da capital a cidades como Manacapuru, Parintins, Itacoatiara, Coari, Tefé e Tabatinga."
+    },
+    "guia": "concurso-seduc-am-2027"
+  },
   "seduc-ma-especialista-supervisao-escolar-2026": {
     "slug": "seduc-ma-especialista-supervisao-escolar-2026",
     "active": true,
@@ -30454,6 +32012,269 @@
         "url": "https://www.consulpam.com.br/",
         "paginas": 1510,
         "questoes": 2598
+      },
+      "area": "tecnico"
+    },
+    "funnel": {
+      "orderBump": [],
+      "upsell": [],
+      "crossSell": [],
+      "downsell": []
+    },
+    "exam": {
+      "date": "2027-04-25",
+      "confirmed": false,
+      "source": "Edital nº 001/2026 da SEEC-DF, DODF nº 235, de 21/12/2026 (Instituto Consulpam) — inscrições de 14/01/2027 a 05/02/2027; provas objetiva e discursiva previstas para 25/04/2027, em Brasília",
+      "sourceUrl": "https://www.consulpam.com.br/"
+    },
+    "regiao": {
+      "uf": "DF",
+      "estado": "Distrito Federal",
+      "cidade": "Brasília",
+      "texto": "As provas da SEEC-DF são aplicadas em Brasília, e os aprovados podem trabalhar em qualquer órgão da administração direta, autarquia ou fundação do Distrito Federal."
+    },
+    "guia": "concurso-seec-df-2027"
+  },
+  "seec-df-tecnico-estradas-2027": {
+    "slug": "seec-df-tecnico-estradas-2027",
+    "active": true,
+    "brand": "Trilha Aprova",
+    "contest": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Técnico de Planejamento Urbano e Infraestrutura, Técnico de Estradas",
+    "examBoard": "Consulpam (Instituto Consulpam)",
+    "category": "Concursos públicos",
+    "name": "Apostila SEEC-DF 2027 Técnico de Estradas (Consulpam) em PDF + audiobook",
+    "shortName": "SEEC-DF — Técnico de Estradas",
+    "edition": "Pós-edital · edição de 29/12/2026 · edital nº 001/2026, publicado no DODF nº 235, de 21/12/2026",
+    "author": "Trilha Aprova",
+    "audience": "Técnicos de estradas com graduação em qualquer área que disputam as 6 vagas e o cadastro de reserva da SEEC-DF, em Brasília",
+    "currency": "brl",
+    "priceCents": 4090,
+    "stripePriceEnv": "STRIPE_PRICE_SEEC_DF_TECNICO_ESTRADAS_2027",
+    "description": "Apostila digital para Técnico de Estradas da SEEC-DF, cargo de Analista-Técnico de Planejamento Urbano e Infraestrutura do Distrito Federal, feita pelo edital nº 001/2026 do Instituto Consulpam. PDF de 874 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, dividido em 3 volumes: conhecimentos gerais, conhecimentos específicos e lei seca. Os simulados e a lei seca já estão nessas páginas. São 2.623 questões comentadas de quatro alternativas, contando os 2 simulados de 80 questões na divisão da prova, e 70 ilustrações que ajudam a memorizar. Traz Português, atualidades e Distrito Federal, Lei Orgânica, LC 840/2011, Código de Ética, Matemática e Raciocínio Lógico, tecnologia da informação, Lei Maria da Penha e primeiros socorros. Nos específicos, segue os 10 itens do edital: escavação, carga, transporte, descarga e compactação, tempos de ciclo e produção mecânica; equipamentos de terraplenagem; equipamentos de pavimentação; veículos transportadores de cargas; veículos e equipamentos ferroviários; equipamentos complementares; controle tecnológico de compactação e pavimentação; controle geométrico de seções; especificações do DNIT; e custos pelo Sicro e pelo SINAPI. Inclui módulo da prova discursiva, cálculos resolvidos, lei seca e audiobook em 8 capítulos + resumo narrado.",
+    "proofPoints": [
+      "PDF de 874 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelo edital nº 001/2026 da SEEC-DF (Consulpam)",
+      "70 ilustrações em preto e branco para memorizar: curva de compactação, camadas do pavimento, ciclo do caminhão, escolha do rolo e outras",
+      "2.623 questões comentadas com quatro alternativas, no formato da prova",
+      "2 simulados de 80 questões na divisão do edital: 30 gerais e 50 de estradas",
+      "Módulo da prova discursiva, com método, temas e texto-modelo",
+      "Os 10 itens do programa de Estradas, com quadro que mostra onde está cada um",
+      "Tempo de ciclo, produção e equipe mecânica com contas resolvidas passo a passo",
+      "Especificações de serviço do DNIT conferidas na lista oficial de normas vigentes",
+      "Sicro e SINAPI explicados com exemplo de composição, BDI e transporte",
+      "Lei seca e audiobook em 8 capítulos + resumo narrado",
+      "Pagamento único — sem assinatura"
+    ],
+    "assets": {
+      "coverKey": "seec-df-tecnico-estradas-2027/images/capa.png",
+      "pdfKey": "seec-df-tecnico-estradas-2027/docs/apostila-seec-df-tecnico-estradas-2027.pdf",
+      "pdfDownloadName": "Trilha_Aprova_SEEC_DF_Tecnico_Estradas.pdf",
+      "summary": {
+        "id": "summary",
+        "title": "Resumo em áudio - SEEC-DF Técnico de Estradas (revisão da véspera)",
+        "key": "seec-df-tecnico-estradas-2027/audio/resumo.mp3",
+        "downloadName": "Resumo_SEEC_DF_Tecnico_Estradas.mp3"
+      },
+      "chapters": [
+        {
+          "id": "c1",
+          "title": "A prova e a Língua Portuguesa",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/01-a-prova-e-a-lingua-portuguesa.mp3",
+          "downloadName": "01-a-prova-e-a-lingua-portuguesa.mp3"
+        },
+        {
+          "id": "c2",
+          "title": "Matemática, lógica, atualidades e Distrito Federal",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/02-matematica-logica-e-atualidades.mp3",
+          "downloadName": "02-matematica-logica-e-atualidades.mp3"
+        },
+        {
+          "id": "c3",
+          "title": "Legislação do DF, Maria da Penha e primeiros socorros",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/03-legislacao-do-df-maria-da-penha-e-socorros.mp3",
+          "downloadName": "03-legislacao-do-df-maria-da-penha-e-socorros.mp3"
+        },
+        {
+          "id": "c4",
+          "title": "Tecnologia da informação e custos: Sicro e SINAPI",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/04-tecnologia-da-informacao-e-custos.mp3",
+          "downloadName": "04-tecnologia-da-informacao-e-custos.mp3"
+        },
+        {
+          "id": "c5",
+          "title": "Terraplenagem e controle tecnológico de solos",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/05-terraplenagem-e-solos.mp3",
+          "downloadName": "05-terraplenagem-e-solos.mp3"
+        },
+        {
+          "id": "c6",
+          "title": "Produção, equipamentos, veículos de carga e ferrovia",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/06-producao-equipamentos-e-ferrovia.mp3",
+          "downloadName": "06-producao-equipamentos-e-ferrovia.mp3"
+        },
+        {
+          "id": "c7",
+          "title": "Pavimentação asfáltica, drenagem e sinalização",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/07-pavimentacao-asfaltica-e-drenagem.mp3",
+          "downloadName": "07-pavimentacao-asfaltica-e-drenagem.mp3"
+        },
+        {
+          "id": "c8",
+          "title": "Concreto, normas do DNIT, controle geométrico e discursiva",
+          "key": "seec-df-tecnico-estradas-2027/audio/pt-br-v1/08-concreto-dnit-geometria-e-discursiva.mp3",
+          "downloadName": "08-concreto-dnit-geometria-e-discursiva.mp3"
+        }
+      ]
+    },
+    "faqExtra": [
+      {
+        "id": "preco",
+        "q": "Quanto custa a apostila da SEEC-DF para Técnico de Estradas?",
+        "a": "R$ 40,90 em pagamento único, com PDF de 874 páginas em formato de livro 7 x 10, 70 ilustrações, 2.623 questões comentadas, 2 simulados de 80 questões, módulo da discursiva, lei seca e audiobook incluso em 8 capítulos."
+      },
+      {
+        "id": "formato",
+        "q": "A apostila de Técnico de Estradas é boa para imprimir?",
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), e o miolo é todo em preto e branco. São 874 páginas em 3 volumes, com 70 ilustrações. Dá para imprimir um volume por vez ou ler na tela."
+      },
+      {
+        "id": "salario",
+        "q": "Quanto ganha um técnico de estradas na SEEC-DF?",
+        "a": "R$ 7.122,26 por mês, com jornada de 40 horas semanais. O cargo é de Analista-Técnico de Planejamento Urbano e Infraestrutura."
+      },
+      {
+        "id": "vagas",
+        "q": "Quantas vagas há para técnico de estradas no concurso da SEEC-DF em Brasília?",
+        "a": "O cargo é o de código 23 no edital. São 6 vagas imediatas: 3 de ampla concorrência, 2 para pessoas com deficiência e 1 para pessoas negras. Não há vaga imediata para hipossuficientes. Há mais 13 de cadastro de reserva: 6 de ampla concorrência, 2 para pessoas com deficiência, 3 para pessoas negras e 2 para hipossuficientes."
+      },
+      {
+        "id": "requisitos",
+        "q": "Precisa de faculdade para técnico de estradas na SEEC-DF?",
+        "a": "Sim. O edital pede graduação em qualquer área e mais o curso Técnico de Estradas, com registro no conselho de classe. Só o curso técnico não basta."
+      },
+      {
+        "id": "estradas-ou-edificacao",
+        "q": "Qual é a diferença entre Técnico de Estradas e Técnico em Edificação na SEEC-DF?",
+        "a": "São especialidades separadas no mesmo edital, com cursos técnicos e programas diferentes. Estradas tem 6 vagas e cobra terraplenagem, equipamentos, pavimentação, ferrovia, normas do DNIT e Sicro. Edificação tem 17 vagas e outro programa."
+      },
+      {
+        "id": "prova-data",
+        "q": "Quando é a prova da SEEC-DF para Técnico de Estradas?",
+        "a": "Está prevista para 25/04/2027, domingo de manhã, com 4h30 para as provas objetiva e discursiva. As inscrições vão de 14/01 a 05/02/2027, no site do Instituto Consulpam, com taxa de R$ 100,00 e pagamento até 08/02/2027."
+      },
+      {
+        "id": "dois-cargos",
+        "q": "Dá para fazer a prova de Analista-Técnico e a de Analista-Especialista?",
+        "a": "O edital permite mais de uma inscrição quando os turnos não coincidem. O Analista-Técnico faz prova de manhã e o Analista-Especialista, à tarde, no mesmo dia. É preciso cumprir os requisitos de cada cargo e pagar as duas taxas."
+      },
+      {
+        "id": "cidade",
+        "q": "Onde é a prova do concurso da SEEC-DF?",
+        "a": "Em Brasília. O edital prevê as provas objetiva e discursiva só no Distrito Federal. Quem vem de Goiás, de Minas Gerais ou de outro Estado precisa programar a viagem. O local exato sai em 22/04/2027."
+      },
+      {
+        "id": "onde-trabalha",
+        "q": "O técnico de estradas trabalha só na Secretaria de Economia do Distrito Federal?",
+        "a": "Não necessariamente. Os aprovados podem ser lotados em qualquer órgão da administração direta, autarquia ou fundação pública do Distrito Federal."
+      },
+      {
+        "id": "como-e-a-prova",
+        "q": "Como é a prova da Consulpam para Técnico de Estradas?",
+        "a": "São 80 questões de quatro alternativas: 30 de conhecimentos gerais e 50 específicas. As gerais são 10 de Português, 6 de Legislação e Ética, 3 de Atualidades, 3 de Matemática e Raciocínio Lógico, 3 de Tecnologia, 3 de Lei Maria da Penha e 2 de Primeiros Socorros."
+      },
+      {
+        "id": "nota-minima",
+        "q": "Qual é a nota mínima na SEEC-DF?",
+        "a": "São 15 pontos em 30 nos conhecimentos gerais, 25 em 50 nos específicos e 20 em 40 na discursiva. É preciso cumprir cada mínimo. O edital não prevê desconto por erro na prova objetiva. Na discursiva, cada erro de português tira 0,5 ponto, até 10."
+      },
+      {
+        "id": "discursiva",
+        "q": "Tem prova discursiva para Técnico de Estradas da SEEC-DF?",
+        "a": "Sim, no mesmo dia da objetiva: uma questão de 20 a 30 linhas sobre os conhecimentos específicos, valendo 40 pontos. Na ampla concorrência, são corrigidos os textos dos 37 mais bem classificados na objetiva, com os empates."
+      },
+      {
+        "id": "titulos",
+        "q": "Tem prova de títulos para Analista-Técnico na SEEC-DF?",
+        "a": "Não. A prova de títulos é só para Analista-Especialista. No cargo de Técnico de Estradas, contam a objetiva e a discursiva."
+      },
+      {
+        "id": "o-que-cai",
+        "q": "O que cai em Conhecimentos Específicos para Técnico de Estradas da SEEC-DF?",
+        "a": "Execução e controle de obras de infraestrutura de transportes, tempos de ciclo e produção mecânica, equipamentos de terraplenagem e de pavimentação, veículos de carga, veículos e equipamentos ferroviários, equipamentos complementares, controle tecnológico de compactação e pavimentação, controle geométrico de seções, especificações do DNIT e custos pelo Sicro e pelo SINAPI."
+      },
+      {
+        "id": "ferrovia",
+        "q": "Cai ferrovia na prova de Técnico de Estradas?",
+        "a": "Sim. O item 5 do programa é de veículos e equipamentos ferroviários, e o item 4 cita vagões e vagonetas. A apostila tem um módulo só para isso, com locomotivas, vagões e máquinas de via."
+      },
+      {
+        "id": "dnit",
+        "q": "Quais normas do DNIT estudar para a SEEC-DF?",
+        "a": "O edital pede especificações de materiais e serviços do DNIT, sem listar números. A apostila explica as de terraplenagem, pavimentação, drenagem e concreto na edição vigente, com os limites que costumam virar questão."
+      },
+      {
+        "id": "sicro",
+        "q": "Cai Sicro e SINAPI na prova da SEEC-DF?",
+        "a": "Sim, no item 10 do programa. A apostila mostra a composição de custo unitário, o custo horário dos equipamentos, o transporte por tonelada e quilômetro, o BDI e a diferença entre os dois sistemas."
+      },
+      {
+        "id": "calculos",
+        "q": "Cai cálculo na prova de Técnico de Estradas?",
+        "a": "O programa inclui tempo de ciclo e produção mecânica, controle de compactação e custos. A apostila traz um módulo só de contas resolvidas passo a passo."
+      },
+      {
+        "id": "leis-df",
+        "q": "Quais leis gerais do Distrito Federal estudar?",
+        "a": "A Lei Orgânica do DF, a Lei Complementar nº 840/2011, o Decreto nº 37.297/2016, do Código de Ética, e o Decreto nº 42.590/2021, da política para as mulheres. Todas estão no caderno de lei seca."
+      },
+      {
+        "id": "cotas",
+        "q": "O concurso da SEEC-DF tem cota para hipossuficiente?",
+        "a": "Sim. O edital reserva 20% para pessoas com deficiência, 20% para pessoas negras e 10% para hipossuficientes."
+      },
+      {
+        "id": "validade",
+        "q": "Qual é a validade do concurso da SEEC-DF?",
+        "a": "Dois anos, contados da publicação da homologação, com uma prorrogação possível por igual período."
+      }
+    ],
+    "seoTitle": "Apostila SEEC-DF 2027 Técnico de Estradas PDF",
+    "seoDescription": "Apostila SEEC-DF Técnico de Estradas, prova 25/04/2027 em Brasília: 2.623 questões, discursiva e audiobook. R$ 40,90.",
+    "storefront": {
+      "badge": "SEEC-DF 2027 • TÉCNICO DE ESTRADAS • CONSULPAM",
+      "cover3d": "/assets/capa-seec-df-tecnico-estradas-2027-completa-3d.webp",
+      "cta": "Comprar apostila com audiobook",
+      "headline": "SEEC-DF: 6 vagas e cadastro de reserva para técnico de estradas em Brasília, com salário de R$ 7.122,26. 2.623 questões comentadas",
+      "shortTag": "SEEC-DF · Técnico de Estradas",
+      "combo": [
+        {
+          "titulo": "Apostila Completa",
+          "detalhe": "874 páginas ilustradas: todo o programa, discursiva e contas"
+        },
+        {
+          "titulo": "Caderno de Simulados",
+          "detalhe": "2 simulados de 80 questões. As outras 2.463, também comentadas, ficam nos módulos"
+        },
+        {
+          "titulo": "Lei Seca e Custos de Obras",
+          "detalhe": "Decreto 7.983, Lei 14.133, LC 840 e Lei Orgânica, no mesmo PDF"
+        }
+      ],
+      "subheadline": "Analista-Técnico · Graduação + curso técnico · Banca Consulpam · Prova em 25/04/2027",
+      "comboCovers": [
+        "/assets/capa-seec-df-tecnico-estradas-2027-simulados-3d.webp",
+        "/assets/capa-seec-df-tecnico-estradas-2027-terceiro-3d.webp"
+      ],
+      "concurso": {
+        "local": "Secretaria de Estado de Economia do Distrito Federal (SEEC-DF)",
+        "cargo": "Analista-Técnico – Técnico de Estradas",
+        "salario": "R$ 7.122,26",
+        "vagas": 6,
+        "taxa": "R$ 100,00",
+        "inscricoes": "14/01/2027 a 05/02/2027",
+        "requisito": "Graduação em qualquer área, curso Técnico de Estradas e registro no conselho",
+        "url": "https://www.consulpam.com.br/",
+        "paginas": 874,
+        "questoes": 2623
       },
       "area": "tecnico"
     },

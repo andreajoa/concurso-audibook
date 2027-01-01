@@ -312,6 +312,48 @@ PRODUCT_EXPECTATIONS = {
         'pages': 1510,
         'topics': ['distrito federal', 'topografia', 'poligonal', 'nivelamento', 'gabarito', 'simulado'],
     },
+    'seduc-am-professor-matematica-2027': {
+        'pages': 880,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 20, 280, 464, 624],
+        'topics': ['amazonas', 'matemática', 'cesgranrio', 'etnomatemática', 'gabarito', 'simulado'],
+    },
+    'banco-central-tecnico-2027': {
+        'pages': 684,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 16, 204, 432],
+        'topics': ['banco central', 'técnico', 'fgv', 'autoridade monetária', 'gabarito', 'simulado'],
+    },
+    'seduc-am-professor-lingua-portuguesa-2027': {
+        'pages': 928,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 20, 282, 468, 672],
+        'topics': ['amazonas', 'língua portuguesa', 'cesgranrio', 'hatoum', 'gabarito', 'simulado'],
+    },
+    'seduc-am-merendeiro-2027': {
+        'pages': 226,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2],
+        'topics': ['amazonas', 'merendeiro', 'cesgranrio', 'higiene', 'gabarito', 'simulado'],
+    },
+    'seduc-am-assistente-tecnico-2027': {
+        'pages': 614,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 16, 264, 442],
+        'topics': ['amazonas', 'assistente técnico', 'cesgranrio', 'protocolo', 'gabarito', 'simulado'],
+    },
+    'seduc-am-pedagogo-2027': {
+        'pages': 748,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 16, 286, 492],
+        'topics': ['amazonas', 'pedagogo', 'cesgranrio', 'sadeam', 'gabarito', 'simulado'],
+    },
+    'seec-df-tecnico-estradas-2027': {
+        'pages': 874,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 20, 360, 784],
+        'topics': ['distrito federal', 'terraplenagem', 'pavimentação', 'sicro', 'gabarito', 'simulado'],
+    },
     'seec-df-tecnico-agrimensura-2027': {
         'pages': 1660,
         'topics': ['distrito federal', 'agrimensura', 'fotointerpretação', 'parcelamento', 'gabarito', 'simulado'],

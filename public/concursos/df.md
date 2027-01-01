@@ -4,6 +4,7 @@ Conferido em 22/12/2026 por levantamento em notícias publicadas pelo PCI Concur
 
 | Concurso | Nível | Vagas | Salário | Taxa | Inscrição | Prova |
 |---|---|---|---|---|---|---|
+| Banco Central do Brasil - Técnico (sede em Brasília e outras 9 capitais) (Técnico, área Suporte Técnico Administrativo) | Médio | 50 | R$ 8.300,00 | R$ 70,00 | de 04/01/2027 a 04/02/2027 | 11/04/2027 |
 | DPDF - Defensoria Pública do Distrito Federal (Analista de Apoio à Assistência Judiciária) | Superior | 7 | R$ 11.514,95 | R$ 110,00 | até 07/01/2027 | 21/02/2027 |
 | CONFEF - Conselho Federal de Educação Física | Médio, Superior | 32 | R$ 4.240,00 a R$ 9.350,00 | R$ 60,00 a R$ 70,00 | até 11/01/2027 | 07/03/2027 |
 | Cofen - Conselho Federal de Enfermagem | Superior | 6 | R$ 18.950,52 | R$ 100,00 | até 11/01/2027 | 28/02/2027 |
@@ -14,7 +15,7 @@ Conferido em 22/12/2026 por levantamento em notícias publicadas pelo PCI Concur
 
 ## Quais concursos no Distrito Federal fecham a inscrição primeiro?
 
-DPDF - Defensoria Pública do Distrito Federal (Analista de Apoio à Assistência Judiciária), inscrição até 07/01/2027; CONFEF - Conselho Federal de Educação Física, inscrição até 11/01/2027 e Cofen - Conselho Federal de Enfermagem, inscrição até 11/01/2027.
+Banco Central do Brasil - Técnico (sede em Brasília e outras 9 capitais) (Técnico, área Suporte Técnico Administrativo), inscrição de 04/01/2027 a 04/02/2027; DPDF - Defensoria Pública do Distrito Federal (Analista de Apoio à Assistência Judiciária), inscrição até 07/01/2027 e CONFEF - Conselho Federal de Educação Física, inscrição até 11/01/2027.
 
 ## Qual concurso no Distrito Federal tem mais vagas em 2027?
 
@@ -22,7 +23,7 @@ SEEDF - Secretaria de Estado de Educação do Distrito Federal, com 2.650 vagas;
 
 ## Tem concurso de nível médio no Distrito Federal com inscrição em janeiro ou fevereiro de 2027?
 
-Sim. Há 1 seleção com cargo de nível médio, entre elas CONFEF - Conselho Federal de Educação Física. Confira os requisitos do cargo no edital.
+Sim. São 2 seleções com cargo de nível médio, entre elas Banco Central do Brasil - Técnico (sede em Brasília e outras 9 capitais) (Técnico, área Suporte Técnico Administrativo) e CONFEF - Conselho Federal de Educação Física. Confira os requisitos do cargo no edital.
 
 ## Qual concurso no Distrito Federal paga mais?
 
