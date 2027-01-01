@@ -76,9 +76,10 @@ def fecha():
         b = W(' '.join(k.text for k in m.transcribe(np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float32) / 32768, language='pt', beam_size=1)[0])); g = list(zip(b, b[1:]))
         nota.append(round(sum(x in G for x in g) / max(1, len(g)), 2))
     print('NO_AR', round(vs), 's NOVO', round(seg), 's MESMO_ROTEIRO', nota, flush=True); assert .62 < seg / vs < 1.45 and sorted(nota)[1] > .55, 'o áudio no ar não é deste roteiro'
-    sha = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest(); c = K.split('/audio/')[0] + '/audio/_antes_lote2/' + K.split('/audio/')[1]
+    sha = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest(); c = K.split('/audio/')[0] + '/audio/_antes_troca4b/' + K.split('/audio/')[1]
     if not s3.list_objects_v2(Bucket='apostila', Prefix=c).get('KeyCount'): s3.copy_object(Bucket='apostila', Key=c, CopySource={'Bucket': 'apostila', 'Key': K}); s3.download_file('apostila', c, 'copia.mp3'); assert os.path.getsize('copia.mp3') > 1e6
     s3.upload_file('o.mp3', 'apostila', K, ExtraArgs={'ContentType': 'audio/mpeg', 'CacheControl': 'private, no-store'}); s3.download_file('apostila', K, 'volta.mp3'); assert sha('volta.mp3') == sha('o.mp3')
     print('AUDIO_TROCADO', S, N, round(seg), flush=True)
+    s3.delete_object(Bucket='apostila', Key=c); assert not s3.list_objects_v2(Bucket='apostila', Prefix=c).get('KeyCount'); print('ANTIGO_APAGADO', c, flush=True)
 if __name__ == '__main__':
     fecha() if sys.argv[1] == 'fecha' else pedaco(int(sys.argv[1]), int(sys.argv[2]))
