@@ -76,5 +76,23 @@
   "vivo": "c6624787faa8509c725ada4c715294a3a346857d2372cbd6d91207a70c5c6d08",
   "novo": "b83146a7bdbfc81dc2793b4395e40bd86f51a12432bb9fa21825eb5269c2db6b",
   "paginas": 1421
+ },
+ "aparecida-de-goiania-pe1-matematica-2026": {
+  "key": "aparecida-de-goiania-pe1-matematica-2026/docs/apostila-aparecida-de-goiania-pe1-matematica-2026.pdf",
+  "vivo": "3575d4e92433565e9e9573cd68050723ecfb356efc180667ae1fb1a3e5a780a8",
+  "novo": "c6c2bdea837299858f516284274a65f676bd713dd9161a3b30b8518b333aab29",
+  "paginas": 1092
+ },
+ "seduc-am-professor-lingua-portuguesa-2027": {
+  "key": "seduc-am-professor-lingua-portuguesa-2027/docs/apostila-seduc-am-professor-lingua-portuguesa-2027.pdf",
+  "vivo": "53b563dec55b3b4b9db4578ebfe88c8e02f34669636f28d0f6d44b890fc3551d",
+  "novo": "994d133a9c464d83029d0f54412876b04dc5f37f2da1340e05ed750679dbe9f0",
+  "paginas": 928
+ },
+ "matematica-raciocinio-logico-concursos": {
+  "key": "matematica-raciocinio-logico-concursos/docs/apostila-matematica-raciocinio-logico-concursos.pdf",
+  "vivo": "f2cb88ee06c90f0e048582c400ab9c86995f41ce07211a2c5422bd87181f1b4e",
+  "novo": "200d801287e26ab1f5b571470e6a596e91d414aef56bedf15de213ff327f327a",
+  "paginas": 643
  }
 }
