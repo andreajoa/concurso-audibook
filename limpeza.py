@@ -7,8 +7,8 @@ for p in s3.get_paginator('list_objects_v2').paginate(Bucket='apostila'):
 P = re.compile(r'_antes|backup|_old|anterior')
 A = {k: v for k, v in T.items() if P.search(k)}
 print('BUCKET', len(T), 'SUSPEITOS', len(A), round(sum(v[0] for v in A.values())/1e9, 1), 'GB')
-for k, v in sorted(A.items()): print('K', k, *v)
-ds = {k.rsplit('/', 1)[0] for k in A}
-pais = {'/'.join(x for x in d.split('/') if not P.search(x)) for d in ds}
-for k, v in sorted(T.items()):
-    if k not in A and any(k.startswith(p + '/') for p in pais if p): print('V', k, *v)
+def atual(k):
+    b = re.sub(r'^(audio|docs)/backup-[^/]+/', '', k); b = re.sub(r'(_antes[^/]*|backup-[^/]*)/', '', b); n = b.rsplit('/', 1)
+    return [b, n[0] + '/pt-br-v1/' + n[1], n[0] + '/pt-br-v3/' + n[1]]
+for k, v in sorted(A.items()):
+    a = next((x for x in atual(k) if x in T), None); print('M', k, *v, a, *(T[a] if a else ('-', '-', '-')))
