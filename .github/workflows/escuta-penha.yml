@@ -1,0 +1,31 @@
+name: Escuta dirigida Maria da Penha (somente leitura)
+on:
+  push:
+    branches: [claude/oficina]
+    paths: ['.github/workflows/escuta-penha.yml']
+permissions: {contents: read}
+env:
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: which ffmpeg || (sudo apt-get update -qq; sudo apt-get install -y -q ffmpeg >/dev/null)
+      - run: python -m pip install -q boto3 faster-whisper
+      - run: |
+          python -u - <<'PY'
+          import boto3, os, re, subprocess
+          from faster_whisper import WhisperModel
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          m = WhisperModel('large-v3-turbo', compute_type='int8')
+          for key, L in (('guarda-civil-municipal-angra-dos-reis-2026/audio/pt-br-v1/02-direitos-humanos.mp3', (2214, 2326)), ('guarda-municipal-campinas-2026/audio/resumo.mp3', (376,)), ('guarda-municipal-campinas-2026/audio/pt-br-v1/05-direitos-humanos-e-vulneraveis.mp3', (1842, 1952, 2758))):
+              h = s3.head_object(Bucket='apostila', Key=key); print('ARQ', key, h['LastModified'], h['ContentLength']); s3.download_file('apostila', key, 'f.mp3')
+              for i in L:
+                  subprocess.run(['ffmpeg','-v','error','-y','-ss',str(i-25),'-t','70','-i','f.mp3','-ac','1','-ar','16000','c.wav'], check=True)
+                  t = ' '.join(x.text for x in m.transcribe('c.wav', language='pt', beam_size=5, condition_on_previous_text=False)[0])
+                  print(' ', i, [' '.join(x.split()) for x in re.findall(r'patrimonial(?:\W+\w+){0,5}', t, re.I)], 'vi?ari:', re.findall(r'\bvi\w{0,3}[aá]ri\w*', t, re.I), flush=True)
+          PY
