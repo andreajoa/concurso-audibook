@@ -10,4 +10,4 @@ jobs:
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q boto3 && python -u limpeza.py
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; ffprobe -version | head -1; pip install -q boto3 pymupdf && python -u limpeza.py
