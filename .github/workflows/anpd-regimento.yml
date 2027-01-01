@@ -1,4 +1,4 @@
-name: ANPD regimento (texto do DOU)
+name: ANPD textos oficiais (extrai PDF)
 on:
   push:
     branches: [claude/oficina]
@@ -13,14 +13,12 @@ jobs:
         with: { python-version: '3.12' }
       - run: python -m pip install -q pymupdf
       - run: |
-          for p in $(seq 323 338); do curl -sL -m 60 -A 'Mozilla/5.0' -o $p.pdf "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=$p&data=18%2F12%2F2026&captchafield=firstAccess"; done
+          curl -sL -m 90 -A 'Mozilla/5.0' -o eca.pdf 'https://www.gov.br/mj/pt-br/assuntos/arquivos-imprensa/sedigi/decretos-eca-digital.pdf'
           python - <<'PY'
           import pymupdf
-          for p in range(323, 339):
-              try: d = pymupdf.open(f'{p}.pdf')
-              except Exception as e: print('ERRO', p, e); continue
-              for g in d:
-                  W = g.rect.width; b = [x for x in g.get_text('blocks') if x[6] == 0]
-                  b.sort(key=lambda x: (x[0] > W / 2 - 20, round(x[1])))
-                  print(f'@@PAG {p}'); print('\n'.join('@@' + l for x in b for l in x[4].splitlines()))
+          d = pymupdf.open('eca.pdf'); print('PAGINAS', len(d))
+          for i, g in enumerate(d):
+              print(f'@@PAG {i+1}')
+              b = [x for x in g.get_text('blocks') if x[6] == 0]; b.sort(key=lambda x: (round(x[1]), x[0]))
+              print('\n'.join('@@' + l for x in b for l in x[4].splitlines()))
           PY
