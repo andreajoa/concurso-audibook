@@ -68,7 +68,7 @@ def fecha():
     assert sum(g >= .8 for g, _ in R) >= .8 * len(R) and all(g >= .6 for g, _ in Q) and (bool(novo) <= bool(alvo)), 'voz não confere com o texto'
     import boto3
     T0 = os.environ['T']; C2 = ' '.join(r for _, r in Q)
-    certo = re.search(r'(?i)tod[ao] *a? *parte', C2) if T0 == 'rosa' else re.search(r'(?i)basta a suspeita', C2) if T0 == 'aged' else re.search(r'(?i)14[. ]?967|quatorze mil|catorze mil', C2)
+    certo = re.search(r'(?i)tod[ao] *a? *parte', C2) if T0 == 'rosa' else re.search(r'(?i)basta a suspeita', C2) if T0 == 'aged' else re.search(r'(?i)14[. ]?967|14[. ]?960 e (?:7|sete)|[cq]u?atorze mil novecentos e sessenta e sete', C2)
     errado = re.search(r'(?i)sert[aã]o [eé] o mundo|nunca ocorreu|15[. ]?358|quinze mil', C2)
     print('TRECHO_CERTO', bool(certo), 'ERRADO', bool(errado), (C2[max(0, certo.start() - 90):certo.end() + 60] if certo else C2[-260:]), flush=True); assert certo and not errado
     s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', region_name='auto', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'])
