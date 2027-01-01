@@ -1,0 +1,13 @@
+name: Limpeza de cópias antigas
+on: { push: { branches: [claude/limpeza-0101] } }
+permissions: { contents: read }
+jobs:
+  limpeza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q boto3 && python -u limpeza.py
