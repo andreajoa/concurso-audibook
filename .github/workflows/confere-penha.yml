@@ -1,0 +1,69 @@
+name: Confere Maria da Penha no ar (somente leitura)
+on:
+  push:
+    branches: [claude/oficina]
+    paths: ['.github/workflows/confere-penha.yml']
+permissions: {contents: read}
+env:
+  R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+  R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q boto3 pymupdf
+      - run: |
+          cat > p.py <<'PY'
+          import boto3, os, re, pymupdf as fitz
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          S = 'guarda-civil-municipal-angra-dos-reis-2026 guarda-municipal-campinas-2026 guarda-municipal-sao-goncalo-2026 policia-penal-pe-2026 pc-pe-agente-de-policia-2026 pc-pe-escrivao-de-policia-2026 pc-pe-delegado-de-policia-2026'.split()
+          curto = lambda t, a, b: ' '.join(t[max(0, a - 30):b + 30].split())
+          for s in S:
+              for o in s3.list_objects_v2(Bucket='apostila', Prefix=s + '/').get('Contents', []): print('OBJ', o['Key'], o['Size'], o['LastModified'].strftime('%d/%m/%Y %H:%M'))
+              d = fitz.open(stream=s3.get_object(Bucket='apostila', Key=f'{s}/docs/apostila-{s}.pdf')['Body'].read(), filetype='pdf')
+              t, ini = '', []
+              for p in d: ini.append(len(t)); t += re.sub(r'\s+', ' ', re.sub(r'-\n(?=[a-zà-ú])', '', p.get_text())) + ' '
+              pg = lambda x: sum(i <= x for i in ini)
+              print('PDF', s, 'paginas', len(d), 'penha', len(re.findall('maria da penha', t, re.I)), 'vicaria', len(re.findall('vicári', t, re.I)), 'lei15384', len(re.findall(r'15\.384', t)), 'seis', len(re.findall(r'\b(?:seis|6) (?:formas|tipos|espécies|modalidades)', t, re.I)), flush=True)
+              for m in re.finditer(r'\b(?:cinco|5) (?:formas|tipos|espécies|modalidades)', t, re.I):
+                  if re.search('viol|penha', t[max(0, m.start() - 250):m.end() + 250], re.I): print('  CINCO p.', pg(m.start()), curto(t, *m.span()))
+              for m in re.finditer(r'(?:patrimonial(?: e|,| ou) moral|moral(?: e|,| ou) patrimonial)', t, re.I):
+                  v = t[max(0, m.start() - 220):m.end() + 220]
+                  if re.search('psicol', v, re.I) and re.search('sexual', v, re.I) and not re.search('vicári', v, re.I): print('  LISTA_SEM_VICARIA p.', pg(m.start()), curto(t, *m.span()))
+          PY
+          python -u p.py
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        s: [guarda-civil-municipal-angra-dos-reis-2026, guarda-municipal-campinas-2026, guarda-municipal-sao-goncalo-2026, policia-penal-pe-2026, pc-pe-agente-de-policia-2026, pc-pe-escrivao-de-policia-2026, pc-pe-delegado-de-policia-2026]
+        k: [0, 1]
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install -q boto3 faster-whisper
+      - run: |
+          cat > a.py <<'PY'
+          import boto3, os, re, sys
+          from faster_whisper import WhisperModel
+          s, k = sys.argv[1], int(sys.argv[2])
+          s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], region_name='auto')
+          ks = sorted(o['Key'] for o in s3.list_objects_v2(Bucket='apostila', Prefix=s + '/audio/').get('Contents', []) if re.search(r'/audio/(pt-br-v1/\d+|resumo)\.mp3$', o['Key']))
+          print('FAIXAS', s, len(ks)); m = WhisperModel('small', compute_type='int8')
+          for key in ks[k::2]:
+              s3.download_file('apostila', key, 'f.mp3')
+              g, i = m.transcribe('f.mp3', language='pt', beam_size=1, vad_filter=True)
+              g = list(g); t = ' '.join(x.text for x in g)
+              print('AUDIO', key, 'min', round(i.duration / 60, 1), 'penha', len(re.findall('penha', t, re.I)), 'vicaria', len(re.findall(r'vic[aá]ri|vig[aá]ria', t, re.I)), flush=True)
+              for n, x in enumerate(g):
+                  v = ' '.join(y.text for y in g[max(0, n - 2):n + 3])
+                  if re.search(r'\b(cinco|5|seis|6) (formas|tipos|espécies|modalidades)', x.text, re.I) and re.search('viol|penha', v, re.I): print('  NUMERO', round(x.start), ' '.join(re.search(r'(\S+ ){0,3}(cinco|5|seis|6) \S+( \S+){0,4}', x.text, re.I)[0].split()), flush=True)
+                  if re.search('patrimonial', x.text, re.I) and re.search('psicol', v, re.I): print('  LISTA', round(x.start), 'vicaria' if re.search(r'vic[aá]ri|vig[aá]ria', v, re.I) else 'SEM_VICARIA', flush=True)
+          PY
+          python -u a.py ${{ matrix.s }} ${{ matrix.k }}
