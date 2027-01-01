@@ -1,4 +1,4 @@
-name: Lote 2 - troca os conferidos e remonta Campinas
+name: Lote 2 - troca Campinas e regrava 10 faixas
 on: { push: { branches: [claude/varredura-0101] } }
 permissions: { contents: write }
 jobs:
@@ -13,14 +13,16 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: python -m pip install -q boto3 && python -u troca.py
-  pdf:
+  audio:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 240
     strategy:
       fail-fast: false
-      matrix: { slug: ["guarda-municipal-campinas-2026"] }
+      matrix: { include: [{"SLUG": "dpdf-analista-de-apoio-a-assistencia-judiciaria-2027", "N": "06-penal-e-processo-penal", "T": "lei"}, {"SLUG": "guarda-civil-municipal-angra-dos-reis-2026", "N": "03-direito-penal-e-processual-penal", "T": "lei"}, {"SLUG": "guarda-municipal-sao-goncalo-2026", "N": "03-direito-penal", "T": "lei"}, {"SLUG": "pc-ac-oficial-investigador-2026", "N": "05-direito-penal-e-processual-penal", "T": "lei"}, {"SLUG": "guarda-municipal-campinas-2026", "N": "06-direito-penal", "T": "lei"}, {"SLUG": "policia-penal-pe-2026", "N": "06-direito-penal-e-processo-penal", "T": "lei"}, {"SLUG": "prf-policial-rodoviario-federal-2027", "N": "07-direito-penal-e-processo-penal", "T": "lei"}, {"SLUG": "seduc-ma-professor-lingua-portuguesa-2026", "N": "03-literatura-brasileira", "T": "rosa"}, {"SLUG": "seedf-professor-lingua-portuguesa-2027", "N": "08-portugues-especifico-literatura-e-discursivas", "T": "rosa"}, {"SLUG": "see-sp-professor-lingua-portuguesa-2027", "N": "07-literatura", "T": "rosa"}] }
     env:
-      SLUG: ${{ matrix.slug }}
+      SLUG: ${{ matrix.SLUG }}
+      N: ${{ matrix.N }}
+      T: ${{ matrix.T }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
@@ -28,16 +30,16 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: python -m pip install -q boto3 pymupdf
       - run: |
-          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/985238580" > l.zip
-          echo "64a3970533d2f247d08719e4e35c1b46eeca6998c4200814885b07e4e8151c83  l.zip" | sha256sum -c && mkdir p && unzip -q l.zip -d p && rm -rf "p/f/$SLUG/v1/fonts" && cp -r p/fonts "p/f/$SLUG/v1/fonts"
-      - name: Montar
-        run: cd "p/f/$SLUG/v1" && CHROME="$(which google-chrome || which google-chrome-stable || which chromium)" python -u build_cloud.py 2>&1 | grep -E 'PAGINAS|volta|APOS|Error' ; test -s apostila.pdf
-      - name: Conferir contra o que está no ar e guardar na espera
-        run: python -u conf.py
-      - run: openssl smime -encrypt -binary -aes256 -in dif.json -outform DER -out dif.enc cert.pem
-        if: always()
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: 'dif-${{ matrix.slug }}', path: dif.enc, retention-days: 1 }
+          for t in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && break; sleep 20; done; command -v ffmpeg
+          python -m pip install -q piper-tts==1.9.3 boto3 faster-whisper numpy
+          git fetch -q --depth 1 origin main claude/audio-1 && git show origin/main:products/catalog.json > catalogo.json 2>/dev/null || { git fetch -q --depth 1 origin main && git show FETCH_HEAD:products/catalog.json > catalogo.json; }
+          git fetch -q --depth 1 origin claude/audio-1 && git show FETCH_HEAD:ops/audio-1/prepara.py > prepara.py
+      - run: |
+          R=repos/$GITHUB_REPOSITORY/releases/assets
+          for i in 1 2 3; do gh api -H 'Accept: application/octet-stream' $R/927889905 > v.onnx && echo '75e913eb463db0b6ac7ddf68d3e4c9ac19ace36dc3b710a81039b448352b8ffc  v.onnx' | sha256sum -c && break; sleep 20; done
+          gh api -H 'Accept: application/octet-stream' $R/927890560 > v.onnx.json; python -c "import json; assert json.load(open('v.onnx.json'))['dataset'] == 'faber'"
+          for i in 1 2 3; do gh api -H 'Accept: application/octet-stream' $R/985248686 > l.zip && echo 'e5706ab414a6172104801b1cb91ce0f42eb0fd756d78c1d37e65d7592c32deca  l.zip' | sha256sum -c && break; sleep 20; done
+          mkdir -p tts tts0 w l && unzip -qo l.zip -d l && cp "l/$SLUG/$N.txt" tts/ && cp "l/$SLUG/antes.txt" "tts0/$N.txt" && python prepara.py
+      - run: seq 0 3 | OMP_NUM_THREADS=1 xargs -P4 -I{} python -W ignore grava.py {} 4
+      - run: python -u grava.py fecha
