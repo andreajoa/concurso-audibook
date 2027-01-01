@@ -1,22 +1,16 @@
-"""Somente leitura: mede duração (áudio) e páginas (PDF) da cópia antiga e do arquivo no ar."""
-import os, re, json, subprocess, concurrent.futures as cf, boto3, botocore
-import pymupdf
-s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', region_name='auto', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'], config=botocore.config.Config(max_pool_connections=40))
-T = {o['Key']: o for p in s3.get_paginator('list_objects_v2').paginate(Bucket='apostila') for o in p.get('Contents', [])}
-A = [k for k in T if re.search(r'_antes|backup|_old|anterior', k)]
-def atual(k):
-    b = re.sub(r'^(audio|docs)/backup-[^/]+/', '', k); b = re.sub(r'(_antes[^/]*|backup-[^/]*)/', '', b); n = b.rsplit('/', 1)
-    return next(x for x in [b, n[0] + '/pt-br-v1/' + n[1], n[0] + '/pt-br-v3/' + n[1]] if x in T)
-def med(k):
-    try:
-        if k.endswith('.mp3'):
-            u = s3.generate_presigned_url('get_object', Params={'Bucket': 'apostila', 'Key': k}, ExpiresIn=900)
-            return round(float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', u], capture_output=True, text=True, timeout=90).stdout))
-        b = s3.get_object(Bucket='apostila', Key=k)['Body'].read()
-        if k.endswith('.pdf'): return len(pymupdf.open(stream=b))
-        if k.endswith('.json'): return ','.join(sorted(json.loads(b)))
-        return len(b)
-    except Exception as e: return 'ERRO-' + type(e).__name__
-P = {k: atual(k) for k in A}; U = sorted(set(P) | set(P.values()))
-with cf.ThreadPoolExecutor(24) as ex: M = dict(zip(U, ex.map(med, U)))
-for k in sorted(P): print('D', k, M[k], M[P[k]])
+"""Apaga só as cópias antigas da lista conferida: cópia igual à conferida e versão nova presente, diferente e mais recente."""
+import os, re, boto3
+s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', region_name='auto', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'])
+def lista(): return {o['Key']: o for p in s3.get_paginator('list_objects_v2').paginate(Bucket='apostila') for o in p.get('Contents', [])}
+T = lista(); D = []; G = 0; novos = set()
+for l in open('lista.txt'):
+    k, e, a = l.split()
+    if k not in T: continue
+    o, n = T[k], T.get(a)
+    if re.search(r'/(_antes_|backup-)', k) and not re.search(r'_antes|backup', a) and o['ETag'].strip('"') == e and n and n['ETag'] != o['ETag'] and n['LastModified'] >= o['LastModified'] and n['Size'] > 1e5: D.append(k); G += o['Size']; novos.add(a)
+    else: print('PULADO', k)
+for i in range(0, len(D), 500):
+    r = s3.delete_objects(Bucket='apostila', Delete={'Objects': [{'Key': k} for k in D[i:i + 500]], 'Quiet': True}); print('ERROS', r.get('Errors', []))
+F = lista()
+print('APAGADOS', sum(k not in F for k in D), 'de', len(D), round(G / 1e9, 1), 'GB; atuais intactos', sum(a in F and F[a]['ETag'] == T[a]['ETag'] for a in novos), 'de', len(novos))
+print('SUMIU FORA DA LISTA', [k for k in T if k not in F and k not in D]); [print('RESTA', k) for k in F if re.search(r'_antes|backup|_old|anterior', k)]
