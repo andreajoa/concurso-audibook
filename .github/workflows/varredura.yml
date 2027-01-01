@@ -13,4 +13,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - run: python -m pip install -q pymupdf boto3 && python -u v.py ${{ matrix.i }} 16
+      - run: python -m pip install -q pymupdf boto3 && python -u v2.py ${{ matrix.i }} 16
+      - run: openssl smime -encrypt -binary -aes256 -in r${{ matrix.i }}.json -outform DER -out r${{ matrix.i }}.enc cert.pem
+      - uses: actions/upload-artifact@v4
+        with: { name: 'r${{ matrix.i }}', path: 'r${{ matrix.i }}.enc', retention-days: 1 }
