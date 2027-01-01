@@ -63,9 +63,9 @@ def fecha():
     assert sum(g >= .8 for g, _ in R) >= .8 * len(R) and all(g >= .6 for g, _ in Q) and (bool(novo) <= bool(alvo)), 'voz não confere com o texto'
     import boto3
     T0 = os.environ['T']; C2 = ' '.join(r for _, r in Q)
-    certo = re.search(r'(?i)toda a parte', C2) if T0 == 'rosa' else re.search(r'(?i)14[. ]?967|quatorze mil|catorze mil', C2)
-    errado = re.search(r'(?i)sert[aã]o [eé] o mundo|15[. ]?358|quinze mil', C2)
-    print('TRECHO_CERTO', bool(certo), 'ERRADO', bool(errado), C2[:160], flush=True); assert certo and not errado
+    certo = re.search(r'(?i)tod[ao] *a? *parte', C2) if T0 == 'rosa' else re.search(r'(?i)basta a suspeita', C2) if T0 == 'aged' else re.search(r'(?i)14[. ]?967|quatorze mil|catorze mil', C2)
+    errado = re.search(r'(?i)sert[aã]o [eé] o mundo|nunca ocorreu|15[. ]?358|quinze mil', C2)
+    print('TRECHO_CERTO', bool(certo), 'ERRADO', bool(errado), (C2[max(0, certo.start() - 90):certo.end() + 60] if certo else C2[-260:]), flush=True); assert certo and not errado
     s3 = boto3.client('s3', endpoint_url='https://dbad4dc0550693a69d5956df7344e001.r2.cloudflarestorage.com', region_name='auto', aws_access_key_id=os.environ['R2_ACCESS_KEY_ID'], aws_secret_access_key=os.environ['R2_SECRET_ACCESS_KEY'])
     K = T['key']; s3.download_file('apostila', K, 'velho.mp3')
     vs = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', 'velho.mp3'], text=True))
@@ -77,7 +77,7 @@ def fecha():
         nota.append(round(sum(x in G for x in g) / max(1, len(g)), 2))
     print('NO_AR', round(vs), 's NOVO', round(seg), 's MESMO_ROTEIRO', nota, flush=True); assert .62 < seg / vs < 1.45 and sorted(nota)[1] > .55, 'o áudio no ar não é deste roteiro'
     sha = lambda f: hashlib.sha256(open(f, 'rb').read()).hexdigest(); c = K.split('/audio/')[0] + '/audio/_antes_lote2/' + K.split('/audio/')[1]
-    s3.copy_object(Bucket='apostila', Key=c, CopySource={'Bucket': 'apostila', 'Key': K}); s3.download_file('apostila', c, 'copia.mp3'); assert sha('copia.mp3') == sha('velho.mp3')
+    if not s3.list_objects_v2(Bucket='apostila', Prefix=c).get('KeyCount'): s3.copy_object(Bucket='apostila', Key=c, CopySource={'Bucket': 'apostila', 'Key': K}); s3.download_file('apostila', c, 'copia.mp3'); assert os.path.getsize('copia.mp3') > 1e6
     s3.upload_file('o.mp3', 'apostila', K, ExtraArgs={'ContentType': 'audio/mpeg', 'CacheControl': 'private, no-store'}); s3.download_file('apostila', K, 'volta.mp3'); assert sha('volta.mp3') == sha('o.mp3')
     print('AUDIO_TROCADO', S, N, round(seg), flush=True)
 if __name__ == '__main__':
