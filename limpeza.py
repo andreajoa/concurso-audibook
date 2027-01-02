@@ -7,7 +7,7 @@ for l in open('lista.txt'):
     k, e, a = l.split()
     if k not in T: continue
     o, n = T[k], T.get(a)
-    if re.search(r'/(_antes_|backup-)', k) and not re.search(r'_antes|backup', a) and o['ETag'].strip('"') == e and n and n['ETag'] != o['ETag'] and n['LastModified'] >= o['LastModified'] and n['Size'] > 1e5: D.append(k); G += o['Size']; novos.add(a)
+    if re.search(r'/(_antes_|backup-)', k) and not re.search(r'_antes|backup', a) and o['ETag'].strip('"') == e and n and n['ETag'] != o['ETag'] and n['LastModified'] >= o['LastModified'] and n["Size"] > 100: D.append(k); G += o['Size']; novos.add(a)
     else: print('PULADO', k)
 for i in range(0, len(D), 500):
     r = s3.delete_objects(Bucket='apostila', Delete={'Objects': [{'Key': k} for k in D[i:i + 500]], 'Quiet': True}); print('ERROS', r.get('Errors', []))
