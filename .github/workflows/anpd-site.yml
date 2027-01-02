@@ -1,5 +1,5 @@
 name: ANPD Especialista - capas, amostra e páginas do site na nuvem
-# apostila nova da ANPD
+# apostila nova da ANPD (2ª geração)
 on:
   push:
     branches: [claude/anpd-site]
