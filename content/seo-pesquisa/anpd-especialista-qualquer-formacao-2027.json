@@ -1,0 +1,167 @@
+{
+  "slug": "anpd-especialista-qualquer-formacao-2027",
+  "data": "2027-01-01",
+  "regiao": {
+    "uf": "DF",
+    "estado": "Distrito Federal",
+    "cidade": "Brasília",
+    "texto": "O concurso é nacional, com prova nas 27 capitais: Aracaju, Belém, Belo Horizonte, Boa Vista, Brasília, Campo Grande, Cuiabá, Curitiba, Florianópolis, Fortaleza, Goiânia, João Pessoa, Macapá, Maceió, Manaus, Natal, Palmas, Porto Alegre, Porto Velho, Recife, Rio Branco, Rio de Janeiro, Salvador, São Luís, São Paulo, Teresina e Vitória. O curso de formação é só em Brasília, sede da ANPD.",
+    "nacional": true
+  },
+  "consultaPrincipal": "apostila anpd",
+  "concorrentes": [
+    {
+      "url": "https://www.apostilasopcao.com.br/concurso/autoridade-nacional-de-protecao-de-dados",
+      "titulo": "Apostilas Opção: ANPD",
+      "cobre": [
+        "a partir de R$ 41,01"
+      ]
+    },
+    {
+      "url": "https://www.editorasolucao.com.br/apostila/anpd-especialista-regulacao-protecao-dados-formacao-qualquer-formacao",
+      "titulo": "Editora Solução: ANPD Qualquer Formação",
+      "cobre": [
+        "R$ 43,01"
+      ]
+    },
+    {
+      "url": "https://dominaconcursos.com.br/categoria-produto/apostilas-para-concursos-anpd/",
+      "titulo": "Domina Concursos: ANPD",
+      "cobre": [
+        "R$ 59,99"
+      ]
+    }
+  ],
+  "precoRegra": "em 01/01/2027 o menor preço de PDF para o cargo era o da Apostilas Opção, R$ 41,01. Menos R$ 2,00 e arredondado para baixo até ,90 = R$ 38,90",
+  "caudaLonga": [
+    {
+      "consulta": "apostila anpd",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila anpd 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "apostila concurso anpd",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd 2027",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd 2026",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd inscrição",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd 2027 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd cargos",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd 2026 edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd o que estudar",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd vagas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd 2026 vagas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd quantas vagas",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd salário",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd salario e beneficios",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd cargos e salarios",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "anpd especialista em regulação de proteção de dados",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "anpd especialista em regulação",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "anpd especialista concurso",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "especialista anpd salario",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "concurso anpd especialista em regulação",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "carreira especialista anpd",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "anpd cebraspe",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "anpd cebraspe concurso",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "anpd cebraspe edital",
+      "fonte": "autocomplete"
+    },
+    {
+      "consulta": "anpd cebraspe 2026",
+      "fonte": "autocomplete"
+    }
+  ],
+  "lacunas": [
+    {
+      "pergunta": "Onde é a prova da ANPD?",
+      "resposta": "Nas 27 capitais, listadas por região no guia. O curso de formação é só em Brasília.",
+      "fonte": "Edital nº 1, itens 1.3 e 1.4"
+    },
+    {
+      "pergunta": "Qual a diferença entre o Cargo 1 e o Cargo 3?",
+      "resposta": "Os dois aceitam qualquer curso superior. Mudam os conhecimentos específicos.",
+      "fonte": "Edital nº 1, item 2 e programa"
+    },
+    {
+      "pergunta": "Quantos pontos é preciso fazer na prova da ANPD?",
+      "resposta": "10 nos básicos, 21 nos específicos e 36 na soma.",
+      "fonte": "Edital nº 1, item 8"
+    }
+  ]
+}

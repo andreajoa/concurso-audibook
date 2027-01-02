@@ -1699,5 +1699,38 @@
     ],
     "resumo": "Concurso do Banco Central do Brasil para Técnico, área Suporte Técnico Administrativo, organizado pela FGV. São 50 vagas de nível médio, com remuneração inicial de R$ 8.300,00 e 40 horas semanais. Inscrições de 04/01/2027 a 04/02/2027. Prova objetiva de 80 questões e redação previstas para 11/04/2027, em todas as capitais. Lotação em Brasília, Belém, Belo Horizonte, Curitiba, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador ou São Paulo.",
     "capturedAt": "2026-12-30"
+  },
+  {
+    "id": "br-anpd-01-2026",
+    "orgao": "Agência Nacional de Proteção de Dados (ANPD)",
+    "municipio": "Brasília",
+    "uf": "DF",
+    "banca": "Cebraspe",
+    "edital": "Edital nº 1 – ANPD, de 18/12/2026",
+    "status": "inscricoes_abertas",
+    "inscricaoInicio": "2026-12-28",
+    "inscricaoFim": "2027-01-25",
+    "dataProva": "2027-04-18",
+    "dataProvaConfirmada": false,
+    "vagas": 50,
+    "salarioMin": 17726.42,
+    "salarioMax": 17726.42,
+    "escolaridade": [
+      "superior"
+    ],
+    "cargos": [
+      "Especialista – Dados e Regulação",
+      "Especialista – Direito",
+      "Especialista – Qualquer Formação",
+      "Especialista – Tecnologia da Informação"
+    ],
+    "taxaInscricao": 160.0,
+    "sourceUrl": "https://www.cebraspe.org.br/concursos/anpd_26",
+    "editalUrl": "https://www.cebraspe.org.br/concursos/anpd_26",
+    "produtos": [
+      "anpd-especialista-qualquer-formacao-2027"
+    ],
+    "resumo": "Concurso da Agência Nacional de Proteção de Dados para Especialista em Regulação de Proteção de Dados, organizado pelo Cebraspe: 50 vagas imediatas e cadastro de reserva, com remuneração de R$ 17.726,42 por 40 horas semanais e taxa de R$ 160,00. Inscrições de 28/12/2026 a 25/01/2027. Provas objetivas (120 itens de Certo ou Errado) e discursiva previstas para 18/04/2027, à tarde, nas 27 capitais. Qualquer Formação tem 10 vagas imediatas.",
+    "capturedAt": "2027-01-01"
   }
 ]
