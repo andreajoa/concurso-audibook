@@ -1,6 +1,6 @@
 # Apostila Uirapuru Professor Pedagogo (Ganzaroli) — PDF + Audiobook
 
-> Professor Nível II: Pedagogo - Uirapuru + audiobook é um material digital de R$ 50,90, em pagamento único, que reúne 658 páginas e 1.431 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO). Referências para a seleção dos assuntos e o treino de questões: Prefeitura de Uirapuru (GO) - Edital 001/2026 e a banca Ganzaroli Assessoria.
+> Professor Nível II: Pedagogo - Uirapuru + audiobook é um material digital de R$ 50,90, em pagamento único, que reúne 658 páginas e 1.431 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO). Referências para a seleção dos assuntos e o treino de questões: Prefeitura de Uirapuru (GO) - Edital 001/2026 e a banca Ganzaroli Assessoria.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/uirapuru-professor-pedagogo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/uirapuru-professor-pedagogo-2027.md
@@ -48,7 +48,7 @@
 - **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso
-O material é voltado a Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Uirapuru (GO) - Edital 001/2026. Os exercícios consideram o perfil da banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Uirapuru (GO) - Edital 001/2026. Os exercícios consideram o perfil da banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/uirapuru-professor-pedagogo-2027.pdf)
@@ -57,7 +57,7 @@ O material é voltado a Professor Nível II: Pedagogo da Prefeitura de Uirapuru 
 R$ 50,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Uirapuru (GO) - Edital 001/2026. Os exercícios consideram o perfil da banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a professor Nível II: Pedagogo da Prefeitura de Uirapuru (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Uirapuru (GO) - Edital 001/2026. Os exercícios consideram o perfil da banca Ganzaroli Assessoria. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Como revisar Uirapuru e Goiás para o concurso de Professor Pedagogo?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/uirapuru-professor-pedagogo-2027#guia-de-estudo)

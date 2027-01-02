@@ -1,6 +1,6 @@
 # Apostila SEE-SP Professor de Física (PEFM) (FGV) — PDF + Audiobook
 
-> Apostila SEE-SP 2027 Professor de Física (PEFM · FGV) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 756 páginas e 1.736 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Professor de Ensino Fundamental e Médio de Física da rede estadual de São Paulo. Referências para a seleção dos assuntos e o treino de questões: Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Física e a banca FGV.
+> Apostila SEE-SP 2027 Professor de Física (PEFM · FGV) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 756 páginas e 1.736 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos a Professor de Ensino Fundamental e Médio de Física da rede estadual de São Paulo. Referências para a seleção dos assuntos e o treino de questões: Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Física e a banca FGV.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/see-sp-professor-fisica-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/see-sp-professor-fisica-2027.md
@@ -53,14 +53,14 @@
 - **Data da prova:** 25/04/2027
 
 ## Adequação ao concurso
-O material é voltado a Candidatos a Professor de Ensino Fundamental e Médio de Física da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Física. Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos a Professor de Ensino Fundamental e Médio de Física da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Física. Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos a Professor de Ensino Fundamental e Médio de Física da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Física. Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos a Professor de Ensino Fundamental e Médio de Física da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), opção Física. Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Professor de Física na SEE-SP e qual é o salário?
 O edital oferece 5.000 vagas de Professor de Ensino Fundamental e Médio, das quais 452 são de Física (177 na jornada completa de 25 horas e 275 na jornada ampliada de 40 horas). O subsídio inicial é de R$ 3.478,13 (25h) ou R$ 5.565,00 (40h).

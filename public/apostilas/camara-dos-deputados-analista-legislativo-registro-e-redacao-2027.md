@@ -1,6 +1,6 @@
 # Apostila Câmara dos Deputados — Registro e Redação (Cebraspe) — PDF + Audiobook
 
-> Apostila Câmara dos Deputados 2027 Analista Legislativo Registro e Redação (Cebraspe) + audiobook é um material digital de R$ 44,90, em pagamento único, que reúne 1.183 páginas e 2.669 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, com graduação em qualquer área, que farão a prova do Cebraspe em 17/01/2027. Referências para a seleção dos assuntos e o treino de questões: Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 11: Analista Legislativo – Atribuição: Registro e Redação e a banca Cebraspe.
+> Apostila Câmara dos Deputados 2027 Analista Legislativo Registro e Redação (Cebraspe) + audiobook é um material digital de R$ 44,90, em pagamento único, que reúne 1.183 páginas e 2.669 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos a Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, com graduação em qualquer área, que farão a prova do Cebraspe em 17/01/2027. Referências para a seleção dos assuntos e o treino de questões: Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 11: Analista Legislativo – Atribuição: Registro e Redação e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-registro-e-redacao-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/camara-dos-deputados-analista-legislativo-registro-e-redacao-2027.md
@@ -55,14 +55,14 @@
 - **Data da prova:** 17/01/2027
 
 ## Adequação ao concurso
-O material é voltado a Candidatos a Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, com graduação em qualquer área, que farão a prova do Cebraspe em 17/01/2027. A seleção dos assuntos segue o conteúdo programático do edital de Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 11: Analista Legislativo – Atribuição: Registro e Redação. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos a Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, com graduação em qualquer área, que farão a prova do Cebraspe em 17/01/2027. A seleção dos assuntos segue o conteúdo programático do edital de Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 11: Analista Legislativo – Atribuição: Registro e Redação. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 44,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos a Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, com graduação em qualquer área, que farão a prova do Cebraspe em 17/01/2027. A seleção dos assuntos segue o conteúdo programático do edital de Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 11: Analista Legislativo – Atribuição: Registro e Redação. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos a Analista Legislativo – Registro e Redação (cargo 11) da Câmara dos Deputados, com graduação em qualquer área, que farão a prova do Cebraspe em 17/01/2027. A seleção dos assuntos segue o conteúdo programático do edital de Câmara dos Deputados — Concurso para Analista Legislativo, Edital nº 1/2026 (Cebraspe), cargo 11: Analista Legislativo – Atribuição: Registro e Redação. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Analista Legislativo – Registro e Redação da Câmara dos Deputados?
 R$ 44,90 em pagamento único, com PDF de 1.183 páginas, 2.669 questões comentadas (incluindo 2 simulados de 180 itens Certo ou Errado), guia da prova discursiva, lei seca de 13 normas e audiobook em 8 capítulos + resumo.

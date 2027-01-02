@@ -38,7 +38,7 @@
 8. **Improbidade, acesso à informação e controle**
 
 ## Adequação ao concurso
-Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Direito Constitucional e Administrativo cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+Este material transversal foi elaborado para candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Direito Constitucional e Administrativo cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/direito-constitucional-administrativo-concursos.pdf)
@@ -47,7 +47,7 @@ Este material transversal foi elaborado para Candidatos a concursos de nível fu
 R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Direito Constitucional e Administrativo cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+Este material transversal foi elaborado para candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Direito Constitucional e Administrativo cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Por onde começar Direito Constitucional e Administrativo para concursos municipais?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/direito-constitucional-administrativo-concursos#guia-de-estudo)

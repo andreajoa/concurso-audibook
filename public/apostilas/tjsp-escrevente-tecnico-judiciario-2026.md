@@ -1,6 +1,6 @@
 # Apostila Escrevente TJ-SP 2026 (VUNESP) — PDF + Audiobook
 
-> Escrevente Técnico Judiciário - TJ-SP 2026 + audiobook é um material digital de R$ 19,90, em pagamento único, que reúne 1.060 páginas e 1.524 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Escrevente Técnico Judiciário, 2ª à 10ª Região Administrativa Judiciária, TJ-SP. Referências para a seleção dos assuntos e o treino de questões: Tribunal de Justiça de São Paulo - Edital 02/2026 e a banca VUNESP.
+> Escrevente Técnico Judiciário - TJ-SP 2026 + audiobook é um material digital de R$ 19,90, em pagamento único, que reúne 1.060 páginas e 1.524 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a escrevente Técnico Judiciário, 2ª à 10ª Região Administrativa Judiciária, TJ-SP. Referências para a seleção dos assuntos e o treino de questões: Tribunal de Justiça de São Paulo - Edital 02/2026 e a banca VUNESP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/tjsp-escrevente-tecnico-judiciario-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/tjsp-escrevente-tecnico-judiciario-2026.md
@@ -49,7 +49,7 @@
 - **Data da prova:** 14/03/2027
 
 ## Adequação ao concurso
-O material é voltado a Escrevente Técnico Judiciário, 2ª à 10ª Região Administrativa Judiciária, TJ-SP. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Justiça de São Paulo - Edital 02/2026. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a escrevente Técnico Judiciário, 2ª à 10ª Região Administrativa Judiciária, TJ-SP. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Justiça de São Paulo - Edital 02/2026. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/tjsp-escrevente-tecnico-judiciario-2026.pdf)
@@ -58,7 +58,7 @@ O material é voltado a Escrevente Técnico Judiciário, 2ª à 10ª Região Adm
 R$ 19,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Escrevente Técnico Judiciário, 2ª à 10ª Região Administrativa Judiciária, TJ-SP. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Justiça de São Paulo - Edital 02/2026. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a escrevente Técnico Judiciário, 2ª à 10ª Região Administrativa Judiciária, TJ-SP. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Justiça de São Paulo - Edital 02/2026. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Como estudar Português para Escrevente do TJ-SP pela Vunesp?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/tjsp-escrevente-tecnico-judiciario-2026#guia-de-estudo)

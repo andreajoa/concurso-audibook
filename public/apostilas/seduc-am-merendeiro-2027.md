@@ -1,6 +1,6 @@
 # Apostila SEDUC-AM — Merendeiro (Cesgranrio) — PDF + Audiobook
 
-> Apostila SEDUC-AM 2027 Merendeiro (Cesgranrio) em PDF + audiobook é um material digital de R$ 25,90, em pagamento único, que reúne 226 páginas e 523 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos de nível fundamental que disputam as vagas de Merendeiro da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Merendeiro e a banca Fundação Cesgranrio.
+> Apostila SEDUC-AM 2027 Merendeiro (Cesgranrio) em PDF + audiobook é um material digital de R$ 25,90, em pagamento único, que reúne 226 páginas e 523 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos de nível fundamental que disputam as vagas de Merendeiro da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Merendeiro e a banca Fundação Cesgranrio.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/seduc-am-merendeiro-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/seduc-am-merendeiro-2027.md
@@ -56,7 +56,7 @@
 As provas do Edital nº 01 da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As do Edital nº 02 ficam em 40 municípios do interior. Merendeiro tem vaga em todos os 62 municípios: são 122 em Manaus e 209 no interior, de Tefé, Manacapuru e Itacoatiara a São Gabriel da Cachoeira, Barreirinha e Coari. Guia completo: [Concurso SEDUC-AM 2027: vagas por cargo e município, salários e prova](https://www.concursotrilhaaprova.online/concurso-seduc-am-2027).
 
 ## Adequação ao concurso
-O material é voltado a Candidatos de nível fundamental que disputam as vagas de Merendeiro da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Merendeiro. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos de nível fundamental que disputam as vagas de Merendeiro da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Merendeiro. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/seduc-am-merendeiro-2027.pdf)
@@ -65,7 +65,7 @@ O material é voltado a Candidatos de nível fundamental que disputam as vagas d
 R$ 25,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos de nível fundamental que disputam as vagas de Merendeiro da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Merendeiro. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos de nível fundamental que disputam as vagas de Merendeiro da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Merendeiro. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da SEDUC-AM para Merendeiro?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seduc-am-merendeiro-2027#preco)

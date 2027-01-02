@@ -1,6 +1,6 @@
 # Apostila EAGS 2028 Eletrônica (BET) — PDF + Audiobook
 
-> Apostila EAGS 2028 Eletrônica (BET) — Sargento da Aeronáutica + audiobook é um material digital de R$ 17,90, em pagamento único, que reúne 672 páginas e 1.536 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Técnicos em Eletrônica que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Eletrônica (BET). Referências para a seleção dos assuntos e o treino de questões: Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Eletrônica (BET) e a banca Aeronáutica (EEAR).
+> Apostila EAGS 2028 Eletrônica (BET) — Sargento da Aeronáutica + audiobook é um material digital de R$ 17,90, em pagamento único, que reúne 672 páginas e 1.536 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a técnicos em Eletrônica que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Eletrônica (BET). Referências para a seleção dos assuntos e o treino de questões: Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Eletrônica (BET) e a banca Aeronáutica (EEAR).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/eags-2028-eletronica
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/eags-2028-eletronica.md
@@ -55,7 +55,7 @@
 A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Guia completo: [EAGS 2028 — especialidades e prova](https://www.concursotrilhaaprova.online/eags-2028-especialidades).
 
 ## Adequação ao concurso
-O material é voltado a Técnicos em Eletrônica que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Eletrônica (BET). A seleção dos assuntos segue o conteúdo programático do edital de Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Eletrônica (BET). Os exercícios consideram o perfil da banca Aeronáutica (EEAR). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a técnicos em Eletrônica que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Eletrônica (BET). A seleção dos assuntos segue o conteúdo programático do edital de Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Eletrônica (BET). Os exercícios consideram o perfil da banca Aeronáutica (EEAR). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/eags-2028-eletronica.pdf)
@@ -64,7 +64,7 @@ O material é voltado a Técnicos em Eletrônica que vão prestar o EAGS 2028 pa
 R$ 17,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Técnicos em Eletrônica que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Eletrônica (BET). A seleção dos assuntos segue o conteúdo programático do edital de Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Eletrônica (BET). Os exercícios consideram o perfil da banca Aeronáutica (EEAR). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a técnicos em Eletrônica que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Eletrônica (BET). A seleção dos assuntos segue o conteúdo programático do edital de Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Eletrônica (BET). Os exercícios consideram o perfil da banca Aeronáutica (EEAR). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Eletrônica (BET) no EAGS 2028?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/eags-2028-eletronica#duvida-1)

@@ -1,6 +1,6 @@
 # Apostila Coren-SP Enfermeiro Apoio (Quadrix) — PDF + Audiobook
 
-> Apostila Coren-SP 2027 Enfermeiro Apoio às Atividades Finalísticas (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 1.143 páginas e 2.699 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Enfermeiros candidatos ao cargo de Enfermeiro Apoio às Atividades Finalísticas do Conselho Regional de Enfermagem de São Paulo, nível superior. Referências para a seleção dos assuntos e o treino de questões: Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 406: Enfermeiro Apoio às Atividades Finalísticas e a banca Instituto Quadrix.
+> Apostila Coren-SP 2027 Enfermeiro Apoio às Atividades Finalísticas (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 1.143 páginas e 2.699 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a enfermeiros candidatos ao cargo de Enfermeiro Apoio às Atividades Finalísticas do Conselho Regional de Enfermagem de São Paulo, nível superior. Referências para a seleção dos assuntos e o treino de questões: Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 406: Enfermeiro Apoio às Atividades Finalísticas e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-enfermeiro-apoio-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-enfermeiro-apoio-2027.md
@@ -52,14 +52,14 @@
 - **Data da prova:** 07/03/2027
 
 ## Adequação ao concurso
-O material é voltado a Enfermeiros candidatos ao cargo de Enfermeiro Apoio às Atividades Finalísticas do Conselho Regional de Enfermagem de São Paulo, nível superior. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 406: Enfermeiro Apoio às Atividades Finalísticas. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a enfermeiros candidatos ao cargo de Enfermeiro Apoio às Atividades Finalísticas do Conselho Regional de Enfermagem de São Paulo, nível superior. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 406: Enfermeiro Apoio às Atividades Finalísticas. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 39,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Enfermeiros candidatos ao cargo de Enfermeiro Apoio às Atividades Finalísticas do Conselho Regional de Enfermagem de São Paulo, nível superior. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 406: Enfermeiro Apoio às Atividades Finalísticas. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a enfermeiros candidatos ao cargo de Enfermeiro Apoio às Atividades Finalísticas do Conselho Regional de Enfermagem de São Paulo, nível superior. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 406: Enfermeiro Apoio às Atividades Finalísticas. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Enfermeiro Apoio às Atividades Finalísticas no Coren-SP e qual é o salário?
 O edital oferece 17 vagas para o cargo 406: 3 imediatas (2 de ampla concorrência e 1 para pessoas negras) e 14 de cadastro reserva (9 de ampla concorrência, 1 para pessoas com deficiência, 3 para pessoas negras e 1 para indígenas). A lotação é em São Paulo, com 40 horas semanais. O salário-base é de R$ 8.440,59, mais benefícios, pela CLT.

@@ -1,6 +1,6 @@
 # Apostila São Luís de Montes Belos Professor Pedagogia (Verbena/UFG) — PDF + Audiobook
 
-> Professor Nível II - Pedagogia - São Luís de Montes Belos + audiobook é um material digital de R$ 33,90, em pagamento único, que reúne 782 páginas e 1.653 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Professor Nível II – Pedagogia da Prefeitura de São Luís de Montes Belos (GO). Referências para a seleção dos assuntos e o treino de questões: Prefeitura de São Luís de Montes Belos (GO) - Edital 01/2026 e a banca Instituto Verbena/UFG.
+> Professor Nível II - Pedagogia - São Luís de Montes Belos + audiobook é um material digital de R$ 33,90, em pagamento único, que reúne 782 páginas e 1.653 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a professor Nível II – Pedagogia da Prefeitura de São Luís de Montes Belos (GO). Referências para a seleção dos assuntos e o treino de questões: Prefeitura de São Luís de Montes Belos (GO) - Edital 01/2026 e a banca Instituto Verbena/UFG.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/sao-luis-montes-belos-professor-pedagogia-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/sao-luis-montes-belos-professor-pedagogia-2027.md
@@ -48,7 +48,7 @@
 - **Data da prova:** 24/01/2027
 
 ## Adequação ao concurso
-O material é voltado a Professor Nível II – Pedagogia da Prefeitura de São Luís de Montes Belos (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de São Luís de Montes Belos (GO) - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a professor Nível II – Pedagogia da Prefeitura de São Luís de Montes Belos (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de São Luís de Montes Belos (GO) - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/sao-luis-montes-belos-professor-pedagogia-2027.pdf)
@@ -57,7 +57,7 @@ O material é voltado a Professor Nível II – Pedagogia da Prefeitura de São 
 R$ 33,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Professor Nível II – Pedagogia da Prefeitura de São Luís de Montes Belos (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de São Luís de Montes Belos (GO) - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a professor Nível II – Pedagogia da Prefeitura de São Luís de Montes Belos (GO). A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de São Luís de Montes Belos (GO) - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### O que revisar para Professor de Pedagogia em São Luís de Montes Belos, GO?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/sao-luis-montes-belos-professor-pedagogia-2027#guia-de-estudo)

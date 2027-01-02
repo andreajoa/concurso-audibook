@@ -38,7 +38,7 @@
 8. **Nuvem, LGPD e inteligência artificial**
 
 ## Adequação ao concurso
-Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Informática para Concursos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+Este material transversal foi elaborado para candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Informática para Concursos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/informatica-para-concursos.pdf)
@@ -47,7 +47,7 @@ Este material transversal foi elaborado para Candidatos a concursos de nível fu
 R$ 27,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Informática para Concursos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+Este material transversal foi elaborado para candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Informática para Concursos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Como praticar Excel com a apostila de Informática para Concursos e o audiobook?
 Use o capítulo 5 do audiobook para revisar planilhas e apresentações. Depois, resolva os exercícios de Excel no PDF com uma planilha aberta. Antes de copiar uma fórmula, anote quais referências devem mudar. Compare sua previsão com a fórmula que apareceu na célula de destino.

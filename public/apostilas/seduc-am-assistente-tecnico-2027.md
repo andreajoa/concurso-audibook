@@ -1,6 +1,6 @@
 # Apostila SEDUC-AM — Assistente Técnico (Cesgranrio) — PDF + Audiobook
 
-> Apostila SEDUC-AM 2027 Assistente Técnico (Cesgranrio) em PDF + audiobook é um material digital de R$ 25,90, em pagamento único, que reúne 614 páginas e 893 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos de nível médio que disputam as vagas de Assistente Técnico da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Assistente Técnico e a banca Fundação Cesgranrio.
+> Apostila SEDUC-AM 2027 Assistente Técnico (Cesgranrio) em PDF + audiobook é um material digital de R$ 25,90, em pagamento único, que reúne 614 páginas e 893 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos de nível médio que disputam as vagas de Assistente Técnico da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Assistente Técnico e a banca Fundação Cesgranrio.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/seduc-am-assistente-tecnico-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/seduc-am-assistente-tecnico-2027.md
@@ -56,7 +56,7 @@
 As provas do Edital nº 01 da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As do Edital nº 02 ficam em 40 municípios do interior. Assistente Técnico tem vaga em todos eles: são 135 em Manaus e 380 no interior, de Parintins e Itacoatiara a São Gabriel da Cachoeira, Barreirinha e Coari. Guia completo: [Concurso SEDUC-AM 2027: vagas por cargo e município, salários e prova](https://www.concursotrilhaaprova.online/concurso-seduc-am-2027).
 
 ## Adequação ao concurso
-O material é voltado a Candidatos de nível médio que disputam as vagas de Assistente Técnico da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Assistente Técnico. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos de nível médio que disputam as vagas de Assistente Técnico da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Assistente Técnico. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/seduc-am-assistente-tecnico-2027.pdf)
@@ -65,7 +65,7 @@ O material é voltado a Candidatos de nível médio que disputam as vagas de Ass
 R$ 25,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos de nível médio que disputam as vagas de Assistente Técnico da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Assistente Técnico. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos de nível médio que disputam as vagas de Assistente Técnico da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Assistente Técnico. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da SEDUC-AM para Assistente Técnico?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seduc-am-assistente-tecnico-2027#preco)

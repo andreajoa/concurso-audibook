@@ -1,6 +1,6 @@
 # Apostila TCE-GO Técnico de Controle Externo (FCC) — PDF + Audiobook
 
-> Técnico de Controle Externo (Técnico Administrativo) - TCE-GO + audiobook é um material digital de R$ 53,90, em pagamento único, que reúne 2.106 páginas e 2.010 questões comentadas, resumo em áudio e 9 capítulos de audiobook. O estudo é direcionado a Técnico de Controle Externo, Especialidade Técnico Administrativo, TCE-GO. Referências para a seleção dos assuntos e o treino de questões: Tribunal de Contas do Estado de Goiás - Edital 01/2026 e a banca FCC.
+> Técnico de Controle Externo (Técnico Administrativo) - TCE-GO + audiobook é um material digital de R$ 53,90, em pagamento único, que reúne 2.106 páginas e 2.010 questões comentadas, resumo em áudio e 9 capítulos de audiobook. O estudo é direcionado a técnico de Controle Externo, Especialidade Técnico Administrativo, TCE-GO. Referências para a seleção dos assuntos e o treino de questões: Tribunal de Contas do Estado de Goiás - Edital 01/2026 e a banca FCC.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/tce-go-tecnico-controle-externo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/tce-go-tecnico-controle-externo-2027.md
@@ -50,7 +50,7 @@
 - **Data da prova:** 17/01/2027
 
 ## Adequação ao concurso
-O material é voltado a Técnico de Controle Externo, Especialidade Técnico Administrativo, TCE-GO. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Contas do Estado de Goiás - Edital 01/2026. Os exercícios consideram o perfil da banca FCC. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a técnico de Controle Externo, Especialidade Técnico Administrativo, TCE-GO. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Contas do Estado de Goiás - Edital 01/2026. Os exercícios consideram o perfil da banca FCC. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/tce-go-tecnico-controle-externo-2027.pdf)
@@ -59,7 +59,7 @@ O material é voltado a Técnico de Controle Externo, Especialidade Técnico Adm
 R$ 53,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 9 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Técnico de Controle Externo, Especialidade Técnico Administrativo, TCE-GO. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Contas do Estado de Goiás - Edital 01/2026. Os exercícios consideram o perfil da banca FCC. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a técnico de Controle Externo, Especialidade Técnico Administrativo, TCE-GO. A seleção dos assuntos segue o conteúdo programático do edital de Tribunal de Contas do Estado de Goiás - Edital 01/2026. Os exercícios consideram o perfil da banca FCC. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Por onde começar controle externo para Técnico do TCE-GO da FCC?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/tce-go-tecnico-controle-externo-2027#guia-de-estudo)

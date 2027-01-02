@@ -1,6 +1,6 @@
 # Apostila Fiscal de Obras - Matão 2026 (IBAM) — PDF + Audiobook
 
-> Fiscal de Obras - Prefeitura de Matão 2026 + audiobook é um material digital de R$ 24,99, em pagamento único, que reúne 443 páginas e 895 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Agente de Fiscalização Pública, Fiscal de Obras, código 204, Matão/SP. Referências para a seleção dos assuntos e o treino de questões: Prefeitura de Matão - Concurso Público 02/2026 e a banca IBAM.
+> Fiscal de Obras - Prefeitura de Matão 2026 + audiobook é um material digital de R$ 24,99, em pagamento único, que reúne 443 páginas e 895 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a agente de Fiscalização Pública, Fiscal de Obras, código 204, Matão/SP. Referências para a seleção dos assuntos e o treino de questões: Prefeitura de Matão - Concurso Público 02/2026 e a banca IBAM.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/matao-sp-fiscal-de-obras-ed02-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/matao-sp-fiscal-de-obras-ed02-2026.md
@@ -48,7 +48,7 @@
 - **Data da prova:** 24/01/2027
 
 ## Adequação ao concurso
-O material é voltado a Agente de Fiscalização Pública, Fiscal de Obras, código 204, Matão/SP. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Matão - Concurso Público 02/2026. Os exercícios consideram o perfil da banca IBAM. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a agente de Fiscalização Pública, Fiscal de Obras, código 204, Matão/SP. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Matão - Concurso Público 02/2026. Os exercícios consideram o perfil da banca IBAM. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/matao-sp-fiscal-de-obras-ed02-2026.pdf)
@@ -57,7 +57,7 @@ O material é voltado a Agente de Fiscalização Pública, Fiscal de Obras, cód
 R$ 24,99 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Agente de Fiscalização Pública, Fiscal de Obras, código 204, Matão/SP. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Matão - Concurso Público 02/2026. Os exercícios consideram o perfil da banca IBAM. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a agente de Fiscalização Pública, Fiscal de Obras, código 204, Matão/SP. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Matão - Concurso Público 02/2026. Os exercícios consideram o perfil da banca IBAM. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Como revisar Português e Matemática para Fiscal de Obras de Matão, edital 02/2026?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/matao-sp-fiscal-de-obras-ed02-2026#guia-de-estudo)

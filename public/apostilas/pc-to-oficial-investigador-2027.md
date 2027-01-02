@@ -1,6 +1,6 @@
 # Apostila PC-TO — Oficial Investigador (Cebraspe) — PDF + Audiobook
 
-> Apostila PC-TO 2027 Oficial Investigador (Cebraspe) em PDF + audiobook é um material digital de R$ 69,90, em pagamento único, que reúne 1.998 páginas e 1.860 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos às 323 vagas de Oficial Investigador da Polícia Civil do Tocantins (nível superior em qualquer área). Referências para a seleção dos assuntos e o treino de questões: Polícia Civil do Estado do Tocantins (PC-TO) — Edital nº 1, de 17/12/2026 (Cebraspe): Oficial Investigador de Polícia Civil e a banca Cebraspe.
+> Apostila PC-TO 2027 Oficial Investigador (Cebraspe) em PDF + audiobook é um material digital de R$ 69,90, em pagamento único, que reúne 1.998 páginas e 1.860 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos às 323 vagas de Oficial Investigador da Polícia Civil do Tocantins (nível superior em qualquer área). Referências para a seleção dos assuntos e o treino de questões: Polícia Civil do Estado do Tocantins (PC-TO) — Edital nº 1, de 17/12/2026 (Cebraspe): Oficial Investigador de Polícia Civil e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027.md
@@ -55,7 +55,7 @@
 Guia do concurso da PC-TO (Cebraspe): 323 vagas de Oficial Investigador, R$ 7.917,97, provas em Araguaína, Gurupi e Palmas, teste físico e isenção. Guia completo: [Concurso da Polícia Civil do Tocantins 2027: vagas, salário, provas e fases](https://www.concursotrilhaaprova.online/concurso-policia-civil-tocantins-2027).
 
 ## Adequação ao concurso
-O material é voltado a Candidatos às 323 vagas de Oficial Investigador da Polícia Civil do Tocantins (nível superior em qualquer área). A seleção dos assuntos segue o conteúdo programático do edital de Polícia Civil do Estado do Tocantins (PC-TO) — Edital nº 1, de 17/12/2026 (Cebraspe): Oficial Investigador de Polícia Civil. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos às 323 vagas de Oficial Investigador da Polícia Civil do Tocantins (nível superior em qualquer área). A seleção dos assuntos segue o conteúdo programático do edital de Polícia Civil do Estado do Tocantins (PC-TO) — Edital nº 1, de 17/12/2026 (Cebraspe): Oficial Investigador de Polícia Civil. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/pc-to-oficial-investigador-2027.pdf)
@@ -64,7 +64,7 @@ O material é voltado a Candidatos às 323 vagas de Oficial Investigador da Pol�
 R$ 69,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos às 323 vagas de Oficial Investigador da Polícia Civil do Tocantins (nível superior em qualquer área). A seleção dos assuntos segue o conteúdo programático do edital de Polícia Civil do Estado do Tocantins (PC-TO) — Edital nº 1, de 17/12/2026 (Cebraspe): Oficial Investigador de Polícia Civil. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos às 323 vagas de Oficial Investigador da Polícia Civil do Tocantins (nível superior em qualquer área). A seleção dos assuntos segue o conteúdo programático do edital de Polícia Civil do Estado do Tocantins (PC-TO) — Edital nº 1, de 17/12/2026 (Cebraspe): Oficial Investigador de Polícia Civil. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da PC-TO para Oficial Investigador?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pc-to-oficial-investigador-2027#preco)

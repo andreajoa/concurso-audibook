@@ -1,6 +1,6 @@
 # Apostila SEE-SP Educação Especial – TEA (PEFM) (FGV) — PDF + Audiobook
 
-> Apostila SEE-SP 2027 Professor de Educação Especial – Autismo (TEA) (PEFM · FGV) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 861 páginas e 1.515 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Professor de Educação Especial na área de Transtorno do Espectro Autista (TEA) da rede estadual de São Paulo. Referências para a seleção dos assuntos e o treino de questões: Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Transtorno do Espectro Autista (TEA) e a banca FGV.
+> Apostila SEE-SP 2027 Professor de Educação Especial – Autismo (TEA) (PEFM · FGV) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 861 páginas e 1.515 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos a Professor de Educação Especial na área de Transtorno do Espectro Autista (TEA) da rede estadual de São Paulo. Referências para a seleção dos assuntos e o treino de questões: Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Transtorno do Espectro Autista (TEA) e a banca FGV.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/see-sp-professor-educacao-especial-tea-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/see-sp-professor-educacao-especial-tea-2027.md
@@ -55,7 +55,7 @@
 - **Data da prova:** 25/04/2027
 
 ## Adequação ao concurso
-O material é voltado a Candidatos a Professor de Educação Especial na área de Transtorno do Espectro Autista (TEA) da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Transtorno do Espectro Autista (TEA). Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos a Professor de Educação Especial na área de Transtorno do Espectro Autista (TEA) da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Transtorno do Espectro Autista (TEA). Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/see-sp-professor-educacao-especial-tea-2027.pdf)
@@ -64,7 +64,7 @@ O material é voltado a Candidatos a Professor de Educação Especial na área d
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos a Professor de Educação Especial na área de Transtorno do Espectro Autista (TEA) da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Transtorno do Espectro Autista (TEA). Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos a Professor de Educação Especial na área de Transtorno do Espectro Autista (TEA) da rede estadual de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria da Educação do Estado de São Paulo (SEDUC-SP) — Concurso Público para Professor de Ensino Fundamental e Médio (PEFM), edital publicado em 19/11/2026 (FGV), área Educação Especial – Transtorno do Espectro Autista (TEA). Os exercícios consideram o perfil da banca FGV. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Professor de Educação Especial – TEA na SEE-SP e qual é o salário?
 O edital oferece 5.000 vagas de Professor de Ensino Fundamental e Médio, das quais 106 são de Educação Especial – Transtorno do Espectro Autista, todas na jornada completa de 25 horas (101 de ampla concorrência e 5 reservadas a pessoas com deficiência). O subsídio inicial é de R$ 3.478,13.

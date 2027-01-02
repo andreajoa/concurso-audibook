@@ -1,6 +1,6 @@
 # Apostila Banco Central — Técnico (FGV) — PDF + Audiobook
 
-> Apostila Banco Central 2027 Técnico (FGV) em PDF + audiobook é um material digital de R$ 30,90, em pagamento único, que reúne 684 páginas e 1.086 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais. Referências para a seleção dos assuntos e o treino de questões: Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo e a banca FGV (Fundação Getulio Vargas).
+> Apostila Banco Central 2027 Técnico (FGV) em PDF + audiobook é um material digital de R$ 30,90, em pagamento único, que reúne 684 páginas e 1.086 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais. Referências para a seleção dos assuntos e o treino de questões: Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo e a banca FGV (Fundação Getulio Vargas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/banco-central-tecnico-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/banco-central-tecnico-2027.md
@@ -56,7 +56,7 @@
 A sede do Banco Central fica em Brasília. O Técnico aprovado também pode ser lotado em Belém, Belo Horizonte, Curitiba, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador ou São Paulo, conforme a necessidade da instituição. A prova é aplicada em todas as capitais do país. Guia completo: [Concurso Banco Central 2027 para Técnico: vagas, salário, cidades e prova](https://www.concursotrilhaaprova.online/concurso-banco-central-tecnico-2027).
 
 ## Adequação ao concurso
-O material é voltado a Candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais. A seleção dos assuntos segue o conteúdo programático do edital de Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais. A seleção dos assuntos segue o conteúdo programático do edital de Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/banco-central-tecnico-2027.pdf)
@@ -65,7 +65,7 @@ O material é voltado a Candidatos de nível médio às 50 vagas de Técnico do 
 R$ 30,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais. A seleção dos assuntos segue o conteúdo programático do edital de Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais. A seleção dos assuntos segue o conteúdo programático do edital de Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila do Banco Central para Técnico?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/banco-central-tecnico-2027#preco)

@@ -1,6 +1,6 @@
 # Apostila Ministério da Saúde — Gestor (FNS) (Instituto Avalia) — PDF + Audiobook
 
-> Apostila Ministério da Saúde 2026 Gestor · Processo Seletivo FNS (Instituto Avalia) em PDF + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 2.123 páginas e 2.117 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29). Referências para a seleção dos assuntos e o treino de questões: Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor e a banca Instituto Avalia.
+> Apostila Ministério da Saúde 2026 Gestor · Processo Seletivo FNS (Instituto Avalia) em PDF + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 2.123 páginas e 2.117 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29). Referências para a seleção dos assuntos e o treino de questões: Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor e a banca Instituto Avalia.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/ministerio-saude-gestor-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/ministerio-saude-gestor-2026.md
@@ -52,14 +52,14 @@
 - **Data da prova:** 17/01/2027
 
 ## Adequação ao concurso
-O material é voltado a Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29). A seleção dos assuntos segue o conteúdo programático do edital de Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor. Os exercícios consideram o perfil da banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29). A seleção dos assuntos segue o conteúdo programático do edital de Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor. Os exercícios consideram o perfil da banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29). A seleção dos assuntos segue o conteúdo programático do edital de Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor. Os exercícios consideram o perfil da banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos ao perfil 406 – Gestor do Ministério da Saúde – Fundo Nacional de Saúde (vagas em Brasília, subsídio de R$ 10.354,29). A seleção dos assuntos segue o conteúdo programático do edital de Processo Seletivo Simplificado do Ministério da Saúde (Fundo Nacional de Saúde) — Edital nº 1/2026, Instituto Avalia: perfil 406 – Gestor. Os exercícios consideram o perfil da banca Instituto Avalia. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila do Ministério da Saúde 2026 para Gestor?
 R$ 34,90 em pagamento único, com PDF de 2.123 páginas, 2.117 questões comentadas, 2 simulados de 50 questões, lei seca completa e audiobook em 8 capítulos.

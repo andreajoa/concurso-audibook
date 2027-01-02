@@ -1,6 +1,6 @@
 # Apostila EAGS 2028 Administração (SAD) — PDF + Audiobook
 
-> Apostila EAGS 2028 Administração (SAD) — Sargento da Aeronáutica + audiobook é um material digital de R$ 31,90, em pagamento único, que reúne 1.672 páginas e 1.922 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Técnicos em Administração (ou Contabilidade) que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Administração (SAD). Referências para a seleção dos assuntos e o treino de questões: Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Administração (SAD) e a banca Aeronáutica (EEAR).
+> Apostila EAGS 2028 Administração (SAD) — Sargento da Aeronáutica + audiobook é um material digital de R$ 31,90, em pagamento único, que reúne 1.672 páginas e 1.922 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a técnicos em Administração (ou Contabilidade) que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Administração (SAD). Referências para a seleção dos assuntos e o treino de questões: Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Administração (SAD) e a banca Aeronáutica (EEAR).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/eags-2028-administracao
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/eags-2028-administracao.md
@@ -55,7 +55,7 @@
 A EEAR fica em Guaratinguetá (SP). A seleção é nacional. Confira a localidade escolhida para a prova escrita e o endereço indicado na convocação. Guia completo: [EAGS 2028 — especialidades e prova](https://www.concursotrilhaaprova.online/eags-2028-especialidades).
 
 ## Adequação ao concurso
-O material é voltado a Técnicos em Administração (ou Contabilidade) que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Administração (SAD). A seleção dos assuntos segue o conteúdo programático do edital de Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Administração (SAD). Os exercícios consideram o perfil da banca Aeronáutica (EEAR). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a técnicos em Administração (ou Contabilidade) que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Administração (SAD). A seleção dos assuntos segue o conteúdo programático do edital de Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Administração (SAD). Os exercícios consideram o perfil da banca Aeronáutica (EEAR). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/eags-2028-administracao.pdf)
@@ -64,7 +64,7 @@ O material é voltado a Técnicos em Administração (ou Contabilidade) que vão
 R$ 31,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Técnicos em Administração (ou Contabilidade) que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Administração (SAD). A seleção dos assuntos segue o conteúdo programático do edital de Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Administração (SAD). Os exercícios consideram o perfil da banca Aeronáutica (EEAR). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a técnicos em Administração (ou Contabilidade) que vão prestar o EAGS 2028 para 3º Sargento da Aeronáutica na especialidade Administração (SAD). A seleção dos assuntos segue o conteúdo programático do edital de Comando da Aeronáutica — Exame de Admissão ao Estágio de Adaptação à Graduação de Sargento (EA EAGS 2028), IE/EA EAGS 2028 (Portaria DIRENS/1DCR nº 1.123/2026), especialidade Administração (SAD). Os exercícios consideram o perfil da banca Aeronáutica (EEAR). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Administração (SAD) no EAGS 2028?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/eags-2028-administracao#duvida-1)

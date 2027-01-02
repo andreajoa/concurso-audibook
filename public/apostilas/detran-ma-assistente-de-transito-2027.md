@@ -1,6 +1,6 @@
 # Apostila Detran-MA Assistente de Trânsito — Concurso Unificado MA (FCC) — PDF + Audiobook
 
-> Apostila Detran-MA 2027 Assistente de Trânsito · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.984 páginas e 2.310 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Assistente de Trânsito do Departamento Estadual de Trânsito do Maranhão (Detran-MA), cargo 37 do Concurso Unificado MA, com certificado de conclusão do ensino médio. Referências para a seleção dos assuntos e o treino de questões: Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 37: Assistente de Trânsito e a banca FCC (Fundação Carlos Chagas).
+> Apostila Detran-MA 2027 Assistente de Trânsito · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.984 páginas e 2.310 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a assistente de Trânsito do Departamento Estadual de Trânsito do Maranhão (Detran-MA), cargo 37 do Concurso Unificado MA, com certificado de conclusão do ensino médio. Referências para a seleção dos assuntos e o treino de questões: Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 37: Assistente de Trânsito e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/detran-ma-assistente-de-transito-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/detran-ma-assistente-de-transito-2027.md
@@ -54,14 +54,14 @@
 - **Data da prova:** 11/04/2027
 
 ## Adequação ao concurso
-O material é voltado a Assistente de Trânsito do Departamento Estadual de Trânsito do Maranhão (Detran-MA), cargo 37 do Concurso Unificado MA, com certificado de conclusão do ensino médio. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 37: Assistente de Trânsito. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a assistente de Trânsito do Departamento Estadual de Trânsito do Maranhão (Detran-MA), cargo 37 do Concurso Unificado MA, com certificado de conclusão do ensino médio. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 37: Assistente de Trânsito. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 40,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Assistente de Trânsito do Departamento Estadual de Trânsito do Maranhão (Detran-MA), cargo 37 do Concurso Unificado MA, com certificado de conclusão do ensino médio. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 37: Assistente de Trânsito. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a assistente de Trânsito do Departamento Estadual de Trânsito do Maranhão (Detran-MA), cargo 37 do Concurso Unificado MA, com certificado de conclusão do ensino médio. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — Departamento Estadual de Trânsito do Maranhão (Detran-MA), Edital nº 02/2026 (FCC), cargo 37: Assistente de Trânsito. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Assistente de Trânsito do Detran-MA?
 R$ 40,90 em pagamento único, com PDF de 1.984 páginas, 2.310 questões comentadas, 2 simulados de 50 questões, lei seca do CTB e da LGPD e audiobook em 8 capítulos + resumo.

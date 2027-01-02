@@ -1,6 +1,6 @@
 # Apostila PGE-BA — Analista Apoio Jurídico (FCC) — PDF + Audiobook
 
-> Apostila PGE-BA 2027 Analista de Procuradoria – Apoio Jurídico (FCC) em PDF + audiobook é um material digital de R$ 127,90, em pagamento único, que reúne 3.773 páginas e 2.442 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Bacharéis em Direito que disputam as 33 vagas de Analista de Procuradoria, área de Apoio Jurídico, da PGE-BA. Referências para a seleção dos assuntos e o treino de questões: Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Analista de Procuradoria, Apoio Jurídico e a banca FCC (Fundação Carlos Chagas).
+> Apostila PGE-BA 2027 Analista de Procuradoria – Apoio Jurídico (FCC) em PDF + audiobook é um material digital de R$ 127,90, em pagamento único, que reúne 3.773 páginas e 2.442 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a bacharéis em Direito que disputam as 33 vagas de Analista de Procuradoria, área de Apoio Jurídico, da PGE-BA. Referências para a seleção dos assuntos e o treino de questões: Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Analista de Procuradoria, Apoio Jurídico e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pge-ba-analista-apoio-juridico-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pge-ba-analista-apoio-juridico-2027.md
@@ -55,7 +55,7 @@
 Guia do concurso da PGE da Bahia (FCC): cargos de analista e assistente, salários, taxa, isenção, prova em Salvador, nota mínima e leis da Bahia para estudar. Guia completo: [Concurso PGE-BA 2027: cargos, salários, datas e o que estudar](https://www.concursotrilhaaprova.online/concurso-pge-ba-2027).
 
 ## Adequação ao concurso
-O material é voltado a Bacharéis em Direito que disputam as 33 vagas de Analista de Procuradoria, área de Apoio Jurídico, da PGE-BA. A seleção dos assuntos segue o conteúdo programático do edital de Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Analista de Procuradoria, Apoio Jurídico. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a bacharéis em Direito que disputam as 33 vagas de Analista de Procuradoria, área de Apoio Jurídico, da PGE-BA. A seleção dos assuntos segue o conteúdo programático do edital de Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Analista de Procuradoria, Apoio Jurídico. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/pge-ba-analista-apoio-juridico-2027.pdf)
@@ -64,7 +64,7 @@ O material é voltado a Bacharéis em Direito que disputam as 33 vagas de Analis
 R$ 127,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Bacharéis em Direito que disputam as 33 vagas de Analista de Procuradoria, área de Apoio Jurídico, da PGE-BA. A seleção dos assuntos segue o conteúdo programático do edital de Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Analista de Procuradoria, Apoio Jurídico. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a bacharéis em Direito que disputam as 33 vagas de Analista de Procuradoria, área de Apoio Jurídico, da PGE-BA. A seleção dos assuntos segue o conteúdo programático do edital de Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Analista de Procuradoria, Apoio Jurídico. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da PGE-BA para Analista de Procuradoria, Apoio Jurídico?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pge-ba-analista-apoio-juridico-2027#preco)
