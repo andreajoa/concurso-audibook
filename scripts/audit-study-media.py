@@ -319,7 +319,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['amazonas', 'matemática', 'cesgranrio', 'etnomatemática', 'gabarito', 'simulado'],
     },
     'banco-central-tecnico-2027': {
-        'pages': 684,
+        'pages': 688,
         # Versos em branco (livro frente e verso).
         'blankPages': [2, 16, 204, 432],
         'topics': ['banco central', 'técnico', 'fgv', 'autoridade monetária', 'gabarito', 'simulado'],
@@ -331,7 +331,7 @@ PRODUCT_EXPECTATIONS = {
         'topics': ['amazonas', 'língua portuguesa', 'cesgranrio', 'hatoum', 'gabarito', 'simulado'],
     },
     'anpd-especialista-qualquer-formacao-2027': {
-        'pages': 592,
+        'pages': 596,
         # Versos em branco (livro frente e verso).
         'blankPages': [2, 16, 244],
         'topics': ['proteção de dados', 'anpd', 'cebraspe', 'regulação', 'gabarito', 'simulado'],

@@ -1,0 +1,28 @@
+name: Regerar páginas do site 2
+on:
+  push:
+    branches: [claude/emendas-143]
+    paths: ['.github/workflows/regera-paginas.yml']
+permissions:
+  contents: write
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - run: node scripts/build-seo.cjs
+      - run: npm run verify && npm run verify:seo
+      - name: Gravar
+        run: |
+          echo "RESTAM $(grep -rlE 'voltado a (Candidatos|Professor|T.cnico|Analista)' public | wc -l)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/regera-paginas.yml
+          git add -A public
+          git diff --cached --shortstat
+          git diff --cached --name-status | awk '{print $1}' | sort | uniq -c
+          git commit -q -m "Páginas: ANPD com 596 e Banco Central com 688 páginas (build-seo)"
+          git push -q origin HEAD:claude/emendas-143
