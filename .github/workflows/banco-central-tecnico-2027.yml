@@ -7,8 +7,8 @@ permissions: {contents: write}
 concurrency: {group: banco-central-tecnico-2027, cancel-in-progress: false}
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RES_ASSET: 975205251
-  RES_SIZE: 17622336
+  RES_ASSET: 989456584
+  RES_SIZE: 17591250
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
 jobs:
@@ -34,7 +34,7 @@ jobs:
           python - <<'PY'
           import os, boto3, collections, pymupdf as fitz
           v = 'w/' + os.environ['PASTA'] + '/v1/'; slug = os.environ['SLUG']; d = fitz.open(v + 'apostila.pdf'); n = len(d)
-          assert n == 684, n
+          assert n == 688, n
           t = ' '.join(' '.join(p.get_text().split()) for p in d)
           for s in ('Banco Central', 'Técnico', '1.086 questões', 'Simulado 3', 'FGV', 'autoridade monetária'): assert s in t, ('faltou', s)
           for s in ('SEEC-DF', 'Consulpam', 'CDHU', 'SEDUC', 'Cesgranrio', '7 ou menos = ZERO', '^{', '√{'): assert s not in t, ('sobrou', s)
@@ -60,15 +60,8 @@ jobs:
       max-parallel: 12
       matrix:
         include:
-          - {SLUG: banco-central-tecnico-2027, VIVO: 0, PASTA: 'Banco Central Técnico 2027', nome: 01-a-prova-portugues-e-redacao}
-          - {SLUG: banco-central-tecnico-2027, VIVO: 0, PASTA: 'Banco Central Técnico 2027', nome: 02-raciocinio-logico-e-matematica-financeira}
-          - {SLUG: banco-central-tecnico-2027, VIVO: 0, PASTA: 'Banco Central Técnico 2027', nome: 03-banco-de-dados-seguranca-e-ia}
           - {SLUG: banco-central-tecnico-2027, VIVO: 0, PASTA: 'Banco Central Técnico 2027', nome: 04-etica-constitucional-e-administrativo}
-          - {SLUG: banco-central-tecnico-2027, VIVO: 0, PASTA: 'Banco Central Técnico 2027', nome: 05-gestao-publica-e-de-pessoas}
-          - {SLUG: banco-central-tecnico-2027, VIVO: 0, PASTA: 'Banco Central Técnico 2027', nome: 06-logistica-patrimonio-e-documentos}
           - {SLUG: banco-central-tecnico-2027, VIVO: 0, PASTA: 'Banco Central Técnico 2027', nome: 07-orcamento-contratos-e-banco-central}
-          - {SLUG: banco-central-tecnico-2027, VIVO: 0, PASTA: 'Banco Central Técnico 2027', nome: 08-seguranca-institucional}
-          - {SLUG: banco-central-tecnico-2027, VIVO: 0, PASTA: 'Banco Central Técnico 2027', nome: resumo}
     env:
       N: ${{ matrix.nome }}
       VIVO: ${{ matrix.VIVO }}
