@@ -1,11 +1,11 @@
 # Apostila ANPD — Especialista, Qualquer Formação (Cebraspe) — PDF + Audiobook
 
-> Apostila ANPD 2027 Especialista Qualquer Formação (Cebraspe) em PDF + audiobook é um material digital de R$ 38,90, em pagamento único, que reúne 592 páginas e 918 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos com diploma de qualquer curso superior que disputam o Cargo 3 da ANPD, Especialista em Regulação de Proteção de Dados, com prova nas 27 capitais. Referências para a seleção dos assuntos e o treino de questões: Agência Nacional de Proteção de Dados (ANPD) — Edital nº 1, de 18/12/2026 (Cebraspe): Especialista em Regulação de Proteção de Dados, Qualquer Formação e a banca Cebraspe.
+> Apostila ANPD 2027 Especialista Qualquer Formação (Cebraspe) em PDF + audiobook é um material digital de R$ 38,90, em pagamento único, que reúne 596 páginas e 918 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos com diploma de qualquer curso superior que disputam o Cargo 3 da ANPD, Especialista em Regulação de Proteção de Dados, com prova nas 27 capitais. Referências para a seleção dos assuntos e o treino de questões: Agência Nacional de Proteção de Dados (ANPD) — Edital nº 1, de 18/12/2026 (Cebraspe): Especialista em Regulação de Proteção de Dados, Qualquer Formação e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/anpd-especialista-qualquer-formacao-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/anpd-especialista-qualquer-formacao-2027.md
 - **Preço:** R$ 38,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 592 páginas e 918 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 596 páginas e 918 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos com diploma de qualquer curso superior que disputam o Cargo 3 da ANPD, Especialista em Regulação de Proteção de Dados, com prova nas 27 capitais
 - **Concurso / referência:** Agência Nacional de Proteção de Dados (ANPD) — Edital nº 1, de 18/12/2026 (Cebraspe): Especialista em Regulação de Proteção de Dados, Qualquer Formação · Banca Cebraspe · Pós-edital · edição de 01/2027 · Edital nº 1 – ANPD, de 18/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 2 simulados de 120 itens. Os outros 678, também comentados, ficam nos módulos
-2. **Apostila Completa** — 592 páginas ilustradas: básicos, específicos e discursiva
+2. **Apostila Completa** — 596 páginas ilustradas: básicos, específicos e discursiva
 3. **Lei Seca** — LGPD, ECA Digital, Marco Civil, regimento da ANPD e outras normas, no mesmo PDF
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF de 592 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), feito pelo Edital nº 1 – ANPD, de 18/12/2026
+- PDF de 596 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), feito pelo Edital nº 1 – ANPD, de 18/12/2026
 - 78 ilustrações em preto e branco: esquemas, linhas do tempo e comparações
 - 918 itens comentados de Certo ou Errado, no formato do Cebraspe
 - 2 simulados de 120 itens na divisão do edital: 50 básicos e 70 específicos
@@ -70,7 +70,7 @@ O material é voltado a candidatos com diploma de qualquer curso superior que di
 ### Quanto custa a apostila da ANPD para Qualquer Formação?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/anpd-especialista-qualquer-formacao-2027#preco)
 
-R$ 38,90 em pagamento único, com PDF de 592 páginas em formato de livro 7 x 10, 78 ilustrações, 918 itens comentados, 2 simulados, lei seca e audiobook incluso em 8 capítulos.
+R$ 38,90 em pagamento único, com PDF de 596 páginas em formato de livro 7 x 10, 78 ilustrações, 918 itens comentados, 2 simulados, lei seca e audiobook incluso em 8 capítulos.
 
 ### Esta apostila serve para todos os cargos da ANPD?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/anpd-especialista-qualquer-formacao-2027#qual-cargo)
@@ -155,7 +155,7 @@ Vale a legislação em vigor até a publicação do edital. Ele foi assinado em 
 ### A apostila da ANPD é boa para imprimir?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/anpd-especialista-qualquer-formacao-2027#formato)
 
-Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco e 592 páginas.
+Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco e 596 páginas.
 
 ### Qual é a validade do concurso da ANPD?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/anpd-especialista-qualquer-formacao-2027#validade)

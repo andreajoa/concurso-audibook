@@ -1,11 +1,11 @@
 # Apostila Banco Central — Técnico (FGV) — PDF + Audiobook
 
-> Apostila Banco Central 2027 Técnico (FGV) em PDF + audiobook é um material digital de R$ 30,90, em pagamento único, que reúne 684 páginas e 1.086 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais. Referências para a seleção dos assuntos e o treino de questões: Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo e a banca FGV (Fundação Getulio Vargas).
+> Apostila Banco Central 2027 Técnico (FGV) em PDF + audiobook é um material digital de R$ 30,90, em pagamento único, que reúne 688 páginas e 1.086 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais. Referências para a seleção dos assuntos e o treino de questões: Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo e a banca FGV (Fundação Getulio Vargas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/banco-central-tecnico-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/banco-central-tecnico-2027.md
 - **Preço:** R$ 30,90 — pagamento único, sem assinatura
-- **Formatos incluídos:** 684 páginas e 1.086 questões comentadas + resumo em áudio + 8 capítulos de audiobook
+- **Formatos incluídos:** 688 páginas e 1.086 questões comentadas + resumo em áudio + 8 capítulos de audiobook
 - **Indicado para:** Candidatos de nível médio às 50 vagas de Técnico do Banco Central, com prova em todas as capitais e trabalho em Brasília ou em outras 9 capitais
 - **Concurso / referência:** Banco Central do Brasil (BCB) — Edital nº 2/2026 (FGV): Técnico, área Suporte Técnico Administrativo · Banca FGV (Fundação Getulio Vargas) · Pós-edital · edição de 30/12/2026 · Edital nº 2/2026, de 24/12/2026
 - **Autoria editorial:** Trilha Aprova
@@ -13,13 +13,13 @@
 
 ## O que está incluído no combo
 1. **Caderno de Simulados** — 3 simulados de 80 questões. As outras 846, também comentadas, ficam nos módulos
-2. **Apostila Completa** — 684 páginas ilustradas: gerais, específicos, redação e lei seca
+2. **Apostila Completa** — 688 páginas ilustradas: gerais, específicos, redação e lei seca
 3. **Lei Seca do Edital** — Constituição, Lei 8.112, LC 179, LRF, Lei 14.133, LGPD e outras, no mesmo PDF
 - **Audiobook (8 capítulos)** em português brasileiro para ouvir online ou offline
 - **Resumo em áudio** para revisão de reta final
 
 ## Destaques do material
-- PDF de 684 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelo Edital nº 2/2026 do Banco Central
+- PDF de 688 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelo Edital nº 2/2026 do Banco Central
 - 89 ilustrações em preto e branco: chaves do banco de dados, SAC e Price, ponto de pedido, estágios da despesa, matriz de risco e outras
 - 1.086 questões comentadas com cinco alternativas, no formato da prova
 - 3 simulados de 80 questões na divisão do edital: 30 gerais e 50 específicas
@@ -70,12 +70,12 @@ O material é voltado a candidatos de nível médio às 50 vagas de Técnico do 
 ### Quanto custa a apostila do Banco Central para Técnico?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/banco-central-tecnico-2027#preco)
 
-R$ 30,90 em pagamento único, com PDF de 684 páginas em formato de livro 7 x 10, 89 ilustrações, 1.086 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos.
+R$ 30,90 em pagamento único, com PDF de 688 páginas em formato de livro 7 x 10, 89 ilustrações, 1.086 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos.
 
 ### A apostila do Banco Central é boa para imprimir?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/banco-central-tecnico-2027#formato)
 
-Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 684 páginas em 3 volumes. Dá para imprimir um volume por vez ou ler na tela.
+Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 688 páginas em 3 volumes. Dá para imprimir um volume por vez ou ler na tela.
 
 ### Quantas vagas de Técnico tem o concurso do Banco Central?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/banco-central-tecnico-2027#vagas)

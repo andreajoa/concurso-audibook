@@ -19566,9 +19566,9 @@
     "currency": "brl",
     "priceCents": 3090,
     "stripePriceEnv": "STRIPE_PRICE_BANCO_CENTRAL_TECNICO_2027",
-    "description": "Apostila digital para Técnico do Banco Central, área Suporte Técnico Administrativo, feita pelo Edital nº 2/2026, da FGV. PDF de 684 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 3 volumes: conhecimentos gerais, conhecimentos específicos, e redação, simulados e lei seca. São 1.086 questões comentadas de cinco alternativas, contando os 3 simulados de 80 questões, e 89 ilustrações. Os gerais trazem Português, raciocínio lógico, matemática financeira, banco de dados com SQL, segurança da informação, LGPD, inteligência artificial e ética. Os específicos trazem Direito Constitucional, atos administrativos, Lei nº 8.112, gestão pública, gestão de pessoas, materiais e licitações, patrimônio, documentos, orçamento, execução da despesa, contratos, contabilidade pública, Lei de Responsabilidade Fiscal, custos, autonomia e orçamento do Banco Central, riscos, continuidade de negócios, fraudes e inteligência competitiva. Já traz a Emenda nº 138/2025, a Emenda nº 141/2026 e o Decreto nº 12.785/2025. Inclui módulo de redação com cinco modelos comentados, lei seca de 21 normas e audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para Técnico do Banco Central, área Suporte Técnico Administrativo, feita pelo Edital nº 2/2026, da FGV. PDF de 688 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco, em 3 volumes: conhecimentos gerais, conhecimentos específicos, e redação, simulados e lei seca. São 1.086 questões comentadas de cinco alternativas, contando os 3 simulados de 80 questões, e 89 ilustrações. Os gerais trazem Português, raciocínio lógico, matemática financeira, banco de dados com SQL, segurança da informação, LGPD, inteligência artificial e ética. Os específicos trazem Direito Constitucional, atos administrativos, Lei nº 8.112, gestão pública, gestão de pessoas, materiais e licitações, patrimônio, documentos, orçamento, execução da despesa, contratos, contabilidade pública, Lei de Responsabilidade Fiscal, custos, autonomia e orçamento do Banco Central, riscos, continuidade de negócios, fraudes e inteligência competitiva. Já traz a Emenda nº 138/2025, a Emenda nº 141/2026 e o Decreto nº 12.785/2025. Inclui módulo de redação com cinco modelos comentados, lei seca de 21 normas e audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF de 684 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelo Edital nº 2/2026 do Banco Central",
+      "PDF de 688 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), em 3 volumes, feito pelo Edital nº 2/2026 do Banco Central",
       "89 ilustrações em preto e branco: chaves do banco de dados, SAC e Price, ponto de pedido, estágios da despesa, matriz de risco e outras",
       "1.086 questões comentadas com cinco alternativas, no formato da prova",
       "3 simulados de 80 questões na divisão do edital: 30 gerais e 50 específicas",
@@ -19645,12 +19645,12 @@
       {
         "id": "preco",
         "q": "Quanto custa a apostila do Banco Central para Técnico?",
-        "a": "R$ 30,90 em pagamento único, com PDF de 684 páginas em formato de livro 7 x 10, 89 ilustrações, 1.086 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 30,90 em pagamento único, com PDF de 688 páginas em formato de livro 7 x 10, 89 ilustrações, 1.086 questões comentadas, 3 simulados, módulo de redação, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "id": "formato",
         "q": "A apostila do Banco Central é boa para imprimir?",
-        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 684 páginas em 3 volumes. Dá para imprimir um volume por vez ou ler na tela."
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 688 páginas em 3 volumes. Dá para imprimir um volume por vez ou ler na tela."
       },
       {
         "id": "vagas",
@@ -19759,7 +19759,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "684 páginas ilustradas: gerais, específicos, redação e lei seca"
+          "detalhe": "688 páginas ilustradas: gerais, específicos, redação e lei seca"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -19784,7 +19784,7 @@
         "inscricoes": "04/01/2027 a 04/02/2027",
         "requisito": "Curso de nível médio ou equivalente",
         "url": "https://conhecimento.fgv.br/concursos/bcb26",
-        "paginas": 684,
+        "paginas": 688,
         "questoes": 1086
       },
       "area": "administrativo"
@@ -35152,9 +35152,9 @@
     "currency": "brl",
     "priceCents": 3890,
     "stripePriceEnv": "STRIPE_PRICE_ANPD_ESPECIALISTA_QUALQUER_FORMACAO_2027",
-    "description": "Apostila digital para o Cargo 3 da ANPD, Especialista em Regulação de Proteção de Dados, Formação: Qualquer Formação, feita pelo Edital nº 1, de 18/12/2026, do Cebraspe. PDF de 592 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 918 itens comentados de Certo ou Errado, contando os 2 simulados de 120 itens, e 78 ilustrações. Os básicos cobrem Português, ética, regulação, direito administrativo, LGPD, ECA Digital, Marco Civil da Internet e a própria ANPD. Os específicos cobrem riscos e governança, metodologia de pesquisa, políticas públicas digitais, gestão pública e direito constitucional e administrativo. Um módulo prepara para a discursiva, com a redação e a questão de situação-problema. A lei seca traz as normas com a redação em vigor até o edital, inclusive o regimento da ANPD. Inclui audiobook em 8 capítulos + resumo narrado.",
+    "description": "Apostila digital para o Cargo 3 da ANPD, Especialista em Regulação de Proteção de Dados, Formação: Qualquer Formação, feita pelo Edital nº 1, de 18/12/2026, do Cebraspe. PDF de 596 páginas em formato de livro 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco. São 918 itens comentados de Certo ou Errado, contando os 2 simulados de 120 itens, e 78 ilustrações. Os básicos cobrem Português, ética, regulação, direito administrativo, LGPD, ECA Digital, Marco Civil da Internet e a própria ANPD. Os específicos cobrem riscos e governança, metodologia de pesquisa, políticas públicas digitais, gestão pública e direito constitucional e administrativo. Um módulo prepara para a discursiva, com a redação e a questão de situação-problema. A lei seca traz as normas com a redação em vigor até o edital, inclusive o regimento da ANPD. Inclui audiobook em 8 capítulos + resumo narrado.",
     "proofPoints": [
-      "PDF de 592 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), feito pelo Edital nº 1 – ANPD, de 18/12/2026",
+      "PDF de 596 páginas em formato de livro 7 x 10 (17,8 × 25,4 cm), feito pelo Edital nº 1 – ANPD, de 18/12/2026",
       "78 ilustrações em preto e branco: esquemas, linhas do tempo e comparações",
       "918 itens comentados de Certo ou Errado, no formato do Cebraspe",
       "2 simulados de 120 itens na divisão do edital: 50 básicos e 70 específicos",
@@ -35231,7 +35231,7 @@
       {
         "id": "preco",
         "q": "Quanto custa a apostila da ANPD para Qualquer Formação?",
-        "a": "R$ 38,90 em pagamento único, com PDF de 592 páginas em formato de livro 7 x 10, 78 ilustrações, 918 itens comentados, 2 simulados, lei seca e audiobook incluso em 8 capítulos."
+        "a": "R$ 38,90 em pagamento único, com PDF de 596 páginas em formato de livro 7 x 10, 78 ilustrações, 918 itens comentados, 2 simulados, lei seca e audiobook incluso em 8 capítulos."
       },
       {
         "id": "qual-cargo",
@@ -35316,7 +35316,7 @@
       {
         "id": "formato",
         "q": "A apostila da ANPD é boa para imprimir?",
-        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco e 592 páginas."
+        "a": "Sim. O PDF tem formato de livro, 7 x 10 polegadas (17,8 × 25,4 cm), com miolo em preto e branco e 596 páginas."
       },
       {
         "id": "validade",
@@ -35335,7 +35335,7 @@
       "combo": [
         {
           "titulo": "Apostila Completa",
-          "detalhe": "592 páginas ilustradas: básicos, específicos e discursiva"
+          "detalhe": "596 páginas ilustradas: básicos, específicos e discursiva"
         },
         {
           "titulo": "Caderno de Simulados",
@@ -35360,7 +35360,7 @@
         "inscricoes": "28/12/2026 a 25/01/2027",
         "requisito": "Graduação em qualquer área",
         "url": "https://www.cebraspe.org.br/concursos/anpd_26",
-        "paginas": 592,
+        "paginas": 596,
         "questoes": 918
       },
       "area": "administrativo"
