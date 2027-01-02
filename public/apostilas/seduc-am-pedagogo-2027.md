@@ -1,6 +1,6 @@
 # Apostila SEDUC-AM — Pedagogo (Cesgranrio) — PDF + Audiobook
 
-> Apostila SEDUC-AM 2027 Pedagogo (Cesgranrio) em PDF + audiobook é um material digital de R$ 25,90, em pagamento único, que reúne 748 páginas e 1.078 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Licenciados em Pedagogia que disputam as vagas de Pedagogo da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Pedagogo e a banca Fundação Cesgranrio.
+> Apostila SEDUC-AM 2027 Pedagogo (Cesgranrio) em PDF + audiobook é um material digital de R$ 25,90, em pagamento único, que reúne 748 páginas e 1.078 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a licenciados em Pedagogia que disputam as vagas de Pedagogo da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Pedagogo e a banca Fundação Cesgranrio.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/seduc-am-pedagogo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/seduc-am-pedagogo-2027.md
@@ -56,7 +56,7 @@
 As provas do Edital nº 01 da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. As do Edital nº 02 ficam em 40 municípios do interior. As vagas de Pedagogo também estão espalhadas pelo Estado: da capital a cidades como Manacapuru, Parintins, Itacoatiara, Coari, Tefé e Tabatinga. Guia completo: [Concurso SEDUC-AM 2027: vagas por cargo e município, salários e prova](https://www.concursotrilhaaprova.online/concurso-seduc-am-2027).
 
 ## Adequação ao concurso
-O material é voltado a Licenciados em Pedagogia que disputam as vagas de Pedagogo da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Pedagogo. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a licenciados em Pedagogia que disputam as vagas de Pedagogo da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Pedagogo. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/seduc-am-pedagogo-2027.pdf)
@@ -65,7 +65,7 @@ O material é voltado a Licenciados em Pedagogia que disputam as vagas de Pedago
 R$ 25,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Licenciados em Pedagogia que disputam as vagas de Pedagogo da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Pedagogo. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a licenciados em Pedagogia que disputam as vagas de Pedagogo da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Editais nº 01/2026 e nº 02/2026 (Cesgranrio): Pedagogo. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da SEDUC-AM para Pedagogo?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seduc-am-pedagogo-2027#preco)

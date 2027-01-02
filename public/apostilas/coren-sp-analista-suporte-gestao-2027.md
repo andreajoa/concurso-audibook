@@ -1,6 +1,6 @@
 # Apostila Coren-SP Analista Suporte à Gestão (Quadrix) — PDF + Audiobook
 
-> Apostila Coren-SP 2027 Analista Suporte à Gestão (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 826 páginas e 2.167 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao cargo de Analista Suporte à Gestão do Conselho Regional de Enfermagem de São Paulo, nível superior. Referências para a seleção dos assuntos e o treino de questões: Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista Suporte à Gestão e a banca Instituto Quadrix.
+> Apostila Coren-SP 2027 Analista Suporte à Gestão (Quadrix) + audiobook é um material digital de R$ 39,90, em pagamento único, que reúne 826 páginas e 2.167 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos ao cargo de Analista Suporte à Gestão do Conselho Regional de Enfermagem de São Paulo, nível superior. Referências para a seleção dos assuntos e o treino de questões: Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista Suporte à Gestão e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-analista-suporte-gestao-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-analista-suporte-gestao-2027.md
@@ -52,14 +52,14 @@
 - **Data da prova:** 07/03/2027
 
 ## Adequação ao concurso
-O material é voltado a Candidatos ao cargo de Analista Suporte à Gestão do Conselho Regional de Enfermagem de São Paulo, nível superior. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista Suporte à Gestão. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos ao cargo de Analista Suporte à Gestão do Conselho Regional de Enfermagem de São Paulo, nível superior. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista Suporte à Gestão. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 39,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos ao cargo de Analista Suporte à Gestão do Conselho Regional de Enfermagem de São Paulo, nível superior. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista Suporte à Gestão. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos ao cargo de Analista Suporte à Gestão do Conselho Regional de Enfermagem de São Paulo, nível superior. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 402: Analista Suporte à Gestão. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Analista Suporte à Gestão no Coren-SP e qual é o salário?
 O edital oferece 54 vagas de Analista Suporte à Gestão (código 402): 12 imediatas (7 de ampla concorrência, 1 para pessoas com deficiência, 3 para pessoas negras e 1 para indígenas) e 42 de cadastro reserva, com lotação em São Paulo e jornada de 40 horas. O salário-base é de R$ 8.440,59, mais benefícios como vale-alimentação de R$ 756,38 e vale-refeição de R$ 69,27 por dia trabalhado. A contratação é pela CLT.

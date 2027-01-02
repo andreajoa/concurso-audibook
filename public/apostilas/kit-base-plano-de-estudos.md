@@ -38,7 +38,7 @@
 8. **Rotina, saúde e constância**
 
 ## Adequação ao concurso
-Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Kit Base + Plano de Estudos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+Este material transversal foi elaborado para candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Kit Base + Plano de Estudos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/kit-base-plano-de-estudos.pdf)
@@ -47,7 +47,7 @@ Este material transversal foi elaborado para Candidatos a concursos de nível fu
 R$ 49,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Este material transversal foi elaborado para Candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Kit Base + Plano de Estudos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+Este material transversal foi elaborado para candidatos a concursos de nível fundamental, médio e superior, reunindo os tópicos recorrentes de Kit Base + Plano de Estudos cobrados pelas principais bancas organizadoras em concursos públicos. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Como montar um ciclo de estudos para concursos com uma hora por dia?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/kit-base-plano-de-estudos#guia-de-estudo)

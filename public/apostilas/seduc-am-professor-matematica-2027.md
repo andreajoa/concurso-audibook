@@ -1,6 +1,6 @@
 # Apostila SEDUC-AM — Professor de Matemática (Cesgranrio) — PDF + Audiobook
 
-> Apostila SEDUC-AM 2027 Professor de Matemática (Cesgranrio) em PDF + audiobook é um material digital de R$ 25,90, em pagamento único, que reúne 880 páginas e 1.226 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Licenciados em Matemática que disputam as vagas de Professor da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Edital nº 01/2026 (Cesgranrio): Professor de Matemática e a banca Fundação Cesgranrio.
+> Apostila SEDUC-AM 2027 Professor de Matemática (Cesgranrio) em PDF + audiobook é um material digital de R$ 25,90, em pagamento único, que reúne 880 páginas e 1.226 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a licenciados em Matemática que disputam as vagas de Professor da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Edital nº 01/2026 (Cesgranrio): Professor de Matemática e a banca Fundação Cesgranrio.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/seduc-am-professor-matematica-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/seduc-am-professor-matematica-2027.md
@@ -56,7 +56,7 @@
 As provas da SEDUC-AM são aplicadas em Manaus e nos outros 61 municípios do Amazonas. Professor de Matemática tem vaga em todos eles: são 324 em Manaus e 277 no interior, de Manacapuru e Autazes a Tefé, Tabatinga e São Gabriel da Cachoeira. Guia completo: [Concurso SEDUC-AM 2027: vagas por cargo e município, salários e prova](https://www.concursotrilhaaprova.online/concurso-seduc-am-2027).
 
 ## Adequação ao concurso
-O material é voltado a Licenciados em Matemática que disputam as vagas de Professor da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Edital nº 01/2026 (Cesgranrio): Professor de Matemática. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a licenciados em Matemática que disputam as vagas de Professor da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Edital nº 01/2026 (Cesgranrio): Professor de Matemática. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/seduc-am-professor-matematica-2027.pdf)
@@ -65,7 +65,7 @@ O material é voltado a Licenciados em Matemática que disputam as vagas de Prof
 R$ 25,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Licenciados em Matemática que disputam as vagas de Professor da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Edital nº 01/2026 (Cesgranrio): Professor de Matemática. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a licenciados em Matemática que disputam as vagas de Professor da SEDUC-AM, em Manaus e nos outros 61 municípios do Amazonas. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Educação e Desporto Escolar do Amazonas (SEDUC-AM) — Edital nº 01/2026 (Cesgranrio): Professor de Matemática. Os exercícios consideram o perfil da banca Fundação Cesgranrio. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da SEDUC-AM para Professor de Matemática?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seduc-am-professor-matematica-2027#preco)

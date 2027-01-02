@@ -1,6 +1,6 @@
 # Apostila Receita Federal Analista-Tributário (FGV) — PDF + Audiobook
 
-> Apostila Receita Federal 2027 Analista-Tributário (FGV) + audiobook é um material digital de R$ 110,90, em pagamento único, que reúne 3.640 páginas e 4.027 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Analista-Tributário da Receita Federal do Brasil (nível superior). Referências para a seleção dos assuntos e o treino de questões: Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário e a banca FGV (Fundação Getulio Vargas).
+> Apostila Receita Federal 2027 Analista-Tributário (FGV) + audiobook é um material digital de R$ 110,90, em pagamento único, que reúne 3.640 páginas e 4.027 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a analista-tributário da Receita Federal do Brasil (nível superior). Referências para a seleção dos assuntos e o treino de questões: Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário e a banca FGV (Fundação Getulio Vargas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027.md
@@ -52,7 +52,7 @@
 - **Data da prova:** 21/03/2027
 
 ## Adequação ao concurso
-O material é voltado a Analista-Tributário da Receita Federal do Brasil (nível superior). A seleção dos assuntos segue o conteúdo programático do edital de Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a analista-tributário da Receita Federal do Brasil (nível superior). A seleção dos assuntos segue o conteúdo programático do edital de Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/receita-federal-analista-tributario-2027.pdf)
@@ -61,7 +61,7 @@ O material é voltado a Analista-Tributário da Receita Federal do Brasil (níve
 R$ 110,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Analista-Tributário da Receita Federal do Brasil (nível superior). A seleção dos assuntos segue o conteúdo programático do edital de Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a analista-tributário da Receita Federal do Brasil (nível superior). A seleção dos assuntos segue o conteúdo programático do edital de Receita Federal do Brasil — Concurso Público, Edital nº 1/2026 – RFB (FGV): Analista-Tributário. Os exercícios consideram o perfil da banca FGV (Fundação Getulio Vargas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quando é a prova da Receita Federal 2027 para Analista-Tributário?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/receita-federal-analista-tributario-2027#edital-datas)

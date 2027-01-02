@@ -330,6 +330,12 @@ PRODUCT_EXPECTATIONS = {
         'blankPages': [2, 20, 282, 468, 672],
         'topics': ['amazonas', 'língua portuguesa', 'cesgranrio', 'hatoum', 'gabarito', 'simulado'],
     },
+    'anpd-especialista-qualquer-formacao-2027': {
+        'pages': 592,
+        # Versos em branco (livro frente e verso).
+        'blankPages': [2, 16, 244],
+        'topics': ['proteção de dados', 'anpd', 'cebraspe', 'regulação', 'gabarito', 'simulado'],
+    },
     'seduc-am-merendeiro-2027': {
         'pages': 226,
         # Versos em branco (livro frente e verso).

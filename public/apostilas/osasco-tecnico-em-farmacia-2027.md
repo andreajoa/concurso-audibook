@@ -1,6 +1,6 @@
 # Apostila Osasco — Técnico em Farmácia (VUNESP) — PDF + Audiobook
 
-> Apostila Prefeitura de Osasco 2027 Técnico em Farmácia (VUNESP) em PDF + audiobook é um material digital de R$ 28,90, em pagamento único, que reúne 957 páginas e 1.697 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos a Técnico em Farmácia da Prefeitura de Osasco (SP): 32 vagas de nível médio com curso técnico em Farmácia. Referências para a seleção dos assuntos e o treino de questões: Prefeitura do Município de Osasco (SP) — Concurso Público nº 03/2026 (Fundação VUNESP): Técnico em Farmácia e a banca VUNESP.
+> Apostila Prefeitura de Osasco 2027 Técnico em Farmácia (VUNESP) em PDF + audiobook é um material digital de R$ 28,90, em pagamento único, que reúne 957 páginas e 1.697 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos a Técnico em Farmácia da Prefeitura de Osasco (SP): 32 vagas de nível médio com curso técnico em Farmácia. Referências para a seleção dos assuntos e o treino de questões: Prefeitura do Município de Osasco (SP) — Concurso Público nº 03/2026 (Fundação VUNESP): Técnico em Farmácia e a banca VUNESP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/osasco-tecnico-em-farmacia-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/osasco-tecnico-em-farmacia-2027.md
@@ -55,7 +55,7 @@
 O concurso municipal de Osasco (SP) inclui Inspetor de Alunos e Técnico em Farmácia. Veja o turno de cada cargo na convocação da VUNESP. Guia completo: [Prefeitura de Osasco — guia de estudo em Osasco](https://www.concursotrilhaaprova.online/osasco-vunesp-03-2026).
 
 ## Adequação ao concurso
-O material é voltado a Candidatos a Técnico em Farmácia da Prefeitura de Osasco (SP): 32 vagas de nível médio com curso técnico em Farmácia. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura do Município de Osasco (SP) — Concurso Público nº 03/2026 (Fundação VUNESP): Técnico em Farmácia. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos a Técnico em Farmácia da Prefeitura de Osasco (SP): 32 vagas de nível médio com curso técnico em Farmácia. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura do Município de Osasco (SP) — Concurso Público nº 03/2026 (Fundação VUNESP): Técnico em Farmácia. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/osasco-tecnico-em-farmacia-2027.pdf)
@@ -64,7 +64,7 @@ O material é voltado a Candidatos a Técnico em Farmácia da Prefeitura de Osas
 R$ 28,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos a Técnico em Farmácia da Prefeitura de Osasco (SP): 32 vagas de nível médio com curso técnico em Farmácia. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura do Município de Osasco (SP) — Concurso Público nº 03/2026 (Fundação VUNESP): Técnico em Farmácia. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos a Técnico em Farmácia da Prefeitura de Osasco (SP): 32 vagas de nível médio com curso técnico em Farmácia. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura do Município de Osasco (SP) — Concurso Público nº 03/2026 (Fundação VUNESP): Técnico em Farmácia. Os exercícios consideram o perfil da banca VUNESP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Técnico em Farmácia da Prefeitura de Osasco?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/osasco-tecnico-em-farmacia-2027#preco)

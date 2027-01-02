@@ -1,6 +1,6 @@
 # Apostila Contagem — Assistente Administrativo — PDF + Audiobook
 
-> Apostila Prefeitura de Contagem 2026 — Assistente Administrativo (IBGP) + audiobook é um material digital de R$ 33,90, em pagamento único, que reúne 1.698 páginas e 1.904 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP. Referências para a seleção dos assuntos e o treino de questões: Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo e a banca IBGP.
+> Apostila Prefeitura de Contagem 2026 — Assistente Administrativo (IBGP) + audiobook é um material digital de R$ 33,90, em pagamento único, que reúne 1.698 páginas e 1.904 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP. Referências para a seleção dos assuntos e o treino de questões: Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo e a banca IBGP.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/prefeitura-contagem-assistente-administrativo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/prefeitura-contagem-assistente-administrativo-2027.md
@@ -53,7 +53,7 @@
 Em Contagem (MG), confira o cargo 301 do edital municipal de 2026. A prova está prevista para janeiro de 2027. Guia completo: [Prefeitura de Contagem — guia de estudo em Contagem](https://www.concursotrilhaaprova.online/contagem-assistente-ibgp).
 
 ## Adequação ao concurso
-O material é voltado a Candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo. Os exercícios consideram o perfil da banca IBGP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo. Os exercícios consideram o perfil da banca IBGP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/prefeitura-contagem-assistente-administrativo-2027.pdf)
@@ -62,7 +62,7 @@ O material é voltado a Candidatos com Ensino Médio que vão fazer a prova de 2
 R$ 33,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo. Os exercícios consideram o perfil da banca IBGP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos com Ensino Médio que vão fazer a prova de 24/01/2027 para Assistente Administrativo (cargo 301) da Prefeitura de Contagem-MG, banca IBGP. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público da Prefeitura de Contagem-MG, Edital nº 01/2026 (IBGP), cargo 301 — Assistente Administrativo. Os exercícios consideram o perfil da banca IBGP. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Onde baixar uma amostra grátis da apostila da Prefeitura de Contagem para Assistente Administrativo?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/prefeitura-contagem-assistente-administrativo-2027#apostila-pdf)

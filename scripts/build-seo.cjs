@@ -96,6 +96,8 @@ const RETURN_POLICY = {
 const verification = process.env.GOOGLE_SITE_VERIFICATION || 'WBWn3z5Lp6fkNKGivLwE5zUfi6LWK94BWs6NcQl2puY';
 if (!/^[A-Za-z0-9_-]{10,200}$/.test(verification)) throw new Error('Invalid Search Console verification token');
 
+// O público entra no meio da frase: inicial minúscula, preservando siglas (02/01/2027).
+const noMeio = (s) => String(s || '').replace(/^[A-ZÀ-Ý][a-zà-ÿ]+(?:-[A-ZÀ-Ý][a-zà-ÿ]+)*/, (c) => c.toLowerCase());
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const json = v => JSON.stringify(v).replace(/</g, '\\u003c');
 const plain = html => String(html ?? '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
@@ -786,8 +788,8 @@ for (const p of products) {
     : isRedacao
       ? 'Esta apostila trabalha produção textual e redação para candidatos de ensino fundamental completo em concursos municipais e estaduais. O gênero textual e os critérios cobrados variam conforme o edital; não substitui as demais disciplinas específicas de um cargo.'
       : isTransversal
-        ? `Este material transversal foi elaborado para ${p.audience}, reunindo os tópicos recorrentes de ${p.shortName} cobrados pelas principais bancas organizadoras em ${p.contest.toLowerCase()}. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo.`
-        : `O material é voltado a ${p.audience}. A seleção dos assuntos segue o conteúdo programático do edital de ${p.contest}. Os exercícios consideram o perfil da banca ${p.examBoard}.`;
+        ? `Este material transversal foi elaborado para ${noMeio(p.audience)}, reunindo os tópicos recorrentes de ${p.shortName} cobrados pelas principais bancas organizadoras em ${p.contest.toLowerCase()}. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo.`
+        : `O material é voltado a ${noMeio(p.audience)}. A seleção dos assuntos segue o conteúdo programático do edital de ${p.contest}. Os exercícios consideram o perfil da banca ${p.examBoard}.`;
 
   const fit = fitCore;
 
@@ -995,7 +997,7 @@ for (const p of products) {
       ? `${p.name} é um material digital transversal de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. Reúne assuntos recorrentes nas provas das principais bancas e atende a ${p.audience}.`
       : p.kind === 'curso'
         ? `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne curso em PDF, modelos, correção orientativa, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook para ${p.audience.toLowerCase()}.`
-        : `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. O estudo é direcionado a ${p.audience}. Referências para a seleção dos assuntos e o treino de questões: ${p.contest} e a banca ${p.examBoard}.`;
+        : `${p.name} é um material digital de ${brl(p.priceCents)}, em pagamento único, que reúne ${volumeLabel}, resumo em áudio e ${p.assets.chapters.length} capítulos de audiobook. O estudo é direcionado a ${noMeio(p.audience)}. Referências para a seleção dos assuntos e o treino de questões: ${p.contest} e a banca ${p.examBoard}.`;
 
   writeMarkdownMirror(path, [
     `# ${h1Text}`,

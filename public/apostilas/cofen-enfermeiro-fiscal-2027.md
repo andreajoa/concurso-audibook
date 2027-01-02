@@ -1,6 +1,6 @@
 # Apostila Cofen Enfermeiro Fiscal (Quadrix) — PDF + Audiobook
 
-> Apostila Cofen 2027 Enfermeiro Fiscal (Quadrix) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.430 páginas e 3.103 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Enfermeiros candidatos ao cargo de Enfermeiro Fiscal do Conselho Federal de Enfermagem, nível superior, lotação em Brasília/DF. Referências para a seleção dos assuntos e o treino de questões: Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 1/2026 (Instituto Quadrix), cargo 412: Enfermeiro Fiscal e a banca Instituto Quadrix.
+> Apostila Cofen 2027 Enfermeiro Fiscal (Quadrix) + audiobook é um material digital de R$ 34,90, em pagamento único, que reúne 1.430 páginas e 3.103 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a enfermeiros candidatos ao cargo de Enfermeiro Fiscal do Conselho Federal de Enfermagem, nível superior, lotação em Brasília/DF. Referências para a seleção dos assuntos e o treino de questões: Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 1/2026 (Instituto Quadrix), cargo 412: Enfermeiro Fiscal e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cofen-enfermeiro-fiscal-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cofen-enfermeiro-fiscal-2027.md
@@ -53,14 +53,14 @@
 - **Data da prova:** 28/02/2027
 
 ## Adequação ao concurso
-O material é voltado a Enfermeiros candidatos ao cargo de Enfermeiro Fiscal do Conselho Federal de Enfermagem, nível superior, lotação em Brasília/DF. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 1/2026 (Instituto Quadrix), cargo 412: Enfermeiro Fiscal. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a enfermeiros candidatos ao cargo de Enfermeiro Fiscal do Conselho Federal de Enfermagem, nível superior, lotação em Brasília/DF. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 1/2026 (Instituto Quadrix), cargo 412: Enfermeiro Fiscal. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 34,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Enfermeiros candidatos ao cargo de Enfermeiro Fiscal do Conselho Federal de Enfermagem, nível superior, lotação em Brasília/DF. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 1/2026 (Instituto Quadrix), cargo 412: Enfermeiro Fiscal. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a enfermeiros candidatos ao cargo de Enfermeiro Fiscal do Conselho Federal de Enfermagem, nível superior, lotação em Brasília/DF. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Federal de Enfermagem (Cofen) — Concurso Público nº 1/2026 (Instituto Quadrix), cargo 412: Enfermeiro Fiscal. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Enfermeiro Fiscal no Cofen e qual é o salário?
 O edital oferece 40 oportunidades para Enfermeiro Fiscal (cargo 412): 1 vaga imediata de ampla concorrência e 39 de cadastro reserva (25 de ampla concorrência, 2 para pessoas com deficiência, 10 para pessoas negras, 1 para indígenas e 1 para quilombolas), com lotação em Brasília/DF e jornada de 40 horas semanais. O salário-base é de R$ 18.950,52, mais benefícios como auxílio-refeição, auxílio-alimentação, auxílio-saúde, auxílio-creche e auxílio-transporte. A contratação é pela CLT.

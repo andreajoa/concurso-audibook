@@ -1,6 +1,6 @@
 # Apostila SEDUC-MA Supervisão Escolar — Concurso Unificado MA (FCC) — PDF + Audiobook
 
-> Apostila SEDUC-MA 2026 Especialista em Educação – Supervisão Escolar · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 36,90, em pagamento único, que reúne 1.153 páginas e 1.753 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Especialista em Educação – Supervisão Escolar da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 10 do Concurso Unificado MA. Referências para a seleção dos assuntos e o treino de questões: Concurso Público Unificado do Estado do Maranhão — SEDUC-MA, Edital nº 01/2026 (FCC), cargo 10: Especialista em Educação – Supervisão Escolar e a banca FCC (Fundação Carlos Chagas).
+> Apostila SEDUC-MA 2026 Especialista em Educação – Supervisão Escolar · Concurso Unificado MA (FCC) + audiobook é um material digital de R$ 36,90, em pagamento único, que reúne 1.153 páginas e 1.753 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a especialista em Educação – Supervisão Escolar da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 10 do Concurso Unificado MA. Referências para a seleção dos assuntos e o treino de questões: Concurso Público Unificado do Estado do Maranhão — SEDUC-MA, Edital nº 01/2026 (FCC), cargo 10: Especialista em Educação – Supervisão Escolar e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/seduc-ma-especialista-supervisao-escolar-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/seduc-ma-especialista-supervisao-escolar-2026.md
@@ -52,14 +52,14 @@
 - **Data da prova:** 04/04/2027
 
 ## Adequação ao concurso
-O material é voltado a Especialista em Educação – Supervisão Escolar da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 10 do Concurso Unificado MA. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — SEDUC-MA, Edital nº 01/2026 (FCC), cargo 10: Especialista em Educação – Supervisão Escolar. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a especialista em Educação – Supervisão Escolar da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 10 do Concurso Unificado MA. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — SEDUC-MA, Edital nº 01/2026 (FCC), cargo 10: Especialista em Educação – Supervisão Escolar. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 ### Quanto custa esta apostila?
 R$ 36,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Especialista em Educação – Supervisão Escolar da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 10 do Concurso Unificado MA. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — SEDUC-MA, Edital nº 01/2026 (FCC), cargo 10: Especialista em Educação – Supervisão Escolar. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a especialista em Educação – Supervisão Escolar da Secretaria de Estado da Educação do Maranhão (SEDUC-MA), cargo 10 do Concurso Unificado MA. A seleção dos assuntos segue o conteúdo programático do edital de Concurso Público Unificado do Estado do Maranhão — SEDUC-MA, Edital nº 01/2026 (FCC), cargo 10: Especialista em Educação – Supervisão Escolar. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Supervisão Escolar da SEDUC-MA?
 R$ 36,90 em pagamento único, com PDF de 1.153 páginas, 1.753 questões comentadas, 2 simulados de 50 questões, lei seca, curso de redação FCC e audiobook em 8 capítulos.

@@ -1,6 +1,6 @@
 # Apostila PE-I Matemática Aparecida 2026 (Verbena/UFG) — PDF + Audiobook
 
-> PE-I Matemática - Aparecida de Goiânia 2026 + audiobook é um material digital de R$ 31,90, em pagamento único, que reúne 1.092 páginas e 2.706 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Profissional da Educação I – Matemática, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. Referências para a seleção dos assuntos e o treino de questões: Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026 e a banca Instituto Verbena/UFG.
+> PE-I Matemática - Aparecida de Goiânia 2026 + audiobook é um material digital de R$ 31,90, em pagamento único, que reúne 1.092 páginas e 2.706 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a profissional da Educação I – Matemática, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. Referências para a seleção dos assuntos e o treino de questões: Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026 e a banca Instituto Verbena/UFG.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-matematica-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-matematica-2026.md
@@ -48,7 +48,7 @@
 - **Data da prova:** 31/01/2027
 
 ## Adequação ao concurso
-O material é voltado a Profissional da Educação I – Matemática, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a profissional da Educação I – Matemática, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/aparecida-de-goiania-pe1-matematica-2026.pdf)
@@ -57,7 +57,7 @@ O material é voltado a Profissional da Educação I – Matemática, Secretaria
 R$ 31,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Profissional da Educação I – Matemática, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a profissional da Educação I – Matemática, Secretaria Municipal de Educação de Aparecida de Goiânia/GO. A seleção dos assuntos segue o conteúdo programático do edital de Prefeitura de Aparecida de Goiânia - Secretaria Municipal de Educação - Edital 01/2026. Os exercícios consideram o perfil da banca Instituto Verbena/UFG. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Como estudar proporcionalidade para PE-I Matemática em Aparecida de Goiânia?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/aparecida-de-goiania-pe1-matematica-2026#guia-de-estudo)

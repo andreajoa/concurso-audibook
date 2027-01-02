@@ -1,6 +1,6 @@
 # Apostila CETESB Técnico Administrativo 2026 (FCC) — PDF + Audiobook
 
-> Apostila CETESB 2026 Técnico Administrativo (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 1.022 páginas e 1.592 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. Referências para a seleção dos assuntos e o treino de questões: CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo e a banca FCC (Fundação Carlos Chagas).
+> Apostila CETESB 2026 Técnico Administrativo (FCC) + audiobook é um material digital de R$ 42,90, em pagamento único, que reúne 1.022 páginas e 1.592 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. Referências para a seleção dos assuntos e o treino de questões: CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cetesb-tecnico-administrativo-2026
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cetesb-tecnico-administrativo-2026.md
@@ -51,7 +51,7 @@
 - **Data da prova:** 07/03/2027
 
 ## Adequação ao concurso
-O material é voltado a Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/cetesb-tecnico-administrativo-2026.pdf)
@@ -60,7 +60,7 @@ O material é voltado a Técnico Administrativo (nível médio) da CETESB — Co
 R$ 42,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a técnico Administrativo (nível médio) da CETESB — Companhia Ambiental do Estado de São Paulo. A seleção dos assuntos segue o conteúdo programático do edital de CETESB — Companhia Ambiental do Estado de São Paulo, Concurso Público 2026, Edital nº 02/2026 (FCC), emprego S: Técnico Administrativo. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Técnico Administrativo no concurso da CETESB?
 O Edital nº 02/2026 oferece 17 vagas para Técnico Administrativo, mais cadastro de reserva: 7 na Grande São Paulo e as demais nas regiões de Bauru, Campinas, Mogi Guaçu, Presidente Prudente, Ribeirão Preto, São José do Rio Preto e Sorocaba. A remuneração inicial é de R$ 5.614,38 para 40 horas semanais, no regime da CLT.

@@ -1,6 +1,6 @@
 # Apostila CDHU — Desenvolvimento Social e Urbano (VUNESP) — PDF + Audiobook
 
-> Apostila CDHU 2027 Analista de Desenvolvimento Social e Urbano (Vunesp) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.842 páginas e 1.555 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Bacharéis em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia que disputam as 13 vagas de Analista de Desenvolvimento Social e Urbano I da CDHU. Referências para a seleção dos assuntos e o treino de questões: CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Analista de Desenvolvimento Social e Urbano I e a banca Vunesp (Fundação Vunesp).
+> Apostila CDHU 2027 Analista de Desenvolvimento Social e Urbano (Vunesp) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.842 páginas e 1.555 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a bacharéis em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia que disputam as 13 vagas de Analista de Desenvolvimento Social e Urbano I da CDHU. Referências para a seleção dos assuntos e o treino de questões: CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Analista de Desenvolvimento Social e Urbano I e a banca Vunesp (Fundação Vunesp).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/cdhu-desenvolvimento-social-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/cdhu-desenvolvimento-social-2027.md
@@ -55,7 +55,7 @@
 Guia do concurso da CDHU (Vunesp) em São Paulo: vagas, salário corrigido de engenheiro e arquiteto, taxa, isenção, 12 cidades de prova e leis de habitação. Guia completo: [Concurso CDHU 2027: vagas, salários, cidades de prova e o que estudar](https://www.concursotrilhaaprova.online/concurso-cdhu-2027).
 
 ## Adequação ao concurso
-O material é voltado a Bacharéis em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia que disputam as 13 vagas de Analista de Desenvolvimento Social e Urbano I da CDHU. A seleção dos assuntos segue o conteúdo programático do edital de CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Analista de Desenvolvimento Social e Urbano I. Os exercícios consideram o perfil da banca Vunesp (Fundação Vunesp). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a bacharéis em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia que disputam as 13 vagas de Analista de Desenvolvimento Social e Urbano I da CDHU. A seleção dos assuntos segue o conteúdo programático do edital de CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Analista de Desenvolvimento Social e Urbano I. Os exercícios consideram o perfil da banca Vunesp (Fundação Vunesp). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/cdhu-desenvolvimento-social-2027.pdf)
@@ -64,7 +64,7 @@ O material é voltado a Bacharéis em Ciências Sociais, Estatística, Geografia
 R$ 40,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Bacharéis em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia que disputam as 13 vagas de Analista de Desenvolvimento Social e Urbano I da CDHU. A seleção dos assuntos segue o conteúdo programático do edital de CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Analista de Desenvolvimento Social e Urbano I. Os exercícios consideram o perfil da banca Vunesp (Fundação Vunesp). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a bacharéis em Ciências Sociais, Estatística, Geografia, Psicologia, Pedagogia ou Sociologia que disputam as 13 vagas de Analista de Desenvolvimento Social e Urbano I da CDHU. A seleção dos assuntos segue o conteúdo programático do edital de CDHU, Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo — Concurso Público nº 01/2026 (Vunesp): Analista de Desenvolvimento Social e Urbano I. Os exercícios consideram o perfil da banca Vunesp (Fundação Vunesp). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da CDHU para Analista de Desenvolvimento Social?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/cdhu-desenvolvimento-social-2027#preco)

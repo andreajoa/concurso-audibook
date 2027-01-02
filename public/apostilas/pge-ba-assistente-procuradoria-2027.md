@@ -1,6 +1,6 @@
 # Apostila PGE-BA — Assistente de Procuradoria (FCC) — PDF + Audiobook
 
-> Apostila PGE-BA 2027 Assistente de Procuradoria (FCC) em PDF + audiobook é um material digital de R$ 59,90, em pagamento único, que reúne 1.828 páginas e 1.820 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos às 50 vagas de Assistente de Procuradoria da PGE-BA (nível médio). Referências para a seleção dos assuntos e o treino de questões: Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Assistente de Procuradoria e a banca FCC (Fundação Carlos Chagas).
+> Apostila PGE-BA 2027 Assistente de Procuradoria (FCC) em PDF + audiobook é um material digital de R$ 59,90, em pagamento único, que reúne 1.828 páginas e 1.820 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos às 50 vagas de Assistente de Procuradoria da PGE-BA (nível médio). Referências para a seleção dos assuntos e o treino de questões: Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Assistente de Procuradoria e a banca FCC (Fundação Carlos Chagas).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027.md
@@ -55,7 +55,7 @@
 Guia do concurso da PGE da Bahia (FCC): cargos de analista e assistente, salários, taxa, isenção, prova em Salvador, nota mínima e leis da Bahia para estudar. Guia completo: [Concurso PGE-BA 2027: cargos, salários, datas e o que estudar](https://www.concursotrilhaaprova.online/concurso-pge-ba-2027).
 
 ## Adequação ao concurso
-O material é voltado a Candidatos às 50 vagas de Assistente de Procuradoria da PGE-BA (nível médio). A seleção dos assuntos segue o conteúdo programático do edital de Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Assistente de Procuradoria. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos às 50 vagas de Assistente de Procuradoria da PGE-BA (nível médio). A seleção dos assuntos segue o conteúdo programático do edital de Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Assistente de Procuradoria. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/pge-ba-assistente-procuradoria-2027.pdf)
@@ -64,7 +64,7 @@ O material é voltado a Candidatos às 50 vagas de Assistente de Procuradoria da
 R$ 59,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos às 50 vagas de Assistente de Procuradoria da PGE-BA (nível médio). A seleção dos assuntos segue o conteúdo programático do edital de Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Assistente de Procuradoria. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos às 50 vagas de Assistente de Procuradoria da PGE-BA (nível médio). A seleção dos assuntos segue o conteúdo programático do edital de Procuradoria Geral do Estado da Bahia (PGE-BA) — edital de 19/12/2026 (FCC): Assistente de Procuradoria. Os exercícios consideram o perfil da banca FCC (Fundação Carlos Chagas). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da PGE-BA para Assistente de Procuradoria?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/pge-ba-assistente-procuradoria-2027#preco)

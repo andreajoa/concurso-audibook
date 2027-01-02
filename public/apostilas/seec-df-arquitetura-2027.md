@@ -1,6 +1,6 @@
 # Apostila SEEC-DF — Arquitetura — PDF + Audiobook
 
-> Apostila SEEC-DF 2027 Arquitetura (Consulpam) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 2.191 páginas e 2.181 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Arquitetos e urbanistas com registro no CAU que disputam as 34 vagas da SEEC-DF, em Brasília. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Especialista de Planejamento Urbano e Infraestrutura, Arquitetura e a banca Consulpam (Instituto Consulpam).
+> Apostila SEEC-DF 2027 Arquitetura (Consulpam) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 2.191 páginas e 2.181 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a arquitetos e urbanistas com registro no CAU que disputam as 34 vagas da SEEC-DF, em Brasília. Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Especialista de Planejamento Urbano e Infraestrutura, Arquitetura e a banca Consulpam (Instituto Consulpam).
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/seec-df-arquitetura-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/seec-df-arquitetura-2027.md
@@ -55,7 +55,7 @@
 As provas da SEEC-DF são aplicadas em Brasília, e os aprovados podem trabalhar em qualquer órgão da administração direta, autarquia ou fundação do Distrito Federal. Guia completo: [Concurso SEEC-DF 2027: vagas por especialidade, salários e prova em Brasília](https://www.concursotrilhaaprova.online/concurso-seec-df-2027).
 
 ## Adequação ao concurso
-O material é voltado a Arquitetos e urbanistas com registro no CAU que disputam as 34 vagas da SEEC-DF, em Brasília. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Especialista de Planejamento Urbano e Infraestrutura, Arquitetura. Os exercícios consideram o perfil da banca Consulpam (Instituto Consulpam). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a arquitetos e urbanistas com registro no CAU que disputam as 34 vagas da SEEC-DF, em Brasília. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Especialista de Planejamento Urbano e Infraestrutura, Arquitetura. Os exercícios consideram o perfil da banca Consulpam (Instituto Consulpam). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/seec-df-arquitetura-2027.pdf)
@@ -64,7 +64,7 @@ O material é voltado a Arquitetos e urbanistas com registro no CAU que disputam
 R$ 40,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Arquitetos e urbanistas com registro no CAU que disputam as 34 vagas da SEEC-DF, em Brasília. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Especialista de Planejamento Urbano e Infraestrutura, Arquitetura. Os exercícios consideram o perfil da banca Consulpam (Instituto Consulpam). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a arquitetos e urbanistas com registro no CAU que disputam as 34 vagas da SEEC-DF, em Brasília. A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Economia do Distrito Federal (SEEC-DF) — Edital nº 001/2026 (Instituto Consulpam): Analista-Especialista de Planejamento Urbano e Infraestrutura, Arquitetura. Os exercícios consideram o perfil da banca Consulpam (Instituto Consulpam). Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila da SEEC-DF para Arquitetura?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/seec-df-arquitetura-2027#preco)

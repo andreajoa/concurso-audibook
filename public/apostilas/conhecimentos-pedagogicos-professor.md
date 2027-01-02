@@ -38,7 +38,7 @@
 8. **Situações-problema do cotidiano escolar**
 
 ## Adequação ao concurso
-Este material transversal foi elaborado para Candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor, reunindo os tópicos recorrentes de Conhecimentos Pedagógicos para Professor cobrados pelas principais bancas organizadoras em concursos de professor e pedagogo. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+Este material transversal foi elaborado para candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor, reunindo os tópicos recorrentes de Conhecimentos Pedagógicos para Professor cobrados pelas principais bancas organizadoras em concursos de professor e pedagogo. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/conhecimentos-pedagogicos-professor.pdf)
@@ -47,7 +47,7 @@ Este material transversal foi elaborado para Candidatos a professor (educação 
 R$ 19,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-Este material transversal foi elaborado para Candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor, reunindo os tópicos recorrentes de Conhecimentos Pedagógicos para Professor cobrados pelas principais bancas organizadoras em concursos de professor e pedagogo. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+Este material transversal foi elaborado para candidatos a professor (educação infantil, anos iniciais, anos finais e ensino médio), pedagogo, coordenador e diretor, reunindo os tópicos recorrentes de Conhecimentos Pedagógicos para Professor cobrados pelas principais bancas organizadoras em concursos de professor e pedagogo. Por ser um material de base transversal, ele complementa o estudo e deve ser conferido frente às disciplinas específicas do seu cargo. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Como estudar LDB e ECA para concurso de professor com questões comentadas?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/conhecimentos-pedagogicos-professor#guia-de-estudo)

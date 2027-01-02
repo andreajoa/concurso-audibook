@@ -1,6 +1,6 @@
 # Apostila SES-DF — Farmacêutico (Cebraspe) — PDF + Audiobook
 
-> Apostila SES-DF 2027 Farmacêutico (Cebraspe) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.327 páginas e 1.739 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Farmacêuticos que vão disputar as 20 vagas imediatas e as 185 de cadastro de reserva da SES-DF (cargo 12). Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Saúde do Distrito Federal (SES-DF) — Edital nº 1, de 15/12/2026 (Cebraspe): Especialista em Saúde – Farmacêutico Bioquímico – Farmácia e a banca Cebraspe.
+> Apostila SES-DF 2027 Farmacêutico (Cebraspe) em PDF + audiobook é um material digital de R$ 40,90, em pagamento único, que reúne 1.327 páginas e 1.739 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a farmacêuticos que vão disputar as 20 vagas imediatas e as 185 de cadastro de reserva da SES-DF (cargo 12). Referências para a seleção dos assuntos e o treino de questões: Secretaria de Estado de Saúde do Distrito Federal (SES-DF) — Edital nº 1, de 15/12/2026 (Cebraspe): Especialista em Saúde – Farmacêutico Bioquímico – Farmácia e a banca Cebraspe.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/ses-df-farmaceutico-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/ses-df-farmaceutico-2027.md
@@ -55,7 +55,7 @@
 Em Brasília, a seleção da Saúde do Distrito Federal distingue Farmacêutico Bioquímico na área de Farmácia da especialidade de Laboratório. Guia completo: [SES-DF — guia de estudo em Brasília](https://www.concursotrilhaaprova.online/ses-df-farmacia-brasilia).
 
 ## Adequação ao concurso
-O material é voltado a Farmacêuticos que vão disputar as 20 vagas imediatas e as 185 de cadastro de reserva da SES-DF (cargo 12). A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Saúde do Distrito Federal (SES-DF) — Edital nº 1, de 15/12/2026 (Cebraspe): Especialista em Saúde – Farmacêutico Bioquímico – Farmácia. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a farmacêuticos que vão disputar as 20 vagas imediatas e as 185 de cadastro de reserva da SES-DF (cargo 12). A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Saúde do Distrito Federal (SES-DF) — Edital nº 1, de 15/12/2026 (Cebraspe): Especialista em Saúde – Farmacêutico Bioquímico – Farmácia. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/ses-df-farmaceutico-2027.pdf)
@@ -64,7 +64,7 @@ O material é voltado a Farmacêuticos que vão disputar as 20 vagas imediatas e
 R$ 40,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Farmacêuticos que vão disputar as 20 vagas imediatas e as 185 de cadastro de reserva da SES-DF (cargo 12). A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Saúde do Distrito Federal (SES-DF) — Edital nº 1, de 15/12/2026 (Cebraspe): Especialista em Saúde – Farmacêutico Bioquímico – Farmácia. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a farmacêuticos que vão disputar as 20 vagas imediatas e as 185 de cadastro de reserva da SES-DF (cargo 12). A seleção dos assuntos segue o conteúdo programático do edital de Secretaria de Estado de Saúde do Distrito Federal (SES-DF) — Edital nº 1, de 15/12/2026 (Cebraspe): Especialista em Saúde – Farmacêutico Bioquímico – Farmácia. Os exercícios consideram o perfil da banca Cebraspe. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quanto custa a apostila de Farmacêutico da SES-DF?
 [Fonte na página da apostila](https://www.concursotrilhaaprova.online/apostilas/ses-df-farmaceutico-2027#preco)

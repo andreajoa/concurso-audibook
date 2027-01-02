@@ -1,6 +1,6 @@
 # Apostila Coren-SP Assistente Administrativo (Quadrix) — PDF + Audiobook
 
-> Apostila Coren-SP 2027 Assistente Administrativo (Quadrix) + audiobook é um material digital de R$ 32,90, em pagamento único, que reúne 794 páginas e 1.892 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a Candidatos ao cargo de Assistente Administrativo do Conselho Regional de Enfermagem de São Paulo, nível médio. Referências para a seleção dos assuntos e o treino de questões: Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo e a banca Instituto Quadrix.
+> Apostila Coren-SP 2027 Assistente Administrativo (Quadrix) + audiobook é um material digital de R$ 32,90, em pagamento único, que reúne 794 páginas e 1.892 questões comentadas, resumo em áudio e 8 capítulos de audiobook. O estudo é direcionado a candidatos ao cargo de Assistente Administrativo do Conselho Regional de Enfermagem de São Paulo, nível médio. Referências para a seleção dos assuntos e o treino de questões: Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo e a banca Instituto Quadrix.
 
 - **URL canônica:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-assistente-administrativo-2027
 - **Espelho Markdown:** https://www.concursotrilhaaprova.online/apostilas/coren-sp-assistente-administrativo-2027.md
@@ -52,7 +52,7 @@
 - **Data da prova:** 07/03/2027
 
 ## Adequação ao concurso
-O material é voltado a Candidatos ao cargo de Assistente Administrativo do Conselho Regional de Enfermagem de São Paulo, nível médio. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos ao cargo de Assistente Administrativo do Conselho Regional de Enfermagem de São Paulo, nível médio. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ## Perguntas frequentes
 [Amostra grátis em PDF](https://www.concursotrilhaaprova.online/amostras/coren-sp-assistente-administrativo-2027.pdf)
@@ -61,7 +61,7 @@ O material é voltado a Candidatos ao cargo de Assistente Administrativo do Cons
 R$ 32,90 em pagamento único, sem assinatura. O valor inclui o PDF completo, o resumo em áudio e os 8 capítulos do audiobook.
 
 ### Esta apostila serve para o meu concurso?
-O material é voltado a Candidatos ao cargo de Assistente Administrativo do Conselho Regional de Enfermagem de São Paulo, nível médio. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
+O material é voltado a candidatos ao cargo de Assistente Administrativo do Conselho Regional de Enfermagem de São Paulo, nível médio. A seleção dos assuntos segue o conteúdo programático do edital de Conselho Regional de Enfermagem de São Paulo (Coren-SP) — Concurso Público nº 01/2026 (Instituto Quadrix), cargo 200: Assistente Administrativo. Os exercícios consideram o perfil da banca Instituto Quadrix. Compare o sumário com o anexo de conteúdo programático do seu edital antes de comprar.
 
 ### Quantas vagas há para Assistente Administrativo no Coren-SP e qual é o salário?
 O edital oferece 89 vagas de Assistente Administrativo: 29 imediatas (18 de ampla concorrência, 2 para pessoas com deficiência, 7 para pessoas negras, 1 para indígenas e 1 para quilombolas) e 60 de cadastro reserva, com lotação em São Paulo e jornada de 40 horas. O salário-base é de R$ 5.389,00, mais benefícios como vale-alimentação de R$ 756,38 e vale-refeição de R$ 69,27 por dia trabalhado. A contratação é pela CLT.
