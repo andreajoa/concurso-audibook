@@ -4,7 +4,6 @@ Conferido em 22/12/2026 por levantamento em notícias publicadas pelo PCI Concur
 
 | Concurso | Nível | Vagas | Salário | Taxa | Inscrição | Prova |
 |---|---|---|---|---|---|---|
-| Prefeitura da Estância Turística de Brotas (Guarda Civil Municipal) | Médio | 1 | R$ 2.614,88 | R$ 85,00 | até 01/01/2027 | 31/01/2027 |
 | CIOP - Consórcio Intermunicipal do Oeste Paulista (Agente de Apoio Educacional) | Médio | 40 | R$ 1.833,32 | R$ 60,00 | até 03/01/2027 | ver edital |
 | Prefeitura de Cedral | Médio, Superior | 5 | R$ 2.535,03 a R$ 4.271,87 | R$ 72,50 a R$ 92,50 | até 03/01/2027 | 24/01/2027 |
 | Prefeitura de Vera Cruz | Fundamental, Médio, Superior | 23 | R$ 1.763,50 a R$ 4.510,80 | R$ 25,80 a R$ 31,80 | até 03/01/2027 | 31/01/2027 |
@@ -70,7 +69,7 @@ Conferido em 22/12/2026 por levantamento em notícias publicadas pelo PCI Concur
 
 ## Quais concursos em São Paulo fecham a inscrição primeiro?
 
-Prefeitura da Estância Turística de Brotas (Guarda Civil Municipal), inscrição até 01/01/2027; CIOP - Consórcio Intermunicipal do Oeste Paulista (Agente de Apoio Educacional), inscrição até 03/01/2027 e Prefeitura de Cedral, inscrição até 03/01/2027.
+CIOP - Consórcio Intermunicipal do Oeste Paulista (Agente de Apoio Educacional), inscrição até 03/01/2027; Prefeitura de Cedral, inscrição até 03/01/2027 e Prefeitura de Vera Cruz, inscrição até 03/01/2027.
 
 ## Qual concurso em São Paulo tem mais vagas em 2027?
 
@@ -78,7 +77,7 @@ Seduc - Secretaria da Educação do Estado de São Paulo (Professor de Ensino Fu
 
 ## Tem concurso de nível médio em São Paulo com inscrição em janeiro ou fevereiro de 2027?
 
-Sim. São 51 seleções com cargo de nível médio, entre elas Prefeitura da Estância Turística de Brotas (Guarda Civil Municipal); CIOP - Consórcio Intermunicipal do Oeste Paulista (Agente de Apoio Educacional); Prefeitura de Cedral e Prefeitura de Vera Cruz. Confira os requisitos do cargo no edital.
+Sim. São 50 seleções com cargo de nível médio, entre elas CIOP - Consórcio Intermunicipal do Oeste Paulista (Agente de Apoio Educacional); Prefeitura de Cedral; Prefeitura de Vera Cruz e Câmara de Osasco. Confira os requisitos do cargo no edital.
 
 ## Qual concurso em São Paulo paga mais?
 
