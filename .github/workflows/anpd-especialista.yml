@@ -7,7 +7,7 @@ permissions: {contents: write}
 concurrency: {group: anpd-especialista, cancel-in-progress: false}
 env:
   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-  RES_ASSET: 989112146
+  RES_ASSET: 989128029
   RES_SIZE: 17471918
   R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
   R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
@@ -27,7 +27,7 @@ jobs:
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -q libpango-1.0-0 libpangoft2-1.0-0 libharfbuzz-subset0
           python -m pip install -q pymupdf boto3 weasyprint==70.0 markdown pillow
-          mkdir w; for x in 989112146:17471918; do gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${x%%:*} > z.zip && test "$(stat -c%s z.zip)" -eq ${x##*:} && unzip -qo z.zip -d w; done
+          mkdir w; for x in 989128029:17471918; do gh api -H 'Accept: application/octet-stream' repos/${{ github.repository }}/releases/assets/${x%%:*} > z.zip && test "$(stat -c%s z.zip)" -eq ${x##*:} && unzip -qo z.zip -d w; done
       - name: Portões
         run: |
           cd w; for g in auditar_conteudo conferir_alternativas ordinal_colado conferir_lei_seca auditar_leitura rotulo_colado palavra_colada conferir_aprovacao; do python -u "_Operação/$g.py" "$PASTA" > g.txt 2>&1 || { echo "FALHOU $g"; tail -5 g.txt; exit 1; }; echo "$g ok"; done
